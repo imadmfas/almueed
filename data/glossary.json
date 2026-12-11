@@ -1,0 +1,996 @@
+{
+ "fields": {
+  "med": "الطب والعلوم الصحية",
+  "eng": "الهندسة",
+  "cs": "الحاسوب",
+  "law": "القانون والسياسة",
+  "adm": "الإدارة والاقتصاد",
+  "sci": "العلوم الصرفة",
+  "phil": "الفلسفة",
+  "isl": "الدراسات الإسلامية",
+  "edu": "التربية والبحث العلمي"
+ },
+ "terms": [
+  {
+   "id": "anatomy",
+   "field": "med",
+   "en": "Anatomy",
+   "ar": "علم التشريح",
+   "pron": "أناتومي",
+   "example": "Anatomy is studied in the first year of medicine.",
+   "def": "علم يدرس بنية الجسم وأعضاءه"
+  },
+  {
+   "id": "physiology",
+   "field": "med",
+   "en": "Physiology",
+   "ar": "علم وظائف الأعضاء",
+   "pron": "فِزْيولوجي",
+   "example": "Physiology explains how the heart pumps blood.",
+   "def": "علم يدرس كيف تعمل أعضاء الجسم وأجهزته"
+  },
+  {
+   "id": "diagnosis",
+   "field": "med",
+   "en": "Diagnosis",
+   "ar": "التشخيص",
+   "pron": "دايَغْنوسِس",
+   "example": "The diagnosis was confirmed by a blood test.",
+   "def": "تحديد المرض من أعراضه وفحوصه"
+  },
+  {
+   "id": "symptom",
+   "field": "med",
+   "en": "Symptom",
+   "ar": "عَرَض",
+   "pron": "سِمْبْتُم",
+   "example": "Fever is a common symptom of infection.",
+   "def": "ما يشكو منه المريض ويدل على المرض"
+  },
+  {
+   "id": "chronic",
+   "field": "med",
+   "en": "Chronic",
+   "ar": "مزمن",
+   "pron": "كرونِك",
+   "example": "Diabetes is a chronic disease.",
+   "def": "مرض يستمر مدة طويلة"
+  },
+  {
+   "id": "acute",
+   "field": "med",
+   "en": "Acute",
+   "ar": "حاد",
+   "pron": "أكيوت",
+   "example": "He was admitted with acute appendicitis.",
+   "def": "مرض يظهر فجأة ويستمر مدة قصيرة"
+  },
+  {
+   "id": "inflammation",
+   "field": "med",
+   "en": "Inflammation",
+   "ar": "التهاب",
+   "pron": "إنْفْلَميشَن",
+   "example": "Inflammation of the joints causes pain.",
+   "def": "استجابة الجسم للإصابة أو العدوى باحمرار وتورم وألم"
+  },
+  {
+   "id": "antibiotic",
+   "field": "med",
+   "en": "Antibiotic",
+   "ar": "مضاد حيوي",
+   "pron": "أنتي بايوتِك",
+   "example": "Antibiotics do not treat viral infections.",
+   "def": "دواء يقتل البكتيريا أو يوقف نموها"
+  },
+  {
+   "id": "vaccine",
+   "field": "med",
+   "en": "Vaccine",
+   "ar": "لقاح",
+   "pron": "فاكْسين",
+   "example": "The vaccine was given in two doses.",
+   "def": "مستحضر يحفز المناعة ضد مرض معين"
+  },
+  {
+   "id": "prognosis",
+   "field": "med",
+   "en": "Prognosis",
+   "ar": "المآل (توقع سير المرض)",
+   "pron": "بْروغْنوسِس",
+   "example": "The prognosis after surgery is good.",
+   "def": "توقع مسار المرض ونتيجته"
+  },
+  {
+   "id": "pathology",
+   "field": "med",
+   "en": "Pathology",
+   "ar": "علم الأمراض",
+   "pron": "باثولوجي",
+   "example": "The sample was sent to pathology.",
+   "def": "علم يدرس أسباب الأمراض وآثارها في الأنسجة"
+  },
+  {
+   "id": "dose",
+   "field": "med",
+   "en": "Dose",
+   "ar": "جرعة",
+   "pron": "دوز",
+   "example": "Take one dose every eight hours.",
+   "def": "كمية الدواء التي تؤخذ مرة واحدة"
+  },
+  {
+   "id": "load",
+   "field": "eng",
+   "en": "Load",
+   "ar": "حِمْل",
+   "pron": "لود",
+   "example": "The beam carries a heavy load.",
+   "def": "القوة أو الوزن الذي يتحمله المنشأ"
+  },
+  {
+   "id": "stress",
+   "field": "eng",
+   "en": "Stress",
+   "ar": "إجهاد",
+   "pron": "سْتْرِس",
+   "example": "Stress is measured in pascals.",
+   "def": "القوة المؤثرة في وحدة المساحة"
+  },
+  {
+   "id": "beam",
+   "field": "eng",
+   "en": "Beam",
+   "ar": "عتبة (جسر)",
+   "pron": "بيم",
+   "example": "The concrete beam cracked under load.",
+   "def": "عنصر إنشائي أفقي يحمل الأحمال"
+  },
+  {
+   "id": "concrete",
+   "field": "eng",
+   "en": "Concrete",
+   "ar": "خرسانة",
+   "pron": "كونْكريت",
+   "example": "Reinforced concrete is used in bridges.",
+   "def": "خليط من الإسمنت والرمل والحصى والماء"
+  },
+  {
+   "id": "voltage",
+   "field": "eng",
+   "en": "Voltage",
+   "ar": "الجهد الكهربائي",
+   "pron": "فولْتِج",
+   "example": "The voltage of the battery is 12 volts.",
+   "def": "فرق الجهد بين نقطتين ويقاس بالفولت"
+  },
+  {
+   "id": "current",
+   "field": "eng",
+   "en": "Current",
+   "ar": "التيار الكهربائي",
+   "pron": "كَرَنْت",
+   "example": "The current flows through the wire.",
+   "def": "سريان الشحنات الكهربائية ويقاس بالأمبير"
+  },
+  {
+   "id": "resistance",
+   "field": "eng",
+   "en": "Resistance",
+   "ar": "المقاومة",
+   "pron": "رِزِسْتَنْس",
+   "example": "Copper has low resistance.",
+   "def": "ممانعة المادة لمرور التيار وتقاس بالأوم"
+  },
+  {
+   "id": "circuit",
+   "field": "eng",
+   "en": "Circuit",
+   "ar": "دائرة كهربائية",
+   "pron": "سيركِت",
+   "example": "The circuit was opened by the switch.",
+   "def": "مسار مغلق يسري فيه التيار"
+  },
+  {
+   "id": "torque",
+   "field": "eng",
+   "en": "Torque",
+   "ar": "عزم الدوران",
+   "pron": "تورْك",
+   "example": "The engine produces high torque.",
+   "def": "قوة تسبب دوران الجسم حول محور"
+  },
+  {
+   "id": "thermodynamics",
+   "field": "eng",
+   "en": "Thermodynamics",
+   "ar": "الديناميكا الحرارية",
+   "pron": "ثيرمو داينَمِكْس",
+   "example": "The first law of thermodynamics concerns energy conservation.",
+   "def": "علم يدرس الطاقة الحرارية وتحولاتها"
+  },
+  {
+   "id": "tolerance",
+   "field": "eng",
+   "en": "Tolerance",
+   "ar": "التفاوت المسموح",
+   "pron": "تولَرَنْس",
+   "example": "The part was made within tight tolerance.",
+   "def": "المقدار المقبول من الانحراف عن القياس المطلوب"
+  },
+  {
+   "id": "design",
+   "field": "eng",
+   "en": "Design",
+   "ar": "تصميم",
+   "pron": "ديزاين",
+   "example": "The bridge design passed the review.",
+   "def": "تخطيط منشأ أو منتج وفق متطلبات محددة"
+  },
+  {
+   "id": "cpu",
+   "field": "cs",
+   "en": "CPU (Central Processing Unit)",
+   "ar": "وحدة المعالجة المركزية",
+   "pron": "سي بي يو",
+   "example": "The CPU executes billions of instructions per second.",
+   "def": "الوحدة التي تنفذ تعليمات البرامج"
+  },
+  {
+   "id": "ram",
+   "field": "cs",
+   "en": "RAM (Random Access Memory)",
+   "ar": "ذاكرة الوصول العشوائي",
+   "pron": "رام",
+   "example": "More RAM allows more programs to run at once.",
+   "def": "ذاكرة مؤقتة سريعة تفقد محتواها عند الإطفاء"
+  },
+  {
+   "id": "operating-system",
+   "field": "cs",
+   "en": "Operating System",
+   "ar": "نظام التشغيل",
+   "pron": "أوبَرَيْتِنْغ سِسْتَم",
+   "example": "Linux is an open-source operating system.",
+   "def": "برنامج يدير موارد الحاسوب ويوفر واجهة للمستخدم"
+  },
+  {
+   "id": "algorithm",
+   "field": "cs",
+   "en": "Algorithm",
+   "ar": "خوارزمية",
+   "pron": "ألْغورِذْم",
+   "example": "A sorting algorithm arranges data in order.",
+   "def": "خطوات محددة مرتبة لحل مشكلة، والكلمة منسوبة إلى الخوارزمي"
+  },
+  {
+   "id": "database",
+   "field": "cs",
+   "en": "Database",
+   "ar": "قاعدة بيانات",
+   "pron": "دَيْتَبَيْس",
+   "example": "Student records are stored in a database.",
+   "def": "مجموعة بيانات منظمة يسهل البحث فيها وتحديثها"
+  },
+  {
+   "id": "network",
+   "field": "cs",
+   "en": "Network",
+   "ar": "شبكة",
+   "pron": "نِتْوُرك",
+   "example": "The college network connects all labs.",
+   "def": "أجهزة متصلة لتبادل البيانات والموارد"
+  },
+  {
+   "id": "phishing",
+   "field": "cs",
+   "en": "Phishing",
+   "ar": "التصيد الاحتيالي",
+   "pron": "فِشِنْغ",
+   "example": "Never enter your password on a phishing page.",
+   "def": "خداع المستخدم برسائل مزيفة لسرقة بياناته"
+  },
+  {
+   "id": "encryption",
+   "field": "cs",
+   "en": "Encryption",
+   "ar": "التشفير",
+   "pron": "إنْكْرِبْشَن",
+   "example": "Encryption protects messages in transit.",
+   "def": "تحويل البيانات إلى صيغة لا يقرؤها إلا من يملك المفتاح"
+  },
+  {
+   "id": "cloud-computing",
+   "field": "cs",
+   "en": "Cloud Computing",
+   "ar": "الحوسبة السحابية",
+   "pron": "كْلاود كومْبيوتِنْغ",
+   "example": "Cloud computing reduces hardware costs.",
+   "def": "استعمال موارد تخزين ومعالجة على خوادم بعيدة عبر الإنترنت"
+  },
+  {
+   "id": "compiler",
+   "field": "cs",
+   "en": "Compiler",
+   "ar": "المترجم (البرمجي)",
+   "pron": "كومْبايْلَر",
+   "example": "The compiler reported a syntax error.",
+   "def": "برنامج يحول الشفرة المصدرية إلى لغة الآلة"
+  },
+  {
+   "id": "bug",
+   "field": "cs",
+   "en": "Bug",
+   "ar": "علة برمجية",
+   "pron": "بَغ",
+   "example": "The developer fixed the bug.",
+   "def": "خطأ في البرنامج يسبب سلوكًا غير متوقع"
+  },
+  {
+   "id": "machine-learning",
+   "field": "cs",
+   "en": "Machine Learning",
+   "ar": "تعلم الآلة",
+   "pron": "ماشين ليرْنِنْغ",
+   "example": "Machine learning models need training data.",
+   "def": "فرع من الذكاء الاصطناعي تتعلم فيه البرامج من البيانات"
+  },
+  {
+   "id": "bandwidth",
+   "field": "cs",
+   "en": "Bandwidth",
+   "ar": "عرض النطاق",
+   "pron": "باندْوِدْث",
+   "example": "Video calls need high bandwidth.",
+   "def": "أقصى كمية بيانات تنتقل في وحدة الزمن"
+  },
+  {
+   "id": "human-rights",
+   "field": "law",
+   "en": "Human Rights",
+   "ar": "حقوق الإنسان",
+   "pron": "هيومَن رايْتْس",
+   "example": "Human rights are universal and indivisible.",
+   "def": "الحقوق التي يستحقها كل إنسان لكونه إنسانًا"
+  },
+  {
+   "id": "democracy",
+   "field": "law",
+   "en": "Democracy",
+   "ar": "الديمقراطية",
+   "pron": "دِموكْرَسي",
+   "example": "Democracy relies on free elections.",
+   "def": "نظام حكم يكون فيه الشعب مصدر السلطات"
+  },
+  {
+   "id": "constitution",
+   "field": "law",
+   "en": "Constitution",
+   "ar": "الدستور",
+   "pron": "كونْسْتِتيوشَن",
+   "example": "The constitution guarantees freedom of expression.",
+   "def": "القانون الأعلى في الدولة ينظم السلطات ويضمن الحقوق"
+  },
+  {
+   "id": "separation-of-powers",
+   "field": "law",
+   "en": "Separation of Powers",
+   "ar": "الفصل بين السلطات",
+   "pron": "سِبَرَيْشَن أوف باوَرز",
+   "example": "Separation of powers prevents abuse of authority.",
+   "def": "توزيع السلطة بين التشريعية والتنفيذية والقضائية"
+  },
+  {
+   "id": "rule-of-law",
+   "field": "law",
+   "en": "Rule of Law",
+   "ar": "سيادة القانون",
+   "pron": "رول أوف لو",
+   "example": "The rule of law protects citizens.",
+   "def": "خضوع الجميع، حكامًا ومحكومين، للقانون"
+  },
+  {
+   "id": "referendum",
+   "field": "law",
+   "en": "Referendum",
+   "ar": "استفتاء شعبي",
+   "pron": "رِفِرِنْدَم",
+   "example": "The constitution was approved by referendum.",
+   "def": "عرض مسألة على الشعب ليقرر فيها بالتصويت"
+  },
+  {
+   "id": "covenant",
+   "field": "law",
+   "en": "Covenant",
+   "ar": "عهد (ميثاق دولي)",
+   "pron": "كَفَنَنْت",
+   "example": "The International Covenant on Civil and Political Rights was adopted in 1966.",
+   "def": "اتفاق دولي ملزم للدول التي تصادق عليه"
+  },
+  {
+   "id": "sovereignty",
+   "field": "law",
+   "en": "Sovereignty",
+   "ar": "السيادة",
+   "pron": "سوفْرِنْتي",
+   "example": "National sovereignty must be respected.",
+   "def": "السلطة العليا للدولة على إقليمها وشعبها"
+  },
+  {
+   "id": "plaintiff",
+   "field": "law",
+   "en": "Plaintiff",
+   "ar": "المدعي",
+   "pron": "بْلَيْنْتِف",
+   "example": "The plaintiff submitted new evidence.",
+   "def": "من يرفع الدعوى أمام القضاء"
+  },
+  {
+   "id": "defendant",
+   "field": "law",
+   "en": "Defendant",
+   "ar": "المدعى عليه",
+   "pron": "دِفِنْدَنْت",
+   "example": "The defendant denied the charges.",
+   "def": "من تُرفع عليه الدعوى"
+  },
+  {
+   "id": "jurisdiction",
+   "field": "law",
+   "en": "Jurisdiction",
+   "ar": "الاختصاص القضائي",
+   "pron": "جُورِسْدِكْشَن",
+   "example": "The court has no jurisdiction over this case.",
+   "def": "سلطة المحكمة في النظر في دعوى معينة"
+  },
+  {
+   "id": "precedent",
+   "field": "law",
+   "en": "Precedent",
+   "ar": "سابقة قضائية",
+   "pron": "بْرِسِدَنْت",
+   "example": "The judge relied on a precedent.",
+   "def": "حكم سابق يُستند إليه في قضايا مماثلة"
+  },
+  {
+   "id": "management",
+   "field": "adm",
+   "en": "Management",
+   "ar": "الإدارة",
+   "pron": "مانِجْمَنْت",
+   "example": "Good management improves performance.",
+   "def": "تخطيط الموارد وتنظيمها وتوجيهها ورقابتها لتحقيق الأهداف"
+  },
+  {
+   "id": "strategy",
+   "field": "adm",
+   "en": "Strategy",
+   "ar": "استراتيجية",
+   "pron": "سْتْراتِجي",
+   "example": "The company changed its marketing strategy.",
+   "def": "خطة بعيدة المدى لتحقيق أهداف المؤسسة"
+  },
+  {
+   "id": "stakeholder",
+   "field": "adm",
+   "en": "Stakeholder",
+   "ar": "صاحب مصلحة",
+   "pron": "سْتَيْكْهولْدَر",
+   "example": "Students are key stakeholders of the university.",
+   "def": "كل من يتأثر بالمؤسسة أو يؤثر فيها"
+  },
+  {
+   "id": "governance",
+   "field": "adm",
+   "en": "Governance",
+   "ar": "الحوكمة",
+   "pron": "غافَرْنَنْس",
+   "example": "Good governance requires transparency.",
+   "def": "القواعد والإجراءات التي تُدار بها المؤسسة وتُراقَب"
+  },
+  {
+   "id": "budget",
+   "field": "adm",
+   "en": "Budget",
+   "ar": "الموازنة",
+   "pron": "باجِت",
+   "example": "The annual budget was approved.",
+   "def": "تقدير الإيرادات والنفقات لمدة مقبلة"
+  },
+  {
+   "id": "asset",
+   "field": "adm",
+   "en": "Asset",
+   "ar": "أصل (من الأصول)",
+   "pron": "أسِت",
+   "example": "Buildings are fixed assets.",
+   "def": "ما تملكه المنشأة من موارد ذات قيمة"
+  },
+  {
+   "id": "liability",
+   "field": "adm",
+   "en": "Liability",
+   "ar": "التزام (خصم)",
+   "pron": "لايَبِلِتي",
+   "example": "Loans are recorded as liabilities.",
+   "def": "ما على المنشأة من ديون وواجبات مالية"
+  },
+  {
+   "id": "inflation",
+   "field": "adm",
+   "en": "Inflation",
+   "ar": "التضخم",
+   "pron": "إنْفْلَيْشَن",
+   "example": "Inflation reduces purchasing power.",
+   "def": "الارتفاع المستمر في المستوى العام للأسعار"
+  },
+  {
+   "id": "supply-demand",
+   "field": "adm",
+   "en": "Supply and Demand",
+   "ar": "العرض والطلب",
+   "pron": "سَبْلاي أند ديماند",
+   "example": "Prices rise when demand exceeds supply.",
+   "def": "العلاقة التي تحدد السعر في السوق"
+  },
+  {
+   "id": "revenue",
+   "field": "adm",
+   "en": "Revenue",
+   "ar": "الإيراد",
+   "pron": "رِفِنيو",
+   "example": "Revenue increased by ten percent.",
+   "def": "المال الذي تحققه المنشأة من نشاطها"
+  },
+  {
+   "id": "audit",
+   "field": "adm",
+   "en": "Audit",
+   "ar": "التدقيق (المراجعة)",
+   "pron": "أودِت",
+   "example": "The external audit found no errors.",
+   "def": "فحص مستقل للسجلات المالية للتحقق من صحتها"
+  },
+  {
+   "id": "depreciation",
+   "field": "adm",
+   "en": "Depreciation",
+   "ar": "الاندثار (الإهلاك)",
+   "pron": "دِبْريشِيَيْشَن",
+   "example": "Depreciation is recorded each year.",
+   "def": "توزيع كلفة الأصل الثابت على سنوات عمره"
+  },
+  {
+   "id": "molecule",
+   "field": "sci",
+   "en": "Molecule",
+   "ar": "جزيء",
+   "pron": "مولِكيول",
+   "example": "A water molecule has two hydrogen atoms.",
+   "def": "أصغر جزء من المادة يحمل خصائصها، ويتكون من ذرتين فأكثر"
+  },
+  {
+   "id": "atom",
+   "field": "sci",
+   "en": "Atom",
+   "ar": "ذرة",
+   "pron": "أتَم",
+   "example": "An atom has protons, neutrons and electrons.",
+   "def": "الوحدة الأساسية للعنصر الكيميائي"
+  },
+  {
+   "id": "catalyst",
+   "field": "sci",
+   "en": "Catalyst",
+   "ar": "عامل مساعد",
+   "pron": "كاتَلِسْت",
+   "example": "Enzymes act as biological catalysts.",
+   "def": "مادة تسرّع التفاعل دون أن تُستهلك فيه"
+  },
+  {
+   "id": "solution",
+   "field": "sci",
+   "en": "Solution",
+   "ar": "محلول",
+   "pron": "سَلوشَن",
+   "example": "Salt dissolves to form a solution.",
+   "def": "خليط متجانس من مذاب ومذيب"
+  },
+  {
+   "id": "cell",
+   "field": "sci",
+   "en": "Cell",
+   "ar": "خلية",
+   "pron": "سِل",
+   "example": "The cell membrane controls what enters the cell.",
+   "def": "الوحدة الأساسية للكائن الحي"
+  },
+  {
+   "id": "enzyme",
+   "field": "sci",
+   "en": "Enzyme",
+   "ar": "إنزيم",
+   "pron": "إنْزايْم",
+   "example": "Amylase is an enzyme that digests starch.",
+   "def": "بروتين يسرّع التفاعلات الحيوية"
+  },
+  {
+   "id": "photosynthesis",
+   "field": "sci",
+   "en": "Photosynthesis",
+   "ar": "البناء الضوئي",
+   "pron": "فوتوسِنْثِسِس",
+   "example": "Photosynthesis takes place in chloroplasts.",
+   "def": "صنع النبات غذاءه من الماء وثاني أكسيد الكربون بالضوء"
+  },
+  {
+   "id": "velocity",
+   "field": "sci",
+   "en": "Velocity",
+   "ar": "السرعة المتجهة",
+   "pron": "فِلوسِتي",
+   "example": "Velocity includes both speed and direction.",
+   "def": "معدل تغير الموضع مع الاتجاه"
+  },
+  {
+   "id": "acceleration",
+   "field": "sci",
+   "en": "Acceleration",
+   "ar": "التعجيل",
+   "pron": "أكْسِلَرَيْشَن",
+   "example": "The acceleration due to gravity is about 9.8 m/s².",
+   "def": "معدل تغير السرعة مع الزمن"
+  },
+  {
+   "id": "hypothesis",
+   "field": "sci",
+   "en": "Hypothesis",
+   "ar": "فرضية",
+   "pron": "هايْبوثِسِس",
+   "example": "The experiment tested the hypothesis.",
+   "def": "تفسير مقترح يُختبر بالتجربة"
+  },
+  {
+   "id": "variable",
+   "field": "sci",
+   "en": "Variable",
+   "ar": "متغير",
+   "pron": "فيرِيَبِل",
+   "example": "Temperature was the independent variable.",
+   "def": "عامل يتغير في التجربة أو المعادلة"
+  },
+  {
+   "id": "derivative",
+   "field": "sci",
+   "en": "Derivative",
+   "ar": "المشتقة",
+   "pron": "دِرِفَتِف",
+   "example": "The derivative of x² is 2x.",
+   "def": "معدل تغير الدالة بالنسبة لمتغيرها"
+  },
+  {
+   "id": "epistemology",
+   "field": "phil",
+   "en": "Epistemology",
+   "ar": "نظرية المعرفة",
+   "pron": "إبِسْتِمولوجي",
+   "example": "Epistemology asks how we know what we know.",
+   "def": "مبحث فلسفي في طبيعة المعرفة ومصادرها وحدودها"
+  },
+  {
+   "id": "ontology",
+   "field": "phil",
+   "en": "Ontology",
+   "ar": "مبحث الوجود (الأنطولوجيا)",
+   "pron": "أُنْتولوجي",
+   "example": "Ontology studies the nature of being.",
+   "def": "مبحث فلسفي في الوجود وأقسامه"
+  },
+  {
+   "id": "metaphysics",
+   "field": "phil",
+   "en": "Metaphysics",
+   "ar": "ما بعد الطبيعة (الميتافيزيقا)",
+   "pron": "مِتافِزِكْس",
+   "example": "Aristotle wrote a famous book on metaphysics.",
+   "def": "البحث في المبادئ الأولى للوجود"
+  },
+  {
+   "id": "ethics",
+   "field": "phil",
+   "en": "Ethics",
+   "ar": "علم الأخلاق",
+   "pron": "إثِكْس",
+   "example": "Medical ethics guides doctors' decisions.",
+   "def": "مبحث في الخير والشر ومعايير السلوك"
+  },
+  {
+   "id": "logic",
+   "field": "phil",
+   "en": "Logic",
+   "ar": "المنطق",
+   "pron": "لوجِك",
+   "example": "Logic distinguishes valid from invalid arguments.",
+   "def": "علم قواعد الاستدلال الصحيح"
+  },
+  {
+   "id": "deduction",
+   "field": "phil",
+   "en": "Deduction",
+   "ar": "الاستنباط (الاستدلال الاستنتاجي)",
+   "pron": "دِدَكْشَن",
+   "example": "Deduction moves from the general to the particular.",
+   "def": "انتقال من مقدمات كلية إلى نتيجة لازمة عنها"
+  },
+  {
+   "id": "induction",
+   "field": "phil",
+   "en": "Induction",
+   "ar": "الاستقراء",
+   "pron": "إنْدَكْشَن",
+   "example": "Science relies heavily on induction.",
+   "def": "انتقال من حالات جزئية إلى حكم عام"
+  },
+  {
+   "id": "fallacy",
+   "field": "phil",
+   "en": "Fallacy",
+   "ar": "مغالطة",
+   "pron": "فالَسي",
+   "example": "Attacking the person is a common fallacy.",
+   "def": "خطأ في الاستدلال يبدو صحيحًا"
+  },
+  {
+   "id": "rationalism",
+   "field": "phil",
+   "en": "Rationalism",
+   "ar": "المذهب العقلي",
+   "pron": "راشْنَلِزْم",
+   "example": "Descartes is a leading figure of rationalism.",
+   "def": "مذهب يجعل العقل المصدر الأول للمعرفة"
+  },
+  {
+   "id": "empiricism",
+   "field": "phil",
+   "en": "Empiricism",
+   "ar": "المذهب التجريبي",
+   "pron": "إمْبِرِسِزْم",
+   "example": "Locke and Hume are associated with empiricism.",
+   "def": "مذهب يجعل الخبرة الحسية مصدر المعرفة"
+  },
+  {
+   "id": "existentialism",
+   "field": "phil",
+   "en": "Existentialism",
+   "ar": "الوجودية",
+   "pron": "إكْزِسْتِنْشَلِزْم",
+   "example": "Existentialism emphasizes individual choice.",
+   "def": "اتجاه فلسفي يركز على وجود الإنسان وحريته ومسؤوليته"
+  },
+  {
+   "id": "paradigm",
+   "field": "phil",
+   "en": "Paradigm",
+   "ar": "النموذج الإرشادي (البراديغم)",
+   "pron": "بارادايْم",
+   "example": "Kuhn described scientific revolutions as paradigm shifts.",
+   "def": "إطار من المفاهيم والمناهج يوجه البحث في حقل ما"
+  },
+  {
+   "id": "jurisprudence",
+   "field": "isl",
+   "en": "Islamic Jurisprudence (Fiqh)",
+   "ar": "الفقه",
+   "pron": "إسْلامِك جورِسْبْرودَنْس",
+   "example": "Islamic jurisprudence covers worship and transactions.",
+   "def": "العلم بالأحكام الشرعية العملية من أدلتها التفصيلية"
+  },
+  {
+   "id": "legal-theory",
+   "field": "isl",
+   "en": "Legal Theory (Usul al-Fiqh)",
+   "ar": "أصول الفقه",
+   "pron": "ليغَل ثِيَري",
+   "example": "Usul al-fiqh studies the sources of law.",
+   "def": "علم قواعد استنباط الأحكام الشرعية"
+  },
+  {
+   "id": "exegesis",
+   "field": "isl",
+   "en": "Exegesis (Tafsir)",
+   "ar": "التفسير",
+   "pron": "إكْسِجيسِس",
+   "example": "Exegesis explains the meanings of the Qur'anic verses.",
+   "def": "بيان معاني القرآن الكريم"
+  },
+  {
+   "id": "theology",
+   "field": "isl",
+   "en": "Theology (Kalam)",
+   "ar": "علم الكلام",
+   "pron": "ثِيولوجي",
+   "example": "Kalam engages rational arguments about faith.",
+   "def": "العلم الذي يثبت العقائد الدينية بالأدلة ويدفع الشبه عنها"
+  },
+  {
+   "id": "consensus",
+   "field": "isl",
+   "en": "Consensus (Ijma)",
+   "ar": "الإجماع",
+   "pron": "كُنْسِنْسَس",
+   "example": "Consensus is a source of Islamic law.",
+   "def": "اتفاق المجتهدين في عصر على حكم شرعي"
+  },
+  {
+   "id": "analogy",
+   "field": "isl",
+   "en": "Analogy (Qiyas)",
+   "ar": "القياس",
+   "pron": "أنالَجي",
+   "example": "Analogy extends rulings to new cases.",
+   "def": "إلحاق فرع بأصل في الحكم لعلة جامعة"
+  },
+  {
+   "id": "objectives",
+   "field": "isl",
+   "en": "Objectives of Sharia (Maqasid)",
+   "ar": "مقاصد الشريعة",
+   "pron": "أُبْجِكْتِفز أوف شَريعَة",
+   "example": "Preserving life is one of the objectives of Sharia.",
+   "def": "الغايات التي وضعت الشريعة لتحقيقها"
+  },
+  {
+   "id": "chain-of-narration",
+   "field": "isl",
+   "en": "Chain of Narration (Isnad)",
+   "ar": "الإسناد",
+   "pron": "تْشَيْن أوف نارَيْشَن",
+   "example": "Scholars examine the chain of narration.",
+   "def": "سلسلة الرواة الموصلة إلى متن الحديث"
+  },
+  {
+   "id": "independent-reasoning",
+   "field": "isl",
+   "en": "Independent Reasoning (Ijtihad)",
+   "ar": "الاجتهاد",
+   "pron": "إنْدِبِنْدَنْت ريزَنِنْغ",
+   "example": "Ijtihad addresses new issues.",
+   "def": "بذل الفقيه وسعه في استنباط الحكم الشرعي"
+  },
+  {
+   "id": "comparative-religion",
+   "field": "isl",
+   "en": "Comparative Religion",
+   "ar": "مقارنة الأديان",
+   "pron": "كَمْبارَتِف رِلِجَن",
+   "example": "Comparative religion studies similarities and differences between faiths.",
+   "def": "علم يدرس الأديان بالموازنة بين عقائدها وشرائعها"
+  },
+  {
+   "id": "endowment",
+   "field": "isl",
+   "en": "Endowment (Waqf)",
+   "ar": "الوقف",
+   "pron": "إنْداوْمَنْت",
+   "example": "The library was funded by an endowment.",
+   "def": "حبس الأصل وتسبيل منفعته"
+  },
+  {
+   "id": "revelation",
+   "field": "isl",
+   "en": "Revelation (Wahy)",
+   "ar": "الوحي",
+   "pron": "رِفِلَيْشَن",
+   "example": "The Qur'an is the revealed word of God.",
+   "def": "إعلام الله أنبياءه بما يريد تبليغه"
+  },
+  {
+   "id": "curriculum",
+   "field": "edu",
+   "en": "Curriculum",
+   "ar": "المنهج",
+   "pron": "كَرِكيولَم",
+   "example": "The ministry revised the curriculum.",
+   "def": "مجموع الخبرات التعليمية المخططة لتحقيق أهداف محددة"
+  },
+  {
+   "id": "assessment",
+   "field": "edu",
+   "en": "Assessment",
+   "ar": "التقويم",
+   "pron": "أسِسْمَنْت",
+   "example": "Formative assessment happens during learning.",
+   "def": "جمع الأدلة على تعلم الطالب والحكم عليها"
+  },
+  {
+   "id": "learning-outcomes",
+   "field": "edu",
+   "en": "Learning Outcomes",
+   "ar": "نواتج التعلم",
+   "pron": "ليرْنِنْغ آوْتْكَمْز",
+   "example": "Each course lists its learning outcomes.",
+   "def": "ما يُتوقع أن يعرفه الطالب أو يقدر عليه بعد التعلم"
+  },
+  {
+   "id": "pedagogy",
+   "field": "edu",
+   "en": "Pedagogy",
+   "ar": "علم أصول التدريس",
+   "pron": "بِداغوجي",
+   "example": "Active pedagogy engages students.",
+   "def": "علم طرائق التدريس ونظرياته"
+  },
+  {
+   "id": "motivation",
+   "field": "edu",
+   "en": "Motivation",
+   "ar": "الدافعية",
+   "pron": "موتِفَيْشَن",
+   "example": "Motivation affects academic achievement.",
+   "def": "القوة التي تحرك سلوك المتعلم وتوجهه"
+  },
+  {
+   "id": "cognitive",
+   "field": "edu",
+   "en": "Cognitive",
+   "ar": "معرفي",
+   "pron": "كوغْنِتِف",
+   "example": "Cognitive development changes with age.",
+   "def": "ما يتصل بالتفكير والفهم والتذكر"
+  },
+  {
+   "id": "syllabus",
+   "field": "edu",
+   "en": "Syllabus",
+   "ar": "المفردات الدراسية",
+   "pron": "سِلَبَس",
+   "example": "The syllabus is shared in the first lecture.",
+   "def": "خطة المادة: موضوعاتها ومواعيدها ومراجعها"
+  },
+  {
+   "id": "plagiarism",
+   "field": "edu",
+   "en": "Plagiarism",
+   "ar": "الانتحال (السرقة العلمية)",
+   "pron": "بْلَيْجَرِزْم",
+   "example": "Plagiarism is a serious academic offence.",
+   "def": "نسبة أفكار الغير أو كلماته إلى النفس دون توثيق"
+  },
+  {
+   "id": "citation",
+   "field": "edu",
+   "en": "Citation",
+   "ar": "التوثيق (الإحالة)",
+   "pron": "سايْتَيْشَن",
+   "example": "Every quotation needs a citation.",
+   "def": "ذكر المصدر الذي أُخذت منه الفكرة أو النص"
+  },
+  {
+   "id": "abstract",
+   "field": "edu",
+   "en": "Abstract",
+   "ar": "المستخلص",
+   "pron": "أبْسْتْراكْت",
+   "example": "Write the abstract after finishing the paper.",
+   "def": "ملخص قصير للبحث في أوله"
+  },
+  {
+   "id": "literature-review",
+   "field": "edu",
+   "en": "Literature Review",
+   "ar": "الدراسات السابقة (مراجعة الأدبيات)",
+   "pron": "لِتْرَتْشَر رِفيو",
+   "example": "The literature review shows the research gap.",
+   "def": "عرض ما كُتب في موضوع البحث ونقده"
+  },
+  {
+   "id": "methodology",
+   "field": "edu",
+   "en": "Methodology",
+   "ar": "المنهجية",
+   "pron": "مِثودولوجي",
+   "example": "The methodology section explains the sample.",
+   "def": "الطريقة التي يتبعها الباحث في جمع البيانات وتحليلها"
+  }
+ ]
+}

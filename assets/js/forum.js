@@ -1,0 +1,130 @@
+// «المعيد» — المنتدى (Supabase)
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cfg = window.ALMUEED_CONFIG || {};
+export const forumReady = !!(cfg.supabaseUrl && cfg.supabaseAnonKey);
+
+let sbPromise = null;
+function sb() {
+  if (!sbPromise) sbPromise = import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm')
+    .then(m => m.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey));
+  return sbPromise;
+}
+async function currentUser() {
+  const c = await sb();
+  const { data } = await c.auth.getSession();
+  return data.session?.user || null;
+}
+
+const COURSE_NAMES = {
+  'human-rights': 'حقوق الإنسان والديمقراطية', computer: 'الحاسوب', arabic: 'اللغة العربية', english: 'اللغة الإنكليزية',
+  general: 'عام', guides: 'التعليمات الجامعية', glossary: 'المصطلحات', request: 'طلب مادة أو ملزمة'
+};
+const courseName = id => COURSE_NAMES[id] || id;
+const when = d => new Date(d).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' });
+const fmt = t => esc(t).replace(/\n/g, '<br>');
+const badge = r => r.author_verified ? ` <span class="badge">${r.author_role === 'lecturer' ? 'أستاذ موثّق' : 'موثّق'}</span>` : '';
+
+function notReady(el) {
+  el.innerHTML = `<div class="empty">المنتدى قيد الربط بقاعدة البيانات، وسيفتح قريبًا.</div>`;
+}
+
+async function authBox(el, user) {
+  if (user) {
+    el.innerHTML = `<div class="meta" style="margin-bottom:10px">مسجّل باسم ${esc(user.email)} · <a href="#" id="logout">خروج</a></div>`;
+    el.querySelector('#logout').onclick = async e => { e.preventDefault(); await (await sb()).auth.signOut(); location.reload(); };
+    return;
+  }
+  el.innerHTML = `<form class="form" id="loginForm"><b>سجّل الدخول لتسأل وتجيب وتصوّت</b>
+    <input type="email" name="email" required placeholder="بريدك الإلكتروني" class="ltr">
+    <button class="btn">أرسل رابط الدخول</button><div class="meta" id="loginMsg"></div></form>`;
+  el.querySelector('#loginForm').onsubmit = async e => {
+    e.preventDefault();
+    const msg = el.querySelector('#loginMsg');
+    const { error } = await (await sb()).auth.signInWithOtp({ email: e.target.email.value.trim(), options: { emailRedirectTo: location.origin + location.pathname + location.hash } });
+    msg.textContent = error ? 'تعذّر الإرسال: ' + error.message : 'أُرسل رابط الدخول إلى بريدك، افتحه من هذا الجهاز.';
+  };
+}
+
+export async function renderForum(el, { course = '', courseTitle = '', embedded = false } = {}) {
+  if (!forumReady) return notReady(el);
+  el.innerHTML = '<p class="meta">جارٍ التحميل…</p>';
+  const c = await sb();
+  const user = await currentUser();
+  let query = c.from('questions_view').select('*').order('created_at', { ascending: false }).limit(50);
+  if (course) query = query.eq('course', course);
+  const { data, error } = await query;
+  if (error) { el.innerHTML = `<div class="empty">تعذّر تحميل المنتدى.</div>`; return; }
+
+  const opts = Object.entries(COURSE_NAMES).map(([k, v]) => `<option value="${k}" ${k === course ? 'selected' : ''}>${v}</option>`).join('');
+  el.innerHTML = `
+    ${!embedded ? `<div class="filters"><a class="btn small ${course ? 'ghost' : ''}" href="#/forum">الكل</a>${Object.entries(COURSE_NAMES).map(([k, v]) => `<a class="btn small ${k === course ? '' : 'ghost'}" href="#/forum?c=${k}">${v}</a>`).join('')}</div>` : ''}
+    <div id="auth"></div>
+    <div id="askWrap"></div>
+    <h3 class="section">${course ? 'أسئلة ' + esc(courseTitle || courseName(course)) : 'أحدث الأسئلة'}</h3>
+    ${data.length ? data.map(q => `<a class="card post" href="#/forum/q/${q.id}" style="margin-bottom:10px">
+        <div class="votes"><b>${q.score}</b><span class="meta">تصويت</span></div>
+        <div><h3 style="margin:0">${esc(q.title)}</h3>
+        <div class="meta">${esc(courseName(q.course))} · ${esc(q.author_name)}${badge(q)} · ${when(q.created_at)} · ${q.answers_count} إجابة${q.accepted_answer ? ' · ✔ محلول' : ''}</div></div></a>`).join('')
+      : `<div class="empty">لا أسئلة بعد. كن أول من يسأل.</div>`}`;
+
+  await authBox(el.querySelector('#auth'), user);
+  if (user) {
+    const w = el.querySelector('#askWrap');
+    w.innerHTML = `<form class="form section" id="ask"><b>اطرح سؤالًا</b>
+      <select name="course" ${course && embedded ? 'disabled' : ''}>${opts}</select>
+      <input type="text" name="title" required minlength="8" maxlength="160" placeholder="عنوان السؤال بإيجاز">
+      <textarea name="body" required minlength="10" rows="5" placeholder="اشرح سؤالك: ما الذي فهمته، وأين توقفت؟"></textarea>
+      <button class="btn">انشر السؤال</button><div class="meta" id="askMsg"></div></form>`;
+    w.querySelector('#ask').onsubmit = async e => {
+      e.preventDefault();
+      const f = e.target;
+      const { data: row, error } = await c.from('questions').insert({ course: course && embedded ? course : f.course.value, title: f.title.value.trim(), body: f.body.value.trim() }).select().single();
+      if (error) { w.querySelector('#askMsg').textContent = 'تعذّر النشر: ' + error.message; return; }
+      location.hash = `#/forum/q/${row.id}`;
+    };
+  }
+}
+
+export async function renderQuestion(el, id) {
+  if (!forumReady) return notReady(el);
+  const c = await sb();
+  const user = await currentUser();
+  const [{ data: q }, { data: answers }] = await Promise.all([
+    c.from('questions_view').select('*').eq('id', id).maybeSingle(),
+    c.from('answers_view').select('*').eq('question_id', id).order('created_at')
+  ]);
+  if (!q) { el.innerHTML = `<div class="empty">السؤال غير موجود.</div>`; return; }
+  const sorted = [...(answers || [])].sort((a, b) => (b.id === q.accepted_answer) - (a.id === q.accepted_answer) || b.author_verified - a.author_verified || b.score - a.score);
+  const voteBtns = (type, row) => `<div class="votes"><button data-vote="${type}:${row.id}:1" aria-label="تصويت إيجابي">▲</button><b>${row.score}</b><button data-vote="${type}:${row.id}:-1" aria-label="تصويت سلبي">▼</button></div>`;
+  el.innerHTML = `<div class="crumbs"><a href="#/forum">المنتدى</a> / <a href="#/forum?c=${esc(q.course)}">${esc(courseName(q.course))}</a></div>
+    <div class="post">${voteBtns('q', q)}<div><h1 style="font-size:1.8rem">${esc(q.title)}</h1><div>${fmt(q.body)}</div>
+    <div class="meta" style="margin-top:8px">${esc(q.author_name)}${badge(q)} · ${when(q.created_at)}</div></div></div>
+    <h2 class="section">${sorted.length} إجابة</h2>
+    ${sorted.map(a => `<div class="post ${a.id === q.accepted_answer ? 'accepted' : ''}">${voteBtns('a', a)}<div>${a.id === q.accepted_answer ? '<b style="color:var(--ok)">✔ الإجابة المعتمدة</b><br>' : ''}${fmt(a.body)}
+      <div class="meta" style="margin-top:8px">${esc(a.author_name)}${badge(a)} · ${when(a.created_at)}
+      ${user && user.id === q.author && a.id !== q.accepted_answer ? ` · <a href="#" data-accept="${a.id}">اعتمدها إجابة</a>` : ''}</div></div></div>`).join('')}
+    <div id="auth" class="section"></div><div id="ansWrap"></div>`;
+
+  await authBox(el.querySelector('#auth'), user);
+  if (user) {
+    const w = el.querySelector('#ansWrap');
+    w.innerHTML = `<form class="form" id="ans"><b>أضف إجابتك</b><textarea name="body" rows="5" required minlength="2"></textarea><button class="btn">انشر الإجابة</button><div class="meta" id="ansMsg"></div></form>`;
+    w.querySelector('#ans').onsubmit = async e => {
+      e.preventDefault();
+      const { error } = await c.from('answers').insert({ question_id: id, body: e.target.body.value.trim() });
+      if (error) { w.querySelector('#ansMsg').textContent = 'تعذّر النشر: ' + error.message; return; }
+      renderQuestion(el, id);
+    };
+  }
+  el.querySelectorAll('[data-vote]').forEach(b => b.onclick = async () => {
+    if (!user) { el.querySelector('#auth').scrollIntoView({ behavior: 'smooth' }); return; }
+    const [t, tid, v] = b.dataset.vote.split(':');
+    await c.from('votes').upsert({ user_id: user.id, target_type: t, target_id: +tid, value: +v });
+    renderQuestion(el, id);
+  });
+  el.querySelectorAll('[data-accept]').forEach(a => a.onclick = async e => {
+    e.preventDefault();
+    await c.from('questions').update({ accepted_answer: +a.dataset.accept }).eq('id', id);
+    renderQuestion(el, id);
+  });
+}

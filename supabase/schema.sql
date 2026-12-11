@@ -1,0 +1,120 @@
+-- منصة «المعيد» — قاعدة بيانات المنتدى
+-- نفّذ هذا الملف مرة واحدة في SQL Editor داخل مشروع Supabase الجديد (almueed).
+
+-- 1) الملفات الشخصية
+create table if not exists public.profiles (
+  id uuid primary key references auth.users(id) on delete cascade,
+  display_name text not null default 'طالب' check (char_length(display_name) between 2 and 40),
+  role text not null default 'student' check (role in ('student','lecturer','admin')),
+  verified boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+-- ملف شخصي تلقائي لكل مستخدم جديد
+create or replace function public.handle_new_user() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  insert into public.profiles (id, display_name)
+  values (new.id, coalesce(nullif(split_part(new.email,'@',1),''),'طالب'))
+  on conflict (id) do nothing;
+  return new;
+end $$;
+drop trigger if exists on_auth_user_created on auth.users;
+create trigger on_auth_user_created after insert on auth.users
+  for each row execute function public.handle_new_user();
+
+-- منع المستخدم من ترقية نفسه إلى أستاذ موثّق أو مشرف
+create or replace function public.protect_profile_role() returns trigger
+language plpgsql as $$
+begin
+  if (new.role is distinct from old.role or new.verified is distinct from old.verified)
+     and coalesce(auth.role(),'') in ('authenticated','anon') then
+    raise exception 'لا يمكن تغيير الدور أو التوثيق من الواجهة';
+  end if;
+  return new;
+end $$;
+drop trigger if exists protect_profile_role on public.profiles;
+create trigger protect_profile_role before update on public.profiles
+  for each row execute function public.protect_profile_role();
+
+-- 2) الأسئلة والإجابات والتصويت
+create table if not exists public.questions (
+  id bigint generated always as identity primary key,
+  author uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  course text not null check (char_length(course) between 1 and 60),
+  title text not null check (char_length(title) between 8 and 160),
+  body text not null check (char_length(body) between 10 and 6000),
+  accepted_answer bigint,
+  created_at timestamptz not null default now()
+);
+create table if not exists public.answers (
+  id bigint generated always as identity primary key,
+  question_id bigint not null references public.questions(id) on delete cascade,
+  author uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  body text not null check (char_length(body) between 2 and 6000),
+  created_at timestamptz not null default now()
+);
+create table if not exists public.votes (
+  user_id uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  target_type text not null check (target_type in ('q','a')),
+  target_id bigint not null,
+  value smallint not null check (value in (-1,1)),
+  primary key (user_id, target_type, target_id)
+);
+create index if not exists questions_course_idx on public.questions(course, created_at desc);
+create index if not exists answers_q_idx on public.answers(question_id);
+
+-- 3) صلاحيات الصفوف (RLS)
+alter table public.profiles enable row level security;
+alter table public.questions enable row level security;
+alter table public.answers enable row level security;
+alter table public.votes enable row level security;
+
+drop policy if exists "profiles read" on public.profiles;
+create policy "profiles read" on public.profiles for select using (true);
+drop policy if exists "profiles self update" on public.profiles;
+create policy "profiles self update" on public.profiles for update using (id = auth.uid()) with check (id = auth.uid());
+
+drop policy if exists "questions read" on public.questions;
+create policy "questions read" on public.questions for select using (true);
+drop policy if exists "questions insert" on public.questions;
+create policy "questions insert" on public.questions for insert with check (author = auth.uid());
+drop policy if exists "questions own update" on public.questions;
+create policy "questions own update" on public.questions for update using (author = auth.uid()) with check (author = auth.uid());
+drop policy if exists "questions own delete" on public.questions;
+create policy "questions own delete" on public.questions for delete using (author = auth.uid());
+
+drop policy if exists "answers read" on public.answers;
+create policy "answers read" on public.answers for select using (true);
+drop policy if exists "answers insert" on public.answers;
+create policy "answers insert" on public.answers for insert with check (author = auth.uid());
+drop policy if exists "answers own update" on public.answers;
+create policy "answers own update" on public.answers for update using (author = auth.uid()) with check (author = auth.uid());
+drop policy if exists "answers own delete" on public.answers;
+create policy "answers own delete" on public.answers for delete using (author = auth.uid());
+
+drop policy if exists "votes read" on public.votes;
+create policy "votes read" on public.votes for select using (true);
+drop policy if exists "votes insert" on public.votes;
+create policy "votes insert" on public.votes for insert with check (user_id = auth.uid());
+drop policy if exists "votes own update" on public.votes;
+create policy "votes own update" on public.votes for update using (user_id = auth.uid());
+drop policy if exists "votes own delete" on public.votes;
+create policy "votes own delete" on public.votes for delete using (user_id = auth.uid());
+
+-- 4) عروض جاهزة للواجهة
+create or replace view public.questions_view with (security_invoker = true) as
+select q.*, p.display_name as author_name, p.role as author_role, p.verified as author_verified,
+  coalesce((select sum(v.value) from public.votes v where v.target_type='q' and v.target_id=q.id),0) as score,
+  (select count(*) from public.answers a where a.question_id=q.id) as answers_count
+from public.questions q join public.profiles p on p.id = q.author;
+
+create or replace view public.answers_view with (security_invoker = true) as
+select a.*, p.display_name as author_name, p.role as author_role, p.verified as author_verified,
+  coalesce((select sum(v.value) from public.votes v where v.target_type='a' and v.target_id=a.id),0) as score
+from public.answers a join public.profiles p on p.id = a.author;
+
+grant select on public.questions_view, public.answers_view to anon, authenticated;
+
+-- لتوثيق أستاذ (من SQL Editor فقط):
+-- update public.profiles set role='lecturer', verified=true where id='<معرّف المستخدم>';

@@ -1,0 +1,20 @@
+{
+  "id": "english",
+  "title": "اللغة الإنكليزية",
+  "icon": "🔤",
+  "summary": "الإنكليزية العامة للمرحلة الأولى: أقسام الكلام، والأزمنة الأساسية، وصياغة الجملة الأكاديمية، مع شرح عربي وأمثلة.",
+  "lectures": [
+    {"title": "أقسام الكلام (Parts of Speech)", "html": "<ul><li><b>Noun (اسم):</b> <span class='ltr'>student, university, knowledge</span></li><li><b>Pronoun (ضمير):</b> <span class='ltr'>he, she, they, it</span></li><li><b>Verb (فعل):</b> <span class='ltr'>study, write, explain</span></li><li><b>Adjective (صفة):</b> تصف الاسم: <span class='ltr'>a difficult exam</span></li><li><b>Adverb (ظرف/حال):</b> يصف الفعل غالبًا: <span class='ltr'>She studies carefully.</span></li><li><b>Preposition (حرف جر):</b> <span class='ltr'>in, on, at, from</span></li><li><b>Conjunction (أداة ربط):</b> <span class='ltr'>and, but, because</span></li></ul>"},
+    {"title": "الأزمنة الأساسية (Basic Tenses)", "html": "<ul><li><b>Present Simple:</b> للعادة والحقيقة الثابتة. <span class='ltr'>Water boils at 100°C.</span> — مع he/she/it يُضاف s: <span class='ltr'>He studies.</span></li><li><b>Present Continuous:</b> لما يحدث الآن: am/is/are + ing. <span class='ltr'>I am writing a report.</span></li><li><b>Past Simple:</b> لحدث انتهى في الماضي: <span class='ltr'>We finished the project yesterday.</span></li><li><b>Present Perfect:</b> لحدث ماضٍ أثره قائم: have/has + التصريف الثالث. <span class='ltr'>She has submitted her thesis.</span></li><li><b>Future Simple:</b> will + الفعل: <span class='ltr'>The results will appear next week.</span></li></ul>"},
+    {"title": "الجملة الأكاديمية", "html": "<ul><li>ابدأ الفقرة بجملة موضوع (Topic sentence) تحمل الفكرة الرئيسة.</li><li>استعمل أدوات الربط: <span class='ltr'>however, therefore, moreover, in addition, for example</span>.</li><li>تجنب الاختصارات العامية في الكتابة الرسمية: اكتب <span class='ltr'>do not</span> بدل <span class='ltr'>don't</span>.</li><li>المبني للمجهول شائع في التقارير العلمية: <span class='ltr'>The samples were analyzed.</span></li></ul>"}
+  ],
+  "quiz": [
+    {"q": "Choose the adjective: She wrote a ___ essay.", "options": ["clearly", "clear", "clarity", "clarify"], "answer": 1, "why": "الصفة تصف الاسم essay، وهي clear."},
+    {"q": "He ___ to the library every day.", "options": ["go", "goes", "going", "gone"], "answer": 1, "why": "Present Simple مع he يُضاف إليه s/es."},
+    {"q": "Look! The professor ___ the results now.", "options": ["explains", "explained", "is explaining", "has explain"], "answer": 2, "why": "now تدل على Present Continuous."},
+    {"q": "They ___ the exam last week.", "options": ["take", "took", "have taken", "are taking"], "answer": 1, "why": "last week ماضٍ منتهٍ: Past Simple."},
+    {"q": "She ___ her thesis already.", "options": ["has submitted", "submit", "submitting", "is submit"], "answer": 0, "why": "already مع Present Perfect."},
+    {"q": "The samples ___ in the lab.", "options": ["analyzed", "were analyzed", "was analyze", "analyzing"], "answer": 1, "why": "مبني للمجهول بصيغة الماضي: were + التصريف الثالث."}
+  ],
+  "terms": []
+}
