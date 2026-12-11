@@ -1,5 +1,5 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin } from './forum.js';
+import { renderForum, renderQuestion, finishLogin, renderAdmin } from './forum.js';
 
 const app = document.getElementById('app');
 const cache = {};
@@ -326,6 +326,7 @@ async function route() {
       case 'dept': return await deptView(p[1]);
       case 'search': return await searchView(params);
       case 'about': return about();
+      case 'admin': view(`${pagenav('#/forum', 'المنتدى')}<h1>لوحة المشرف</h1><div id="adm"></div>`, 'forum', 'لوحة المشرف'); return renderAdmin(document.getElementById('adm'));
       case 'forum':
         if (p[1] === 'q') { view(`${pagenav('#/forum', 'المنتدى')}<div id="fq"></div>`, 'forum', 'سؤال'); return renderQuestion(document.getElementById('fq'), +p[2]); }
         view(`${pagenav('', '')}<h1>المنتدى</h1><div id="fb"></div>`, 'forum', 'المنتدى');

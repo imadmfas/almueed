@@ -22,7 +22,13 @@ const COURSE_NAMES = {
 const courseName = id => COURSE_NAMES[id] || id;
 const when = d => new Date(d).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' });
 const fmt = t => esc(t).replace(/\n/g, '<br>');
-const badge = r => r.author_verified ? ` <span class="badge">${r.author_role === 'lecturer' ? 'أستاذ موثّق' : 'موثّق'}</span>` : '';
+const badge = r => r.author_role === 'admin' ? ` <span class="badge" style="background:var(--brass);color:var(--ink)">مشرف المنصة</span>`
+  : r.author_verified ? ` <span class="badge">أستاذ موثّق</span>` : '';
+async function myRole(user) {
+  if (!user) return null;
+  const { data } = await (await sb()).from('profiles').select('role').eq('id', user.id).maybeSingle();
+  return data?.role || null;
+}
 
 function notReady(el) {
   el.innerHTML = `<div class="empty">المنتدى قيد الربط بقاعدة البيانات، وسيفتح قريبًا.</div>`;
@@ -31,8 +37,8 @@ function notReady(el) {
 async function authBox(el, user) {
   if (user) {
     const c = await sb();
-    const { data: prof } = await c.from('profiles').select('display_name').eq('id', user.id).maybeSingle();
-    el.innerHTML = `<div class="meta" style="margin-bottom:10px">اسمك الظاهر: <b id="dn">${esc(prof?.display_name || '')}</b> · <a href="#" id="rename">غيّر الاسم</a> · <a href="#" id="logout">خروج</a></div>
+    const { data: prof } = await c.from('profiles').select('display_name, role').eq('id', user.id).maybeSingle();
+    el.innerHTML = `<div class="meta" style="margin-bottom:10px">اسمك الظاهر: <b id="dn">${esc(prof?.display_name || '')}</b> · <a href="#" id="rename">غيّر الاسم</a>${prof?.role === 'admin' ? ' · <a href="#/admin">لوحة المشرف</a>' : ''} · <a href="#" id="logout">خروج</a></div>
       <form id="renameForm" class="form" hidden><input type="text" name="n" minlength="2" maxlength="40" required value="${esc(prof?.display_name || '')}"><button class="btn small">احفظ الاسم</button><div class="meta" id="rnMsg"></div></form>`;
     el.querySelector('#logout').onclick = async e => { e.preventDefault(); await c.auth.signOut(); location.reload(); };
     el.querySelector('#rename').onclick = e => { e.preventDefault(); el.querySelector('#renameForm').hidden = false; };
@@ -111,6 +117,7 @@ export async function renderQuestion(el, id) {
   if (!forumReady) return notReady(el);
   const c = await sb();
   const user = await currentUser();
+  const admin = (await myRole(user)) === 'admin';
   const [{ data: q }, { data: answers }] = await Promise.all([
     c.from('questions_view').select('*').eq('id', id).maybeSingle(),
     c.from('answers_view').select('*').eq('question_id', id).order('created_at')
@@ -120,11 +127,11 @@ export async function renderQuestion(el, id) {
   const voteBtns = (type, row) => `<div class="votes"><button data-vote="${type}:${row.id}:1" aria-label="تصويت إيجابي">▲</button><b>${row.score}</b><button data-vote="${type}:${row.id}:-1" aria-label="تصويت سلبي">▼</button></div>`;
   el.innerHTML = `<div class="crumbs"><a href="#/forum">المنتدى</a> / <a href="#/forum?c=${esc(q.course)}">${esc(courseName(q.course))}</a></div>
     <div class="post">${voteBtns('q', q)}<div><h1 style="font-size:1.8rem">${esc(q.title)}</h1><div>${fmt(q.body)}</div>
-    <div class="meta" style="margin-top:8px">${esc(q.author_name)}${badge(q)} · ${when(q.created_at)}</div></div></div>
+    <div class="meta" style="margin-top:8px">${esc(q.author_name)}${badge(q)} · ${when(q.created_at)}${admin || (user && user.id === q.author) ? ` · <a href="#" data-del="questions:${q.id}">حذف السؤال</a>` : ''}</div></div></div>
     <h2 class="section">${sorted.length} إجابة</h2>
     ${sorted.map(a => `<div class="post ${a.id === q.accepted_answer ? 'accepted' : ''}">${voteBtns('a', a)}<div>${a.id === q.accepted_answer ? '<b style="color:var(--ok)">✔ الإجابة المعتمدة</b><br>' : ''}${fmt(a.body)}
       <div class="meta" style="margin-top:8px">${esc(a.author_name)}${badge(a)} · ${when(a.created_at)}
-      ${user && user.id === q.author && a.id !== q.accepted_answer ? ` · <a href="#" data-accept="${a.id}">اعتمدها إجابة</a>` : ''}</div></div></div>`).join('')}
+      ${user && user.id === q.author && a.id !== q.accepted_answer ? ` · <a href="#" data-accept="${a.id}">اعتمدها إجابة</a>` : ''}${admin || (user && user.id === a.author) ? ` · <a href="#" data-del="answers:${a.id}">حذف</a>` : ''}</div></div></div>`).join('')}
     <div id="auth" class="section"></div><div id="ansWrap"></div>`;
 
   await authBox(el.querySelector('#auth'), user);
@@ -144,9 +151,37 @@ export async function renderQuestion(el, id) {
     await c.from('votes').upsert({ user_id: user.id, target_type: t, target_id: +tid, value: +v });
     renderQuestion(el, id);
   });
+  el.querySelectorAll('[data-del]').forEach(a => a.onclick = async e => {
+    e.preventDefault();
+    if (!confirm('حذف نهائي؟')) return;
+    const [table, rid] = a.dataset.del.split(':');
+    const { error } = await c.from(table).delete().eq('id', +rid);
+    if (error) { alert('تعذّر الحذف: ' + error.message); return; }
+    if (table === 'questions') location.hash = '#/forum'; else renderQuestion(el, id);
+  });
   el.querySelectorAll('[data-accept]').forEach(a => a.onclick = async e => {
     e.preventDefault();
     await c.from('questions').update({ accepted_answer: +a.dataset.accept }).eq('id', id);
     renderQuestion(el, id);
+  });
+}
+
+export async function renderAdmin(el) {
+  if (!forumReady) return notReady(el);
+  const user = await currentUser();
+  if ((await myRole(user)) !== 'admin') { el.innerHTML = `<div class="empty">هذه الصفحة للمشرف فقط. سجّل الدخول من <a href="#/forum">المنتدى</a>.</div>`; return; }
+  const c = await sb();
+  const { data, error } = await c.rpc('admin_list_users');
+  if (error) { el.innerHTML = `<div class="empty">تعذّر التحميل: ${esc(error.message)}</div>`; return; }
+  const roleName = r => r.role === 'admin' ? 'مشرف' : r.role === 'lecturer' ? 'أستاذ موثّق' : 'طالب';
+  el.innerHTML = `<p>${data.length} مستخدم. وثّق الأستاذ بعد التأكد من بريده، فتظهر إجاباته بشارة «أستاذ موثّق» وتتقدم على غيرها.</p>` +
+    data.map(u => `<div class="card" style="margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div><b>${esc(u.display_name)}</b> <span class="pill">${roleName(u)}</span><div class="meta ltr">${esc(u.email)}</div></div>
+      ${u.role === 'admin' ? '' : `<button class="btn small ${u.role === 'lecturer' ? 'ghost' : ''}" data-lec="${u.id}:${u.role !== 'lecturer'}">${u.role === 'lecturer' ? 'إلغاء التوثيق' : 'توثيق أستاذ'}</button>`}</div>`).join('');
+  el.querySelectorAll('[data-lec]').forEach(b => b.onclick = async () => {
+    const [target, make] = b.dataset.lec.split(':');
+    const { error } = await c.rpc('admin_set_lecturer', { target, make: make === 'true' });
+    if (error) { alert('تعذّر: ' + error.message); return; }
+    renderAdmin(el);
   });
 }

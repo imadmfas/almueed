@@ -23,12 +23,19 @@ drop trigger if exists on_auth_user_created on auth.users;
 create trigger on_auth_user_created after insert on auth.users
   for each row execute function public.handle_new_user();
 
+-- دالة المشرف (تسبق المشغّل الذي يستعملها)
+create or replace function public.is_admin() returns boolean
+language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.profiles where id = auth.uid() and role = 'admin');
+$$;
+
 -- منع المستخدم من ترقية نفسه إلى أستاذ موثّق أو مشرف
 create or replace function public.protect_profile_role() returns trigger
 language plpgsql set search_path = public as $$
 begin
   if (new.role is distinct from old.role or new.verified is distinct from old.verified)
-     and coalesce(auth.role(),'') in ('authenticated','anon') then
+     and coalesce(auth.role(),'') in ('authenticated','anon')
+     and not public.is_admin() then
     raise exception 'لا يمكن تغيير الدور أو التوثيق من الواجهة';
   end if;
   return new;
@@ -126,5 +133,35 @@ grant select on public.questions_view, public.answers_view to anon, authenticate
 revoke execute on function public.handle_new_user() from public, anon, authenticated;
 revoke execute on function public.protect_profile_role() from public, anon, authenticated;
 
--- لتوثيق أستاذ (من SQL Editor فقط):
--- update public.profiles set role='lecturer', verified=true where id='<معرّف المستخدم>';
+-- 7) صلاحيات المشرف
+revoke execute on function public.is_admin() from public, anon;
+grant execute on function public.is_admin() to authenticated;
+drop policy if exists "questions admin delete" on public.questions;
+create policy "questions admin delete" on public.questions for delete using (public.is_admin());
+drop policy if exists "answers admin delete" on public.answers;
+create policy "answers admin delete" on public.answers for delete using (public.is_admin());
+
+create or replace function public.admin_list_users()
+returns table (id uuid, email text, display_name text, role text, verified boolean, created_at timestamptz)
+language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.is_admin() then raise exception 'للمشرف فقط'; end if;
+  return query select p.id, u.email::text, p.display_name, p.role, p.verified, p.created_at
+    from public.profiles p join auth.users u on u.id = p.id order by p.created_at desc;
+end $$;
+revoke execute on function public.admin_list_users() from public, anon;
+grant execute on function public.admin_list_users() to authenticated;
+
+create or replace function public.admin_set_lecturer(target uuid, make boolean)
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  if not public.is_admin() then raise exception 'للمشرف فقط'; end if;
+  if target = auth.uid() then raise exception 'لا يغيّر المشرف دوره بنفسه'; end if;
+  update public.profiles set role = case when make then 'lecturer' else 'student' end, verified = make
+    where id = target and role <> 'admin';
+end $$;
+revoke execute on function public.admin_set_lecturer(uuid, boolean) from public, anon;
+grant execute on function public.admin_set_lecturer(uuid, boolean) to authenticated;
+
+-- تعيين المشرف (من SQL Editor فقط):
+-- update public.profiles set role='admin', verified=true where id='<معرّف المستخدم>';

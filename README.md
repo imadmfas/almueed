@@ -18,7 +18,7 @@
 ## التشغيل
 1. **النشر**: Settings ← Pages ← Source: Deploy from a branch ← `main` / `(root)`.
 2. **المنتدى**: أنشئ مشروعًا في Supabase باسم `almueed`، ونفّذ `supabase/schema.sql` في SQL Editor، ثم ضع رابط المشروع ومفتاحه العام (anon) في `assets/js/config.js`. وفي Authentication ← URL Configuration أضف رابط الموقع إلى Redirect URLs.
-3. **توثيق أستاذ**: من SQL Editor:
+3. **توثيق أستاذ**: من «لوحة المشرف» في المنتدى، أو من SQL Editor:
    `update public.profiles set role='lecturer', verified=true where id='<المعرّف>';`
 
 ## فحص اللغة
