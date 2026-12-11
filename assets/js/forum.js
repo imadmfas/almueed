@@ -174,7 +174,7 @@ export async function renderAdmin(el) {
   const { data, error } = await c.rpc('admin_list_users');
   if (error) { el.innerHTML = `<div class="empty">تعذّر التحميل: ${esc(error.message)}</div>`; return; }
   const roleName = r => r.role === 'admin' ? 'مشرف' : r.role === 'lecturer' ? 'أستاذ موثّق' : 'طالب';
-  el.innerHTML = `<p>${data.length} مستخدم. وثّق الأستاذ بعد التأكد من بريده، فتظهر إجاباته بشارة «أستاذ موثّق» وتتقدم على غيرها.</p>` +
+  el.innerHTML = `<div id="subs"></div><h2 class="section">المستخدمون</h2><p>${data.length} مستخدم. وثّق الأستاذ بعد التأكد من بريده، فتظهر إجاباته بشارة «أستاذ موثّق» وتتقدم على غيرها.</p>` +
     data.map(u => `<div class="card" style="margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
       <div><b>${esc(u.display_name)}</b> <span class="pill">${roleName(u)}</span><div class="meta ltr">${esc(u.email)}</div></div>
       ${u.role === 'admin' ? '' : `<button class="btn small ${u.role === 'lecturer' ? 'ghost' : ''}" data-lec="${u.id}:${u.role !== 'lecturer'}">${u.role === 'lecturer' ? 'إلغاء التوثيق' : 'توثيق أستاذ'}</button>`}</div>`).join('');
@@ -183,5 +183,79 @@ export async function renderAdmin(el) {
     const { error } = await c.rpc('admin_set_lecturer', { target, make: make === 'true' });
     if (error) { alert('تعذّر: ' + error.message); return; }
     renderAdmin(el);
+  });
+  renderSubmissionsReview(el.querySelector('#subs'));
+}
+
+/* ---------- رفع المحتوى ---------- */
+const KINDS = { syllabus: 'مفردات المادة', lecture: 'ملزمة أو محاضرات', questions: 'أسئلة سنوات سابقة', book: 'كتاب منهجي', competitive: 'إعلان الامتحان التنافسي', other: 'غير ذلك' };
+const STATUS = { pending: 'قيد المراجعة', approved: 'معتمد', rejected: 'مرفوض' };
+const sizeTxt = b => b > 1048576 ? (b / 1048576).toFixed(1) + ' م.ب' : Math.ceil(b / 1024) + ' ك.ب';
+
+export async function renderUpload(el, dept = '', structure = null) {
+  if (!forumReady) return notReady(el);
+  const user = await currentUser();
+  el.innerHTML = `<p>ارفع الملفات المجانية لمواد قسمك: المفردات الرسمية، والملازم، وأسئلة السنوات السابقة، وإعلانات الامتحان التنافسي. يراجع المشرف كل ملف قبل أن يدخل المنصة.</p><div id="auth"></div><div id="upForm"></div><div id="mine"></div>`;
+  await authBox(el.querySelector('#auth'), user);
+  if (!user) return;
+  const c = await sb();
+  const depts = [];
+  (structure?.colleges || []).forEach(col => col.departments.forEach(d => depts.push([d.id, `${d.name} — ${col.name}`])));
+  depts.unshift(['common', 'المواد المشتركة'], ['national', 'الامتحان الوطني للكفاءة']);
+  const f = el.querySelector('#upForm');
+  f.innerHTML = `<form class="form section" id="up"><b>ملف جديد</b>
+    <label>القسم<select name="dept" required>${depts.map(([k, v]) => `<option value="${k}" ${k === dept ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select></label>
+    <label>اسم المادة<input type="text" name="course" required minlength="2" maxlength="160" placeholder="مثال: الرياضيات الهندسية 1"></label>
+    <label>المرحلة<select name="stage"><option value="">—</option>${[1,2,3,4,5,6].map(n => `<option value="${n}">${n}</option>`).join('')}</select></label>
+    <label>نوع الملف<select name="kind">${Object.entries(KINDS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label>
+    <label>ملاحظة (الجامعة، السنة، اسم الأستاذ إن وافق على ذكره)<textarea name="note" rows="3" maxlength="2000"></textarea></label>
+    <label>الملف (PDF أو Word أو PowerPoint أو صورة، حتى 25 م.ب)<input type="file" name="file" required accept=".pdf,.doc,.docx,.ppt,.pptx,.jpg,.jpeg,.png,.txt"></label>
+    <button class="btn">ارفع الملف</button><div class="meta" id="upMsg"></div></form>`;
+  f.querySelector('#up').onsubmit = async e => {
+    e.preventDefault();
+    const fm = e.target, file = fm.file.files[0], msg = f.querySelector('#upMsg');
+    if (!file) return;
+    if (file.size > 26214400) { msg.textContent = 'الملف أكبر من 25 م.ب'; return; }
+    msg.textContent = 'جارٍ الرفع…';
+    const ext = (file.name.split('.').pop() || 'bin').toLowerCase().replace(/[^a-z0-9]/g, '');
+    const path = `${user.id}/${Date.now()}.${ext}`;
+    const up = await c.storage.from('submissions').upload(path, file, { contentType: file.type || undefined });
+    if (up.error) { msg.textContent = 'تعذّر الرفع: ' + up.error.message; return; }
+    const { error } = await c.from('submissions').insert({ dept: fm.dept.value, course_title: fm.course.value.trim(), stage: fm.stage.value ? +fm.stage.value : null, kind: fm.kind.value, note: fm.note.value.trim() || null, file_path: path, file_name: file.name.slice(0, 200), file_size: file.size });
+    if (error) { msg.textContent = 'تعذّر الحفظ: ' + error.message; return; }
+    msg.textContent = 'وصل الملف، وهو الآن قيد المراجعة. شكرًا لك.';
+    fm.reset(); fm.dept.value = dept || fm.dept.value; listMine();
+  };
+  const listMine = async () => {
+    const { data } = await c.from('submissions').select('*').eq('uploader', user.id).order('created_at', { ascending: false });
+    el.querySelector('#mine').innerHTML = data?.length ? `<h3 class="section">ملفاتك (${data.length})</h3>` + data.map(r => `<div class="card" style="margin-bottom:8px"><b>${esc(r.course_title)}</b> <span class="pill">${KINDS[r.kind]}</span> <span class="pill">${STATUS[r.status]}</span><div class="meta">${esc(r.file_name)} · ${sizeTxt(r.file_size || 0)} · ${when(r.created_at)}</div></div>`).join('') : '';
+  };
+  listMine();
+}
+
+export async function renderSubmissionsReview(el) {
+  const c = await sb();
+  const { data, error } = await c.from('submissions').select('*').order('status').order('created_at', { ascending: false }).limit(200);
+  if (error) { el.innerHTML = `<div class="empty">${esc(error.message)}</div>`; return; }
+  const pend = data.filter(r => r.status === 'pending').length;
+  el.innerHTML = `<h2 class="section">المحتوى المرسل (${data.length}، منها ${pend} قيد المراجعة)</h2>` + (data.length ? data.map(r => `<div class="card" style="margin-bottom:10px">
+      <b>${esc(r.course_title)}</b> <span class="pill">${KINDS[r.kind]}</span> <span class="pill">${STATUS[r.status]}</span>
+      <div class="meta">القسم: ${esc(r.dept)}${r.stage ? ` · المرحلة ${r.stage}` : ''} · ${esc(r.file_name)} · ${sizeTxt(r.file_size || 0)} · ${when(r.created_at)}</div>
+      ${r.note ? `<div style="margin-top:6px">${fmt(r.note)}</div>` : ''}
+      <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">
+        <button class="btn small ghost" data-open="${esc(r.file_path)}">فتح الملف</button>
+        ${r.status !== 'approved' ? `<button class="btn small" data-st="${r.id}:approved">اعتماد</button>` : ''}
+        ${r.status !== 'rejected' ? `<button class="btn small ghost" data-st="${r.id}:rejected">رفض</button>` : ''}
+      </div></div>`).join('') : `<div class="empty">لا ملفات بعد.</div>`);
+  el.querySelectorAll('[data-open]').forEach(b => b.onclick = async () => {
+    const { data: u, error } = await c.storage.from('submissions').createSignedUrl(b.dataset.open, 600);
+    if (error) { alert(error.message); return; }
+    window.open(u.signedUrl, '_blank', 'noopener');
+  });
+  el.querySelectorAll('[data-st]').forEach(b => b.onclick = async () => {
+    const [rid, st] = b.dataset.st.split(':');
+    const { error } = await c.from('submissions').update({ status: st }).eq('id', +rid);
+    if (error) { alert(error.message); return; }
+    renderSubmissionsReview(el);
   });
 }

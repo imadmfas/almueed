@@ -1,5 +1,5 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin } from './forum.js?v=1797011359';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797013841';
 
 const app = document.getElementById('app');
 const cache = {};
@@ -24,6 +24,10 @@ const structure = () => load('data/structure.json');
 const course = id => load(`data/courses/${id}.json`);
 const glossary = () => load('data/glossary.json');
 const guides = () => load('data/guides.json');
+const national = () => load('data/national.json');
+const competitive = id => load(`data/competitive/${id}.json`);
+const ORD = ['الأولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة'];
+function findDept(s, id) { for (const c of s.colleges) { const d = c.departments.find(x => x.id === id); if (d) return { c, d }; } return null; }
 
 export function pagenav(sectionHref, sectionLabel) {
   const sec = sectionHref ? `<a href="${sectionHref}">↩ ${esc(sectionLabel)}</a>` : '';
@@ -43,6 +47,7 @@ function view(html, navKey, title) {
 async function home() {
   const s = await structure();
   const courses = await Promise.all(s.common.map(course));
+  const featured = (s.featured || []).map(id => findDept(s, id)).filter(Boolean);
   view(`
   <section class="hero">
     <h1>المُعِيد</h1>
@@ -61,7 +66,13 @@ async function home() {
       <a class="card" href="#/forum"><div class="tile-icon">💬</div><h3>المنتدى</h3><p>اطرح سؤالك في مادتك، وصوّت لأفضل إجابة، وتعرّف إجابات الأساتذة الموثّقين.</p></a>
       <a class="card" href="#/tools"><div class="tile-icon">🧮</div><h3>الحاسبات</h3><p>احسب معدلك الموزون ونسبة غيابك في كل مادة.</p></a>
       <a class="card" href="#/colleges"><div class="tile-icon">🏛️</div><h3>الكليات والأقسام</h3><p>تصفح كليتك وقسمك ومرحلتك، واطلب مواد قسمك.</p></a>
+      <a class="card" href="#/national"><div class="tile-icon">🎯</div><h3>الامتحان الوطني للكفاءة</h3><p>تدريب على اختبارات الحاسوب والعربية والإنكليزية للتقديم إلى الدراسات العليا.</p></a>
     </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>أقسامنا الأولى</h2><a href="#/colleges">كل الكليات ←</a></div>
+    <div class="grid">${featured.map(({ c, d }) => `<a class="card" href="#/dept/${d.id}"><div class="tile-icon">${d.id === 'eng-ai' ? '🤖' : '🛡️'}</div><h3>${esc(d.name)}</h3><p>${esc(c.name)} · مفردات جامعات بغداد</p></a>`).join('')}</div>
   </section>
 
   <section class="section">
@@ -85,33 +96,42 @@ async function courseView(id, tab = 'lectures') {
   try { c = await course(id); } catch { return notFound(); }
   const g = await glossary();
   const terms = c.terms.map(t => g.terms.find(x => x.id === t)).filter(Boolean);
-  const tabs = [['lectures', 'المحاضرات'], ['quiz', 'بنك الأسئلة'], ...(terms.length ? [['terms', 'المصطلحات']] : []), ['forum', 'اسأل عن المادة']];
-  view(`${pagenav('#/common', 'المواد المشتركة')}
-  <div class="crumbs"><a href="#/common">المواد المشتركة</a> / ${esc(c.title)}</div>
+  const tabs = [...(c.syllabus ? [['syllabus', 'المفردات']] : []), ['lectures', 'المحاضرات'], ['quiz', c.syllabus ? 'الاختبارات' : 'بنك الأسئلة'], ...(terms.length ? [['terms', 'المصطلحات']] : []), ['forum', 'اسأل عن المادة']];
+  const s = await structure();
+  const home = c.dept ? findDept(s, c.dept) : null;
+  const backHref = home ? `#/dept/${home.d.id}` : '#/common', backLabel = home ? home.d.name : 'المواد المشتركة';
+  view(`${pagenav(backHref, backLabel)}
+  <div class="crumbs"><a href="${backHref}">${esc(backLabel)}</a> / ${esc(c.title)}</div>
+  ${c.meta ? `<p class="meta">${esc(c.meta)}</p>` : ''}
   <h1>${c.icon} ${esc(c.title)}</h1><p>${esc(c.summary)}</p>
   <div class="tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" class="${k === tab ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div>
-  <div id="tabBody"></div>`, 'common', c.title);
+  <div id="tabBody"></div>`, home ? 'colleges' : 'common', c.title);
 
   const body = document.getElementById('tabBody');
   const show = k => {
     app.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === k));
     history.replaceState(null, '', `#/course/${id}/${k}`);
-    if (k === 'lectures') body.innerHTML = c.lectures.map((l, i) => `<details class="lecture" ${i === 0 ? 'open' : ''}><summary><span class="num">${i + 1}</span>${esc(l.title)}</summary><div class="body">${l.html}</div></details>`).join('');
+    if (k === 'syllabus') body.innerHTML = `<div class="card"><ol>${c.syllabus.map(x => `<li>${esc(x)}</li>`).join('')}</ol>${c.syllabusSource ? `<p class="meta">المصدر: ${esc(c.syllabusSource)}</p>` : ''}</div>`;
+    if (k === 'lectures') {
+      body.innerHTML = c.lectures.map((l, i) => `<details class="lecture" ${i === 0 ? 'open' : ''}><summary><span class="num">${i + 1}</span>${esc(l.title)}</summary><div class="body">${l.html}${l.questions ? `<h4>أسئلة المحاضرة</h4><div data-lq="${i}"></div>` : ''}</div></details>`).join('');
+      body.querySelectorAll('[data-lq]').forEach(d => quiz(d, { id: `${c.id}-l${d.dataset.lq}`, quiz: c.lectures[+d.dataset.lq].questions }));
+    }
     if (k === 'quiz') quiz(body, c);
     if (k === 'terms') body.innerHTML = `<div class="grid">${terms.map(termCard).join('')}</div>`;
     if (k === 'forum') renderForum(body, { course: id, courseTitle: c.title, embedded: true });
   };
   app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => show(b.dataset.tab));
-  show(tabs.some(t => t[0] === tab) ? tab : 'lectures');
+  show(tabs.some(t => t[0] === tab) ? tab : (c.syllabus ? 'syllabus' : 'lectures'));
 }
 
 function quiz(el, c) {
   let answered = 0, right = 0;
   const best = store.get('best:' + c.id, null);
-  el.innerHTML = c.quiz.map((q, i) => `<div class="q" data-i="${i}"><b>${i + 1}. ${esc(q.q)}</b><div class="opts">${q.options.map((o, j) => `<button type="button" class="opt" data-j="${j}">${esc(o)}</button>`).join('')}</div><div class="why" hidden></div></div>`).join('')
+  el.innerHTML = c.quiz.map((q, i) => `${q.passage ? `<div class="card ltr" style="margin-bottom:10px">${esc(q.passage)}</div>` : ''}<div class="q" data-i="${i}"><b>${i + 1}. ${esc(q.q)}</b><div class="opts">${q.options.map((o, j) => `<button type="button" class="opt" data-j="${j}">${esc(o)}</button>`).join('')}</div><div class="why" hidden></div></div>`).join('')
     + `<div class="score"><span id="scoreTxt">أجب عن الأسئلة لترى نتيجتك${best != null ? ` · أفضل نتيجة سابقة: ${best}٪` : ''}</span><button class="btn small" id="again">أعد الاختبار</button></div>`;
   el.querySelectorAll('.q').forEach(box => {
     const q = c.quiz[box.dataset.i];
+    if (/^[A-Za-z]/.test(q.q)) box.classList.add('ltr');
     box.querySelectorAll('.opt').forEach(btn => btn.onclick = () => {
       if (box.dataset.done) return;
       box.dataset.done = 1; answered++;
@@ -265,15 +285,54 @@ async function collegeView(id) {
 }
 async function deptView(id) {
   const s = await structure();
-  const c = s.colleges.find(x => x.departments.some(d => d.id === id)); if (!c) return notFound();
-  const d = c.departments.find(x => x.id === id);
+  const f = findDept(s, id); if (!f) return notFound();
+  const { c, d } = f;
   const cs = await Promise.all(s.common.map(course));
-  const ord = ['الأولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة'];
+  const own = await Promise.all((d.courses || []).map(x => course(x.id).then(cc => ({ ...x, c: cc })).catch(() => null)));
+  const unis = (d.universities || []).map(u => (s.universities || []).find(x => x.id === u)?.name).filter(Boolean);
+  let comp = null; try { comp = await competitive(id); } catch {}
   view(`${pagenav(`#/college/${c.id}`, c.name)}<div class="crumbs"><a href="#/colleges">الكليات</a> / <a href="#/college/${c.id}">${esc(c.name)}</a> / ${esc(d.name)}</div>
   <h1>قسم ${esc(d.name)}</h1>
-  ${Array.from({ length: d.stages }, (_, i) => `<section class="section"><h2>المرحلة ${ord[i]}</h2>
-    ${i === 0 ? `<div class="grid">${cs.map(courseCard).join('')}</div>` : ''}
-    <div class="empty" style="margin-top:12px">مواد التخصص لهذه المرحلة تُضاف تباعًا. أستاذ المادة أو الطالب يستطيع إرسال المفردات والملازم عبر <a href="#/forum?c=request">المنتدى</a>.</div></section>`).join('')}`, 'colleges', d.name);
+  ${unis.length ? `<p>المفردات المعتمدة: ${unis.map(u => `<span class="pill">${esc(u)}</span>`).join(' ')}</p>` : ''}
+  <div class="grid">
+    <a class="card" href="#/competitive/${d.id}"><div class="tile-icon">🎓</div><h3>الامتحان التنافسي للدراسات العليا</h3><p>${comp ? `${comp.items.length} إعلان رسمي بمواده ومصادره` : 'مواد الامتحان ومصادره عند صدور إعلان القسم'}</p></a>
+    <a class="card" href="#/national"><div class="tile-icon">🎯</div><h3>الامتحان الوطني للكفاءة</h3><p>الحاسوب والعربية والإنكليزية.</p></a>
+    <a class="card" href="#/upload?d=${d.id}"><div class="tile-icon">📤</div><h3>أرسل مفردات أو ملزمة</h3><p>للأساتذة والطلبة: ارفع الملفات المجانية لمواد القسم.</p></a>
+  </div>
+  ${Array.from({ length: d.stages }, (_, i) => {
+    const mine = own.filter(x => x && x.stage === i + 1);
+    return `<section class="section"><h2>المرحلة ${ORD[i]}</h2>
+    ${mine.length ? `<div class="grid">${mine.map(x => `<a class="card" href="#/course/${x.c.id}"><div class="tile-icon">${x.c.icon || '📘'}</div><h3>${esc(x.c.title)}</h3><p>${x.semester ? `الفصل ${x.semester === 1 ? 'الأول' : 'الثاني'} · ` : ''}${x.c.lectures.length} محاضرة</p></a>`).join('')}</div>` : ''}
+    ${i === 0 ? `<h3 class="section">المواد المشتركة</h3><div class="grid">${cs.map(courseCard).join('')}</div>` : ''}
+    ${!mine.length ? `<div class="empty" style="margin-top:12px">مواد التخصص لهذه المرحلة تُضاف تباعًا. <a href="#/upload?d=${d.id}">أرسل مفردات أو ملزمة</a>.</div>` : ''}</section>`;
+  }).join('')}`, 'colleges', d.name);
+}
+
+async function competitiveView(id) {
+  const s = await structure();
+  const f = findDept(s, id); if (!f) return notFound();
+  let comp = null; try { comp = await competitive(id); } catch {}
+  view(`${pagenav(`#/dept/${id}`, f.d.name)}<div class="crumbs"><a href="#/dept/${id}">${esc(f.d.name)}</a> / الامتحان التنافسي</div>
+  <h1>الامتحان التنافسي — ${esc(f.d.name)}</h1>
+  <p>تعلن كل كلية مواد امتحانها التنافسي ومصادره قبل موعد التقديم إلى الدراسات العليا. هنا الإعلانات الرسمية التي جمعناها، مع رابط كل إعلان.</p>
+  ${comp ? comp.items.map(it => `<section class="card section"><h2 style="margin-top:0">${esc(it.university)} — ${esc(it.college)}</h2>
+    <p><b>${esc(it.program)}</b> · العام الدراسي ${esc(it.year)}</p>
+    <ol>${it.subjects.map(x => `<li><b class="ltr" style="display:inline-block">${esc(x.name)}</b> — ${esc(x.ar)}${x.marks ? ` (${x.marks} درجة)` : ''}${x.source ? `<div class="meta ltr">${esc(x.source)}</div>` : ''}</li>`).join('')}</ol>
+    ${it.url ? `<p class="meta"><a href="${esc(it.url)}" target="_blank" rel="noopener">نص الإعلان الرسمي</a></p>` : ''}</section>`).join('')
+    : `<div class="empty">لم يُضف إعلان لهذا القسم بعد. إن وصلك إعلان رسمي فأرسله من <a href="#/upload?d=${id}">صفحة الرفع</a>.</div>`}`, 'colleges', 'الامتحان التنافسي');
+}
+
+async function nationalView(trackId) {
+  const n = await national();
+  if (!trackId) {
+    view(`${pagenav('', '')}<h1>الامتحان الوطني للكفاءة</h1><p>${esc(n.intro)}</p>
+    <div class="grid">${n.tracks.map(t => `<a class="card" href="#/national/${t.id}"><div class="tile-icon">${t.icon}</div><h3>${esc(t.title)}</h3><p>${t.quiz.length} سؤال تدريبي</p></a>`).join('')}</div>`, 'national', 'الامتحان الوطني للكفاءة');
+    return;
+  }
+  const t = n.tracks.find(x => x.id === trackId); if (!t) return notFound();
+  view(`${pagenav('#/national', 'الامتحان الوطني للكفاءة')}<div class="crumbs"><a href="#/national">الامتحان الوطني للكفاءة</a> / ${esc(t.title)}</div>
+  <h1>${t.icon} ${esc(t.title)}</h1><div class="card">${t.about}</div><h2 class="section">تدريب</h2><div id="nq"></div>`, 'national', t.title);
+  quiz(document.getElementById('nq'), { id: 'national-' + t.id, quiz: t.quiz });
 }
 
 async function searchView(params) {
@@ -325,6 +384,9 @@ async function route() {
       case 'college': return await collegeView(p[1]);
       case 'dept': return await deptView(p[1]);
       case 'search': return await searchView(params);
+      case 'competitive': return await competitiveView(p[1]);
+      case 'national': return await nationalView(p[1]);
+      case 'upload': view(`${pagenav(params.get('d') ? `#/dept/${params.get('d')}` : '', 'القسم')}<h1>أرسل مفردات أو ملزمة</h1><div id="up"></div>`, 'colleges', 'رفع المحتوى'); return renderUpload(document.getElementById('up'), params.get('d') || '', await structure());
       case 'about': return about();
       case 'admin': view(`${pagenav('#/forum', 'المنتدى')}<h1>لوحة المشرف</h1><div id="adm"></div>`, 'forum', 'لوحة المشرف'); return renderAdmin(document.getElementById('adm'));
       case 'forum':

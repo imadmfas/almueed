@@ -165,3 +165,44 @@ grant execute on function public.admin_set_lecturer(uuid, boolean) to authentica
 
 -- تعيين المشرف (من SQL Editor فقط):
 -- update public.profiles set role='admin', verified=true where id='<معرّف المستخدم>';
+
+-- 8) رفع المحتوى ومراجعته (ملازم، مفردات، أسئلة)
+create table if not exists public.submissions (
+  id bigint generated always as identity primary key,
+  uploader uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  dept text not null check (char_length(dept) between 1 and 60),
+  course_title text not null check (char_length(course_title) between 2 and 160),
+  stage smallint check (stage between 1 and 6),
+  kind text not null check (kind in ('syllabus','lecture','questions','book','competitive','other')),
+  note text check (char_length(note) <= 2000),
+  file_path text not null,
+  file_name text not null,
+  file_size bigint,
+  status text not null default 'pending' check (status in ('pending','approved','rejected')),
+  created_at timestamptz not null default now()
+);
+alter table public.submissions enable row level security;
+drop policy if exists "submissions insert own" on public.submissions;
+create policy "submissions insert own" on public.submissions for insert to authenticated with check (uploader = auth.uid() and status = 'pending');
+drop policy if exists "submissions read own or admin" on public.submissions;
+create policy "submissions read own or admin" on public.submissions for select to authenticated using (uploader = auth.uid() or public.is_admin());
+drop policy if exists "submissions admin update" on public.submissions;
+create policy "submissions admin update" on public.submissions for update to authenticated using (public.is_admin()) with check (public.is_admin());
+drop policy if exists "submissions admin delete" on public.submissions;
+create policy "submissions admin delete" on public.submissions for delete to authenticated using (public.is_admin() or (uploader = auth.uid() and status = 'pending'));
+grant select, insert, update, delete on public.submissions to authenticated;
+
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('submissions','submissions', false, 26214400,
+  array['application/pdf','application/msword','application/vnd.openxmlformats-officedocument.wordprocessingml.document','application/vnd.ms-powerpoint','application/vnd.openxmlformats-officedocument.presentationml.presentation','image/jpeg','image/png','text/plain'])
+on conflict (id) do update set file_size_limit = excluded.file_size_limit, allowed_mime_types = excluded.allowed_mime_types;
+
+drop policy if exists "submissions upload own folder" on storage.objects;
+create policy "submissions upload own folder" on storage.objects for insert to authenticated
+  with check (bucket_id = 'submissions' and (storage.foldername(name))[1] = auth.uid()::text);
+drop policy if exists "submissions read own or admin" on storage.objects;
+create policy "submissions read own or admin" on storage.objects for select to authenticated
+  using (bucket_id = 'submissions' and ((storage.foldername(name))[1] = auth.uid()::text or public.is_admin()));
+drop policy if exists "submissions admin delete" on storage.objects;
+create policy "submissions admin delete" on storage.objects for delete to authenticated
+  using (bucket_id = 'submissions' and public.is_admin());

@@ -1,0 +1,19 @@
+{
+  "dept": "eng-ai",
+  "items": [
+    {
+      "university": "جامعة النهرين",
+      "college": "كلية هندسة المعلومات",
+      "program": "ماجستير هندسة المنظومات (قسم هندسة الأتمتة والذكاء الاصطناعي)",
+      "year": "2026/2027",
+      "subjects": [
+        {"name": "Computer Architecture & Microprocessor", "ar": "معمارية الحاسوب والمعالج الدقيق", "marks": 20},
+        {"name": "Machine Learning", "ar": "تعلم الآلة", "marks": 20, "source": "Müller & Guido, Introduction to Machine Learning with Python — الفصول 2 و3 و5"},
+        {"name": "Control Engineering", "ar": "هندسة السيطرة", "marks": 20, "source": "Ogata, Modern Control Engineering"},
+        {"name": "Digital Signal Processing", "ar": "معالجة الإشارة الرقمية", "marks": 20, "source": "Proakis, Digital Signal Processing"},
+        {"name": "Mathematics and Engineering Analysis", "ar": "الرياضيات والتحليل الهندسي", "marks": 20}
+      ],
+      "url": "https://coie-nahrain.edu.iq/wp-content/uploads/2026/05/اعلان_توقيتات_التقديم_للدراسات_العليا_1.pdf"
+    }
+  ]
+}
