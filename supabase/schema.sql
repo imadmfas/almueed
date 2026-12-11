@@ -25,7 +25,7 @@ create trigger on_auth_user_created after insert on auth.users
 
 -- منع المستخدم من ترقية نفسه إلى أستاذ موثّق أو مشرف
 create or replace function public.protect_profile_role() returns trigger
-language plpgsql as $$
+language plpgsql set search_path = public as $$
 begin
   if (new.role is distinct from old.role or new.verified is distinct from old.verified)
      and coalesce(auth.role(),'') in ('authenticated','anon') then
@@ -114,7 +114,17 @@ select a.*, p.display_name as author_name, p.role as author_role, p.verified as 
   coalesce((select sum(v.value) from public.votes v where v.target_type='a' and v.target_id=a.id),0) as score
 from public.answers a join public.profiles p on p.id = a.author;
 
+-- 5) صلاحيات الواجهة البرمجية (المشروع لا يمنحها تلقائيًا)
+grant usage on schema public to anon, authenticated;
+grant select on public.profiles, public.questions, public.answers, public.votes to anon, authenticated;
+grant update (display_name) on public.profiles to authenticated;
+grant insert, update, delete on public.questions, public.answers, public.votes to authenticated;
+grant usage on all sequences in schema public to authenticated;
 grant select on public.questions_view, public.answers_view to anon, authenticated;
+
+-- 6) دوال المشغّلات لا تُستدعى من الواجهة
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
+revoke execute on function public.protect_profile_role() from public, anon, authenticated;
 
 -- لتوثيق أستاذ (من SQL Editor فقط):
 -- update public.profiles set role='lecturer', verified=true where id='<معرّف المستخدم>';
