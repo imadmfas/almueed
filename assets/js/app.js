@@ -1,5 +1,5 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin } from './forum.js';
+import { renderForum, renderQuestion, finishLogin, renderAdmin } from './forum.js?v=1797011359';
 
 const app = document.getElementById('app');
 const cache = {};
