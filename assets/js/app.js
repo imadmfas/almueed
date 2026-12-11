@@ -1,5 +1,5 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797014543';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797015706';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -334,7 +334,7 @@ async function deptView(id) {
   const cs = await Promise.all(s.common.map(course));
   const own = await Promise.all((d.courses || []).map(x => course(x.id).then(cc => ({ ...x, c: cc })).catch(() => null)));
   const unis = (d.universities || []).map(u => (s.universities || []).find(x => x.id === u)?.name).filter(Boolean);
-  let comp = null; try { comp = await competitive(id); } catch {}
+  let comp = null; if (d.competitive) try { comp = await competitive(id); } catch {}
   const { sp } = await dirIdx();
   const places = [d.name, ...(d.aliases || [])].map(spKey).filter((k, i, a) => a.indexOf(k) === i).flatMap(k => sp.get(k)?.places || []);
   view(`${pagenav('#/universities', 'الجامعات')}<div class="crumbs"><a href="#/universities">الجامعات</a> / <a href="#/specialties">التخصصات</a> / ${esc(d.name)}</div>
@@ -358,7 +358,7 @@ async function deptView(id) {
 async function competitiveView(id) {
   const s = await structure();
   const f = findDept(s, id); if (!f) return notFound();
-  let comp = null; try { comp = await competitive(id); } catch {}
+  let comp = null; if (f.d.competitive) try { comp = await competitive(id); } catch {}
   view(`${pagenav(`#/dept/${id}`, f.d.name)}<div class="crumbs"><a href="#/dept/${id}">${esc(f.d.name)}</a> / الامتحان التنافسي</div>
   <h1>الامتحان التنافسي — ${esc(f.d.name)}</h1>
   <p>تعلن كل كلية مواد امتحانها التنافسي ومصادره قبل موعد التقديم إلى الدراسات العليا. هنا الإعلانات الرسمية التي جمعناها، مع رابط كل إعلان.</p>
@@ -407,14 +407,15 @@ const uniCard = u => {
 async function universitiesView(params) {
   const X = await dirIdx();
   const q = params.get('q') || '';
-  const gov = X.D.universities.filter(u => u.kind !== 'وقف'), waqf = X.D.universities.filter(u => u.kind === 'وقف');
+  const gov = X.D.universities.filter(u => u.kind === 'حكومية'), waqf = X.D.universities.filter(u => u.kind === 'وقف'), krd = X.D.universities.filter(u => u.kind === 'إقليم كردستان');
   const nd = X.rows.length;
   view(`${pagenav('', '')}<h1>الجامعات والكليات والأقسام</h1>
   <p>${cnt(X.D.universities.length, W_PLACE)}، و${cnt(X.D.universities.reduce((n, u) => n + u.colleges.length, 0), W_COL)}، و${cnt(nd, W_DEPT)}، من ${esc(X.D.source)}.</p>
   <input type="text" id="dq" value="${esc(q)}" placeholder="ابحث باسم الجامعة أو الكلية أو القسم أو التخصص…">
   <div id="dres"></div>
   <div id="dall"><section class="section"><h2>الجامعات الحكومية (${gov.length})</h2><div class="grid">${gov.map(uniCard).join('')}</div></section>
-  ${waqf.length ? `<section class="section"><h2>كليات ديوان الوقف السني</h2><div class="grid">${waqf.map(uniCard).join('')}</div></section>` : ''}
+  ${waqf.length ? `<section class="section"><h2>الكليات المرتبطة بديواني الوقف</h2><div class="grid">${waqf.map(uniCard).join('')}</div></section>` : ''}
+  ${krd.length ? `<section class="section"><h2>جامعات إقليم كردستان العراق (${krd.length})</h2><div class="grid">${krd.map(uniCard).join('')}</div></section>` : ''}
   <p class="section"><a class="btn ghost" href="#/specialties">فهرس كل التخصصات ←</a></p></div>`, 'universities', 'الجامعات');
   const inp = document.getElementById('dq');
   const draw = () => { const r = dirSearch(X, inp.value); document.getElementById('dres').innerHTML = dirResultsHtml(r); document.getElementById('dall').hidden = !!r; history.replaceState(null, '', '#/universities' + (inp.value.trim() ? '?q=' + encodeURIComponent(inp.value.trim()) : '')); };
@@ -426,8 +427,9 @@ async function uniView(id) {
   const u = X.D.universities.find(x => x.id === id); if (!u) return notFound();
   view(`${pagenav('#/universities', 'الجامعات')}<div class="crumbs"><a href="#/universities">الجامعات</a> / ${esc(u.name)}</div>
   <h1>${esc(u.name)}</h1>
+  <p>${cnt(u.colleges.length, ['كلية أو معهد واحد', 'كليتان', 'كليات ومعاهد', 'كلية ومعهدًا'])}، و${cnt(u.colleges.reduce((n, c) => n + Math.max(1, c.departments.length), 0), W_DEPT)}${u.site ? ` · <a href="https://${esc(u.site.replace(/^https?:\/\//, ''))}" target="_blank" rel="noopener" class="ltr">${esc(u.site)}</a>` : ''}</p>
   ${u.colleges.length ? `<input type="text" id="cq" placeholder="ابحث عن كلية أو قسم في ${esc(u.name)}…">` : ''}
-  <div id="cols">${u.colleges.length ? u.colleges.map(c => `<section class="card section" data-c="${esc(norm(c.name + ' ' + c.departments.join(' ')))}"><h2 style="margin-top:0">${esc(c.name)}</h2>
+  <div id="cols">${u.colleges.length ? u.colleges.map(c => `<section class="card section" data-c="${esc(norm(c.name + ' ' + c.departments.join(' ')))}"><h2 style="margin-top:0">${esc(c.name)}</h2>${c.branches && c.branches.length ? `<p class="meta">يقبل خريجي الفرع: ${c.branches.map(esc).join('، ')}</p>` : ''}
     <div class="filters">${(c.departments.length ? c.departments : [null]).map(dn => { const name = ALIAS[progName(c.name, dn)] || progName(c.name, dn); return `<a class="btn small ghost" href="${spHref(spKey(name))}">${esc(dn || name)}</a>`; }).join('')}</div></section>`).join('')
     : `<div class="empty">لم تُضف كليات هذه الجامعة وأقسامها بعد، وستُستخرج من دليل القبول المركزي.</div>`}</div>`, 'universities', u.name);
   const cq = document.getElementById('cq');

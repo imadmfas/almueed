@@ -7,7 +7,7 @@ PAIRS = [("ليس", "بل"), ("ليست", "بل"), ("لا", "بل"), ("لم يك
 root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".")
 bad = 0
 for p in root.rglob("*"):
-    if p.suffix not in {".json", ".js", ".html", ".md"} or ".git" in p.parts or p.name in ("lint_ar.py", "CLAUDE.md"):
+    if p.suffix not in {".json", ".js", ".html", ".md"} or ".git" in p.parts or p.name in ("lint_ar.py", "CLAUDE.md", "directory.json") or "source" in p.parts:
         continue
     text = p.read_text(encoding="utf8")
     for w in WORDS:

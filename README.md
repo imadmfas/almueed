@@ -11,8 +11,8 @@
 - **المنتدى**: أسئلة وإجابات وتصويت وإجابة معتمدة وشارة «أستاذ موثّق» (Supabase).
 
 ## دليل الجامعات
-- المصدر: `data/source/iraqi_universities.xlsx` (من دليل القبول المركزي 2026-2027).
-- بعد تحديث الجدول: `python3 tools/import_directory.py data/source/iraqi_universities.xlsx` ينتج `data/directory.json`.
+- المصدر: `data/source/guide-2026-2027.txt`، نسخة نصية مدققة من دليل الطالب للقبول المركزي 2026-2027 (الفصل الثالث: الجامعات الحكومية والتقنية، والفصل الخامس: كليات الوقفين، والفصل السادس: جامعات إقليم كردستان).
+- بعد أي تعديل عليه: `python3 tools/import_directory.py data/source/guide-2026-2027.txt` ينتج `data/directory.json`.
 - كل اسم قسم يصير «تخصصًا» يجمع الجامعات التي تدرّسه. لربط تخصص بمحتوى مواده أضف اسمه في `aliases` للقسم المقابل في `data/structure.json`.
 
 ## البنية
