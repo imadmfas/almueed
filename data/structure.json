@@ -15,7 +15,10 @@
         {
           "id": "med-general",
           "name": "الطب العام",
-          "stages": 6
+          "stages": 6,
+          "aliases": [
+            "الطب"
+          ]
         }
       ]
     },
@@ -28,7 +31,10 @@
         {
           "id": "dent-general",
           "name": "طب الأسنان",
-          "stages": 5
+          "stages": 5,
+          "aliases": [
+            "طب الأسنان"
+          ]
         }
       ]
     },
@@ -41,7 +47,10 @@
         {
           "id": "pharm-general",
           "name": "الصيدلة",
-          "stages": 5
+          "stages": 5,
+          "aliases": [
+            "الصيدلة"
+          ]
         }
       ]
     },
@@ -61,7 +70,12 @@
             "baghdad",
             "nahrain"
           ],
-          "courses": []
+          "courses": [],
+          "aliases": [
+            "هندسة الذكاء الاصطناعي",
+            "هندسة الحاسوب والذكاء الاصطناعي",
+            "هندسة الذكاء الاصطناعي والإنسان الآلي"
+          ]
         },
         {
           "id": "eng-cyber",
@@ -73,7 +87,10 @@
             "baghdad",
             "nahrain"
           ],
-          "courses": []
+          "courses": [],
+          "aliases": [
+            "هندسة الأمن السيبراني"
+          ]
         },
         {
           "id": "eng-civil",
@@ -236,7 +253,10 @@
         {
           "id": "law-law",
           "name": "القانون",
-          "stages": 4
+          "stages": 4,
+          "aliases": [
+            "القانون"
+          ]
         }
       ]
     },

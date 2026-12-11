@@ -10,6 +10,11 @@
 - **الكليات والأقسام**: 12 كلية وأقسامها ومراحلها.
 - **المنتدى**: أسئلة وإجابات وتصويت وإجابة معتمدة وشارة «أستاذ موثّق» (Supabase).
 
+## دليل الجامعات
+- المصدر: `data/source/iraqi_universities.xlsx` (من دليل القبول المركزي 2026-2027).
+- بعد تحديث الجدول: `python3 tools/import_directory.py data/source/iraqi_universities.xlsx` ينتج `data/directory.json`.
+- كل اسم قسم يصير «تخصصًا» يجمع الجامعات التي تدرّسه. لربط تخصص بمحتوى مواده أضف اسمه في `aliases` للقسم المقابل في `data/structure.json`.
+
 ## البنية
 - موقع ثابت بلا خطوة بناء: `index.html` و`assets/` و`data/`.
 - المحتوى في ملفات JSON داخل `data/`: أضف مادة جديدة بملف في `data/courses/` ثم اذكر معرّفها في `data/structure.json`.
