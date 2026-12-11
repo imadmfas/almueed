@@ -1,5 +1,5 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, forumReady } from './forum.js';
+import { renderForum, renderQuestion, finishLogin } from './forum.js';
 
 const app = document.getElementById('app');
 const cache = {};
@@ -339,4 +339,4 @@ document.getElementById('menuBtn').onclick = e => {
   const n = document.getElementById('mainnav'); n.classList.toggle('open');
   e.currentTarget.setAttribute('aria-expanded', n.classList.contains('open'));
 };
-route();
+finishLogin().finally(route);

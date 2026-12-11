@@ -15,7 +15,7 @@ create or replace function public.handle_new_user() returns trigger
 language plpgsql security definer set search_path = public as $$
 begin
   insert into public.profiles (id, display_name)
-  values (new.id, coalesce(nullif(split_part(new.email,'@',1),''),'طالب'))
+  values (new.id, 'طالب ' || upper(substr(replace(new.id::text,'-',''),1,4)))
   on conflict (id) do nothing;
   return new;
 end $$;

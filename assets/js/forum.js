@@ -6,7 +6,7 @@ export const forumReady = !!(cfg.supabaseUrl && cfg.supabaseAnonKey);
 let sbPromise = null;
 function sb() {
   if (!sbPromise) sbPromise = import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm')
-    .then(m => m.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey));
+    .then(m => m.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth: { flowType: 'pkce', detectSessionInUrl: true, persistSession: true } }));
   return sbPromise;
 }
 async function currentUser() {
@@ -30,8 +30,19 @@ function notReady(el) {
 
 async function authBox(el, user) {
   if (user) {
-    el.innerHTML = `<div class="meta" style="margin-bottom:10px">مسجّل باسم ${esc(user.email)} · <a href="#" id="logout">خروج</a></div>`;
-    el.querySelector('#logout').onclick = async e => { e.preventDefault(); await (await sb()).auth.signOut(); location.reload(); };
+    const c = await sb();
+    const { data: prof } = await c.from('profiles').select('display_name').eq('id', user.id).maybeSingle();
+    el.innerHTML = `<div class="meta" style="margin-bottom:10px">اسمك الظاهر: <b id="dn">${esc(prof?.display_name || '')}</b> · <a href="#" id="rename">غيّر الاسم</a> · <a href="#" id="logout">خروج</a></div>
+      <form id="renameForm" class="form" hidden><input type="text" name="n" minlength="2" maxlength="40" required value="${esc(prof?.display_name || '')}"><button class="btn small">احفظ الاسم</button><div class="meta" id="rnMsg"></div></form>`;
+    el.querySelector('#logout').onclick = async e => { e.preventDefault(); await c.auth.signOut(); location.reload(); };
+    el.querySelector('#rename').onclick = e => { e.preventDefault(); el.querySelector('#renameForm').hidden = false; };
+    el.querySelector('#renameForm').onsubmit = async e => {
+      e.preventDefault();
+      const n = e.target.n.value.trim();
+      const { error } = await c.from('profiles').update({ display_name: n }).eq('id', user.id);
+      if (error) { el.querySelector('#rnMsg').textContent = 'تعذّر الحفظ: ' + error.message; return; }
+      el.querySelector('#dn').textContent = n; e.target.hidden = true;
+    };
     return;
   }
   el.innerHTML = `<form class="form" id="loginForm"><b>سجّل الدخول لتسأل وتجيب وتصوّت</b>
@@ -40,9 +51,20 @@ async function authBox(el, user) {
   el.querySelector('#loginForm').onsubmit = async e => {
     e.preventDefault();
     const msg = el.querySelector('#loginMsg');
-    const { error } = await (await sb()).auth.signInWithOtp({ email: e.target.email.value.trim(), options: { emailRedirectTo: location.origin + location.pathname + location.hash } });
+    const { error } = await (await sb()).auth.signInWithOtp({ email: e.target.email.value.trim(), options: { emailRedirectTo: location.origin + location.pathname + '?after=' + encodeURIComponent(location.hash || '#/forum') } });
     msg.textContent = error ? 'تعذّر الإرسال: ' + error.message : 'أُرسل رابط الدخول إلى بريدك، افتحه من هذا الجهاز.';
   };
+}
+
+// إكمال الدخول بعد فتح رابط البريد (?code=...)
+export async function finishLogin() {
+  const q = new URLSearchParams(location.search);
+  if (!forumReady || !q.has('code')) return false;
+  const c = await sb();
+  try { await c.auth.exchangeCodeForSession(q.get('code')); } catch {}
+  await c.auth.getSession();
+  history.replaceState(null, '', location.pathname + (q.get('after') || '#/forum'));
+  return true;
 }
 
 export async function renderForum(el, { course = '', courseTitle = '', embedded = false } = {}) {
