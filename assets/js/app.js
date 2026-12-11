@@ -209,7 +209,7 @@ function toolsView(params) {
   <button class="btn ghost small" id="addRow" type="button">+ مادة</button>
   <div class="result" id="gpaOut"></div></section>
   <section class="card section" id="absence"><h2>📅 حاسبة نسبة الغياب</h2>
-  <div class="calc-row" style="grid-template-columns:1fr 1fr 1fr">
+  <div class="calc-row three">
     <label>مجموع ساعات المادة في الفصل<input type="number" id="hTotal" min="1" value="45"></label>
     <label>ساعات غيابك<input type="number" id="hAbs" min="0" value="0"></label>
     <label>النسبة القصوى في تعليمات كليتك ٪<input type="number" id="hLim" min="1" max="100" value="10"></label>

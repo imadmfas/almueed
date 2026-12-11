@@ -97,6 +97,7 @@ textarea,input[type=text],input[type=number],input[type=email],select{font:inher
 
 /* tools */
 .calc-row{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:8px;margin-bottom:8px;align-items:center}
+.calc-row.three{grid-template-columns:1fr 1fr 1fr}
 .result{font-size:1.3rem;font-weight:700;margin-top:12px}
 .result .grade{color:var(--brass-2)}
 
@@ -113,4 +114,4 @@ textarea,input[type=text],input[type=number],input[type=email],select{font:inher
 .footer{background:var(--ink);color:#cfc6b2;text-align:center;padding:18px;font-size:.9rem}
 .footer a{color:#e9e2d2}
 .search-results .card{margin-bottom:10px}
-@media (max-width:600px){h1{font-size:1.8rem}.hero{padding:30px 20px}.hero h1{font-size:2rem}.calc-row{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){h1{font-size:1.8rem}.hero{padding:30px 20px}.hero h1{font-size:2rem}.calc-row{grid-template-columns:1fr 1fr}.calc-row.three{grid-template-columns:1fr}}
