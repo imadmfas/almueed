@@ -1,7 +1,8 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797014466';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797014543';
 
 const app = document.getElementById('app');
+const VER = new URL(import.meta.url).searchParams.get('v') || '';
 const cache = {};
 
 /* ---------- أدوات عامة ---------- */
@@ -17,7 +18,7 @@ const store = {
   set(k, v) { try { localStorage.setItem('almueed:' + k, JSON.stringify(v)); } catch {} }
 };
 async function load(path) {
-  if (!cache[path]) cache[path] = fetch(path).then(r => { if (!r.ok) throw new Error(path); return r.json(); });
+  if (!cache[path]) cache[path] = fetch(path + (VER ? '?v=' + VER : '')).then(r => { if (!r.ok) throw new Error(path); return r.json(); });
   return cache[path];
 }
 const structure = () => load('data/structure.json');
