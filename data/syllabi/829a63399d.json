@@ -4255,55 +4255,97 @@
 "w": "1",
 "t": "Lab 1: Led Control Using Arduino Board",
 "k": "practical",
-"id": "44e5e67b7e12"
+"id": "44e5e67b7e12",
+"L": [
+"iot-lab",
+0
+]
 },
 {
 "w": "2",
-"t": "Lab 2: Potenvometer And Ir Sensor Interfacing With Arduino",
+"t": "Lab 2: Potentiometer And Ir Sensor Interfacing With Arduino",
 "k": "practical",
-"id": "8e7dd5141a9b"
+"id": "3c83fd1d946e",
+"L": [
+"iot-lab",
+1
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Controlling Two Actuators Using Arduino",
 "k": "practical",
-"id": "9dcb66f2567f"
+"id": "9dcb66f2567f",
+"L": [
+"iot-lab",
+2
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Creation of Things Speak Account",
 "k": "practical",
-"id": "5e8b59bdb0f5"
+"id": "5e8b59bdb0f5",
+"L": [
+"iot-lab",
+3
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Actuator Controlling Through Cloud",
 "k": "practical",
-"id": "37a005dd36aa"
+"id": "37a005dd36aa",
+"L": [
+"iot-lab",
+4
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Dht11sensor Data To Cloud",
 "k": "practical",
-"id": "1e50083e547e"
+"id": "1e50083e547e",
+"L": [
+"iot-lab",
+5
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Iot Based Air Pollution Control System",
 "k": "practical",
-"id": "c2f0b316bb33"
+"id": "c2f0b316bb33",
+"L": [
+"iot-lab",
+6
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Tds Sensor Interfacing With Arduino",
 "k": "practical",
-"id": "e6518f03d4b5"
+"id": "e6518f03d4b5",
+"L": [
+"iot-lab",
+7
+]
 },
 {
 "w": "9",
 "t": "Lab 9: Actuator Controlling by Mobile Using Arduino",
 "k": "practical",
-"id": "09e4a77e6111"
+"id": "09e4a77e6111",
+"L": [
+"iot-lab",
+8
+]
+}
+],
+"lessons": [
+{
+"id": "iot-lab",
+"title": "أساسيات إنترنت الأشياء (التجارب العملية)"
 }
 ]
 },
@@ -4705,43 +4747,77 @@
 "w": "1",
 "t": "Lab 1: Using Matlab in engineering analysis",
 "k": "practical",
-"id": "5a6bf9839b9d"
+"id": "5a6bf9839b9d",
+"L": [
+"eng-analysis-lab",
+0
+]
 },
 {
 "w": "2",
-"t": "Lab 2: applicadon of Laplace transform in electronic circuits.",
+"t": "Lab 2: application of Laplace transform in electronic circuits.",
 "k": "practical",
-"id": "379afa4d47ff"
+"id": "5abe94521d5b",
+"L": [
+"eng-analysis-lab",
+1
+]
 },
 {
 "w": "3",
-"t": "Lab 3: applicadon of Z-transform",
+"t": "Lab 3: application of Z-transform",
 "k": "practical",
-"id": "3140849b5952"
+"id": "f59a0ebd6cb3",
+"L": [
+"eng-analysis-lab",
+2
+]
 },
 {
 "w": "4",
-"t": "Lab 4: bisecdon method",
+"t": "Lab 4: bisection method",
 "k": "practical",
-"id": "d33811f35a33"
+"id": "f0f759c6d5b7",
+"L": [
+"eng-analysis-lab",
+3
+]
 },
 {
 "w": "5",
 "t": "Lab 5: newton-Raphson method",
 "k": "practical",
-"id": "8e0c2bc7c2bd"
+"id": "8e0c2bc7c2bd",
+"L": [
+"eng-analysis-lab",
+4
+]
 },
 {
 "w": "6",
-"t": "Lab 6: Numerical soludon of ordinary D.E",
+"t": "Lab 6: Numerical solution of ordinary D.E",
 "k": "practical",
-"id": "1a6c1fda04f2"
+"id": "6cbac03f80df",
+"L": [
+"eng-analysis-lab",
+5
+]
 },
 {
 "w": "7",
-"t": "Lab 7: Gaussian eliminadon and Gaussian Jordan methods",
+"t": "Lab 7: Gaussian elimination and Gaussian Jordan methods",
 "k": "practical",
-"id": "fb26ad7a469a"
+"id": "097e6870803f",
+"L": [
+"eng-analysis-lab",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "eng-analysis-lab",
+"title": "التحليلات الهندسية (تجارب MATLAB)"
 }
 ]
 },
@@ -4761,43 +4837,77 @@
 "w": "1",
 "t": "Lab 1: Digital image Representation  Reading, Displaying, Writing Images using MATLAB  Data Classes, Image Types using MATLAB",
 "k": "practical",
-"id": "0a5e051df2ec"
+"id": "0a5e051df2ec",
+"L": [
+"dip-lab",
+0
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Digital image Representation (cont.)  Introduction to M Function Programming using MATLAB",
 "k": "practical",
-"id": "f18c8206b0de"
+"id": "f18c8206b0de",
+"L": [
+"dip-lab",
+1
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Image Enhancement in the Spatial Domain:  Intensity Transformation Function (MATLAB)",
 "k": "practical",
-"id": "5f4fc93137bd"
+"id": "5f4fc93137bd",
+"L": [
+"dip-lab",
+2
+]
 },
 {
 "w": "4",
-"t": "Lab 4: Image Enhancement in the Spatial Domain (cont.):  Histogram Processing and Function Plo©ng (MATLAB)",
+"t": "Lab 4: Image Enhancement in the Spatial Domain (cont.):  Histogram Processing and Function Plotting (MATLAB)",
 "k": "practical",
-"id": "ebe0260c684f"
+"id": "805be10c8ffb",
+"L": [
+"dip-lab",
+3
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Image Restoration",
 "k": "practical",
-"id": "bca435cabdc5"
+"id": "bca435cabdc5",
+"L": [
+"dip-lab",
+4
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Image Segmentation.",
 "k": "practical",
-"id": "fe3e48f7ac09"
+"id": "fe3e48f7ac09",
+"L": [
+"dip-lab",
+5
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Object Recognition:",
 "k": "practical",
-"id": "503905aafde4"
+"id": "503905aafde4",
+"L": [
+"dip-lab",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "dip-lab",
+"title": "معالجة الصور الرقمية (تجارب MATLAB)"
 }
 ]
 }
