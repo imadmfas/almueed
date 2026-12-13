@@ -64,6 +64,32 @@ function toast(msg) {
   setTimeout(() => t.classList.add('show'), 20); setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 400); }, 2600);
 }
 
+/* ---------------- المراجعة المتباعدة وسجل الأخطاء ---------------- */
+const STEPS_SR = [1, 3, 7, 16, 35];
+const addDays = n => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
+function schedule(t, pct) {
+  const i = t.sr?.i || 0;
+  const ni = pct == null ? Math.max(i, 1) : pct >= 80 ? (STEPS_SR.find(x => x > i) || i * 2) : pct >= 60 ? Math.max(1, i) : 1;
+  t.sr = { i: ni, due: addDays(ni) };
+}
+const isDue = t => t?.sr && t.sr.due <= today();
+const qKey = q => q.__r ? q.__r.join(':') : null;
+function tagQs(L, li, qs) { return (qs || []).map((q, qi) => Object.assign({}, q, { __r: [L.id, li, qi] })); }
+function lessonQs(L) { return [...tagQs(L, -1, L.quiz), ...L.lectures.flatMap((l, li) => tagQs(L, li, l.questions))]; }
+function noteAnswer(q, ok, where) {
+  const k = qKey(q); if (!k) return; S.miss ||= {};
+  if (ok) { if (S.miss[k] && --S.miss[k].n <= 0) delete S.miss[k]; }
+  else S.miss[k] = { n: (S.miss[k]?.n || 0) + 1, d: today(), ...(where || S.miss[k]?.w ? { w: where || S.miss[k].w } : {}) };
+}
+async function missedQs(limit = 12) {
+  const ent = Object.entries(S.miss || {}).sort((a, b) => b[1].n - a[1].n).slice(0, limit);
+  const out = [];
+  for (const [k] of ent) {
+    const [id, li, qi] = k.split(':'); try { const L = await lesson(id); const arr = +li < 0 ? L.quiz : L.lectures[+li]?.questions; if (arr?.[+qi]) out.push(Object.assign({}, arr[+qi], { __r: [id, +li, +qi], __src: +li < 0 ? L.title : L.lectures[+li].title })); } catch {}
+  }
+  return out;
+}
+
 /* ---------------- البيانات ---------------- */
 const idx = () => X.load('data/syllabi/index.json');
 const prog = id => X.load(`data/syllabi/${id}.json`);
@@ -158,7 +184,7 @@ export async function onboardView(params) {
   const opts = await options(step);
   const i = STEPS.indexOf(step), total = STEPS.length;
   const verCount = opts.filter(o => o.ok).length;
-  X.view(`<section class="onboard">
+  X.view(`${X.pagenav(S.profile ? '#/me' : '', S.profile ? 'منهجي' : '')}<section class="onboard">
     <div class="ob-head"><div><h1>${STEP_TITLE[step]}</h1><p class="meta">تخصيص تجربتك الجامعية · الخطوة ${i + 1} من ${total}</p></div>
       ${S.profile ? `<a class="btn ghost small" href="#/me">إلغاء</a>` : ''}</div>
     ${bar(Math.round((i + 1) * 100 / total))}
@@ -205,12 +231,12 @@ export async function dashboardView() {
   if (!p) { location.hash = '#/start'; return; }
   const cs = await myCourses();
   const I = await idx(); const P = I.programmes.find(x => x.id === p.prog);
-  const head = `<section class="dash-head">
+  const head = `${X.pagenav('', '')}<section class="dash-head">
     <div><p class="meta">أهلًا بك في رحلتك الجامعية</p><h1>${esc(p.department)}</h1>
     <p>${esc(p.university)} — ${esc(p.college)}<br>${stageLabel(p.stage)} · ${p.period === '*' ? 'كل فصول المرحلة' : periodLabel(p.period, p.system)}${p.year ? ` · منهج <bdi class="ltr">${esc(p.year)}</bdi>` : ''}${p.system ? ` · ${SYS[p.system] || esc(p.system)}` : ''}</p></div>
     <div class="dash-stats"><div><b>${S.streak.d === today() || daysAgo(S.streak.d || '2000-01-01') <= 1 ? S.streak.n : 0}</b><small>أيام متتالية 🔥</small></div><div><b>${S.xp}</b><small>نقطة خبرة</small></div><div><b>${S.ach.length}</b><small>إنجازًا</small></div></div>
   </section>
-  <div class="row-links"><a class="btn ghost small" href="#/start?reset=1">تغيير ملفي الدراسي</a><a class="btn ghost small" href="#/progress">تقدمي</a><a class="btn ghost small" href="#/services">الخدمات المساندة</a></div>`;
+  <div class="row-links"><a class="btn ghost small" href="#/start?reset=1">تغيير ملفي الدراسي</a><a class="btn ghost small" href="#/progress">تقدمي</a><a class="btn ghost small" href="#/services">الخدمات المساندة</a>${cs.some(c => c.lessons) && 'serviceWorker' in navigator ? '<button class="btn ghost small" id="offl">احفظ شروح مقرراتي للقراءة دون اتصال</button>' : ''}</div>`;
 
   if (!p.prog || !cs.length) {
     X.view(`${head}${coverageGap(p, P)}`, 'me', 'منهجي');
@@ -224,14 +250,24 @@ export async function dashboardView() {
   cs.forEach(c => topicsOf(c).forEach(w => {
     const t = S.topics[w.id]; if (!t) return;
     if (t.att && (t.best || 0) < 60) weak.push({ c, w, t });
-    else if (t.done && (daysAgo(t.last || t.done) >= 7 || (t.best != null && t.best < 80))) revise.push({ c, w, t });
+    else if (t.done && !t.sr) { schedule(t, t.best ?? null); }
+    if (isDue(t)) revise.push({ c, w, t });
   }));
   const exams = (S.exams || []).filter(e => daysAgo(e.date) <= 0).sort((a, b) => a.date.localeCompare(b.date));
   const tHref = (c, w) => `#/my/t/${p.prog}/${c.oid}/${w.id}`;
   const lessonsN = cs.filter(c => c.lessons).length;
+  const missN = Object.keys(S.miss || {}).length;
+  const todayDone = Object.values(S.topics).filter(t => t.done === today() || t.last === today()).length;
+  const nextT = plan[0];
 
   X.view(`${head}
   ${lastW ? `<a class="continue" href="${tHref(last, lastW)}"><small>أكمل من حيث توقفت</small><b>${esc(lastW.t.slice(0, 90))}</b><span>${esc(last.name)} · الأسبوع ${esc(lastW.w)}</span></a>` : ''}
+  <section class="panel today"><h2>نشاطات اليوم</h2><p class="meta">نشاطك اليوم: ${todayDone} مفردة. المراجعات تُجدول تلقائيًّا بعد يوم ثم ثلاثة ثم أسبوع ثم أطول، بحسب نتيجتك.</p>
+    <div class="today-grid">
+      ${nextT ? `<a class="tcard" href="${tHref(nextT.c, nextT.w)}"><small>تعلّم مفردة جديدة</small><b>${esc(nextT.w.t.slice(0, 70))}</b><span>${esc(nextT.c.name)}</span></a>` : ''}
+      <a class="tcard${revise.length ? '' : ' off'}" href="${revise[0] ? tHref(revise[0].c, revise[0].w) : '#/me'}"><small>مراجعات مستحقة اليوم</small><b>${revise.length}</b><span>${revise.length ? 'ابدأ بأقدمها' : 'لا مراجعات مستحقة'}</span></a>
+      <a class="tcard${missN ? '' : ' off'}" href="#/review"><small>مراجعة أخطائي</small><b>${missN}</b><span>${missN ? 'أسئلة أخطأت فيها سابقًا' : 'لا أخطاء مسجلة'}</span></a>
+    </div></section>
   <section class="section"><div class="section-head"><h2>مقرراتي</h2><span class="meta">${cs.length} مقررًا رسميًّا${lessonsN ? ` · ${lessonsN} منها مشروح` : ''}</span></div>
   <div class="grid">${cs.map(c => { const g = courseProgress(c); return `<a class="card ccard" href="#/my/c/${p.prog}/${c.oid}">${ring(g.pct)}<div><h3>${esc(c.name)}</h3><p class="meta">${c.nameEn ? `<bdi class="ltr">${esc(c.nameEn)}</bdi><br>` : ''}${g.done} من ${g.total} مفردة${c.lessons ? ' · <span class="pill">مشروح</span>' : ' · <span class="pill muted">مفردات فقط</span>'}</p></div></a>`; }).join('')}</div></section>
 
@@ -243,18 +279,20 @@ export async function dashboardView() {
   </section>
   <section class="panel"><h2>مفردات تحتاج تقوية</h2>
     ${weak.length ? `<ul class="mini">${weak.slice(0, 6).map(({ c, w, t }) => `<li><a href="${tHref(c, w)}">${esc(w.t.slice(0, 70))}</a><small>${esc(c.name)} · أفضل نتيجة ${t.best}٪</small></li>`).join('')}</ul>` : '<p class="meta">ستظهر هنا المفردات التي تقل نتيجتك فيها عن 60٪.</p>'}
-    <h2>المراجعة الذكية</h2>
-    ${revise.length ? `<ul class="mini">${revise.slice(0, 5).map(({ c, w, t }) => `<li><a href="${tHref(c, w)}">${esc(w.t.slice(0, 70))}</a><small>${esc(c.name)} · ${t.best != null ? `نتيجتك ${t.best}٪` : `درستها قبل ${daysAgo(t.done)} يومًا`}</small></li>`).join('')}</ul>` : '<p class="meta">نقترح هنا ما درسته قبل أسبوع أو أكثر، وما لم تتقنه بعد.</p>'}
+    <h2>المراجعة الذكية (المستحقة اليوم)</h2>
+    ${revise.length ? `<ul class="mini">${revise.slice(0, 6).map(({ c, w, t }) => `<li><a href="${tHref(c, w)}">${esc(w.t.slice(0, 70))}</a><small>${esc(c.name)} · ${t.best != null ? `أفضل نتيجة ${t.best}٪` : 'درستها دون اختبار'} · الفاصل ${t.sr.i} يوم</small></li>`).join('')}</ul>` : '<p class="meta">تظهر هنا المفردات التي حان موعد مراجعتها.</p>'}
   </section>
   <section class="panel"><h2>امتحاناتي القادمة</h2>
     ${exams.length ? `<ul class="mini">${exams.map((e, k) => `<li><b>${esc(e.course)}</b><small>${esc(e.date)} · بعد ${-daysAgo(e.date)} يومًا</small> <button class="linkbtn" data-delx="${esc(e.date + e.course)}">حذف</button></li>`).join('')}</ul>` : '<p class="meta">أضف مواعيد امتحاناتك لتراها هنا.</p>'}
     <form id="exf" class="exf"><select name="c">${cs.map(c => `<option>${esc(c.name)}</option>`).join('')}</select><input name="d" type="date" required min="${today()}"><button class="btn small">إضافة</button></form>
   </section>
-  <section class="panel"><h2>اسأل المعيد</h2><p>في كل مفردة أدوات تشرح لك وتختبرك وتلخص لك وتجهزك للامتحان، اعتمادًا على شروح مقررك.</p>
+  <section class="panel"><h2>اسأل المعيد</h2><p>اكتب سؤالك، فيبحث المعيد في شروح مقرراتك المراجَعة ويعرض لك الفقرات المطابقة مع مصدرها.</p>
     <a class="btn small" href="#/ask">افتح المعيد</a></section>
   </div>
   ${P && P.courses > cs.length ? `<p class="meta">لقسمك في قاعدة المناهج ${P.courses} مقررًا موثقًا في مراحل أخرى؛ غيّر المرحلة أو الفصل من «تغيير ملفي الدراسي».</p>` : ''}`, 'me', 'منهجي');
 
+  const ob = document.getElementById('offl');
+  if (ob) ob.onclick = async () => { ob.disabled = true; ob.textContent = 'جارٍ الحفظ…'; const ids = [...new Set(cs.flatMap(c => (c.lessons || []).map(l => l.id)))]; let ok = 0; for (const id of ids) { try { await lesson(id); ok++; } catch {} } try { await X.load('data/glossary.json'); } catch {} ob.textContent = `حُفظت ${ok} من ${ids.length} شروح على هذا الجهاز`; };
   document.getElementById('goal').onchange = e => { S.goal = +e.target.value; save(); dashboardView(); };
   document.getElementById('exf').onsubmit = e => { e.preventDefault(); const f = e.target; S.exams.push({ course: f.c.value, date: f.d.value }); save(); dashboardView(); };
   app.querySelectorAll('[data-delx]').forEach(b => b.onclick = () => { S.exams = S.exams.filter(e => e.date + e.course !== b.dataset.delx); save(); dashboardView(); });
@@ -346,7 +384,7 @@ export async function courseEnv(pid, oid, tab = 'topics') {
 }
 
 /* ---------------- الاختبار التفاعلي ---------------- */
-function quizBox(el, qs, onDone, { title = '' } = {}) {
+function quizBox(el, qs, onDone, { title = '', onAnswer = noteAnswer } = {}) {
   let answered = 0, right = 0; const wrong = [];
   const iso = s => esc(s);
   el.innerHTML = `${title ? `<h3>${title}</h3>` : ''}${qs.map((q, i) => `<div class="q" data-i="${i}"><b>${i + 1}. ${iso(q.q)}</b><div class="opts">${q.options.map((o, j) => `<button type="button" class="opt" data-j="${j}"><bdi>${iso(o)}</bdi></button>`).join('')}</div><div class="why" hidden></div></div>`).join('')}<div class="score" hidden></div>`;
@@ -355,24 +393,60 @@ function quizBox(el, qs, onDone, { title = '' } = {}) {
     box.querySelectorAll('.opt').forEach(b => b.onclick = () => {
       if (box.dataset.done) return; box.dataset.done = 1; answered++;
       const ok = +b.dataset.j === q.answer; if (ok) right++; else wrong.push(q);
-      b.classList.add(ok ? 'right' : 'wrong'); box.querySelectorAll('.opt')[q.answer].classList.add('right');
+      try { onAnswer && onAnswer(q, ok); save(); } catch {}
+      b.classList.add(ok ? 'right' : 'wrong', 'chosen'); box.querySelectorAll('.opt')[q.answer].classList.add('right');
       const w = box.querySelector('.why'); w.hidden = false; w.innerHTML = `<b>${ok ? 'إجابة صحيحة.' : 'لم تُصب هذه المرة.'}</b> ${iso(q.why)}`;
       if (answered === qs.length) {
         const pct = Math.round(right * 100 / qs.length); const s = el.querySelector('.score'); s.hidden = false;
-        s.innerHTML = `نتيجتك ${right} من ${qs.length} (${pct}٪). ${pct >= 80 ? 'إتقان ممتاز.' : pct >= 60 ? 'جيد، راجع ما أخطأت فيه.' : 'تحتاج إلى مراجعة الشرح ثم المحاولة مرة أخرى.'}`;
+        s.innerHTML = `نتيجتك ${right} من ${qs.length} (${pct}٪). ${pct >= 80 ? 'إتقان ممتاز.' : pct >= 60 ? 'جيد، راجع ما أخطأت فيه.' : 'تحتاج إلى مراجعة الشرح ثم المحاولة مرة أخرى.'}${wrong.length ? ' سجّلنا أسئلتك الخاطئة لتعود إليها في «مراجعة أخطائي».' : ''}`;
         onDone && onDone(pct, right, wrong);
       }
     });
   });
 }
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let examTimer = null;
 async function examView(body, P, c) {
+  clearInterval(examTimer);
   const Ls = await Promise.all(c.lessons.map(l => lesson(l.id)));
-  const pool = Ls.flatMap(L => [...L.quiz, ...L.lectures.flatMap(l => l.questions || [])]);
-  const qs = shuffle(pool).slice(0, 15);
-  body.innerHTML = `<div class="panel">${labelGen}<p>امتحان تجريبي من ${qs.length} سؤالًا مختارة عشوائيًّا من بنك أسئلة شروح المقرر. يتغير مع كل محاولة.</p><div id="ex"></div><button class="btn ghost small" id="again">امتحان جديد</button></div>`;
-  quizBox(document.getElementById('ex'), qs, pct => { S.examsDone = (S.examsDone || 0) + 1; award(10 + Math.round(pct / 5)); (S.examLog ||= []).push({ oid: c.oid, pct, d: today() }); save(); });
-  document.getElementById('again').onclick = () => examView(body, P, c);
+  const pool = Ls.flatMap(lessonQs);
+  const studied = new Set(topicsOf(c).filter(w => S.topics[w.id]?.done && w.L).map(w => w.L.join(':')));
+  const log = (S.examLog || []).filter(e => e.oid === c.oid).slice(-5);
+  body.innerHTML = `<div class="panel">${labelGen}<h2>امتحان تجريبي</h2><p class="meta">أسئلة تدريبية مختارة من بنك أسئلة شروح المعيد لهذا المقرر (${pool.length} سؤالًا). هذا امتحان تدريبي من إعداد المعيد، وليس امتحانًا رسميًّا من الجامعة.</p>
+    <form id="exc" class="exc">
+      <label>عدد الأسئلة <select name="n">${[10, 15, 25, 40].filter((n, i) => i === 0 || n <= pool.length).map(n => `<option ${n === 15 ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+      <label>المدة <select name="m"><option value="0">دون توقيت</option><option value="15">15 دقيقة</option><option value="30" selected>30 دقيقة</option><option value="60">60 دقيقة</option></select></label>
+      <label>التغطية <select name="cov"><option value="all">كل المقرر</option>${studied.size ? '<option value="studied">ما درسته فقط</option>' : ''}<option value="miss">أخطائي في هذا المقرر</option></select></label>
+      <button class="btn small">ابدأ الامتحان</button></form>
+    ${log.length ? `<p class="meta">آخر نتائجك: ${log.map(e => `${e.pct}٪ (${e.d})`).join('، ')}</p>` : ''}
+    <div id="exbar" class="exbar" hidden></div><div id="ex"></div></div>`;
+  document.getElementById('exc').onsubmit = e => {
+    e.preventDefault(); const f = e.target; const n = +f.n.value, m = +f.m.value, cov = f.cov.value;
+    let src = pool;
+    if (cov === 'studied') src = pool.filter(q => q.__r[1] < 0 || studied.has(`${q.__r[0]}:${q.__r[1]}`));
+    if (cov === 'miss') src = pool.filter(q => S.miss?.[qKey(q)]);
+    if (!src.length) { document.getElementById('ex').innerHTML = '<p class="meta">لا أسئلة في هذه التغطية بعد.</p>'; return; }
+    const qs = shuffle(src).slice(0, n); f.hidden = true;
+    const ex = document.getElementById('ex'), bar = document.getElementById('exbar');
+    let finished = false;
+    const done = (pct, right, wrong) => {
+      if (finished) return; finished = true; clearInterval(examTimer); bar.hidden = true;
+      S.examsDone = (S.examsDone || 0) + 1; award(10 + Math.round(pct / 5)); (S.examLog ||= []).push({ oid: c.oid, pct, d: today(), n: qs.length }); save();
+      ex.insertAdjacentHTML('beforeend', `${wrong.length ? `<h3>مراجعة الأسئلة الخاطئة (${wrong.length})</h3><ol class="review">${wrong.map(q => `<li><b>${esc(q.q)}</b><br>الصواب: <bdi>${esc(q.options[q.answer])}</bdi><br><span class="meta">${esc(q.why)}</span></li>`).join('')}</ol>` : ''}<button class="btn small" id="again">امتحان جديد</button>`);
+      document.getElementById('again').onclick = () => examView(body, P, c);
+    };
+    quizBox(ex, qs, done);
+    if (m) {
+      const end = Date.now() + m * 60000; bar.hidden = false;
+      const tick = () => { const left = Math.max(0, end - Date.now()); bar.textContent = `الوقت المتبقي ${Math.floor(left / 60000)}:${String(Math.floor(left / 1000) % 60).padStart(2, '0')} · ${qs.length} سؤالًا`;
+        if (!left) { clearInterval(examTimer); ex.querySelectorAll('.q:not([data-done])').forEach(b => { b.dataset.done = 1; b.classList.add('unanswered'); });
+          const answered = ex.querySelectorAll('.opt.right, .opt.wrong').length; const right = [...ex.querySelectorAll('.q')].filter(b => b.querySelector('.opt.right.chosen')).length;
+          const sc = ex.querySelector('.score'); sc.hidden = false; sc.textContent = 'انتهى الوقت. الأسئلة التي لم تُجب عنها تُحسب خاطئة.';
+          const wrongQs = qs.filter((q, i) => { const b = ex.querySelectorAll('.q')[i]; return !b.querySelector('.opt.chosen.right'); });
+          done(Math.round((qs.length - wrongQs.length) * 100 / qs.length), qs.length - wrongQs.length, wrongQs); } };
+      tick(); examTimer = setInterval(tick, 1000);
+    }
+  };
 }
 
 /* ---------------- المفردة ---------------- */
@@ -403,7 +477,7 @@ export async function topicView(pid, oid, k) {
   ${lec ? `<div class="tutor" id="tutor">
       <button data-m="explain" class="on">الشرح</button><button data-m="simple">بإيجاز</button><button data-m="example">أعطني مثالًا</button><button data-m="summary">لخّص</button>
       <button data-m="listen">استمع</button><button data-m="cards">بطاقات</button><button data-m="terms">المصطلحات</button><button data-m="quiz">اختبرني</button><button data-m="harder">تمرين أصعب</button><button data-m="examprep">جهزني للامتحان</button>
-      <button data-m="ai" class="ai">اشرح بالعراقي / حاورني</button></div>
+      <button data-m="ask">اسأل عن المفردة</button><button data-m="ai" class="ai">اشرح بالعراقي / حاورني</button></div>
     <section class="panel"><div id="tb"></div></section>`
     : `<section class="panel gap"><h2>الشرح</h2><p>لم يُكتب بعد شرح لهذه المفردة في المعيد${c.lessons ? '، مع أن للمقرر شرحًا لمفردات أخرى' : ''}. المفردة أعلاه نص رسمي من الوثيقة، ولن نولّد لها شرحًا غير مراجَع.</p>
       ${terms.length ? `<h3>مصطلحات واردة في المفردة</h3><div class="grid">${terms.map(X.termCard).join('')}</div>` : ''}
@@ -413,26 +487,27 @@ export async function topicView(pid, oid, k) {
 
   bindRequest(); bindSay();
   const ms = document.getElementById('markSeen');
-  if (ms) ms.onclick = () => { if (!t.done) { t.done = today(); award(5); save(); } ms.textContent = 'درستها ✓'; };
+  if (ms) ms.onclick = () => { if (!t.done) { t.done = today(); schedule(t, null); award(5); save(); } ms.textContent = 'درستها ✓'; };
   if (!lec) return;
   const tb = document.getElementById('tb');
   const record = pct => {
     t.att = (t.att || 0) + 1; const firstMaster = (t.best || 0) < 80 && pct >= 80;
     t.best = Math.max(t.best || 0, pct); t.lastScore = pct;
     if (pct >= 60 && !t.done) { t.done = today(); award(5); }
+    schedule(t, pct);
     award(Math.round(pct / 10) + (firstMaster ? 20 : 0)); save();
   };
   const modes = {
     explain: () => { tb.innerHTML = `${labelGen}<h2>${esc(lec.title)}</h2>${lec.html}<p class="meta">هذه المحاضرة من شرح «${esc(L.title)}» في المعيد، وطابقناها بهذه المفردة الرسمية.</p>
       <button class="btn small" id="studied">${t.done ? 'درستها ✓' : 'أنهيت القراءة'}</button> <button class="btn ghost small" data-go="quiz">اختبر فهمك ←</button>`;
-      document.getElementById('studied').onclick = e => { if (!t.done) { t.done = today(); award(5); save(); } e.target.textContent = 'درستها ✓'; }; },
+      document.getElementById('studied').onclick = e => { if (!t.done) { t.done = today(); if (!t.sr) schedule(t, null); award(5); save(); } e.target.textContent = 'درستها ✓'; }; },
     simple: () => { tb.innerHTML = `${labelGen}<h2>الفكرة باختصار</h2>${firstP}${eqs.slice(0, 2).join('')}<p class="meta">للتفصيل اختر «الشرح».</p>`; },
     example: () => { tb.innerHTML = `${labelGen}<h2>أمثلة</h2>${exs.join('') || '<p class="meta">لا توجد أمثلة محلولة في شرح هذه المفردة؛ جرّب «اختبرني».</p>'}`; },
     summary: () => { tb.innerHTML = `${labelGen}<h2>ملخص للمراجعة</h2>${firstP}${keyterms.length ? `<h3>أهم ما فيها</h3><ul>${keyterms.map(k => `<li>${esc(k)}</li>`).join('')}</ul>` : ''}${eqs.length ? `<h3>العلاقات والقوانين</h3>${eqs.join('')}` : ''}`; },
     terms: () => { tb.innerHTML = terms.length ? `<div class="grid">${terms.map(X.termCard).join('')}</div>` : `<p class="meta">لم نجد في الترجمان مصطلحًا مطابقًا لنص المفردة. ${keyterms.length ? 'المفاهيم الأساسية في الشرح: ' + keyterms.map(esc).join('، ') : ''}</p>`; bindSay(tb); },
-    quiz: () => { const qs = lec.questions || []; if (!qs.length) { tb.innerHTML = '<p class="meta">لا أسئلة لهذه المحاضرة بعد؛ جرّب «تمرين أصعب».</p>'; return; }
+    quiz: () => { const qs = tagQs(L, w.L[1], lec.questions); if (!qs.length) { tb.innerHTML = '<p class="meta">لا أسئلة لهذه المحاضرة بعد؛ جرّب «تمرين أصعب».</p>'; return; }
       quizBox(tb, qs, pct => record(pct), { title: 'اختبر فهمك للمفردة' }); tb.insertAdjacentHTML('afterbegin', labelGen); },
-    harder: () => { const pool = L.quiz.concat(L.lectures.filter((_, j) => j !== w.L[1]).flatMap(l => l.questions || [])); const qs = shuffle(pool).slice(0, 4);
+    harder: () => { const pool = lessonQs(L).filter(q => q.__r[1] !== w.L[1]); const qs = shuffle(pool).slice(0, 4);
       quizBox(tb, qs, pct => { award(Math.round(pct / 10)); save(); }, { title: 'تمارين من بنك المقرر' }); tb.insertAdjacentHTML('afterbegin', labelGen); },
     listen: () => {
       const text = [lec.title, ...[...tmp.querySelectorAll('p, li, h4')].map(e => e.textContent)].join('. ').replace(/\s+/g, ' ');
@@ -469,6 +544,7 @@ export async function topicView(pid, oid, k) {
       draw();
     },
     examprep: () => { location.hash = `#/my/c/${pid}/${oid}/exam`; },
+    ask: () => { tb.innerHTML = askBox(); bindAsk(tb, { only: c.lessons.map(l => l.id), hint: w.t }); },
     ai: () => { tb.innerHTML = `<h2>المعيد الذكي (المحاورة الحرة)</h2><p>الشرح باللهجة العراقية، والمحاورة الحرة، وتصحيح إجاباتك المكتوبة، تحتاج نموذج ذكاء اصطناعي. هذه الخدمة لم تُفعَّل بعد لأن المنصة لا تشغّل خدمة مدفوعة دون موافقة صاحبها.</p>
       <p>إلى حين تفعيلها: استعمل الأدوات أعلاه، أو اطرح سؤالك على الزملاء والأساتذة في المنتدى.</p><a class="btn small" href="#/forum">اسأل في المنتدى</a>`; },
   };
@@ -486,24 +562,109 @@ export async function progressView() {
   const avg = attempted ? Math.round(all.filter(t => t.att).reduce((n, t) => n + t.best, 0) / attempted) : null;
   const days = new Set(all.flatMap(t => [t.seen, t.done].filter(Boolean)));
   X.view(`${X.pagenav('#/me', 'منهجي')}<h1>تقدمي</h1>
+  <div class="row-links"><a class="btn small" href="#/review">مراجعة أخطائي (${Object.keys(S.miss || {}).length})</a></div>
   <div class="stats4"><div><b>${S.xp}</b><small>نقطة خبرة</small></div><div><b>${S.streak.n}</b><small>أطول سلسلة حالية</small></div><div><b>${done}</b><small>مفردة مدروسة</small></div><div><b>${mastered}</b><small>مفردة متقنة</small></div></div>
   ${avg != null ? `<p class="meta">متوسط أفضل نتائجك في ${attempted} مفردة مختبرة: ${avg}٪. هذه المؤشرات تقيس ما أنجزته في المعيد فقط.</p>` : ''}
   ${p && cs.length ? `<section class="section"><h2>مقرراتي</h2>${cs.map(c => { const g = courseProgress(c); const ms = topicsOf(c).filter(w => (S.topics[w.id]?.best || 0) >= 80).length; return `<a class="prow" href="#/my/c/${p.prog}/${c.oid}"><span>${esc(c.name)}</span>${bar(g.pct)}<small>${g.done}/${g.total} مدروسة · ${ms} متقنة</small></a>`; }).join('')}</section>` : ''}
   <section class="section"><h2>إنجازاتي</h2><div class="achs">${ACH.map(([id, n, d]) => `<div class="ach ${S.ach.includes(id) ? 'got' : ''}"><b>${S.ach.includes(id) ? '🏅' : '🔒'} ${n}</b><small>${d}</small></div>`).join('')}</div></section>
   <section class="section"><h2>أيام التعلم</h2><p class="meta">تعلمت في ${days.size} يومًا مختلفًا.</p></section>
   <p class="meta">${forumReady ? 'تقدمك محفوظ في هذا المتصفح، ويُزامَن مع حسابك إذا سجلت الدخول من المنتدى فتجده على أي جهاز.' : 'تقدمك محفوظ في هذا المتصفح.'}</p>
-  <button class="btn ghost small" id="resetAll">مسح سجل تعلمي من هذا الجهاز</button>`, 'progress', 'تقدمي');
+  <section class="panel"><h2>بياناتي</h2><p class="meta">سجل تعلمك ملكك: صدّره ملفًّا، أو استورده على جهاز آخر، أو امسحه.</p>
+  <div class="row-links"><button class="btn ghost small" id="exp">تصدير سجلي (JSON)</button><label class="btn ghost small">استيراد سجل<input type="file" id="imp" accept="application/json" hidden></label>
+  <button class="btn ghost small" id="resetAll">مسح سجل تعلمي من هذا الجهاز</button>${forumReady ? '<button class="btn ghost small" id="delRemote">حذف نسختي المحفوظة في حسابي</button>' : ''}</div><p class="meta" id="dmsg"></p></section>`, 'progress', 'تقدمي');
+  const msg = t => document.getElementById('dmsg').textContent = t;
+  document.getElementById('exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = `almueed-${today()}.json`; a.click(); };
+  document.getElementById('imp').onchange = async e => { try { const d = JSON.parse(await e.target.files[0].text()); if (typeof d !== 'object' || !d || typeof d.topics !== 'object') throw 0; S = Object.assign(blank(), d); save(); progressView(); } catch { msg('الملف غير صالح.'); } };
+  const dr = document.getElementById('delRemote');
+  if (dr) dr.onclick = async () => { const u = await currentUser().catch(() => null); if (!u) return msg('لم تسجل الدخول، فلا نسخة محفوظة في حساب.'); if (!confirm('ستُحذف نسخة سجلك من حسابك نهائيًّا، ويبقى ما في هذا الجهاز. متابعة؟')) return; const { error } = await (await sb()).from('learning_state').delete().eq('user_id', u.id); msg(error ? 'تعذر الحذف.' : 'حُذفت نسختك من حسابك.'); };
   document.getElementById('resetAll').onclick = () => { if (confirm('سيُمسح سجل تعلمك من هذا الجهاز. هل أنت متأكد؟')) { const pr = S.profile; S = blank(); S.profile = pr; save(); progressView(); } };
 }
 
-/* ---------------- اسأل المعيد ---------------- */
-export async function askView() {
+/* ---------------- اسأل المعيد (بحث استرجاعي مجاني في الشروح المراجَعة) ---------------- */
+const STOP = new Set('في من على الى عن ما ماذا هل كيف لماذا متى اين هو هي هذا هذه ذلك تلك التي الذي الذين ان او ثم مع كل بين عند قد لا لم لن كان كانت يكون اي ايش شنو شلون ليش اشرح وضح عرف معنى ما هو ما هي the of and to in is are a an what how why'.split(' '));
+const anorm = s => String(s || '').toLowerCase().replace(/[ًٌٍَُِّْـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
+const stem = w => { w = w.replace(/^(وال|بال|فال|كال|لل|ال)/, ''); if (w.length > 4) w = w.replace(/^[وفبل](?=..)/, ''); if (w.length > 4) w = w.replace(/(ات|ون|ين|ها|هم|ية|يه)$/, ''); return w; };
+const toks = s => anorm(s).split(/[^a-z0-9ء-ي]+/).filter(w => w.length > 1 && !STOP.has(w)).map(stem).filter(w => w.length > 1);
+let PX = null;
+async function passages() {
+  if (PX) return PX;
+  const D = await X.load('data/passages.json');
+  const docs = D.p.map(([c, l, t]) => ({ c, l, t, k: new Set(toks(t)) }));
+  const df = new Map(); docs.forEach(d => d.k.forEach(w => df.set(w, (df.get(w) || 0) + 1)));
+  return PX = { D, docs, idf: w => Math.log(1 + docs.length / (1 + (df.get(w) || 0))) };
+}
+async function retrieve(q, only, n = 5) {
+  const { D, docs, idf } = await passages();
+  let qt = [...new Set(toks(q))]; if (!qt.length) return { D, hits: [] };
+  try { const G = await X.load('data/glossary.json'); const ql = q.toLowerCase(), qa = anorm(q);
+    G.terms.forEach(t => { const en = t.en.replace(/\s*\(.*\)/, '').toLowerCase(); if ((en.length > 3 && ql.includes(en)) || (anorm(t.ar).length > 3 && qa.includes(anorm(t.ar)))) qt.push(...toks(t.ar), ...toks(en)); });
+    qt = [...new Set(qt)]; } catch {}
+  const qn = anorm(q).replace(/\s+/g, ' ').trim();
+  const max = qt.reduce((a, w) => a + idf(w), 0);
+  const hits = [];
+  for (const d of docs) {
+    if (only && !only.includes(d.c)) continue;
+    let sc = 0, m = 0;
+    for (const w of qt) { if (d.k.has(w)) { sc += idf(w); m++; } else if (w.length >= 4) { for (const k of d.k) if (k.startsWith(w) || w.startsWith(k) && k.length >= 4) { sc += idf(w) * .6; m++; break; } } }
+    if (!m) continue;
+    if (qn.length > 6 && anorm(d.t).includes(qn)) sc += max;
+    hits.push({ d, sc: sc / max, m });
+  }
+  hits.sort((a, b) => b.sc - a.sc);
+  return { D, hits: hits.filter(h => h.sc >= .34).slice(0, n), qt };
+}
+function hl(text, qt) {
+  let h = esc(text);
+  const words = h.split(/(\s+)/);
+  return words.map(w => { const k = stem(anorm(w.replace(/[^\p{L}\p{N}]/gu, ''))); return k.length > 1 && qt.some(q => k === q || (q.length >= 4 && k.startsWith(q))) ? `<mark>${w}</mark>` : w; }).join('');
+}
+function askBox(ph = 'اكتب سؤالك: ما الفرق بين…؟ عرّف…؟ اشرح…') {
+  return `<form class="askf" id="askf"><input name="q" type="search" required maxlength="300" placeholder="${esc(ph)}" autocomplete="off"><button class="btn small">اسأل</button></form>
+  <p class="meta">يبحث المعيد في الشروح المكتوبة والمراجَعة على المنصة، ويعرض الفقرات الأقرب إلى سؤالك مع مصدرها. لا يولّد نصًّا جديدًا، فإن لم يجد جوابًا صرّح بذلك.</p><div id="askr"></div>`;
+}
+function bindAsk(root, { only = null, hint = '' } = {}) {
+  const f = root.querySelector('#askf'), out = root.querySelector('#askr');
+  if (hint) f.q.value = '';
+  f.onsubmit = async e => {
+    e.preventDefault(); const q = f.q.value.trim(); if (!q) return;
+    out.innerHTML = '<p class="meta">جارٍ البحث في الشروح…</p>';
+    const scope = only || (root.querySelector('#askScope')?.value === 'all' ? null : root.querySelector('#askScope')?.dataset.mine?.split(',').filter(Boolean)) || null;
+    let { D, hits, qt } = await retrieve(q, scope && scope.length ? scope : null); let widened = false;
+    if (!hits.length && scope && scope.length) { ({ D, hits, qt } = await retrieve(q, null)); widened = hits.length > 0; }
+    const G = await X.load('data/glossary.json'); const nq = anorm(q);
+    const terms = G.terms.filter(t => { const en = t.en.replace(/\s*\(.*\)/, '').toLowerCase(); return (en.length > 2 && nq.includes(en)) || (anorm(t.ar).length > 2 && nq.includes(anorm(t.ar))); }).slice(0, 3);
+    S.asks = (S.asks || 0) + 1; save();
+    out.innerHTML = (terms.length ? `<h3>في الترجمان</h3><div class="grid">${terms.map(X.termCard).join('')}</div>` : '')
+      + (hits.length ? `<h3>أقرب ما في الشروح إلى سؤالك</h3>${widened ? '<p class="meta">لم نجد جوابًا في شروح مقرراتك، فبحثنا في كل شروح المعيد.</p>' : ''}${labelGen}${hits.map(h => `<div class="hit"><p>${hl(h.d.t, qt)}</p><a class="meta" href="#/course/${h.d.c}/lectures?l=${h.d.l}">${esc(D.courses[h.d.c])} — ${esc(D.lectures[h.d.c][h.d.l])} ←</a></div>`).join('')}
+        <p class="meta">هذه فقرات مسترجعة كما هي من الشروح؛ اقرأ المحاضرة كاملة من الرابط لفهم السياق.</p>`
+        : `<div class="panel gap"><p>لم يجد المعيد في الشروح المتاحة${scope ? ' لمقرراتك' : ''} فقرة تجيب عن سؤالك. ${scope && !only ? 'جرّب البحث في كل الشروح، أو ' : ''}أعد صياغة السؤال بمصطلح المقرر، أو اطرحه على الزملاء والأساتذة.</p><a class="btn small" href="#/forum">اسأل في المنتدى</a></div>`);
+    bindSay(out);
+  };
+  if (hint && f.q.value) f.requestSubmit();
+}
+export async function askView(params = new URLSearchParams()) {
   const cs = await myCourses(); const p = S.profile;
-  const withL = cs.filter(c => c.lessons);
+  const mine = [...new Set(cs.flatMap(c => (c.lessons || []).map(l => l.id)))];
   X.view(`${X.pagenav('#/me', 'منهجي')}<h1>اسأل المعيد</h1>
-  <p>يعمل المعيد داخل كل مفردة من مفردات مقررك: يشرح، ويوجز، ويعطيك أمثلة، ويلخص، ويختبرك ويصحح لك ويبين سبب الخطأ، ويعطيك تمارين أصعب، ويجهزك بامتحان تجريبي. كل ذلك من شروح مقررك المراجَعة.</p>
-  ${p ? (withL.length ? `<h2>ابدأ من مقرر</h2><div class="grid">${withL.map(c => { const w = topicsOf(c).find(w => w.L && !S.topics[w.id]?.done) || topicsOf(c).find(w => w.L); return `<a class="card" href="#/my/t/${p.prog}/${c.oid}/${w.id}"><h3>${esc(c.name)}</h3><p class="meta">${esc(w.t.slice(0, 70))}</p></a>`; }).join('')}</div>` : `<p class="panel gap">لا يوجد شرح بعد لمقررات فصلك الحالي. يمكنك طلب الشرح من صفحة كل مقرر.</p>`) : `<a class="btn" href="#/start">أنشئ ملفك الدراسي أولًا</a>`}
-  <section class="panel"><h2>المحاورة الحرة</h2><p>الشرح باللهجة العراقية والمحاورة المفتوحة يحتاجان نموذج ذكاء اصطناعي، ولم يُفعَّل بعد. حين يُفعَّل سيعرف جامعتك وقسمك ومرحلتك ومقررك والمفردة التي تدرسها، وسيُعلَّم كل ما يولده بأنه غير رسمي.</p></section>`, 'ask', 'اسأل المعيد');
+  <section class="panel">${askBox()}
+  <label class="meta">نطاق البحث <select id="askScope" data-mine="${mine.join(',')}">${mine.length ? '<option value="mine">شروح مقرراتي</option>' : ''}<option value="all">كل شروح المعيد</option></select></label></section>
+  ${p && mine.length ? `<h2>أو ادرس من مفردات مقرراتك</h2><div class="grid">${cs.filter(c => c.lessons).map(c => { const w = topicsOf(c).find(w => w.L && !S.topics[w.id]?.done) || topicsOf(c).find(w => w.L); return w ? `<a class="card" href="#/my/t/${p.prog}/${c.oid}/${w.id}"><h3>${esc(c.name)}</h3><p class="meta">${esc(w.t.slice(0, 70))}</p></a>` : ''; }).join('')}</div>` : p ? '' : `<p><a class="btn" href="#/start">أنشئ ملفك الدراسي ليبحث المعيد في مقرراتك أولًا</a></p>`}
+  <section class="panel"><h2>المحاورة الحرة بالذكاء الاصطناعي</h2><p>الشرح باللهجة العراقية، وتصحيح الإجابات المكتوبة، والمحاورة المفتوحة، تحتاج نموذج ذكاء اصطناعي، وهو غير مفعّل لأن المنصة لا تشغّل خدمة مدفوعة. البحث أعلاه يعمل مجانًا ودون اتصال بأي خدمة خارجية.</p></section>`, 'ask', 'اسأل المعيد');
+  bindAsk(app);
+  const q0 = params.get('q'); if (q0) { app.querySelector('#askf').q.value = q0; app.querySelector('#askf').requestSubmit(); }
+}
+
+/* ---------------- مراجعة أخطائي ---------------- */
+export async function reviewView() {
+  const qs = await missedQs(12);
+  X.view(`${X.pagenav('#/me', 'منهجي')}<h1>مراجعة أخطائي</h1>
+  <p class="meta">أسئلة أخطأت فيها سابقًا، مرتبة بعدد مرات الخطأ. كل إجابة صحيحة تُنقص عدّاد السؤال، ويخرج من القائمة عند وصوله إلى الصفر.</p>
+  <div id="rv" class="panel"></div>`, 'progress', 'مراجعة أخطائي');
+  const el = document.getElementById('rv');
+  if (!qs.length) { el.innerHTML = '<p>لا أخطاء مسجلة الآن. حين تخطئ في اختبار أو امتحان تجريبي يظهر السؤال هنا لتعود إليه.</p><a class="btn small" href="#/me">عودة إلى منهجي</a>'; return; }
+  quizBox(el, qs, pct => { award(Math.round(pct / 10)); save(); el.insertAdjacentHTML('beforeend', '<button class="btn small" id="rvAgain">جولة أخرى</button>'); document.getElementById('rvAgain').onclick = reviewView; }, { title: `${qs.length} سؤالًا للمراجعة` });
+  el.querySelectorAll('.q').forEach((b, i) => b.querySelector('b').insertAdjacentHTML('afterend', `<small class="meta"> — ${esc(qs[i].__src)} · أخطأت فيه ${S.miss[qKey(qs[i])]?.n || 1} مرة</small>`));
+  el.insertAdjacentHTML('afterbegin', labelGen);
 }
 
 /* ---------------- الخدمات المساندة ---------------- */
@@ -516,7 +677,8 @@ export function servicesView() {
 export async function homeView() {
   const p = S.profile; const cs = p ? await myCourses() : [];
   const I = await idx();
-  const totalC = I.programmes.reduce((n, x) => n + x.courses, 0), totalW = I.programmes.reduce((n, x) => n + x.weeks, 0);
+  const sum = k => I.programmes.reduce((n, x) => n + (x[k] || 0), 0);
+  const totalC = sum('courses'), totalW = sum('weeks'), slots = sum('slots'), expl = sum('explained'), lessC = sum('lessons');
   const unis = new Set(I.programmes.map(x => x.university)).size;
   let lastHtml = '';
   if (S.last && p && p.prog === S.last.pid) { const c = cs.find(c => c.oid === S.last.oid); const w = c && c.weeks.find(w => w.id === S.last.k); if (w) lastHtml = `<a class="continue" href="#/my/t/${S.last.pid}/${S.last.oid}/${S.last.k}"><small>أكمل من حيث توقفت</small><b>${esc(w.t.slice(0, 90))}</b><span>${esc(c.name)}</span></a>`; }
@@ -527,12 +689,12 @@ export async function homeView() {
   </section>
   ${lastHtml}
   <div class="grid quick">
-    <a class="card" href="#/me"><div class="tile-icon">📚</div><h3>منهجي</h3><p>${p ? `${cs.length} مقررًا في فصلك` : 'مقررات قسمك ومرحلتك'}</p></a>
+    <a class="card" href="#/me"><div class="tile-icon">📚</div><h3>منهجي</h3><p>${p ? (cs.length ? `${cs.length} مقررًا في فصلك` : 'منهجك لم يُوثّق بعد، فاطلبه') : 'مقررات قسمك ومرحلتك'}</p></a>
     <a class="card" href="#/ask"><div class="tile-icon">🎓</div><h3>اسأل المعيد</h3><p>شرح واختبار وتلخيص لكل مفردة</p></a>
     <a class="card" href="#/progress"><div class="tile-icon">📈</div><h3>تقدمي</h3><p>${S.xp} نقطة · ${S.ach.length} إنجازًا</p></a>
     <a class="card" href="#/me"><div class="tile-icon">📝</div><h3>اختباراتي</h3><p>امتحانات تجريبية ومراجعة ذكية</p></a>
   </div>
-  <section class="panel coverage"><h2>قاعدة المناهج الوطنية</h2><p>نعرض فقط المفردات الرسمية الموثقة من وثائق الجامعات. المتوفر اليوم: ${totalC} مقررًا و${totalW} مفردة أسبوعية من ${I.programmes.length} برنامجًا في ${unis} جامعات، وتتسع القاعدة باستمرار. إذا لم يكن قسمك فيها بعدُ فاطلبه من «منهجي».</p></section>
+  <section class="panel coverage"><h2>قاعدة المناهج الوطنية</h2><p>نعرض فقط المفردات الرسمية الموثقة من وثائق الجامعات. المتوفر اليوم من ${I.programmes.length} برنامجًا في ${unis} جامعات: ${totalC} مقررًا، فيها ${totalW} سجلًّا من مفردات المحتوى التعليمي موزعة على ${slots} أسبوعًا تدريسيًّا.</p><p><b>جاهزية الشرح:</b> ${lessC} مقررًا له شرح من إعداد المعيد، و${expl} سجلًّا من ${totalW} مربوطًا بمحاضرة مشروحة (${Math.round(expl * 100 / totalW)}٪). المفردات الرسمية والشروح شيئان منفصلان، ونميّز بينهما في كل صفحة. وتتسع القاعدة باستمرار. إذا لم يكن قسمك فيها بعدُ فاطلبه من «منهجي».</p></section>
   <section class="section"><div class="section-head"><h2>خدمات جامعية مساندة</h2><a href="#/services">الكل ←</a></div>
   <div class="grid svc small">${[['#/glossary', '🔤', 'الترجمان'], ['#/tools', '🧮', 'الحاسبات'], ['#/national', '🎯', 'الكفاءة'], ['#/guides', '📜', 'التعليمات'], ['#/universities', '🏛️', 'الجامعات'], ['#/forum', '💬', 'المنتدى']].map(([h, i, t]) => `<a class="card" href="${h}"><div class="tile-icon">${i}</div><h3>${t}</h3></a>`).join('')}</div></section>`, 'home');
 }

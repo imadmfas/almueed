@@ -241,3 +241,6 @@ create policy "admin reads requests" on public.curriculum_requests for select to
 create policy "admin updates requests" on public.curriculum_requests for update to authenticated using ((select public.is_admin()));
 grant insert on public.curriculum_requests to anon, authenticated;
 grant select, update on public.curriculum_requests to authenticated;
+
+-- حذف الطالب نسخته المحفوظة من سجل التعلم (حق حذف البيانات)
+create policy "own state delete" on public.learning_state for delete to authenticated using (user_id = (select auth.uid()));

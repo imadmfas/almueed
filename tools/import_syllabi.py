@@ -114,8 +114,10 @@ for p in progs.values():
     body = {k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": courses}
     (out_dir / f"{p['id']}.json").write_text(json.dumps(body, ensure_ascii=False, indent=0), encoding="utf8")
     index.append({k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": len(courses), "weeks": sum(len(c["weeks"]) for c in courses), "lessons": sum(1 for c in courses if c.get("lessons")),
+       "explained": sum(1 for c in courses for w in c["weeks"] if w.get("L")), "slots": len({(c["oid"], w["w"]) for c in courses for w in c["weeks"]}),
        "systems": sorted({c["system"] for c in courses if c["system"]}),
        "periods": [{"stage": st, "semester": se, "courses": n} for (st, se), n in sorted(collections.Counter((c["stage"], c["semester"]) for c in courses).items())]})
 index.sort(key=lambda x: (x["department"], x["university"], x["year"]), reverse=False)
 (out_dir / "index.json").write_text(json.dumps({"source": "السجل الوطني للمناهج الجامعية العراقية (INCR) — الصفوف المعتمدة فقط", "programmes": index}, ensure_ascii=False, indent=1), encoding="utf8")
-print(f"{sum(x['lessons'] for x in index)} مقررًا مربوطًا بشرح، {len(index)} برنامجًا، {sum(x['courses'] for x in index)} مقررًا، {sum(x['weeks'] for x in index)} موضوعًا أسبوعيًّا ← {out_dir}")
+print(f"{sum(x['lessons'] for x in index)} مقررًا مربوطًا بشرح، {len(index)} برنامجًا، {len({x['university'] for x in index})} جامعات، {sum(x['courses'] for x in index)} مقررًا، {sum(x['weeks'] for x in index)} سجل محتوى، {sum(x['slots'] for x in index)} أسبوعًا تدريسيًّا مميزًا، {sum(x['explained'] for x in index)} سجلًّا له شرح ← {out_dir}")
+import subprocess, sys as _s; subprocess.run([_s.executable, "tools/build_passages.py"], check=True)

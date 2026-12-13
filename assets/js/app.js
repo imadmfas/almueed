@@ -1,6 +1,6 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797162081';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, servicesView, homeView, renderRequestsAdmin, pullRemote } from './learn.js?v=1797162081';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797164410';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, servicesView, homeView, renderRequestsAdmin, pullRemote } from './learn.js?v=1797164410';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -19,7 +19,7 @@ const store = {
   set(k, v) { try { localStorage.setItem('almueed:' + k, JSON.stringify(v)); } catch {} }
 };
 async function load(path) {
-  if (!cache[path]) cache[path] = fetch(path + (VER ? '?v=' + VER : '')).then(r => { if (!r.ok) throw new Error(path); return r.json(); });
+  if (!cache[path]) cache[path] = fetch(path + (VER ? '?v=' + VER : '')).then(r => { if (!r.ok) throw new Error(path); return r.json(); }).catch(e => { delete cache[path]; throw e; });
   return cache[path];
 }
 const structure = () => load('data/structure.json');
@@ -31,7 +31,7 @@ const directory = () => load('data/directory.json');
 const syllabi = () => load('data/syllabi/index.json');
 const syllabus = id => load(`data/syllabi/${id}.json`);
 const TRACK = { theoretical: 'نظري', practical: 'عملي', mixed: 'نظري وعملي', weekly: '', unit: 'وحدة', lecture_topic: 'نظري', laboratory_activity: 'عملي', practical_topic: 'عملي', teaching_week: '', teaching_unit: 'وحدة', revision: 'مراجعة', examination: 'امتحان' };
-const sylCard = p => `<a class="card" href="#/syl/${p.id}"><span class="pill">مفردات موثقة · <bdi class="ltr">${esc(p.year)}</bdi></span><h3>${esc(p.department)}</h3><p>${esc(p.university)} — ${esc(p.college)}<br>${cnt(p.courses, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])} · ${cnt(p.weeks, ['موضوع واحد', 'موضوعان', 'موضوعات', 'موضوعًا'])} أسبوعيًّا${p.lessons ? `<br><b>${cnt(p.lessons, ['مقرر مشروح', 'مقرران مشروحان', 'مقررات مشروحة', 'مقررًا مشروحًا'])}</b>` : ''}</p></a>`;
+const sylCard = p => `<a class="card" href="#/syl/${p.id}"><span class="pill">مفردات موثقة · <bdi class="ltr">${esc(p.year)}</bdi></span><h3>${esc(p.department)}</h3><p>${esc(p.university)} — ${esc(p.college)}<br>${cnt(p.courses, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])} · ${cnt(p.weeks, ['سجل محتوى واحد', 'سجلا محتوى', 'سجلات محتوى', 'سجلًّا للمحتوى'])}${p.explained ? ` (${Math.round(p.explained * 100 / p.weeks)}٪ مشروح)` : ''}${p.lessons ? `<br><b>${cnt(p.lessons, ['مقرر مشروح', 'مقرران مشروحان', 'مقررات مشروحة', 'مقررًا مشروحًا'])}</b>` : ''}</p></a>`;
 async function sylSection(filter, title = 'المفردات الأسبوعية الموثقة') {
   let idx; try { idx = await syllabi(); } catch { return ''; }
   const list = idx.programmes.filter(filter);
@@ -173,7 +173,7 @@ async function common() {
   ${s.explainedOther ? `<section class="section"><h2>مقررات مشروحة في تخصصات أخرى</h2><div class="grid">${(await Promise.all(s.explainedOther.map(course))).map(courseCard).join('')}</div></section>` : ''}`, 'common', 'المواد المشتركة');
 }
 
-async function courseView(id, tab = 'lectures') {
+async function courseView(id, tab = 'lectures', openL = 0) {
   let c;
   try { c = await course(id); } catch { return notFound(); }
   const g = await glossary();
@@ -196,8 +196,9 @@ async function courseView(id, tab = 'lectures') {
     history.replaceState(null, '', `#/course/${id}/${k}`);
     if (k === 'syllabus') body.innerHTML = `<div class="card"><ol>${c.syllabus.map(x => `<li>${esc(x)}</li>`).join('')}</ol>${c.syllabusSource ? `<p class="meta">المصدر: ${esc(c.syllabusSource)}</p>` : ''}</div>`;
     if (k === 'lectures') {
-      body.innerHTML = c.lectures.map((l, i) => `<details class="lecture" ${i === 0 ? 'open' : ''}><summary><span class="num">${i + 1}</span>${esc(l.title)}</summary><div class="body">${l.html}${l.questions ? `<h4>أسئلة المحاضرة</h4><div data-lq="${i}"></div>` : ''}</div></details>`).join('');
+      body.innerHTML = c.lectures.map((l, i) => `<details class="lecture" id="lec${i}" ${i === openL ? 'open' : ''}><summary><span class="num">${i + 1}</span>${esc(l.title)}</summary><div class="body">${l.html}${l.questions ? `<h4>أسئلة المحاضرة</h4><div data-lq="${i}"></div>` : ''}</div></details>`).join('');
       body.querySelectorAll('[data-lq]').forEach(d => quiz(d, { id: `${c.id}-l${d.dataset.lq}`, quiz: c.lectures[+d.dataset.lq].questions }));
+      if (openL) setTimeout(() => document.getElementById('lec' + openL)?.scrollIntoView({ block: 'start' }), 50);
     }
     if (k === 'quiz') quiz(body, c);
     if (k === 'terms') body.innerHTML = `<div class="grid">${terms.map(termCard).join('')}</div>`;
@@ -556,10 +557,11 @@ async function route() {
       case 'me': return await dashboardView();
       case 'my': return p[1] === 'c' ? await courseEnv(p[2], p[3], p[4]) : await topicView(p[2], p[3], p[4]);
       case 'progress': return await progressView();
-      case 'ask': return await askView();
+      case 'ask': return await askView(params);
+      case 'review': return await reviewView();
       case 'services': return servicesView();
       case 'common': return await common();
-      case 'course': return await courseView(p[1], p[2]);
+      case 'course': return await courseView(p[1], p[2], +(params.get('l') || 0));
       case 'glossary': return await glossaryView(params);
       case 'guides': return await guidesView();
       case 'guide': return await guideView(p[1]);

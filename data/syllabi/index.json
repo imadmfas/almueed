@@ -10,6 +10,8 @@
    "courses": 3,
    "weeks": 37,
    "lessons": 3,
+   "explained": 30,
+   "slots": 37,
    "systems": [
     "bologna"
    ],
@@ -40,6 +42,8 @@
    "courses": 3,
    "weeks": 52,
    "lessons": 3,
+   "explained": 52,
+   "slots": 52,
    "systems": [
     "annual"
    ],
@@ -65,6 +69,8 @@
    "courses": 7,
    "weeks": 190,
    "lessons": 7,
+   "explained": 173,
+   "slots": 104,
    "systems": [],
    "periods": [
     {
@@ -88,6 +94,8 @@
    "courses": 10,
    "weeks": 66,
    "lessons": 10,
+   "explained": 66,
+   "slots": 66,
    "systems": [],
    "periods": [
     {
@@ -111,6 +119,8 @@
    "courses": 18,
    "weeks": 261,
    "lessons": 18,
+   "explained": 222,
+   "slots": 261,
    "systems": [
     "annual"
    ],
@@ -136,6 +146,8 @@
    "courses": 44,
    "weeks": 507,
    "lessons": 43,
+   "explained": 448,
+   "slots": 44,
    "systems": [],
    "periods": [
     {
@@ -189,6 +201,8 @@
    "courses": 1,
    "weeks": 16,
    "lessons": 1,
+   "explained": 12,
+   "slots": 16,
    "systems": [],
    "periods": [
     {
@@ -207,6 +221,8 @@
    "courses": 37,
    "weeks": 619,
    "lessons": 37,
+   "explained": 551,
+   "slots": 529,
    "systems": [
     "bologna"
    ],
@@ -262,6 +278,8 @@
    "courses": 27,
    "weeks": 474,
    "lessons": 27,
+   "explained": 422,
+   "slots": 322,
    "systems": [],
    "periods": [
     {
@@ -305,6 +323,8 @@
    "courses": 27,
    "weeks": 474,
    "lessons": 27,
+   "explained": 422,
+   "slots": 322,
    "systems": [],
    "periods": [
     {
@@ -348,6 +368,8 @@
    "courses": 18,
    "weeks": 332,
    "lessons": 18,
+   "explained": 317,
+   "slots": 239,
    "systems": [],
    "periods": [
     {
@@ -381,6 +403,8 @@
    "courses": 26,
    "weeks": 453,
    "lessons": 26,
+   "explained": 440,
+   "slots": 344,
    "systems": [],
    "periods": [
     {
@@ -424,6 +448,8 @@
    "courses": 14,
    "weeks": 380,
    "lessons": 14,
+   "explained": 341,
+   "slots": 202,
    "systems": [
     "bologna"
    ],
