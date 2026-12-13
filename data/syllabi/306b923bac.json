@@ -21,115 +21,197 @@
 "w": "2",
 "t": "عصر التأليف وظهور قضايا نقدية كبيرة )(محاضرة تمهيدية",
 "k": "weekly",
-"id": "83a82bc8dbf5"
+"id": "83a82bc8dbf5",
+"L": [
+"arabic-old-criticism",
+0
+]
 },
 {
 "w": "3",
 "t": "الطبقات الشعرية عند ابن سالم",
 "k": "weekly",
-"id": "875808e76890"
+"id": "875808e76890",
+"L": [
+"arabic-old-criticism",
+0
+]
 },
 {
 "w": "5",
 "t": "الجاحظ",
 "k": "weekly",
-"id": "58aeb4a4c4cf"
+"id": "58aeb4a4c4cf",
+"L": [
+"arabic-old-criticism",
+1
+]
 },
 {
 "w": "6",
 "t": "ما أسسه ابن قتيبة على قضية اللفظ والمعنى بتقسيمه لمستويات جودة الشعر",
 "k": "weekly",
-"id": "38072a25ca1c"
+"id": "38072a25ca1c",
+"L": [
+"arabic-old-criticism",
+2
+]
 },
 {
 "w": "7",
 "t": "محاضرات تطبيقية على قضية اللفظ والمعنى",
 "k": "weekly",
-"id": "1f2c95732ab6"
+"id": "1f2c95732ab6",
+"L": [
+"arabic-old-criticism",
+3
+]
 },
 {
 "w": "8",
 "t": "مسألة السرقات الشعرية",
 "k": "weekly",
-"id": "3a8627a98760"
+"id": "3a8627a98760",
+"L": [
+"arabic-old-criticism",
+4
+]
 },
 {
 "w": "9",
 "t": "محاضرات تطبيقية على السرقات الشعرية",
 "k": "weekly",
-"id": "e382c6b324b8"
+"id": "e382c6b324b8",
+"L": [
+"arabic-old-criticism",
+4
+]
 },
 {
 "w": "10",
 "t": "منهج الموازنة عند الآمدي",
 "k": "weekly",
-"id": "ba55eef34fc2"
+"id": "ba55eef34fc2",
+"L": [
+"arabic-old-criticism",
+5
+]
 },
 {
 "w": "11",
 "t": "محاضرات تطبيقية على موازنة الآمدي",
 "k": "weekly",
-"id": "4eb11e8427ee"
+"id": "4eb11e8427ee",
+"L": [
+"arabic-old-criticism",
+5
+]
 },
 {
 "w": "12",
 "t": "عمود الشعر والصراع بين القديم والحديث ابن قتيبة والجرجاني والآمدي",
 "k": "weekly",
-"id": "55b971be71d0"
+"id": "55b971be71d0",
+"L": [
+"arabic-old-criticism",
+5
+]
 },
 {
 "w": "13",
 "t": "قضية البديع عند ابن معتز",
 "k": "weekly",
-"id": "cf784281ed7b"
+"id": "cf784281ed7b",
+"L": [
+"arabic-old-criticism",
+6
+]
 },
 {
 "w": "16–17",
 "t": "مفهوم الوحدة في القصيدة عند ابن طباطبا",
 "k": "weekly",
-"id": "6858839857d9"
+"id": "6858839857d9",
+"L": [
+"arabic-old-criticism",
+7
+]
 },
 {
 "w": "18",
 "t": "محاضرات تطبيقية على مفهوم الوحدة في القصيدة",
 "k": "weekly",
-"id": "13e0d617d587"
+"id": "13e0d617d587",
+"L": [
+"arabic-old-criticism",
+7
+]
 },
 {
 "w": "19",
 "t": "ابن رشيق القيرواني والنظرة المتكاملة للشعر",
 "k": "weekly",
-"id": "587e28e2eb43"
+"id": "587e28e2eb43",
+"L": [
+"arabic-old-criticism",
+3
+]
 },
 {
 "w": "20",
 "t": "محاضرة تطبيقية وفق منظور ابن رشيق القيرواني",
 "k": "weekly",
-"id": "94a3e75783b1"
+"id": "94a3e75783b1",
+"L": [
+"arabic-old-criticism",
+3
+]
 },
 {
 "w": "24",
 "t": "محاضرة تطبيقية آلراء ابن خلدون",
 "k": "weekly",
-"id": "6ed64e9434f3"
+"id": "6ed64e9434f3",
+"L": [
+"arabic-old-criticism",
+9
+]
 },
 {
 "w": "25",
 "t": "العلاقة بين النقد اليون اني والنقد العربي",
 "k": "weekly",
-"id": "fb92c1311f7e"
+"id": "fb92c1311f7e",
+"L": [
+"arabic-old-criticism",
+9
+]
 },
 {
 "w": "27",
 "t": "منهاج البلغاء وسراج الأدباء لحازم القرطاجني",
 "k": "weekly",
-"id": "31b0e7b00ac4"
+"id": "31b0e7b00ac4",
+"L": [
+"arabic-old-criticism",
+9
+]
 },
 {
 "w": "28",
 "t": "محاضرة تطبيقية عن مفهوم الشعر عند قدامة بن جعفر",
 "k": "weekly",
-"id": "a6a2d995001b"
+"id": "a6a2d995001b",
+"L": [
+"arabic-old-criticism",
+8
+]
+}
+],
+"lessons": [
+{
+"id": "arabic-old-criticism",
+"title": "النقد العربي القديم"
 }
 ]
 },
@@ -149,133 +231,227 @@
 "w": "4",
 "t": "القرآن كالم هللا تعالى",
 "k": "weekly",
-"id": "b62a1925bacd"
+"id": "b62a1925bacd",
+"L": [
+"quran-text-analysis",
+0
+]
 },
 {
 "w": "5",
 "t": "النظم القرآني الخاص",
 "k": "weekly",
-"id": "8ea94d93254c"
+"id": "8ea94d93254c",
+"L": [
+"quran-text-analysis",
+0
+]
 },
 {
 "w": "6",
 "t": "نظرية السياق القرآني",
 "k": "weekly",
-"id": "8359114309c1"
+"id": "8359114309c1",
+"L": [
+"quran-text-analysis",
+0
+]
 },
 {
 "w": "7",
 "t": "قوانين تحليل النص القرآني القانون ألول",
 "k": "weekly",
-"id": "4af2edee351f"
+"id": "4af2edee351f",
+"L": [
+"quran-text-analysis",
+1
+]
 },
 {
 "w": "8",
 "t": "القانون الثاني",
 "k": "weekly",
-"id": "2f9913035121"
+"id": "2f9913035121",
+"L": [
+"quran-text-analysis",
+1
+]
 },
 {
 "w": "9",
 "t": "القانون الثالث",
 "k": "weekly",
-"id": "fd9a3792bd8b"
+"id": "fd9a3792bd8b",
+"L": [
+"quran-text-analysis",
+1
+]
 },
 {
 "w": "10",
 "t": "القانون الرابع",
 "k": "weekly",
-"id": "77da495a965c"
+"id": "77da495a965c",
+"L": [
+"quran-text-analysis",
+1
+]
 },
 {
 "w": "11",
 "t": "القانون الخامس",
 "k": "weekly",
-"id": "2ce84387b6f3"
+"id": "2ce84387b6f3",
+"L": [
+"quran-text-analysis",
+1
+]
 },
 {
 "w": "12",
 "t": "مقدمة تعريفية عن سورة الكهف",
 "k": "weekly",
-"id": "f3dc90ef55ca"
+"id": "f3dc90ef55ca",
+"L": [
+"quran-text-analysis",
+2
+]
 },
 {
 "w": "14",
 "t": "تحليل سورة الكهف الآيات1 - 8",
 "k": "weekly",
-"id": "e1bc93528033"
+"id": "e1bc93528033",
+"L": [
+"quran-text-analysis",
+3
+]
 },
 {
 "w": "15",
 "t": "تحليل سورة الكهف الآيات9 - 26",
 "k": "weekly",
-"id": "beb00f76a50c"
+"id": "beb00f76a50c",
+"L": [
+"quran-text-analysis",
+4
+]
 },
 {
 "w": "16",
 "t": "تحليل سورة الكهف الآيات27 - 31",
 "k": "weekly",
-"id": "3be9fdcbdae9"
+"id": "3be9fdcbdae9",
+"L": [
+"quran-text-analysis",
+4
+]
 },
 {
 "w": "17",
 "t": "تحليل سورة الكهف الآيات32 - 44",
 "k": "weekly",
-"id": "624379864a0d"
+"id": "624379864a0d",
+"L": [
+"quran-text-analysis",
+5
+]
 },
 {
 "w": "18",
 "t": "تحليل سورة الكهف الآيات45 - 49",
 "k": "weekly",
-"id": "3cf5a32aa4bb"
+"id": "3cf5a32aa4bb",
+"L": [
+"quran-text-analysis",
+5
+]
 },
 {
 "w": "19",
 "t": "تحليل سورة الكهف الآيات50 - 54",
 "k": "weekly",
-"id": "fb50a96af8b6"
+"id": "fb50a96af8b6",
+"L": [
+"quran-text-analysis",
+6
+]
 },
 {
 "w": "20",
 "t": "تحليل سورة الكهف الآيات55 - 59",
 "k": "weekly",
-"id": "2d4a21826a6c"
+"id": "2d4a21826a6c",
+"L": [
+"quran-text-analysis",
+6
+]
 },
 {
 "w": "22",
 "t": "تحليل سورة الكهف مفاهيم تحليلية في سور الكهف",
 "k": "weekly",
-"id": "a57a1de1e8b4"
+"id": "a57a1de1e8b4",
+"L": [
+"quran-text-analysis",
+7
+]
 },
 {
 "w": "23",
 "t": "تحليل سورة الكهف مفاهيم تحليلية في سورة الكهف",
 "k": "weekly",
-"id": "5e74e2fd235e"
+"id": "5e74e2fd235e",
+"L": [
+"quran-text-analysis",
+7
+]
 },
 {
 "w": "24",
 "t": "تحليل سورة الكهف مفهوم الارتباط الداللي بين آيات سورة الكهف",
 "k": "weekly",
-"id": "e6cb5eb9dd28"
+"id": "e6cb5eb9dd28",
+"L": [
+"quran-text-analysis",
+7
+]
 },
 {
 "w": "26",
 "t": "تحليل سورة الكهف مفهوم الارتباط النصي بين آيات سورة الكهف",
 "k": "weekly",
-"id": "5dfc5ff215bd"
+"id": "5dfc5ff215bd",
+"L": [
+"quran-text-analysis",
+7
+]
 },
 {
 "w": "27",
 "t": "تحليل سورة الكهف الآيات60 - 82",
 "k": "weekly",
-"id": "32072b9c9cd4"
+"id": "32072b9c9cd4",
+"L": [
+"quran-text-analysis",
+8
+]
 },
 {
 "w": "28",
 "t": "تحليل سورة الكهف الآيات83 - 110",
 "k": "weekly",
-"id": "5e6298ef5b8d"
+"id": "5e6298ef5b8d",
+"L": [
+"quran-text-analysis",
+9
+]
+}
+],
+"lessons": [
+{
+"id": "quran-text-analysis",
+"title": "تحليل النص القرآني: سورة الكهف"
 }
 ]
 },
@@ -295,67 +471,117 @@
 "w": "2",
 "t": "حكم حذف اداة النداء الجمع بين أداة النداء وأل أسماء الزمت النداء",
 "k": "weekly",
-"id": "05a9178fc9fd"
+"id": "05a9178fc9fd",
+"L": [
+"nahw-taysir",
+0
+]
 },
 {
 "w": "5",
 "t": "أحكام ترخيم المنادى",
 "k": "weekly",
-"id": "eaa59d1bdef2"
+"id": "eaa59d1bdef2",
+"L": [
+"nahw-taysir",
+1
+]
 },
 {
 "w": "6",
 "t": "الاستغاثة+ الندبة",
 "k": "weekly",
-"id": "0fc5e3e7da11"
+"id": "0fc5e3e7da11",
+"L": [
+"nahw-taysir",
+2
+]
 },
 {
 "w": "9",
 "t": "اسلوب الشرط",
 "k": "weekly",
-"id": "15cf1f8fce35"
+"id": "15cf1f8fce35",
+"L": [
+"nahw-taysir",
+4
+]
 },
 {
 "w": "10",
 "t": "تكملة اسلوب الشرط",
 "k": "weekly",
-"id": "8dc94174b70a"
+"id": "8dc94174b70a",
+"L": [
+"nahw-taysir",
+5
+]
 },
 {
 "w": "11",
 "t": "اسلوب النفي",
 "k": "weekly",
-"id": "75bcc4c986c5"
+"id": "75bcc4c986c5",
+"L": [
+"nahw-taysir",
+6
+]
 },
 {
 "w": "12",
 "t": "تكملة اسلوب النفي",
 "k": "weekly",
-"id": "acefc770e709"
+"id": "acefc770e709",
+"L": [
+"nahw-taysir",
+7
+]
 },
 {
 "w": "13",
 "t": "الممنوع من الصرف",
 "k": "weekly",
-"id": "4b1dde50dc5f"
+"id": "4b1dde50dc5f",
+"L": [
+"nahw-taysir",
+8
+]
 },
 {
 "w": "16",
 "t": "الجمل وانواعها واعرابه",
 "k": "weekly",
-"id": "417ae1407582"
+"id": "417ae1407582",
+"L": [
+"nahw-taysir",
+9
+]
 },
 {
 "w": "17",
 "t": "الجملة الاسمية والجملة الفعلية",
 "k": "weekly",
-"id": "47f72b396c38"
+"id": "47f72b396c38",
+"L": [
+"nahw-taysir",
+9
+]
 },
 {
 "w": "19",
 "t": "الاجمل وانواعها واعرابه",
 "k": "weekly",
-"id": "2f2b79cc4e5a"
+"id": "2f2b79cc4e5a",
+"L": [
+"nahw-taysir",
+9
+]
+}
+],
+"lessons": [
+{
+"id": "nahw-taysir",
+"title": "النحو وتيسيره"
 }
 ]
 }

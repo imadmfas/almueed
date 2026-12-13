@@ -241,3 +241,4 @@ pre.code{direction:ltr;text-align:left;background:#14233c;color:#f7f3ea;border-r
 .flash .back{background:var(--surface-2);transform:rotateY(180deg)}
 .flash.flipped .front{transform:rotateY(180deg)}.flash.flipped .back{transform:rotateY(360deg)}
 @media (max-width:600px){.tutor{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;top:56px;margin-inline:-18px;padding-inline:18px}.tutor button{flex:none;white-space:nowrap}}
+.refs{font-size:.88rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:12px;line-height:1.9}.refs a{color:var(--accent)}
