@@ -12,6 +12,7 @@ import json, sys, re, pathlib, hashlib, collections
 import openpyxl
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from course_names_ar import ar_name
+from text_fix import fix as fix_text
 
 # مطابقة أسماء INCR غير العربية أو المختلفة بأسماء دليل القبول المركزي
 MAP = {
@@ -42,7 +43,7 @@ for r in rows[1:]:
         "code": clean(g(r, "course_code")), "stage": clean(g(r, "academic_stage")), "semester": clean(g(r, "semester")),
         "system": clean(g(r, "academic_system")), "source": clean(g(r, "source_url")), "page": clean(g(r, "source_page")),
         "weeks": []})
-    topic = clean(g(r, "topic_normalized")) or clean(g(r, "topic_raw"))
+    topic = fix_text(clean(g(r, "topic_normalized")) or clean(g(r, "topic_raw")))
     if not topic:
         continue
     wk, we = clean(g(r, "week_number")), clean(g(r, "week_end"))

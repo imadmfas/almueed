@@ -1821,47 +1821,47 @@
 "weeks": [
 {
 "w": "1",
-"t": "Introducwon to Operawng Systems Operawng System Architectures, Definition, Two views of operating system, Evolution of operating system, Types of OS",
+"t": "Introduction to Operating Systems Operating System Architectures, Definition, Two views of operating system, Evolution of operating system, Types of OS",
 "k": "theoretical"
 },
 {
 "w": "1",
-"t": "Lab 1: Introducwon to Demonstrawon of basic Linux Commands",
+"t": "Lab 1: Introduction to Demonstration of basic Linux Commands",
 "k": "practical"
 },
 {
 "w": "2",
-"t": "System Call, Handling System Calls, System Programs, Operawng System Structures, The Shell, Open Source Operawng Systems",
+"t": "System Call, Handling System Calls, System Programs, Operating System Structures, The Shell, Open Source Operating Systems",
 "k": "theoretical"
 },
 {
 "w": "2",
-"t": "Lab 2: Process creawon and terminawon, thread creawon and terminawon",
+"t": "Lab 2: Process creation and termination, thread creation and termination",
 "k": "practical"
 },
 {
 "w": "3",
-"t": "Process vs Program, Mulwprogramming, Process Model, Process States, Process Control Block. Threads, Thread vs Process, User and Kernel Space Threads. Inter Process Communicawon, Race Condiwon, Criwcal Secwon",
+"t": "Process vs Program, Multiprogramming, Process Model, Process States, Process Control Block. Threads, Thread vs Process, User and Kernel Space Threads. Inter Process Communication, Race Condition, Criwcal Section",
 "k": "theoretical"
 },
 {
 "w": "3",
-"t": "Lab 3: Simulawon of IPC techniques",
+"t": "Lab 3: Simulation of IPC techniques",
 "k": "practical"
 },
 {
 "w": "4",
-"t": "Implemenwng Mutual Exclusion: Mutual Exclusion with Busy Waiwng (Disabling Interrupts, Lock Variables, Strict Alterawon, Peterson’s Soluwon, Test and Set Lock), Sleep and Wakeup, Semaphore, Monitors, Message Passing, Classical IPC problems: Producer Consumer, Sleeping Barber, Dining Philosopher Problem.",
+"t": "Implementing Mutual Exclusion: Mutual Exclusion with Busy Waiting (Disabling Interrupts, Lock Variables, Strict Alteration, Peterson’s Solution, Test and Set Lock), Sleep and Wakeup, Semaphore, Monitors, Message Passing, Classical IPC problems: Producer Consumer, Sleeping Barber, Dining Philosopher Problem.",
 "k": "theoretical"
 },
 {
 "w": "4",
-"t": "Lab 4: Simulawon process Scheduling algorithms",
+"t": "Lab 4: Simulation process Scheduling algorithms",
 "k": "practical"
 },
 {
 "w": "5",
-"t": "Process Scheduling: Goals, Batch System Scheduling (First-Come First-Served, Shortest Job First, Shortest Remaining Time Next), Interacwve System Scheduling (Round-Robin Scheduling, Priority Scheduling, Mulwple Queues), Overview of Real Time System Scheduling.",
+"t": "Process Scheduling: Goals, Batch System Scheduling (First-Come First-Served, Shortest Job First, Shortest Remaining Time Next), Interactive System Scheduling (Round-Robin Scheduling, Priority Scheduling, Multiple Queues), Overview of Real Time System Scheduling.",
 "k": "theoretical"
 },
 {
@@ -1871,7 +1871,7 @@
 },
 {
 "w": "6",
-"t": "Introducwon, Deadlock Characterizawon, Preemptable and Non-preemptable Resources, Resource – Allocawon Graph, Condiwons for Deadlock.",
+"t": "Introduction, Deadlock Characterization, Preemptable and Non-preemptable Resources, Resource – Allocation Graph, Conditions for Deadlock.",
 "k": "theoretical"
 },
 {
@@ -1886,7 +1886,7 @@
 },
 {
 "w": "8",
-"t": "Handling Deadlocks: Ostrich Algorithm, Deadlock prevenwon, Deadlock Avoidance, Deadlock Detecwon (For Single and Mulwple Resource Instances), Recovery From Deadlock (Through Preempwon and Rollback. Introducwon, Monoprogramming vs. Mulw- programming, Modelling Mulwprogramming, Mulwprogramming with •xed and variable parwwons, Relocawon and Protecwon. Memory management (Bitmaps & Linked-list), Memory Allocawon Strategies.",
+"t": "Handling Deadlocks: Ostrich Algorithm, Deadlock prevention, Deadlock Avoidance, Deadlock Detection (For Single and Multiple Resource Instances), Recovery From Deadlock (Through Preemption and Rollback. Introduction, Monoprogramming vs. Multi- programming, Modelling Multiprogramming, Multiprogramming with •xed and variable parwtions, Relocation and Protection. Memory management (Bitmaps & Linked-list), Memory Allocation Strategies.",
 "k": "theoretical"
 },
 {
@@ -1901,17 +1901,17 @@
 },
 {
 "w": "10",
-"t": "Concept of Segmentawon: Need of Segmentawon, its Drawbacks, Segmentawon with Paging(MULTICS).",
+"t": "Concept of Segmentation: Need of Segmentation, its Drawbacks, Segmentation with Paging(MULTICS).",
 "k": "theoretical"
 },
 {
 "w": "11",
-"t": "File Overview: File Naming, File Structure, File Types, File Access, File A«ributes, File Operawons, Single Level, two Level and Hierarchical Directory Systems, File System Layout.",
+"t": "File Overview: File Naming, File Structure, File Types, File Access, File Attributes, File Operations, Single Level, two Level and Hierarchical Directory Systems, File System Layout.",
 "k": "theoretical"
 },
 {
 "w": "12",
-"t": "Implemenwng Files: Conwguous allocawon, Linked List Allocawon, Linked List Allocawon using Table in Memory, Inodes. Directory Operawons, Path Names, Directory Implementawon, Shared Files",
+"t": "Implementing Files: Conwguous allocation, Linked List Allocation, Linked List Allocation using Table in Memory, Inodes. Directory Operations, Path Names, Directory Implementation, Shared Files",
 "k": "theoretical"
 },
 {
@@ -1929,7 +1929,8 @@
 "t": "History, Kernel Modules, Process Management, Scheduling, Inter-process Communication, Memory Management, File System Management Approaches, Device Management Approaches.",
 "k": "theoretical"
 }
-]
+],
+"lesson": "operating-systems"
 },
 {
 "name": "أنظمة الزمن الحقيقي",
@@ -2212,7 +2213,7 @@
 },
 {
 "w": "10",
-"t": "outpuˆng data/signals, Reading data/signals , Character LCD",
+"t": "outpufing data/signals, Reading data/signals , Character LCD",
 "k": "theoretical"
 },
 {
@@ -2269,7 +2270,7 @@
 },
 {
 "w": "4",
-"t": "Lab 4: Creavon of Things Speak Account",
+"t": "Lab 4: Creation of Things Speak Account",
 "k": "practical"
 },
 {
@@ -2284,7 +2285,7 @@
 },
 {
 "w": "7",
-"t": "Lab 7: Iot Based Air Polluvon Control System",
+"t": "Lab 7: Iot Based Air Pollution Control System",
 "k": "practical"
 },
 {
@@ -2311,22 +2312,22 @@
 "weeks": [
 {
 "w": "1",
-"t": "Introducvon to Networking, deˆnivon and purpose of computer networks",
+"t": "Introduction to Networking, definition and purpose of computer networks",
 "k": "theoretical"
 },
 {
 "w": "1",
-"t": "Lab 1: Introducvon to Network ,Familiarizavon with the lab environment and tools",
+"t": "Lab 1: Introduction to Network ,Familiarization with the lab environment and tools",
 "k": "practical"
 },
 {
 "w": "2",
-"t": "Basic Concepts of Networking, Line conˆguravon",
+"t": "Basic Concepts of Networking, Line configuration",
 "k": "theoretical"
 },
 {
 "w": "2",
-"t": "Lab 2: Introducvon to Networking Equipment familiarizavon with network devices such as routers, switches, and hubs.",
+"t": "Lab 2: Introduction to Networking Equipment familiarization with network devices such as routers, switches, and hubs.",
 "k": "practical"
 },
 {
@@ -2336,7 +2337,7 @@
 },
 {
 "w": "3",
-"t": "Lab 3: Connecvng and conˆguring network devices.",
+"t": "Lab 3: Connecting and configuring network devices.",
 "k": "practical"
 },
 {
@@ -2346,7 +2347,7 @@
 },
 {
 "w": "4",
-"t": "Lab 4: Network Cabling and Connecvons",
+"t": "Lab 4: Network Cabling and Connections",
 "k": "practical"
 },
 {
@@ -2356,22 +2357,22 @@
 },
 {
 "w": "5",
-"t": "Lab 5: Conˆguring and troubleshoovng Ethernet connecvons",
+"t": "Lab 5: Configuring and troubleshooting Ethernet connections",
 "k": "practical"
 },
 {
 "w": "6",
-"t": "Main funcvons of the OSI Layers, TCP/IP Protocol Suite , IP address concept.",
+"t": "Main functions of the OSI Layers, TCP/IP Protocol Suite , IP address concept.",
 "k": "theoretical"
 },
 {
 "w": "6",
-"t": "Lab 6: IP Addressing and Subne‚ng , assigning IP addresses to network devices.",
+"t": "Lab 6: IP Addressing and Subnetting , assigning IP addresses to network devices.",
 "k": "practical"
 },
 {
 "w": "7",
-"t": "Lab 7: Network Conˆguravon and Troubleshoovng",
+"t": "Lab 7: Network Configuration and Troubleshooting",
 "k": "practical"
 },
 {
@@ -2381,7 +2382,7 @@
 },
 {
 "w": "9",
-"t": "Subne‚ng",
+"t": "Subnetting",
 "k": "theoretical"
 },
 {
@@ -2401,7 +2402,7 @@
 },
 {
 "w": "13",
-"t": "Mulvplexing technique",
+"t": "Multiplexing technique",
 "k": "theoretical"
 },
 {
@@ -2411,10 +2412,11 @@
 },
 {
 "w": "15",
-"t": "Relavonship between data, which are created by a device, and electromagnevc signals, which are transmi‰ed over a medium.",
+"t": "Relavonship between data, which are created by a device, and electromagnevc signals, which are transmitted over a medium.",
 "k": "theoretical"
 }
-]
+],
+"lesson": "computer-networks"
 },
 {
 "name": "أنظمة السيطرة المتقدمة",
@@ -2557,37 +2559,37 @@
 "weeks": [
 {
 "w": "1",
-"t": "Lab 1: Digital image Representawon  Reading, Displaying, Wriwng Images using MATLAB  Data Classes, Image Types using MATLAB",
+"t": "Lab 1: Digital image Representation  Reading, Displaying, Writing Images using MATLAB  Data Classes, Image Types using MATLAB",
 "k": "practical"
 },
 {
 "w": "2",
-"t": "Lab 2: Digital image Representawon (cont.)  Introducwon to M Funcwon Programming using MATLAB",
+"t": "Lab 2: Digital image Representation (cont.)  Introduction to M Function Programming using MATLAB",
 "k": "practical"
 },
 {
 "w": "3",
-"t": "Lab 3: Image Enhancement in the Spawal Domain:  Intensity Transformawon Funcwon (MATLAB)",
+"t": "Lab 3: Image Enhancement in the Spatial Domain:  Intensity Transformation Function (MATLAB)",
 "k": "practical"
 },
 {
 "w": "4",
-"t": "Lab 4: Image Enhancement in the Spawal Domain (cont.):  Histogram Processing and Funcwon Plo©ng (MATLAB)",
+"t": "Lab 4: Image Enhancement in the Spatial Domain (cont.):  Histogram Processing and Function Plo©ng (MATLAB)",
 "k": "practical"
 },
 {
 "w": "5",
-"t": "Lab 5: Image Restorawon",
+"t": "Lab 5: Image Restoration",
 "k": "practical"
 },
 {
 "w": "6",
-"t": "Lab 6: Image Segmentawon.",
+"t": "Lab 6: Image Segmentation.",
 "k": "practical"
 },
 {
 "w": "7",
-"t": "Lab 7: Object Recogniwon:",
+"t": "Lab 7: Object Recognition:",
 "k": "practical"
 }
 ]

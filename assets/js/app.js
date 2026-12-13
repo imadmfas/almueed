@@ -1,5 +1,5 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797153705';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797153977';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -164,7 +164,8 @@ async function common() {
   view(`${pagenav('', '')}<h1>المواد المشتركة</h1>
   <p>مواد يدرسها طلبة المرحلة الأولى في أغلب الكليات، مهما كان اختصاصهم.</p>
   <div class="grid">${cs.map(courseCard).join('')}</div>
-  ${s.explained ? `<section class="section"><h2>مقررات هندسية مشروحة</h2><p class="meta">مقررات أساسية تشترك فيها أقسام هندسية كثيرة، مكتوبة على مفردات رسمية موثقة، ولكل محاضرة أسئلتها، ولكل مقرر بنك أسئلة.</p><div class="grid">${(await Promise.all(s.explained.map(course))).map(courseCard).join('')}</div></section>` : ''}`, 'common', 'المواد المشتركة');
+  ${s.explained ? `<section class="section"><h2>مقررات هندسية مشروحة</h2><p class="meta">مقررات أساسية تشترك فيها أقسام هندسية كثيرة، مكتوبة على مفردات رسمية موثقة، ولكل محاضرة أسئلتها، ولكل مقرر بنك أسئلة.</p><div class="grid">${(await Promise.all(s.explained.map(course))).map(courseCard).join('')}</div></section>` : ''}
+  ${s.explainedOther ? `<section class="section"><h2>مقررات مشروحة في تخصصات أخرى</h2><div class="grid">${(await Promise.all(s.explainedOther.map(course))).map(courseCard).join('')}</div></section>` : ''}`, 'common', 'المواد المشتركة');
 }
 
 async function courseView(id, tab = 'lectures') {
