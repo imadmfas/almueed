@@ -9,406 +9,7 @@
 "year": "2026-2027",
 "courses": [
 {
-"name": "Dental Anatomy",
-"nameEn": "Dental Anatomy",
-"code": "",
-"stage": "1",
-"semester": "",
-"system": "annual",
-"oid": "5eb6ab0a-5f77-5bd8-b823-a95f41f16797",
-"period": "",
-"source": "https://alrasheedcol.edu.iq/assets/uploads/modules/departments/sp/academic_1794379168_8516.pdf",
-"page": "24",
-"weeks": [
-{
-"w": "",
-"t": "Description, Carving & Finishing of the Occlusal Aspect of P.Max. Right 1st Premolar.",
-"k": "practical",
-"id": "0752ed02a726",
-"x": "49fb1d12212f"
-},
-{
-"w": "",
-"t": "Description &Carving of the Mesial aspect of P. Max. Right Central Incisor.",
-"k": "practical",
-"id": "081b0027e142",
-"x": "a04e24a71551"
-},
-{
-"w": "",
-"t": "Description ,Carving & Finishing of the Incisal Aspect of P Max. Right Canine.",
-"k": "practical",
-"id": "08b5278f0ace",
-"x": "9efe3df25879"
-},
-{
-"w": "",
-"t": "Numbering Systems",
-"k": "theoretical",
-"id": "0cc63226725b",
-"x": "41861a3ad7b0"
-},
-{
-"w": "",
-"t": "Tooth Development",
-"k": "theoretical",
-"id": "0f82577f99d7",
-"x": "5416ff551a48"
-},
-{
-"w": "",
-"t": "Introduction to Dental Anatomy & Carving Instruments",
-"k": "practical",
-"id": "1371c4d74d3d",
-"x": "ecd967a76a03"
-},
-{
-"w": "",
-"t": "Permanent Mandibular Incisors",
-"k": "theoretical",
-"id": "17d2c176c612",
-"x": "cc89dd03c49a"
-},
-{
-"w": "",
-"t": "Permanent Canines",
-"k": "theoretical",
-"id": "17ee88f0d6fa",
-"x": "502970bc2c49"
-},
-{
-"w": "",
-"t": "Anatomical Landmarks",
-"k": "theoretical",
-"id": "19a072d5e37a",
-"x": "af0a9236d565"
-},
-{
-"w": "",
-"t": "Description ,Carving & Finishing of the Occlusal aspect of P.Mand 1st Molar/Practical Training of Carving p.Mand 1st molar.",
-"k": "practical",
-"id": "1c945bfac6d3",
-"x": "c8286a7be25a"
-},
-{
-"w": "",
-"t": "Practical Training of Carving of P. Mand. Right 1st Premolar",
-"k": "practical",
-"id": "1d59b1715243",
-"x": "f2c7684eee09"
-},
-{
-"w": "",
-"t": "Description &Carving of the Labial Aspect of P. Max. Right Central Incisor.",
-"k": "practical",
-"id": "1faafe97070f",
-"x": "57ca2c7a51fb"
-},
-{
-"w": "",
-"t": "Permanent Maxillary Lateral Incisor",
-"k": "theoretical",
-"id": "281648d9a4d9",
-"x": "4528e8ae52d8"
-},
-{
-"w": "",
-"t": "Permanent Maxillary Premolars",
-"k": "theoretical",
-"id": "2d72951bdc92",
-"x": "b36e0aa25b8e"
-},
-{
-"w": "",
-"t": "Practical Training of Carving of P. Max. Right Central Incisor",
-"k": "practical",
-"id": "2de8003089ca",
-"x": "6f2800b2cdab"
-},
-{
-"w": "",
-"t": "Tooth Development",
-"k": "theoretical",
-"id": "4633c08fec10",
-"x": "5416ff551a48"
-},
-{
-"w": "",
-"t": "Mid Year Practical Examination of Tooth Carving.",
-"k": "practical",
-"id": "4bf8e7db5627",
-"x": "4206e31aafcc"
-},
-{
-"w": "",
-"t": "Practical Training of Carving of P. Max. Right Canine.",
-"k": "practical",
-"id": "5114e090cab3",
-"x": "7c453f305181"
-},
-{
-"w": "",
-"t": "Permanent Mandibular First Molar",
-"k": "theoretical",
-"id": "51bd4ade5adc",
-"x": "00b85e9933e8"
-},
-{
-"w": "",
-"t": "Final Oral & Practical Examination of Tooth carving",
-"k": "practical",
-"id": "563065bf3e1f",
-"x": "1924d276fdb4"
-},
-{
-"w": "",
-"t": "Description, Carving & Finishing of the Occlusal Aspect of P. Max. Right 1st Molar.",
-"k": "practical",
-"id": "575e477b9f8c",
-"x": "f2eec73ac1f8"
-},
-{
-"w": "",
-"t": "Introduction",
-"k": "theoretical",
-"id": "59589df236cc",
-"x": "0bf458f3a4ee"
-},
-{
-"w": "",
-"t": "Permanent Mandibular First Premolars",
-"k": "theoretical",
-"id": "606610b281bb",
-"x": "340b287f063d"
-},
-{
-"w": "",
-"t": "Description ,Carving & Finishing of the Incisal Aspect of Permanent Max. Right Central Incisor.",
-"k": "practical",
-"id": "6566a27a25a7",
-"x": "aa46e82eb270"
-},
-{
-"w": "",
-"t": "Permanent Maxillary Central Incisor",
-"k": "theoretical",
-"id": "677b11786e2f",
-"x": "eb4207d9328b"
-},
-{
-"w": "",
-"t": "Permanent Maxillary Central Incisor",
-"k": "theoretical",
-"id": "6c3297dd4b7d",
-"x": "eb4207d9328b"
-},
-{
-"w": "",
-"t": "Description &Carving of the Buccal & Mesial Aspects of P Max.Right 1st Molar.",
-"k": "practical",
-"id": "70187a80a5c3",
-"x": "f0e038cc8cd1"
-},
-{
-"w": "",
-"t": "Pulp Cavities",
-"k": "theoretical",
-"id": "7287a65dff4e",
-"x": "7fd888d88e09"
-},
-{
-"w": "",
-"t": "Permanent Canines",
-"k": "theoretical",
-"id": "72eaad95fafd",
-"x": "502970bc2c49"
-},
-{
-"w": "",
-"t": "Introduction",
-"k": "theoretical",
-"id": "7ab2a04cc709",
-"x": "0bf458f3a4ee"
-},
-{
-"w": "",
-"t": "Occlusion and physiologic form of teeth and periodontium",
-"k": "theoretical",
-"id": "7c4593e893fe",
-"x": "7612284dd44d"
-},
-{
-"w": "",
-"t": "Permanent Mandibular Second and third Molars",
-"k": "theoretical",
-"id": "7f158d69233e",
-"x": "0a736f6e2e1f"
-},
-{
-"w": "",
-"t": "Permanent Mandibular Second Premolar",
-"k": "theoretical",
-"id": "93fb802973bd",
-"x": "4b3f8ecad58a"
-},
-{
-"w": "",
-"t": "Description &Carving of the Buccal & Mesial Aspects of P.Max. Right 1st Premolar.",
-"k": "practical",
-"id": "98b73a5c4a3f",
-"x": "8db87fd583f3"
-},
-{
-"w": "",
-"t": "Permanent Maxillary First Molar Permanent maxillary second and third molars",
-"k": "theoretical",
-"id": "98c86c3a785d",
-"x": "cb805473ad70"
-},
-{
-"w": "",
-"t": "Practical Training of Carving of P. Max. Right 1st molar.",
-"k": "practical",
-"id": "98fcb68c4d9e",
-"x": "e968cf9d227b"
-},
-{
-"w": "",
-"t": "Practical demonstration of Carving a Cube (1cm*1cm*1cm)",
-"k": "practical",
-"id": "9e3d21f5d125",
-"x": "1352d4fe30ea"
-},
-{
-"w": "",
-"t": "Occlusion and physiologic form of teeth and periodontium",
-"k": "theoretical",
-"id": "a4354fda4c98",
-"x": "7612284dd44d"
-},
-{
-"w": "",
-"t": "'-Introduction to Anatomical landmarks on Teeth models. -Carving of a cube.",
-"k": "practical",
-"id": "a4c209f594cd",
-"x": "a557c16ce8e2"
-},
-{
-"w": "",
-"t": "Anatomical Landmarks",
-"k": "theoretical",
-"id": "abfcccf5beac",
-"x": "af0a9236d565"
-},
-{
-"w": "",
-"t": "Description, Carving & Finishing of the Occlusal Aspect of P.Mand. Right 1st Premolar.",
-"k": "practical",
-"id": "c4419fd6c27d",
-"x": "df5d941fcbab"
-},
-{
-"w": "",
-"t": "Practical Training of Carving of P. Max. Right 1st Premola",
-"k": "practical",
-"id": "d5bb40359a05",
-"x": "7554692149a1"
-},
-{
-"w": "",
-"t": "Permanent Maxillary First Molar Permanent maxillary second and third molars",
-"k": "theoretical",
-"id": "da07ad33fdeb",
-"x": "cb805473ad70"
-},
-{
-"w": "",
-"t": "Description &Carving of the Buccal & Mesial Aspects of P. Mand. Right 1st Molar",
-"k": "practical",
-"id": "da0cfdd8e25b",
-"x": "64485811f71a"
-},
-{
-"w": "",
-"t": "Pulp Cavities",
-"k": "theoretical",
-"id": "e0f68243f45e",
-"x": "7fd888d88e09"
-},
-{
-"w": "",
-"t": "Permanent Mandibular Incisors",
-"k": "theoretical",
-"id": "e423defd48f1",
-"x": "cc89dd03c49a"
-},
-{
-"w": "",
-"t": "Permanent Mandibular Incisors",
-"k": "theoretical",
-"id": "e63233c5cfcf",
-"x": "cc89dd03c49a"
-},
-{
-"w": "",
-"t": "Numbering systems.",
-"k": "practical",
-"id": "e6ee8c5f0eb1",
-"x": "13ec441072ba"
-},
-{
-"w": "",
-"t": "Permanent Mandibular First Premolars",
-"k": "theoretical",
-"id": "e85fba859891",
-"x": "340b287f063d"
-},
-{
-"w": "",
-"t": "Description &Carving of the Labial & Mesial Aspects of P. Max. Right Canine.",
-"k": "practical",
-"id": "ee7cb2dc914e",
-"x": "616c4db16a19"
-},
-{
-"w": "",
-"t": "Numbering Systems",
-"k": "theoretical",
-"id": "ef1520f1d847",
-"x": "41861a3ad7b0"
-},
-{
-"w": "",
-"t": "Permanent Maxillary Lateral Incisor",
-"k": "theoretical",
-"id": "ef6220da37f0",
-"x": "4528e8ae52d8"
-},
-{
-"w": "",
-"t": "Practical Examination of Carving of P. Mand. Right 1st molar",
-"k": "practical",
-"id": "f0420cc24758",
-"x": "cd92bb2eed2f"
-},
-{
-"w": "",
-"t": "Permanent Maxillary Premolars",
-"k": "theoretical",
-"id": "fcd923193a12",
-"x": "b36e0aa25b8e"
-},
-{
-"w": "",
-"t": "Description &Carving of the Buccal & Mesial Aspects of P.Mand. Right 1st Premolar.",
-"k": "practical",
-"id": "ff994c18404e",
-"x": "addd7b093b16"
-}
-]
-},
-{
-"name": "General Anatomy",
+"name": "التشريح العام",
 "nameEn": "General Anatomy",
 "code": "",
 "stage": "1",
@@ -421,7 +22,7 @@
 "weeks": [
 {
 "w": "",
-"t": " Bones of the Shoulder (Pectoral girdle) girdles  Bones of the Upper extremities",
+"t": "Bones of the Shoulder (Pectoral girdle) girdles Bones of the Upper extremities",
 "k": "theoretical",
 "id": "01f83174a485",
 "x": "2bc87bffa0c4"
@@ -596,7 +197,7 @@
 },
 {
 "w": "",
-"t": " Structure of the Thoracic Wall  Joints of the Chest Wall  Suprapleural Membrane  Diaphragm  Surface Anatomy",
+"t": "Structure of the Thoracic Wall Joints of the Chest Wall Suprapleural Membrane Diaphragm Surface Anatomy",
 "k": "theoretical",
 "id": "954eeac5111c",
 "x": "e03d1a67dd8b"
@@ -624,7 +225,7 @@
 },
 {
 "w": "",
-"t": " Bones of the Pelvic girdle  Bones of the Lower extremities",
+"t": "Bones of the Pelvic girdle Bones of the Lower extremities",
 "k": "theoretical",
 "id": "aaa7c415924e",
 "x": "c8232cad81fa"
@@ -659,7 +260,7 @@
 },
 {
 "w": "",
-"t": " The Cranial Cavity  Major Foramina and Fissures locations and structures pass through  Neonatal Skull",
+"t": "The Cranial Cavity Major Foramina and Fissures locations and structures pass through Neonatal Skull",
 "k": "theoretical",
 "id": "be68ad3e5b70",
 "x": "02e9734af395"
@@ -680,7 +281,7 @@
 },
 {
 "w": "",
-"t": " Skeleton of the Orbital Region, Openings into the Orbital Cavity  Skeleton of the External Nose, nasal cavity, Paranasal Sinuses  Auditory ossicles Hyoid bone",
+"t": "Skeleton of the Orbital Region, Openings into the Orbital Cavity Skeleton of the External Nose, nasal cavity, Paranasal Sinuses Auditory ossicles Hyoid bone",
 "k": "theoretical",
 "id": "c6b02bf6de28",
 "x": "ba642e2591e9"
@@ -744,7 +345,7 @@
 ]
 },
 {
-"name": "Medical Chemistry",
+"name": "الكيمياء الطبية",
 "nameEn": "Medical Chemistry",
 "code": "",
 "stage": "1",
@@ -1174,6 +775,405 @@
 "k": "theoretical",
 "id": "fffe247575d4",
 "x": "966bf376685b"
+}
+]
+},
+{
+"name": "تشريح الأسنان",
+"nameEn": "Dental Anatomy",
+"code": "",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "5eb6ab0a-5f77-5bd8-b823-a95f41f16797",
+"period": "",
+"source": "https://alrasheedcol.edu.iq/assets/uploads/modules/departments/sp/academic_1794379168_8516.pdf",
+"page": "24",
+"weeks": [
+{
+"w": "",
+"t": "Description, Carving & Finishing of the Occlusal Aspect of P.Max. Right 1st Premolar.",
+"k": "practical",
+"id": "0752ed02a726",
+"x": "49fb1d12212f"
+},
+{
+"w": "",
+"t": "Description &Carving of the Mesial aspect of P. Max. Right Central Incisor.",
+"k": "practical",
+"id": "081b0027e142",
+"x": "a04e24a71551"
+},
+{
+"w": "",
+"t": "Description ,Carving & Finishing of the Incisal Aspect of P Max. Right Canine.",
+"k": "practical",
+"id": "08b5278f0ace",
+"x": "9efe3df25879"
+},
+{
+"w": "",
+"t": "Numbering Systems",
+"k": "theoretical",
+"id": "0cc63226725b",
+"x": "41861a3ad7b0"
+},
+{
+"w": "",
+"t": "Tooth Development",
+"k": "theoretical",
+"id": "0f82577f99d7",
+"x": "5416ff551a48"
+},
+{
+"w": "",
+"t": "Introduction to Dental Anatomy & Carving Instruments",
+"k": "practical",
+"id": "1371c4d74d3d",
+"x": "ecd967a76a03"
+},
+{
+"w": "",
+"t": "Permanent Mandibular Incisors",
+"k": "theoretical",
+"id": "17d2c176c612",
+"x": "cc89dd03c49a"
+},
+{
+"w": "",
+"t": "Permanent Canines",
+"k": "theoretical",
+"id": "17ee88f0d6fa",
+"x": "502970bc2c49"
+},
+{
+"w": "",
+"t": "Anatomical Landmarks",
+"k": "theoretical",
+"id": "19a072d5e37a",
+"x": "af0a9236d565"
+},
+{
+"w": "",
+"t": "Description ,Carving & Finishing of the Occlusal aspect of P.Mand 1st Molar/Practical Training of Carving p.Mand 1st molar.",
+"k": "practical",
+"id": "1c945bfac6d3",
+"x": "c8286a7be25a"
+},
+{
+"w": "",
+"t": "Practical Training of Carving of P. Mand. Right 1st Premolar",
+"k": "practical",
+"id": "1d59b1715243",
+"x": "f2c7684eee09"
+},
+{
+"w": "",
+"t": "Description &Carving of the Labial Aspect of P. Max. Right Central Incisor.",
+"k": "practical",
+"id": "1faafe97070f",
+"x": "57ca2c7a51fb"
+},
+{
+"w": "",
+"t": "Permanent Maxillary Lateral Incisor",
+"k": "theoretical",
+"id": "281648d9a4d9",
+"x": "4528e8ae52d8"
+},
+{
+"w": "",
+"t": "Permanent Maxillary Premolars",
+"k": "theoretical",
+"id": "2d72951bdc92",
+"x": "b36e0aa25b8e"
+},
+{
+"w": "",
+"t": "Practical Training of Carving of P. Max. Right Central Incisor",
+"k": "practical",
+"id": "2de8003089ca",
+"x": "6f2800b2cdab"
+},
+{
+"w": "",
+"t": "Tooth Development",
+"k": "theoretical",
+"id": "4633c08fec10",
+"x": "5416ff551a48"
+},
+{
+"w": "",
+"t": "Mid Year Practical Examination of Tooth Carving.",
+"k": "practical",
+"id": "4bf8e7db5627",
+"x": "4206e31aafcc"
+},
+{
+"w": "",
+"t": "Practical Training of Carving of P. Max. Right Canine.",
+"k": "practical",
+"id": "5114e090cab3",
+"x": "7c453f305181"
+},
+{
+"w": "",
+"t": "Permanent Mandibular First Molar",
+"k": "theoretical",
+"id": "51bd4ade5adc",
+"x": "00b85e9933e8"
+},
+{
+"w": "",
+"t": "Final Oral & Practical Examination of Tooth carving",
+"k": "practical",
+"id": "563065bf3e1f",
+"x": "1924d276fdb4"
+},
+{
+"w": "",
+"t": "Description, Carving & Finishing of the Occlusal Aspect of P. Max. Right 1st Molar.",
+"k": "practical",
+"id": "575e477b9f8c",
+"x": "f2eec73ac1f8"
+},
+{
+"w": "",
+"t": "Introduction",
+"k": "theoretical",
+"id": "59589df236cc",
+"x": "0bf458f3a4ee"
+},
+{
+"w": "",
+"t": "Permanent Mandibular First Premolars",
+"k": "theoretical",
+"id": "606610b281bb",
+"x": "340b287f063d"
+},
+{
+"w": "",
+"t": "Description ,Carving & Finishing of the Incisal Aspect of Permanent Max. Right Central Incisor.",
+"k": "practical",
+"id": "6566a27a25a7",
+"x": "aa46e82eb270"
+},
+{
+"w": "",
+"t": "Permanent Maxillary Central Incisor",
+"k": "theoretical",
+"id": "677b11786e2f",
+"x": "eb4207d9328b"
+},
+{
+"w": "",
+"t": "Permanent Maxillary Central Incisor",
+"k": "theoretical",
+"id": "6c3297dd4b7d",
+"x": "eb4207d9328b"
+},
+{
+"w": "",
+"t": "Description &Carving of the Buccal & Mesial Aspects of P Max.Right 1st Molar.",
+"k": "practical",
+"id": "70187a80a5c3",
+"x": "f0e038cc8cd1"
+},
+{
+"w": "",
+"t": "Pulp Cavities",
+"k": "theoretical",
+"id": "7287a65dff4e",
+"x": "7fd888d88e09"
+},
+{
+"w": "",
+"t": "Permanent Canines",
+"k": "theoretical",
+"id": "72eaad95fafd",
+"x": "502970bc2c49"
+},
+{
+"w": "",
+"t": "Introduction",
+"k": "theoretical",
+"id": "7ab2a04cc709",
+"x": "0bf458f3a4ee"
+},
+{
+"w": "",
+"t": "Occlusion and physiologic form of teeth and periodontium",
+"k": "theoretical",
+"id": "7c4593e893fe",
+"x": "7612284dd44d"
+},
+{
+"w": "",
+"t": "Permanent Mandibular Second and third Molars",
+"k": "theoretical",
+"id": "7f158d69233e",
+"x": "0a736f6e2e1f"
+},
+{
+"w": "",
+"t": "Permanent Mandibular Second Premolar",
+"k": "theoretical",
+"id": "93fb802973bd",
+"x": "4b3f8ecad58a"
+},
+{
+"w": "",
+"t": "Description &Carving of the Buccal & Mesial Aspects of P.Max. Right 1st Premolar.",
+"k": "practical",
+"id": "98b73a5c4a3f",
+"x": "8db87fd583f3"
+},
+{
+"w": "",
+"t": "Permanent Maxillary First Molar Permanent maxillary second and third molars",
+"k": "theoretical",
+"id": "98c86c3a785d",
+"x": "cb805473ad70"
+},
+{
+"w": "",
+"t": "Practical Training of Carving of P. Max. Right 1st molar.",
+"k": "practical",
+"id": "98fcb68c4d9e",
+"x": "e968cf9d227b"
+},
+{
+"w": "",
+"t": "Practical demonstration of Carving a Cube (1cm*1cm*1cm)",
+"k": "practical",
+"id": "9e3d21f5d125",
+"x": "1352d4fe30ea"
+},
+{
+"w": "",
+"t": "Occlusion and physiologic form of teeth and periodontium",
+"k": "theoretical",
+"id": "a4354fda4c98",
+"x": "7612284dd44d"
+},
+{
+"w": "",
+"t": "'-Introduction to Anatomical landmarks on Teeth models. -Carving of a cube.",
+"k": "practical",
+"id": "a4c209f594cd",
+"x": "a557c16ce8e2"
+},
+{
+"w": "",
+"t": "Anatomical Landmarks",
+"k": "theoretical",
+"id": "abfcccf5beac",
+"x": "af0a9236d565"
+},
+{
+"w": "",
+"t": "Description, Carving & Finishing of the Occlusal Aspect of P.Mand. Right 1st Premolar.",
+"k": "practical",
+"id": "c4419fd6c27d",
+"x": "df5d941fcbab"
+},
+{
+"w": "",
+"t": "Practical Training of Carving of P. Max. Right 1st Premola",
+"k": "practical",
+"id": "d5bb40359a05",
+"x": "7554692149a1"
+},
+{
+"w": "",
+"t": "Permanent Maxillary First Molar Permanent maxillary second and third molars",
+"k": "theoretical",
+"id": "da07ad33fdeb",
+"x": "cb805473ad70"
+},
+{
+"w": "",
+"t": "Description &Carving of the Buccal & Mesial Aspects of P. Mand. Right 1st Molar",
+"k": "practical",
+"id": "da0cfdd8e25b",
+"x": "64485811f71a"
+},
+{
+"w": "",
+"t": "Pulp Cavities",
+"k": "theoretical",
+"id": "e0f68243f45e",
+"x": "7fd888d88e09"
+},
+{
+"w": "",
+"t": "Permanent Mandibular Incisors",
+"k": "theoretical",
+"id": "e423defd48f1",
+"x": "cc89dd03c49a"
+},
+{
+"w": "",
+"t": "Permanent Mandibular Incisors",
+"k": "theoretical",
+"id": "e63233c5cfcf",
+"x": "cc89dd03c49a"
+},
+{
+"w": "",
+"t": "Numbering systems.",
+"k": "practical",
+"id": "e6ee8c5f0eb1",
+"x": "13ec441072ba"
+},
+{
+"w": "",
+"t": "Permanent Mandibular First Premolars",
+"k": "theoretical",
+"id": "e85fba859891",
+"x": "340b287f063d"
+},
+{
+"w": "",
+"t": "Description &Carving of the Labial & Mesial Aspects of P. Max. Right Canine.",
+"k": "practical",
+"id": "ee7cb2dc914e",
+"x": "616c4db16a19"
+},
+{
+"w": "",
+"t": "Numbering Systems",
+"k": "theoretical",
+"id": "ef1520f1d847",
+"x": "41861a3ad7b0"
+},
+{
+"w": "",
+"t": "Permanent Maxillary Lateral Incisor",
+"k": "theoretical",
+"id": "ef6220da37f0",
+"x": "4528e8ae52d8"
+},
+{
+"w": "",
+"t": "Practical Examination of Carving of P. Mand. Right 1st molar",
+"k": "practical",
+"id": "f0420cc24758",
+"x": "cd92bb2eed2f"
+},
+{
+"w": "",
+"t": "Permanent Maxillary Premolars",
+"k": "theoretical",
+"id": "fcd923193a12",
+"x": "b36e0aa25b8e"
+},
+{
+"w": "",
+"t": "Description &Carving of the Buccal & Mesial Aspects of P.Mand. Right 1st Premolar.",
+"k": "practical",
+"id": "ff994c18404e",
+"x": "addd7b093b16"
 }
 ]
 }

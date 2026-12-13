@@ -127,6 +127,7 @@ async function myCourses() {
   const P = await prog(p.prog);
   return P.courses.filter(c => c.stage === p.stage && (p.period === '*' || c.semester === p.period));
 }
+const wkL = w => w ? `الأسبوع ${esc(w)}` : 'دون رقم أسبوع في الوثيقة';
 const topicsOf = c => c.weeks.filter(w => !isExam(w));
 function courseProgress(c) {
   const ts = topicsOf(c); const done = ts.filter(w => S.topics[w.id]?.done).length;
@@ -279,7 +280,7 @@ export async function dashboardView() {
   const nextT = plan[0];
 
   X.view(`${head}
-  ${lastW ? `<a class="continue" href="${tHref(last, lastW)}"><small>أكمل من حيث توقفت</small><b>${esc(lastW.t.slice(0, 90))}</b><span>${esc(last.name)} · الأسبوع ${esc(lastW.w)}</span></a>` : ''}
+  ${lastW ? `<a class="continue" href="${tHref(last, lastW)}"><small>أكمل من حيث توقفت</small><b>${esc(lastW.t.slice(0, 90))}</b><span>${esc(last.name)} · ${wkL(lastW.w)}</span></a>` : ''}
   <section class="panel today"><h2>نشاطات اليوم</h2><p class="meta">نشاطك اليوم: ${todayDone} مفردة. المراجعات تُجدول تلقائيًّا بعد يوم ثم ثلاثة ثم أسبوع ثم أطول، بحسب نتيجتك.</p>
     <div class="today-grid">
       ${nextT ? `<a class="tcard" href="${tHref(nextT.c, nextT.w)}"><small>تعلّم مفردة جديدة</small><b>${esc(nextT.w.t.slice(0, 70))}</b><span>${esc(nextT.c.name)}</span></a>` : ''}
@@ -296,7 +297,7 @@ export async function dashboardView() {
   <div class="dash-grid">
   <section class="panel"><h2>خطتي لهذا الأسبوع</h2>
     <p class="meta">هدفك ${S.goal} مفردات في الأسبوع، أنجزت منها ${weekDone}.</p>${bar(Math.min(100, Math.round(weekDone * 100 / S.goal)))}
-    <ol class="plan">${plan.slice(0, 6).map(({ c, w }) => `<li><a href="${tHref(c, w)}"><b>${esc(c.name)}</b><span>الأسبوع ${esc(w.w)}: ${esc(w.t.slice(0, 80))}</span></a></li>`).join('') || '<li>أنهيت كل المفردات المتاحة. أحسنت!</li>'}</ol>
+    <ol class="plan">${plan.slice(0, 6).map(({ c, w }) => `<li><a href="${tHref(c, w)}"><b>${esc(c.name)}</b><span>${wkL(w.w)}: ${esc(w.t.slice(0, 80))}</span></a></li>`).join('') || '<li>أنهيت كل المفردات المتاحة. أحسنت!</li>'}</ol>
     <label class="goal">هدفي الأسبوعي: <select id="goal">${[3, 5, 7, 10, 15].map(n => `<option ${n === S.goal ? 'selected' : ''}>${n}</option>`).join('')}</select> مفردات</label>
   </section>
   <section class="panel"><h2>مفردات تحتاج تقوية</h2>
@@ -491,10 +492,10 @@ export async function topicView(pid, oid, k) {
   const terms = G.terms.filter(g => { const en = g.en.replace(/\s*\(.*\)/, '').toLowerCase(); return en.length > 2 && tl.includes(en); }).slice(0, 6);
 
   X.view(`${X.pagenav(`#/my/c/${pid}/${oid}`, c.name)}
-  <div class="crumbs"><a href="#/me">منهجي</a> / <a href="#/my/c/${pid}/${oid}">${esc(c.name)}</a> / الأسبوع ${esc(w.w)}</div>
+  <div class="crumbs"><a href="#/me">منهجي</a> / <a href="#/my/c/${pid}/${oid}">${esc(c.name)}</a> / ${wkL(w.w)}</div>
   <section class="panel official-box">${labelOfficial}
     <h1 class="topic-t" dir="auto">${esc(w.t)}</h1>
-    <p class="meta">${esc(c.name)} · الأسبوع ${esc(w.w)}${TRACK[w.k] ? ` · ${TRACK[w.k]}` : ''} · المفردة ${i + 1} من ${ts.length}${c.source ? ` · <a href="${esc(c.source)}" target="_blank" rel="noopener">الوثيقة${c.page ? ` ص ${esc(c.page)}` : ''}</a>` : ''}</p>
+    <p class="meta">${esc(c.name)} · ${wkL(w.w)}${TRACK[w.k] ? ` · ${TRACK[w.k]}` : ''} · المفردة ${i + 1} من ${ts.length}${c.source ? ` · <a href="${esc(c.source)}" target="_blank" rel="noopener">الوثيقة${c.page ? ` ص ${esc(c.page)}` : ''}</a>` : ''}</p>
   </section>
   ${lec ? `<div class="tutor" id="tutor">
       <button data-m="explain" class="on">الشرح</button><button data-m="simple">بإيجاز</button><button data-m="example">أعطني مثالًا</button><button data-m="summary">لخّص</button>

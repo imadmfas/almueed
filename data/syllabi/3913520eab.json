@@ -2298,7 +2298,7 @@
 "weeks": [
 {
 "w": "1",
-"t": "Introduction to Industrial Automation & Industry 4.0  Evolution of automation: Relays, PLCs, IoT.  Overview of a complete control system: Sensors, Controller, Actuators.  Concept of Industry 4.0 and IIoT (Industrial IoT).",
+"t": "Introduction to Industrial Automation & Industry 4.0 Evolution of automation: Relays, PLCs, IoT. Overview of a complete control system: Sensors, Controller, Actuators. Concept of Industry 4.0 and IIoT (Industrial IoT).",
 "k": "theoretical",
 "id": "f354e71d84b1",
 "x": "26374eaab2c0",
@@ -2320,7 +2320,7 @@
 },
 {
 "w": "2",
-"t": "Programmable Logic Controllers (PLCs) – Hardware  PLC architecture (CPU, I/O modules, power supply).  Types of I/O: Digital (Sinking/Sourcing), Analog.  Selection criteria for PLCs.  Introduction to safety (e.g., emergency stops).",
+"t": "Programmable Logic Controllers (PLCs) – Hardware PLC architecture (CPU, I/O modules, power supply). Types of I/O: Digital (Sinking/Sourcing), Analog. Selection criteria for PLCs. Introduction to safety (e.g., emergency stops).",
 "k": "theoretical",
 "id": "eefdd1e44249",
 "x": "1b519a536a9f",
@@ -2353,7 +2353,7 @@
 },
 {
 "w": "3",
-"t": "PLC Programming - Ladder Logic Fundamentals (Part 1)  Ladder Logic basics: Rungs, contacts (NO/NC), coils, branches.",
+"t": "PLC Programming - Ladder Logic Fundamentals (Part 1) Ladder Logic basics: Rungs, contacts (NO/NC), coils, branches.",
 "k": "theoretical",
 "id": "70eb303aa361",
 "x": "f32b2a252f30",
@@ -2393,7 +2393,7 @@
 },
 {
 "w": "5",
-"t": "PLC Programming - Timers and Counters  Types of timers (TON, TOF, RTO).  Types of counters (CTU, CTD). Application examples (e.g., conveyor control, packaging).",
+"t": "PLC Programming - Timers and Counters Types of timers (TON, TOF, RTO). Types of counters (CTU, CTD). Application examples (e.g., conveyor control, packaging).",
 "k": "theoretical",
 "id": "e430f9d143aa",
 "x": "7918c4958720",
@@ -2404,7 +2404,7 @@
 },
 {
 "w": "6",
-"t": "Programming Timers & Counters  Timer Types, Timer Registers, Counter Types, Application Examples.",
+"t": "Programming Timers & Counters Timer Types, Timer Registers, Counter Types, Application Examples.",
 "k": "theoretical",
 "id": "850eb92aa725",
 "x": "d458d4a743ab",
@@ -2437,7 +2437,7 @@
 },
 {
 "w": "7",
-"t": "Digital & Analog I/O Processing  Discrete I/O interfacing, Analog I/O concepts (4-20mA, 0-10V), Scaling Instructions.",
+"t": "Digital & Analog I/O Processing Discrete I/O interfacing, Analog I/O concepts (4-20mA, 0-10V), Scaling Instructions.",
 "k": "theoretical",
 "id": "ee8fe562f362",
 "x": "4bbbc1d7dd53",
@@ -2459,7 +2459,7 @@
 },
 {
 "w": "8",
-"t": "Data Handling and Math Instructions  Move (MOV), Compare (EQU, NEQ, GRT, LES), Math (ADD, SUB, MUL, DIV).",
+"t": "Data Handling and Math Instructions Move (MOV), Compare (EQU, NEQ, GRT, LES), Math (ADD, SUB, MUL, DIV).",
 "k": "theoretical",
 "id": "44635ce5e80d",
 "x": "9430e57b6e44",
@@ -2481,7 +2481,7 @@
 },
 {
 "w": "9",
-"t": "Sequencer and Shift Register Instructions  SQO, SQL, SQC; Bit Shift Left/Right (BSL/BSR); Application: Controlling a repetitive process.",
+"t": "Sequencer and Shift Register Instructions SQO, SQL, SQC; Bit Shift Left/Right (BSL/BSR); Application: Controlling a repetitive process.",
 "k": "theoretical",
 "id": "cd7328ddb775",
 "x": "c08d70a75246",
@@ -2492,7 +2492,7 @@
 },
 {
 "w": "10",
-"t": "Introduction to PID Control  Concept of Closed-Loop Control; Proportional, Integral, Derivative actions; Auto-tuning.",
+"t": "Introduction to PID Control Concept of Closed-Loop Control; Proportional, Integral, Derivative actions; Auto-tuning.",
 "k": "theoretical",
 "id": "d0b09e13cad1",
 "x": "280d39e807b0",
@@ -2525,7 +2525,7 @@
 },
 {
 "w": "11",
-"t": "Introduction to Function Block Diagram (FBD)  FBD Elements; Comparison with LLD; Developing logic using FBD.",
+"t": "Introduction to Function Block Diagram (FBD) FBD Elements; Comparison with LLD; Developing logic using FBD.",
 "k": "theoretical",
 "id": "ff8bda87eada",
 "x": "99fdb9e5b601",
@@ -2543,7 +2543,7 @@
 },
 {
 "w": "12",
-"t": "Human-Machine Interfaces (HMI) – Part1-  Purpose of HMI; Tags and Connectivity to PLC.",
+"t": "Human-Machine Interfaces (HMI) – Part1- Purpose of HMI; Tags and Connectivity to PLC.",
 "k": "theoretical",
 "id": "39f54e53f973",
 "x": "61b2a9e024a5",
@@ -2572,7 +2572,7 @@
 },
 {
 "w": "14",
-"t": "Industrial Communication Protocols  Overview of RS-232/485, Modbus RTU/TCP, PROFINET.",
+"t": "Industrial Communication Protocols Overview of RS-232/485, Modbus RTU/TCP, PROFINET.",
 "k": "theoretical",
 "id": "260ae9ed260b",
 "x": "5d3fe26d3c58",
@@ -2597,7 +2597,7 @@
 },
 {
 "w": "15",
-"t": "Industrial Communication Protocols  Overview of EtherNet/IP; Gateway concepts for IoT integration (MQTT, OPC UA).",
+"t": "Industrial Communication Protocols Overview of EtherNet/IP; Gateway concepts for IoT integration (MQTT, OPC UA).",
 "k": "theoretical",
 "id": "b94103867958",
 "x": "0cd9d652cfdf",
@@ -2628,7 +2628,7 @@
 "weeks": [
 {
 "w": "1",
-"t": "Introduction to IoT Programming  IoT architecture (device–edge–cloud)  IoT programming languages ( Python)",
+"t": "Introduction to IoT Programming IoT architecture (device–edge–cloud) IoT programming languages ( Python)",
 "k": "theoretical",
 "id": "193f7cfa2a47",
 "x": "064d98a99ee4",
@@ -2639,7 +2639,7 @@
 },
 {
 "w": "1",
-"t": "Lab 1 – Hello IoT  Control GPIO pin with Python",
+"t": "Lab 1 – Hello IoT Control GPIO pin with Python",
 "k": "practical",
 "id": "e8c390036ecf",
 "x": "0a6ed3e90837",
@@ -2650,7 +2650,7 @@
 },
 {
 "w": "2",
-"t": "Lab 2 – Digital & Analog I/O  Read LDR sensor",
+"t": "Lab 2 – Digital & Analog I/O Read LDR sensor",
 "k": "practical",
 "id": "9e1cf6e10e8d",
 "x": "d9580f7f334c",
@@ -2661,7 +2661,7 @@
 },
 {
 "w": "2",
-"t": "Embedded Systems Overview  Constraints: memory, performance, power",
+"t": "Embedded Systems Overview Constraints: memory, performance, power",
 "k": "theoretical",
 "id": "ec5b43f88528",
 "x": "24faf2ece58d",
@@ -2672,7 +2672,7 @@
 },
 {
 "w": "3",
-"t": "Programming Foundations  Event-driven programming  GPIO, interrupts, timers",
+"t": "Programming Foundations Event-driven programming GPIO, interrupts, timers",
 "k": "theoretical",
 "id": "38a2eb969056",
 "x": "a26d339660a0",
@@ -2683,7 +2683,7 @@
 },
 {
 "w": "3",
-"t": "Lab 3 – Temperature & Humidity  Log readings in file",
+"t": "Lab 3 – Temperature & Humidity Log readings in file",
 "k": "practical",
 "id": "95c495963da4",
 "x": "580e310ca8fe",
@@ -2694,7 +2694,7 @@
 },
 {
 "w": "4",
-"t": "Sensors & Data Acquisition  Analog vs digital sensors  ADC/DAC concepts  Sensor calibration & noise",
+"t": "Sensors & Data Acquisition Analog vs digital sensors ADC/DAC concepts Sensor calibration & noise",
 "k": "theoretical",
 "id": "629a751c7286",
 "x": "d4c324e6ccd4",
@@ -2705,7 +2705,7 @@
 },
 {
 "w": "4",
-"t": "Lab 4 – Motion & Light Detection  Pi Camera for motion capture",
+"t": "Lab 4 – Motion & Light Detection Pi Camera for motion capture",
 "k": "practical",
 "id": "63522551ad8d",
 "x": "497f49be70f1",
@@ -2716,7 +2716,7 @@
 },
 {
 "w": "5",
-"t": "Actuators & Control  Motors, servos, relays, solenoids  PWM theory  IoT actuation applications",
+"t": "Actuators & Control Motors, servos, relays, solenoids PWM theory IoT actuation applications",
 "k": "theoretical",
 "id": "741f02d0adae",
 "x": "c9af29395e04",
@@ -2727,7 +2727,7 @@
 },
 {
 "w": "5",
-"t": "Lab 5 – Actuator Control I  PWM LED brightness",
+"t": "Lab 5 – Actuator Control I PWM LED brightness",
 "k": "practical",
 "id": "86ba4776673b",
 "x": "aa1a56de5955",
@@ -2738,7 +2738,7 @@
 },
 {
 "w": "6",
-"t": "Lab 6 – Actuator Control II  Stepper motor control",
+"t": "Lab 6 – Actuator Control II Stepper motor control",
 "k": "practical",
 "id": "523bddb65e38",
 "x": "4d4dbdeb300c",
@@ -2749,7 +2749,7 @@
 },
 {
 "w": "6",
-"t": "Device Communication Protocols  UART, I2C, SPI, OneWire  Bus arbitration, speed, reliability",
+"t": "Device Communication Protocols UART, I2C, SPI, OneWire Bus arbitration, speed, reliability",
 "k": "theoretical",
 "id": "74cf8ccce243",
 "x": "142dc9675832",
@@ -2760,7 +2760,7 @@
 },
 {
 "w": "7",
-"t": "Lab 7 – Serial & I2C Communication  Send data to Pi via UART",
+"t": "Lab 7 – Serial & I2C Communication Send data to Pi via UART",
 "k": "practical",
 "id": "57fc012a050b",
 "x": "0033699163ae",
@@ -2771,7 +2771,7 @@
 },
 {
 "w": "7",
-"t": "Wireless Communication  Wi-Fi, Bluetooth/BLE, Zigbee, LoRa  Device-to-device vs device-to-cloud",
+"t": "Wireless Communication Wi-Fi, Bluetooth/BLE, Zigbee, LoRa Device-to-device vs device-to-cloud",
 "k": "theoretical",
 "id": "c2e94e36ded8",
 "x": "a5f9abbe806f",
@@ -2782,7 +2782,7 @@
 },
 {
 "w": "8",
-"t": "Application Protocols  HTTP, REST APIs  MQTT, CoAP, WebSockets  Data serialization (JSON)",
+"t": "Application Protocols HTTP, REST APIs MQTT, CoAP, WebSockets Data serialization (JSON)",
 "k": "theoretical",
 "id": "214c38eb15a5",
 "x": "d738e96e64e0",
@@ -2793,7 +2793,7 @@
 },
 {
 "w": "8",
-"t": "Lab 8 – Wi-Fi Connectivity  Raspberry Pi Wi-Fi server setup",
+"t": "Lab 8 – Wi-Fi Connectivity Raspberry Pi Wi-Fi server setup",
 "k": "practical",
 "id": "8a78389b3ec7",
 "x": "301f7d174805",
@@ -2804,7 +2804,7 @@
 },
 {
 "w": "9",
-"t": "IoT Cloud Platforms  AWS IoT, Azure IoT, Google Cloud IoT Core  Open platforms: ThingSpeak, Node-RED, Blynk",
+"t": "IoT Cloud Platforms AWS IoT, Azure IoT, Google Cloud IoT Core Open platforms: ThingSpeak, Node-RED, Blynk",
 "k": "theoretical",
 "id": "20ecabcc3a60",
 "x": "4eefc1739cde",
@@ -2815,7 +2815,7 @@
 },
 {
 "w": "9",
-"t": "Lab 9 – MQTT Messaging  Raspberry Pi: Subscribe and display data",
+"t": "Lab 9 – MQTT Messaging Raspberry Pi: Subscribe and display data",
 "k": "practical",
 "id": "5a9856272164",
 "x": "0956c92d1c0a",
@@ -2826,7 +2826,7 @@
 },
 {
 "w": "10",
-"t": "Data Processing & Visualization  Time-series data storage  Dashboards & real-time visualization",
+"t": "Data Processing & Visualization Time-series data storage Dashboards & real-time visualization",
 "k": "theoretical",
 "id": "51993a645e25",
 "x": "f093fcdfa2f6",
@@ -2837,7 +2837,7 @@
 },
 {
 "w": "10",
-"t": "Lab 10 – REST API Communication  Raspberry Pi: Run Flask API server",
+"t": "Lab 10 – REST API Communication Raspberry Pi: Run Flask API server",
 "k": "practical",
 "id": "de3dd17ea1f8",
 "x": "74c4dac9f665",
@@ -2848,7 +2848,7 @@
 },
 {
 "w": "11",
-"t": "IoT Security  Threats: spoofing, data tampering  Encryption (TLS), authentication  Secure device provisioning",
+"t": "IoT Security Threats: spoofing, data tampering Encryption (TLS), authentication Secure device provisioning",
 "k": "theoretical",
 "id": "3352928d768e",
 "x": "3ca18cfa7b32",
@@ -2859,7 +2859,7 @@
 },
 {
 "w": "11",
-"t": "Lab 11 – Cloud Integration  Raspberry Pi: Visualize via dashboard",
+"t": "Lab 11 – Cloud Integration Raspberry Pi: Visualize via dashboard",
 "k": "practical",
 "id": "b9ee7bef7611",
 "x": "2e941e735a2b",
@@ -2870,7 +2870,7 @@
 },
 {
 "w": "12",
-"t": "IoT Operating Systems  Bare-metal vs RTOS vs Linux  FreeRTOS on microcontrollers  Raspbian OS on Raspberry Pi",
+"t": "IoT Operating Systems Bare-metal vs RTOS vs Linux FreeRTOS on microcontrollers Raspbian OS on Raspberry Pi",
 "k": "theoretical",
 "id": "a647b47b7ab5",
 "x": "8631989356ed",
@@ -2881,7 +2881,7 @@
 },
 {
 "w": "12",
-"t": "Lab 12 – Node-RED Dashboard  Raspberry Pi Node-RED setup",
+"t": "Lab 12 – Node-RED Dashboard Raspberry Pi Node-RED setup",
 "k": "practical",
 "id": "b64a8dca400b",
 "x": "ab3bfad2f60b",
@@ -2892,7 +2892,7 @@
 },
 {
 "w": "13",
-"t": "Edge & Fog Computing  Edge analytics  Gateways & local decision making  TinyML & lightweight AI",
+"t": "Edge & Fog Computing Edge analytics Gateways & local decision making TinyML & lightweight AI",
 "k": "theoretical",
 "id": "229fa3e8c70b",
 "x": "6a08e9a3e4e4",
@@ -2903,7 +2903,7 @@
 },
 {
 "w": "13",
-"t": "Lab 13 – IoT Security Basics  Raspberry Pi: Encrypt MQTT or HTTP traffic",
+"t": "Lab 13 – IoT Security Basics Raspberry Pi: Encrypt MQTT or HTTP traffic",
 "k": "practical",
 "id": "f0255aec4c16",
 "x": "5c2d31705311",
@@ -2914,7 +2914,7 @@
 },
 {
 "w": "14",
-"t": "IoT Applications & Case Studies  Smart home, healthcare, agriculture, industry  Successes and failures",
+"t": "IoT Applications & Case Studies Smart home, healthcare, agriculture, industry Successes and failures",
 "k": "theoretical",
 "id": "30a61086fb40",
 "x": "3f3bf36375b7",
@@ -2939,7 +2939,7 @@
 },
 {
 "w": "15",
-"t": "Future Directions in IoT Programming  Digital twins, blockchain IoT, 5G IoT  Ethics & sustainability",
+"t": "Future Directions in IoT Programming Digital twins, blockchain IoT, 5G IoT Ethics & sustainability",
 "k": "theoretical",
 "id": "eb95672edf0f",
 "x": "bfa5a11479c5",
@@ -3331,7 +3331,7 @@
 },
 {
 "w": "1",
-"t": "Introduction to Industry 4.0 & IIoT  Evolution from automation to digitization; Differences between IoT and IIoT (requirements, environment).",
+"t": "Introduction to Industry 4.0 & IIoT Evolution from automation to digitization; Differences between IoT and IIoT (requirements, environment).",
 "k": "theoretical",
 "id": "c564ad40397e",
 "x": "26fc88c045f3",
@@ -3353,7 +3353,7 @@
 },
 {
 "w": "2",
-"t": "IIoT Architecture (ISA-95 & IIRA)  The 5-layer model: Device, Edge, Platform, Enterprise; OT vs. IT convergence; The role of the Cloud.",
+"t": "IIoT Architecture (ISA-95 & IIRA) The 5-layer model: Device, Edge, Platform, Enterprise; OT vs. IT convergence; The role of the Cloud.",
 "k": "theoretical",
 "id": "b4f6c253b2e9",
 "x": "5b8946c15991",
@@ -3364,7 +3364,7 @@
 },
 {
 "w": "3",
-"t": "IIoT Sensing & Actuation  Review of sensors/actuators; Advanced IIoT sensors (vibration, vision); Integrating with PLCs; Introduction to VFDs for smart control.",
+"t": "IIoT Sensing & Actuation Review of sensors/actuators; Advanced IIoT sensors (vibration, vision); Integrating with PLCs; Introduction to VFDs for smart control.",
 "k": "theoretical",
 "id": "49749c53d8f9",
 "x": "df18b28cbebe",
@@ -3397,7 +3397,7 @@
 },
 {
 "w": "4",
-"t": "Industrial Networking I  Ethernet fundamentals in an industrial context; Introduction to industrial switches (managed vs. unmanaged); VLANs for network segmentation.",
+"t": "Industrial Networking I Ethernet fundamentals in an industrial context; Introduction to industrial switches (managed vs. unmanaged); VLANs for network segmentation.",
 "k": "theoretical",
 "id": "86d04473607a",
 "x": "0004446fa05f",
@@ -3441,7 +3441,7 @@
 },
 {
 "w": "6",
-"t": "Data Extraction Methods & OPC Fundamentals  Methods for extracting data from PLCs/HMIs; Introduction to OPC (OLE for Process Control); OPC DA vs. OPC UA.",
+"t": "Data Extraction Methods & OPC Fundamentals Methods for extracting data from PLCs/HMIs; Introduction to OPC (OLE for Process Control); OPC DA vs. OPC UA.",
 "k": "theoretical",
 "id": "840729a09223",
 "x": "c7755d3ea9af",
@@ -3463,7 +3463,7 @@
 },
 {
 "w": "7",
-"t": "OPC UA Client-Server Setup  Configure an OPC UA server on a PLC; Install and use an OPC UA client; Browse the server address space; Read/Write values.",
+"t": "OPC UA Client-Server Setup Configure an OPC UA server on a PLC; Install and use an OPC UA client; Browse the server address space; Read/Write values.",
 "k": "theoretical",
 "id": "2f4022b9973e",
 "x": "bed4d1fd79cd",
@@ -3485,7 +3485,7 @@
 },
 {
 "w": "8",
-"t": "OPC UA Information Modeling  OPC UA information model; Address Space; Node Classes and References; Building a custom namespace.",
+"t": "OPC UA Information Modeling OPC UA information model; Address Space; Node Classes and References; Building a custom namespace.",
 "k": "theoretical",
 "id": "27df62e854c6",
 "x": "e0f6fd4661c7",
@@ -3507,7 +3507,7 @@
 },
 {
 "w": "9",
-"t": "OPC UA Security Implementation  OPC UA security features; Certificate management; Configuring security policies (Sign, Sign & Encrypt); Platform independence.",
+"t": "OPC UA Security Implementation OPC UA security features; Certificate management; Configuring security policies (Sign, Sign & Encrypt); Platform independence.",
 "k": "theoretical",
 "id": "fb9e60e2acaf",
 "x": "94bef33f0837",
@@ -3562,7 +3562,7 @@
 },
 {
 "w": "12",
-"t": "IIoT Messaging Protocols (Part-1-)  Publish-Subscribe model; MQTT Core Concepts (Topics, Brokers, QoS).",
+"t": "IIoT Messaging Protocols (Part-1-) Publish-Subscribe model; MQTT Core Concepts (Topics, Brokers, QoS).",
 "k": "theoretical",
 "id": "7e00b7f137d5",
 "x": "256270cfb347",
@@ -3595,7 +3595,7 @@
 },
 {
 "w": "13",
-"t": "IIoT Messaging Protocols (Part -2-)  AMQP; Comparison with request-response (HTTP).",
+"t": "IIoT Messaging Protocols (Part -2-) AMQP; Comparison with request-response (HTTP).",
 "k": "theoretical",
 "id": "adb19642d3a6",
 "x": "1a573a05d02a",
@@ -3617,7 +3617,7 @@
 },
 {
 "w": "14",
-"t": "IIoT Security (Part -1-)  Defense-in-depth for industrial systems; Securing the Edge and Network.",
+"t": "IIoT Security (Part -1-) Defense-in-depth for industrial systems; Securing the Edge and Network.",
 "k": "theoretical",
 "id": "a4cbc869d0dd",
 "x": "78e656498d5b",
@@ -3635,7 +3635,7 @@
 },
 {
 "w": "15",
-"t": "IIoT Security (Part -2-)  Securing the Platform & Data; Introduction to the NIST Cybersecurity Framework.",
+"t": "IIoT Security (Part -2-) Securing the Platform & Data; Introduction to the NIST Cybersecurity Framework.",
 "k": "theoretical",
 "id": "e976f4914239",
 "x": "2a48014d500f",

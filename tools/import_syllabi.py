@@ -125,6 +125,8 @@ for p in progs.values():
             # معرّف المفردة الثابت مأخوذ من weekly_topic_id؛ والقديم (x) يبقى لترحيل تقدم الطلبة السابق.
             w["id"] = u.replace("-", "")[:12] if u else legacy
             if w["id"] != legacy: w["x"] = legacy
+            # تنظيف عرض فقط (بعد حساب المعرّف القديم): رموز الاستعمال الخاص التي يخلّفها استخراج PDF
+            w["t"] = " ".join(re.sub("[\ue000-\uf8ff]", " ", w["t"]).split())
         lk = LINKS.get((p["university"], p["department"], c["name"]))
         if lk:
             c["lessons"] = [{"id": i, "title": json.loads(pathlib.Path(f"data/courses/{i}.json").read_text(encoding="utf8"))["title"]} for i in lk]
