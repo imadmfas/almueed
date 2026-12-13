@@ -1813,32 +1813,51 @@
  "anatomy-physiology": [
   [
    "introduction to anatomy",
-   "body temperature"
+   "body temperature",
+   "مقدمة في المصطلحات",
+   "مقدمة في علم التشريح",
+   "الاوضاع التشريحية",
+   "الاتجاهات التشريحية",
+   "حجرات",
+   "التقسيم المناطقي",
+   "الفسلجة البشرية"
   ],
   [
    "chemical level",
    "cell level",
-   "membrane transport"
+   "membrane transport",
+   "كيمياء الخلية",
+   "عضيات الخلية"
   ],
   [
    "tissue level",
-   "integumentary"
+   "integumentary",
+   "الانسجة",
+   "الاغشية"
   ],
   [
    "muscular system",
-   "skeletal system"
+   "skeletal system",
+   "العضلي",
+   "الهيكلي",
+   "العظمي",
+   "الطرف العلوي",
+   "الطرف السفلي"
   ],
   [
    "central nervous",
    "peripheral nervous",
-   "autonomic"
+   "autonomic",
+   "الراس و الرقبة",
+   "الرأس والرقبة"
   ],
   [
    "sense and sensory"
   ],
   [
    "endocrine",
-   "blood sugar"
+   "blood sugar",
+   "الغدد الصم"
   ],
   [
    "cardiovascular",
@@ -1852,12 +1871,26 @@
    "blood film",
    "blood group",
    "complete blood count",
-   "red blood cell"
+   "red blood cell",
+   "الدوران",
+   "القلب",
+   "الدم"
   ],
   [
    "respiratory",
    "urinary",
-   "urea"
+   "urea",
+   "التنفسي",
+   "البولي",
+   "الكلى",
+   "الهظمي",
+   "الهضم",
+   "التجويف البطني",
+   "البطن",
+   "الحوض",
+   "الصدر",
+   "التناسلي",
+   "المناعة"
   ]
  ],
  "em-fields": [
@@ -1986,30 +2019,50 @@
   [
    "laboratory instruments and tools",
    "classification of different medical laboratories",
-   "calibration of medical laboratory"
+   "calibration of medical laboratory",
+   "مقدمة عامة",
+   "الماصات",
+   "موقد بنسن"
   ],
   [
    "balance",
    "wax bath",
-   "water bath"
+   "water bath",
+   "الموازين",
+   "ال حمام",
+   "المقاطع النسيجية"
   ],
   [
-   "centrifuge"
+   "centrifuge",
+   "الطرد المركزي"
   ],
   [
-   "microscope"
+   "microscope",
+   "المجهر",
+   "الترحيل الكهربائي",
+   "مقياس الضوء",
+   "مقياس الطيف",
+   "مطياف",
+   "اجهزة الفصل"
   ],
   [
    "water distillation",
    "oven",
-   "autoclave"
+   "autoclave",
+   "المؤصدة",
+   "الفرن ال جاف",
+   "الفرن"
   ],
   [
-   "incubator"
+   "incubator",
+   "حاضنة",
+   "خزانة"
   ],
   [
    "polymerase chain reaction",
-   "pcr"
+   "pcr",
+   "البلمرة",
+   "تسلسل الحامض النووي"
   ],
   [
    "complete blood counter",
@@ -3350,13 +3403,16 @@
   [
    "environmental microbiology",
    "bacteria, types",
-   "introduction to microbiology"
+   "introduction to microbiology",
+   "البكتريا",
+   "الفعاليات البكتيرية"
   ],
   [
    "requirement for bacterial growth",
    "sterilization",
    "biosafety",
-   "growing of bacteria"
+   "growing of bacteria",
+   "الخطوات العلمية"
   ],
   [
    "role of bacteria in environmental"
@@ -3373,7 +3429,11 @@
   [
    "viruses",
    "fungi",
-   "algae"
+   "algae",
+   "الفايروسات",
+   "الفطريات",
+   "الطحالب",
+   "الخمائر"
   ]
  ],
  "engineering-geology": [
@@ -3602,7 +3662,9 @@
    "files and folders",
    "uninstall programs",
    "central process unit",
-   "storage"
+   "storage",
+   "ssps",
+   "spss"
   ],
   [
    "computer networks"
@@ -3610,7 +3672,23 @@
   [],
   [
    "microsoft office",
-   "word, excel"
+   "word, excel",
+   "ms word",
+   "ms powerpoint",
+   "ms excel",
+   "templates",
+   "formulas",
+   "charts",
+   "presentation",
+   "page layout",
+   "tables",
+   "formatting",
+   "data sharing",
+   "excel",
+   "power point",
+   "pictures",
+   "writing and formatting",
+   "data"
   ]
  ],
  "english": [
@@ -3635,6 +3713,511 @@
    "speaking",
    "vocabulary",
    "writing pattern"
+  ]
+ ],
+ "medical-bacteriology": [
+  [
+   "introduction of bacteria",
+   "structure and function",
+   "bacterial component",
+   "فسفة الاحياء",
+   "microbiology",
+   "introduction",
+   "البكتريا"
+  ],
+  [
+   "sterilization",
+   "desinfection",
+   "مبادئ السالمة",
+   "السلامة العامة"
+  ],
+  [
+   "culturing",
+   "media types",
+   "الوسط الزرعي",
+   "انتقاء",
+   "النقل العينات",
+   "collection, transport",
+   "culturing",
+   "collection",
+   "examination",
+   "التحضير"
+  ],
+  [
+   "physiology",
+   "metabolism",
+   "genetics",
+   "الطرق البيوكيميائية",
+   "biochemical testing",
+   "biochemistry",
+   "separation techniques",
+   "cell homogenisation",
+   "monitoring"
+  ],
+  [
+   "virulence",
+   "pathogenesis",
+   "chemotherapy",
+   "antibiotic",
+   "الحساسية للمضادات"
+  ],
+  [
+   "gram positive cocci",
+   "staphylococcus",
+   "streptococcus"
+  ],
+  [
+   "spore forming",
+   "mycobacteriu",
+   "mycobacterium"
+  ],
+  [
+   "neisseria",
+   "haemophilus",
+   "bordetella",
+   "brucella"
+  ],
+  [
+   "escherichia",
+   "klebsiella",
+   "shigella",
+   "salmonella",
+   "yersinia",
+   "enterobacteriaceae",
+   "القناة الهضمية",
+   "الجهاز البولي",
+   "التهاب الدماغ",
+   "الجهاز التنفسي",
+   "التناسلي",
+   "الاذن والعين",
+   "الجلدي",
+   "سوائل الجسم",
+   "الطرق المختبرية",
+   "الدم",
+   "تشخيص الامراض المعدية",
+   "المسبب"
+  ],
+  [
+   "pseudomonads",
+   "acinetobacter",
+   "vibrio",
+   "campylobacter",
+   "helicobacter"
+  ],
+  [
+   "chlamydia",
+   "spirochetes",
+   "mycoplasma",
+   "rickettsia"
+  ]
+ ],
+ "immunology": [
+  [
+   "immunology: definition",
+   "الدفاعات الذاتية"
+  ],
+  [
+   "tissues and lymphocytes"
+  ],
+  [
+   "mononuclear",
+   "phagocytic"
+  ],
+  [
+   "immune response"
+  ],
+  [
+   "الروماتويدي",
+   "كرون",
+   "الذئبة",
+   "سجوجرن",
+   "الجلوتين",
+   "الخبيث",
+   "السكرى",
+   "الفقرات",
+   "القولون التقرحي",
+   "الكبد المناعي",
+   "الليمفاوية التائية"
+  ],
+  [
+   "serological",
+   "immunohistochemistry",
+   "serological diagnostic",
+   "molecular diagnostic",
+   "diagnostic techniques",
+   "cell and tissue culture"
+  ]
+ ],
+ "virology-mycology": [
+  [
+   "مقدمة علم الفايروسات",
+   "تصنيف الفايروسات",
+   "تكاثر الفايروسات",
+   "الإمراضية",
+   "الفايروسات"
+  ],
+  [
+   "الكلب",
+   "الكورونا",
+   "الأنفلونزا"
+  ],
+  [
+   "الهيبربس",
+   "الكبد الفايروسي",
+   "اليدز",
+   "المعوية"
+  ],
+  [
+   "المسرطنة",
+   "التشخيص السريع",
+   "اللقاحات",
+   "المضادات الفايروسية"
+  ],
+  [
+   "علم الفطريات",
+   "الخمائر",
+   "تكاثر الفطريات"
+  ],
+  [
+   "الانتهازية",
+   "المضادات الفطرية",
+   "systemic mycosis",
+   "السطحية",
+   "الجلدية",
+   "تحت الجلدية",
+   "الخيطية"
+  ]
+ ],
+ "hematology": [
+  [
+   "جمع الدم",
+   "مضادات التخثر",
+   "anticoagulants"
+  ],
+  [
+   "مظهر كريات الدم الحمراء",
+   "الاشتمالية",
+   "الهشاشة",
+   "الشبكية"
+  ],
+  [
+   "الهيموكاوبين",
+   "الهيموغلوبين",
+   "المرصوصة",
+   "كريات الدم الحمراء يدويا",
+   "معايير كر",
+   "القيم الطبيعية"
+  ],
+  [
+   "المنجلية",
+   "الترحيل الكهربائي",
+   "ترسب كريات"
+  ],
+  [
+   "البيضاء الكلي",
+   "البيضاء المطلق",
+   "التفريقي",
+   "الحمضة"
+  ],
+  [
+   "لللوكيميا",
+   "اللوكيميا"
+  ],
+  [
+   "وقت التخثر",
+   "البروثرومبين",
+   "الثرومبوبالستين",
+   "عوامل التخثر",
+   "الصفائح",
+   "النزف",
+   "السيطرة النوعية"
+  ]
+ ],
+ "blood-transfusion": [
+  [
+   "blood group"
+  ],
+  [
+   "blood donation",
+   "selection of donation",
+   "donor assessment"
+  ],
+  [
+   "blood transfusion",
+   "complication",
+   "aids and blood",
+   "autologous"
+  ],
+  [
+   "haemolytic",
+   "hemolytic"
+  ]
+ ],
+ "histology": [
+  [
+   "نظرة عامة على الطرق",
+   "بنية الخلية",
+   "مفهوم وتصنيفات",
+   "الظهارية",
+   "الغدية"
+  ],
+  [
+   "الدم",
+   "المكون للدم",
+   "نخاع العظام"
+  ],
+  [
+   "العضلي",
+   "العصبية",
+   "العصبي"
+  ],
+  [
+   "الدوران",
+   "الغدد الصماء",
+   "التناسلي",
+   "الحس",
+   "الجلد",
+   "اللمفاوي",
+   "الليمفاوية"
+  ],
+  [
+   "التنفسي",
+   "الهضمي",
+   "البولي",
+   "تجويف الفم",
+   "الغدد الملحقة"
+  ]
+ ],
+ "histopathology": [
+  [
+   "التثبيت",
+   "المثبتات",
+   "fixation",
+   "dehydration",
+   "processting",
+   "impregnation",
+   "معدل التشريب",
+   "resin",
+   "الراتنج"
+  ],
+  [
+   "المشراح",
+   "microtomy",
+   "paraffin",
+   "البارافين",
+   "hematoxylin",
+   "الهيماتوكسيلين",
+   "تلوين أقسام"
+  ],
+  [
+   "صبغات خاصة",
+   "special stains",
+   "immunohistochemistry",
+   "electron microscopy",
+   "المجهر الإلكتروني",
+   "bone sections",
+   "المقاطع العظمية",
+   "cytop",
+   "السيتوبالزمية",
+   "الأعصاب",
+   "قياس الأنسجة"
+  ],
+  [
+   "مكونات الخلية",
+   "التغييرات في الخلية",
+   "الاورام",
+   "تصنيفات",
+   "المعايير المستخدمة"
+  ],
+  [
+   "الالتهاب",
+   "الإصالح",
+   "الانحطاط",
+   "نخر",
+   "الغرغرينا",
+   "رجعية",
+   "degeneration",
+   "التهاب مزمن"
+  ],
+  [
+   "الرئة",
+   "الكبد",
+   "الكلى",
+   "الأمعاء",
+   "المريء",
+   "المعدة",
+   "اللسان",
+   "كروهن"
+  ]
+ ],
+ "clinical-biochemistry": [
+  [
+   "مقدمة في الكيمياء الحيوية",
+   "جمع العينات",
+   "نقل العينات",
+   "طرائق",
+   "فحوصات",
+   "الترسيب",
+   "الايونات",
+   "تقنيات عزل"
+  ],
+  [
+   "الكربوهيدرات",
+   "الروز",
+   "الأيض",
+   "تحليل",
+   "تصنيف",
+   "تكسير",
+   "تشخيص"
+  ],
+  [
+   "البروتينات",
+   "بروتين البيوريت",
+   "برادفورد",
+   "عازلة للكهر",
+   "الميوجلوبين",
+   "بروتينات"
+  ],
+  [
+   "الدهون",
+   "مستحلب",
+   "اليود",
+   "الحموضة",
+   "تفاعالت"
+  ],
+  [
+   "النيوكليوتيدات",
+   "البيورين",
+   "المعادن",
+   "الهرمونات",
+   "المستقبالت"
+  ],
+  [
+   "الفيتامينات",
+   "الغذائية",
+   "الطب الوقائي"
+  ]
+ ],
+ "clinical-enzymology": [
+  [
+   "definition of enzyme",
+   "classification",
+   "active site",
+   "mechanism of enzyme"
+  ],
+  [
+   "factors effecting",
+   "enzyme kinetic",
+   "enzyme kinetic"
+  ],
+  [
+   "alanine",
+   "glutamyl",
+   "amylase",
+   "enzymes of clinical"
+  ],
+  [
+   "diadnostic",
+   "diagnostic enzymology",
+   "drug-metabolizing"
+  ]
+ ],
+ "medical-genetics": [
+  [
+   "الانقسامات الخلوية",
+   "الانقسام"
+  ],
+  [
+   "السيادة",
+   "التنحي",
+   "مبادئ الوراثة"
+  ],
+  [
+   "المرتبط بالجنس"
+  ],
+  [
+   "انواع الصفات",
+   "الامراض الوراثية"
+  ],
+  [
+   "المطفرة",
+   "السرطان",
+   "المعالجة بالجينات"
+  ],
+  [
+   "الاستشارات الوراثية",
+   "شجرة العائلة"
+  ]
+ ],
+ "stem-cells-embryology": [
+  [
+   "stem cell",
+   "characterizing",
+   "differentiation"
+  ],
+  [
+   "first week",
+   "second week",
+   "gametogenesis",
+   "general embryology"
+  ],
+  [
+   "third week",
+   "third to eight",
+   "third month"
+  ],
+  [
+   "birth defects",
+   "regenerative"
+  ]
+ ],
+ "medical-parasitology": [
+  [
+   "الطفيليات الطبية",
+   "علم الطفيليات"
+  ],
+  [
+   "الحيوانات البدائية",
+   "الاميبا"
+  ],
+  [
+   "الديدان",
+   "الفقريات"
+  ]
+ ],
+ "lab-management-ethics": [
+  [
+   "انواع المختبرات",
+   "ادارة المختبرات",
+   "مساهمة المختبرات",
+   "الكادر"
+  ],
+  [
+   "التخطيط",
+   "التنظيم"
+  ],
+  [
+   "السلوك المهني",
+   "التعامل",
+   "الازمات",
+   "مبادى السلوك"
+  ]
+ ],
+ "human-rights": [
+  [
+   "مفهوم حقوق الانسان",
+   "تعريف الحق",
+   "الحق و الحرية",
+   "مراحل تطور حقوق"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+   "الديمقراطية",
+   "الديمقراطي",
+   "الاستفتاء"
   ]
  ]
 }
