@@ -34,6 +34,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "20" }
       - run: pip install openpyxl==3.1.5
+      - run: echo PYTHONDONTWRITEBYTECODE=1 >> $GITHUB_ENV
       - name: تطبيق اللقطة أو التراجع
         working-directory: site
         run: |
@@ -54,6 +55,7 @@ jobs:
       - name: النشر على main
         working-directory: site
         run: |
+          if grep -q '"status": "duplicate"' ../result.json; then echo "لقطة مكررة: لا نشر."; exit 0; fi
           if git status --porcelain | grep -q .; then
             sed -i -E "s/\?v=[0-9]+/?v=$(date +%s)/g" index.html assets/js/app.js
             git config user.name "almueed-sync"; git config user.email "imad982@gmail.com"

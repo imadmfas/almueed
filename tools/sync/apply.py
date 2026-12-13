@@ -188,6 +188,8 @@ def apply(src_dir, kind="import", preview=False):
     H = history()
     if cur_meta and cur_meta["content_sha256"] == meta["content_sha256"] and kind == "import":
         print(json.dumps({"status": "duplicate", "message": "اللقطة مطابقة للمطبّقة حاليًّا؛ لم يُستورد شيء.", "snapshot_id": meta["snapshot_id"]}, ensure_ascii=False))
+        if INCOMING.exists() and pathlib.Path(src_dir).resolve() == INCOMING.resolve():
+            shutil.rmtree(INCOMING)
         return "duplicate"
     d = diff(cur_rows, rows)
     with tempfile.TemporaryDirectory() as tmp:
