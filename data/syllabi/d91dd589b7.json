@@ -91,79 +91,137 @@
 "w": "1",
 "t": "Introduction to Autodesk AutoCAD ft Starting the Software ft User Interface ft Working with Commands ft Cartesian Workspace ft Opening an Existing Drawing File ft Saving a Drawing File",
 "k": "practical",
-"id": "9302ce8cbcfa"
+"id": "9302ce8cbcfa",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "2",
 "t": "Basic Drawing & Editing Commands ft Drawing Lines ft Erasing Objects ft Drawing Lines with Polar Tracking ft Drawing Rectangles ft Drawing Circles ft Undo and Redo Actions",
 "k": "practical",
-"id": "ccd350c9c65e"
+"id": "ccd350c9c65e",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
 "t": "Projects - Creating a Simple Drawing ft Create a Simple Drawing ft Create Simple Shapes",
 "k": "practical",
-"id": "784b3395cdcc"
+"id": "784b3395cdcc",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "4",
 "t": "Drawing Precision in AutoCAD ft Using Running Object Snaps ft Using Object Snap Overrides ft Polar Tracking at Angles ft Object Snap Tracking ft Drawing with Snap and Grid",
 "k": "practical",
-"id": "43b7d7959fdd"
+"id": "43b7d7959fdd",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "5",
 "t": "Making Changes in Your Drawing ft Selecting Objects for Editing ft Moving Objects ft Copying Objects ft Rotating Objects ft Scaling Objects ft Mirroring Objects ft Editing with Grips",
 "k": "practical",
-"id": "46487c9df589"
+"id": "46487c9df589",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "6",
 "t": "Advanced Object Types ft Drawing Arcs ft Drawing Polylines ft Editing Polylines ft Drawing Polygons ft Drawing Ellipses",
 "k": "practical",
-"id": "34605ba5bee2"
+"id": "34605ba5bee2",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "7",
 "t": "Advanced Editing Commands ft Trimming and Extending Objects ft Stretching Objects ft Creating Fillets and Chamfers ft Offsetting Objects ft Creating Arrays of Objects",
 "k": "practical",
-"id": "142773c29806"
+"id": "142773c29806",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "9",
 "t": "Adding Dimensions ftDimensioning Concepts ftAdding Linear Dimensions ftAdding Radial and Angular Dimensions ftEditing Dimensions Text ftWorking with Annotations ftAdding Text in a Drawing ftModifying Multiline Text ftFormatting Multiline Text ftAdding Notes with Leaders to Your Drawing",
 "k": "practical",
-"id": "fbef45950973"
+"id": "fbef45950973",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "10",
 "t": "Hatching ftHatching ftEditing Hatches",
 "k": "practical",
-"id": "6b008a45652b"
+"id": "6b008a45652b",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "11",
 "t": "3D modeling",
 "k": "practical",
-"id": "dabb8feeeed5"
+"id": "dabb8feeeed5",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "12",
 "t": "Convert 2D To 3D.",
 "k": "practical",
-"id": "ed46dd365daa"
+"id": "ed46dd365daa",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "13",
 "t": "Exercises drawing",
 "k": "practical",
-"id": "9fc09ff14e08"
+"id": "9fc09ff14e08",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "14",
 "t": "Printing Your Drawing ftPrinting Layouts ftPrint and Plot Settings",
 "k": "practical",
-"id": "2fd51322b9cf"
+"id": "2fd51322b9cf",
+"L": [
+"engineering-drawing-autocad",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -273,31 +331,51 @@
 "w": "1",
 "t": "Grammar : Possessive ( CH1,2,4) Vocabulary – numbers –( CH1, 2, 5) -- the family (Ch4) Every day English-all (Ch1,3) Reading- where are they (Ch2) , The Chairty Walk, (Ch3) , My best Friend,(Ch4)",
 "k": "theoretical",
-"id": "e015c5ff6414"
+"id": "e015c5ff6414",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "2",
 "t": "Grammar : Question words ( CH 7) – Pronouns (Ch7) – Prepositions (Ch8) Vocabulary – Rooms and Furniture –( CH8) – in and out of Town (Ch4), Saying Years (ch9) Every day English-all (Ch 9) Reading- A Postcard from San Fransisco (Ch7) , Vancouver , the best city in the world (Ch8) , It is a Jacksin Pollock (Ch9)",
 "k": "theoretical",
-"id": "c4ba965b0554"
+"id": "c4ba965b0554",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "3",
 "t": "Grammar : Present Simple (Ch5,6)- Past Simple (Ch9,10) Vocabulary – shopping, food, in a restaurant (ch12) Every day English-all (Ch 14) Reading- The internet (Ch11) , You are what you eat (Ch12) , This week is different (Ch13) , Life’s big events (Ch14)",
 "k": "theoretical",
-"id": "64d8737ad2fc"
+"id": "64d8737ad2fc",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "4",
 "t": "Vocabulary – Parts of speech (ch1,3, 7) Every day English-all (Ch 1) Reading- People the great communicators (Ch1) Writing- A letter to a pen friend (informal) (Ch1)",
 "k": "theoretical",
-"id": "7a604f407664"
+"id": "7a604f407664",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "5",
 "t": "Grammar : - Present continuous – Present simple vs. continuous- have &have got (ch2) Every day English-Making conversation (Ch 2) Reading- Living in the USA (Ch2) Writing- Linking words (Ch2,3)",
 "k": "theoretical",
-"id": "363a974fe680"
+"id": "363a974fe680",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "6",
@@ -309,7 +387,11 @@
 "w": "8",
 "t": "Grammar: - comparative and superlative adj (ch6) Vocabulary – synonyms and antonyms (ch6) Reading- Markets around the world(Ch4)",
 "k": "theoretical",
-"id": "3fe398017cf3"
+"id": "3fe398017cf3",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "9",
@@ -321,7 +403,11 @@
 "w": "10",
 "t": "Grammar : Verb Patterns (Ch5) – Future intentions (Ch5)- Present Perfect and Past simple (ch7) Writing: Relative clauses (ch6,7)",
 "k": "theoretical",
-"id": "8a404462e63a"
+"id": "8a404462e63a",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "11",
@@ -345,13 +431,27 @@
 "w": "14",
 "t": "Vocabulary: Phrasal verbs (ch12)- word formation (ch3) Every day English: Social expressions (ch12) Reading- Super volcano (Ch12) Writing- writing a story (ch14)",
 "k": "theoretical",
-"id": "ca9611060d8f"
+"id": "ca9611060d8f",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "15",
 "t": "Grammar : present perfect continuous (ch13) - Present perfect simple vs continuous (ch13)- Past perfect for clarification (ch14) – Reported statement (ch14) Reading- A funny way to earn a living (Ch13)",
 "k": "theoretical",
-"id": "7785723cbeef"
+"id": "7785723cbeef",
+"L": [
+"english",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -837,79 +937,137 @@
 "w": "1",
 "t": "Lab 1: Lathe workshop: various measuring devices and how to use them. How to operate the lathe and use different tools and cutting tools",
 "k": "practical",
-"id": "5fb307c63797"
+"id": "5fb307c63797",
+"L": [
+"engineering-workshops",
+0
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Welding and gas welding, and familiarization with the devices and equipment used. Point welding, familiarization with the devices and equipment used, and carrying out a simple exercise.",
 "k": "practical",
-"id": "14992033f41b"
+"id": "14992033f41b",
+"L": [
+"engineering-workshops",
+1
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Electrical transformers: their types magnetic circuits; electrical circuits; opening transformers; taking information from the old transformer for primary and secondary coils measuring the wire diameters of the transformer; measuring the plastic coil template rewinding primary and secondary coils.",
 "k": "practical",
-"id": "9c247d469d38"
+"id": "9c247d469d38",
+"L": [
+"engineering-workshops",
+2
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Drawing a circuit for establishing two roads using a two-way switch is a practical application of the circuit. Identifying electrical collectors-their types, their use, thermal follow- ups, and time position.",
 "k": "practical",
-"id": "29dbb49dd57b"
+"id": "29dbb49dd57b",
+"L": [
+"engineering-workshops",
+2
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Training on making electrical installations (establishing inside tubes).Pipe cutting process: dental work, pipe bending, using drag springs.",
 "k": "practical",
-"id": "8fab5a4956c4"
+"id": "8fab5a4956c4",
+"L": [
+"engineering-workshops",
+2
+]
 },
 {
 "w": "6",
 "t": "Lab 6: How to use the different measuring devices in the workshop (such as a multimeter, oscilloscope, etc.).",
 "k": "practical",
-"id": "c6e8a69fb9d2"
+"id": "c6e8a69fb9d2",
+"L": [
+"engineering-workshops",
+0
+]
 },
 {
 "w": "7",
 "t": "Lab 7: How to use caustics: types of caustics used in the workshop; caustic welding training. Types of solder used: auxiliary materials for soldering; soldering some wires with each other and with some components. How to use a soldering iron and a soldering absorbent kit such as a solder sucker or solder remover, training on some electronic components, and lifting them from the printed plate. Various printed electronic circuits, identifying how to install them, and the installation of various electronic components on them. Lab 8- Coil types, methods of checking them, electrical transformers, types, checking, auto- transformer, the difference between an auto-transformer and an ordinary transformer. The different types of capacitors in terms of the type of insulator used between the capacitor plates, the effort that the capacitor bears, and reading the values of the capacitors using the different methods used in coding How to check the amplifiers and how to switch them. Making connections of the capacitors in parallel, series, and mixed on the printed board with the examination.",
 "k": "practical",
-"id": "ae4c2bb92b8d"
+"id": "ae4c2bb92b8d",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "9",
 "t": "Lab 9: The different types of switches used in electronic devices and their examination methods, the current that each switch bears, and the use of each type.Types of fuses used in electronic circuits, types and diameters of wires used and diameters of wires used in fuses, the current that each type bears, and how to repair fuses",
 "k": "practical",
-"id": "532123eb67d7"
+"id": "532123eb67d7",
+"L": [
+"engineering-workshops",
+2
+]
 },
 {
 "w": "10",
 "t": "Lab 10: The different types of resistors, in terms of the material they are made of and the capacity they can withstand, How to read the values of the resistors in different ways Variable and special resistors (VDR-PYC-NTC) how to check them. Make a circuit to connect the resistors in series, make a circuit to connect the resistors in parallel, make a circuit to connect the resistors in series and parallel, and check the circuit.",
 "k": "practical",
-"id": "7cc7fbf6adb5"
+"id": "7cc7fbf6adb5",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "11",
 "t": "Lab 11: Types of semiconductor diodes and transistors and finding the equivalents. Semiconductor check, diode check, transistor check",
 "k": "practical",
-"id": "f25a798d08e3"
+"id": "f25a798d08e3",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "12",
 "t": "Lab 12: How to read the electronic map and track faults on the electronic map. Introduce the student to how to design electronic circuits on the printed board.",
 "k": "practical",
-"id": "60cc10cd124c"
+"id": "60cc10cd124c",
+"L": [
+"engineering-workshops",
+4
+]
 },
 {
 "w": "13",
 "t": "Lab 13: How to install and solder electronic components on the printed board. Implementation of a simple electronic circuit on the printed board.",
 "k": "practical",
-"id": "dc2efb2f2607"
+"id": "dc2efb2f2607",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "14",
 "t": "Lab 14: Integrated electronic circuits: identify the types of these circuits. Cautery for soldering integrated circuits, the correct method of soldering integrated circuits, and removing solder from circuits for the purpose of lifting and replacing.",
 "k": "practical",
-"id": "ef3a9838dc81"
+"id": "ef3a9838dc81",
+"L": [
+"engineering-workshops",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-workshops",
+"title": "الورش الهندسية"
 }
 ]
 },

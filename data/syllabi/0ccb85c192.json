@@ -241,43 +241,77 @@
 "w": "4",
 "t": "Rectangle, Donut, Polygon",
 "k": "practical",
-"id": "3d22b90d46fd"
+"id": "3d22b90d46fd",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "5",
 "t": "Circle, Arc, Ellipse",
 "k": "practical",
-"id": "47eaaa7004d2"
+"id": "47eaaa7004d2",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "6",
 "t": "Modify Tools Erase, Undo, Redo, Explode, Move, Copy, Rotate, Mirror, Array, Align, Scale, Stretch, Lengthen, Trim, Extend, Break, Join, Chamfer, Fillet. Display Control Zoom, Pan, Redraw, Clean Screen.",
 "k": "practical",
-"id": "c32625573514"
+"id": "c32625573514",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "8",
 "t": "Dimension - Linear, Aligned, Radius, Diameter, Center Mark, Angle, Arc length, Continuous, Baseline, Tolerance, Dimension Space, Dimension Break, Jogged radius, Ordinate dimensions",
 "k": "practical",
-"id": "e0230f1ac2e6"
+"id": "e0230f1ac2e6",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "13",
 "t": "Convert 2D To 3D",
 "k": "practical",
-"id": "dd4e0e21e7e0"
+"id": "dd4e0e21e7e0",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "14",
 "t": "Solid Editing",
 "k": "practical",
-"id": "c4f68a0a7dc5"
+"id": "c4f68a0a7dc5",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "15",
 "t": "Exercises drawing",
 "k": "practical",
-"id": "a6196b59d3d4"
+"id": "a6196b59d3d4",
+"L": [
+"engineering-drawing-autocad",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -437,43 +471,77 @@
 "w": "1–2",
 "t": "❖ Use different measuring devices in the workshop ❖ 1- Principles of Industrial Safety in Electrical Workshops. 2- Different Types of Welding Irons (with different capacities) and Spot Welding",
 "k": "practical",
-"id": "8f0c23e272b5"
+"id": "8f0c23e272b5",
+"L": [
+"engineering-workshops",
+0
+]
 },
 {
 "w": "3–4",
 "t": "❖ How to use irons, types of soldering used, and how to use absorbent soldering irons ❖ 1- Electric Circuits and Transformer Operation. 2- Electrical Installations and Types of Wiring (Surface and Concealed)",
 "k": "practical",
-"id": "3a7365aa45f5"
+"id": "3a7365aa45f5",
+"L": [
+"engineering-workshops",
+2
+]
 },
 {
 "w": "5–7",
 "t": "❖ Electronic components (resistor , inductors , capacitors) ❖ 1- ONE LAMP CONTROLLED BY ONE SWITCH 2- Parallel Wiring of Two Lamps with a Switch and Socket",
 "k": "practical",
-"id": "524ab8fed791"
+"id": "524ab8fed791",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "9–10",
 "t": "Electronic components(resistor , inductors , capacitors) Drawing a Staircase Lamp (Two-Way Switch) Circuit",
 "k": "practical",
-"id": "8c3e8aa7e238"
+"id": "8c3e8aa7e238",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "11–12",
 "t": "❖ Electronic components (Battery , jumper, fuse, push button, switch, rotary switch) ❖ 1-Introduction to Workshop Safety 2- Turning Process and Instrumentation Measures",
 "k": "practical",
-"id": "90866d923735"
+"id": "90866d923735",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "13–14",
 "t": "❖ Electronic components (Diode , Transistor, Transformer) ❖ 1- Cutting Tools 2-Practical Exercise - Horizontal Turning",
 "k": "practical",
-"id": "297aa17b5468"
+"id": "297aa17b5468",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "15",
 "t": "❖ using bread board and Vero board, Building a Circuit on Breadboard, Building a Circuit on Vero board ❖ 1- Turning Different Shapes 2- Introduction to Filing Process ( practical Exercise)",
 "k": "practical",
-"id": "1e2c41ebbfd5"
+"id": "1e2c41ebbfd5",
+"L": [
+"engineering-workshops",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-workshops",
+"title": "الورش الهندسية"
 }
 ]
 },
@@ -2981,7 +3049,11 @@
 "w": "1",
 "t": "Introduction ,Field effect transistor FET, Introduction , CONSTRUCTION AND CHARACTERISTICS",
 "k": "theoretical",
-"id": "9d9d56042bda"
+"id": "9d9d56042bda",
+"L": [
+"electronic-circuits",
+0
+]
 },
 {
 "w": "1",
@@ -2993,19 +3065,31 @@
 "w": "2",
 "t": "TRANSFER CHARACTERISTICS, Applying Shockley’s Equation, and short hand method",
 "k": "theoretical",
-"id": "215095fe27a4"
+"id": "215095fe27a4",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Clampers",
 "k": "practical",
-"id": "98fa5dead2e1"
+"id": "98fa5dead2e1",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "3",
 "t": "DEPLETION-TYPE MOSFET, Basic Construction, c Operation and Characteristics",
 "k": "theoretical",
-"id": "c8d8d3c0ecbd"
+"id": "c8d8d3c0ecbd",
+"L": [
+"electronic-circuits",
+1
+]
 },
 {
 "w": "3",
@@ -3017,7 +3101,11 @@
 "w": "4",
 "t": "p-Channel Depletion-Type MOSFET, ENHANCEMENT-TYPE MOSFET, Basic construction",
 "k": "theoretical",
-"id": "9b40fddc40a9"
+"id": "9b40fddc40a9",
+"L": [
+"electronic-circuits",
+1
+]
 },
 {
 "w": "4",
@@ -3029,7 +3117,11 @@
 "w": "5",
 "t": "Enhancement MOSEFET Basic Operation and Characteristics, MOSFET HANDLING",
 "k": "theoretical",
-"id": "49c683c33104"
+"id": "49c683c33104",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "5",
@@ -3041,7 +3133,11 @@
 "w": "6",
 "t": "FET DC. Biasing , FIXED-BIAS CONFIGURATION,",
 "k": "theoretical",
-"id": "6c4a498108e6"
+"id": "6c4a498108e6",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "6",
@@ -3053,7 +3149,11 @@
 "w": "7",
 "t": "FET SELF-BIAS CONFIGURATION, VOLTAGE-DIVIDER BIASING",
 "k": "theoretical",
-"id": "8664a8c1f8a4"
+"id": "8664a8c1f8a4",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "7",
@@ -3065,7 +3165,11 @@
 "w": "8",
 "t": "DEPLETION-TYPE MOSFETs, ENHANCEMENT-TYPE MOSFETs. DESIGN",
 "k": "theoretical",
-"id": "cb6d4260590f"
+"id": "cb6d4260590f",
+"L": [
+"electronic-circuits",
+1
+]
 },
 {
 "w": "10",
@@ -3077,31 +3181,61 @@
 "w": "11",
 "t": "FET AC Equivalent Circuit, JFET VOLTAGE-DIVIDER CONFIGURATION, JFET SOURCE-FOLLOWER (COMMON-DRAIN) CONFIGURATION,",
 "k": "theoretical",
-"id": "ec93d1065452"
+"id": "ec93d1065452",
+"L": [
+"electronic-circuits",
+0
+]
 },
 {
 "w": "12",
 "t": "JFET COMMON-GATE CONFIGURATION, DEPLETION-TYPE MOSFETs, ENHANCEMENT-TYPE MOSFETs",
 "k": "theoretical",
-"id": "5767b6e92484"
+"id": "5767b6e92484",
+"L": [
+"electronic-circuits",
+1
+]
 },
 {
 "w": "13",
 "t": "Operational amplifier, DIFFERENTIAL AND COMMONMODE OPERATIO, OP-AMP BASICS",
 "k": "theoretical",
-"id": "46d8c9fe2a53"
+"id": "46d8c9fe2a53",
+"L": [
+"electronic-circuits",
+7
+]
 },
 {
 "w": "14",
 "t": "Operational amplifier applications",
 "k": "theoretical",
-"id": "a0e86203f544"
+"id": "a0e86203f544",
+"L": [
+"electronic-circuits",
+7
+]
 },
 {
 "w": "15",
 "t": "Operational amplifier applications",
 "k": "theoretical",
-"id": "76ca673ee6d7"
+"id": "76ca673ee6d7",
+"L": [
+"electronic-circuits",
+7
+]
+}
+],
+"lessons": [
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)"
+},
+{
+"id": "electronic-circuits",
+"title": "الدوائر الإلكترونية (الترانزستور الحقلي والمضخمات)"
 }
 ]
 },

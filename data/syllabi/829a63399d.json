@@ -251,79 +251,137 @@
 "w": "1",
 "t": "Introducing of Engineering Drawing",
 "k": "practical",
-"id": "51f16e0578f9"
+"id": "51f16e0578f9",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "2",
 "t": "Drawing settings of AutoCAD",
 "k": "practical",
-"id": "9d8f63db16d6"
+"id": "9d8f63db16d6",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
 "t": "Drawing Tools Point, Line ,Multiline, P line, Spline, X line.",
 "k": "practical",
-"id": "bef27e0706d3"
+"id": "bef27e0706d3",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "4",
 "t": "Rectangle, Donut, Polygon",
 "k": "practical",
-"id": "09904886334a"
+"id": "09904886334a",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "5",
 "t": "Circle, Arc, Ellipse",
 "k": "practical",
-"id": "dc94e0ac2a05"
+"id": "dc94e0ac2a05",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "6",
 "t": "Modify Tools Erase, Undo, Redo, Explode, Move, Copy, Rotate, Mirror, Array, Align, Scale, Stretch, Lengthen, Trim, Extend, Break, Join, Chamfer, Fillet. Display Control Zoom, Pan, Redraw, Clean Screen.",
 "k": "practical",
-"id": "93043c979e0b"
+"id": "93043c979e0b",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "8",
 "t": "Dimension - Linear, Aligned, Radius, Diameter, Center Mark, Angle, Arc length, Continuous, Baseline, Tolerance, Dimension Space, Dimension Break, Jogged radius, Ordinate dimensions",
 "k": "practical",
-"id": "26ed50f895bb"
+"id": "26ed50f895bb",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "9",
 "t": "Annotation Tools Text, Style, M text, Scale text, Spell Hatching Objects 3D modeling",
 "k": "practical",
-"id": "9c269bd5c76b"
+"id": "9c269bd5c76b",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "10",
 "t": "Hatching Objects",
 "k": "practical",
-"id": "9ca8c8fd7212"
+"id": "9ca8c8fd7212",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "11–12",
 "t": "3D modeling",
 "k": "practical",
-"id": "eb765bd52c80"
+"id": "eb765bd52c80",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "13",
 "t": "Convert 2D To 3D",
 "k": "practical",
-"id": "5753ab01ee7c"
+"id": "5753ab01ee7c",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "14",
 "t": "Solid Editing",
 "k": "practical",
-"id": "1e8f04ec7135"
+"id": "1e8f04ec7135",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "15",
 "t": "Exercises drawing",
 "k": "practical",
-"id": "630b76bca6c7"
+"id": "630b76bca6c7",
+"L": [
+"engineering-drawing-autocad",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -483,43 +541,77 @@
 "w": "1–2",
 "t": "❖ Use different measuring devices in the workshop ❖ 1- Principles of Industrial Safety in Electrical Workshops. 2- Different Types of Welding Irons (with different capacities) and Spot Welding",
 "k": "practical",
-"id": "c4053a751791"
+"id": "c4053a751791",
+"L": [
+"engineering-workshops",
+0
+]
 },
 {
 "w": "3–4",
 "t": "❖ How to use irons, types of soldering used, and how to use absorbent soldering irons ❖ 1- Electric Circuits and Transformer Operation. 2- Electrical Installations and Types of Wiring (Surface and Concealed)",
 "k": "practical",
-"id": "93ede47a29b0"
+"id": "93ede47a29b0",
+"L": [
+"engineering-workshops",
+2
+]
 },
 {
 "w": "5–7",
 "t": "❖ Electronic components (resistor , inductors , capacitors) ❖ 1- ONE LAMP CONTROLLED BY ONE SWITCH 2- Parallel Wiring of Two Lamps with a Switch and Socket",
 "k": "practical",
-"id": "e18e27648878"
+"id": "e18e27648878",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "9–10",
 "t": "Electronic components(resistor , inductors , capacitors) Drawing a Staircase Lamp (Two-Way Switch) Circuit",
 "k": "practical",
-"id": "dc02169e5ae9"
+"id": "dc02169e5ae9",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "11–12",
 "t": "❖ Electronic components (Battery , jumper, fuse, push button, switch, rotary switch) ❖ 1-Introduction to Workshop Safety 2- Turning Process and Instrumentation Measures",
 "k": "practical",
-"id": "ae94a13acfd2"
+"id": "ae94a13acfd2",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "13–14",
 "t": "❖ Electronic components (Diode , Transistor, Transformer) ❖ 1- Cutting Tools 2-Practical Exercise - Horizontal Turning",
 "k": "practical",
-"id": "0f9790500684"
+"id": "0f9790500684",
+"L": [
+"engineering-workshops",
+3
+]
 },
 {
 "w": "15",
 "t": "❖ using bread board and Vero board, Building a Circuit on Breadboard, Building a Circuit on Vero board ❖ 1- Turning Different Shapes 2- Introduction to Filing Process ( practical Exercise)",
 "k": "practical",
-"id": "6f02cabf78cb"
+"id": "6f02cabf78cb",
+"L": [
+"engineering-workshops",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-workshops",
+"title": "الورش الهندسية"
 }
 ]
 },
