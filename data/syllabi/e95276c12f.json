@@ -21,37 +21,67 @@
 "w": "1",
 "t": "'- Introduction to radiological, x ray.",
 "k": "weekly",
-"id": "f65b9258c935"
+"id": "f65b9258c935",
+"L": [
+"eye-diseases-imaging",
+3
+]
 },
 {
 "w": "2",
 "t": "Standard orbital views, Radiological orbital anatomy and Radiographic changes seen with orbital pathology.",
 "k": "weekly",
-"id": "0f9d3cacbd79"
+"id": "0f9d3cacbd79",
+"L": [
+"eye-diseases-imaging",
+3
+]
 },
 {
 "w": "3",
 "t": "Foreign body localization by ray film. - plain x",
 "k": "weekly",
-"id": "24f876936271"
+"id": "24f876936271",
+"L": [
+"eye-diseases-imaging",
+3
+]
 },
 {
 "w": "4",
 "t": "Introduction to computed tomography of the orbit.",
 "k": "weekly",
-"id": "5fe82c7e1d19"
+"id": "5fe82c7e1d19",
+"L": [
+"eye-diseases-imaging",
+3
+]
 },
 {
 "w": "5",
 "t": "Tumors of the optic nerve, orbital tumors (primary, secondary and metastasis) as scan. - seen by CT",
 "k": "weekly",
-"id": "c47465fcd50c"
+"id": "c47465fcd50c",
+"L": [
+"eye-diseases-imaging",
+3
+]
 },
 {
 "w": "6",
 "t": "Introduction to MRI of the orbit and Physical principles of MRI.",
 "k": "weekly",
-"id": "8c43aad98e30"
+"id": "8c43aad98e30",
+"L": [
+"eye-diseases-imaging",
+3
+]
+}
+],
+"lessons": [
+{
+"id": "eye-diseases-imaging",
+"title": "أمراض العين وتصويرها"
 }
 ]
 },
@@ -71,7 +101,17 @@
 "w": "1",
 "t": "Diseases of the orbit (infection)",
 "k": "weekly",
-"id": "7fe01479dceb"
+"id": "7fe01479dceb",
+"L": [
+"eye-diseases-imaging",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "eye-diseases-imaging",
+"title": "أمراض العين وتصويرها"
 }
 ]
 },
@@ -91,61 +131,107 @@
 "w": "1",
 "t": "How to make the iris and types of colors used for making ocular prosthesis",
 "k": "weekly",
-"id": "32622714a8fa"
+"id": "32622714a8fa",
+"L": [
+"ocular-prosthetics",
+3
+]
 },
 {
 "w": "2",
 "t": "Types of acrylics used for making ocular prosthesis",
 "k": "weekly",
-"id": "05baf79f8896"
+"id": "05baf79f8896",
+"L": [
+"ocular-prosthetics",
+2
+]
 },
 {
 "w": "3",
 "t": "Trying eye prosthesis by insertion and remotial",
 "k": "weekly",
-"id": "e5a903c88c76"
+"id": "e5a903c88c76",
+"L": [
+"ocular-prosthetics",
+3
+]
 },
 {
 "w": "4",
 "t": "Complete finished eye prosthesis",
 "k": "weekly",
-"id": "f762c042890c"
+"id": "f762c042890c",
+"L": [
+"ocular-prosthetics",
+3
+]
 },
 {
 "w": "5",
 "t": "Types of silicon material used in the facial and orbital prosthesis",
 "k": "weekly",
-"id": "36cd2e42e578"
+"id": "36cd2e42e578",
+"L": [
+"ocular-prosthetics",
+2
+]
 },
 {
 "w": "6",
 "t": "Coloring the silicon material used in orbital prosthesis",
 "k": "weekly",
-"id": "fef471409472"
+"id": "fef471409472",
+"L": [
+"ocular-prosthetics",
+4
+]
 },
 {
 "w": "7",
 "t": "Curing the silicon material inside the mold of the flask",
 "k": "weekly",
-"id": "cf6f670516e0"
+"id": "cf6f670516e0",
+"L": [
+"ocular-prosthetics",
+4
+]
 },
 {
 "w": "8",
 "t": "How is the prosthetic eye placed inside the patient's socket and removed?",
 "k": "weekly",
-"id": "42b52a6db6ae"
+"id": "42b52a6db6ae",
+"L": [
+"ocular-prosthetics",
+5
+]
 },
 {
 "w": "9",
 "t": "Tips for maintaining an ocular prosthesis",
 "k": "weekly",
-"id": "747241a23f3a"
+"id": "747241a23f3a",
+"L": [
+"ocular-prosthetics",
+5
+]
 },
 {
 "w": "10",
 "t": "Implant for a maxillofacial prosthesis (bar and clip, magnetic implant to fix ocular prosthesis, orbital prosthesis, facial prosthesis)",
 "k": "weekly",
-"id": "f30c386eb4de"
+"id": "f30c386eb4de",
+"L": [
+"ocular-prosthetics",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "ocular-prosthetics",
+"title": "البدائل العينية والعين الاصطناعية"
 }
 ]
 },
@@ -165,43 +251,77 @@
 "w": "1",
 "t": "1: Definition. - Synoptophore Parts. Uses",
 "k": "weekly",
-"id": "9a76d18409d0"
+"id": "9a76d18409d0",
+"L": [
+"strabismus-orthoptics",
+0
+]
 },
 {
 "w": "2",
 "t": "2: Grades of - Synoptophore binocular vision",
 "k": "weekly",
-"id": "f9b956e19eaa"
+"id": "f9b956e19eaa",
+"L": [
+"strabismus-orthoptics",
+0
+]
 },
 {
 "w": "3",
 "t": "3: Convergence - Synoptophore test",
 "k": "weekly",
-"id": "93361e701531"
+"id": "93361e701531",
+"L": [
+"strabismus-orthoptics",
+0
+]
 },
 {
 "w": "4",
 "t": "1: definition, - Heterophoria classification, Symptoms, evaluation",
 "k": "weekly",
-"id": "900849afb52a"
+"id": "900849afb52a",
+"L": [
+"strabismus-orthoptics",
+1
+]
 },
 {
 "w": "5",
 "t": "2: factors causing - Heterophoria heterophoria decompensated",
 "k": "weekly",
-"id": "ddb492f5e39e"
+"id": "ddb492f5e39e",
+"L": [
+"strabismus-orthoptics",
+1
+]
 },
 {
 "w": "6",
 "t": "3: Treatment - Heterophoria",
 "k": "weekly",
-"id": "c15013345d0f"
+"id": "c15013345d0f",
+"L": [
+"strabismus-orthoptics",
+1
+]
 },
 {
 "w": "7",
 "t": "1: in - Orthoptic exercises amblyopia (central suppression and fusional reserves/relative accommodation)",
 "k": "weekly",
-"id": "c1e2b3f00d65"
+"id": "c1e2b3f00d65",
+"L": [
+"strabismus-orthoptics",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "strabismus-orthoptics",
+"title": "تشخيص الحول وعلاجه"
 }
 ]
 },
@@ -221,31 +341,57 @@
 "w": "1",
 "t": "Spectacle, parts of spectacle",
 "k": "weekly",
-"id": "c1f85f641ccb"
+"id": "c1f85f641ccb",
+"L": [
+"ophthalmic-dispensing",
+0
+]
 },
 {
 "w": "2",
 "t": "Spectacles frames and measurements for different type of spectacles",
 "k": "weekly",
-"id": "a93d3a6ffa52"
+"id": "a93d3a6ffa52",
+"L": [
+"ophthalmic-dispensing",
+0
+]
 },
 {
 "w": "3",
 "t": "How to maintain eyeglasses",
 "k": "weekly",
-"id": "646435e9efe9"
+"id": "646435e9efe9",
+"L": [
+"ophthalmic-dispensing",
+0
+]
 },
 {
 "w": "4",
 "t": "B.V.P (back vertex power)",
 "k": "weekly",
-"id": "50c128e855ad"
+"id": "50c128e855ad",
+"L": [
+"ophthalmic-dispensing",
+3
+]
 },
 {
 "w": "5",
 "t": "Decentration (single lens and bifocal lens)",
 "k": "weekly",
-"id": "674883fd84ea"
+"id": "674883fd84ea",
+"L": [
+"ophthalmic-dispensing",
+3
+]
+}
+],
+"lessons": [
+{
+"id": "ophthalmic-dispensing",
+"title": "النظارات والورش البصرية"
 }
 ]
 },
@@ -265,25 +411,47 @@
 "w": "1",
 "t": "retinopathy – Diseases retina hypertensive & (diabetic, retinopathy of prematurity)",
 "k": "weekly",
-"id": "b364f0d94f0c"
+"id": "b364f0d94f0c",
+"L": [
+"eye-diseases-imaging",
+1
+]
 },
 {
 "w": "2",
 "t": "retinopathy – Diseases retina (diabetic, hypertensive & prematurity) retinopathy of",
 "k": "weekly",
-"id": "6c13eacc01ef"
+"id": "6c13eacc01ef",
+"L": [
+"eye-diseases-imaging",
+1
+]
 },
 {
 "w": "3",
 "t": "Age related macular regeneration",
 "k": "weekly",
-"id": "ec8c27659ecf"
+"id": "ec8c27659ecf",
+"L": [
+"eye-diseases-imaging",
+2
+]
 },
 {
 "w": "4",
 "t": "Retinal detachment",
 "k": "weekly",
-"id": "4364750fb039"
+"id": "4364750fb039",
+"L": [
+"eye-diseases-imaging",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "eye-diseases-imaging",
+"title": "أمراض العين وتصويرها"
 }
 ]
 },
@@ -303,43 +471,77 @@
 "w": "1",
 "t": "Anatomy of the eye.",
 "k": "weekly",
-"id": "de45300319d5"
+"id": "de45300319d5",
+"L": [
+"ocular-prosthetics",
+0
+]
 },
 {
 "w": "2",
 "t": "Introduction to the ocular prosthesis.",
 "k": "weekly",
-"id": "3706e16fd4a8"
+"id": "3706e16fd4a8",
+"L": [
+"ocular-prosthetics",
+0
+]
 },
 {
 "w": "3",
 "t": "Types of ocular prosthesis (advantage and disadvantage).",
 "k": "weekly",
-"id": "585f350fe89d"
+"id": "585f350fe89d",
+"L": [
+"ocular-prosthetics",
+0
+]
 },
 {
 "w": "4",
 "t": "Causes of the eye damage and facial damage.",
 "k": "weekly",
-"id": "4d4e8dd0d2aa"
+"id": "4d4e8dd0d2aa",
+"L": [
+"ocular-prosthetics",
+1
+]
 },
 {
 "w": "5",
 "t": "Types of eye damage.",
 "k": "weekly",
-"id": "36aafc8b03b2"
+"id": "36aafc8b03b2",
+"L": [
+"ocular-prosthetics",
+1
+]
 },
 {
 "w": "6",
 "t": "Materials used for ocular and orbital prosthesis.",
 "k": "weekly",
-"id": "f90caf4dc1b6"
+"id": "f90caf4dc1b6",
+"L": [
+"ocular-prosthetics",
+2
+]
 },
 {
 "w": "7",
 "t": "Instruments and devices used for ocular prosthesis.",
 "k": "weekly",
-"id": "41dc844919c5"
+"id": "41dc844919c5",
+"L": [
+"ocular-prosthetics",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "ocular-prosthetics",
+"title": "البدائل العينية والعين الاصطناعية"
 }
 ]
 },
@@ -359,61 +561,107 @@
 "w": "1",
 "t": "Visual acuity in children definition, assessment in children",
 "k": "weekly",
-"id": "419ebccc680d"
+"id": "419ebccc680d",
+"L": [
+"eye-diseases-imaging",
+0
+]
 },
 {
 "w": "2",
 "t": "Visual acuity in children definition, assessment in children.",
 "k": "weekly",
-"id": "9ff91f74a607"
+"id": "9ff91f74a607",
+"L": [
+"eye-diseases-imaging",
+0
+]
 },
 {
 "w": "3",
 "t": "Visual Function, Normal acuity, types of test used in VA examination.",
 "k": "weekly",
-"id": "d6a72542f64e"
+"id": "d6a72542f64e",
+"L": [
+"eye-diseases-imaging",
+0
+]
 },
 {
 "w": "4",
 "t": "New born, Infants, Visual acuity examination.",
 "k": "weekly",
-"id": "68282411784f"
+"id": "68282411784f",
+"L": [
+"eye-diseases-imaging",
+0
+]
 },
 {
 "w": "5",
 "t": "Visual Acuity Exam in Infants and Newborns.",
 "k": "weekly",
-"id": "523809f73b5b"
+"id": "523809f73b5b",
+"L": [
+"eye-diseases-imaging",
+0
+]
 },
 {
 "w": "6",
 "t": "Children Eye disorders examination.",
 "k": "weekly",
-"id": "a4784d77129a"
+"id": "a4784d77129a",
+"L": [
+"eye-diseases-imaging",
+0
+]
 },
 {
 "w": "7",
 "t": "Indications for Referral to a new - Pediatric Ophthalmologist born.",
 "k": "weekly",
-"id": "63d4aec404bd"
+"id": "63d4aec404bd",
+"L": [
+"eye-diseases-imaging",
+0
+]
 },
 {
 "w": "8",
 "t": "Retinopathy of prematurity.",
 "k": "weekly",
-"id": "ec7a2fb3a0fe"
+"id": "ec7a2fb3a0fe",
+"L": [
+"eye-diseases-imaging",
+1
+]
 },
 {
 "w": "9",
 "t": "Congenital disorders types.",
 "k": "weekly",
-"id": "83674ad8557e"
+"id": "83674ad8557e",
+"L": [
+"eye-diseases-imaging",
+2
+]
 },
 {
 "w": "10",
 "t": "lacrimal diseases. Congenital",
 "k": "weekly",
-"id": "116ffd89763e"
+"id": "116ffd89763e",
+"L": [
+"eye-diseases-imaging",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "eye-diseases-imaging",
+"title": "أمراض العين وتصويرها"
 }
 ]
 },
@@ -433,31 +681,57 @@
 "w": "1",
 "t": "Vertical Heterotropia-1: Presentation, clinical history and features",
 "k": "weekly",
-"id": "4d9b86773de9"
+"id": "4d9b86773de9",
+"L": [
+"strabismus-orthoptics",
+3
+]
 },
 {
 "w": "2",
 "t": "Vertical Heterotropia-2: Three step test, with examples",
 "k": "weekly",
-"id": "f8e766ea2f4b"
+"id": "f8e766ea2f4b",
+"L": [
+"strabismus-orthoptics",
+3
+]
 },
 {
 "w": "3",
 "t": "Vertical Heterotropia-3: Third CN palsy, presentation, cases, examination, treatment",
 "k": "weekly",
-"id": "d3ad7df803e3"
+"id": "d3ad7df803e3",
+"L": [
+"strabismus-orthoptics",
+4
+]
 },
 {
 "w": "4",
 "t": "Vertical Heterotropia-4: Fourth CN palsy, presentation, cases, examination, treatment",
 "k": "weekly",
-"id": "34855c91836b"
+"id": "34855c91836b",
+"L": [
+"strabismus-orthoptics",
+4
+]
 },
 {
 "w": "5",
 "t": "Vertical Heterotropia-5: Restrictive ophthalmoplegia",
 "k": "weekly",
-"id": "24152f9ef3be"
+"id": "24152f9ef3be",
+"L": [
+"strabismus-orthoptics",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "strabismus-orthoptics",
+"title": "تشخيص الحول وعلاجه"
 }
 ]
 },
@@ -477,67 +751,117 @@
 "w": "1",
 "t": "Introduction.",
 "k": "weekly",
-"id": "1298ed9a3663"
+"id": "1298ed9a3663",
+"L": [
+"ophthalmic-dispensing",
+0
+]
 },
 {
 "w": "2",
 "t": "Types of lenses.",
 "k": "weekly",
-"id": "be00c0b975d8"
+"id": "be00c0b975d8",
+"L": [
+"ophthalmic-dispensing",
+1
+]
 },
 {
 "w": "3",
 "t": "IPD measurement.",
 "k": "weekly",
-"id": "8de0c202e582"
+"id": "8de0c202e582",
+"L": [
+"ophthalmic-dispensing",
+2
+]
 },
 {
 "w": "4",
 "t": "IPD measurement.",
 "k": "weekly",
-"id": "be41070af81e"
+"id": "be41070af81e",
+"L": [
+"ophthalmic-dispensing",
+2
+]
 },
 {
 "w": "5",
 "t": "How to draw pattern of different types of frames.",
 "k": "weekly",
-"id": "81898ab56d5c"
+"id": "81898ab56d5c",
+"L": [
+"ophthalmic-dispensing",
+4
+]
 },
 {
 "w": "6",
 "t": "pattern of different How to draw types of frames.",
 "k": "weekly",
-"id": "67481c0d543f"
+"id": "67481c0d543f",
+"L": [
+"ophthalmic-dispensing",
+4
+]
 },
 {
 "w": "7",
 "t": "How to draw pattern of different types of frames.",
 "k": "weekly",
-"id": "66642cfeec0e"
+"id": "66642cfeec0e",
+"L": [
+"ophthalmic-dispensing",
+4
+]
 },
 {
 "w": "8",
 "t": "Determined the centre of cylinder lens & axis.",
 "k": "weekly",
-"id": "a7cf046e886d"
+"id": "a7cf046e886d",
+"L": [
+"ophthalmic-dispensing",
+2
+]
 },
 {
 "w": "9",
 "t": "Determined the centre of cylinder lens & axis.",
 "k": "weekly",
-"id": "2bfcf2bb4fc4"
+"id": "2bfcf2bb4fc4",
+"L": [
+"ophthalmic-dispensing",
+2
+]
 },
 {
 "w": "10",
 "t": "centre of Determined the cylinder lens & axis.",
 "k": "weekly",
-"id": "4eba2c1e9827"
+"id": "4eba2c1e9827",
+"L": [
+"ophthalmic-dispensing",
+2
+]
 },
 {
 "w": "11",
 "t": "Transposition.",
 "k": "weekly",
-"id": "c84ed1d74995"
+"id": "c84ed1d74995",
+"L": [
+"ophthalmic-dispensing",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "ophthalmic-dispensing",
+"title": "النظارات والورش البصرية"
 }
 ]
 }
