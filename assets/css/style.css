@@ -252,3 +252,28 @@ pre.code{direction:ltr;text-align:left;background:#14233c;color:#f7f3ea;border-r
 .hit{border-inline-start:3px solid var(--accent,#b08d57);padding:6px 12px;margin:10px 0;background:var(--surface-2,#f7f3ea);border-radius:8px}.hit p{margin:0 0 4px;line-height:1.9}
 mark{background:#f3dfa6;color:inherit;border-radius:3px;padding:0 2px}[data-theme=dark] mark{background:#6b5a2a}
 [data-theme=dark] .tcard,[data-theme=dark] .hit{background:var(--surface-2)}
+/* مراحل الحياة والمنظِّم ومساحة البحث والمسار المهني */
+.life-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:14px 0}
+.life-opt{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:start;padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;transition:transform .18s,box-shadow .18s,border-color .18s}
+.life-opt:hover,.life-opt:focus-visible{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#b08d57}
+.life-opt.on{border:2px solid #b08d57;background:linear-gradient(135deg,rgba(176,141,87,.12),transparent)}
+.life-opt b{font-size:1.05rem}.life-opt small{color:var(--muted)}.li-ic{font-size:1.6rem}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}
+.bento .card{margin:0}.bento .bento-0{grid-column:span 2;grid-row:span 2;background:linear-gradient(135deg,#14233c,#24395e);color:#fff}.bento .bento-0 p,.bento .bento-0 h3{color:#fff}
+@media (max-width:720px){.bento{grid-template-columns:1fr 1fr}.bento .bento-0{grid-column:span 2;grid-row:auto}}
+.meter{position:relative;height:14px;border-radius:99px;background:var(--ring-bg,#e6dfd0);overflow:hidden;margin:8px 0}.meter span{display:block;height:100%;background:linear-gradient(90deg,#b08d57,#d9b77a);border-radius:99px;transition:width .6s ease}.meter b{position:absolute;inset-inline-end:8px;top:-2px;font-size:.75rem}
+.ttday{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.ttday>b{min-width:70px}.ttitem{background:var(--surface-2,#f4efe4);border-radius:8px;padding:3px 8px;font-size:.9rem}
+.tasks{list-style:none;padding:0;margin:8px 0}.tasks li{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}.tasks li small{color:var(--muted)}.tasks li.done b{text-decoration:line-through;opacity:.6}.tasks li.late small{color:#b3261e}
+.tasks.ms li input[type=date]{margin-inline-start:auto}
+.fld{display:flex;flex-direction:column;gap:3px;margin:10px 0}.fld input,.fld textarea,.fld select,.srcf input,.srcf select,.srcf textarea,.exc input,.exc select,.wfull{padding:9px 11px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--card);color:var(--ink);width:100%;box-sizing:border-box}
+.srcf{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin:10px 0}.srcf label{display:flex;flex-direction:column;font-size:.9rem;gap:3px}.srcf .wide{grid-column:1/-1}
+.hint{background:var(--surface-2,#f7f3ea);border-radius:12px;padding:10px 14px;margin:12px 0}.hint li.ok{color:#2e7d32}.hint ul{list-style:none;padding:0}
+.refs-list li{margin:8px 0;line-height:1.8}.slides{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.slides li{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card);aspect-ratio:16/10;overflow:auto}.slides li.empty-s{border-style:dashed}
+.today-grid.two{grid-template-columns:1fr 1fr;margin-top:12px}@media (max-width:600px){.today-grid.two{grid-template-columns:1fr}}
+.lookbtn{position:absolute;z-index:50;padding:6px 12px;border-radius:99px;border:0;background:#14233c;color:#fff;font:inherit;font-size:.9rem;box-shadow:var(--shadow);cursor:pointer}
+.lookdlg{max-width:640px;width:calc(100% - 32px);border:0;border-radius:16px;padding:18px;background:var(--card);color:var(--ink)}.lookdlg::backdrop{background:rgba(10,15,25,.5)}
+.qstat{font-size:.85rem}
+#app.pin{animation:pagein .22s ease}@keyframes pagein{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#app,.meter span,.life-opt{animation:none;transition:none}}
+[data-theme=dark] .life-opt,[data-theme=dark] .ttitem,[data-theme=dark] .hint{background:var(--surface-2)}
+@media print{.topbar,.bottomnav,.footer,.pagenav{display:none}}

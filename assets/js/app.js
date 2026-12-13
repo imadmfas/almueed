@@ -1,6 +1,7 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797164410';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, servicesView, homeView, renderRequestsAdmin, pullRemote } from './learn.js?v=1797164410';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797166363';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797166363';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797166363';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -113,6 +114,7 @@ function setActive(key) {
 }
 function view(html, navKey, title) {
   app.innerHTML = html;
+  app.classList.remove('pin'); void app.offsetWidth; app.classList.add('pin');
   setActive(navKey);
   document.title = title ? `${title} — المعيد` : 'المعيد — رفيق الطالب الجامعي';
   window.scrollTo(0, 0);
@@ -559,6 +561,14 @@ async function route() {
       case 'progress': return await progressView();
       case 'ask': return await askView(params);
       case 'review': return await reviewView();
+      case 'life': return lifeView();
+      case 'hub': return hubView();
+      case 'plan': return planView();
+      case 'project': return projectView(params);
+      case 'career': return careerView(p[1]);
+      case 'postgrad': return await postgradView();
+      case 'explore': return await exploreView();
+      case 'learn-paths': return await pathsView();
       case 'services': return servicesView();
       case 'common': return await common();
       case 'course': return await courseView(p[1], p[2], +(params.get('l') || 0));
@@ -597,4 +607,5 @@ document.getElementById('themeBtn').onclick = () => {
   const r = document.documentElement; const t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; store.set('theme', t);
 };
 initLearn({ view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady });
+initLife({ view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
 finishLogin().finally(() => pullRemote().finally(route));

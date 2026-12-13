@@ -42,6 +42,11 @@ export async function pullRemote() {
   } catch (e) { console.warn('pull', e); }
 }
 export const getProfile = () => S.profile;
+export const St = () => S;
+export const myCourseNames = async () => (await myCourses()).map(c => c.name);
+export const persist = () => save();
+export const giveXP = n => { award(n); save(); };
+export { bindSay, toast };
 
 function touchStreak() {
   const t = today(); if (S.streak.d === t) return;
@@ -221,6 +226,7 @@ async function finish() {
   const I = await idx();
   const P = I.programmes.find(p => p.id === draft.prog);
   S.profile = { university: draft.university, college: draft.college, department: draft.department, prog: draft.prog || '', year: draft.year || '', stage: draft.stage, period: draft.period, system: P?.systems?.[0] || '', at: today() };
+  if (!S.life) S.life = 'undergrad';
   save(); draft = null;
   location.hash = '#/me';
 }
@@ -228,7 +234,7 @@ async function finish() {
 /* ---------------- لوحتي (منهجي) ---------------- */
 export async function dashboardView() {
   const p = S.profile;
-  if (!p) { location.hash = '#/start'; return; }
+  if (!p) { location.hash = S.life && !['undergrad', 'final'].includes(S.life) ? '#/hub' : S.life ? '#/start' : '#/life'; return; }
   const cs = await myCourses();
   const I = await idx(); const P = I.programmes.find(x => x.id === p.prog);
   const head = `${X.pagenav('', '')}<section class="dash-head">
@@ -236,7 +242,7 @@ export async function dashboardView() {
     <p>${esc(p.university)} — ${esc(p.college)}<br>${stageLabel(p.stage)} · ${p.period === '*' ? 'كل فصول المرحلة' : periodLabel(p.period, p.system)}${p.year ? ` · منهج <bdi class="ltr">${esc(p.year)}</bdi>` : ''}${p.system ? ` · ${SYS[p.system] || esc(p.system)}` : ''}</p></div>
     <div class="dash-stats"><div><b>${S.streak.d === today() || daysAgo(S.streak.d || '2000-01-01') <= 1 ? S.streak.n : 0}</b><small>أيام متتالية 🔥</small></div><div><b>${S.xp}</b><small>نقطة خبرة</small></div><div><b>${S.ach.length}</b><small>إنجازًا</small></div></div>
   </section>
-  <div class="row-links"><a class="btn ghost small" href="#/start?reset=1">تغيير ملفي الدراسي</a><a class="btn ghost small" href="#/progress">تقدمي</a><a class="btn ghost small" href="#/services">الخدمات المساندة</a>${cs.some(c => c.lessons) && 'serviceWorker' in navigator ? '<button class="btn ghost small" id="offl">احفظ شروح مقرراتي للقراءة دون اتصال</button>' : ''}</div>`;
+  <div class="row-links"><a class="btn ghost small" href="#/start?reset=1">تغيير ملفي الدراسي</a><a class="btn ghost small" href="#/progress">تقدمي</a><a class="btn ghost small" href="#/plan">منظِّمي</a>${S.life === 'final' ? '<a class="btn ghost small" href="#/project">مساحة بحث التخرج</a>' : ''}<a class="btn ghost small" href="#/life">مرحلتي</a><a class="btn ghost small" href="#/services">الخدمات المساندة</a>${cs.some(c => c.lessons) && 'serviceWorker' in navigator ? '<button class="btn ghost small" id="offl">احفظ شروح مقرراتي للقراءة دون اتصال</button>' : ''}</div>`;
 
   if (!p.prog || !cs.length) {
     X.view(`${head}${coverageGap(p, P)}`, 'me', 'منهجي');
@@ -267,7 +273,11 @@ export async function dashboardView() {
       ${nextT ? `<a class="tcard" href="${tHref(nextT.c, nextT.w)}"><small>تعلّم مفردة جديدة</small><b>${esc(nextT.w.t.slice(0, 70))}</b><span>${esc(nextT.c.name)}</span></a>` : ''}
       <a class="tcard${revise.length ? '' : ' off'}" href="${revise[0] ? tHref(revise[0].c, revise[0].w) : '#/me'}"><small>مراجعات مستحقة اليوم</small><b>${revise.length}</b><span>${revise.length ? 'ابدأ بأقدمها' : 'لا مراجعات مستحقة'}</span></a>
       <a class="tcard${missN ? '' : ' off'}" href="#/review"><small>مراجعة أخطائي</small><b>${missN}</b><span>${missN ? 'أسئلة أخطأت فيها سابقًا' : 'لا أخطاء مسجلة'}</span></a>
-    </div></section>
+    </div>
+    ${(() => { const d = new Date().getDay(); const lec = (S.org?.tt || []).filter(x => +x.d === d).sort((a, b) => a.h.localeCompare(b.h)); const tk = (S.org?.tasks || []).filter(t => !t.done).sort((a, b) => (a.due || '9').localeCompare(b.due || '9')).slice(0, 4);
+      return `<div class="today-grid two"><div><h3>محاضرات اليوم</h3>${lec.length ? `<ul class="mini">${lec.map(x => `<li><b><bdi>${esc(x.h)}</bdi> ${esc(x.c)}</b><small>${esc(x.r || '')}</small></li>`).join('')}</ul>` : `<p class="meta">${S.org?.tt?.length ? 'لا محاضرات اليوم.' : 'أضف جدولك من <a href="#/plan">منظِّمي</a>.'}</p>`}</div>
+      <div><h3>واجبات ومهام</h3>${tk.length ? `<ul class="mini">${tk.map(t => `<li><b>${esc(t.t)}</b><small>${t.due ? (t.due < today() ? 'متأخرة · ' : '') + esc(t.due) : 'دون موعد'}${t.c ? ' · ' + esc(t.c) : ''}</small></li>`).join('')}</ul>` : '<p class="meta">لا مهام قائمة. <a href="#/plan">أضف مهمة</a>.</p>'}</div></div>`; })()}
+  </section>
   <section class="section"><div class="section-head"><h2>مقرراتي</h2><span class="meta">${cs.length} مقررًا رسميًّا${lessonsN ? ` · ${lessonsN} منها مشروح` : ''}</span></div>
   <div class="grid">${cs.map(c => { const g = courseProgress(c); return `<a class="card ccard" href="#/my/c/${p.prog}/${c.oid}">${ring(g.pct)}<div><h3>${esc(c.name)}</h3><p class="meta">${c.nameEn ? `<bdi class="ltr">${esc(c.nameEn)}</bdi><br>` : ''}${g.done} من ${g.total} مفردة${c.lessons ? ' · <span class="pill">مشروح</span>' : ' · <span class="pill muted">مفردات فقط</span>'}</p></div></a>`; }).join('')}</div></section>
 
@@ -490,6 +500,10 @@ export async function topicView(pid, oid, k) {
   if (ms) ms.onclick = () => { if (!t.done) { t.done = today(); schedule(t, null); award(5); save(); } ms.textContent = 'درستها ✓'; };
   if (!lec) return;
   const tb = document.getElementById('tb');
+  const QQ = await X.load('data/quality.json').catch(() => null); const qc = QQ?.courses?.[L.id];
+  const nW = qc?.depth?.[w.L[1]];
+  const qline = qc ? `<p class="meta qstat">حالة الشرح: ${qc.status === 'reviewed' ? 'راجعه مختص' : 'فُحص آليًّا (مفاتيح الإجابات والتكرار)، ولم يُراجَع أكاديميًّا بعد'}${nW ? ` · ${nW < 120 ? 'شرح موجز' : nW < 300 ? 'شرح متوسط' : 'شرح مفصل'} (${nW} كلمة)` : ''} · حدّد أي كلمة لتعرف معناها</p>` : '';
+  bindLookup(tb);
   const record = pct => {
     t.att = (t.att || 0) + 1; const firstMaster = (t.best || 0) < 80 && pct >= 80;
     t.best = Math.max(t.best || 0, pct); t.lastScore = pct;
@@ -498,7 +512,7 @@ export async function topicView(pid, oid, k) {
     award(Math.round(pct / 10) + (firstMaster ? 20 : 0)); save();
   };
   const modes = {
-    explain: () => { tb.innerHTML = `${labelGen}<h2>${esc(lec.title)}</h2>${lec.html}<p class="meta">هذه المحاضرة من شرح «${esc(L.title)}» في المعيد، وطابقناها بهذه المفردة الرسمية.</p>
+    explain: () => { tb.innerHTML = `${labelGen}${qline}<h2>${esc(lec.title)}</h2>${lec.html}<p class="meta">هذه المحاضرة من شرح «${esc(L.title)}» في المعيد، وطابقناها بهذه المفردة الرسمية.</p>
       <button class="btn small" id="studied">${t.done ? 'درستها ✓' : 'أنهيت القراءة'}</button> <button class="btn ghost small" data-go="quiz">اختبر فهمك ←</button>`;
       document.getElementById('studied').onclick = e => { if (!t.done) { t.done = today(); if (!t.sr) schedule(t, null); award(5); save(); } e.target.textContent = 'درستها ✓'; }; },
     simple: () => { tb.innerHTML = `${labelGen}<h2>الفكرة باختصار</h2>${firstP}${eqs.slice(0, 2).join('')}<p class="meta">للتفصيل اختر «الشرح».</p>`; },
@@ -552,6 +566,31 @@ export async function topicView(pid, oid, k) {
   const go = m => { if (m !== 'listen' && 'speechSynthesis' in window) speechSynthesis.cancel(); tutor.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.m === m)); modes[m](); tb.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go)); };
   tutor.querySelectorAll('button').forEach(b => b.onclick = () => go(b.dataset.m));
   go('explain');
+}
+
+/* ---------------- الترجمان داخل الدرس: حدّد كلمة لتعرف معناها ---------------- */
+let lookBtn = null;
+function bindLookup(root) {
+  if (!lookBtn) { lookBtn = document.createElement('button'); lookBtn.type = 'button'; lookBtn.className = 'lookbtn'; lookBtn.textContent = '🔤 ما معناها؟'; lookBtn.hidden = true; document.body.appendChild(lookBtn); }
+  const show = () => setTimeout(() => {
+    const sel = getSelection(); const t = sel && String(sel).trim();
+    if (!t || t.length < 2 || t.length > 50 || !root.contains(sel.anchorNode)) { lookBtn.hidden = true; return; }
+    const r = sel.getRangeAt(0).getBoundingClientRect();
+    lookBtn.style.top = `${scrollY + r.bottom + 6}px`; lookBtn.style.left = `${Math.max(8, Math.min(innerWidth - 150, r.left))}px`; lookBtn.hidden = false;
+    lookBtn.onclick = () => { lookBtn.hidden = true; lookup(t); };
+  }, 10);
+  root.addEventListener('mouseup', show); root.addEventListener('touchend', show);
+  document.addEventListener('scroll', () => { if (lookBtn) lookBtn.hidden = true; }, { passive: true });
+}
+async function lookup(t) {
+  const G = await X.load('data/glossary.json'); const n = anorm(t), l = t.toLowerCase();
+  const hits = G.terms.filter(g => g.en.toLowerCase().includes(l) || l.includes(g.en.replace(/\s*\(.*\)/, '').toLowerCase()) || anorm(g.ar).includes(n) || (n.length > 3 && n.includes(anorm(g.ar)))).slice(0, 4);
+  const d = document.createElement('dialog'); d.className = 'lookdlg';
+  d.innerHTML = `<h3>«${esc(t)}»</h3>${hits.length ? `<div class="grid">${hits.map(X.termCard).join('')}</div>` : '<p class="meta">ليست في الترجمان بعد.</p>'}
+    <div class="row-links"><a class="btn ghost small" href="#/ask?q=${encodeURIComponent(t)}">ابحث عنها في الشروح</a><a class="btn ghost small" href="#/glossary?q=${encodeURIComponent(t)}">افتح الترجمان</a><button class="btn small" type="button">إغلاق</button></div>`;
+  document.body.appendChild(d); d.querySelector('button.btn.small').onclick = () => d.close(); d.onclose = () => d.remove();
+  d.querySelectorAll('a').forEach(a => a.onclick = () => d.close()); bindSay(d); d.showModal();
+  S.looks = (S.looks || 0) + 1; save();
 }
 
 /* ---------------- تقدمي ---------------- */
@@ -669,7 +708,7 @@ export async function reviewView() {
 
 /* ---------------- الخدمات المساندة ---------------- */
 export function servicesView() {
-  const items = [['#/universities', '🏛️', 'دليل الجامعات', 'الجامعات والكليات والأقسام والبحث فيها'], ['#/common', '📘', 'المواد المشتركة والشروح', 'المواد المشتركة وشروح المقررات الهندسية'], ['#/glossary', '🔤', 'الترجمان', 'المصطلحات الأجنبية ونطقها ومعانيها'], ['#/guides', '📜', 'التعليمات الجامعية', 'المعدل والغياب والدور الثاني والدراسات العليا'], ['#/national', '🎯', 'الامتحان الوطني للكفاءة', 'الحاسوب والعربية والإنكليزية'], ['#/tools', '🧮', 'الحاسبات', 'المعدل الموزون ونسبة الغياب'], ['#/forum', '💬', 'المنتدى', 'اسأل الزملاء والأساتذة'], ['#/specialties', '🧭', 'التخصصات', 'فهرس التخصصات وأماكن تدريسها']];
+  const items = [['#/universities', '🏛️', 'دليل الجامعات', 'الجامعات والكليات والأقسام والبحث فيها'], ['#/common', '📘', 'المواد المشتركة والشروح', 'المواد المشتركة وشروح المقررات الهندسية'], ['#/glossary', '🔤', 'الترجمان', 'المصطلحات الأجنبية ونطقها ومعانيها'], ['#/guides', '📜', 'التعليمات الجامعية', 'المعدل والغياب والدور الثاني والدراسات العليا'], ['#/national', '🎯', 'الامتحان الوطني للكفاءة', 'الحاسوب والعربية والإنكليزية'], ['#/tools', '🧮', 'الحاسبات', 'المعدل الموزون ونسبة الغياب'], ['#/forum', '💬', 'المنتدى', 'اسأل الزملاء والأساتذة'], ['#/specialties', '🧭', 'التخصصات', 'فهرس التخصصات وأماكن تدريسها'], ['#/plan', '🗓️', 'منظِّمي الأكاديمي', 'جدول المحاضرات والواجبات والأهداف'], ['#/project', '🔬', 'مساحة البحث', 'بحث التخرج والرسالة والمصادر وتوثيقها'], ['#/postgrad', '📝', 'الدراسات العليا', 'خطة الاستعداد والكفاءة والتعليمات'], ['#/career', '💼', 'المسار المهني', 'الملف المهني والسيرة والتدريب على المقابلة'], ['#/explore', '🔎', 'استكشف اهتماماتك', 'للمقبلين على الجامعة'], ['#/learn-paths', '🧩', 'التعلم المستمر', 'مسارات من مقررات المعيد'], ['#/life', '🧭', 'مرحلتي', 'غيّر مرحلتك الأكاديمية أو المهنية']];
   X.view(`${X.pagenav('', '')}<h1>الخدمات الجامعية المساندة</h1><div class="grid svc">${items.map(([h, i, t, d]) => `<a class="card" href="${h}"><div class="tile-icon">${i}</div><h3>${t}</h3><p>${d}</p></a>`).join('')}</div>`, 'services', 'الخدمات');
 }
 
@@ -685,7 +724,7 @@ export async function homeView() {
   X.view(`<section class="hero2">
     <h1>لكل طالب جامعي مُعيده الخاص.</h1>
     <p>تعلّم وفق منهج جامعتك الرسمي، وافهم مقرراتك مفردة مفردة، واختبر نفسك، وتابع تقدمك كل يوم.</p>
-    ${p ? `<a class="btn big" href="#/me">ادخل إلى منهجي</a><p class="meta">${esc(p.department)} — ${esc(p.university)} · ${stageLabel(p.stage)}</p>` : `<a class="btn big" href="#/start?reset=1">ابدأ رحلتك الجامعية</a>`}
+    ${p && ['undergrad', 'final'].includes(S.life || 'undergrad') ? `<a class="btn big" href="#/me">ادخل إلى منهجي</a><p class="meta">${esc(p.department)} — ${esc(p.university)} · ${stageLabel(p.stage)}</p>` : S.life ? `<a class="btn big" href="#/hub">ادخل إلى لوحتي</a>` : `<a class="btn big" href="#/life">ابدأ رحلتك</a><p class="meta">طالب، أو مقبل على الجامعة، أو خريج، أو في الدراسات العليا، أو مهني.</p>`}
   </section>
   ${lastHtml}
   <div class="grid quick">

@@ -120,4 +120,4 @@ for p in progs.values():
 index.sort(key=lambda x: (x["department"], x["university"], x["year"]), reverse=False)
 (out_dir / "index.json").write_text(json.dumps({"source": "السجل الوطني للمناهج الجامعية العراقية (INCR) — الصفوف المعتمدة فقط", "programmes": index}, ensure_ascii=False, indent=1), encoding="utf8")
 print(f"{sum(x['lessons'] for x in index)} مقررًا مربوطًا بشرح، {len(index)} برنامجًا، {len({x['university'] for x in index})} جامعات، {sum(x['courses'] for x in index)} مقررًا، {sum(x['weeks'] for x in index)} سجل محتوى، {sum(x['slots'] for x in index)} أسبوعًا تدريسيًّا مميزًا، {sum(x['explained'] for x in index)} سجلًّا له شرح ← {out_dir}")
-import subprocess, sys as _s; subprocess.run([_s.executable, "tools/build_passages.py"], check=True)
+import subprocess, sys as _s; subprocess.run([_s.executable, "tools/build_passages.py"], check=True); subprocess.run([_s.executable, "tools/audit_content.py"], check=True)
