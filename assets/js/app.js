@@ -1,5 +1,6 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797154629';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797155401';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, servicesView, homeView, renderRequestsAdmin, pullRemote } from './learn.js?v=1797155401';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -545,8 +546,14 @@ async function route() {
   const p = path.split('/').filter(Boolean);
   document.getElementById('mainnav').classList.remove('open');
   try {
-    if (!p.length) return await home();
+    if (!p.length) return await homeView();
     switch (p[0]) {
+      case 'start': return await onboardView(params);
+      case 'me': return await dashboardView();
+      case 'my': return p[1] === 'c' ? await courseEnv(p[2], p[3], p[4]) : await topicView(p[2], p[3], p[4]);
+      case 'progress': return await progressView();
+      case 'ask': return await askView();
+      case 'services': return servicesView();
       case 'common': return await common();
       case 'course': return await courseView(p[1], p[2]);
       case 'glossary': return await glossaryView(params);
@@ -566,7 +573,7 @@ async function route() {
       case 'national': return await nationalView(p[1]);
       case 'upload': view(`${pagenav(params.get('d') ? `#/dept/${params.get('d')}` : '', 'القسم')}<h1>أرسل مفردات أو ملزمة</h1><div id="up"></div>`, 'colleges', 'رفع المحتوى'); return renderUpload(document.getElementById('up'), params.get('d') || '', await structure());
       case 'about': return about();
-      case 'admin': view(`${pagenav('#/forum', 'المنتدى')}<h1>لوحة المشرف</h1><div id="adm"></div>`, 'forum', 'لوحة المشرف'); return renderAdmin(document.getElementById('adm'));
+      case 'admin': view(`${pagenav('#/forum', 'المنتدى')}<h1>لوحة المشرف</h1><div id="adm"></div><div id="reqadm" class="section"></div>`, 'forum', 'لوحة المشرف'); renderRequestsAdmin(document.getElementById('reqadm')); return renderAdmin(document.getElementById('adm'));
       case 'forum':
         if (p[1] === 'q') { view(`${pagenav('#/forum', 'المنتدى')}<div id="fq"></div>`, 'forum', 'سؤال'); return renderQuestion(document.getElementById('fq'), +p[2]); }
         view(`${pagenav('', '')}<h1>المنتدى</h1><div id="fb"></div>`, 'forum', 'المنتدى');
@@ -580,4 +587,8 @@ document.getElementById('menuBtn').onclick = e => {
   const n = document.getElementById('mainnav'); n.classList.toggle('open');
   e.currentTarget.setAttribute('aria-expanded', n.classList.contains('open'));
 };
-finishLogin().finally(route);
+document.getElementById('themeBtn').onclick = () => {
+  const r = document.documentElement; const t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; store.set('theme', t);
+};
+initLearn({ view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady });
+finishLogin().finally(() => pullRemote().finally(route));

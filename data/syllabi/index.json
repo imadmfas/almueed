@@ -9,7 +9,27 @@
    "year": "2025-2026",
    "courses": 3,
    "weeks": 37,
-   "lessons": 0
+   "lessons": 0,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 1
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 1
+    },
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 1
+    }
+   ]
   },
   {
    "id": "306b923bac",
@@ -19,7 +39,22 @@
    "year": "2026-2027",
    "courses": 3,
    "weeks": 52,
-   "lessons": 0
+   "lessons": 0,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "3",
+     "semester": "",
+     "courses": 2
+    },
+    {
+     "stage": "4",
+     "semester": "",
+     "courses": 1
+    }
+   ]
   },
   {
    "id": "47bc642dad",
@@ -29,7 +64,20 @@
    "year": "2025-2026",
    "courses": 7,
    "weeks": 190,
-   "lessons": 1
+   "lessons": 1,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 3
+    }
+   ]
   },
   {
    "id": "e95276c12f",
@@ -39,7 +87,20 @@
    "year": "2026-2027",
    "courses": 10,
    "weeks": 66,
-   "lessons": 0
+   "lessons": 0,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "4",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "4",
+     "semester": "2",
+     "courses": 5
+    }
+   ]
   },
   {
    "id": "3be16541f8",
@@ -49,7 +110,22 @@
    "year": "2024-2025",
    "courses": 18,
    "weeks": 261,
-   "lessons": 2
+   "lessons": 2,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 10
+    },
+    {
+     "stage": "2",
+     "semester": "",
+     "courses": 8
+    }
+   ]
   },
   {
    "id": "b228aad89d",
@@ -59,7 +135,50 @@
    "year": "2025-2026",
    "courses": 44,
    "weeks": 507,
-   "lessons": 0
+   "lessons": 0,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 5
+    },
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 7
+    },
+    {
+     "stage": "2",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "3",
+     "semester": "1",
+     "courses": 7
+    },
+    {
+     "stage": "3",
+     "semester": "2",
+     "courses": 6
+    },
+    {
+     "stage": "4",
+     "semester": "1",
+     "courses": 7
+    },
+    {
+     "stage": "4",
+     "semester": "2",
+     "courses": 4
+    }
+   ]
   },
   {
    "id": "141464f0ea",
@@ -69,7 +188,15 @@
    "year": "2024-2025",
    "courses": 1,
    "weeks": 16,
-   "lessons": 0
+   "lessons": 0,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "",
+     "semester": "الأول",
+     "courses": 1
+    }
+   ]
   },
   {
    "id": "afa25741be",
@@ -79,7 +206,52 @@
    "year": "2023-2024",
    "courses": 37,
    "weeks": 619,
-   "lessons": 4
+   "lessons": 4,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 6
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 5
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 5
+    },
+    {
+     "stage": "3",
+     "semester": "5",
+     "courses": 5
+    },
+    {
+     "stage": "3",
+     "semester": "6",
+     "courses": 5
+    },
+    {
+     "stage": "4",
+     "semester": "7",
+     "courses": 4
+    },
+    {
+     "stage": "4",
+     "semester": "8",
+     "courses": 3
+    }
+   ]
   },
   {
    "id": "9a13bce444",
@@ -89,7 +261,40 @@
    "year": "2024-2025",
    "courses": 27,
    "weeks": 474,
-   "lessons": 6
+   "lessons": 6,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 5
+    },
+    {
+     "stage": "3",
+     "semester": "5",
+     "courses": 5
+    },
+    {
+     "stage": "3",
+     "semester": "6",
+     "courses": 4
+    }
+   ]
   },
   {
    "id": "d91dd589b7",
@@ -99,7 +304,40 @@
    "year": "2025-2026",
    "courses": 27,
    "weeks": 474,
-   "lessons": 6
+   "lessons": 6,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 5
+    },
+    {
+     "stage": "3",
+     "semester": "5",
+     "courses": 5
+    },
+    {
+     "stage": "3",
+     "semester": "6",
+     "courses": 4
+    }
+   ]
   },
   {
    "id": "0ccb85c192",
@@ -109,7 +347,30 @@
    "year": "2024-2025",
    "courses": 18,
    "weeks": 332,
-   "lessons": 13
+   "lessons": 13,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 6
+    }
+   ]
   },
   {
    "id": "829a63399d",
@@ -119,7 +380,40 @@
    "year": "2025-2026",
    "courses": 26,
    "weeks": 453,
-   "lessons": 14
+   "lessons": 14,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 3
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 5
+    },
+    {
+     "stage": "3",
+     "semester": "5",
+     "courses": 5
+    },
+    {
+     "stage": "3",
+     "semester": "6",
+     "courses": 5
+    }
+   ]
   },
   {
    "id": "9e4e61fc21",
@@ -129,7 +423,42 @@
    "year": "2025-2026",
    "courses": 14,
    "weeks": 380,
-   "lessons": 4
+   "lessons": 4,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 3
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 3
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 1
+    },
+    {
+     "stage": "3",
+     "semester": "6",
+     "courses": 3
+    },
+    {
+     "stage": "4",
+     "semester": "7",
+     "courses": 1
+    },
+    {
+     "stage": "4",
+     "semester": "8",
+     "courses": 3
+    }
+   ]
   }
  ]
 }

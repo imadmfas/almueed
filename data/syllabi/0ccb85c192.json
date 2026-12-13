@@ -12,108 +12,210 @@
 "stage": "1",
 "semester": "1",
 "system": "",
+"oid": "bb6126b2-c36e-5970-8dae-d5d810827a9d",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "17",
 "weeks": [
 {
 "w": "1",
 "t": "Symbols And Abbreviations, Units, Electric Circuit & It’s Element.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "89dad2fd0f30",
+"L": [
+"elec-fund-dc",
+0
+]
 },
 {
 "w": "1",
 "t": "How to use ammeter, voltmeter and ohmmeter.",
-"k": "practical"
+"k": "practical",
+"id": "d0de6fd44a87",
+"L": [
+"elec-fund-dc",
+0
+]
 },
 {
 "w": "2",
 "t": "The Direct Current Network. Ohms low.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "07bcf64053d7",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "2",
 "t": "Apply Ohm's Law",
-"k": "practical"
+"k": "practical",
+"id": "8a1629689a2c",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "3–4",
 "t": "Series Circuits (Resistance in Series) Voltage Divider Rule.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "93231e7b9dad",
+"L": [
+"elec-fund-dc",
+2
+]
 },
 {
 "w": "3",
 "t": "Apply Kirchhoff's law to measure current",
-"k": "practical"
+"k": "practical",
+"id": "7a9d96f0b59e",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "4",
 "t": "Apply Kirchhoff's law to measure voltages",
-"k": "practical"
+"k": "practical",
+"id": "f483b590172f",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "5",
 "t": "Superposition Method",
-"k": "practical"
+"k": "practical",
+"id": "b3a3c20a6403",
+"L": [
+"elec-fund-dc",
+8
+]
 },
 {
 "w": "6",
 "t": "Open and Short Circuits, Source Transformation,",
-"k": "theoretical"
+"k": "theoretical",
+"id": "de1ce94fa538",
+"L": [
+"elec-fund-dc",
+4
+]
 },
 {
 "w": "6",
 "t": "Norton's Theorem.",
-"k": "practical"
+"k": "practical",
+"id": "398d1a76dab5",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "7",
 "t": "Series-Parallel Circuits Transformation.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1c36d9bab9c0",
+"L": [
+"elec-fund-dc",
+5
+]
 },
 {
 "w": "7",
 "t": "Thévenin's Theorem.",
-"k": "practical"
+"k": "practical",
+"id": "c5a61bc2411a",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "8",
 "t": "Kirchhoff's Laws: - Kirchhoff’s current law (KCL) and. Their Use In Network Analysis.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a420a999f9cf",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "8",
 "t": "Delta To Star Connection And Conversion Star To Delta Connection",
-"k": "practical"
+"k": "practical",
+"id": "9606fc7fa95d",
+"L": [
+"elec-fund-dc",
+7
+]
 },
 {
 "w": "9",
 "t": "Kirchhoff’s voltage law (KVL).and Their Use In Network Analysis",
-"k": "theoretical"
+"k": "theoretical",
+"id": "420a6a88d1fa",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "11",
 "t": "Conversion Delta To Star Connection And Conversion Star To Delta Connection ,",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b2d50e87cbb8",
+"L": [
+"elec-fund-dc",
+7
+]
 },
 {
 "w": "12",
 "t": "Superposition Method ,",
-"k": "theoretical"
+"k": "theoretical",
+"id": "be41c7c6dae6",
+"L": [
+"elec-fund-dc",
+8
+]
 },
 {
 "w": "13",
 "t": "Thevenin’s Theorem , Norton’s Theorem",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ee68d319aab5",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "14",
 "t": "Maximum Power Transfer Theorem",
-"k": "theoretical"
+"k": "theoretical",
+"id": "bc20515ddc18",
+"L": [
+"elec-fund-dc",
+10
+]
 },
 {
 "w": "15",
 "t": "Reciprocity Theorem",
-"k": "theoretical"
+"k": "theoretical",
+"id": "6e8514617c15",
+"L": [
+"elec-fund-dc",
+10
+]
 }
 ],
 "lessons": [
@@ -130,43 +232,52 @@
 "stage": "1",
 "semester": "1",
 "system": "",
+"oid": "9ac73c9b-02b9-5bb1-959d-709d83f302bb",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "27",
 "weeks": [
 {
 "w": "4",
 "t": "Rectangle, Donut, Polygon",
-"k": "practical"
+"k": "practical",
+"id": "3d22b90d46fd"
 },
 {
 "w": "5",
 "t": "Circle, Arc, Ellipse",
-"k": "practical"
+"k": "practical",
+"id": "47eaaa7004d2"
 },
 {
 "w": "6",
 "t": "Modify Tools Erase, Undo, Redo, Explode, Move, Copy, Rotate, Mirror, Array, Align, Scale, Stretch, Lengthen, Trim, Extend, Break, Join, Chamfer, Fillet. Display Control Zoom, Pan, Redraw, Clean Screen.",
-"k": "practical"
+"k": "practical",
+"id": "c32625573514"
 },
 {
 "w": "8",
 "t": "Dimension - Linear, Aligned, Radius, Diameter, Center Mark, Angle, Arc length, Continuous, Baseline, Tolerance, Dimension Space, Dimension Break, Jogged radius, Ordinate dimensions",
-"k": "practical"
+"k": "practical",
+"id": "e0230f1ac2e6"
 },
 {
 "w": "13",
 "t": "Convert 2D To 3D",
-"k": "practical"
+"k": "practical",
+"id": "dd4e0e21e7e0"
 },
 {
 "w": "14",
 "t": "Solid Editing",
-"k": "practical"
+"k": "practical",
+"id": "c4f68a0a7dc5"
 },
 {
 "w": "15",
 "t": "Exercises drawing",
-"k": "practical"
+"k": "practical",
+"id": "a6196b59d3d4"
 }
 ]
 },
@@ -177,68 +288,130 @@
 "stage": "1",
 "semester": "1",
 "system": "",
+"oid": "51db8ee7-8a27-5a85-b938-f0d33be32cec",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "22",
 "weeks": [
 {
 "w": "1",
 "t": "Line and Circle Equation. Functions (Domain, Range, Odd, Even, Types.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "11f9bc0fd346",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "2",
 "t": "The Limit and Continuity of a Function (Laws, At Infinity, Special Limits, Continuity Conditions.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "2a521ff3601e",
+"L": [
+"eng-math1",
+1
+]
 },
 {
 "w": "3",
 "t": "Differentiation (Definition as limit, Differentiation Rules, Function-Derivative Table.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "4e02b039b581",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "4",
 "t": "Differentiation Methods (Implicit, Logarithmic, The Chain Rule.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "2da239c54922",
+"L": [
+"eng-math1",
+3
+]
 },
 {
 "w": "6",
 "t": "Applications of Differentiation (Curve Sketching, L'Hospital's Rule.), Applications of Differentiation (Taylor and Maclaurin Series.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9e740a3c29b4",
+"L": [
+"eng-math1",
+4
+]
 },
 {
 "w": "7",
 "t": "Introduction to Indefinite Integrals, Integration Methods (u-substitution, By parts.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7657bf8a173c",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "8",
 "t": "Integration Methods (Involving Trigonometric Functions, Trigonometric substitution.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "efb42bcd2e8e",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "9",
 "t": "Integration Methods (Integration of Rational Functions by Partial Fractions.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1ca0676a5eab",
+"L": [
+"eng-math1",
+7
+]
 },
 {
 "w": "11",
 "t": "Integration Methods (Functions Involving Roots, Functions Involving Quadratics.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "de7a417dc621",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "13",
 "t": "Definite Integral and Applications (Definite Integral, Area Under a Curve.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "24d85138246f",
+"L": [
+"eng-math1",
+9
+]
 },
 {
 "w": "14",
 "t": "Definite Integral and Applications (Arc Length, Average Value of a Function.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f92b0474d866",
+"L": [
+"eng-math1",
+10
+]
 },
 {
 "w": "15",
 "t": "Definite Integral and Applications (Areas Between two Curves)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7fac2ba6d360",
+"L": [
+"eng-math1",
+9
+]
 }
 ],
 "lessons": [
@@ -255,43 +428,52 @@
 "stage": "1",
 "semester": "1",
 "system": "",
+"oid": "3a86f68b-2a18-5d87-99f1-f937a4165d9e",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "34",
 "weeks": [
 {
 "w": "1–2",
 "t": "❖ Use different measuring devices in the workshop ❖ 1- Principles of Industrial Safety in Electrical Workshops. 2- Different Types of Welding Irons (with different capacities) and Spot Welding",
-"k": "practical"
+"k": "practical",
+"id": "8f0c23e272b5"
 },
 {
 "w": "3–4",
 "t": "❖ How to use irons, types of soldering used, and how to use absorbent soldering irons ❖ 1- Electric Circuits and Transformer Operation. 2- Electrical Installations and Types of Wiring (Surface and Concealed)",
-"k": "practical"
+"k": "practical",
+"id": "3a7365aa45f5"
 },
 {
 "w": "5–7",
 "t": "❖ Electronic components (resistor , inductors , capacitors) ❖ 1- ONE LAMP CONTROLLED BY ONE SWITCH 2- Parallel Wiring of Two Lamps with a Switch and Socket",
-"k": "practical"
+"k": "practical",
+"id": "524ab8fed791"
 },
 {
 "w": "9–10",
 "t": "Electronic components(resistor , inductors , capacitors) Drawing a Staircase Lamp (Two-Way Switch) Circuit",
-"k": "practical"
+"k": "practical",
+"id": "8c3e8aa7e238"
 },
 {
 "w": "11–12",
 "t": "❖ Electronic components (Battery , jumper, fuse, push button, switch, rotary switch) ❖ 1-Introduction to Workshop Safety 2- Turning Process and Instrumentation Measures",
-"k": "practical"
+"k": "practical",
+"id": "90866d923735"
 },
 {
 "w": "13–14",
 "t": "❖ Electronic components (Diode , Transistor, Transformer) ❖ 1- Cutting Tools 2-Practical Exercise - Horizontal Turning",
-"k": "practical"
+"k": "practical",
+"id": "297aa17b5468"
 },
 {
 "w": "15",
 "t": "❖ using bread board and Vero board, Building a Circuit on Breadboard, Building a Circuit on Vero board ❖ 1- Turning Different Shapes 2- Introduction to Filing Process ( practical Exercise)",
-"k": "practical"
+"k": "practical",
+"id": "1e2c41ebbfd5"
 }
 ]
 },
@@ -302,133 +484,260 @@
 "stage": "1",
 "semester": "2",
 "system": "",
+"oid": "635feec9-18d1-59e3-95fb-724c9e4ff4b2",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "49",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction (History of computers). Types of programs (Applications and Systems). Programming languages (Machine, Assembly, and High-level language).",
-"k": "theoretical"
+"k": "theoretical",
+"id": "17129d81d77f",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Introduction to C++ with a simple program implementation. Header files, Standard Input/output instructions, Comments in C++.",
-"k": "practical"
+"k": "practical",
+"id": "1fb2c1f1d3e4",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "2",
 "t": "Introduction to Compilers, Interpreters, object file, and executable file. Types of programming errors, program development life cycle.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "bd1e2b2c9dd7",
+"L": [
+"prog-cpp-essentials",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Variables and Operators (Assignment, Arithmetic operators, Relational and Logical operators, Bitwise Operators, Increment and decrement, Cast operator, and Conditional operator), Precedence of operators.",
-"k": "practical"
+"k": "practical",
+"id": "3c8317b3c220",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "3",
 "t": "Algorithms (Flowchart).",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1d0c415fce37",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Making Decisions (if, if-else).",
-"k": "practical"
+"k": "practical",
+"id": "aa830ce2419e",
+"L": [
+"prog-cpp-essentials",
+4
+]
 },
 {
 "w": "4",
 "t": "Variables, Data Types, Declaration of variables, Constants, Statements, and Operators.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "089b7ca893b7",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Making Decisions (switch statements).",
-"k": "practical"
+"k": "practical",
+"id": "ac4affaa097b",
+"L": [
+"prog-cpp-essentials",
+5
+]
 },
 {
 "w": "5",
 "t": "Making Decisions (if, if-else statements), flowchart of if-else statement.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1f97401bc42a",
+"L": [
+"prog-cpp-essentials",
+4
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Loops (for)",
-"k": "practical"
+"k": "practical",
+"id": "5ac1e23a4159",
+"L": [
+"prog-cpp-essentials",
+6
+]
 },
 {
 "w": "6",
 "t": "Making Decisions (switch statement), using break statement with switch statement, flowchart of switch statement.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8afead6260a0",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Loops (while, and do-while)",
-"k": "practical"
+"k": "practical",
+"id": "d9e7f6a67ea6",
+"L": [
+"prog-cpp-essentials",
+6
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Arrays (1D)",
-"k": "practical"
+"k": "practical",
+"id": "f18cfb574ee6",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Arrays (2D)",
-"k": "practical"
+"k": "practical",
+"id": "fe1b77381441",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "8",
 "t": "Loops (while, do-while), using break and continue statements with loops, flowchart of loops.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "02510d9780e0",
+"L": [
+"prog-cpp-essentials",
+6
+]
 },
 {
 "w": "9",
 "t": "Arrays (One dimensional)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "fe5f240ad78e",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "9",
 "t": "Lab 9: Functions",
-"k": "practical"
+"k": "practical",
+"id": "595a2df475c4",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "10",
 "t": "Arrays (Two Dimensional)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f368b198bee2",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "10",
 "t": "Lab 10: Function types according to whether it take arguments and/or return a value or not.",
-"k": "practical"
+"k": "practical",
+"id": "29e776633aba",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "11",
 "t": "Functions: Built-in function functions (Library functions), and User-Defined functions), Function prototype (Declaration), function call, Passing arguments to a function, return statement, Local and global variables.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "4abeda202d70",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "11",
 "t": "Lab 11: Character sequences and string handling.",
-"k": "practical"
+"k": "practical",
+"id": "33b90facda77",
+"L": [
+"prog-cpp-essentials",
+9
+]
 },
 {
 "w": "12",
 "t": "Functions (Value-Returning) vs. Void (Non Value Returning) functions, function with no argument and no return value, function with no argument but return value, function with argument but no return value, function with argument and return value. Arguments passed by value and by reference.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "297f90a5ad10",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "12",
 "t": "Lab 12: Text files",
-"k": "practical"
+"k": "practical",
+"id": "016387fbd56a",
+"L": [
+"prog-cpp-essentials",
+10
+]
 },
 {
 "w": "13",
 "t": "Character sequences and string handling, ASCII table.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "0ca59dcb7858",
+"L": [
+"prog-cpp-essentials",
+9
+]
 },
 {
 "w": "14",
 "t": "Handling and processing text files in C++",
-"k": "theoretical"
+"k": "theoretical",
+"id": "01a4cd03dea9",
+"L": [
+"prog-cpp-essentials",
+10
+]
 }
 ],
 "lessons": [
@@ -445,143 +754,280 @@
 "stage": "1",
 "semester": "2",
 "system": "",
+"oid": "3448a1f7-6348-5322-af5e-89e625a4f575",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "39",
 "weeks": [
 {
 "w": "1",
 "t": "Flip-flops and laches(SR latch, D latch)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "cee2a7649751",
+"L": [
+"digital-systems",
+0
+]
 },
 {
 "w": "1",
 "t": "SR ff, T ff",
-"k": "practical"
+"k": "practical",
+"id": "8073345d7d1b",
+"L": [
+"digital-systems",
+0
+]
 },
 {
 "w": "2",
 "t": "Flip-Flops(T-latch, JK )",
-"k": "theoretical"
+"k": "theoretical",
+"id": "de7bf59010ba",
+"L": [
+"digital-systems",
+1
+]
 },
 {
 "w": "2",
 "t": "D ff, JK ff",
-"k": "practical"
+"k": "practical",
+"id": "c123e97bb17d",
+"L": [
+"digital-systems",
+1
+]
 },
 {
 "w": "3",
 "t": "Flip-Flops(edge triggered, master-slave)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "3cfafa8030e4",
+"L": [
+"digital-systems",
+1
+]
 },
 {
 "w": "3",
 "t": "Master-slave ff",
-"k": "practical"
+"k": "practical",
+"id": "32c7d6dd1570",
+"L": [
+"digital-systems",
+1
+]
 },
 {
 "w": "4",
 "t": "Flip-flops (conversion from one type to another, flip flop applications)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "deb15b5c1691",
+"L": [
+"digital-systems",
+2
+]
 },
 {
 "w": "4",
 "t": "asynchronous counter (2-bit,3-bit)",
-"k": "practical"
+"k": "practical",
+"id": "b0d024f17a1e",
+"L": [
+"digital-systems",
+3
+]
 },
 {
 "w": "5",
 "t": "Asynchronous counter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "348cdb248ce8",
+"L": [
+"digital-systems",
+3
+]
 },
 {
 "w": "5",
 "t": "asynchronous counter(4-bit, modulus counter)",
-"k": "practical"
+"k": "practical",
+"id": "2876eb57299e",
+"L": [
+"digital-systems",
+3
+]
 },
 {
 "w": "6",
 "t": "Synchronous counter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8539f4983817",
+"L": [
+"digital-systems",
+4
+]
 },
 {
 "w": "6",
 "t": "synchronous counter (2-bit, 3-bit)",
-"k": "practical"
+"k": "practical",
+"id": "48badd728e77",
+"L": [
+"digital-systems",
+4
+]
 },
 {
 "w": "7",
 "t": "Decade, up-down counter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "23e3ebaf64a7",
+"L": [
+"digital-systems",
+4
+]
 },
 {
 "w": "7",
 "t": "synchronous counter ( decade, up-down counter)",
-"k": "practical"
+"k": "practical",
+"id": "a23edc122545",
+"L": [
+"digital-systems",
+4
+]
 },
 {
 "w": "8",
 "t": "Cascade counter, Counter decoding",
-"k": "theoretical"
+"k": "theoretical",
+"id": "18f30d7bd512",
+"L": [
+"digital-systems",
+5
+]
 },
 {
 "w": "8",
 "t": "Cascade counter, counter decoding",
-"k": "practical"
+"k": "practical",
+"id": "2f333ca5d096",
+"L": [
+"digital-systems",
+5
+]
 },
 {
 "w": "9",
 "t": "Shift-registers (serial in/serial out, serial in/parallel out, parallel in/serial out, parallel in/parallel out)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "90e5469b43cb",
+"L": [
+"digital-systems",
+6
+]
 },
 {
 "w": "9",
 "t": "Serial in-serial out, parallel in-parallel out shift register",
-"k": "practical"
+"k": "practical",
+"id": "0037b3addd72",
+"L": [
+"digital-systems",
+6
+]
 },
 {
 "w": "10",
 "t": "Serial in-parallel out, parallel in- serial out SR",
-"k": "practical"
+"k": "practical",
+"id": "eba0c6cab38d",
+"L": [
+"digital-systems",
+6
+]
 },
 {
 "w": "11",
 "t": "Shift-registers (bidirectional , shift register counter), Johnson counter, Ring counter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a68058906bff",
+"L": [
+"digital-systems",
+6
+]
 },
 {
 "w": "11",
 "t": "Johnson counter, ring counter",
-"k": "practical"
+"k": "practical",
+"id": "0b6aa465b0ed",
+"L": [
+"digital-systems",
+7
+]
 },
 {
 "w": "12",
 "t": "Multivibrators (definition, astable, bistable)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "3b0ffd8bc41c",
+"L": [
+"digital-systems",
+8
+]
 },
 {
 "w": "12",
 "t": "multivibrator",
-"k": "practical"
+"k": "practical",
+"id": "9d9b0ffc3c6d",
+"L": [
+"digital-systems",
+8
+]
 },
 {
 "w": "13",
 "t": "Multivibrators (monostable, 555 timer)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "186c721eb6d4",
+"L": [
+"digital-systems",
+8
+]
 },
 {
 "w": "13",
 "t": "Analogue to digital convertor",
-"k": "practical"
+"k": "practical",
+"id": "19f4a5fb52e5",
+"L": [
+"digital-systems",
+9
+]
 },
 {
 "w": "14",
 "t": "A/D convertors (flash ADC, tacking ADC, slope ADC ,successive approximation ADC, digital ramp ADC, delta sigma ADC)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "71eeb0a220d1",
+"L": [
+"digital-systems",
+9
+]
 },
 {
 "w": "14",
 "t": "Digital to analogue convertor",
-"k": "practical"
+"k": "practical",
+"id": "3611a8ebbfd5",
+"L": [
+"digital-systems",
+10
+]
 }
 ],
 "lessons": [
@@ -598,118 +1044,226 @@
 "stage": "1",
 "semester": "2",
 "system": "",
+"oid": "e1681aa0-c6c4-54d5-ae0f-4c798423d9f5",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "44",
 "weeks": [
 {
 "w": "1",
 "t": "The Alternating Current Network Types of Alternating Waveforms, Generation of Alternating Current, and Definitions related to Alternating Waveforms",
-"k": "theoretical"
+"k": "theoretical",
+"id": "fe23d3e546b7",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: How to use measuring devices for alternating circuits (A.C) Osliscope, voltmeter and ammeter",
-"k": "practical"
+"k": "practical",
+"id": "fa70241e7c97",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "2",
 "t": "The Mean Values of Current and Voltage",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a19e26a79d5b",
+"L": [
+"elec-circuits-ac",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: how to measure Alternating Waveforms",
-"k": "practical"
+"k": "practical",
+"id": "e070ba9692bd",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "3",
 "t": "The Effective Vales of Current and Voltage",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e1446ea20281",
+"L": [
+"elec-circuits-ac",
+1
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Apply Ohm's Law",
-"k": "practical"
+"k": "practical",
+"id": "bf62d755024d"
 },
 {
 "w": "4",
 "t": "Circuit Elements in the Phasor Domain",
-"k": "theoretical"
+"k": "theoretical",
+"id": "623ae6344154",
+"L": [
+"elec-circuits-ac",
+2
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Series Ac Circuits (R C)",
-"k": "practical"
+"k": "practical",
+"id": "1b99e1b9a897",
+"L": [
+"elec-circuits-ac",
+4
+]
 },
 {
 "w": "5",
 "t": "The Vector Diagram",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9b90b122e6c2",
+"L": [
+"elec-circuits-ac",
+2
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Series Ac Circuits (R L)",
-"k": "practical"
+"k": "practical",
+"id": "afd882333be5",
+"L": [
+"elec-circuits-ac",
+4
+]
 },
 {
 "w": "6",
 "t": "Reviews for Complex Numbers and there mathematical operations",
-"k": "theoretical"
+"k": "theoretical",
+"id": "d30a8b9c4d63",
+"L": [
+"elec-circuits-ac",
+3
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Series Ac Circuits (R L C)",
-"k": "practical"
+"k": "practical",
+"id": "9bcd218de74e",
+"L": [
+"elec-circuits-ac",
+4
+]
 },
 {
 "w": "7",
 "t": "Series Ac Circuits (R L C) ,Parallel Ac Circuits(R L C)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "416bdb384ece",
+"L": [
+"elec-circuits-ac",
+4
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Apply Kirchhoff's law to measure voltages",
-"k": "practical"
+"k": "practical",
+"id": "81f978b13017",
+"L": [
+"elec-circuits-ac",
+6
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Apply Kirchhoff's law to measure current",
-"k": "practical"
+"k": "practical",
+"id": "b794088906e4",
+"L": [
+"elec-circuits-ac",
+6
+]
 },
 {
 "w": "9",
 "t": "The Instantaneous Power and Mean Power of AC, Reactive and Apparent Power",
-"k": "theoretical"
+"k": "theoretical",
+"id": "2d3136fe285d",
+"L": [
+"elec-circuits-ac",
+5
+]
 },
 {
 "w": "10",
 "t": "Using Kirchhoff's law's to solve AC circuits",
-"k": "theoretical"
+"k": "theoretical",
+"id": "310d80bee213",
+"L": [
+"elec-circuits-ac",
+6
+]
 },
 {
 "w": "11",
 "t": "Using Superposition's method to solve AC circuits",
-"k": "theoretical"
+"k": "theoretical",
+"id": "0b54cac90f5c",
+"L": [
+"elec-circuits-ac",
+6
+]
 },
 {
 "w": "12",
 "t": "Using Thevenin’s theorem, to solve AC circuits",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9bfbeab3d738",
+"L": [
+"elec-circuits-ac",
+6
+]
 },
 {
 "w": "13",
 "t": "Using Norton's theorem to solve AC circuits",
-"k": "theoretical"
+"k": "theoretical",
+"id": "10a707d90ded",
+"L": [
+"elec-circuits-ac",
+6
+]
 },
 {
 "w": "14",
 "t": "3- Phase Current, 3- Phase System, Y- Connection Delta Connection.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b4938300efd0",
+"L": [
+"elec-circuits-ac",
+7
+]
 },
 {
 "w": "15",
 "t": "Transformers , The hysteresis losses , The eddy current losses",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a3bba1c77c11",
+"L": [
+"elec-circuits-ac",
+8
+]
 }
 ],
 "lessons": [
@@ -726,68 +1280,130 @@
 "stage": "1",
 "semester": "2",
 "system": "",
+"oid": "4ed742bf-b1ea-5846-8874-75f7a354d460",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "55",
 "weeks": [
 {
 "w": "1",
 "t": "Vectors (Definition, notation {Ordered set, Matrix, Unit vector}, Magnitude, Unit, Zero, negative, Direction, Operations on vectors {addition, subtraction, scalar multiplication}.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7ddeffb456b3",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "2",
 "t": "Vectors (Operations on vectors {dot product, cross product}, Orthogonal, orthonormal vectors.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "bc84e438ae82",
+"L": [
+"eng-math2",
+1
+]
 },
 {
 "w": "3",
 "t": "Matrices (Matrix, Diagonal, Triangular, Symmetric, Square Matrix, Transpose of a Matrix.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "253224393809",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "4",
 "t": "Matrices (operations {addition, subtraction, scalar multiplication, multiplication}.). Matrices (Determinant, Inverse (Nonsingular))",
-"k": "theoretical"
+"k": "theoretical",
+"id": "dcc34966c852",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "6",
 "t": "System of Linear Equations (Linear Equations, Linear Equations Solution, Matrix equations.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "587d96d2e9bd",
+"L": [
+"eng-math2",
+4
+]
 },
 {
 "w": "7",
 "t": "System of Linear Equations (Row operations, row-echelon form “triangular”, Rank of a Matrix, reduced row-echelon form, Augmented Matrix.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "2f1ad0d2ea65",
+"L": [
+"eng-math2",
+4
+]
 },
 {
 "w": "8",
 "t": "System of Linear Equations (Gaussian elimination.), System of Linear Equations (Gauss–Jordan elimination, Solving Systems with Inverses.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "458907ca5e3c",
+"L": [
+"eng-math2",
+5
+]
 },
 {
 "w": "9",
 "t": "System of Linear Equations (Cramer's Rule.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ce83c65bcb4f",
+"L": [
+"eng-math2",
+4
+]
 },
 {
 "w": "11",
 "t": "Vector Spaces (Linear Combinations of Vector, span.). Vector Spaces (Linear Transformations.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "6629e8d47084",
+"L": [
+"eng-math2",
+7
+]
 },
 {
 "w": "13",
 "t": "Vector Spaces (Linear Dependence and Independence, Basis and Dimension, Rank of a Matrix.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8d9d02842bfe",
+"L": [
+"eng-math2",
+8
+]
 },
 {
 "w": "14",
 "t": "Diagonalization (Polynomials of Matrices, Characteristic Polynomial, Cayley–Hamilton Theorem.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "d9215f6a8bc0",
+"L": [
+"eng-math2",
+9
+]
 },
 {
 "w": "15",
 "t": "Diagonalization (Eigenvalues and Eigenvectors, Diagonalizing Matrices.)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f23bc0fa1b3a",
+"L": [
+"eng-math2",
+10
+]
 }
 ],
 "lessons": [
@@ -804,113 +1420,212 @@
 "stage": "2",
 "semester": "3",
 "system": "",
+"oid": "48168503-2b33-55c5-a44a-df043c4c7a18",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "100",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction, Semiconductor Materials, Energy Levels , Extrinsic Materials—n- and p-Type",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f2922556598a",
+"L": [
+"electronics-fundamentals",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Introduction",
-"k": "practical"
+"k": "practical",
+"id": "914adc37b080"
 },
 {
 "w": "2",
 "t": "Semiconductor Diode construction, biasing, characteristics, Zener region",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f412b0c41520",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Diode characteristics",
-"k": "practical"
+"k": "practical",
+"id": "aa54ffc9fd84",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "3",
 "t": "Load-Line Analysis, RESISTANCE LEVELS, DIODE EQUIVALENT CIRCUITS",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e6e22c27b368",
+"L": [
+"electronics-fundamentals",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3 Zener diode characteristics",
-"k": "practical"
+"k": "practical",
+"id": "6b9c297e3b83",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "4",
 "t": "Series Diode Configurations with DC Inputs , Parallel and Series- Parallel Configurations",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7e6102c4b81b",
+"L": [
+"electronics-fundamentals",
+3
+]
 },
 {
 "w": "4",
 "t": "Lab 4 Half wave rectifier",
-"k": "practical"
+"k": "practical",
+"id": "1a97b04aac6e",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "5",
 "t": "Sinusoidal Inputs; Half-Wave Rectification, Full-Wave Rectification",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a5267d505954",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "5",
 "t": "Lab 5: full wave rectifier",
-"k": "practical"
+"k": "practical",
+"id": "70709e8db892",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "6",
 "t": "Half anf full wave rectifire with filter",
-"k": "practical"
+"k": "practical",
+"id": "bb203797a3e9"
 },
 {
 "w": "7",
 "t": "Clipper’s series and parallel ,Clampers , Zener Diodes, Introduction , Transistor Construction",
-"k": "theoretical"
+"k": "theoretical",
+"id": "3fc9c5100f6a",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "7",
 "t": "Lab 7: clippers",
-"k": "practical"
+"k": "practical",
+"id": "11f69261188d",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "8",
 "t": "Transistor Operation, Common-Base Configuration Transistor, Amplifying Action , Common-Emitter Configuration , Limits of Operation",
-"k": "theoretical"
+"k": "theoretical",
+"id": "6bd2e6b291f1",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "9",
 "t": "Operating Point, Fixed-Bias Circuit ,Emitter-Stabilized Bias Circuit ,",
-"k": "theoretical"
+"k": "theoretical",
+"id": "05001b9176a0",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "10",
 "t": "Voltage-Divider Bias , DC Bias with Voltage Feedback , Miscellaneous Bias Configurations",
-"k": "theoretical"
+"k": "theoretical",
+"id": "77757c0fa7ef",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "11",
 "t": "Design Operations , Transistor Switching Networks",
-"k": "theoretical"
+"k": "theoretical",
+"id": "fa4dfc1e2d31",
+"L": [
+"electronics-fundamentals",
+8
+]
 },
 {
 "w": "12",
 "t": "Amplification in the AC Domain, BJT Transistor Modeling ,The Important Parameters: Zi, Zo, A v, A The re Transistor Model",
-"k": "theoretical"
+"k": "theoretical",
+"id": "22250cad44ee",
+"L": [
+"electronics-fundamentals",
+9
+]
 },
 {
 "w": "13",
 "t": "Small signal analysis",
-"k": "theoretical"
+"k": "theoretical",
+"id": "aeb2a99e218c",
+"L": [
+"electronics-fundamentals",
+9
+]
 },
 {
 "w": "14",
 "t": "Common-Emitter Fixed-Bias Configuration Voltage-Divider Bias",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9bf149471659",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "15",
 "t": "CE Emitter-Bias Configuration Emitter-Follower Configuration Common-Base Configuration",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c7956c8c6e5f",
+"L": [
+"electronics-fundamentals",
+9
+]
 }
 ],
 "lessons": [
@@ -927,143 +1642,276 @@
 "stage": "2",
 "semester": "3",
 "system": "",
+"oid": "602e8fd1-8405-5da1-84bd-848d0d8b2256",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "106",
 "weeks": [
 {
 "w": "1",
 "t": "Basic Principles of Communication: Introduction to Communication, The Block Diagram of a Communication System",
-"k": "theoretical"
+"k": "theoretical",
+"id": "3015f035a531",
+"L": [
+"communication-fundamentals",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Introduction to Lab Instruments",
-"k": "practical"
+"k": "practical",
+"id": "00ca9a5e9559",
+"L": [
+"communication-fundamentals",
+0
+]
 },
 {
 "w": "2",
 "t": "Signals: Principles of Signals & Definition, Difference between Analog and Digital Signals",
-"k": "theoretical"
+"k": "theoretical",
+"id": "927099622817",
+"L": [
+"communication-fundamentals",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Function Generator and Oscilloscope.",
-"k": "practical"
+"k": "practical",
+"id": "a0c0023fd3cf"
 },
 {
 "w": "3",
 "t": "Types of continuous-time signals: (Unit–Step Function, Unit –Ramp Function, Impulse Function, Unit –Parabola Function, Signum Function, Rectangular Function, Triangular Function, Real Exponential Signal, Sinusoidal Function &Sampling Function)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c36ca0e65921",
+"L": [
+"communication-fundamentals",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Introduction to filters types construction",
-"k": "practical"
+"k": "practical",
+"id": "05229eb9ef89",
+"L": [
+"communication-fundamentals",
+6
+]
 },
 {
 "w": "4",
 "t": "Classification of Signals , Continuous –Time Signal, Discrete- Time Signals ,Even Signals, Odd Signals , Deterministic Signals, Random Signals, Sinusoidal Signals, Complex Exponential Signals",
-"k": "theoretical"
+"k": "theoretical",
+"id": "cd41143741cc",
+"L": [
+"communication-fundamentals",
+3
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Fourier series and Fourier Transform examples using the Math Function",
-"k": "practical"
+"k": "practical",
+"id": "a29208b02e25",
+"L": [
+"communication-fundamentals",
+5
+]
 },
 {
 "w": "5",
 "t": "Solved Problems: Periodic Signals, Aperiodic Signals ,Solved Problems: Energy Signals ,Power Signals",
-"k": "theoretical"
+"k": "theoretical",
+"id": "0e8267eca3b6",
+"L": [
+"communication-fundamentals",
+3
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Introduction to filters types design",
-"k": "practical"
+"k": "practical",
+"id": "5c018f80a70c",
+"L": [
+"communication-fundamentals",
+6
+]
 },
 {
 "w": "6",
 "t": "Fourier series: The Fourier Series in Continuous Domain, Trigonometric Fourier series and Solved Examples , Exponential Fourier series and Solved Examples . Fourier Transform : Fourier Transform Examples",
-"k": "theoretical"
+"k": "theoretical",
+"id": "fda93674b422",
+"L": [
+"communication-fundamentals",
+5
+]
 },
 {
 "w": "6",
 "t": "Lab 6:Introduction to Passive filters",
-"k": "practical"
+"k": "practical",
+"id": "b2f9c9bf4f8c",
+"L": [
+"communication-fundamentals",
+6
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Introduction to active filters",
-"k": "practical"
+"k": "practical",
+"id": "1e731c675d8b",
+"L": [
+"communication-fundamentals",
+8
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Constant-K-(T& π Section) construction",
-"k": "practical"
+"k": "practical",
+"id": "5950a5ff63d5",
+"L": [
+"communication-fundamentals",
+7
+]
 },
 {
 "w": "9",
 "t": "Filters : Types of filters : Classification Based on Construction and Design RC-LPF, RC-HPF BPF (Low Pass Filter Stage and High Pass Filter Stage) (Type 1& Type 2) Band Stop Filter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b20539ecaf24",
+"L": [
+"communication-fundamentals",
+6
+]
 },
 {
 "w": "9",
 "t": "Lab 9: Constant-K-(T& π Section) design",
-"k": "practical"
+"k": "practical",
+"id": "a00f3d5fa829",
+"L": [
+"communication-fundamentals",
+7
+]
 },
 {
 "w": "10",
 "t": "Passive Filters : Formula and Procedure of Design RL-LPF, RL-HPF",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b0e3fee47923",
+"L": [
+"communication-fundamentals",
+6
+]
 },
 {
 "w": "10",
 "t": "Lab 10: Constant-K-(T& π Section) LC- LPF",
-"k": "practical"
+"k": "practical",
+"id": "c12c90130c5d",
+"L": [
+"communication-fundamentals",
+7
+]
 },
 {
 "w": "11",
 "t": "LC- LPF, Constant-K-(T& π Section) LC- HPF, Constant-K-(T& π Section) LC- BPF, Constant-K-(T& π Section)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "fc1cb57851b1",
+"L": [
+"communication-fundamentals",
+7
+]
 },
 {
 "w": "11",
 "t": "Lab 11: Constant-K-(T& π Section) LC-HPF",
-"k": "practical"
+"k": "practical",
+"id": "54ed7726e2a5",
+"L": [
+"communication-fundamentals",
+7
+]
 },
 {
 "w": "12",
 "t": "Band Pass Filter Stage) (Type 1& Type 2)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "dbf6ad923b49",
+"L": [
+"communication-fundamentals",
+7
+]
 },
 {
 "w": "12",
 "t": "Lab 12: Constant-K-(T& π Section)- BPF",
-"k": "practical"
+"k": "practical",
+"id": "78303f6bdc78",
+"L": [
+"communication-fundamentals",
+7
+]
 },
 {
 "w": "13",
 "t": "Active Filters Comparison Between Passive & Active Filters",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f7b05a4dfdc5",
+"L": [
+"communication-fundamentals",
+8
+]
 },
 {
 "w": "13",
 "t": "Lab 13: Constant-K-(T& π Section)- BPF – Type-1",
-"k": "practical"
+"k": "practical",
+"id": "326a8c338468",
+"L": [
+"communication-fundamentals",
+7
+]
 },
 {
 "w": "14",
 "t": "First- Order LPF First- Order HPF",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e552f53783ed",
+"L": [
+"communication-fundamentals",
+8
+]
 },
 {
 "w": "14",
 "t": "Lab 14: Constant-K-(T& π Section)-BPF –Type-2",
-"k": "practical"
+"k": "practical",
+"id": "93923491bae6",
+"L": [
+"communication-fundamentals",
+7
+]
 },
 {
 "w": "15",
 "t": "BPF Active Filter & Band reject or Notch Filter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f8141ff8795b",
+"L": [
+"communication-fundamentals",
+8
+]
 }
 ],
 "lessons": [
@@ -1080,148 +1928,278 @@
 "stage": "2",
 "semester": "3",
 "system": "",
+"oid": "50b57b60-b374-53db-961c-eb8683068fb6",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "86",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction to Object-Oriented Programming",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f0a3abeb5b95",
+"L": [
+"oop-cpp",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to C++ programming environment and basic syntax.",
-"k": "practical"
+"k": "practical",
+"id": "9c5224a07166",
+"L": [
+"oop-cpp",
+0
+]
 },
 {
 "w": "2",
 "t": "Classes, Objects, and Relationships",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7c4112fa7d6f",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "2",
 "t": "Implementing simple classes and objects.",
-"k": "practical"
+"k": "practical",
+"id": "72d0f00464fe",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "3",
 "t": "Inheritance and Polymorphism principles",
-"k": "theoretical"
+"k": "theoretical",
+"id": "81cdb7d902a4",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "3",
 "t": "Experimenting with inheritance and polymorphism in C++.",
-"k": "practical"
+"k": "practical",
+"id": "6ca885535969",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "4",
 "t": "Encapsulation and Data Abstraction",
-"k": "theoretical"
+"k": "theoretical",
+"id": "383c70c60be7",
+"L": [
+"oop-cpp",
+4
+]
 },
 {
 "w": "4",
 "t": "Implementing data abstraction and encapsulation.",
-"k": "practical"
+"k": "practical",
+"id": "1757753c2746",
+"L": [
+"oop-cpp",
+4
+]
 },
 {
 "w": "5",
 "t": "Problem Analysis and Requirements Gathering",
-"k": "theoretical"
+"k": "theoretical",
+"id": "25a049bf0f6f",
+"L": [
+"oop-cpp",
+5
+]
 },
 {
 "w": "5",
 "t": "Problem-solving exercise using object-oriented design principles and patterns.",
-"k": "practical"
+"k": "practical",
+"id": "766288eebb55",
+"L": [
+"oop-cpp",
+5
+]
 },
 {
 "w": "6",
 "t": "Object-Oriented Design Principles and Patterns",
-"k": "theoretical"
+"k": "theoretical",
+"id": "782cde18d8c6",
+"L": [
+"oop-cpp",
+5
+]
 },
 {
 "w": "6",
 "t": "Utilizing C++ libraries and frameworks for application development.",
-"k": "practical"
+"k": "practical",
+"id": "dc37c575a262",
+"L": [
+"oop-cpp",
+7
+]
 },
 {
 "w": "8",
 "t": "C++ Language Essentials and Advanced Topics",
-"k": "theoretical"
+"k": "theoretical",
+"id": "03fefdd26d5a"
 },
 {
 "w": "8",
 "t": "Implementing exception handling techniques in C++.",
-"k": "practical"
+"k": "practical",
+"id": "87a91475590f",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "9",
 "t": "Implementing Classes and Objects in C++",
-"k": "theoretical"
+"k": "theoretical",
+"id": "5c54eae148c6",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "9",
 "t": "Testing and debugging strategies for object-oriented programs.",
-"k": "practical"
+"k": "practical",
+"id": "7f3d1fa08258",
+"L": [
+"oop-cpp",
+8
+]
 },
 {
 "w": "10",
 "t": "Implementing Inheritance and Polymorphism in C++",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1328e8643f6b",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "10",
 "t": "Profiling and performance analysis of C++ programs.",
-"k": "practical"
+"k": "practical",
+"id": "3661b3e8e606",
+"L": [
+"oop-cpp",
+8
+]
 },
 {
 "w": "11",
 "t": "Handling Exceptions in C++",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ebb46763cf5b",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "11",
 "t": "Code optimization techniques for object-oriented programming.",
-"k": "practical"
+"k": "practical",
+"id": "e4f24823a965",
+"L": [
+"oop-cpp",
+8
+]
 },
 {
 "w": "12",
 "t": "Utilizing C++ Libraries and Frameworks",
-"k": "theoretical"
+"k": "theoretical",
+"id": "02c8eb77f7ee",
+"L": [
+"oop-cpp",
+7
+]
 },
 {
 "w": "12",
 "t": "Collaborative programming exercise utilizing version control systems.",
-"k": "practical"
+"k": "practical",
+"id": "a96c1f8674eb",
+"L": [
+"oop-cpp",
+8
+]
 },
 {
 "w": "13",
 "t": "Testing Methodologies and Strategies in C++",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ad7c3ede7e54",
+"L": [
+"oop-cpp",
+8
+]
 },
 {
 "w": "13",
 "t": "Implementing advanced data structures using object-oriented techniques.",
-"k": "practical"
+"k": "practical",
+"id": "280e01f0cbf5",
+"L": [
+"oop-cpp",
+7
+]
 },
 {
 "w": "14",
 "t": "Debugging Techniques and Tools in C++",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7f5b0dd7d8c8",
+"L": [
+"oop-cpp",
+8
+]
 },
 {
 "w": "14",
 "t": "Project work and application development using object-oriented concepts.",
-"k": "practical"
+"k": "practical",
+"id": "72978e54eb9d"
 },
 {
 "w": "15",
 "t": "Optimization and Performance Analysis in C++",
-"k": "theoretical"
+"k": "theoretical",
+"id": "4fa5affb8b87",
+"L": [
+"oop-cpp",
+8
+]
 },
 {
 "w": "15",
 "t": "review and practice exercises, Preparatory for Final Exam.",
-"k": "practical"
+"k": "practical",
+"id": "1ca8a35cc8fe"
 }
 ],
 "lessons": [
@@ -1238,78 +2216,150 @@
 "stage": "2",
 "semester": "3",
 "system": "",
+"oid": "1386d7ad-ba2c-5aa6-987d-9179cbbf4f7b",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "80",
 "weeks": [
 {
 "w": "1",
 "t": "Basic terminology, Populations and Samples.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "94e86a2d825d",
+"L": [
+"prob-stats-eng",
+0
+]
 },
 {
 "w": "2",
 "t": "Sample spaces and events. Axioms for probability and their consequences.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "d35db85c7028",
+"L": [
+"prob-stats-eng",
+1
+]
 },
 {
 "w": "3",
 "t": "Conditional probabilities. Bayes' formula. Independent events.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f36c6feeac36",
+"L": [
+"prob-stats-eng",
+2
+]
 },
 {
 "w": "4",
 "t": "Definition of random variable. Discrete random variables. Expectation and variance.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "332d2595e61e",
+"L": [
+"prob-stats-eng",
+3
+]
 },
 {
 "w": "5",
 "t": "Bayes Theorem, Discrete Probability Distributions, The cumulative distribution function.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "84be5d643ccc",
+"L": [
+"prob-stats-eng",
+3
+]
 },
 {
 "w": "6",
 "t": "Probability density function. Expectation and variance of continuous random variables.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "2c0b39dacdbe",
+"L": [
+"prob-stats-eng",
+3
+]
 },
 {
 "w": "7",
 "t": "Binomial Distribution, Poisson Distribution, The Normal Distribution",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ee66b2614b0b",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "9",
 "t": "Joint distribution functions. Marginal distributions. Independent random variables. Distributions of sums of independent random variables.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f0ef1245dd4f",
+"L": [
+"prob-stats-eng",
+6
+]
 },
 {
 "w": "10",
 "t": "Expectation and variance of sums of random variables. Covariance and correlation.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e1decc0e0ebc",
+"L": [
+"prob-stats-eng",
+3
+]
 },
 {
 "w": "11",
 "t": "Conditional expectation. Prediction.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "363bfa0b31ae",
+"L": [
+"prob-stats-eng",
+6
+]
 },
 {
 "w": "12",
 "t": "Graphical Representation - frequency tables and charts, Measures of Central Tendency, and Dispersion.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8ca529310eba",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "13",
 "t": "Relationship Modelling, Pearson's Correlation Co-efficient",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b843e477743d",
+"L": [
+"prob-stats-eng",
+8
+]
 },
 {
 "w": "14",
 "t": "Significance of the correlation co-efficient, Simple Linear Regression",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c43f3f9fba87",
+"L": [
+"prob-stats-eng",
+8
+]
 },
 {
 "w": "15",
 "t": "Chi Square test for association, Chi Square test of goodness of fit",
-"k": "theoretical"
+"k": "theoretical",
+"id": "3ba34a48832d",
+"L": [
+"prob-stats-eng",
+9
+]
 }
 ],
 "lessons": [
@@ -1326,138 +2376,266 @@
 "stage": "2",
 "semester": "4",
 "system": "",
+"oid": "473affda-06ec-5697-906f-6da20c4e70b8",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "142",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction - System of Units- Basics of Measurements",
-"k": "theoretical"
+"k": "theoretical",
+"id": "4307823f3373",
+"L": [
+"instrumentation-measurement",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Introduction to Galvanometer – sensitivity of Galvanometer",
-"k": "practical"
+"k": "practical",
+"id": "bd6ceea1baae",
+"L": [
+"instrumentation-measurement",
+0
+]
 },
 {
 "w": "2",
 "t": "Accuracy, Precision, Resolution",
-"k": "theoretical"
+"k": "theoretical",
+"id": "52ca2505421e",
+"L": [
+"instrumentation-measurement",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: measurement of DC current",
-"k": "practical"
+"k": "practical",
+"id": "bb6216077357",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "3",
 "t": "Reliability, Repeatability, Validity",
-"k": "theoretical"
+"k": "theoretical",
+"id": "eae385c5e5dd",
+"L": [
+"instrumentation-measurement",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3: measurement of DC voltage",
-"k": "practical"
+"k": "practical",
+"id": "694256e5f157",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "4",
 "t": "Types of Errors",
-"k": "theoretical"
+"k": "theoretical",
+"id": "0315038f5caf",
+"L": [
+"instrumentation-measurement",
+3
+]
 },
 {
 "w": "4",
 "t": "Lab 4: measurement of AC current",
-"k": "practical"
+"k": "practical",
+"id": "25bbe440d576",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "5",
 "t": "Errors analysis",
-"k": "theoretical"
+"k": "theoretical",
+"id": "648b8d7dbdef",
+"L": [
+"instrumentation-measurement",
+3
+]
 },
 {
 "w": "5",
 "t": "Lab 5: measurement of AC Voltage",
-"k": "practical"
+"k": "practical",
+"id": "2bef062611b8",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "6",
 "t": "Standard of Measurements",
-"k": "theoretical"
+"k": "theoretical",
+"id": "fdd9f56fe0e9",
+"L": [
+"instrumentation-measurement",
+4
+]
 },
 {
 "w": "6",
 "t": "Lab 6: loading effect on the voltmeter",
-"k": "practical"
+"k": "practical",
+"id": "3c4d15a054a2",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "7",
 "t": "Bridge Measurement .DC bridges- Wheatstone Bridge, Kelvin Bridge",
-"k": "theoretical"
+"k": "theoretical",
+"id": "3634436f0404",
+"L": [
+"instrumentation-measurement",
+5
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Wheatstone Bridge",
-"k": "practical"
+"k": "practical",
+"id": "11cc56d924b8",
+"L": [
+"instrumentation-measurement",
+5
+]
 },
 {
 "w": "8",
 "t": "AC bridges, Capacitance Comparison Bridges, Maxwell’s Bridge, Wein’s bridge",
-"k": "theoretical"
+"k": "theoretical",
+"id": "90c579fd5911",
+"L": [
+"instrumentation-measurement",
+6
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Maxwell’s Bridge",
-"k": "practical"
+"k": "practical",
+"id": "eae59409529a",
+"L": [
+"instrumentation-measurement",
+6
+]
 },
 {
 "w": "10",
 "t": "Measuring of Basic Electrical Parameters- DC Voltmeter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f0f52c30d8fb",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "10",
 "t": "Lab 10: DC Voltmeter Design",
-"k": "practical"
+"k": "practical",
+"id": "bd68ffb01104",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "11",
 "t": "DC Ammeter- Extension of DC Voltmeter and Ammeter Range",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9cea76e9d3bb",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "11",
 "t": "Lab 11: DC Ammeter Design",
-"k": "practical"
+"k": "practical",
+"id": "5115b7c3a1e9",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "12",
 "t": "Cathode Ray Tube Oscilloscope",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f25a326d533e",
+"L": [
+"instrumentation-measurement",
+8
+]
 },
 {
 "w": "12",
 "t": "Lab 12: Oscilloscope and frequency measurement",
-"k": "practical"
+"k": "practical",
+"id": "ed9622cf2fe6",
+"L": [
+"instrumentation-measurement",
+8
+]
 },
 {
 "w": "13",
 "t": "High Bandwidth Digital Storage Oscilloscope- Spectrum Analyzer -BER Tester",
-"k": "theoretical"
+"k": "theoretical",
+"id": "da2a78d99dfb",
+"L": [
+"instrumentation-measurement",
+9
+]
 },
 {
 "w": "13",
 "t": "Lab 13: Project Discussion",
-"k": "practical"
+"k": "practical",
+"id": "408dbf2f07b1"
 },
 {
 "w": "14",
 "t": "Signal Generator - Arbitrary Waveform Generator",
-"k": "theoretical"
+"k": "theoretical",
+"id": "45743d00f2c1",
+"L": [
+"instrumentation-measurement",
+10
+]
 },
 {
 "w": "15",
 "t": "Transducers",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ad9ec57bd2a8",
+"L": [
+"instrumentation-measurement",
+10
+]
 }
 ],
 "lessons": [
@@ -1474,78 +2652,94 @@
 "stage": "2",
 "semester": "4",
 "system": "",
+"oid": "50f87cc8-1863-573f-b61e-730b62923a89",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "130",
 "weeks": [
 {
 "w": "1",
 "t": "MODULATION AND DEMODULATION: Forms of Amplitude Modulation , Methods of Amplitude Modulation",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b36d81b2471c"
 },
 {
 "w": "2",
 "t": "Carrier Wave, Radio Frequency Spectrum, Sound, Radio Broadcasting",
-"k": "theoretical"
+"k": "theoretical",
+"id": "d1221e13b7ce"
 },
 {
 "w": "3",
 "t": "Need for Modulation,",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b8aebf5584f3"
 },
 {
 "w": "4",
 "t": "Methods of Modulation:",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a3f9790d757b"
 },
 {
 "w": "5",
 "t": "Amplitude Modulation Percent Modulation, Upper and Lower Sidebands,",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7660851ca308"
 },
 {
 "w": "6",
 "t": "Mathematical Analysis of a Modulated Carrier Wave. Power Relation in an AM Wave,",
-"k": "theoretical"
+"k": "theoretical",
+"id": "fb96c2324dcb"
 },
 {
 "w": "8",
 "t": "Modulating Amplifier Circuit: AM- Transmitter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "147afc22b04c"
 },
 {
 "w": "9",
 "t": "Radio Receiver Essential Parameter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "811578f74f28"
 },
 {
 "w": "10",
 "t": "Generation of SSB, DSB-SC Balanced Modulators :(Cowan &Ring ) Demodulation of AM Signal: AM-Detector (Envelope & Synchronous",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f39aa88b0413"
 },
 {
 "w": "11",
 "t": "Frequency Modulation: Modulation Index, Deviation Ratio , Percent Modulation, FM Side bands FM Receiver :FM Discriminator (Foster –Seeley &Ratio Detector),",
-"k": "theoretical"
+"k": "theoretical",
+"id": "de4304ec8a7f"
 },
 {
 "w": "12",
 "t": "Modulation Index and Number of Side bands, Demodulation or Detection, Comparison between AM and FM, The Four Fields of FM",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1d6cf2527ff7"
 },
 {
 "w": "13",
 "t": "FM Generation (Direct& Indirect Method)",
-"k": "theoretical"
+"k": "theoretical",
+"id": "20a28ea6bdae"
 },
 {
 "w": "14",
 "t": "Phase modulation (PM) Definition",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e3a89bfc4422"
 },
 {
 "w": "15",
 "t": "PM equation and PM wave forms",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c7ee331e3c11"
 }
 ]
 },
@@ -1556,78 +2750,150 @@
 "stage": "2",
 "semester": "4",
 "system": "",
+"oid": "d16e3dfa-b449-5cf4-8824-aee9f8754b0e",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "118",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction to Python, Variables, Data Types, and Basic Operators",
-"k": "theoretical"
+"k": "theoretical",
+"id": "25ba4d31de8d",
+"L": [
+"python-programming",
+0
+]
 },
 {
 "w": "2",
 "t": "Control Flow and Conditional Statements",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9c1da21ebfd5",
+"L": [
+"python-programming",
+1
+]
 },
 {
 "w": "3",
 "t": "Loops and Iterations",
-"k": "theoretical"
+"k": "theoretical",
+"id": "464faa094a36",
+"L": [
+"python-programming",
+2
+]
 },
 {
 "w": "4",
 "t": "Strings and String Manipulation",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1c179bb2b72f",
+"L": [
+"python-programming",
+3
+]
 },
 {
 "w": "5",
 "t": "Lists and List Manipulation",
-"k": "theoretical"
+"k": "theoretical",
+"id": "4350d5d1b492",
+"L": [
+"python-programming",
+4
+]
 },
 {
 "w": "6",
 "t": "Dictionaries and Sets",
-"k": "theoretical"
+"k": "theoretical",
+"id": "93d6e89c2be8",
+"L": [
+"python-programming",
+5
+]
 },
 {
 "w": "8",
 "t": "Functions and Function Arguments",
-"k": "theoretical"
+"k": "theoretical",
+"id": "09829d37cbac",
+"L": [
+"python-programming",
+6
+]
 },
 {
 "w": "9",
 "t": "File Handling and Input/Output Operations",
-"k": "theoretical"
+"k": "theoretical",
+"id": "552f174d07f1",
+"L": [
+"python-programming",
+7
+]
 },
 {
 "w": "10",
 "t": "Exception Handling and Error Management",
-"k": "theoretical"
+"k": "theoretical",
+"id": "5263c408cb8e",
+"L": [
+"python-programming",
+8
+]
 },
 {
 "w": "11",
 "t": "Modules and Packages",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c79b6638cdfa",
+"L": [
+"python-programming",
+8
+]
 },
 {
 "w": "12",
 "t": "Object-Oriented Programming (OOP) Concepts",
-"k": "theoretical"
+"k": "theoretical",
+"id": "75e5b59a2eb5",
+"L": [
+"python-programming",
+9
+]
 },
 {
 "w": "13",
 "t": "Classes and Objects",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f65233422dbf",
+"L": [
+"python-programming",
+9
+]
 },
 {
 "w": "14",
 "t": "Inheritance and Polymorphism",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f5233acf0b49",
+"L": [
+"python-programming",
+9
+]
 },
 {
 "w": "15",
 "t": "Working with Files and Directories",
-"k": "theoretical"
+"k": "theoretical",
+"id": "44251cd036e5",
+"L": [
+"python-programming",
+7
+]
 }
 ],
 "lessons": [
@@ -1644,113 +2910,136 @@
 "stage": "2",
 "semester": "4",
 "system": "",
+"oid": "59a47df5-ffdc-5d71-99f7-ac191491a74e",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "137",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction ,Field effect transistor FET, Introduction , CONSTRUCTION AND CHARACTERISTICS",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9d9d56042bda"
 },
 {
 "w": "1",
 "t": "Lab 1: Introduction",
-"k": "practical"
+"k": "practical",
+"id": "c6554916fc55"
 },
 {
 "w": "2",
 "t": "TRANSFER CHARACTERISTICS, Applying Shockley’s Equation, and short hand method",
-"k": "theoretical"
+"k": "theoretical",
+"id": "215095fe27a4"
 },
 {
 "w": "2",
 "t": "Lab 2: Clampers",
-"k": "practical"
+"k": "practical",
+"id": "98fa5dead2e1"
 },
 {
 "w": "3",
 "t": "DEPLETION-TYPE MOSFET, Basic Construction, c Operation and Characteristics",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c8d8d3c0ecbd"
 },
 {
 "w": "3",
 "t": "Lab 3 Input characteristic of CBC BJT",
-"k": "practical"
+"k": "practical",
+"id": "71ceb2b7c7b0"
 },
 {
 "w": "4",
 "t": "p-Channel Depletion-Type MOSFET, ENHANCEMENT-TYPE MOSFET, Basic construction",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9b40fddc40a9"
 },
 {
 "w": "4",
 "t": "Lab 4 output characteristic of CBC BJT",
-"k": "practical"
+"k": "practical",
+"id": "a835c71794c7"
 },
 {
 "w": "5",
 "t": "Enhancement MOSEFET Basic Operation and Characteristics, MOSFET HANDLING",
-"k": "theoretical"
+"k": "theoretical",
+"id": "49c683c33104"
 },
 {
 "w": "5",
 "t": "Lab 5: Input characteristic of CEC BJT",
-"k": "practical"
+"k": "practical",
+"id": "c491b525484b"
 },
 {
 "w": "6",
 "t": "FET DC. Biasing , FIXED-BIAS CONFIGURATION,",
-"k": "theoretical"
+"k": "theoretical",
+"id": "6c4a498108e6"
 },
 {
 "w": "6",
 "t": "Lab 6: output characteristic of CEC BJT",
-"k": "practical"
+"k": "practical",
+"id": "6ae948e7407a"
 },
 {
 "w": "7",
 "t": "FET SELF-BIAS CONFIGURATION, VOLTAGE-DIVIDER BIASING",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8664a8c1f8a4"
 },
 {
 "w": "7",
 "t": "Lab 7:review",
-"k": "practical"
+"k": "practical",
+"id": "e190de735cba"
 },
 {
 "w": "8",
 "t": "DEPLETION-TYPE MOSFETs, ENHANCEMENT-TYPE MOSFETs. DESIGN",
-"k": "theoretical"
+"k": "theoretical",
+"id": "cb6d4260590f"
 },
 {
 "w": "10",
 "t": "FET SMALL-SIGNAL MODEL, Graphical Determination of gm, Mathematical Definition of gm",
-"k": "theoretical"
+"k": "theoretical",
+"id": "67060f4f8eee"
 },
 {
 "w": "11",
 "t": "FET AC Equivalent Circuit, JFET VOLTAGE-DIVIDER CONFIGURATION, JFET SOURCE-FOLLOWER (COMMON-DRAIN) CONFIGURATION,",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ec93d1065452"
 },
 {
 "w": "12",
 "t": "JFET COMMON-GATE CONFIGURATION, DEPLETION-TYPE MOSFETs, ENHANCEMENT-TYPE MOSFETs",
-"k": "theoretical"
+"k": "theoretical",
+"id": "5767b6e92484"
 },
 {
 "w": "13",
 "t": "Operational amplifier, DIFFERENTIAL AND COMMONMODE OPERATIO, OP-AMP BASICS",
-"k": "theoretical"
+"k": "theoretical",
+"id": "46d8c9fe2a53"
 },
 {
 "w": "14",
 "t": "Operational amplifier applications",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a0e86203f544"
 },
 {
 "w": "15",
 "t": "Operational amplifier applications",
-"k": "theoretical"
+"k": "theoretical",
+"id": "76ca673ee6d7"
 }
 ]
 },
@@ -1761,78 +3050,94 @@
 "stage": "2",
 "semester": "4",
 "system": "",
+"oid": "99c2b3e1-416e-50d3-ae71-a6a6fdf5fadc",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "112",
 "weeks": [
 {
 "w": "1",
 "t": "Complex Numbers. Polar Form of Complex Numbers. Powers and Roots. Complex variables.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ce4d8854948c"
 },
 {
 "w": "2",
 "t": "Complex Function. Derivative. Analytic Function. Cauchy–Riemann and Laplace’s Equation.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "72eef2f4cc4f"
 },
 {
 "w": "3",
 "t": "Exponential, Trigonometric and Hyperbolic Functions. Euler’s Formula. Logarithm.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a1a3f1f260ac"
 },
 {
 "w": "4",
 "t": "Line Integral in the Complex Plane. Cauchy’s Integral Formula. Derivatives of Analytic Functions",
-"k": "theoretical"
+"k": "theoretical",
+"id": "147d372bc433"
 },
 {
 "w": "5",
 "t": "Power Series. Functions Given by Power Series.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "840861fb3bc1"
 },
 {
 "w": "6",
 "t": "Fourier Series. Arbitrary Period. Even and Odd Functions. Fourier Analysis for Periodic Functions. Fourier series Formula of a function. Differentiation and Integration of Fourier Series",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a203780568b9"
 },
 {
 "w": "7",
 "t": "Laplace Transform. Transforms of Derivatives and Integrals. Table of Laplace Transforms. inverse Laplace transform",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e1a6b784101b"
 },
 {
 "w": "9",
 "t": "First-Order ODEs. Separable ODEs. Exact ODEs. Integrating Factors. Linear ODEs. Bernoulli Equation. Population Dynamics.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c144df40ee7c"
 },
 {
 "w": "10",
 "t": "Second-Order Linear ODEs. Homogeneous. Homogeneous with Constant Coefficients.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "44fddb1cc900"
 },
 {
 "w": "11",
 "t": "Nonhomogeneous ODEs. Solution by Variation of Parameters.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "657a2b052e01"
 },
 {
 "w": "12",
 "t": "Higher Order Linear ODEs. Homogeneous Linear ODEs. Homogeneous Linear ODEs with Constant Coefficients. Nonhomogeneous Linear ODEs.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "06add4e6ad5a"
 },
 {
 "w": "13",
 "t": "Power Series solution of ODE.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "356d5dfa052f"
 },
 {
 "w": "14",
 "t": "Fourier Series solution of ODE.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "6708e851eb79"
 },
 {
 "w": "15",
 "t": "Laplace Transform solution of ODE.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "282448222758"
 }
 ]
 },
@@ -1843,113 +3148,220 @@
 "stage": "2",
 "semester": "4",
 "system": "",
+"oid": "d171170b-8610-5b26-9ad4-0fbc5e23bcf1",
+"period": "",
 "source": "https://albayan.edu.iq/apd/eng/cet-ar-2025.pdf",
 "page": "124",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction - microprocessor evolution",
-"k": "theoretical"
+"k": "theoretical",
+"id": "58ae39c75c3a",
+"L": [
+"microprocessors-8085",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Introduction to microprocessor kit",
-"k": "practical"
+"k": "practical",
+"id": "eff0645c9366",
+"L": [
+"microprocessors-8085",
+0
+]
 },
 {
 "w": "2",
 "t": "Basics specific microprocessor architecture and its specifications",
-"k": "theoretical"
+"k": "theoretical",
+"id": "4e6972f29806",
+"L": [
+"microprocessors-8085",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: key function definition, read/write memory location, read/write registers",
-"k": "practical"
+"k": "practical",
+"id": "d87309f0ea67",
+"L": [
+"microprocessors-8085",
+1
+]
 },
 {
 "w": "3",
 "t": "Microprocessor signals and machine cycle",
-"k": "theoretical"
+"k": "theoretical",
+"id": "6aa56cd2eeb6",
+"L": [
+"microprocessors-8085",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Data transfer instructions",
-"k": "practical"
+"k": "practical",
+"id": "67adbb075a40",
+"L": [
+"microprocessors-8085",
+6
+]
 },
 {
 "w": "4",
 "t": "Memory organization, interfacing and memory map",
-"k": "theoretical"
+"k": "theoretical",
+"id": "404216354d76",
+"L": [
+"microprocessors-8085",
+3
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Arithmetic instructions",
-"k": "practical"
+"k": "practical",
+"id": "96ca1641f30c",
+"L": [
+"microprocessors-8085",
+7
+]
 },
 {
 "w": "5",
 "t": "Input devices interfacing, Output devices interfacing",
-"k": "theoretical"
+"k": "theoretical",
+"id": "90216aaae484",
+"L": [
+"microprocessors-8085",
+4
+]
 },
 {
 "w": "5",
 "t": "Lab 5: logical instruction",
-"k": "practical"
+"k": "practical",
+"id": "6e97d05133b2",
+"L": [
+"microprocessors-8085",
+8
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Stack instructions",
-"k": "practical"
+"k": "practical",
+"id": "d899edcf8c2d",
+"L": [
+"microprocessors-8085",
+9
+]
 },
 {
 "w": "7",
 "t": "Introduction to microprocessor assembly language and addressing mode",
-"k": "theoretical"
+"k": "theoretical",
+"id": "299d49c9d92e",
+"L": [
+"microprocessors-8085",
+5
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Branching instruction",
-"k": "practical"
+"k": "practical",
+"id": "ca543c0eb6d8",
+"L": [
+"microprocessors-8085",
+10
+]
 },
 {
 "w": "8",
 "t": "Data transfer instruction",
-"k": "theoretical"
+"k": "theoretical",
+"id": "81411fd96e20",
+"L": [
+"microprocessors-8085",
+6
+]
 },
 {
 "w": "9",
 "t": "Arithmetic instructions",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b3a40df71914",
+"L": [
+"microprocessors-8085",
+7
+]
 },
 {
 "w": "10",
 "t": "logical instruction",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8823fada7a13",
+"L": [
+"microprocessors-8085",
+8
+]
 },
 {
 "w": "11",
 "t": "Stack register , stack area and related instructions",
-"k": "theoretical"
+"k": "theoretical",
+"id": "fa88fb9bc2b0",
+"L": [
+"microprocessors-8085",
+9
+]
 },
 {
 "w": "12",
 "t": "Branching instruction",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1a6ac2618275",
+"L": [
+"microprocessors-8085",
+10
+]
 },
 {
 "w": "13",
 "t": "Delay and counters",
-"k": "theoretical"
+"k": "theoretical",
+"id": "5de9f837f7e5",
+"L": [
+"microprocessors-8085",
+11
+]
 },
 {
 "w": "14",
 "t": "Interrupt concept and types",
-"k": "theoretical"
+"k": "theoretical",
+"id": "6eadcfb4d4d2",
+"L": [
+"microprocessors-8085",
+12
+]
 },
 {
 "w": "15",
 "t": "Subroutine",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ad52da35fbd9",
+"L": [
+"microprocessors-8085",
+13
+]
 }
 ],
 "lessons": [

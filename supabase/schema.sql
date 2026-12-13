@@ -206,3 +206,38 @@ create policy "submissions read own or admin" on storage.objects for select to a
 drop policy if exists "submissions admin delete" on storage.objects;
 create policy "submissions admin delete" on storage.objects for delete to authenticated
   using (bucket_id = 'submissions' and public.is_admin());
+
+-- ===== سجل التعلم وطلبات المناهج (2026-12-13) =====
+create table if not exists public.learning_state (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  profile jsonb not null default '{}'::jsonb,
+  progress jsonb not null default '{}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+alter table public.learning_state enable row level security;
+create policy "own state read" on public.learning_state for select to authenticated using (user_id = (select auth.uid()));
+create policy "own state insert" on public.learning_state for insert to authenticated with check (user_id = (select auth.uid()));
+create policy "own state update" on public.learning_state for update to authenticated using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
+grant select, insert, update on public.learning_state to authenticated;
+
+create table if not exists public.curriculum_requests (
+  id bigint generated always as identity primary key,
+  created_at timestamptz not null default now(),
+  user_id uuid references auth.users(id) on delete set null default auth.uid(),
+  university text not null check (char_length(university) between 2 and 200),
+  college text check (char_length(college) <= 200),
+  department text check (char_length(department) <= 200),
+  stage text check (char_length(stage) <= 20),
+  period text check (char_length(period) <= 40),
+  course text check (char_length(course) <= 200),
+  note text check (char_length(note) <= 1000),
+  notify boolean not null default false,
+  status text not null default 'new' check (status in ('new','exported','fulfilled','rejected'))
+);
+alter table public.curriculum_requests enable row level security;
+create policy "anyone can request" on public.curriculum_requests for insert to anon, authenticated
+  with check (status = 'new' and (user_id is null or user_id = (select auth.uid())));
+create policy "admin reads requests" on public.curriculum_requests for select to authenticated using ((select public.is_admin()));
+create policy "admin updates requests" on public.curriculum_requests for update to authenticated using ((select public.is_admin()));
+grant insert on public.curriculum_requests to anon, authenticated;
+grant select, update on public.curriculum_requests to authenticated;

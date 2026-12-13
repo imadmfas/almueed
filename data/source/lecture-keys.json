@@ -1,0 +1,1170 @@
+{
+ "_": "كلمات مفتاحية لكل محاضرة في شروح المعيد، تُطابق بها المفردات الأسبوعية الرسمية بمحاضرتها. الترتيب يطابق ترتيب المحاضرات.",
+ "eng-math1": [
+  [
+   "line",
+   "circle",
+   "function",
+   "domain",
+   "range",
+   "odd",
+   "even"
+  ],
+  [
+   "limit",
+   "continuity",
+   "infinity"
+  ],
+  [
+   "differentiation",
+   "derivative",
+   "rules",
+   "definition as limit",
+   "function-derivative"
+  ],
+  [
+   "implicit",
+   "logarithmic",
+   "chain rule"
+  ],
+  [
+   "curve sketching",
+   "hospital",
+   "taylor",
+   "maclaurin",
+   "applications of differentiation",
+   "hopital",
+   "l’hopital",
+   "higher-order derivatives"
+  ],
+  [
+   "indefinite",
+   "substitution",
+   "by parts",
+   "integration methods"
+  ],
+  [
+   "trigonometric functions",
+   "trigonometric substitution",
+   "involving trigonometric"
+  ],
+  [
+   "partial fractions",
+   "rational functions"
+  ],
+  [
+   "roots",
+   "quadratics"
+  ],
+  [
+   "definite integral",
+   "area under",
+   "fundamental theorem of integral"
+  ],
+  [
+   "arc length",
+   "average value",
+   "areas between"
+  ]
+ ],
+ "eng-math2": [
+  [
+   "vectors",
+   "vector",
+   "magnitude",
+   "unit vector",
+   "matrix notation"
+  ],
+  [
+   "dot product",
+   "cross product",
+   "orthogonal",
+   "orthonormal"
+  ],
+  [
+   "matrices",
+   "diagonal",
+   "triangular",
+   "symmetric",
+   "transpose",
+   "matrix operations",
+   "multiplication of matrices",
+   "equality of matrices",
+   "matrices and its operations",
+   "matrix"
+  ],
+  [
+   "determinant",
+   "inverse",
+   "nonsingular",
+   "determinants"
+  ],
+  [
+   "linear equations",
+   "matrix equations",
+   "row operations",
+   "echelon",
+   "rank",
+   "augmented"
+  ],
+  [
+   "gaussian",
+   "gauss",
+   "jordan",
+   "solving systems with inverses"
+  ],
+  [
+   "cramer"
+  ],
+  [
+   "linear combination",
+   "span",
+   "linear transformation"
+  ],
+  [
+   "linear dependence",
+   "independence",
+   "basis",
+   "dimension"
+  ],
+  [
+   "characteristic polynomial",
+   "cayley",
+   "polynomials of matrices"
+  ],
+  [
+   "eigenvalue",
+   "eigenvector",
+   "diagonaliz",
+   "eigenvalues",
+   "matrix diagonalization"
+  ]
+ ],
+ "elec-fund-dc": [
+  [
+   "symbols",
+   "abbreviations",
+   "units",
+   "electric circuit",
+   "element",
+   "ammeter",
+   "voltmeter",
+   "ohmmeter",
+   "constituent",
+   "color code",
+   "avo"
+  ],
+  [
+   "ohm",
+   "power",
+   "resistivity"
+  ],
+  [
+   "series",
+   "voltage divider"
+  ],
+  [
+   "parallel",
+   "current divider"
+  ],
+  [
+   "open and short",
+   "source transformation",
+   "open circuit",
+   "short circuit"
+  ],
+  [
+   "series-parallel"
+  ],
+  [
+   "kirchhoff",
+   "kcl",
+   "kvl",
+   "network analysis",
+   "mesh",
+   "nodal"
+  ],
+  [
+   "delta",
+   "star"
+  ],
+  [
+   "superposition"
+  ],
+  [
+   "thevenin",
+   "thévenin",
+   "norton",
+   "thevnin",
+   "nortan"
+  ],
+  [
+   "maximum power",
+   "reciprocity"
+  ]
+ ],
+ "elec-circuits-ac": [
+  [
+   "alternating",
+   "waveform",
+   "generation",
+   "osliscope",
+   "oscilloscope",
+   "measuring devices"
+  ],
+  [
+   "mean value",
+   "average",
+   "effective",
+   "rms"
+  ],
+  [
+   "phasor",
+   "vector diagram",
+   "circuit elements"
+  ],
+  [
+   "complex numbers"
+  ],
+  [
+   "series ac",
+   "parallel ac",
+   "r l c",
+   "rlc",
+   "r c",
+   "r l",
+   "resonance"
+  ],
+  [
+   "instantaneous power",
+   "mean power",
+   "reactive",
+   "apparent",
+   "power factor"
+  ],
+  [
+   "kirchhoff",
+   "superposition",
+   "thevenin",
+   "norton",
+   "solve ac circuits"
+  ],
+  [
+   "3- phase",
+   "3-phase",
+   "three phase",
+   "y- connection",
+   "delta connection"
+  ],
+  [
+   "transformer",
+   "hysteresis",
+   "eddy"
+  ]
+ ],
+ "digital-systems": [
+  [
+   "latch",
+   "laches",
+   "sr ff",
+   "sr latch",
+   "d latch"
+  ],
+  [
+   "jk",
+   "t-latch",
+   "t ff",
+   "edge triggered",
+   "master-slave",
+   "master slave",
+   "flip-flop"
+  ],
+  [
+   "conversion from one type",
+   "flip flop applications"
+  ],
+  [
+   "asynchronous counter",
+   "ripple",
+   "modulus counter"
+  ],
+  [
+   "synchronous counter",
+   "decade",
+   "up-down",
+   "design of counters"
+  ],
+  [
+   "cascade",
+   "counter decoding"
+  ],
+  [
+   "shift register",
+   "shift-register",
+   "serial in",
+   "parallel in",
+   "bidirectional"
+  ],
+  [
+   "johnson",
+   "ring counter"
+  ],
+  [
+   "multivibrator",
+   "555",
+   "astable",
+   "monostable",
+   "bistable",
+   "timer"
+  ],
+  [
+   "a/d",
+   "analogue to digital",
+   "adc",
+   "flash",
+   "successive approximation",
+   "delta sigma"
+  ],
+  [
+   "d/a",
+   "digital to analogue",
+   "dac",
+   "r/2r",
+   "r-2r"
+  ]
+ ],
+ "prog-cpp-essentials": [
+  [
+   "history of computers",
+   "types of programs",
+   "programming languages",
+   "machine",
+   "assembly",
+   "simple program",
+   "header files",
+   "input/output",
+   "comments",
+   "structure"
+  ],
+  [
+   "compiler",
+   "interpreter",
+   "object file",
+   "executable",
+   "programming errors",
+   "life cycle"
+  ],
+  [
+   "algorithm",
+   "flowchart"
+  ],
+  [
+   "variables",
+   "data types",
+   "declaration",
+   "constants",
+   "operators",
+   "arithmetic",
+   "relational",
+   "logical",
+   "bitwise",
+   "increment",
+   "cast"
+  ],
+  [
+   "if-else",
+   "if, if-else",
+   "making decisions (if"
+  ],
+  [
+   "switch"
+  ],
+  [
+   "loops",
+   "for)",
+   "while",
+   "do-while",
+   "break",
+   "continue"
+  ],
+  [
+   "arrays",
+   "one dimensional",
+   "two dimensional",
+   "1d",
+   "2d"
+  ],
+  [
+   "functions",
+   "function prototype",
+   "argument",
+   "value-returning",
+   "void"
+  ],
+  [
+   "character sequences",
+   "string",
+   "ascii"
+  ],
+  [
+   "text files",
+   "files"
+  ]
+ ],
+ "python-programming": [
+  [
+   "introduction to python",
+   "variables",
+   "data types",
+   "basic operators"
+  ],
+  [
+   "control flow",
+   "conditional"
+  ],
+  [
+   "loops",
+   "iterations"
+  ],
+  [
+   "strings",
+   "string manipulation"
+  ],
+  [
+   "lists",
+   "list manipulation"
+  ],
+  [
+   "dictionaries",
+   "sets"
+  ],
+  [
+   "functions",
+   "function arguments"
+  ],
+  [
+   "file handling",
+   "input/output",
+   "files and directories",
+   "directories"
+  ],
+  [
+   "exception",
+   "error management",
+   "modules",
+   "packages"
+  ],
+  [
+   "object-oriented",
+   "oop",
+   "classes",
+   "objects",
+   "inheritance",
+   "polymorphism"
+  ]
+ ],
+ "oop-cpp": [
+  [
+   "introduction to object-oriented",
+   "programming environment"
+  ],
+  [
+   "classes",
+   "objects",
+   "relationships"
+  ],
+  [
+   "inheritance"
+  ],
+  [
+   "polymorphism"
+  ],
+  [
+   "encapsulation",
+   "abstraction"
+  ],
+  [
+   "problem analysis",
+   "requirements",
+   "design principles",
+   "patterns"
+  ],
+  [
+   "exception"
+  ],
+  [
+   "libraries",
+   "frameworks",
+   "data structures"
+  ],
+  [
+   "testing",
+   "debugging",
+   "optimization",
+   "performance",
+   "profiling",
+   "version control"
+  ]
+ ],
+ "prob-stats-eng": [
+  [
+   "terminology",
+   "populations",
+   "samples"
+  ],
+  [
+   "sample spaces",
+   "events",
+   "axioms",
+   "probability theory",
+   "introduction to probability"
+  ],
+  [
+   "conditional probabilit",
+   "bayes",
+   "independent events"
+  ],
+  [
+   "random variable",
+   "discrete",
+   "expectation and variance",
+   "cumulative distribution"
+  ],
+  [
+   "probability density",
+   "continuous random"
+  ],
+  [
+   "binomial",
+   "poisson",
+   "normal distribution"
+  ],
+  [
+   "joint distribution",
+   "marginal",
+   "covariance",
+   "correlation",
+   "sums of",
+   "conditional expectation",
+   "prediction"
+  ],
+  [
+   "graphical",
+   "frequency",
+   "central tendency",
+   "dispersion"
+  ],
+  [
+   "relationship modelling",
+   "pearson",
+   "regression",
+   "correlation co-efficient"
+  ],
+  [
+   "chi square"
+  ]
+ ],
+ "microprocessors-8085": [
+  [
+   "evolution",
+   "introduction to microprocessor",
+   "kit",
+   "simulator"
+  ],
+  [
+   "architecture",
+   "specifications",
+   "registers",
+   "key function"
+  ],
+  [
+   "signals",
+   "machine cycle",
+   "bus signal",
+   "ic pins",
+   "pins"
+  ],
+  [
+   "memory organization",
+   "memory interfacing",
+   "memory map"
+  ],
+  [
+   "input devices",
+   "output devices",
+   "interfacing"
+  ],
+  [
+   "assembly language",
+   "addressing mode"
+  ],
+  [
+   "data transfer",
+   "move data",
+   "exchange",
+   "copy memory"
+  ],
+  [
+   "arithmetic instruction",
+   "add two",
+   "subtract"
+  ],
+  [
+   "logical instruction",
+   "or , and",
+   "rotate",
+   "complement",
+   "and two data"
+  ],
+  [
+   "stack"
+  ],
+  [
+   "branching",
+   "smallest number",
+   "largest number"
+  ],
+  [
+   "delay",
+   "counters"
+  ],
+  [
+   "interrupt"
+  ],
+  [
+   "subroutine"
+  ]
+ ],
+ "operating-systems": [
+  [
+   "introduction to operating",
+   "architectures",
+   "evolution",
+   "linux commands"
+  ],
+  [
+   "system call",
+   "system programs",
+   "shell",
+   "open source"
+  ],
+  [
+   "process",
+   "thread",
+   "multiprogramming",
+   "process control block",
+   "process states"
+  ],
+  [
+   "mutual exclusion",
+   "ipc",
+   "busy waiting",
+   "semaphore",
+   "critical"
+  ],
+  [
+   "scheduling",
+   "first-come",
+   "shortest job",
+   "round robin"
+  ],
+  [
+   "deadlock"
+  ],
+  [
+   "virtual memory",
+   "paging",
+   "page table",
+   "page replacement",
+   "tlb"
+  ],
+  [
+   "segmentation"
+  ],
+  [
+   "file",
+   "directory",
+   "inode",
+   "allocation",
+   "free space",
+   "bitmap"
+  ],
+  [
+   "io devices",
+   "i/o",
+   "dma",
+   "controllers",
+   "kernel modules",
+   "history"
+  ]
+ ],
+ "computer-networks": [
+  [
+   "introduction to networking",
+   "definition and purpose",
+   "lab environment"
+  ],
+  [
+   "basic concepts",
+   "line configuration",
+   "topology"
+  ],
+  [
+   "transmission mod"
+  ],
+  [
+   "categories of networks"
+  ],
+  [
+   "osi model",
+   "data protocol unit"
+  ],
+  [
+   "functions of the osi",
+   "tcp/ip",
+   "ip address concept"
+  ],
+  [
+   "classes",
+   "ip address"
+  ],
+  [
+   "subnetting",
+   "subnet"
+  ],
+  [
+   "networking and internetworks devices",
+   "network devices",
+   "routers",
+   "switches",
+   "hubs"
+  ],
+  [
+   "guided",
+   "cabling"
+  ],
+  [
+   "unguided"
+  ],
+  [
+   "multiplexing",
+   "fdm",
+   "tdm",
+   "cdm"
+  ],
+  [
+   "relationship between data",
+   "electromagnetic signals",
+   "signals"
+  ]
+ ],
+ "instrumentation-measurement": [
+  [
+   "system of units",
+   "basics of measurements",
+   "galvanometer"
+  ],
+  [
+   "accuracy",
+   "precision",
+   "resolution"
+  ],
+  [
+   "reliability",
+   "repeatability",
+   "validity"
+  ],
+  [
+   "types of errors",
+   "errors analysis"
+  ],
+  [
+   "standard of measurements"
+  ],
+  [
+   "wheatstone",
+   "kelvin",
+   "dc bridges"
+  ],
+  [
+   "ac bridges",
+   "capacitance comparison",
+   "maxwell",
+   "wein",
+   "wien"
+  ],
+  [
+   "dc voltmeter",
+   "dc ammeter",
+   "extension",
+   "dc current",
+   "dc voltage",
+   "loading effect",
+   "ac current",
+   "ac voltage"
+  ],
+  [
+   "cathode ray",
+   "oscilloscope"
+  ],
+  [
+   "digital storage",
+   "spectrum analyzer",
+   "ber"
+  ],
+  [
+   "signal generator",
+   "arbitrary waveform",
+   "transducer"
+  ]
+ ],
+ "communication-fundamentals": [
+  [
+   "basic principles of communication",
+   "block diagram",
+   "lab instruments"
+  ],
+  [
+   "principles of signals",
+   "analog and digital"
+  ],
+  [
+   "unit–step",
+   "unit-step",
+   "ramp",
+   "impulse",
+   "parabola",
+   "signum",
+   "continuous-time signals"
+  ],
+  [
+   "classification of signals",
+   "periodic",
+   "aperiodic",
+   "energy signals",
+   "power signals",
+   "even signals",
+   "odd signals"
+  ],
+  [
+   "fourier series"
+  ],
+  [
+   "fourier transform",
+   "inverse fourier"
+  ],
+  [
+   "types of filters",
+   "rc-lpf",
+   "rc-hpf",
+   "rl-lpf",
+   "rl-hpf",
+   "passive filters",
+   "filters types"
+  ],
+  [
+   "constant-k",
+   "lc- lpf",
+   "lc-lpf",
+   "lc- hpf",
+   "lc-hpf",
+   "band pass filter stage"
+  ],
+  [
+   "active filters",
+   "first- order",
+   "notch",
+   "band reject"
+  ]
+ ],
+ "digital-logic": [
+  [
+   "numbers systems",
+   "decimal",
+   "binary",
+   "hexadecimal",
+   "octal",
+   "data representation"
+  ],
+  [
+   "complements",
+   "signed numbers"
+  ],
+  [
+   "digital codes",
+   "bcd",
+   "excess-3",
+   "gray",
+   "parity"
+  ],
+  [
+   "logic gates",
+   "inverter",
+   "nand",
+   "nor",
+   "exclusive-or"
+  ],
+  [
+   "boolean",
+   "demorgan",
+   "de morgan",
+   "laws and rules"
+  ],
+  [
+   "karnaugh",
+   "sop",
+   "pos"
+  ],
+  [
+   "combinational logic analysis",
+   "implementing combinational",
+   "nand and nor gates"
+  ],
+  [
+   "adders",
+   "subtractors",
+   "adder",
+   "subtractor"
+  ],
+  [
+   "comparators",
+   "code converters",
+   "decoders",
+   "encoders"
+  ],
+  [
+   "multiplexers",
+   "demultiplexer",
+   "data selectors",
+   "multiplexer"
+  ]
+ ],
+ "electronics-fundamentals": [
+  [
+   "semiconductor materials",
+   "energy levels",
+   "extrinsic",
+   "n- and p-type"
+  ],
+  [
+   "diode construction",
+   "biasing",
+   "characteristics",
+   "zener region"
+  ],
+  [
+   "load-line",
+   "resistance levels",
+   "equivalent circuits"
+  ],
+  [
+   "series diode",
+   "parallel and series- parallel",
+   "dc inputs"
+  ],
+  [
+   "rectification",
+   "half-wave",
+   "full-wave",
+   "sinusoidal inputs",
+   "rectifier"
+  ],
+  [
+   "clipper",
+   "clamper",
+   "zener diodes"
+  ],
+  [
+   "transistor construction",
+   "transistor operation",
+   "common-base",
+   "common-emitter",
+   "amplifying action"
+  ],
+  [
+   "operating point",
+   "fixed-bias",
+   "emitter-stabilized",
+   "voltage-divider bias",
+   "dc bias",
+   "bias configurations",
+   "design operations"
+  ],
+  [
+   "switching networks",
+   "amplification in the ac domain"
+  ],
+  [
+   "bjt transistor modeling",
+   "small signal",
+   "re trans",
+   "emitter-follower",
+   "emitter-bias"
+  ]
+ ],
+ "engineering-mechanics": [
+  [
+   "basic quantities",
+   "idealizations",
+   "units of measurement",
+   "conversion of units"
+  ],
+  [
+   "moments",
+   "couples"
+  ],
+  [
+   "resultants"
+  ],
+  [
+   "equilibrium of force system (planar",
+   "free body diagram",
+   "equations of equilibrium"
+  ],
+  [
+   "trusses",
+   "method of joints",
+   "method of sections"
+  ],
+  [
+   "space systems"
+  ],
+  [
+   "friction"
+  ],
+  [
+   "centroid",
+   "center of gravity"
+  ],
+  [
+   "moment of inertia",
+   "moments of inertia",
+   "parallel-axis",
+   "polar moment",
+   "radius of gyration",
+   "product of inertia"
+  ],
+  [
+   "kinetics",
+   "force, mass"
+  ]
+ ],
+ "financial-accounting": [
+  [
+   "ماهية المحاسبة",
+   "المحاسبة"
+  ],
+  [
+   "الدفاتر المحاسبية"
+  ],
+  [
+   "الحساب المدين",
+   "المدين والدائن"
+  ],
+  [
+   "دفتر اليومية"
+  ],
+  [
+   "دفتر الاستاذ",
+   "الأستاذ"
+  ],
+  [
+   "الاوراق التجارية",
+   "الأوراق التجارية",
+   "سحب"
+  ],
+  [
+   "ميزان المراجعة",
+   "تصحيح",
+   "الاختاء",
+   "الأخطاء",
+   "الارصدة"
+  ],
+  [
+   "الجرد",
+   "الاندثار",
+   "المدينون",
+   "جرد",
+   "الصندوق",
+   "المصروفات"
+  ],
+  [
+   "الميزانية",
+   "الغلق",
+   "الختامية"
+  ]
+ ],
+ "cost-accounting": [
+  [
+   "موقع محاسبة التكاليف"
+  ],
+  [
+   "تبويب التكاليف"
+  ],
+  [
+   "مراكز كلف",
+   "مراكز الكلفة"
+  ],
+  [
+   "الدورة المستندية للشراء",
+   "كلف الشراء"
+  ],
+  [
+   "طرق تسعير",
+   "lifo",
+   "fifo",
+   "المعدل المخزون",
+   "خزين اخر المدة"
+  ],
+  [
+   "حدود الخزين",
+   "الكمية الاقتصادية"
+  ],
+  [
+   "الدورة المستندية للاجور",
+   "للاجور",
+   "طرق رفع الأجور",
+   "الحوافز",
+   "قوائم الأجور"
+  ],
+  [
+   "العمل الاضافي",
+   "الاجازات",
+   "تحليل الأجور"
+  ],
+  [
+   "المصاريف غير المباشرة",
+   "حصر المصاريف",
+   "الطريقة الاجمالية",
+   "الانفرادية"
+  ],
+  [
+   "التوزيع التنازلي",
+   "التوزيع التبادلي"
+  ],
+  [
+   "معدلات التحميل",
+   "تحليل الانحرافات"
+  ],
+  [
+   "قوائم التكاليف",
+   "قائمة التكاليف",
+   "الانتاج تحت التشغيل",
+   "القائمة المتغيرة",
+   "الدخل المتغيرة",
+   "القائمة الاجمالية"
+  ],
+  [
+   "الاوامر الإنتاجية",
+   "الاوامر الانتاجية",
+   "بطاقة الاوامر",
+   "التلف"
+  ],
+  [
+   "المراحل الانتاجية",
+   "المراحل اإلنتاجية",
+   "المراحل الإنتاجية",
+   "الوحدات التالفة"
+  ]
+ ]
+}

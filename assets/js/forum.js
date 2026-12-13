@@ -259,3 +259,5 @@ export async function renderSubmissionsReview(el) {
     renderSubmissionsReview(el);
   });
 }
+
+export { sb, currentUser };

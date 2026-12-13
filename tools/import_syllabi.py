@@ -41,13 +41,44 @@ for r in rows[1:]:
         "name": ar_name(clean(g(r, "course_name_ar")) or clean(g(r, "course_name_en"))),
         "nameEn": "" if clean(g(r, "course_name_ar")) else clean(g(r, "course_name_en")),
         "code": clean(g(r, "course_code")), "stage": clean(g(r, "academic_stage")), "semester": clean(g(r, "semester")),
-        "system": clean(g(r, "academic_system")), "source": clean(g(r, "source_url")), "page": clean(g(r, "source_page")),
+        "system": clean(g(r, "academic_system")), "oid": str(oid), "period": clean(g(r, "period_label")) if "period_label" in H else "", "source": clean(g(r, "source_url")), "page": clean(g(r, "source_page")),
         "weeks": []})
     topic = fix_text(clean(g(r, "topic_normalized")) or clean(g(r, "topic_raw")))
     if not topic:
         continue
     wk, we = clean(g(r, "week_number")), clean(g(r, "week_end"))
     c["weeks"].append({"w": wk + (f"–{we}" if we and we != wk else ""), "t": topic, "k": clean(g(r, "teaching_track")) or clean(g(r, "content_type"))})
+
+STOP = set("""the and of to in for with on a an its it by as at from using use their there this that be is are or into vs via lab introduction basic basics review exam final midterm week part concepts concept applications application examples example problems solved its types type definition""".split())
+STOP_AR = set("في من على إلى عن مع ثم أو و ال هذه هذا التي الذي بين عند كل حالات تطبيقية تطبيقات تمارين عرض حول".split())
+_LCACHE = {}
+def lecture_tokens(cid):
+    if cid not in _LCACHE:
+        d = json.loads(pathlib.Path(f"data/courses/{cid}.json").read_text(encoding="utf8"))
+        out = []
+        for l in d["lectures"]:
+            txt = re.sub(r"<[^>]+>", " ", l["title"] + " " + l["title"] + " " + l["html"]).lower()
+            out.append(set(tokens(txt)))
+        _LCACHE[cid] = out
+    return _LCACHE[cid]
+def tokens(t):
+    t = t.lower()
+    en = [w.rstrip("s") for w in re.findall(r"[a-z][a-z\-]{2,}", t) if w not in STOP]
+    ar = [re.sub(r"^(وال|بال|فال|كال|لل|ال|و)", "", w) for w in re.findall(r"[\u0621-\u064A]{3,}", t) if w not in STOP_AR]
+    return [w for w in en + ar if len(w) >= 3]
+KEYS = json.loads(pathlib.Path("data/source/lecture-keys.json").read_text(encoding="utf8"))
+def match_topics(weeks, lesson_ids):
+    """يطابق كل مفردة رسمية بمحاضرة من شرح المعيد عبر كلمات مفتاحية مكتوبة يدويًّا لكل محاضرة."""
+    for w in weeks:
+        t = w["t"].lower()
+        best = (0, None)
+        for cid in lesson_ids:
+            for i, keys in enumerate(KEYS.get(cid, [])):
+                sc = sum(len(k) for k in keys if k.lower() in t)
+                if sc > best[0]:
+                    best = (sc, [cid, i])
+        if best[1]:
+            w["L"] = best[1]
 
 def wkey(x):
     m = re.match(r"\d+", x["w"] or "")
@@ -72,14 +103,19 @@ for p in progs.values():
             if k not in seen:
                 seen.add(k); weeks.append(w)
         c["weeks"] = weeks
+        for w in weeks:
+            w["id"] = hashlib.sha1(f'{c["oid"]}|{w["w"]}|{w["k"]}|{w["t"]}'.encode()).hexdigest()[:12]
         lk = LINKS.get((p["university"], p["department"], c["name"]))
         if lk:
             c["lessons"] = [{"id": i, "title": json.loads(pathlib.Path(f"data/courses/{i}.json").read_text(encoding="utf8"))["title"]} for i in lk]
+            match_topics(weeks, lk)
         courses.append(c)
     courses.sort(key=lambda c: (int(c["stage"]) if c["stage"].isdigit() else 9, int(c["semester"]) if c["semester"].isdigit() else 9, c["name"]))
     body = {k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": courses}
     (out_dir / f"{p['id']}.json").write_text(json.dumps(body, ensure_ascii=False, indent=0), encoding="utf8")
-    index.append({k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": len(courses), "weeks": sum(len(c["weeks"]) for c in courses), "lessons": sum(1 for c in courses if c.get("lessons"))})
+    index.append({k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": len(courses), "weeks": sum(len(c["weeks"]) for c in courses), "lessons": sum(1 for c in courses if c.get("lessons")),
+       "systems": sorted({c["system"] for c in courses if c["system"]}),
+       "periods": [{"stage": st, "semester": se, "courses": n} for (st, se), n in sorted(collections.Counter((c["stage"], c["semester"]) for c in courses).items())]})
 index.sort(key=lambda x: (x["department"], x["university"], x["year"]), reverse=False)
 (out_dir / "index.json").write_text(json.dumps({"source": "السجل الوطني للمناهج الجامعية العراقية (INCR) — الصفوف المعتمدة فقط", "programmes": index}, ensure_ascii=False, indent=1), encoding="utf8")
 print(f"{sum(x['lessons'] for x in index)} مقررًا مربوطًا بشرح، {len(index)} برنامجًا، {sum(x['courses'] for x in index)} مقررًا، {sum(x['weeks'] for x in index)} موضوعًا أسبوعيًّا ← {out_dir}")

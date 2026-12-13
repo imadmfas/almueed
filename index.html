@@ -6,12 +6,13 @@
 <title>المعيد — رفيق الطالب الجامعي</title>
 <meta name="description" content="المعيد: منصة الطالب الجامعي العراقي في كل الاختصاصات: مواد وشروح وبنك أسئلة وترجمان مصطلحات وتعليمات جامعية ومنتدى.">
 <meta name="theme-color" content="#14233c">
+<script>try{var t=localStorage.getItem("almueed:theme");if(t)document.documentElement.dataset.theme=JSON.parse(t)}catch(e){}</script>
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=1797154629">
+<link rel="stylesheet" href="assets/css/style.css?v=1797155401">
 </head>
 <body>
 <header class="topbar">
@@ -21,26 +22,35 @@
   </a>
   <nav class="mainnav" id="mainnav">
     <a href="#/" data-nav="home">الرئيسة</a>
+    <a href="#/me" data-nav="me">منهجي</a>
+    <a href="#/ask" data-nav="ask">اسأل المعيد</a>
+    <a href="#/progress" data-nav="progress">تقدمي</a>
+    <span class="navsep"></span>
     <a href="#/universities" data-nav="universities">الجامعات</a>
-    <a href="#/specialties" data-nav="specialties">التخصصات</a>
-    <a href="#/common" data-nav="common">المواد المشتركة</a>
+    <a href="#/common" data-nav="common">الشروح</a>
     <a href="#/glossary" data-nav="glossary">الترجمان</a>
-    <a href="#/guides" data-nav="guides">التعليمات</a>
-    <a href="#/national" data-nav="national">الكفاءة</a>
-    <a href="#/tools" data-nav="tools">الحاسبات</a>
     <a href="#/forum" data-nav="forum">المنتدى</a>
+    <a href="#/services" data-nav="services">الخدمات</a>
   </nav>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي">◐</button>
   <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">☰</button>
 </header>
 
 <main id="app" tabindex="-1"></main>
+<nav class="bottomnav" aria-label="التنقل الرئيس">
+  <a href="#/" data-nav="home"><span>⌂</span>الرئيسة</a>
+  <a href="#/me" data-nav="me"><span>📚</span>منهجي</a>
+  <a href="#/ask" data-nav="ask"><span>🎓</span>المعيد</a>
+  <a href="#/progress" data-nav="progress"><span>📈</span>تقدمي</a>
+  <a href="#/services" data-nav="services"><span>☰</span>الخدمات</a>
+</nav>
 
 <footer class="footer">
   <div>«المعيد» — منصة الطالب الجامعي، من مشاريع الأستاذ الدكتور عماد محمد فرحان.</div>
   <div class="footer-links"><a href="#/about">عن المنصة</a></div>
 </footer>
 
-<script src="assets/js/config.js?v=1797154629"></script>
-<script type="module" src="assets/js/app.js?v=1797154629"></script>
+<script src="assets/js/config.js?v=1797155401"></script>
+<script type="module" src="assets/js/app.js?v=1797155401"></script>
 </body>
 </html>

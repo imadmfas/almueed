@@ -12,78 +12,106 @@
 "stage": "1",
 "semester": "1",
 "system": "",
+"oid": "cea63f96-4a6b-5796-8383-d4a7d6761d08",
+"period": "",
 "source": "https://am.utq.edu.iq/wp-content/uploads/sites/18/2026/09/2025-2026-1-3.pdf",
 "page": "41",
 "weeks": [
 {
 "w": "1",
 "t": "Definition of Matrices and Some Famous Matrices and Operations on Matrices: Addition, Subtraction, and Multiplication",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9db09d4ab342",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "2",
 "t": "Multiplication of Matrices by a Real Number: Inverse of a Matrix with Respect to Addition and Multiplication",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1ec372d32f35",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "3",
 "t": "Equality of Matrices / Exercises",
-"k": "theoretical"
+"k": "theoretical",
+"id": "3f3465b11f67",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "4",
 "t": "Intervals and Their Types",
-"k": "theoretical"
+"k": "theoretical",
+"id": "dbad53426d43"
 },
 {
 "w": "5",
 "t": "Functions: Definition and Graphing Functions",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b7f65e5bc6dd"
 },
 {
 "w": "6",
 "t": "Determining Domain and Range and Graphing Functions",
-"k": "theoretical"
+"k": "theoretical",
+"id": "4dcaf4560a19"
 },
 {
 "w": "7",
 "t": "Shifting Function Data: Shifting the Graph Up, Down, Left, and Right",
-"k": "theoretical"
+"k": "theoretical",
+"id": "23a58db0ad48"
 },
 {
 "w": "8",
 "t": "Trigonometric Functions",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9f42e747dad9"
 },
 {
 "w": "9",
 "t": "Relationships Between Trigonometric Functions and Derivation of Trigonometric Functions and Exercises",
-"k": "theoretical"
+"k": "theoretical",
+"id": "d0cc47f33b51"
 },
 {
 "w": "11",
 "t": "Limits: Definition and Methods of Finding Them",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ccd923c0ae48"
 },
 {
 "w": "12",
 "t": "Exercises on Methods of Finding Limits",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a2e0a8093355"
 },
 {
 "w": "13",
 "t": "Limit of Circular Functions and Continuity: Definition of Continuity",
-"k": "theoretical"
+"k": "theoretical",
+"id": "2ccddd3b0257"
 },
 {
 "w": "14",
 "t": "Derivative and Rules of Derivatives for Algebraic Functions: Implicit Differentiation",
-"k": "theoretical"
+"k": "theoretical",
+"id": "afad47766b19"
 },
 {
 "w": "15",
 "t": "Higher-Order Derivatives",
-"k": "theoretical"
+"k": "theoretical",
+"id": "18205aca59f0"
 }
 ],
 "lessons": [
@@ -100,148 +128,178 @@
 "stage": "1",
 "semester": "1",
 "system": "",
+"oid": "71b7dc9d-faa1-51ee-a3ed-9a1442310b93",
+"period": "",
 "source": "https://am.utq.edu.iq/wp-content/uploads/sites/18/2026/09/2025-2026-1-3.pdf",
 "page": "26",
 "weeks": [
 {
 "w": "1",
 "t": "The nature of botany and methodsPreparing slides",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1ea74cb5a6e9"
 },
 {
 "w": "1",
 "t": "Methods for preparing slides",
-"k": "practical"
+"k": "practical",
+"id": "4f305cdacc11"
 },
 {
 "w": "2",
 "t": "The cell Plant and Chemical composition of the wall",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7b1d0e6560d8"
 },
 {
 "w": "2",
 "t": "Plant Cell, Cellular division",
-"k": "practical"
+"k": "practical",
+"id": "6336abe67602"
 },
 {
 "w": "3",
 "t": "Cell and wall compositionCell",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9726a7de4873"
 },
 {
 "w": "3",
 "t": "Cell wall installation",
-"k": "practical"
+"k": "practical",
+"id": "aae8ed2939cf"
 },
 {
 "w": "4",
 "t": "Sprouting tissues and division Cell",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ddb30f454ac5"
 },
 {
 "w": "4",
 "t": "Permanent or permanent tissue",
-"k": "practical"
+"k": "practical",
+"id": "21f69c1bf771"
 },
 {
 "w": "5",
 "t": "Meristematic tissues And secretory tissues",
-"k": "theoretical"
+"k": "theoretical",
+"id": "48407db7cc50"
 },
 {
 "w": "5",
 "t": "Meristematic tissue Simple",
-"k": "practical"
+"k": "practical",
+"id": "3d6cebd0fa2c"
 },
 {
 "w": "6",
 "t": "Simple permanent tissues",
-"k": "theoretical"
+"k": "theoretical",
+"id": "47d83df2c4ac"
 },
 {
 "w": "6",
 "t": "permanent tissue Composite",
-"k": "practical"
+"k": "practical",
+"id": "ec914912e696"
 },
 {
 "w": "7",
 "t": "permanent tissue Internal,Monthly first exam",
-"k": "practical"
+"k": "practical",
+"id": "7fe548b2a07e"
 },
 {
 "w": "8",
 "t": "Permanent composite tissues",
-"k": "theoretical"
+"k": "theoretical",
+"id": "955add65dc1f"
 },
 {
 "w": "8",
 "t": "structure of the roots",
-"k": "practical"
+"k": "practical",
+"id": "17b337054a39"
 },
 {
 "w": "9",
 "t": "Root system and internal structure of roots",
-"k": "theoretical"
+"k": "theoretical",
+"id": "d916709d4055"
 },
 {
 "w": "9",
 "t": "structure of the leg",
-"k": "practical"
+"k": "practical",
+"id": "da0034aa5700"
 },
 {
 "w": "10",
 "t": "Stem and internal structure of stem",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a9f775e20563"
 },
 {
 "w": "10",
 "t": "structure of the Leaf",
-"k": "practical"
+"k": "practical",
+"id": "fe9dc7930e59"
 },
 {
 "w": "11",
 "t": "Leaf, economic importance of leaves, Leaf blade shapes, Leaf edge, leaf apex",
-"k": "theoretical"
+"k": "theoretical",
+"id": "806ef2a18994"
 },
 {
 "w": "11",
 "t": "Bud installation and leaf installations",
-"k": "practical"
+"k": "practical",
+"id": "89ab0927d796"
 },
 {
 "w": "12",
 "t": "Bud structure and leaf structures, leaf mutations, leaf fall Flowers definition",
-"k": "theoretical"
+"k": "theoretical",
+"id": "5bff60138791"
 },
 {
 "w": "12",
 "t": "Flowers definition, composition flower( calyx, corolla, Stamens, carpel)",
-"k": "practical"
+"k": "practical",
+"id": "d0e6e94692f7"
 },
 {
 "w": "13",
 "t": "Flower structure, calyx, corolla, stamens, peduncle, Types of flowers",
-"k": "theoretical"
+"k": "theoretical",
+"id": "837e7cb19fdf"
 },
 {
 "w": "13",
 "t": "Types of Flowers",
-"k": "practical"
+"k": "practical",
+"id": "87cfb610edd1"
 },
 {
 "w": "14",
 "t": "Fruits definition, types Simple fruits, aggregate fruits, and compound fruits",
-"k": "theoretical"
+"k": "theoretical",
+"id": "4261581b7f5f"
 },
 {
 "w": "14",
 "t": "Leaf blade shapes edge of the leaf, top of the leaf",
-"k": "practical"
+"k": "practical",
+"id": "02a7736bcd35"
 },
 {
 "w": "15",
 "t": "Fruit composition and types, second monthly exam",
-"k": "practical"
+"k": "practical",
+"id": "dc080e24e195"
 }
 ]
 },
@@ -252,158 +310,190 @@
 "stage": "1",
 "semester": "1",
 "system": "",
+"oid": "4fbc82eb-b0f0-5d02-9a0d-a1105aedbb36",
+"period": "",
 "source": "https://am.utq.edu.iq/wp-content/uploads/sites/18/2026/09/2025-2026-1-3.pdf",
 "page": "51",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction to Plant Chemistry Definition of plant chemistry and its importance. The importance of chemical compounds in plants. The role of plant chemistry in various fields (agriculture, pharmacy, industry).",
-"k": "theoretical"
+"k": "theoretical",
+"id": "154ea2974faf"
 },
 {
 "w": "1",
 "t": "Identify tools and materials used in the laboratory Identify glass and metal tools used in the laboratory. Identify chemicals commonly used in plant chemistry (such as solvents, reagents). Train students to read weights and calculate concentrations.",
-"k": "practical"
+"k": "practical",
+"id": "7c4bf4b42905"
 },
 {
 "w": "2",
 "t": "Chemical composition of plant cell The basic components of plant cell (water, proteins, carbohydrates, fats). The role of each component in vital processes.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "afdf4a0fb9a0"
 },
 {
 "w": "2",
 "t": "Isolation of plant pigments Isolation of chlorophyll pigment from green leaves. Separation of other pigments (such as carotene and xanthophyll) using paper chromatography.",
-"k": "practical"
+"k": "practical",
+"id": "d39f0108e2df"
 },
 {
 "w": "3",
 "t": "Water in plants The importance of water to plants. The properties of water and their relationship to its functions in plants. Water movement in plants.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "efde342d7be4"
 },
 {
 "w": "3",
 "t": "Measuring the rate of photosynthesis Using a photosynthesis rate meter. Studying the effect of different factors on the rate of photosynthesis (light, temperature, carbon dioxide concentration).",
-"k": "practical"
+"k": "practical",
+"id": "0a25aa5f7257"
 },
 {
 "w": "4",
 "t": "Carbohydrates Classification of carbohydrates. The importance of carbohydrates in plants. The role of carbohydrates in building the plant cell and storing energy.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ea257f8a093b"
 },
 {
 "w": "4",
 "t": "Measuring respiration rate Using a respiration rate measuring device. Studying the effect of different factors on respiration rate (temperature, type of plant tissue).",
-"k": "practical"
+"k": "practical",
+"id": "415c96d2197c"
 },
 {
 "w": "5",
 "t": "Proteins and amino acids Synthesis of proteins and amino acids. Functions of proteins in plants. Plant enzymes.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "77b6d243b957"
 },
 {
 "w": "5",
 "t": "Determining the type of sugar in a plant Using chemical tests to determine the presence of different sugars (glucose, fructose, sucrose).",
-"k": "practical"
+"k": "practical",
+"id": "5d60805c24f0"
 },
 {
 "w": "6",
 "t": "Fats and Lipids Types of fats and lipids. Functions of fats and lipids in plants.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "44c1af9fb056"
 },
 {
 "w": "6",
 "t": "Determination of starch Using iodine solution to determine the presence of starch in plant tissues.",
-"k": "practical"
+"k": "practical",
+"id": "7dfbe72723f9"
 },
 {
 "w": "7",
 "t": "Vitamins Classification of vitamins. The importance of vitamins for plants. The role of vitamins in vital processes, Monthly first exam",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e9e8c9d8d8ec"
 },
 {
 "w": "7",
 "t": "Measuring water content in plants Determination of water content in plant tissues using oven drying method, monthly first exam",
-"k": "practical"
+"k": "practical",
+"id": "b9d320a0c90a"
 },
 {
 "w": "8",
 "t": "Minerals The most important minerals in plants. The functions of minerals in plants. Mineral deficiency and its effects on plants.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8c079e00b181"
 },
 {
 "w": "8",
 "t": "Measurement of acidity (pH) in plant tissues Using litmus paper or a pH meter. Study the relationship between acidity and some vital processes in plants.",
-"k": "practical"
+"k": "practical",
+"id": "308f203d01c1"
 },
 {
 "w": "9",
 "t": "Photosynthesis The process of photosynthesis. Stages of the photosynthesis process. Factors affecting the process of photosynthesis.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "5295df7517d2"
 },
 {
 "w": "9",
 "t": "Effect of fertilizers on plant growth Design an experiment to study the effect of different types of fertilizers on the growth of a particular plant.",
-"k": "practical"
+"k": "practical",
+"id": "e7ad48d6561f"
 },
 {
 "w": "10",
 "t": "Cellular respiration The process of cellular respiration. Stages of the process of cellular respiration. Comparison between photosynthesis and cellular respiration.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7037fca66e15"
 },
 {
 "w": "10",
 "t": "Effect of plant hormones on growth Study of the effect of auxin on root elongation. Study of the effect of gibberellin on germination.",
-"k": "practical"
+"k": "practical",
+"id": "8317e0ba4727"
 },
 {
 "w": "11",
 "t": "Plant Hormones Types of Plant Hormones. Functions of Plant Hormones. Effect of Plant Hormones on Plant Growth and Development.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "32dca95ef15d"
 },
 {
 "w": "11",
 "t": "Effect of environmental factors on plant growth Study the effect of light, temperature, and humidity on the growth of a particular plant.",
-"k": "practical"
+"k": "practical",
+"id": "3f35db1a3a12"
 },
 {
 "w": "12",
 "t": "Secondary compounds Definition of secondary compounds. Types of secondary compounds. Functions of secondary compounds in plants.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "26e35f01e956"
 },
 {
 "w": "12",
 "t": "Isolation of plant proteins Isolation of proteins from plant seeds. Determination of protein quantity using the Kjeldahl method.",
-"k": "practical"
+"k": "practical",
+"id": "fff554d3020e"
 },
 {
 "w": "13",
 "t": "Biochemistry of resistance Mechanisms of plant resistance to diseases and pests. The role of chemical compounds in disease and pest resistance.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "2f8eb5d491c7"
 },
 {
 "w": "13",
 "t": "Study the effect of pesticides on plants Study the effect of a specific pesticide on seed germination and seedling growth.",
-"k": "practical"
+"k": "practical",
+"id": "610de0bd800f"
 },
 {
 "w": "14",
 "t": "Biochemistry of Fertilization Essential plant nutrients. Mechanisms of nutrient absorption. Effect of fertilization on plant growth and productivity.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "183102a17fa5"
 },
 {
 "w": "14",
 "t": "Preparation of plant extracts Preparation of plant extracts using different solvents. Examination of the biological activity of the extracts (e.g., antimicrobial activity).",
-"k": "practical"
+"k": "practical",
+"id": "f6d5c25b2fa8"
 },
 {
 "w": "15",
 "t": "Applications of plant chemistry, The role of plant chemistry in agriculture, pharmaceutical industry, environmental protection, Second monthly exam",
-"k": "theoretical"
+"k": "theoretical",
+"id": "01eecf0ecc0a"
 },
 {
 "w": "15",
 "t": "Research Project Students design and implement a small research project in the field of plant chemistry, second monthly exam",
-"k": "practical"
+"k": "practical",
+"id": "dfb5fce3266a"
 }
 ]
 },
@@ -414,153 +504,184 @@
 "stage": "1",
 "semester": "1",
 "system": "",
+"oid": "d90f0579-1619-5aa1-8a14-8a9c8b64fc75",
+"period": "",
 "source": "https://am.utq.edu.iq/wp-content/uploads/sites/18/2026/09/2025-2026-1-3.pdf",
 "page": "45",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction to field crops, their definition, origin, and development.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "3fd009829049"
 },
 {
 "w": "1",
 "t": "Diagnosing field crop seeds according to their external appearance: size, shape, color, shine, taste...etc.",
-"k": "practical"
+"k": "practical",
+"id": "095af7e727d4"
 },
 {
 "w": "2",
 "t": "Division of field crops (according to families, growing season, use, etc.).",
-"k": "theoretical"
+"k": "theoretical",
+"id": "0dae249fa365"
 },
 {
 "w": "2",
 "t": "Seed diagnosis according to physiological characteristics, diagnosis according to chemical specifications.",
-"k": "practical"
+"k": "practical",
+"id": "d4775ec4f489"
 },
 {
 "w": "3",
 "t": "Description of the most important plant families, Environmental factors and their relationship to crop growth (climatic factors).",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1d56866ea957"
 },
 {
 "w": "3",
 "t": "Germination tests: Ground germination, Laboratory germination, types of seed beds.",
-"k": "practical"
+"k": "practical",
+"id": "49f41922a376"
 },
 {
 "w": "4",
 "t": "Light and its importance in growth.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "73f78322ac35"
 },
 {
 "w": "4",
 "t": "How to calculate germination percentage, Calculating the germination rate/germination speed.",
-"k": "practical"
+"k": "practical",
+"id": "c351e9e8314c"
 },
 {
 "w": "5",
 "t": "Temperature and its relationship to crop distribution.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "d9aebbf4124f"
 },
 {
 "w": "5",
 "t": "Comparison between field germination and laboratory germination.",
-"k": "practical"
+"k": "practical",
+"id": "97d12d45b92b"
 },
 {
 "w": "6",
 "t": "Wind and its effect on crops.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8a88d6b71646"
 },
 {
 "w": "6",
 "t": "Calculating the amount of seed per unit area.",
-"k": "practical"
+"k": "practical",
+"id": "cd91558e37f2"
 },
 {
 "w": "7",
 "t": "Distinguishing between the leguminous and leguminous families.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f3a701198125"
 },
 {
 "w": "7",
 "t": "Practical exam / Cultivation of a number of crops in different ways.",
-"k": "practical"
+"k": "practical",
+"id": "ad2378fcb45c"
 },
 {
 "w": "8",
 "t": "Soil factors (soil construction), Soil texture, soil salinity, soil acidity.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a17d8b76fb2f"
 },
 {
 "w": "8",
 "t": "Types of fertilizers and methods for calculating the quantities of fertilizers according to their concentrations.",
-"k": "practical"
+"k": "practical",
+"id": "d5c6b98be5e2"
 },
 {
 "w": "9",
 "t": "Water and its importance in plant life/irrigation methods.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9d2bd7d4368a"
 },
 {
 "w": "9",
 "t": "Methods of adding fertilizers, Fertilizer application times.",
-"k": "practical"
+"k": "practical",
+"id": "f24729aa31a3"
 },
 {
 "w": "10",
 "t": "Dehydration.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c4fadfa71e71"
 },
 {
 "w": "10",
 "t": "Practical training for grading seed models.",
-"k": "practical"
+"k": "practical",
+"id": "82d0fd2fae96"
 },
 {
 "w": "11",
 "t": "Crop succession (agricultural cycles).",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f87c4b937465"
 },
 {
 "w": "11",
 "t": "Cleanliness and purity checks, And preparing forms.",
-"k": "practical"
+"k": "practical",
+"id": "9ef307985c93"
 },
 {
 "w": "12",
 "t": "weeds, their definition, harms, and methods of combating them.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "cc5964207c8d"
 },
 {
 "w": "12",
 "t": "A field visit to nearby crop fields to learn about plants.",
-"k": "practical"
+"k": "practical",
+"id": "9fcf6f0e2d28"
 },
 {
 "w": "13",
 "t": "Grain grading/seed multiplication.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7f2d8be8f6eb"
 },
 {
 "w": "13",
 "t": "View soil preparation equipment and crop service operations.",
-"k": "practical"
+"k": "practical",
+"id": "150817d2b0b9"
 },
 {
 "w": "14",
 "t": "Plant and animal biological factors and their impact on crop production.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "3b1e829f7ad1"
 },
 {
 "w": "14",
 "t": "Diagnosis of common bush plants in crop fields. Training on hybridization and selection techniques.",
-"k": "practical"
+"k": "practical",
+"id": "77b3b1bca4f3"
 },
 {
 "w": "15",
 "t": "Antagonism/intrusion/competition and a general review.",
-"k": "practical"
+"k": "practical",
+"id": "b07caad49a8f"
 }
 ]
 },
@@ -571,158 +692,190 @@
 "stage": "1",
 "semester": "2",
 "system": "",
+"oid": "a2512e6e-692d-52de-a2d0-ebec8faaa887",
+"period": "",
 "source": "https://am.utq.edu.iq/wp-content/uploads/sites/18/2026/09/2025-2026-1-3.pdf",
 "page": "70",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction to plant anatomy Definition of plant anatomy and its importance. The relationship of plant anatomy to other sciences (physiology, genetics, environment). History of plant anatomy and its most important scientists",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1ff8aa882983"
 },
 {
 "w": "1",
 "t": "Identify the tools and materials used in the laboratory Identify the types of microscopes and types of slides used in plant dissection. Identify the chemicals used in staining and fixing samples. Train students to use the tools correctly and safely.",
-"k": "practical"
+"k": "practical",
+"id": "fa9b0fb4c397"
 },
 {
 "w": "2",
 "t": "Plant cell Structure of the plant cell and its parts (cell wall, plasma membrane, nucleus, chloroplasts, vacuole). Comparison between plant cells and animal cells. Functional specialization of plant cells.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "2ca9705357f9"
 },
 {
 "w": "2",
 "t": "Preparing plant slides Selecting suitable plant samples (root, stem, leaf, flower). Fixing and preserving the samples. Cutting thin slices using a microtome. Staining the slides and examining them under the microscope.",
-"k": "practical"
+"k": "practical",
+"id": "78e056a08d4b"
 },
 {
 "w": "3",
 "t": "Simple plant tissues Definition of plant tissues. Parenchyma tissues: their types and functions. Collenchyma tissues: their types and functions. Sclerenchyma tissues: their types and functions.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "0be66499ad11"
 },
 {
 "w": "3",
 "t": "Studying the plant cell Examining epidermal cells, parenchyma tissue, and sclerenchyma tissue. Studying chloroplasts and starch grains. Drawing and naming cell parts.",
-"k": "practical"
+"k": "practical",
+"id": "3848a839b867"
 },
 {
 "w": "4",
 "t": "Complex plant tissues Vascular tissues: wood and bark, their structure and functions. Meristematic tissues: growing tips, cambium, their functions. Secretory tissues.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c94f5123f602"
 },
 {
 "w": "4",
 "t": "Studying plant tissues Examining vascular tissues (wood and bark) in the stem of a woody plant. Studying the meristematic tissues at the tip of the root and stem growth. Comparison between tissues in monocotyledonous and dicotyledonous plants.",
-"k": "practical"
+"k": "practical",
+"id": "0564a9d23c40"
 },
 {
 "w": "5",
 "t": "Types of roots (primary, secondary, adventitious). Root zones (root cap, division zone, extension zone, root hair zone). Root functions.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a83c3d1dee51"
 },
 {
 "w": "5",
 "t": "Studying the root Examining different roots (stem root, fibrous roots). Studying the root zones and their functions. Comparison between the roots of aquatic and terrestrial plants.",
-"k": "practical"
+"k": "practical",
+"id": "b2532006d2d9"
 },
 {
 "w": "6",
 "t": "Stem Types (woody, herbaceous). Stem structure (pith, cortex, vascular bundle). Stem modifications.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "460f54eb8174"
 },
 {
 "w": "6",
 "t": "Study of the Stem Examine the stems of woody and herbaceous plants. Study the vascular bundles and their arrangement. Comparison between the stems of climbing and creeping plants.",
-"k": "practical"
+"k": "practical",
+"id": "4e0fe9b230be"
 },
 {
 "w": "7",
 "t": "Leaf Types of leaves (simple, compound). Parts of the leaf (blade, midrib, sub-veins, vein). Leaf modifications, first monthly exam",
-"k": "theoretical"
+"k": "theoretical",
+"id": "5ac49d5a383e"
 },
 {
 "w": "7",
 "t": "Study of the Leaf Examine different leaves (simple, compound). Study the veins and their arrangement. Comparison between the leaves of shady and sunny plants.",
-"k": "practical"
+"k": "practical",
+"id": "820e0a95c6c4"
 },
 {
 "w": "8",
 "t": "Parts of the flower (calyx, corolla, stamens, pistil). Types of flowers (complete, incomplete, single, compound). Pollination and fertilization.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "0797d7452976"
 },
 {
 "w": "8",
 "t": "Study of the Flower Examine the different parts of the flower (calice, corolla, stamens, pistil). Study the types of flowers (complete, incomplete, single, compound). Anatomy of the reproductive parts of the flower.",
-"k": "practical"
+"k": "practical",
+"id": "5f3111a5bf23"
 },
 {
 "w": "9",
 "t": "Fruit and seed Types of fruits (basic, compound). Parts of the fruit (pericarp, seed). Structure of the seed.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "896df5b53068"
 },
 {
 "w": "9",
 "t": "Study of the Fruit and Seed Examine different types of fruits (basic, compound). Anatomy of the seed and study of its parts. Study of germination.",
-"k": "practical"
+"k": "practical",
+"id": "a955ece9dbe3"
 },
 {
 "w": "10",
 "t": "Primary growth: meristematic zones, formation of primary tissues. Secondary growth: vascular cambium, formation of secondary tissues.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "c5b6efc4191d"
 },
 {
 "w": "10",
 "t": "Study of Anatomical Adaptations Examine plants adapted to different environments (desert, aquatic). Study of modifications in leaves, roots and stems.",
-"k": "practical"
+"k": "practical",
+"id": "fe7b96149cd7"
 },
 {
 "w": "11",
 "t": "Anatomical adaptations of plants to different environments (dry, humid, aquatic). Anatomical adaptations of climbing plants, desert plants, and aquatic plants.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e9de2485569b"
 },
 {
 "w": "11",
 "t": "Study of Wood Identify different types of wood. Examine annual rings and pores. Identify the characteristics of different woods.",
-"k": "practical"
+"k": "practical",
+"id": "a24fc2866f82"
 },
 {
 "w": "12",
 "t": "Comparative anatomy Comparison between the anatomy of seed and non-seed plants. Comparison between the anatomy of monocotyledonous and dicotyledonous plants.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "b3c71a68ba5c"
 },
 {
 "w": "12",
 "t": "Study of pathological tissues Examination of plant samples infected with diseases. Identifying symptoms of fungal and bacterial diseases.",
-"k": "practical"
+"k": "practical",
+"id": "6fde5160a870"
 },
 {
 "w": "13",
 "t": "Pathological Anatomy of Plants The effect of diseases on plant tissues. Mechanisms of plant defense.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "dfcb3d32063a"
 },
 {
 "w": "13",
 "t": "Preparing permanent preparations Preserving plant slides permanently. Using resinous materials to mount slides.",
-"k": "practical"
+"k": "practical",
+"id": "302c64b0d7ee"
 },
 {
 "w": "14",
 "t": "Economic Anatomy of Plants The importance of anatomy in agriculture and industry. Examples of applications of anatomy in different fields.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ad05ce9e630f"
 },
 {
 "w": "14",
 "t": "Research project Assigning students a research project on a topic in plant anatomy. Collecting and analyzing data and presenting results.",
-"k": "practical"
+"k": "practical",
+"id": "b281597ffa0f"
 },
 {
 "w": "15",
 "t": "The future of plant anatomy Recent developments in plant anatomy. The role of modern technologies in the study of plant anatomy, second monthly exam",
-"k": "theoretical"
+"k": "theoretical",
+"id": "2e963d50d1f0"
 },
 {
 "w": "15",
 "t": "Discussion of projects and presentation of results Each group presents its research project. Discussion of results and proposals.",
-"k": "practical"
+"k": "practical",
+"id": "c16694095246"
 }
 ]
 },
@@ -733,158 +886,190 @@
 "stage": "1",
 "semester": "2",
 "system": "",
+"oid": "0a82377f-8d2d-5cd4-86c6-194958e33bbc",
+"period": "",
 "source": "https://am.utq.edu.iq/wp-content/uploads/sites/18/2026/09/2025-2026-1-3.pdf",
 "page": "88",
 "weeks": [
 {
 "w": "1",
 "t": "General introduction to animal production and its importance",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f59fa509d6c5"
 },
 {
 "w": "1",
 "t": "in farm animals, numbering, spraying and dipping, shearing, layering, tail amputation.",
-"k": "practical"
+"k": "practical",
+"id": "a5a775bbf528"
 },
 {
 "w": "2",
 "t": "The relationship between animal production and plant production, sciences related to animal production",
-"k": "theoretical"
+"k": "theoretical",
+"id": "4d3734bbaf80"
 },
 {
 "w": "2",
 "t": "Milking and milking methods, and preparing cows for milking.",
-"k": "practical"
+"k": "practical",
+"id": "2bab17a17240"
 },
 {
 "w": "3",
 "t": "Animal production potential in Iraq, obstacles facing animal production in Iraq",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9bef1a9a7ec8"
 },
 {
 "w": "3",
 "t": "Breastfeeding, methods of breastfeeding, breastfeeding of young calves, methods of breastfeeding and artificial feeding.",
-"k": "practical"
+"k": "practical",
+"id": "fca80d7282dd"
 },
 {
 "w": "4",
 "t": "Cows, classification, dairy cow breeds, specifications, importance",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e03f792a3209"
 },
 {
 "w": "4",
 "t": "Animal housing, its types, specifications, and technical and engineering conditions for constructing animal housing.",
-"k": "practical"
+"k": "practical",
+"id": "896b63d942d9"
 },
 {
 "w": "5",
 "t": "Beef cow breeds, specifications, local cow breeds",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8bb4194fbc9a"
 },
 {
 "w": "5",
 "t": "Definition of farm records, their types, and their importance.",
-"k": "practical"
+"k": "practical",
+"id": "8a6fd1f17cb8"
 },
 {
 "w": "6",
 "t": "Buffalo, breeds, specifications, importance",
-"k": "theoretical"
+"k": "theoretical",
+"id": "89475f73f167"
 },
 {
 "w": "6",
 "t": "Rough and concentrated feed materials and the difference between them.",
-"k": "practical"
+"k": "practical",
+"id": "08e3e573dd8c"
 },
 {
 "w": "7",
 "t": "Milk production in the world and the factors affecting it.",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1e4909008b8f"
 },
 {
 "w": "7",
 "t": "Pasture, definition of pasture and rangeland and grazing systems, types of pastures: natural pastures, artificial pastures.",
-"k": "practical"
+"k": "practical",
+"id": "c445005ef1e5"
 },
 {
 "w": "8",
 "t": "Sheep breeds and their importance",
-"k": "theoretical"
+"k": "theoretical",
+"id": "32134e1e1a3f"
 },
 {
 "w": "8",
 "t": "Preparing and equipping the feed.",
-"k": "practical"
+"k": "practical",
+"id": "c1fc69f9f3ca"
 },
 {
 "w": "9",
 "t": "Nutritional needs, sections of the compound stomach",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e93ac94fe453"
 },
 {
 "w": "9",
 "t": "Care of young calves, care of pregnant cows.",
-"k": "practical"
+"k": "practical",
+"id": "76679115ab30"
 },
 {
 "w": "10",
 "t": "Feed components, the importance of nutrition for farm animals",
-"k": "theoretical"
+"k": "theoretical",
+"id": "50aea7e492fa"
 },
 {
 "w": "10",
 "t": "Male reproductive system: Female reproductive system in cattle and poultry.",
-"k": "practical"
+"k": "practical",
+"id": "35a9fd421b4f"
 },
 {
 "w": "11",
 "t": "Poultry birds, their types",
-"k": "theoretical"
+"k": "theoretical",
+"id": "484225a84e29"
 },
 {
 "w": "11",
 "t": "Artificial insemination, semen collection, types of diluents, semen preservation",
-"k": "practical"
+"k": "practical",
+"id": "66291e6f70c8"
 },
 {
 "w": "12",
 "t": "Barns, construction conditions and types",
-"k": "theoretical"
+"k": "theoretical",
+"id": "fa1775989b7d"
 },
 {
 "w": "12",
 "t": "Poultry: Definition of poultry, Locating poultry in the animal kingdom, Biological classification, Classification of poultry.",
-"k": "practical"
+"k": "practical",
+"id": "12fcb52e68c1"
 },
 {
 "w": "13",
 "t": "Barn accessories and records",
-"k": "theoretical"
+"k": "theoretical",
+"id": "a9058ca95f97"
 },
 {
 "w": "13",
 "t": "Eggs and their components.",
-"k": "practical"
+"k": "practical",
+"id": "a80a6ed0aa5c"
 },
 {
 "w": "14",
 "t": "Reproduction in farm animals",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e280a9eac85d"
 },
 {
 "w": "14",
 "t": "Hatching, hatching methods, hatching machines, hatching conditions.",
-"k": "practical"
+"k": "practical",
+"id": "a81a6381e8f2"
 },
 {
 "w": "15",
 "t": "An overview of fish farming",
-"k": "theoretical"
+"k": "theoretical",
+"id": "8f9749a932bd"
 },
 {
 "w": "15",
 "t": "Bacterial diseases. Symptoms, causes, and treatment. Viral diseases, symptoms, causes, and treatment.",
-"k": "practical"
+"k": "practical",
+"id": "ca502390dbaa"
 }
 ]
 },
@@ -895,153 +1080,184 @@
 "stage": "1",
 "semester": "2",
 "system": "",
+"oid": "bc910eeb-c2f5-5e7b-bd55-15acd4d1aace",
+"period": "",
 "source": "https://am.utq.edu.iq/wp-content/uploads/sites/18/2026/09/2025-2026-1-3.pdf",
 "page": "76",
 "weeks": [
 {
 "w": "1",
 "t": "Rocks and Minerals",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f1162d0633ff"
 },
 {
 "w": "1",
 "t": "Soil sampling",
-"k": "practical"
+"k": "practical",
+"id": "904332411c43"
 },
 {
 "w": "2",
 "t": "Soil Concept",
-"k": "theoretical"
+"k": "theoretical",
+"id": "94f0c54a80e9"
 },
 {
 "w": "2",
 "t": "Moisture content measurement",
-"k": "practical"
+"k": "practical",
+"id": "17f90cb0ee6e"
 },
 {
 "w": "3",
 "t": "Soil Formation",
-"k": "theoretical"
+"k": "theoretical",
+"id": "f61bdddc74ff"
 },
 {
 "w": "3",
 "t": "Sand, clay, and silt percentages estimation and soil texture determination",
-"k": "practical"
+"k": "practical",
+"id": "dd56834175a2"
 },
 {
 "w": "4",
 "t": "Physical Properties",
-"k": "theoretical"
+"k": "theoretical",
+"id": "36e06adc90fb"
 },
 {
 "w": "4",
 "t": "Soil bulk density measurement",
-"k": "practical"
+"k": "practical",
+"id": "a1cd4520592b"
 },
 {
 "w": "5",
 "t": "Physical Properties",
-"k": "theoretical"
+"k": "theoretical",
+"id": "1e025e0cd683"
 },
 {
 "w": "5",
 "t": "Soil true density measurement and porosity measurement",
-"k": "practical"
+"k": "practical",
+"id": "c35e0a584eab"
 },
 {
 "w": "6",
 "t": "Soil Water",
-"k": "theoretical"
+"k": "theoretical",
+"id": "e918038657c3"
 },
 {
 "w": "6",
 "t": "Soil pH and EC measurement",
-"k": "practical"
+"k": "practical",
+"id": "769100435284"
 },
 {
 "w": "7",
 "t": "Soil carbonate mineral content estimation",
-"k": "practical"
+"k": "practical",
+"id": "2e1a86cfcc71"
 },
 {
 "w": "8",
 "t": "Colloids and Soil Chemical Properties",
-"k": "theoretical"
+"k": "theoretical",
+"id": "cbc17ca17764"
 },
 {
 "w": "8",
 "t": "Soil profile drilling and description",
-"k": "practical"
+"k": "practical",
+"id": "e8d0aaaec2d4"
 },
 {
 "w": "9",
 "t": "Colloids and Soil Chemical Properties",
-"k": "theoretical"
+"k": "theoretical",
+"id": "05fad7130155"
 },
 {
 "w": "9",
 "t": "Soil profile drilling and description",
-"k": "practical"
+"k": "practical",
+"id": "62c33c068941"
 },
 {
 "w": "10",
 "t": "Biological Properties of Soil",
-"k": "theoretical"
+"k": "theoretical",
+"id": "5247dae6cadf"
 },
 {
 "w": "10",
 "t": "Estimation of dissolved positive ions in soil solution",
-"k": "practical"
+"k": "practical",
+"id": "307d9f2444e1"
 },
 {
 "w": "11",
 "t": "Classification and Management of Soils in Iraq",
-"k": "theoretical"
+"k": "theoretical",
+"id": "7bd3c0c4ab38"
 },
 {
 "w": "11",
 "t": "Estimation of dissolved positive ions in soil solution",
-"k": "practical"
+"k": "practical",
+"id": "a71810d6133b"
 },
 {
 "w": "12",
 "t": "Salinity and Alkalinity in Soils and Reclamation of Salt-Affected Soils",
-"k": "theoretical"
+"k": "theoretical",
+"id": "0066a2fa188a"
 },
 {
 "w": "12",
 "t": "Estimation of dissolved negative ions in soil solution",
-"k": "practical"
+"k": "practical",
+"id": "319c9308c1c5"
 },
 {
 "w": "13",
 "t": "Soil Fertility and Plant Nutrition",
-"k": "theoretical"
+"k": "theoretical",
+"id": "9dd2d00b36c6"
 },
 {
 "w": "13",
 "t": "Estimation of dissolved negative ions in soil solution",
-"k": "practical"
+"k": "practical",
+"id": "20a51d61bc9e"
 },
 {
 "w": "14",
 "t": "Soil Fertility and Plant Nutrition",
-"k": "theoretical"
+"k": "theoretical",
+"id": "11002b3e6221"
 },
 {
 "w": "14",
 "t": "Estimation of organic matter in soil",
-"k": "practical"
+"k": "practical",
+"id": "5fe834ee5fb5"
 },
 {
 "w": "15",
 "t": "Soil Organic Matter",
-"k": "theoretical"
+"k": "theoretical",
+"id": "ff56f047a441"
 },
 {
 "w": "15",
 "t": "Estimation of total fungi and bacteria in soil",
-"k": "practical"
+"k": "practical",
+"id": "e634c2566476"
 }
 ]
 }
