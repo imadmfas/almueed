@@ -35,7 +35,7 @@
   },
   {
    "title": "الدوال المركبة والمشتقة والدوال التحليلية ومعادلات كوشي-ريمان",
-   "html": "<p>الدالة المركبة <span class='m'>f(z) = u(x, y) + i v(x, y)</span>. وتكون <b>تحليلية</b> في منطقة إذا كانت قابلة للاشتقاق عند كل نقطة فيها.</p> <h4>معادلتا كوشي-ريمان</h4> <div class='eq'>u<sub>x</sub> = v<sub>y</sub> &nbsp;&nbsp;&nbsp; u<sub>y</sub> = −v<sub>x</sub></div> <p>شرط لازم للاشتقاق، ومع استمرار المشتقات الجزئية يصبح كافيًا. وعندها <span class='m'>f′(z) = u<sub>x</sub> + i v<sub>x</sub></span>.</p> <p>وجزءا الدالة التحليلية <b>توافقيان</b>: يحقق كل منهما معادلة لابلاس <span class='m'>∇²u = u<sub>xx</sub> + u<sub>yy</sub> = 0</span>.</p> <div class='ex'><span class='m'>f(z) = z² = (x² − y²) + i(2xy)</span>: u<sub>x</sub> = 2x = v<sub>y</sub>، وu<sub>y</sub> = −2y = −v<sub>x</sub>، فهي تحليلية. أما <span class='m'>f(z) = z̄</span> فغير تحليلية في أي نقطة.</div>",
+   "html": "<p>الدالة المركبة <span class='m'>f(z) = u(x, y) + i v(x, y)</span>. وتكون <b>تحليلية</b> في منطقة إذا كانت قابلة للاشتقاق عند كل نقطة فيها.</p> <h4>معادلتا كوشي-ريمان</h4> <div class='eq'>u<sub>x</sub> = v<sub>y</sub> &nbsp;&nbsp;&nbsp; u<sub>y</sub> = −v<sub>x</sub></div> <p>شرط لازم للاشتقاق، ومع استمرار المشتقات الجزئية يصبح كافيًا. وعندها <span class='m'>f′(z) = u<sub>x</sub> + i v<sub>x</sub></span>.</p> <p>وجزءا الدالة التحليلية <b>توافقيان</b>: يحقق كل منهما معادلة لابلاس <span class='m'>∇²u = u<sub>xx</sub> + u<sub>yy</sub> = 0</span>.</p> <div class='ex'><span class='m'>f(z) = z² = (x² − y²) + i(2xy)</span>: ⁦u⁩<sub>⁦x⁩</sub> ⁦= 2x = v⁩<sub>⁦y⁩</sub>، و⁦u⁩<sub>⁦y⁩</sub> ⁦= −2y = −v⁩<sub>⁦x⁩</sub>، فهي تحليلية. أما <span class='m'>f(z) = z̄</span> فغير تحليلية في أي نقطة.</div>",
    "questions": [
     {
      "q": "الدالة ⁦z̄ = x − iy⁩:",
@@ -69,7 +69,7 @@
   },
   {
    "title": "التكامل الخطي في المستوى المركب وصيغة كوشي التكاملية",
-   "html": "<p>إذا كان المسار <span class='m'>z(t)</span> من <span class='m'>a</span> إلى <span class='m'>b</span>: <span class='m'>∫<sub>C</sub> f(z) dz = ∫ f(z(t)) z′(t) dt</span>.</p> <h4>مبرهنة كوشي</h4><p>إذا كانت f تحليلية داخل منحنى مغلق بسيط C وعليه، فإن <span class='m'>∮<sub>C</sub> f(z) dz = 0</span>.</p> <h4>صيغة كوشي التكاملية</h4> <div class='eq'>∮<sub>C</sub> f(z)/(z − z₀) dz = 2πi f(z₀) &nbsp;&nbsp;&nbsp; ∮<sub>C</sub> f(z)/(z − z₀)<sup>n+1</sup> dz = 2πi f⁽ⁿ⁾(z₀)/n!</div> <div class='ex'>على الدائرة <span class='m'>|z| = 2</span>: <span class='m'>∮ e<sup>z</sup>/(z − 1) dz = 2πi e</span>، لأن النقطة 1 داخل الدائرة.</div> <p>ونتيجة مهمة: الدالة التحليلية لها مشتقات من كل الرتب.</p>",
+   "html": "<p>إذا كان المسار <span class='m'>z(t)</span> من <span class='m'>a</span> إلى <span class='m'>b</span>: <span class='m'>∫<sub>C</sub> f(z) dz = ∫ f(z(t)) z′(t) dt</span>.</p> <h4>مبرهنة كوشي</h4><p>إذا كانت ⁦f⁩ تحليلية داخل منحنى مغلق بسيط ⁦C⁩ وعليه، فإن <span class='m'>∮<sub>C</sub> f(z) dz = 0</span>.</p> <h4>صيغة كوشي التكاملية</h4> <div class='eq'>∮<sub>C</sub> f(z)/(z − z₀) dz = 2πi f(z₀) &nbsp;&nbsp;&nbsp; ∮<sub>C</sub> f(z)/(z − z₀)<sup>n+1</sup> dz = 2πi f⁽ⁿ⁾(z₀)/n!</div> <div class='ex'>على الدائرة <span class='m'>|z| = 2</span>: <span class='m'>∮ e<sup>z</sup>/(z − 1) dz = 2πi e</span>، لأن النقطة 1 داخل الدائرة.</div> <p>ونتيجة مهمة: الدالة التحليلية لها مشتقات من كل الرتب.</p>",
    "questions": [
     {
      "q": "⁦∮ dz/z⁩ على الدائرة ⁦|z| = 1⁩:",
@@ -86,7 +86,7 @@
   },
   {
    "title": "متسلسلات القوى والدوال المعرفة بها",
-   "html": "<div class='eq'>Σ aₙ(z − z₀)ⁿ &nbsp;&nbsp; نصف قطر التقارب R = lim |aₙ/aₙ₊₁|</div> <p>تتقارب المتسلسلة مطلقًا داخل الدائرة <span class='m'>|z − z₀| &lt; R</span> وتتباعد خارجها. ويمكن اشتقاقها وتكاملها حدًّا حدًّا داخل دائرة التقارب دون تغيير R.</p> <div class='ex'><span class='m'>1/(1 − z) = Σ zⁿ</span> لـ <span class='m'>|z| &lt; 1</span>، و<span class='m'>e<sup>z</sup> = Σ zⁿ/n!</span> نصف قطر تقاربها لا نهائي.</div> <p>وكل دالة تحليلية عند <span class='m'>z₀</span> تمثلها متسلسلة تايلور فيها، ونصف قطر تقاربها يساوي البعد إلى أقرب نقطة شاذة.</p>",
+   "html": "<div class='eq'>Σ aₙ(z − z₀)ⁿ &nbsp;&nbsp; نصف قطر التقارب R = lim |aₙ/aₙ₊₁|</div> <p>تتقارب المتسلسلة مطلقًا داخل الدائرة <span class='m'>|z − z₀| &lt; R</span> وتتباعد خارجها. ويمكن اشتقاقها وتكاملها حدًّا حدًّا داخل دائرة التقارب دون تغيير ⁦R⁩.</p> <div class='ex'><span class='m'>1/(1 − z) = Σ zⁿ</span> لـ <span class='m'>|z| &lt; 1</span>، و<span class='m'>e<sup>z</sup> = Σ zⁿ/n!</span> نصف قطر تقاربها لا نهائي.</div> <p>وكل دالة تحليلية عند <span class='m'>z₀</span> تمثلها متسلسلة تايلور فيها، ونصف قطر تقاربها يساوي البعد إلى أقرب نقطة شاذة.</p>",
    "questions": [
     {
      "q": "نصف قطر تقارب ⁦Σ zⁿ/2ⁿ⁩:",
@@ -120,7 +120,7 @@
   },
   {
    "title": "تحويل لابلاس وتحويلات المشتقات والتكاملات وعكسه",
-   "html": "<div class='eq'>L{f(t)} = F(s) = ∫₀<sup>∞</sup> e<sup>−st</sup> f(t) dt</div> <h4>جدول مختصر</h4><ul><li><span class='m'>L{1} = 1/s</span>، <span class='m'>L{tⁿ} = n!/sⁿ⁺¹</span>، <span class='m'>L{e<sup>at</sup>} = 1/(s − a)</span></li><li><span class='m'>L{sin ωt} = ω/(s² + ω²)</span>، <span class='m'>L{cos ωt} = s/(s² + ω²)</span></li><li>الإزاحة: <span class='m'>L{e<sup>at</sup>f(t)} = F(s − a)</span></li></ul> <h4>المشتقات والتكاملات</h4> <div class='eq'>L{f′} = sF − f(0) &nbsp;&nbsp; L{f″} = s²F − s f(0) − f′(0) &nbsp;&nbsp; L{∫₀ᵗ f dτ} = F(s)/s</div> <h4>التحويل العكسي</h4><p>نفكك F(s) بالكسور الجزئية ثم نقرأ من الجدول.</p> <div class='ex'><span class='m'>L⁻¹{1/(s(s + 2))} = L⁻¹{½(1/s − 1/(s + 2))} = ½(1 − e<sup>−2t</sup>)</span>.</div>",
+   "html": "<div class='eq'>L{f(t)} = F(s) = ∫₀<sup>∞</sup> e<sup>−st</sup> f(t) dt</div> <h4>جدول مختصر</h4><ul><li><span class='m'>L{1} = 1/s</span>، <span class='m'>L{tⁿ} = n!/sⁿ⁺¹</span>، <span class='m'>L{e<sup>at</sup>} = 1/(s − a)</span></li><li><span class='m'>L{sin ωt} = ω/(s² + ω²)</span>، <span class='m'>L{cos ωt} = s/(s² + ω²)</span></li><li>الإزاحة: <span class='m'>L{e<sup>at</sup>f(t)} = F(s − a)</span></li></ul> <h4>المشتقات والتكاملات</h4> <div class='eq'>L{f′} = sF − f(0) &nbsp;&nbsp; L{f″} = s²F − s f(0) − f′(0) &nbsp;&nbsp; L{∫₀ᵗ f dτ} = F(s)/s</div> <h4>التحويل العكسي</h4><p>نفكك ⁦F(s)⁩ بالكسور الجزئية ثم نقرأ من الجدول.</p> <div class='ex'><span class='m'>L⁻¹{1/(s(s + 2))} = L⁻¹{½(1/s − 1/(s + 2))} = ½(1 − e<sup>−2t</sup>)</span>.</div>",
    "questions": [
     {
      "q": "L{e^(3t)}:",
@@ -182,7 +182,7 @@
   },
   {
    "title": "المعادلات غير المتجانسة وطريقة تغيير الوسائط، والمعادلات ذات الرتب العليا",
-   "html": "<p>الحل العام = الحل المتجانس <span class='m'>y<sub>h</sub></span> + حل خاص <span class='m'>y<sub>p</sub></span>.</p> <h4>المعاملات غير المحددة</h4><p>للطرف الأيمن من نوع كثيرة حدود أو أسية أو جيبية نخمّن <span class='m'>y<sub>p</sub></span> من النوع نفسه، ونضرب في x إذا تكرر حدٌّ من حدود الحل المتجانس.</p> <h4>تغيير الوسائط (لأي طرف أيمن r(x) في المعادلة y″ + p y′ + q y = r)</h4> <div class='eq'>y<sub>p</sub> = −y₁∫(y₂ r / W) dx + y₂∫(y₁ r / W) dx</div> <h4>الرتب العليا</h4><p>المعادلة المميزة من الدرجة n، ولكل جذر مكرر m مرة الحدود <span class='m'>e<sup>λx</sup>, xe<sup>λx</sup>, …, x<sup>m−1</sup>e<sup>λx</sup></span>.</p> <div class='ex'><span class='m'>y‴ − y′ = 0</span>: <span class='m'>λ(λ² − 1) = 0</span>، فالحل <span class='m'>y = c₁ + c₂eˣ + c₃e<sup>−x</sup></span>.</div>",
+   "html": "<p>الحل العام = الحل المتجانس <span class='m'>y<sub>h</sub></span> + حل خاص <span class='m'>y<sub>p</sub></span>.</p> <h4>المعاملات غير المحددة</h4><p>للطرف الأيمن من نوع كثيرة حدود أو أسية أو جيبية نخمّن <span class='m'>y<sub>p</sub></span> من النوع نفسه، ونضرب في ⁦x⁩ إذا تكرر حدٌّ من حدود الحل المتجانس.</p> <h4>تغيير الوسائط (لأي طرف أيمن ⁦r(x)⁩ في المعادلة ⁦y″ + p y′ + q y = r)⁩</h4> <div class='eq'>y<sub>p</sub> = −y₁∫(y₂ r / W) dx + y₂∫(y₁ r / W) dx</div> <h4>الرتب العليا</h4><p>المعادلة المميزة من الدرجة ⁦n⁩، ولكل جذر مكرر ⁦m⁩ مرة الحدود <span class='m'>e<sup>λx</sup>, xe<sup>λx</sup>, …, x<sup>m−1</sup>e<sup>λx</sup></span>.</p> <div class='ex'><span class='m'>y‴ − y′ = 0</span>: <span class='m'>λ(λ² − 1) = 0</span>، فالحل <span class='m'>y = c₁ + c₂eˣ + c₃e<sup>−x</sup></span>.</div>",
    "questions": [
     {
      "q": "الطريقة التي تصلح لأي طرف أيمن ⁦r(x)⁩ إذا عُرف الحل المتجانس:",
@@ -199,7 +199,7 @@
   },
   {
    "title": "حل المعادلات التفاضلية بالمتسلسلات وفورييه ولابلاس",
-   "html": "<h4>بمتسلسلات القوى</h4><p>نفرض <span class='m'>y = Σ aₙxⁿ</span>، ونعوض في المعادلة، ونساوي معاملات القوى المتشابهة فنحصل على علاقة تكرارية للمعاملات.</p> <div class='ex'><span class='m'>y′ = y</span>: <span class='m'>(n + 1)aₙ₊₁ = aₙ</span>، فـ <span class='m'>aₙ = a₀/n!</span> و<span class='m'>y = a₀eˣ</span>.</div> <h4>بمتسلسلة فورييه</h4><p>إذا كان الطرف الأيمن دوريًّا نفكه إلى متسلسلة فورييه، ونجد استجابة النظام لكل حد جيبي على حدة ثم نجمعها (مثل نابض أو دائرة كهربائية بقوة دافعة دورية).</p> <h4>بتحويل لابلاس</h4><ol><li>نحول المعادلة مع الشروط الابتدائية.</li><li>نحل المعادلة الجبرية في Y(s).</li><li>نأخذ التحويل العكسي.</li></ol> <div class='ex'><span class='m'>y′ + y = 0, y(0) = 3</span>: <span class='m'>sY − 3 + Y = 0</span> ⇒ <span class='m'>Y = 3/(s + 1)</span> ⇒ <span class='m'>y = 3e<sup>−t</sup></span>.</div>",
+   "html": "<h4>بمتسلسلات القوى</h4><p>نفرض <span class='m'>y = Σ aₙxⁿ</span>، ونعوض في المعادلة، ونساوي معاملات القوى المتشابهة فنحصل على علاقة تكرارية للمعاملات.</p> <div class='ex'><span class='m'>y′ = y</span>: <span class='m'>(n + 1)aₙ₊₁ = aₙ</span>، فـ <span class='m'>aₙ = a₀/n!</span> و<span class='m'>y = a₀eˣ</span>.</div> <h4>بمتسلسلة فورييه</h4><p>إذا كان الطرف الأيمن دوريًّا نفكه إلى متسلسلة فورييه، ونجد استجابة النظام لكل حد جيبي على حدة ثم نجمعها (مثل نابض أو دائرة كهربائية بقوة دافعة دورية).</p> <h4>بتحويل لابلاس</h4><ol><li>نحول المعادلة مع الشروط الابتدائية.</li><li>نحل المعادلة الجبرية في ⁦Y(s)⁩.</li><li>نأخذ التحويل العكسي.</li></ol> <div class='ex'><span class='m'>y′ + y = 0, y(0) = 3</span>: <span class='m'>sY − 3 + Y = 0</span> ⇒ <span class='m'>Y = 3/(s + 1)</span> ⇒ <span class='m'>y = 3e<sup>−t</sup></span>.</div>",
    "questions": [
     {
      "q": "ميزة لابلاس في حل مسائل القيم الابتدائية:",

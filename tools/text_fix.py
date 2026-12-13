@@ -1,7 +1,10 @@
 """إصلاح ما يفسده استخراج النص من ملفات PDF في عناوين المفردات (الحروف المركبة اللاتينية، والألف واللام العربية)."""
 import re
-LAT = [("ˆ", "fi"), ("‚", "tti"), ("‰", "tt"), ("«", "tt"), ("Mulw", "Multi"), ("Mulv", "Multi"), ("mulw", "multi"), ("mulv", "multi")]
+WORDS = {"Opumizauon": "Optimization", "compuung": "computing", "Analyucal": "Analytical", "Collecuve": "Collective", "sorung": "sorting", "Sorung": "Sorting", "speciucaxons": "specifications", "dixerence": "difference", "outpufing": "outputting", "So•": "Soft"}
+LAT = [("}", "ti"), ("{", "ti"), ("•", "ft"), ("ˆ", "fi"), ("‚", "tti"), ("‰", "tt"), ("«", "tt"), ("Mulw", "Multi"), ("Mulv", "Multi"), ("mulw", "multi"), ("mulv", "multi")]
 def fix_en(s):
+    s = " ".join(WORDS.get(w, WORDS.get(w.rstrip(".,;:"), None) and WORDS[w.rstrip(".,;:")] + w[len(w.rstrip(".,;:")):] or w) for w in s.split(" "))
+    s = re.sub(r"(?<=[ca])[xzu](?=(on|ons|onal|cal|ng)\b)", "ti", s)
     for a, b in LAT:
         s = s.replace(a, b)
     s = re.sub(r"(?<=[a-z])[wv](ons?|ng|ngs|ve|ves|al|ally)\b", lambda m: "ti" + m.group(1), s)

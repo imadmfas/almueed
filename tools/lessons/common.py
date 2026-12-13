@@ -19,10 +19,31 @@ def _t(s):
 def Q(q, options, answer, why):
     return {"q": _t(q), "options": [_t(o) for o in options], "answer": answer, "why": _t(why)}
 
+PROT = re.compile(r"^<(pre|span class='m'|div class='eq'|code)")
+def iso_html(h):
+    """يعزل المقاطع اللاتينية والرياضية داخل النص العربي حتى لا ينقلب ترتيبها، خارج الصيغ والشفرات."""
+    out, depth, stack = [], 0, []
+    for part in re.split(r"(<[^>]+>)", h):
+        if part.startswith("<"):
+            if part.startswith("</"):
+                if stack:
+                    if stack.pop(): depth -= 1
+            elif not part.endswith("/>") and not re.match(r"<(br|img|hr|input)\b", part):
+                prot = bool(PROT.match(part)) or depth > 0
+                stack.append(bool(PROT.match(part)))
+                if stack[-1]: depth += 1
+            out.append(part)
+        elif depth == 0 and part.strip():
+            ORIG[0] = "ع"
+            out.append(re.sub(r"[^\u0600-\u06FF،؛؟<>]+", _iso, part))
+        else:
+            out.append(part)
+    return "".join(out)
+
 def save(cid, title, icon, summary, lectures, quiz, terms=None):
     for l in lectures:
         parts = re.split(r"(<pre class='code'>.*?</pre>)", l["html"], flags=re.S)
-        l["html"] = "".join(p if p.startswith("<pre") else " ".join(p.split()) for p in parts).strip()
+        l["html"] = iso_html("".join(p if p.startswith("<pre") else " ".join(p.split()) for p in parts).strip())
     body = {"id": cid, "title": title, "icon": icon, "summary": summary, "kind": "syllabus",
             "lectures": lectures, "quiz": quiz, "terms": terms or []}
     (OUT / f"{cid}.json").write_text(json.dumps(body, ensure_ascii=False, indent=1), encoding="utf8")

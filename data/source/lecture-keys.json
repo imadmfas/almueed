@@ -1284,5 +1284,251 @@
    "pm equation",
    "pm wave"
   ]
+ ],
+ "control-fundamentals": [
+  [
+   "basics of control",
+   "introduction – basics"
+  ],
+  [
+   "laplace transform in control",
+   "transfer function"
+  ],
+  [
+   "electrical system"
+  ],
+  [
+   "translational mechanical"
+  ],
+  [
+   "rotational mechanical"
+  ],
+  [
+   "servomotor"
+  ],
+  [
+   "block diagram"
+  ],
+  [
+   "time response analysis"
+  ],
+  [
+   "type 0",
+   "type 0, 1"
+  ],
+  [
+   "transient response analysis",
+   "2nd order",
+   "second order",
+   "transient response speci"
+  ],
+  [
+   "pid",
+   "rate feedback"
+  ]
+ ],
+ "advanced-control": [
+  [
+   "introduction to stability"
+  ],
+  [
+   "routh-hurwitz criterion"
+  ],
+  [
+   "special cases of routh"
+  ],
+  [
+   "root locus method",
+   "rules of root locus"
+  ],
+  [
+   "solve root locus",
+   "stability analysis using root locus"
+  ],
+  [
+   "basics of frequency domain"
+  ],
+  [
+   "bode plot method",
+   "standard factors"
+  ],
+  [
+   "stability analysis using bode"
+  ],
+  [
+   "transfer function from bode"
+  ],
+  [
+   "design of control",
+   "compensation"
+  ]
+ ],
+ "pic-microcontrollers": [
+  [
+   "introduction to the microcontroller",
+   "difference between mp"
+  ],
+  [
+   "architecture of pic"
+  ],
+  [
+   "general organization",
+   "registers",
+   "special function"
+  ],
+  [
+   "memory units",
+   "cpu"
+  ],
+  [
+   "i/o ports",
+   "led",
+   "switch"
+  ],
+  [
+   "serial communication",
+   "oscillator",
+   "timer"
+  ],
+  [
+   "baud rate"
+  ],
+  [
+   "programming the microcontroller"
+  ],
+  [
+   "character lcd",
+   "outputting data",
+   "reading data",
+   "lcd"
+  ],
+  [
+   "a/d converter",
+   "analog module",
+   "adc"
+  ],
+  [
+   "ccp",
+   "capture",
+   "compare",
+   "pwm"
+  ],
+  [
+   "interrupt"
+  ],
+  [
+   "eeprom"
+  ],
+  [
+   "application projects"
+  ]
+ ],
+ "realtime-systems": [
+  [
+   "introduction to rt",
+   "introduction to real"
+  ],
+  [
+   "hard versus soft"
+  ],
+  [
+   "reference model"
+  ],
+  [
+   "commonly used approaches"
+  ],
+  [
+   "clock-driven",
+   "static loops",
+   "dynamic loops",
+   "arduino"
+  ],
+  [
+   "priority-driven scheduling of periodic",
+   "rate monotonic",
+   "edf"
+  ],
+  [
+   "aperiodic",
+   "sporadic",
+   "resource access control"
+  ],
+  [
+   "clock sync",
+   "timers, kernels",
+   "clock sync."
+  ],
+  [
+   "distributed systems",
+   "multi-processors",
+   "multiprocessor"
+  ],
+  [
+   "rtos",
+   "hardware, timers",
+   "watchdog",
+   "timers"
+  ],
+  [
+   "real time data",
+   "data stores"
+  ]
+ ],
+ "parallel-computing": [
+  [
+   "introduction of parallel",
+   "parallel computing"
+  ],
+  [
+   "parallel architectures"
+  ],
+  [
+   "parallel algorithms and techniques"
+  ],
+  [
+   "shared-address space",
+   "openmp",
+   "thread",
+   "introduction to parallel programm"
+  ],
+  [
+   "scalable systems",
+   "mpi"
+  ],
+  [
+   "performance analysis and optimization"
+  ],
+  [
+   "analytical modeling"
+  ],
+  [
+   "collective communication",
+   "reduction"
+  ],
+  [
+   "synchronization"
+  ],
+  [
+   "sorting",
+   "graphs",
+   "non-numerical",
+   "search algorithm"
+  ],
+  [
+   "dense matrix",
+   "sparse matrix",
+   "numerical algorithms",
+   "vector op",
+   "matrix op"
+  ],
+  [
+   "performance measurement"
+  ],
+  [
+   "gpu"
+  ],
+  [
+   "emerging trends"
+  ]
  ]
 }

@@ -69,7 +69,7 @@
   },
   {
    "title": "النصوص ومعالجتها",
-   "html": "<pre class='code'>s = &quot;Almueed Platform&quot;\nprint(s[0], s[-1])       # A m\nprint(s[0:7])            # Almueed  (التقطيع: من 0 حتى 6)\nprint(s[::-1])           # قلب النص\nprint(s.upper(), s.lower(), len(s))\nprint(s.split())         # [&#x27;Almueed&#x27;, &#x27;Platform&#x27;]\nprint(&quot;-&quot;.join([&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]))   # a-b-c\nprint(s.replace(&quot;Platform&quot;, &quot;App&quot;))\nprint(f&quot;المعدل: {88.456:.2f}&quot;)      # f-string: المعدل: 88.46</pre><p>النصوص <b>غير قابلة للتعديل</b> (immutable): لا يمكن تغيير حرف في موضعه، وكل دالة تعيد نصًّا جديدًا.</p>",
+   "html": "<pre class='code'>s = &quot;Almueed Platform&quot;\nprint(s[0], s[-1])       # A m\nprint(s[0:7])            # Almueed  (التقطيع: من 0 حتى 6)\nprint(s[::-1])           # قلب النص\nprint(s.upper(), s.lower(), len(s))\nprint(s.split())         # [&#x27;Almueed&#x27;, &#x27;Platform&#x27;]\nprint(&quot;-&quot;.join([&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]))   # a-b-c\nprint(s.replace(&quot;Platform&quot;, &quot;App&quot;))\nprint(f&quot;المعدل: {88.456:.2f}&quot;)      # f-string: المعدل: 88.46</pre><p>النصوص <b>غير قابلة للتعديل</b> ⁦(immutable)⁩: لا يمكن تغيير حرف في موضعه، وكل دالة تعيد نصًّا جديدًا.</p>",
    "questions": [
     {
      "q": "ناتج ⁦\"engineer\"[1:4]⁩:",
@@ -97,7 +97,7 @@
   },
   {
    "title": "القوائم ومعالجتها",
-   "html": "<pre class='code'>marks = [70, 85, 92]\nmarks.append(60)          # إضافة في النهاية\nmarks.insert(0, 100)      # إضافة في موضع\nmarks.remove(85)          # حذف أول قيمة مطابقة\nlast = marks.pop()        # حذف آخر عنصر وإعادته\nmarks.sort()              # ترتيب تصاعدي في المكان نفسه\nprint(sum(marks), max(marks), len(marks))\n\nsquares = [x * x for x in range(1, 6)]           # [1, 4, 9, 16, 25]\nevens = [x for x in range(20) if x % 2 == 0]</pre><p>القائمة مرتبة وقابلة للتعديل، وتقبل أنواعًا مختلطة. و<b>الصف (tuple)</b> مثلها لكنه غير قابل للتعديل: <span class='m'>p = (3, 4)</span>. وإسناد قائمة إلى متغير آخر لا ينسخها، فكلاهما يشير إلى القائمة نفسها؛ وللنسخ نستعمل <span class='m'>copy()</span> أو <span class='m'>[:]</span>.</p>",
+   "html": "<pre class='code'>marks = [70, 85, 92]\nmarks.append(60)          # إضافة في النهاية\nmarks.insert(0, 100)      # إضافة في موضع\nmarks.remove(85)          # حذف أول قيمة مطابقة\nlast = marks.pop()        # حذف آخر عنصر وإعادته\nmarks.sort()              # ترتيب تصاعدي في المكان نفسه\nprint(sum(marks), max(marks), len(marks))\n\nsquares = [x * x for x in range(1, 6)]           # [1, 4, 9, 16, 25]\nevens = [x for x in range(20) if x % 2 == 0]</pre><p>القائمة مرتبة وقابلة للتعديل، وتقبل أنواعًا مختلطة. و<b>الصف ⁦(tuple)⁩</b> مثلها لكنه غير قابل للتعديل: <span class='m'>p = (3, 4)</span>. وإسناد قائمة إلى متغير آخر لا ينسخها، فكلاهما يشير إلى القائمة نفسها؛ وللنسخ نستعمل <span class='m'>copy()</span> أو <span class='m'>[:]</span>.</p>",
    "questions": [
     {
      "q": "ناتج ⁦[x*2 for x in [1, 2, 3]]⁩:",
@@ -187,7 +187,7 @@
   },
   {
    "title": "معالجة الاستثناءات، والوحدات والحزم",
-   "html": "<pre class='code'>try:\n    n = int(input(&quot;عدد: &quot;))\n    print(100 / n)\nexcept ValueError:\n    print(&quot;أدخل عددًا صحيحًا&quot;)\nexcept ZeroDivisionError:\n    print(&quot;لا يمكن القسمة على صفر&quot;)\nelse:\n    print(&quot;تم بنجاح&quot;)\nfinally:\n    print(&quot;انتهى&quot;)\n\nimport math\nfrom random import randint\nprint(math.sqrt(16), randint(1, 6))</pre><p>نرفع استثناءً بأنفسنا بـ <span class='m'>raise ValueError(\"...\")</span>. والوحدة (module) ملف <span class='m'>.py</span> فيه دوال وأصناف، والحزمة (package) مجلد وحدات. وتثبيت الحزم الخارجية بالأداة <span class='m'>pip install numpy</span>.</p>",
+   "html": "<pre class='code'>try:\n    n = int(input(&quot;عدد: &quot;))\n    print(100 / n)\nexcept ValueError:\n    print(&quot;أدخل عددًا صحيحًا&quot;)\nexcept ZeroDivisionError:\n    print(&quot;لا يمكن القسمة على صفر&quot;)\nelse:\n    print(&quot;تم بنجاح&quot;)\nfinally:\n    print(&quot;انتهى&quot;)\n\nimport math\nfrom random import randint\nprint(math.sqrt(16), randint(1, 6))</pre><p>نرفع استثناءً بأنفسنا بـ <span class='m'>raise ValueError(\"...\")</span>. والوحدة ⁦(module)⁩ ملف <span class='m'>.py</span> فيه دوال وأصناف، والحزمة ⁦(package)⁩ مجلد وحدات. وتثبيت الحزم الخارجية بالأداة <span class='m'>pip install numpy</span>.</p>",
    "questions": [
     {
      "q": "الجزء الذي يُنفذ دائمًا سواء حدث استثناء أم لا:",

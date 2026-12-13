@@ -1343,9 +1343,9 @@
 "weeks": [
 {
 "w": "1",
-"t": "Vectors (Definition, notation {Ordered set, Matrix, Unit vector}, Magnitude, Unit, Zero, negative, Direction, Operations on vectors {addition, subtraction, scalar multiplication}.)",
+"t": "Vectors (Definition, notation tiOrdered set, Matrix, Unit vectorti, Magnitude, Unit, Zero, negative, Direction, Operations on vectors tiaddition, subtraction, scalar multiplicationti.)",
 "k": "theoretical",
-"id": "6cc10dc9b5e9",
+"id": "24b43f6099dd",
 "L": [
 "eng-math2",
 0
@@ -1353,9 +1353,9 @@
 },
 {
 "w": "2",
-"t": "Vectors (Operations on vectors {dot product, cross product}, Orthogonal, orthonormal vectors.)",
+"t": "Vectors (Operations on vectors tidot product, cross productti, Orthogonal, orthonormal vectors.)",
 "k": "theoretical",
-"id": "e991d8228be1",
+"id": "5d8dfaeaa93a",
 "L": [
 "eng-math2",
 1
@@ -1373,9 +1373,9 @@
 },
 {
 "w": "4",
-"t": "Matrices (operations {addition, subtraction, scalar multiplication, multiplication}.). Matrices (Determinant, Inverse (Nonsingular))",
+"t": "Matrices (operations tiaddition, subtraction, scalar multiplication, multiplicationti.). Matrices (Determinant, Inverse (Nonsingular))",
 "k": "theoretical",
-"id": "f262ceced2b1",
+"id": "1e818d8551c7",
 "L": [
 "eng-math2",
 3
@@ -3243,87 +3243,149 @@
 "weeks": [
 {
 "w": "1",
-"t": "Introducxon – Basics of Control Systems",
+"t": "Introduction – Basics of Control Systems",
 "k": "theoretical",
-"id": "0b5f6cc8c8b2"
+"id": "9ec9be9e95e5",
+"L": [
+"control-fundamentals",
+0
+]
 },
 {
 "w": "2",
 "t": "Use of Laplace Transform in Control System",
 "k": "theoretical",
-"id": "cf7ed518ba4f"
+"id": "cf7ed518ba4f",
+"L": [
+"control-fundamentals",
+1
+]
 },
 {
 "w": "3",
-"t": "Mathemaxcal Modelling of Control System: Electrical System",
+"t": "Mathematical Modelling of Control System: Electrical System",
 "k": "theoretical",
-"id": "251f4dc78d2f"
+"id": "831ec4d61d50",
+"L": [
+"control-fundamentals",
+2
+]
 },
 {
 "w": "4",
-"t": "Mathemaxcal Modelling of Control System: Translaxonal Mechanical System",
+"t": "Mathematical Modelling of Control System: Translational Mechanical System",
 "k": "theoretical",
-"id": "6d6f1d125681"
+"id": "b3bfb4f5565b",
+"L": [
+"control-fundamentals",
+3
+]
 },
 {
 "w": "5",
-"t": "Mathemaxcal Modelling of Control System: Rotaxonal Mechanical System",
+"t": "Mathematical Modelling of Control System: Rotational Mechanical System",
 "k": "theoretical",
-"id": "355ac75b12fe"
+"id": "3491f69e350e",
+"L": [
+"control-fundamentals",
+4
+]
 },
 {
 "w": "6",
 "t": "Servomotors",
 "k": "theoretical",
-"id": "a591e097ec54"
+"id": "a591e097ec54",
+"L": [
+"control-fundamentals",
+5
+]
 },
 {
 "w": "7",
-"t": "Block Diagram Reducxon",
+"t": "Block Diagram Reduction",
 "k": "theoretical",
-"id": "96523cfa77a3"
+"id": "7e23df1ce211",
+"L": [
+"control-fundamentals",
+6
+]
 },
 {
 "w": "9",
 "t": "Time Response Analysis of Control Systems",
 "k": "theoretical",
-"id": "7e5d1f03ff09"
+"id": "7e5d1f03ff09",
+"L": [
+"control-fundamentals",
+7
+]
 },
 {
 "w": "10",
 "t": "Analysis of Type 0, 1, and 2 systems",
 "k": "theoretical",
-"id": "5cf6312f65d1"
+"id": "5cf6312f65d1",
+"L": [
+"control-fundamentals",
+8
+]
 },
 {
 "w": "11",
 "t": "Transient Response Analysis",
 "k": "theoretical",
-"id": "26dbfd36b9c3"
+"id": "26dbfd36b9c3",
+"L": [
+"control-fundamentals",
+9
+]
 },
 {
 "w": "12",
 "t": "Analysis of 2nd order system",
 "k": "theoretical",
-"id": "9833b68b6b86"
+"id": "9833b68b6b86",
+"L": [
+"control-fundamentals",
+9
+]
 },
 {
 "w": "13",
-"t": "Transient response speciucaxons",
+"t": "Transient response specifications",
 "k": "theoretical",
-"id": "9d16be6c584a"
+"id": "18acf33c68e5",
+"L": [
+"control-fundamentals",
+9
+]
 },
 {
 "w": "14",
 "t": "PID controllers",
 "k": "theoretical",
-"id": "50bb6ff03821"
+"id": "50bb6ff03821",
+"L": [
+"control-fundamentals",
+10
+]
 },
 {
 "w": "15",
 "t": "Rate feedback controller",
 "k": "theoretical",
-"id": "fcb4bf895f40"
+"id": "fcb4bf895f40",
+"L": [
+"control-fundamentals",
+10
+]
+}
+],
+"lessons": [
+{
+"id": "control-fundamentals",
+"title": "أساسيات هندسة السيطرة"
 }
 ]
 },
@@ -3471,9 +3533,9 @@
 },
 {
 "w": "8",
-"t": "Handling Deadlocks: Ostrich Algorithm, Deadlock prevention, Deadlock Avoidance, Deadlock Detection (For Single and Multiple Resource Instances), Recovery From Deadlock (Through Preemption and Rollback. Introduction, Monoprogramming vs. Multi- programming, Modelling Multiprogramming, Multiprogramming with •xed and variable parwtions, Relocation and Protection. Memory management (Bitmaps & Linked-list), Memory Allocation Strategies.",
+"t": "Handling Deadlocks: Ostrich Algorithm, Deadlock prevention, Deadlock Avoidance, Deadlock Detection (For Single and Multiple Resource Instances), Recovery From Deadlock (Through Preemption and Rollback. Introduction, Monoprogramming vs. Multi- programming, Modelling Multiprogramming, Multiprogramming with ftxed and variable parwtions, Relocation and Protection. Memory management (Bitmaps & Linked-list), Memory Allocation Strategies.",
 "k": "theoretical",
-"id": "b1c064c86016",
+"id": "c0f8ffd276b5",
 "L": [
 "operating-systems",
 2
@@ -3581,123 +3643,209 @@
 "weeks": [
 {
 "w": "1",
-"t": "Introduc}on to RTs",
+"t": "Introduction to RTs",
 "k": "theoretical",
-"id": "967cddac1cc7"
+"id": "157d87bba824",
+"L": [
+"realtime-systems",
+0
+]
 },
 {
 "w": "1",
 "t": "Arduino UC",
 "k": "practical",
-"id": "de208c2ccb97"
+"id": "de208c2ccb97",
+"L": [
+"realtime-systems",
+4
+]
 },
 {
 "w": "2",
-"t": "Hard Versus So• Real-Time Systems",
+"t": "Hard Versus Soft Real-Time Systems",
 "k": "theoretical",
-"id": "7c2894795f91"
+"id": "af6b261d0e2b",
+"L": [
+"realtime-systems",
+1
+]
 },
 {
 "w": "2",
 "t": "Static loops",
 "k": "practical",
-"id": "932a9d4ad36d"
+"id": "932a9d4ad36d",
+"L": [
+"realtime-systems",
+4
+]
 },
 {
 "w": "3",
 "t": "A Reference Model of Real-Time Systems",
 "k": "theoretical",
-"id": "3510aa4c5660"
+"id": "3510aa4c5660",
+"L": [
+"realtime-systems",
+2
+]
 },
 {
 "w": "3",
 "t": "Dynamic loops",
 "k": "practical",
-"id": "76f458f3a037"
+"id": "76f458f3a037",
+"L": [
+"realtime-systems",
+4
+]
 },
 {
 "w": "4",
 "t": "Commonly Used Approaches to Hard Real-Time Scheduling",
 "k": "theoretical",
-"id": "1b1ca7ca9b6f"
+"id": "1b1ca7ca9b6f",
+"L": [
+"realtime-systems",
+3
+]
 },
 {
 "w": "4",
 "t": "Watchdog",
 "k": "practical",
-"id": "13484478f3a2"
+"id": "13484478f3a2",
+"L": [
+"realtime-systems",
+9
+]
 },
 {
 "w": "5",
 "t": "Clock-Driven Scheduling",
 "k": "theoretical",
-"id": "4cfad64d781b"
+"id": "4cfad64d781b",
+"L": [
+"realtime-systems",
+4
+]
 },
 {
 "w": "5",
 "t": "Timers",
 "k": "practical",
-"id": "2754539d8884"
+"id": "2754539d8884",
+"L": [
+"realtime-systems",
+9
+]
 },
 {
 "w": "6",
 "t": "Priority-Driven Scheduling of Periodic Tasks",
 "k": "theoretical",
-"id": "510fa97714d4"
+"id": "510fa97714d4",
+"L": [
+"realtime-systems",
+5
+]
 },
 {
 "w": "6",
 "t": "Arduino RTOS",
 "k": "practical",
-"id": "d05eea9ed6d7"
+"id": "d05eea9ed6d7",
+"L": [
+"realtime-systems",
+4
+]
 },
 {
 "w": "8",
 "t": "Scheduling Aperiodic and Sporadic Jobs in Priority-Driven Systems. Resources and Resource Access Control",
 "k": "theoretical",
-"id": "0d26de400f1e"
+"id": "0d26de400f1e",
+"L": [
+"realtime-systems",
+6
+]
 },
 {
 "w": "9",
-"t": "Clock sync, }mers, Kernels",
+"t": "Clock sync, timers, Kernels",
 "k": "theoretical",
-"id": "70b3a17c7558"
+"id": "e62efbd26ab2",
+"L": [
+"realtime-systems",
+7
+]
 },
 {
 "w": "10",
 "t": "RT in distributed Systems",
 "k": "theoretical",
-"id": "f81924ae0bef"
+"id": "f81924ae0bef",
+"L": [
+"realtime-systems",
+8
+]
 },
 {
 "w": "11",
-"t": "Scheduling in mul}-processors",
+"t": "Scheduling in multi-processors",
 "k": "theoretical",
-"id": "aa41ce651944"
+"id": "79d0835022a2",
+"L": [
+"realtime-systems",
+8
+]
 },
 {
 "w": "12",
 "t": "Clock Sync.",
 "k": "theoretical",
-"id": "420e69ceb7f4"
+"id": "420e69ceb7f4",
+"L": [
+"realtime-systems",
+7
+]
 },
 {
 "w": "13",
-"t": "Hardware, }mers, Kernels",
+"t": "Hardware, timers, Kernels",
 "k": "theoretical",
-"id": "5b23511af8bd"
+"id": "89663b2e49f6",
+"L": [
+"realtime-systems",
+9
+]
 },
 {
 "w": "14",
 "t": "RTOS",
 "k": "theoretical",
-"id": "b266e5cd461a"
+"id": "b266e5cd461a",
+"L": [
+"realtime-systems",
+9
+]
 },
 {
 "w": "15",
 "t": "Real Time data stores",
 "k": "theoretical",
-"id": "9e0cf26bafd1"
+"id": "9e0cf26bafd1",
+"L": [
+"realtime-systems",
+10
+]
+}
+],
+"lessons": [
+{
+"id": "realtime-systems",
+"title": "أنظمة الزمن الحقيقي"
 }
 ]
 },
@@ -3715,129 +3863,219 @@
 "weeks": [
 {
 "w": "1",
-"t": "introducuon of parallel compuung",
+"t": "introduction of parallel computing",
 "k": "theoretical",
-"id": "cc1fa9b65492"
+"id": "fdda6f706a06",
+"L": [
+"parallel-computing",
+0
+]
 },
 {
 "w": "1",
-"t": "Lab 1: Introducuon to Parallel Programming",
+"t": "Lab 1: Introduction to Parallel Programming",
 "k": "practical",
-"id": "9ccd065161b7"
+"id": "41ba4f062a08",
+"L": [
+"parallel-computing",
+3
+]
 },
 {
 "w": "2",
 "t": "Parallel Architectures",
 "k": "theoretical",
-"id": "ea3ab7342957"
+"id": "ea3ab7342957",
+"L": [
+"parallel-computing",
+1
+]
 },
 {
 "w": "2",
-"t": "Lab 2: Implement Parallel Reducuon using Min, Max, Sum, and Average operauons.",
+"t": "Lab 2: Implement Parallel Reduction using Min, Max, Sum, and Average operations.",
 "k": "practical",
-"id": "50a2d52d0109"
+"id": "ce89c5a07098",
+"L": [
+"parallel-computing",
+7
+]
 },
 {
 "w": "3",
 "t": "Parallel Algorithms and Techniques",
 "k": "theoretical",
-"id": "a58b11410755"
+"id": "a58b11410755",
+"L": [
+"parallel-computing",
+2
+]
 },
 {
 "w": "3",
-"t": "Lab 3: parallel algorithms for Vector Operauons.",
+"t": "Lab 3: parallel algorithms for Vector Operations.",
 "k": "practical",
-"id": "0aaa233991fd"
+"id": "16306d00808d",
+"L": [
+"parallel-computing",
+10
+]
 },
 {
 "w": "4",
 "t": "Programming shared-address space systems",
 "k": "theoretical",
-"id": "e1333ccd49c6"
+"id": "e1333ccd49c6",
+"L": [
+"parallel-computing",
+3
+]
 },
 {
 "w": "4",
-"t": "Lab 4: parallel algorithms for Matrix Operauons.",
+"t": "Lab 4: parallel algorithms for Matrix Operations.",
 "k": "practical",
-"id": "8cf4f2e44ea3"
+"id": "b4ffc4069d86",
+"L": [
+"parallel-computing",
+10
+]
 },
 {
 "w": "5",
 "t": "Programming scalable systems",
 "k": "theoretical",
-"id": "f3f94659dc64"
+"id": "f3f94659dc64",
+"L": [
+"parallel-computing",
+4
+]
 },
 {
 "w": "5",
-"t": "Lab 5: Parallel Sorung Algorithms.",
+"t": "Lab 5: Parallel Sorting Algorithms.",
 "k": "practical",
-"id": "54e28e6fe588"
+"id": "a1955e156b5d",
+"L": [
+"parallel-computing",
+9
+]
 },
 {
 "w": "6",
-"t": "Performance Analysis and Opumizauon",
+"t": "Performance Analysis and Optimization",
 "k": "theoretical",
-"id": "e1ad7385ea93"
+"id": "e73aa51e87dc",
+"L": [
+"parallel-computing",
+5
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Parallel Search Algorithm.",
 "k": "practical",
-"id": "5da9294099c9"
+"id": "5da9294099c9",
+"L": [
+"parallel-computing",
+9
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Parallel Search Algorithm.",
 "k": "practical",
-"id": "6e9c50967e6c"
+"id": "6e9c50967e6c",
+"L": [
+"parallel-computing",
+9
+]
 },
 {
 "w": "8",
-"t": "Analyucal modeling of program performance",
+"t": "Analytical modeling of program performance",
 "k": "theoretical",
-"id": "07ab6483a1a3"
+"id": "b57f1d98610f",
+"L": [
+"parallel-computing",
+6
+]
 },
 {
 "w": "9",
-"t": "Collecuve communicauon",
+"t": "Collective communication",
 "k": "theoretical",
-"id": "68b4acb9368a"
+"id": "853954bc83d8",
+"L": [
+"parallel-computing",
+7
+]
 },
 {
 "w": "10",
-"t": "Synchronizauon",
+"t": "Synchronization",
 "k": "theoretical",
-"id": "20d33712e50e"
+"id": "b4a496683de1",
+"L": [
+"parallel-computing",
+8
+]
 },
 {
 "w": "11",
 "t": "Non-numerical algorithms (sorung, graphs)",
 "k": "theoretical",
-"id": "74e02db81a2e"
+"id": "74e02db81a2e",
+"L": [
+"parallel-computing",
+10
+]
 },
 {
 "w": "12",
 "t": "Numerical algorithms (dense matrix algorithms, sparse matrix algorithms)",
 "k": "theoretical",
-"id": "9b442cc3dd55"
+"id": "9b442cc3dd55",
+"L": [
+"parallel-computing",
+10
+]
 },
 {
 "w": "13",
 "t": "Performance measurement and analysis of parallel programs",
 "k": "theoretical",
-"id": "bb8655724b3e"
+"id": "bb8655724b3e",
+"L": [
+"parallel-computing",
+11
+]
 },
 {
 "w": "14",
 "t": "GPU Programming",
 "k": "theoretical",
-"id": "0bef05b524fd"
+"id": "0bef05b524fd",
+"L": [
+"parallel-computing",
+12
+]
 },
 {
 "w": "15",
 "t": "Emerging Trends and Technologies",
 "k": "theoretical",
-"id": "5c5bd68ac5ad"
+"id": "5c5bd68ac5ad",
+"L": [
+"parallel-computing",
+13
+]
+}
+],
+"lessons": [
+{
+"id": "parallel-computing",
+"title": "الحوسبة المتوازية"
 }
 ]
 },
@@ -3855,87 +4093,149 @@
 "weeks": [
 {
 "w": "1",
-"t": "Introduczon to the microcontroller, the dixerence between MP and Microcontroller",
+"t": "Introduction to the microcontroller, the difference between MP and Microcontroller",
 "k": "theoretical",
-"id": "039bf1dc1b55"
+"id": "d90c92ed248d",
+"L": [
+"pic-microcontrollers",
+0
+]
 },
 {
 "w": "2",
 "t": "The architecture of PIC Microcontroller",
 "k": "theoretical",
-"id": "08ce23b83eea"
+"id": "08ce23b83eea",
+"L": [
+"pic-microcontrollers",
+1
+]
 },
 {
 "w": "3",
-"t": "General Organizazon of PIC, Registers & Special Funczon registers",
+"t": "General Organization of PIC, Registers & Special Function registers",
 "k": "theoretical",
-"id": "97e966c18faf"
+"id": "a96b596a4dc4",
+"L": [
+"pic-microcontrollers",
+2
+]
 },
 {
 "w": "4",
 "t": "Memory Units and CPU",
 "k": "theoretical",
-"id": "d3076873aca1"
+"id": "d3076873aca1",
+"L": [
+"pic-microcontrollers",
+3
+]
 },
 {
 "w": "5",
 "t": "I/O ports of the Microcontroller",
 "k": "theoretical",
-"id": "4964c87b9809"
+"id": "4964c87b9809",
+"L": [
+"pic-microcontrollers",
+4
+]
 },
 {
 "w": "6",
-"t": "Serial communicazon, Oscillator, and Timer/Counters",
+"t": "Serial communication, Oscillator, and Timer/Counters",
 "k": "theoretical",
-"id": "66fefac8e7be"
+"id": "2f34b034623e",
+"L": [
+"pic-microcontrollers",
+5
+]
 },
 {
 "w": "7",
 "t": "Baud rate",
 "k": "theoretical",
-"id": "2f58ac2767f9"
+"id": "2f58ac2767f9",
+"L": [
+"pic-microcontrollers",
+6
+]
 },
 {
 "w": "8",
 "t": "Programming the Microcontroller",
 "k": "theoretical",
-"id": "50619750f894"
+"id": "50619750f894",
+"L": [
+"pic-microcontrollers",
+7
+]
 },
 {
 "w": "10",
 "t": "outpufing data/signals, Reading data/signals , Character LCD",
 "k": "theoretical",
-"id": "09a98a882c20"
+"id": "09a98a882c20",
+"L": [
+"pic-microcontrollers",
+8
+]
 },
 {
 "w": "11",
 "t": "A/D converter & Analog Module",
 "k": "theoretical",
-"id": "096d728b012b"
+"id": "096d728b012b",
+"L": [
+"pic-microcontrollers",
+9
+]
 },
 {
 "w": "12",
 "t": "On-Chip CCP (Capture, Compare & PWM)",
 "k": "theoretical",
-"id": "b0173435d2f0"
+"id": "b0173435d2f0",
+"L": [
+"pic-microcontrollers",
+10
+]
 },
 {
 "w": "13",
 "t": "Microcontroller Interrupts Programming",
 "k": "theoretical",
-"id": "cd1216fb5851"
+"id": "cd1216fb5851",
+"L": [
+"pic-microcontrollers",
+11
+]
 },
 {
 "w": "14",
 "t": "EEPROM Programming",
 "k": "theoretical",
-"id": "6d52baaf5603"
+"id": "6d52baaf5603",
+"L": [
+"pic-microcontrollers",
+12
+]
 },
 {
 "w": "15",
-"t": "Applicazon projects of Microcontroller",
+"t": "Application projects of Microcontroller",
 "k": "theoretical",
-"id": "23e5772057b5"
+"id": "05b6b825e1e4",
+"L": [
+"pic-microcontrollers",
+13
+]
+}
+],
+"lessons": [
+{
+"id": "pic-microcontrollers",
+"title": "المسيطرات الرقمية (متحكمات PIC)"
 }
 ]
 },
@@ -4243,87 +4543,149 @@
 "weeks": [
 {
 "w": "1",
-"t": "Introduc{on to Stability of Control Systems",
+"t": "Introduction to Stability of Control Systems",
 "k": "theoretical",
-"id": "089b867a371a"
+"id": "63f297a8fae4",
+"L": [
+"advanced-control",
+0
+]
 },
 {
 "w": "2",
 "t": "Routh-Hurwitz Criterion",
 "k": "theoretical",
-"id": "4e9dcfafce3e"
+"id": "4e9dcfafce3e",
+"L": [
+"advanced-control",
+1
+]
 },
 {
 "w": "3",
 "t": "Special Cases of Routh’s Criterion",
 "k": "theoretical",
-"id": "bc5ba9d84a6b"
+"id": "bc5ba9d84a6b",
+"L": [
+"advanced-control",
+2
+]
 },
 {
 "w": "4",
 "t": "Root Locus Method",
 "k": "theoretical",
-"id": "4553419cc9d9"
+"id": "4553419cc9d9",
+"L": [
+"advanced-control",
+3
+]
 },
 {
 "w": "5",
 "t": "Rules of Root Locus",
 "k": "theoretical",
-"id": "d5f19d47a817"
+"id": "d5f19d47a817",
+"L": [
+"advanced-control",
+3
+]
 },
 {
 "w": "6",
 "t": "Solve Root Locus Problems",
 "k": "theoretical",
-"id": "c2c2d3600585"
+"id": "c2c2d3600585",
+"L": [
+"advanced-control",
+4
+]
 },
 {
 "w": "7",
 "t": "Stability Analysis Using Root Locus",
 "k": "theoretical",
-"id": "91079c17aeee"
+"id": "91079c17aeee",
+"L": [
+"advanced-control",
+4
+]
 },
 {
 "w": "9",
 "t": "Stability Analysis Using Bode plot",
 "k": "theoretical",
-"id": "0bb255369352"
+"id": "0bb255369352",
+"L": [
+"advanced-control",
+7
+]
 },
 {
 "w": "10",
 "t": "Basics of Frequency Domain Analysis",
 "k": "theoretical",
-"id": "934483e12439"
+"id": "934483e12439",
+"L": [
+"advanced-control",
+5
+]
 },
 {
 "w": "11",
 "t": "Bode Plot Method",
 "k": "theoretical",
-"id": "2769fea579a0"
+"id": "2769fea579a0",
+"L": [
+"advanced-control",
+6
+]
 },
 {
 "w": "12",
 "t": "Bode Plot of Standard Factors of G(jw)H(jw)",
 "k": "theoretical",
-"id": "6efd2a7f7659"
+"id": "6efd2a7f7659",
+"L": [
+"advanced-control",
+6
+]
 },
 {
 "w": "13",
 "t": "Stability Analysis Using Bode plot",
 "k": "theoretical",
-"id": "25c04d047716"
+"id": "25c04d047716",
+"L": [
+"advanced-control",
+7
+]
 },
 {
 "w": "14",
-"t": "Transfer Func{on from Bode Plot",
+"t": "Transfer Function from Bode Plot",
 "k": "theoretical",
-"id": "2f8294c44d5f"
+"id": "a91d9a08ffc7",
+"L": [
+"advanced-control",
+8
+]
 },
 {
 "w": "15",
-"t": "Design of control systems and Compensa{on concepts.",
+"t": "Design of control systems and Compensation concepts.",
 "k": "theoretical",
-"id": "1470d74ce0c2"
+"id": "305866af4377",
+"L": [
+"advanced-control",
+9
+]
+}
+],
+"lessons": [
+{
+"id": "advanced-control",
+"title": "أنظمة السيطرة المتقدمة (الاستقرار والتصميم)"
 }
 ]
 },
