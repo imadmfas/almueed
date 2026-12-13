@@ -28,3 +28,13 @@
 
 ## فحص اللغة
 `python3 tools/lint_ar.py .`
+
+## استيراد المفردات الأسبوعية من السجل الوطني للمناهج (INCR)
+
+```
+python3 tools/import_syllabi.py <مسار>/exports/national/iraq_weekly_topics.xlsx
+```
+
+تأخذ الأداة الصفوف المعتمدة (approved) فقط، وتكتب `data/syllabi/index.json` وملفًّا لكل برنامج.
+أسماء الكليات والأقسام غير العربية تُطابق بأسماء دليل القبول عبر قاموس `MAP` في رأس الأداة.
+الجامعات الأهلية في `data/source/private-universities.txt`، وتُدمج في الدليل بالأمر المعتاد `python3 tools/import_directory.py`.

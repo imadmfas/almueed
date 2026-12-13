@@ -1,5 +1,5 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797015706';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797152605';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -27,6 +27,35 @@ const glossary = () => load('data/glossary.json');
 const guides = () => load('data/guides.json');
 const national = () => load('data/national.json');
 const directory = () => load('data/directory.json');
+const syllabi = () => load('data/syllabi/index.json');
+const syllabus = id => load(`data/syllabi/${id}.json`);
+const TRACK = { theoretical: 'نظري', practical: 'عملي', mixed: 'نظري وعملي', weekly: '', unit: 'وحدة', lecture_topic: 'نظري', laboratory_activity: 'عملي', practical_topic: 'عملي', teaching_week: '', teaching_unit: 'وحدة', revision: 'مراجعة', examination: 'امتحان' };
+const sylCard = p => `<a class="card" href="#/syl/${p.id}"><span class="pill">مفردات موثقة · <bdi class="ltr">${esc(p.year)}</bdi></span><h3>${esc(p.department)}</h3><p>${esc(p.university)} — ${esc(p.college)}<br>${cnt(p.courses, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])} · ${cnt(p.weeks, ['موضوع واحد', 'موضوعان', 'موضوعات', 'موضوعًا'])} أسبوعيًّا</p></a>`;
+async function sylSection(filter, title = 'المفردات الأسبوعية الموثقة') {
+  let idx; try { idx = await syllabi(); } catch { return ''; }
+  const list = idx.programmes.filter(filter);
+  return list.length ? `<section class="section"><h2>${title}</h2><p class="meta">من وثائق رسمية منشورة على مواقع الجامعات، مع رابط كل وثيقة.</p><div class="grid">${list.map(sylCard).join('')}</div></section>` : '';
+}
+async function sylView(id) {
+  let p; try { p = await syllabus(id); } catch { return notFound(); }
+  const X = await dirIdx();
+  const u = X.D.universities.find(x => norm(x.name) === norm(p.university));
+  const key = spKey(p.department);
+  const groups = new Map();
+  p.courses.forEach((c, i) => { const g = `${c.stage || '—'}|${c.semester || '—'}`; if (!groups.has(g)) groups.set(g, []); groups.get(g).push([c, i]); });
+  const gTitle = g => { const [st, se] = g.split('|'); return `${st !== '—' ? 'المرحلة ' + (ORD[+st - 1] || st) : 'مرحلة غير محددة'}${se !== '—' ? ' · الفصل الدراسي ' + se : ''}`; };
+  view(`${pagenav(spHref(key), p.department)}<div class="crumbs"><a href="#/universities">الجامعات</a> / ${u ? `<a href="#/u/${u.id}">${esc(p.university)}</a>` : esc(p.university)} / <a href="${spHref(key)}">${esc(p.department)}</a></div>
+  <h1>${esc(p.department)}</h1>
+  <p>${esc(p.university)} — ${esc(p.college)} · العام الدراسي <bdi class="ltr">${esc(p.year)}</bdi> · ${cnt(p.courses.length, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])}</p>
+  <input type="text" id="cfil" placeholder="ابحث عن مقرر أو موضوع…">
+  <div id="clist">${[...groups.entries()].map(([g, cs]) => `<section class="section" data-g><h2>${gTitle(g)}</h2>${cs.map(([c, i]) => `<details class="lecture" data-c="${esc(norm(c.name + ' ' + c.nameEn + ' ' + c.weeks.map(w => w.t).join(' ')))}"><summary><span class="num">${c.weeks.length}</span><bdi>${esc(c.name)}</bdi>${c.code ? ` <span class="pill ltr">${esc(c.code)}</span>` : ''}</summary><div class="body">
+    ${c.nameEn ? `<p class="meta ltr">${esc(c.nameEn)}</p>` : ''}
+    <ol class="weeks">${c.weeks.map(w => `<li><b>الأسبوع ${esc(w.w)}</b>${TRACK[w.k] ? ` <span class="pill">${TRACK[w.k]}</span>` : ''}<div dir="auto">${esc(w.t)}</div></li>`).join('')}</ol>
+    ${c.source ? `<p class="meta"><a href="${esc(c.source)}" target="_blank" rel="noopener">الوثيقة الرسمية${c.page ? ` (ص ${esc(c.page)})` : ''}</a></p>` : ''}
+    <p><a href="#/forum">اسأل عن هذا المقرر في المنتدى ←</a></p></div></details>`).join('')}</section>`).join('')}</div>`, 'universities', p.department);
+  const f = document.getElementById('cfil');
+  f.oninput = () => { const n = norm(f.value.trim()); document.querySelectorAll('[data-c]').forEach(d => { d.hidden = n && !d.dataset.c.includes(n); if (n && !d.hidden) d.open = true; }); };
+}
 
 /* ---------- دليل الجامعات والتخصصات ---------- */
 const ALIAS = { 'علوم الحاسبات': 'علوم الحاسوب', 'إدارة عامة': 'الإدارة العامة', 'علوم تربوية ونفسية': 'العلوم التربوية والنفسية', 'التقانة الاحيائية': 'التقنيات الاحيائية', 'طب الكندي': 'الطب', 'الهندسة الكيميائية': 'الهندسة الكيمياوية' };
@@ -346,6 +375,7 @@ async function deptView(id) {
     <a class="card" href="#/upload?d=${d.id}"><div class="tile-icon">📤</div><h3>أرسل مفردات أو ملزمة</h3><p>للأساتذة والطلبة: ارفع الملفات المجانية لمواد القسم.</p></a>
   </div>
   ${places.length ? `<section class="section"><h2>أين يُدرَّس هذا التخصص</h2>${placesHtml(places)}</section>` : ''}
+  ${await sylSection(p => [d.name, ...(d.aliases || [])].map(spKey).includes(spKey(p.department)))}
   ${Array.from({ length: d.stages }, (_, i) => {
     const mine = own.filter(x => x && x.stage === i + 1);
     return `<section class="section"><h2>المرحلة ${ORD[i]}</h2>
@@ -400,6 +430,7 @@ function dirResultsHtml(r) {
     + (r.cols.length ? `<h3 class="section">الكليات (${r.cols.length})</h3><div class="grid">${r.cols.slice(0, 60).map(({ u, c }) => `<a class="card" href="#/u/${u.id}"><h3>${esc(c.name)}</h3><p>${esc(u.name)} · ${c.departments.length ? cnt(c.departments.length, W_DEPT) : 'دراسة موحدة'}</p></a>`).join('')}</div>` : '');
 }
 const uniCard = u => {
+  if (u.kind === 'أهلية' && !u.colleges.length) return `<a class="card" href="#/u/${u.id}"><h3>${esc(u.name)}</h3><p>${u.gov ? esc(u.gov) + ' · ' : ''}أهلية</p></a>`;
   const nd = u.colleges.reduce((n, c) => n + Math.max(1, c.departments.length), 0);
   return `<a class="card" href="#/u/${u.id}"><h3>${esc(u.name)}</h3><p>${u.colleges.length ? `${cnt(u.colleges.length, W_COL)} · ${cnt(nd, W_DEPT)}` : 'تُضاف كلياتها وأقسامها تباعًا'}</p></a>`;
 };
@@ -407,7 +438,7 @@ const uniCard = u => {
 async function universitiesView(params) {
   const X = await dirIdx();
   const q = params.get('q') || '';
-  const gov = X.D.universities.filter(u => u.kind === 'حكومية'), waqf = X.D.universities.filter(u => u.kind === 'وقف'), krd = X.D.universities.filter(u => u.kind === 'إقليم كردستان');
+  const gov = X.D.universities.filter(u => u.kind === 'حكومية'), waqf = X.D.universities.filter(u => u.kind === 'وقف'), krd = X.D.universities.filter(u => u.kind === 'إقليم كردستان'), priv = X.D.universities.filter(u => u.kind === 'أهلية');
   const nd = X.rows.length;
   view(`${pagenav('', '')}<h1>الجامعات والكليات والأقسام</h1>
   <p>${cnt(X.D.universities.length, W_PLACE)}، و${cnt(X.D.universities.reduce((n, u) => n + u.colleges.length, 0), W_COL)}، و${cnt(nd, W_DEPT)}، من ${esc(X.D.source)}.</p>
@@ -416,6 +447,8 @@ async function universitiesView(params) {
   <div id="dall"><section class="section"><h2>الجامعات الحكومية (${gov.length})</h2><div class="grid">${gov.map(uniCard).join('')}</div></section>
   ${waqf.length ? `<section class="section"><h2>الكليات المرتبطة بديواني الوقف</h2><div class="grid">${waqf.map(uniCard).join('')}</div></section>` : ''}
   ${krd.length ? `<section class="section"><h2>جامعات إقليم كردستان العراق (${krd.length})</h2><div class="grid">${krd.map(uniCard).join('')}</div></section>` : ''}
+  ${priv.length ? `<section class="section"><h2>الجامعات والكليات الأهلية (${priv.length})</h2><div class="grid">${priv.map(uniCard).join('')}</div></section>` : ''}
+  ${await sylSection(() => true, 'أحدث المفردات الأسبوعية الموثقة')}
   <p class="section"><a class="btn ghost" href="#/specialties">فهرس كل التخصصات ←</a></p></div>`, 'universities', 'الجامعات');
   const inp = document.getElementById('dq');
   const draw = () => { const r = dirSearch(X, inp.value); document.getElementById('dres').innerHTML = dirResultsHtml(r); document.getElementById('dall').hidden = !!r; history.replaceState(null, '', '#/universities' + (inp.value.trim() ? '?q=' + encodeURIComponent(inp.value.trim()) : '')); };
@@ -427,11 +460,12 @@ async function uniView(id) {
   const u = X.D.universities.find(x => x.id === id); if (!u) return notFound();
   view(`${pagenav('#/universities', 'الجامعات')}<div class="crumbs"><a href="#/universities">الجامعات</a> / ${esc(u.name)}</div>
   <h1>${esc(u.name)}</h1>
-  <p>${cnt(u.colleges.length, ['كلية أو معهد واحد', 'كليتان', 'كليات ومعاهد', 'كلية ومعهدًا'])}، و${cnt(u.colleges.reduce((n, c) => n + Math.max(1, c.departments.length), 0), W_DEPT)}${u.site ? ` · <a href="https://${esc(u.site.replace(/^https?:\/\//, ''))}" target="_blank" rel="noopener" class="ltr">${esc(u.site)}</a>` : ''}</p>
+  <p>${u.colleges.length ? `${cnt(u.colleges.length, ['كلية أو معهد واحد', 'كليتان', 'كليات ومعاهد', 'كلية ومعهدًا'])}، و${cnt(u.colleges.reduce((n, c) => n + Math.max(1, c.departments.length), 0), W_DEPT)}` : `${esc(u.kind)}${u.gov ? ' · ' + esc(u.gov) : ''}`}${u.site ? ` · <a href="https://${esc(u.site.replace(/^https?:\/\//, ''))}" target="_blank" rel="noopener" class="ltr">${esc(u.site)}</a>` : ''}</p>
   ${u.colleges.length ? `<input type="text" id="cq" placeholder="ابحث عن كلية أو قسم في ${esc(u.name)}…">` : ''}
   <div id="cols">${u.colleges.length ? u.colleges.map(c => `<section class="card section" data-c="${esc(norm(c.name + ' ' + c.departments.join(' ')))}"><h2 style="margin-top:0">${esc(c.name)}</h2>${c.branches && c.branches.length ? `<p class="meta">يقبل خريجي الفرع: ${c.branches.map(esc).join('، ')}</p>` : ''}
     <div class="filters">${(c.departments.length ? c.departments : [null]).map(dn => { const name = ALIAS[progName(c.name, dn)] || progName(c.name, dn); return `<a class="btn small ghost" href="${spHref(spKey(name))}">${esc(dn || name)}</a>`; }).join('')}</div></section>`).join('')
-    : `<div class="empty">لم تُضف كليات هذه الجامعة وأقسامها بعد، وستُستخرج من دليل القبول المركزي.</div>`}</div>`, 'universities', u.name);
+    : `<div class="empty">تُضاف كليات هذه الجامعة وأقسامها تباعًا.</div>`}</div>
+  ${await sylSection(p => norm(p.university) === norm(u.name))}`, 'universities', u.name);
   const cq = document.getElementById('cq');
   if (cq) cq.oninput = () => { const n = norm(cq.value.trim()); document.querySelectorAll('[data-c]').forEach(el => el.hidden = n && !el.dataset.c.includes(n)); };
 }
@@ -440,7 +474,8 @@ async function spView(key) {
   const X = await dirIdx(), s = await structure();
   const linked = linkedDept(s, key);
   if (linked) { history.replaceState(null, '', '#/dept/' + linked.d.id); return deptView(linked.d.id); }
-  const x = X.sp.get(key); if (!x) return notFound();
+  let x = X.sp.get(key);
+  if (!x) { const idx = await syllabi().catch(() => null); const pr = idx && idx.programmes.find(p => spKey(p.department) === key); if (!pr) return notFound(); x = { key, name: pr.department, places: [] }; }
   const cs = await Promise.all(s.common.map(course));
   const rel = relatedSp(X.sp, key);
   view(`${pagenav('#/specialties', 'التخصصات')}<div class="crumbs"><a href="#/specialties">التخصصات</a> / ${esc(x.name)}</div>
@@ -450,7 +485,8 @@ async function spView(key) {
     <a class="card" href="#/national"><div class="tile-icon">🎯</div><h3>الامتحان الوطني للكفاءة</h3><p>الحاسوب والعربية والإنكليزية.</p></a>
     <a class="card" href="#/forum"><div class="tile-icon">💬</div><h3>اسأل في المنتدى</h3><p>اطرح سؤالك عن مواد هذا التخصص.</p></a>
   </div>
-  <section class="section"><h2>أين يُدرَّس</h2>${placesHtml(x.places)}</section>
+  ${x.places.length ? `<section class="section"><h2>أين يُدرَّس</h2>${placesHtml(x.places)}</section>` : ''}
+  ${await sylSection(p => spKey(p.department) === key)}
   <section class="section"><h2>المرحلة الأولى: المواد المشتركة</h2><div class="grid">${cs.map(courseCard).join('')}</div>
   <div class="empty" style="margin-top:12px">مواد التخصص تُضاف تباعًا، وكذلك مواد الامتحان التنافسي للدراسات العليا.</div></section>
   ${rel.length ? `<section class="section"><h2>تخصصات قريبة</h2><div class="grid">${rel.map(spCard).join('')}</div></section>` : ''}`, 'universities', x.name);
@@ -517,6 +553,7 @@ async function route() {
       case 'u': return await uniView(p[1]);
       case 'sp': return await spView(decodeURIComponent(p[1] || ''));
       case 'specialties': return await specialtiesView();
+      case 'syl': return await sylView(p[1]);
       case 'college': return await collegeView(p[1]);
       case 'dept': return await deptView(p[1]);
       case 'search': return await searchView(params);

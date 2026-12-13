@@ -8734,6 +8734,622 @@
      ]
     }
    ]
+  },
+  {
+   "id": "u54",
+   "name": "جامعة قرطبة",
+   "kind": "أهلية",
+   "site": "cur.edu.iq",
+   "gov": "النجف",
+   "colleges": []
+  },
+  {
+   "id": "u55",
+   "name": "كلية القبس الاهلية",
+   "kind": "أهلية",
+   "site": "alqabas.edu.iq",
+   "gov": "نينوى",
+   "colleges": []
+  },
+  {
+   "id": "u56",
+   "name": "جامعة الناجي",
+   "kind": "أهلية",
+   "site": "alnaji-uni.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u57",
+   "name": "كلية عشتار",
+   "kind": "أهلية",
+   "site": "ishtaruc.edu.iq",
+   "gov": "بابل",
+   "colleges": []
+  },
+  {
+   "id": "u58",
+   "name": "جامعة مهد الحضارات",
+   "kind": "أهلية",
+   "site": "",
+   "gov": "المثنى",
+   "colleges": []
+  },
+  {
+   "id": "u59",
+   "name": "جامعة العلوم العراقية",
+   "kind": "أهلية",
+   "site": "aisu.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u60",
+   "name": "كلية بغداد للعلوم الطبية",
+   "kind": "أهلية",
+   "site": "bcms.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u61",
+   "name": "جامعة اهل البيت",
+   "kind": "أهلية",
+   "site": "abu.edu.iq",
+   "gov": "كربلاء",
+   "colleges": []
+  },
+  {
+   "id": "u62",
+   "name": "الجامعة الأسلامية",
+   "kind": "أهلية",
+   "site": "iunajaf.edu.iq",
+   "gov": "النجف",
+   "colleges": []
+  },
+  {
+   "id": "u63",
+   "name": "كلية دجلة الجامعة",
+   "kind": "أهلية",
+   "site": "duc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u64",
+   "name": "جامعة الكفيل",
+   "kind": "أهلية",
+   "site": "alkafeel.edu.iq",
+   "gov": "النجف",
+   "colleges": []
+  },
+  {
+   "id": "u65",
+   "name": "كلية السلام الجامعة",
+   "kind": "أهلية",
+   "site": "alsalam.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u66",
+   "name": "كلية مدينة العلم الجامعة",
+   "kind": "أهلية",
+   "site": "mauc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u67",
+   "name": "كلية الشيخ الطوسي الجامعة",
+   "kind": "أهلية",
+   "site": "altoosi.edu.iq",
+   "gov": "النجف",
+   "colleges": []
+  },
+  {
+   "id": "u68",
+   "name": "جامعة الامام جعفرالصادق ع",
+   "kind": "أهلية",
+   "site": "sadiq.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u69",
+   "name": "كلية الرشيد الجامعة",
+   "kind": "أهلية",
+   "site": "alrasheedcol.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u70",
+   "name": "كلية العراق الجامعة",
+   "kind": "أهلية",
+   "site": "iuc.edu.iq",
+   "gov": "بصرة",
+   "colleges": []
+  },
+  {
+   "id": "u71",
+   "name": "كلية صدر العراق الجامعة",
+   "kind": "أهلية",
+   "site": "saderaliraqcollege.com",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u72",
+   "name": "كلية القلم الجامعة",
+   "kind": "أهلية",
+   "site": "alqalam.edu.iq",
+   "gov": "كركوك",
+   "colleges": []
+  },
+  {
+   "id": "u73",
+   "name": "كلية الحسين (ع) الجامعة",
+   "kind": "أهلية",
+   "site": "huciraq.edu.iq",
+   "gov": "كربلاء",
+   "colleges": []
+  },
+  {
+   "id": "u74",
+   "name": "كلية الحكمة الجامعة",
+   "kind": "أهلية",
+   "site": "hiuc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u75",
+   "name": "جامعة المستقبل",
+   "kind": "أهلية",
+   "site": "uomus.edu.iq",
+   "gov": "بابل",
+   "colleges": []
+  },
+  {
+   "id": "u76",
+   "name": "كلية الامام الجامعة/ بلد",
+   "kind": "أهلية",
+   "site": "alimamunc.edu.iq",
+   "gov": "صلاح الدين",
+   "colleges": []
+  },
+  {
+   "id": "u77",
+   "name": "كلية الحلة الجامعة",
+   "kind": "أهلية",
+   "site": "hilla-unc.edu.iq",
+   "gov": "بابل",
+   "colleges": []
+  },
+  {
+   "id": "u78",
+   "name": "كلية اصول الدين الجامعة",
+   "kind": "أهلية",
+   "site": "ouc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u79",
+   "name": "جامعة الفراهيدي",
+   "kind": "أهلية",
+   "site": "alfarahidiuc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u80",
+   "name": "جامعة الكتاب",
+   "kind": "أهلية",
+   "site": "uoalkitab.edu.iq",
+   "gov": "كركوك",
+   "colleges": []
+  },
+  {
+   "id": "u81",
+   "name": "كلية الاسراء الجامعة",
+   "kind": "أهلية",
+   "site": "esraa.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u82",
+   "name": "كلية الصفوة الجامعة",
+   "kind": "أهلية",
+   "site": "alsafwa.edu.iq",
+   "gov": "كربلاء",
+   "colleges": []
+  },
+  {
+   "id": "u83",
+   "name": "كلية الكوت الجامعة",
+   "kind": "أهلية",
+   "site": "alkutcollege.edu.iq",
+   "gov": "واسط",
+   "colleges": []
+  },
+  {
+   "id": "u84",
+   "name": "كلية المصطفى الجامعة",
+   "kind": "أهلية",
+   "site": "almustafauniversity.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u85",
+   "name": "كلية المزايا الجامعة",
+   "kind": "أهلية",
+   "site": "mpu.edu.iq",
+   "gov": "ذي قار",
+   "colleges": []
+  },
+  {
+   "id": "u86",
+   "name": "كلية النور الجامعة",
+   "kind": "أهلية",
+   "site": "alnoor.edu.iq",
+   "gov": "نينوى",
+   "colleges": []
+  },
+  {
+   "id": "u87",
+   "name": "كلية الكنوز الجامعة",
+   "kind": "أهلية",
+   "site": "kunoozu.edu.iq",
+   "gov": "بصرة",
+   "colleges": []
+  },
+  {
+   "id": "u88",
+   "name": "كلية الفارابي الجامعة",
+   "kind": "أهلية",
+   "site": "alfarabiuc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u89",
+   "name": "كلية الطف الجامعة",
+   "kind": "أهلية",
+   "site": "altuff.edu.iq",
+   "gov": "كربلاء",
+   "colleges": []
+  },
+  {
+   "id": "u90",
+   "name": "كلية الزهراوي",
+   "kind": "أهلية",
+   "site": "alzahu.edu.iq",
+   "gov": "كربلاء",
+   "colleges": []
+  },
+  {
+   "id": "u91",
+   "name": "كلية النخبة الجامعة",
+   "kind": "أهلية",
+   "site": "alnukhba.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u92",
+   "name": "كلية النسور الجامعة",
+   "kind": "أهلية",
+   "site": "nuc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u93",
+   "name": "كلية الفقه الجامعة",
+   "kind": "أهلية",
+   "site": "",
+   "gov": "النجف",
+   "colleges": []
+  },
+  {
+   "id": "u94",
+   "name": "كلية بلاد الرافدين الجامعة",
+   "kind": "أهلية",
+   "site": "reg.bauc14.edu.iq",
+   "gov": "ديالى",
+   "colleges": []
+  },
+  {
+   "id": "u95",
+   "name": "جامعة اوروك الاهلية",
+   "kind": "أهلية",
+   "site": "uruk.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u96",
+   "name": "الجامعة الوطنية للعلوم والتكنولوجيا",
+   "kind": "أهلية",
+   "site": "nust.edu.iq",
+   "gov": "ذي قار",
+   "colleges": []
+  },
+  {
+   "id": "u97",
+   "name": "كلية البصرة للعلوم والتكنولوجيا",
+   "kind": "أهلية",
+   "site": "basrah-college.edu.iq",
+   "gov": "بصرة",
+   "colleges": []
+  },
+  {
+   "id": "u98",
+   "name": "كلية الهادي الجامعة",
+   "kind": "أهلية",
+   "site": "",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u99",
+   "name": "كلية الآمال الجامعة",
+   "kind": "أهلية",
+   "site": "",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u100",
+   "name": "جامعة البيان",
+   "kind": "أهلية",
+   "site": "albayan.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u101",
+   "name": "جامعة وارث الانبياء",
+   "kind": "أهلية",
+   "site": "uowa.edu.iq",
+   "gov": "كربلاء",
+   "colleges": []
+  },
+  {
+   "id": "u102",
+   "name": "جامعة العميد",
+   "kind": "أهلية",
+   "site": "alameed.edu.iq",
+   "gov": "كربلاء",
+   "colleges": []
+  },
+  {
+   "id": "u103",
+   "name": "جامعة العين",
+   "kind": "أهلية",
+   "site": "alayen.edu.iq",
+   "gov": "ذي قار",
+   "colleges": []
+  },
+  {
+   "id": "u104",
+   "name": "جامعة الأمين",
+   "kind": "أهلية",
+   "site": "alameen.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u105",
+   "name": "كلية أشور",
+   "kind": "أهلية",
+   "site": "au.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u106",
+   "name": "كلية المنارة",
+   "kind": "أهلية",
+   "site": "uomanara.edu.iq",
+   "gov": "ميسان",
+   "colleges": []
+  },
+  {
+   "id": "u107",
+   "name": "كلية الشرق الاوسط",
+   "kind": "أهلية",
+   "site": "",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u108",
+   "name": "كلية العمارة الجامعة",
+   "kind": "أهلية",
+   "site": "alamarahuc.edu.iq",
+   "gov": "ميسان",
+   "colleges": []
+  },
+  {
+   "id": "u109",
+   "name": "جنات العراق",
+   "kind": "أهلية",
+   "site": "jic.edu.iq",
+   "gov": "انبار",
+   "colleges": []
+  },
+  {
+   "id": "u110",
+   "name": "جامعة الزهراء ( عليها السلام ) للبنات",
+   "kind": "أهلية",
+   "site": "alzahraa.edu.iq",
+   "gov": "كربلاء",
+   "colleges": []
+  },
+  {
+   "id": "u111",
+   "name": "جامعة كلكامش",
+   "kind": "أهلية",
+   "site": "gau.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u112",
+   "name": "الجامعة الامريكية",
+   "kind": "أهلية",
+   "site": "auib.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u113",
+   "name": "جامعة المعقل",
+   "kind": "أهلية",
+   "site": "almaaqal.edu.iq",
+   "gov": "بصرة",
+   "colleges": []
+  },
+  {
+   "id": "u114",
+   "name": "جامعة المشرق",
+   "kind": "أهلية",
+   "site": "uom.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u115",
+   "name": "جامعة ساوة",
+   "kind": "أهلية",
+   "site": "sawa-un.edu.iq",
+   "gov": "المثنى",
+   "colleges": []
+  },
+  {
+   "id": "u116",
+   "name": "كلية الهدى",
+   "kind": "أهلية",
+   "site": "uoalhuda.edu.iq",
+   "gov": "انبار",
+   "colleges": []
+  },
+  {
+   "id": "u117",
+   "name": "كلية ابن خلدون",
+   "kind": "أهلية",
+   "site": "ik.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u118",
+   "name": "كلية الامل للعلوم الطبية التخصصية",
+   "kind": "أهلية",
+   "site": "",
+   "gov": "كربلاء",
+   "colleges": []
+  },
+  {
+   "id": "u119",
+   "name": "جامعة الشعب",
+   "kind": "أهلية",
+   "site": "alshaab.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u120",
+   "name": "جامعة السراج الأهلية",
+   "kind": "أهلية",
+   "site": "uosj.edu.iq",
+   "gov": "الأنبار",
+   "colleges": []
+  },
+  {
+   "id": "u121",
+   "name": "كلية الشرق للعلوم التقنية التخصصية",
+   "kind": "أهلية",
+   "site": "shau.edu.iq",
+   "gov": "البصرة",
+   "colleges": []
+  },
+  {
+   "id": "u122",
+   "name": "جامعة سهل نينوى",
+   "kind": "أهلية",
+   "site": "snu.edu.iq",
+   "gov": "نينوى",
+   "colleges": []
+  },
+  {
+   "id": "u123",
+   "name": "كلية التراث الجامعة",
+   "kind": "أهلية",
+   "site": "turath.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u124",
+   "name": "كلية المنصور الجامعة",
+   "kind": "أهلية",
+   "site": "muc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u125",
+   "name": "كلية الرافدين الجامعة",
+   "kind": "أهلية",
+   "site": "ruc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u126",
+   "name": "كلية المامون الجامعة",
+   "kind": "أهلية",
+   "site": "almamonuc.edu.iq",
+   "gov": "بغداد",
+   "colleges": []
+  },
+  {
+   "id": "u127",
+   "name": "جامعة شط العرب",
+   "kind": "أهلية",
+   "site": "sa-uc.edu.iq",
+   "gov": "بصرة",
+   "colleges": []
+  },
+  {
+   "id": "u128",
+   "name": "كلية المعارف الجامعة",
+   "kind": "أهلية",
+   "site": "uoa.edu.iq",
+   "gov": "انبار",
+   "colleges": []
+  },
+  {
+   "id": "u129",
+   "name": "كلية الحدباء الجامعة",
+   "kind": "أهلية",
+   "site": "",
+   "gov": "نينوى",
+   "colleges": []
+  },
+  {
+   "id": "u130",
+   "name": "كلية اليرموك الجامعة",
+   "kind": "أهلية",
+   "site": "al-yarmok.edu.iq",
+   "gov": "ديالى",
+   "colleges": []
   }
  ]
 }

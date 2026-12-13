@@ -115,3 +115,8 @@ textarea,input[type=text],input[type=number],input[type=email],select{font:inher
 .footer a{color:#e9e2d2}
 .search-results .card{margin-bottom:10px}
 @media (max-width:600px){h1{font-size:1.8rem}.hero{padding:30px 20px}.hero h1{font-size:2rem}.calc-row{grid-template-columns:1fr 1fr}.calc-row.three{grid-template-columns:1fr}}
+.weeks{padding-inline-start:20px;margin:8px 0}
+.weeks li{margin:6px 0;line-height:1.7}
+.weeks li b{color:var(--ink)}
+.ltr{direction:ltr;unicode-bidi:isolate}
+#cfil{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;margin:10px 0 4px}
