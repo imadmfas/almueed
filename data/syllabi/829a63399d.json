@@ -1119,7 +1119,8 @@
 "t": "Final Exam (No lab session).",
 "k": "practical"
 }
-]
+],
+"lesson": "oop-cpp"
 },
 {
 "name": "الرياضيات الهندسية",
@@ -1201,7 +1202,8 @@
 "t": "Chi Square test for association, Chi Square test of goodness of fit",
 "k": "theoretical"
 }
-]
+],
+"lesson": "prob-stats-eng"
 },
 {
 "name": "الأجهزة والقياسات",
@@ -1522,7 +1524,8 @@
 "t": "Working with Files and Directories",
 "k": "theoretical"
 }
-]
+],
+"lesson": "python-programming"
 },
 {
 "name": "الرياضيات الهندسية المتقدمة",
@@ -1721,7 +1724,8 @@
 "t": "Subroutine",
 "k": "theoretical"
 }
-]
+],
+"lesson": "microprocessors-8085"
 },
 {
 "name": "أساسيات هندسة السيطرة",

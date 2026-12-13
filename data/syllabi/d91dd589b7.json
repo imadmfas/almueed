@@ -2171,7 +2171,8 @@
 "t": "Lab 14: rotate 8-bit data",
 "k": "practical"
 }
-]
+],
+"lesson": "microprocessors-8085"
 },
 {
 "name": "برمجة الحاسوب وتطبيقاتها (لغة C++)",
@@ -2198,7 +2199,8 @@
 "t": "How to create a C++ program, general format for a C++ program, “#include” directive, The main() function, how to use the “cout” object for output, how to place comments in a C++ program, how and when to use “endl”, how to declare and use variables, how to use the “cin” object for input, and how to define and use simple functions.",
 "k": "theoretical"
 }
-]
+],
+"lesson": "prog-cpp-essentials"
 },
 {
 "name": "أجهزة التشخيص الطبي 2",

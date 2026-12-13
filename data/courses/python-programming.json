@@ -1,0 +1,391 @@
+{
+ "id": "python-programming",
+ "title": "البرمجة بلغة بايثون",
+ "icon": "🐍",
+ "summary": "البرمجة بلغة بايثون للمرحلة الثانية: المتغيرات والعوامل، والشروط والحلقات، والنصوص والقوائم والقواميس والمجموعات، والدوال، والملفات والمجلدات، والاستثناءات والوحدات، والبرمجة الكيانية.",
+ "kind": "syllabus",
+ "lectures": [
+  {
+   "title": "مقدمة في بايثون: المتغيرات وأنواع البيانات والعوامل",
+   "html": "<p>بايثون لغة عالية المستوى تُنفذ بمفسر، وتتميز بوضوح صياغتها، وتعتمد <b>المسافة البادئة</b> لتحديد الكتل بدل الأقواس المعقوفة. ولا يُعلن نوع المتغير، فالنوع يتحدد من القيمة (كتابة ديناميكية).</p><pre class='code'>name = &quot;Ali&quot;        # str\nage = 19            # int\ngpa = 88.5          # float\npassed = True       # bool\nprint(type(gpa))    # &lt;class &#x27;float&#x27;&gt;\nx = int(&quot;25&quot;)       # تحويل نص إلى عدد صحيح</pre><h4>العوامل</h4> <ul><li>الحسابية: <span class='m'>+ − * /</span> (القسمة تعطي عددًا حقيقيًّا دائمًا: <span class='m'>7/2 = 3.5</span>)، و<span class='m'>//</span> القسمة الصحيحة (<span class='m'>7//2 = 3</span>)، و<span class='m'>%</span> الباقي، و<span class='m'>**</span> الأس (<span class='m'>2**10 = 1024</span>).</li> <li>المقارنة: <span class='m'>== != &lt; &gt; &lt;= &gt;=</span>.</li><li>المنطقية: <span class='m'>and or not</span>.</li><li>العضوية: <span class='m'>in</span> و<span class='m'>not in</span>.</li></ul> <p>الإدخال بالدالة <span class='m'>input()</span> يعيد نصًّا دائمًا، فنحوله: <span class='m'>n = int(input())</span>.</p>",
+   "questions": [
+    {
+     "q": "ناتج 17 // 5 في بايثون:",
+     "options": [
+      "3.4",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": 1,
+     "why": "قسمة صحيحة."
+    },
+    {
+     "q": "نوع القيمة التي تعيدها ⁦input()⁩:",
+     "options": [
+      "int",
+      "float",
+      "str",
+      "يعتمد على ما يكتبه المستخدم"
+     ],
+     "answer": 2,
+     "why": "تعيد نصًّا دائمًا."
+    }
+   ]
+  },
+  {
+   "title": "التحكم في سير البرنامج: الجمل الشرطية",
+   "html": "<pre class='code'>mark = int(input(&quot;الدرجة: &quot;))\nif mark &gt;= 90:\n    print(&quot;امتياز&quot;)\nelif mark &gt;= 50:\n    print(&quot;ناجح&quot;)\nelse:\n    print(&quot;راسب&quot;)\n\nstatus = &quot;ناجح&quot; if mark &gt;= 50 else &quot;راسب&quot;   # التعبير الشرطي</pre><p>القيم التي تعد خاطئة في الشروط: <span class='m'>0</span> و<span class='m'>\"\"</span> والقائمة الفارغة و<span class='m'>None</span>؛ وكل ما سواها صحيح.</p>",
+   "questions": [
+    {
+     "q": "الكلمة المستعملة في بايثون مقابل ⁦else if⁩:",
+     "options": [
+      "elseif",
+      "elif",
+      "else if",
+      "ifelse"
+     ],
+     "answer": 1,
+     "why": "elif."
+    }
+   ]
+  },
+  {
+   "title": "الحلقات والتكرار",
+   "html": "<pre class='code'>for i in range(1, 6):        # 1، 2، 3، 4، 5\n    print(i * i)\n\nfor ch in &quot;Python&quot;:          # المرور على حروف النص\n    print(ch)\n\nn = 1234; s = 0\nwhile n &gt; 0:\n    s += n % 10\n    n //= 10\nprint(s)                     # 10</pre><p><span class='m'>range(start, stop, step)</span> تتوقف قبل <span class='m'>stop</span>. و<span class='m'>break</span> يخرج من الحلقة، و<span class='m'>continue</span> ينتقل للدورة التالية. وللحلقة في بايثون جزء <span class='m'>else</span> يُنفذ إذا انتهت الحلقة دون <span class='m'>break</span>.</p>",
+   "questions": [
+    {
+     "q": "القيم التي تولدها ⁦range(2, 10, 3)⁩:",
+     "options": [
+      "2، 5، 8",
+      "2، 5، 8، 11",
+      "3، 6، 9",
+      "2، 3، 4"
+     ],
+     "answer": 0,
+     "why": "تبدأ من 2 بخطوة 3 وتتوقف قبل 10."
+    }
+   ]
+  },
+  {
+   "title": "النصوص ومعالجتها",
+   "html": "<pre class='code'>s = &quot;Almueed Platform&quot;\nprint(s[0], s[-1])       # A m\nprint(s[0:7])            # Almueed  (التقطيع: من 0 حتى 6)\nprint(s[::-1])           # قلب النص\nprint(s.upper(), s.lower(), len(s))\nprint(s.split())         # [&#x27;Almueed&#x27;, &#x27;Platform&#x27;]\nprint(&quot;-&quot;.join([&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]))   # a-b-c\nprint(s.replace(&quot;Platform&quot;, &quot;App&quot;))\nprint(f&quot;المعدل: {88.456:.2f}&quot;)      # f-string: المعدل: 88.46</pre><p>النصوص <b>غير قابلة للتعديل</b> (immutable): لا يمكن تغيير حرف في موضعه، وكل دالة تعيد نصًّا جديدًا.</p>",
+   "questions": [
+    {
+     "q": "ناتج ⁦\"engineer\"[1:4]⁩:",
+     "options": [
+      "eng",
+      "ngi",
+      "ngin",
+      "gin"
+     ],
+     "answer": 1,
+     "why": "الفهارس 1 و2 و3."
+    },
+    {
+     "q": "التعليمة ⁦s[0] = 'X'⁩ على نص ⁦s⁩ تؤدي إلى:",
+     "options": [
+      "تغيير أول حرف",
+      "خطأ لأن النص غير قابل للتعديل",
+      "إضافة ⁦X⁩ في البداية",
+      "لا شيء"
+     ],
+     "answer": 1,
+     "why": "TypeError."
+    }
+   ]
+  },
+  {
+   "title": "القوائم ومعالجتها",
+   "html": "<pre class='code'>marks = [70, 85, 92]\nmarks.append(60)          # إضافة في النهاية\nmarks.insert(0, 100)      # إضافة في موضع\nmarks.remove(85)          # حذف أول قيمة مطابقة\nlast = marks.pop()        # حذف آخر عنصر وإعادته\nmarks.sort()              # ترتيب تصاعدي في المكان نفسه\nprint(sum(marks), max(marks), len(marks))\n\nsquares = [x * x for x in range(1, 6)]           # [1, 4, 9, 16, 25]\nevens = [x for x in range(20) if x % 2 == 0]</pre><p>القائمة مرتبة وقابلة للتعديل، وتقبل أنواعًا مختلطة. و<b>الصف (tuple)</b> مثلها لكنه غير قابل للتعديل: <span class='m'>p = (3, 4)</span>. وإسناد قائمة إلى متغير آخر لا ينسخها، فكلاهما يشير إلى القائمة نفسها؛ وللنسخ نستعمل <span class='m'>copy()</span> أو <span class='m'>[:]</span>.</p>",
+   "questions": [
+    {
+     "q": "ناتج ⁦[x*2 for x in [1, 2, 3]]⁩:",
+     "options": [
+      "[1, 2, 3, 1, 2, 3]",
+      "[2, 4, 6]",
+      "[1, 4, 9]",
+      "6"
+     ],
+     "answer": 1,
+     "why": "تضاعف كل عنصر."
+    },
+    {
+     "q": "بعد ⁦a = [1, 2]; b = a; b.append(3)⁩ تصبح ⁦a⁩:",
+     "options": [
+      "[1, 2]",
+      "[1, 2, 3]",
+      "[3]",
+      "خطأ"
+     ],
+     "answer": 1,
+     "why": "⁦a⁩ و⁦b⁩ يشيران إلى القائمة نفسها."
+    }
+   ]
+  },
+  {
+   "title": "القواميس والمجموعات",
+   "html": "<pre class='code'>student = {&quot;name&quot;: &quot;Sara&quot;, &quot;stage&quot;: 2, &quot;gpa&quot;: 91.2}\nprint(student[&quot;name&quot;])\nstudent[&quot;dept&quot;] = &quot;CTE&quot;                 # إضافة مفتاح\nprint(student.get(&quot;phone&quot;, &quot;غير موجود&quot;))\nfor k, v in student.items():\n    print(k, v)\n\ns1 = {1, 2, 3}; s2 = {3, 4}\nprint(s1 | s2, s1 &amp; s2, s1 - s2)        # الاتحاد والتقاطع والفرق\nunique = set([1, 1, 2, 2, 3])           # {1, 2, 3}</pre><p>القاموس أزواج مفتاح وقيمة، والمفاتيح فريدة ومن نوع غير قابل للتعديل. والمجموعة غير مرتبة ولا تكرر عناصرها، وهي سريعة في فحص العضوية.</p>",
+   "questions": [
+    {
+     "q": "لإزالة التكرار من قائمة بسرعة نحولها إلى:",
+     "options": [
+      "tuple",
+      "dict",
+      "set",
+      "str"
+     ],
+     "answer": 2,
+     "why": "المجموعة لا تكرر العناصر."
+    }
+   ]
+  },
+  {
+   "title": "الدوال ومعاملاتها",
+   "html": "<pre class='code'>def area(r, pi=3.14159):        # معامل بقيمة افتراضية\n    return pi * r ** 2\n\nprint(area(2))\nprint(area(r=2, pi=3.14))       # معاملات مسماة\n\ndef total(*nums):               # عدد متغير من المعاملات\n    return sum(nums)\n\ndef info(**data):               # معاملات مسماة متغيرة\n    for k, v in data.items(): print(k, v)\n\nsquare = lambda x: x * x        # دالة مختصرة</pre><p>المتغيرات داخل الدالة <b>محلية</b>، وللوصول إلى متغير عام وتعديله نستعمل <span class='m'>global</span>. والدالة التي لا تكتب فيها <span class='m'>return</span> تعيد <span class='m'>None</span>.</p>",
+   "questions": [
+    {
+     "q": "ما الذي تعيده دالة لا تحتوي ⁦return⁩؟",
+     "options": [
+      "0",
+      "None",
+      "False",
+      "خطأ"
+     ],
+     "answer": 1,
+     "why": "None."
+    },
+    {
+     "q": "قيمة ⁦total(1, 2, 3)⁩ حسب التعريف في المحاضرة:",
+     "options": [
+      "(1, 2, 3)",
+      "6",
+      "3",
+      "خطأ"
+     ],
+     "answer": 1,
+     "why": "⁦*nums⁩ تجمع المعاملات في صف ثم ⁦sum⁩."
+    }
+   ]
+  },
+  {
+   "title": "الملفات والإدخال والإخراج، والتعامل مع المجلدات",
+   "html": "<pre class='code'>with open(&quot;marks.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f:   # يغلق الملف تلقائيًّا\n    f.write(&quot;Ali,85\\nSara,92\\n&quot;)\n\nwith open(&quot;marks.txt&quot;, encoding=&quot;utf-8&quot;) as f:\n    for line in f:\n        name, mark = line.strip().split(&quot;,&quot;)\n        print(name, int(mark))\n\nimport os\nprint(os.listdir(&quot;.&quot;))           # محتوى المجلد الحالي\nos.makedirs(&quot;reports&quot;, exist_ok=True)\nprint(os.path.exists(&quot;marks.txt&quot;))</pre><p>الأوضاع: <span class='m'>\"r\"</span> قراءة، <span class='m'>\"w\"</span> كتابة مع مسح المحتوى، <span class='m'>\"a\"</span> إضافة إلى النهاية، و<span class='m'>\"b\"</span> للملفات الثنائية. والأفضل دائمًا استعمال <span class='m'>with</span>.</p>",
+   "questions": [
+    {
+     "q": "فتح ملف بالوضع ⁦\"w\"⁩ وهو موجود يؤدي إلى:",
+     "options": [
+      "الإضافة إلى نهايته",
+      "مسح محتواه ثم الكتابة",
+      "خطأ",
+      "قراءته"
+     ],
+     "answer": 1,
+     "why": "⁦w⁩ يبدأ ملفًا فارغًا."
+    }
+   ]
+  },
+  {
+   "title": "معالجة الاستثناءات، والوحدات والحزم",
+   "html": "<pre class='code'>try:\n    n = int(input(&quot;عدد: &quot;))\n    print(100 / n)\nexcept ValueError:\n    print(&quot;أدخل عددًا صحيحًا&quot;)\nexcept ZeroDivisionError:\n    print(&quot;لا يمكن القسمة على صفر&quot;)\nelse:\n    print(&quot;تم بنجاح&quot;)\nfinally:\n    print(&quot;انتهى&quot;)\n\nimport math\nfrom random import randint\nprint(math.sqrt(16), randint(1, 6))</pre><p>نرفع استثناءً بأنفسنا بـ <span class='m'>raise ValueError(\"...\")</span>. والوحدة (module) ملف <span class='m'>.py</span> فيه دوال وأصناف، والحزمة (package) مجلد وحدات. وتثبيت الحزم الخارجية بالأداة <span class='m'>pip install numpy</span>.</p>",
+   "questions": [
+    {
+     "q": "الجزء الذي يُنفذ دائمًا سواء حدث استثناء أم لا:",
+     "options": [
+      "except",
+      "else",
+      "finally",
+      "try"
+     ],
+     "answer": 2,
+     "why": "finally."
+    }
+   ]
+  },
+  {
+   "title": "البرمجة الكيانية: الأصناف والكائنات والوراثة وتعدد الأشكال",
+   "html": "<pre class='code'>class Device:\n    count = 0                         # متغير صنف مشترك\n    def __init__(self, name, power):  # الباني\n        self.name = name              # متغيرات الكائن\n        self.power = power\n        Device.count += 1\n    def info(self):\n        return f&quot;{self.name}: {self.power} W&quot;\n\nclass Sensor(Device):                 # الوراثة\n    def __init__(self, name, power, unit):\n        super().__init__(name, power)\n        self.unit = unit\n    def info(self):                   # إعادة تعريف (تعدد الأشكال)\n        return super().info() + f&quot; [{self.unit}]&quot;\n\nfor d in [Device(&quot;Router&quot;, 12), Sensor(&quot;DHT22&quot;, 1, &quot;°C&quot;)]:\n    print(d.info())</pre><p><span class='m'>self</span> يشير إلى الكائن نفسه. والتغليف في بايثون اصطلاحي: الاسم الذي يبدأ بشرطة سفلية <span class='m'>_x</span> للاستعمال الداخلي، وبشرطتين <span class='m'>__x</span> يُغير اسمه داخليًّا لحمايته من الوصول المباشر.</p>",
+   "questions": [
+    {
+     "q": "الدالة التي تُستدعى تلقائيًّا عند إنشاء كائن:",
+     "options": [
+      "__str__",
+      "__init__",
+      "⁦__new__⁩ فقط",
+      "create"
+     ],
+     "answer": 1,
+     "why": "الباني."
+    },
+    {
+     "q": "⁦super().__init__()⁩ تستعمل لـ:",
+     "options": [
+      "حذف الصنف الأب",
+      "استدعاء باني الصنف الأب",
+      "إنشاء صنف جديد",
+      "نسخ الكائن"
+     ],
+     "answer": 1,
+     "why": "لإكمال تهيئة الجزء الموروث."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "ناتج 2 ** 3 ** 2 في بايثون:",
+   "options": [
+    "64",
+    "512",
+    "36",
+    "12"
+   ],
+   "answer": 1,
+   "why": "الأس يُقيَّم من اليمين: 3² = 9 ثم 2⁹."
+  },
+  {
+   "q": "ناتج 10 / 4:",
+   "options": [
+    "2",
+    "2.5",
+    "2.0",
+    "3"
+   ],
+   "answer": 1,
+   "why": "القسمة / حقيقية دائمًا."
+  },
+  {
+   "q": "ناتج ⁦len([1, [2, 3], 4])⁩:",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ],
+   "answer": 1,
+   "why": "القائمة الداخلية عنصر واحد."
+  },
+  {
+   "q": "أي الأنواع الآتية غير قابل للتعديل؟",
+   "options": [
+    "list",
+    "dict",
+    "tuple",
+    "set"
+   ],
+   "answer": 2,
+   "why": "الصف."
+  },
+  {
+   "q": "ناتج ⁦\"ab\" * 3⁩:",
+   "options": [
+    "ab3",
+    "ababab",
+    "خطأ",
+    "aabb"
+   ],
+   "answer": 1,
+   "why": "تكرار النص."
+  },
+  {
+   "q": "ناتج {1, 2, 3} & {2, 3, 4}:",
+   "options": [
+    "{1, 4}",
+    "{2, 3}",
+    "{1, 2, 3, 4}",
+    "{}"
+   ],
+   "answer": 1,
+   "why": "التقاطع."
+  },
+  {
+   "q": "⁦d = {\"a\": 1};⁩ ناتج ⁦d.get(\"b\", 0)⁩:",
+   "options": [
+    "خطأ",
+    "None",
+    "0",
+    "b"
+   ],
+   "answer": 2,
+   "why": "القيمة الافتراضية."
+  },
+  {
+   "q": "الاستثناء الناتج عن ⁦int(\"abc\")⁩:",
+   "options": [
+    "TypeError",
+    "ValueError",
+    "NameError",
+    "IndexError"
+   ],
+   "answer": 1,
+   "why": "قيمة غير صالحة للتحويل."
+  },
+  {
+   "q": "ناتج ⁦list(range(5))[-2]⁩:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "خطأ"
+   ],
+   "answer": 1,
+   "why": "[0, 1, 2, 3, 4] والعنصر قبل الأخير 3."
+  },
+  {
+   "q": "لفتح ملف للإضافة إلى نهايته نستعمل الوضع:",
+   "options": [
+    "r",
+    "w",
+    "a",
+    "x"
+   ],
+   "answer": 2,
+   "why": "append."
+  },
+  {
+   "q": "الكلمة المستعملة لتعريف دالة:",
+   "options": [
+    "function",
+    "def",
+    "func",
+    "⁦lambda⁩ فقط"
+   ],
+   "answer": 1,
+   "why": "def."
+  },
+  {
+   "q": "في الصنف، المعامل الأول لكل دالة كائن يكون عادة:",
+   "options": [
+    "this",
+    "self",
+    "cls",
+    "obj"
+   ],
+   "answer": 1,
+   "why": "اصطلاح بايثون."
+  },
+  {
+   "q": "ناتج ⁦\"Python\"[::-1]⁩:",
+   "options": [
+    "Python",
+    "nohtyP",
+    "P",
+    "خطأ"
+   ],
+   "answer": 1,
+   "why": "قلب النص."
+  },
+  {
+   "q": "الأمر لتثبيت حزمة خارجية:",
+   "options": [
+    "import install",
+    "pip install",
+    "python get",
+    "add package"
+   ],
+   "answer": 1,
+   "why": "pip."
+  }
+ ],
+ "terms": []
+}

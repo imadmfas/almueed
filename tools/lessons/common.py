@@ -1,5 +1,5 @@
 import json, pathlib
-OUT = pathlib.Path("/home/claude/almueed/data/courses")
+OUT = pathlib.Path(__file__).resolve().parents[2] / "data" / "courses"
 
 import re
 SUB = {"Th": "ₜₕ", "N": "ₙ", "L": "ₗ", "max": "ₘₐₓ", "T": "ₜ", "s": "ₛ", "p": "ₚ", "x": "ₓ", "avg": "ₐᵥ₉", "m": "ₘ", "ph": "ₚₕ", "ref": "ref", "clk": "clk", "A": "A", "B": "B"}
