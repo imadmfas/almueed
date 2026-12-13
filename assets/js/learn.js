@@ -777,7 +777,7 @@ export async function qualityView() {
   X.view(`${X.pagenav('#/services', 'الخدمات')}<h1>مركز الجودة والمزامنة</h1>
   <p class="meta">كل رقم هنا محسوب من الملفات التي يقرؤها الموقع فعلًا، ويُعاد حسابه مع كل مزامنة.</p>
   ${ST ? coverageHtml(ST) : '<p>لم تُجرَ مزامنة بعد.</p>'}
-  <section class="panel"><h2>سجل المزامنة</h2>${H?.imports?.length ? `<ol class="mini">${H.imports.slice().reverse().slice(0, 15).map(i => `<li><b>${i.kind === 'rollback' ? 'تراجع إلى' : 'استيراد'} ${esc(i.snapshot_id)}</b><small>${fdate(i.at)} · ${nf(i.rows)} صفًّا · جديد ${nf(i.rows_added)} · معدَّل ${nf(i.rows_changed)} · مسحوب ${nf(i.rows_withdrawn)} · روابط الشروح ${nf(i.links_after)}</small></li>`).join('')}</ol>` : '<p class="meta">لا سجل بعد.</p>'}</section>
+  <section class="panel"><h2>سجل المزامنة</h2>${H?.imports?.length ? `<ol class="mini">${H.imports.slice().reverse().slice(0, 15).map(i => `<li><b>${{ rollback: 'تراجع إلى', rebuild: 'إعادة بناء' }[i.kind] || 'استيراد'} ${esc(i.snapshot_id)}</b><small>${fdate(i.at)} · ${nf(i.rows)} صفًّا · جديد ${nf(i.rows_added)} · معدَّل ${nf(i.rows_changed)} · مسحوب ${nf(i.rows_withdrawn)} · روابط الشروح ${nf(i.links_after)}</small></li>`).join('')}</ol>` : '<p class="meta">لا سجل بعد.</p>'}</section>
   <section class="panel"><h2>جودة الشروح</h2><ul class="mini">
     <li><b>${nf(qt.courses)} ملف شرح، ${nf(qt.lectures)} محاضرة، ${nf(qt.questions)} سؤالًا</b><small>مفاتيح الإجابات كلها صالحة الترقيم</small></li>
     <li><b>${nf(qt.brief_lectures)} محاضرة موجزة (أقل من 120 كلمة)</b><small>و${nf(qt.detailed_lectures)} مفصلة (300 كلمة فأكثر)</small></li>
