@@ -2661,85 +2661,147 @@
 "w": "1",
 "t": "MODULATION AND DEMODULATION: Forms of Amplitude Modulation , Methods of Amplitude Modulation",
 "k": "theoretical",
-"id": "b36d81b2471c"
+"id": "b36d81b2471c",
+"L": [
+"analog-communications",
+0
+]
 },
 {
 "w": "2",
 "t": "Carrier Wave, Radio Frequency Spectrum, Sound, Radio Broadcasting",
 "k": "theoretical",
-"id": "d1221e13b7ce"
+"id": "d1221e13b7ce",
+"L": [
+"analog-communications",
+0
+]
 },
 {
 "w": "3",
 "t": "Need for Modulation,",
 "k": "theoretical",
-"id": "b8aebf5584f3"
+"id": "b8aebf5584f3",
+"L": [
+"analog-communications",
+1
+]
 },
 {
 "w": "4",
 "t": "Methods of Modulation:",
 "k": "theoretical",
-"id": "a3f9790d757b"
+"id": "a3f9790d757b",
+"L": [
+"analog-communications",
+1
+]
 },
 {
 "w": "5",
 "t": "Amplitude Modulation Percent Modulation, Upper and Lower Sidebands,",
 "k": "theoretical",
-"id": "7660851ca308"
+"id": "7660851ca308",
+"L": [
+"analog-communications",
+2
+]
 },
 {
 "w": "6",
 "t": "Mathematical Analysis of a Modulated Carrier Wave. Power Relation in an AM Wave,",
 "k": "theoretical",
-"id": "fb96c2324dcb"
+"id": "fb96c2324dcb",
+"L": [
+"analog-communications",
+3
+]
 },
 {
 "w": "8",
 "t": "Modulating Amplifier Circuit: AM- Transmitter",
 "k": "theoretical",
-"id": "147afc22b04c"
+"id": "147afc22b04c",
+"L": [
+"analog-communications",
+4
+]
 },
 {
 "w": "9",
 "t": "Radio Receiver Essential Parameter",
 "k": "theoretical",
-"id": "811578f74f28"
+"id": "811578f74f28",
+"L": [
+"analog-communications",
+5
+]
 },
 {
 "w": "10",
 "t": "Generation of SSB, DSB-SC Balanced Modulators :(Cowan &Ring ) Demodulation of AM Signal: AM-Detector (Envelope & Synchronous",
 "k": "theoretical",
-"id": "f39aa88b0413"
+"id": "f39aa88b0413",
+"L": [
+"analog-communications",
+6
+]
 },
 {
 "w": "11",
 "t": "Frequency Modulation: Modulation Index, Deviation Ratio , Percent Modulation, FM Side bands FM Receiver :FM Discriminator (Foster –Seeley &Ratio Detector),",
 "k": "theoretical",
-"id": "de4304ec8a7f"
+"id": "de4304ec8a7f",
+"L": [
+"analog-communications",
+7
+]
 },
 {
 "w": "12",
 "t": "Modulation Index and Number of Side bands, Demodulation or Detection, Comparison between AM and FM, The Four Fields of FM",
 "k": "theoretical",
-"id": "1d6cf2527ff7"
+"id": "1d6cf2527ff7",
+"L": [
+"analog-communications",
+8
+]
 },
 {
 "w": "13",
 "t": "FM Generation (Direct& Indirect Method)",
 "k": "theoretical",
-"id": "20a28ea6bdae"
+"id": "20a28ea6bdae",
+"L": [
+"analog-communications",
+8
+]
 },
 {
 "w": "14",
 "t": "Phase modulation (PM) Definition",
 "k": "theoretical",
-"id": "e3a89bfc4422"
+"id": "e3a89bfc4422",
+"L": [
+"analog-communications",
+9
+]
 },
 {
 "w": "15",
 "t": "PM equation and PM wave forms",
 "k": "theoretical",
-"id": "c7ee331e3c11"
+"id": "c7ee331e3c11",
+"L": [
+"analog-communications",
+9
+]
+}
+],
+"lessons": [
+{
+"id": "analog-communications",
+"title": "الاتصالات التناظرية"
 }
 ]
 },
@@ -3059,85 +3121,147 @@
 "w": "1",
 "t": "Complex Numbers. Polar Form of Complex Numbers. Powers and Roots. Complex variables.",
 "k": "theoretical",
-"id": "ce4d8854948c"
+"id": "ce4d8854948c",
+"L": [
+"adv-eng-math",
+0
+]
 },
 {
 "w": "2",
 "t": "Complex Function. Derivative. Analytic Function. Cauchy–Riemann and Laplace’s Equation.",
 "k": "theoretical",
-"id": "72eef2f4cc4f"
+"id": "72eef2f4cc4f",
+"L": [
+"adv-eng-math",
+1
+]
 },
 {
 "w": "3",
 "t": "Exponential, Trigonometric and Hyperbolic Functions. Euler’s Formula. Logarithm.",
 "k": "theoretical",
-"id": "a1a3f1f260ac"
+"id": "a1a3f1f260ac",
+"L": [
+"adv-eng-math",
+2
+]
 },
 {
 "w": "4",
 "t": "Line Integral in the Complex Plane. Cauchy’s Integral Formula. Derivatives of Analytic Functions",
 "k": "theoretical",
-"id": "147d372bc433"
+"id": "147d372bc433",
+"L": [
+"adv-eng-math",
+3
+]
 },
 {
 "w": "5",
 "t": "Power Series. Functions Given by Power Series.",
 "k": "theoretical",
-"id": "840861fb3bc1"
+"id": "840861fb3bc1",
+"L": [
+"adv-eng-math",
+4
+]
 },
 {
 "w": "6",
 "t": "Fourier Series. Arbitrary Period. Even and Odd Functions. Fourier Analysis for Periodic Functions. Fourier series Formula of a function. Differentiation and Integration of Fourier Series",
 "k": "theoretical",
-"id": "a203780568b9"
+"id": "a203780568b9",
+"L": [
+"adv-eng-math",
+5
+]
 },
 {
 "w": "7",
 "t": "Laplace Transform. Transforms of Derivatives and Integrals. Table of Laplace Transforms. inverse Laplace transform",
 "k": "theoretical",
-"id": "e1a6b784101b"
+"id": "e1a6b784101b",
+"L": [
+"adv-eng-math",
+6
+]
 },
 {
 "w": "9",
 "t": "First-Order ODEs. Separable ODEs. Exact ODEs. Integrating Factors. Linear ODEs. Bernoulli Equation. Population Dynamics.",
 "k": "theoretical",
-"id": "c144df40ee7c"
+"id": "c144df40ee7c",
+"L": [
+"adv-eng-math",
+7
+]
 },
 {
 "w": "10",
 "t": "Second-Order Linear ODEs. Homogeneous. Homogeneous with Constant Coefficients.",
 "k": "theoretical",
-"id": "44fddb1cc900"
+"id": "44fddb1cc900",
+"L": [
+"adv-eng-math",
+8
+]
 },
 {
 "w": "11",
 "t": "Nonhomogeneous ODEs. Solution by Variation of Parameters.",
 "k": "theoretical",
-"id": "657a2b052e01"
+"id": "657a2b052e01",
+"L": [
+"adv-eng-math",
+9
+]
 },
 {
 "w": "12",
 "t": "Higher Order Linear ODEs. Homogeneous Linear ODEs. Homogeneous Linear ODEs with Constant Coefficients. Nonhomogeneous Linear ODEs.",
 "k": "theoretical",
-"id": "06add4e6ad5a"
+"id": "06add4e6ad5a",
+"L": [
+"adv-eng-math",
+9
+]
 },
 {
 "w": "13",
 "t": "Power Series solution of ODE.",
 "k": "theoretical",
-"id": "356d5dfa052f"
+"id": "356d5dfa052f",
+"L": [
+"adv-eng-math",
+10
+]
 },
 {
 "w": "14",
 "t": "Fourier Series solution of ODE.",
 "k": "theoretical",
-"id": "6708e851eb79"
+"id": "6708e851eb79",
+"L": [
+"adv-eng-math",
+10
+]
 },
 {
 "w": "15",
 "t": "Laplace Transform solution of ODE.",
 "k": "theoretical",
-"id": "282448222758"
+"id": "282448222758",
+"L": [
+"adv-eng-math",
+10
+]
+}
+],
+"lessons": [
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة"
 }
 ]
 },

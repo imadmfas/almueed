@@ -1166,5 +1166,123 @@
    "المراحل الإنتاجية",
    "الوحدات التالفة"
   ]
+ ],
+ "adv-eng-math": [
+  [
+   "complex numbers",
+   "polar form",
+   "powers and roots",
+   "complex variables"
+  ],
+  [
+   "complex function",
+   "analytic",
+   "cauchy–riemann",
+   "cauchy-riemann",
+   "laplace’s equation"
+  ],
+  [
+   "exponential, trigonometric",
+   "hyperbolic",
+   "euler",
+   "logarithm"
+  ],
+  [
+   "line integral",
+   "cauchy’s integral",
+   "derivatives of analytic"
+  ],
+  [
+   "power series. functions given by power series",
+   "functions given by power series"
+  ],
+  [
+   "fourier series. arbitrary period",
+   "arbitrary period",
+   "even and odd functions",
+   "fourier analysis"
+  ],
+  [
+   "laplace transform. transforms",
+   "table of laplace",
+   "inverse laplace"
+  ],
+  [
+   "first-order",
+   "separable",
+   "exact odes",
+   "integrating factor",
+   "bernoulli",
+   "population"
+  ],
+  [
+   "second-order",
+   "homogeneous with constant"
+  ],
+  [
+   "nonhomogeneous odes. solution by variation",
+   "variation of parameters",
+   "higher order linear"
+  ],
+  [
+   "power series solution",
+   "fourier series solution",
+   "laplace transform solution"
+  ]
+ ],
+ "analog-communications": [
+  [
+   "modulation and demodulation",
+   "carrier wave",
+   "radio frequency spectrum",
+   "sound, radio broadcasting"
+  ],
+  [
+   "need for modulation",
+   "methods of modulation"
+  ],
+  [
+   "amplitude modulation percent",
+   "sidebands",
+   "upper and lower"
+  ],
+  [
+   "mathematical analysis",
+   "power relation"
+  ],
+  [
+   "modulating amplifier",
+   "transmitter"
+  ],
+  [
+   "radio receiver",
+   "receiver essential"
+  ],
+  [
+   "ssb",
+   "dsb-sc",
+   "balanced modulator",
+   "detector",
+   "envelope"
+  ],
+  [
+   "frequency modulation: modulation index",
+   "deviation ratio",
+   "fm side bands",
+   "discriminator",
+   "foster"
+  ],
+  [
+   "comparison between am and fm",
+   "fm generation",
+   "direct& indirect",
+   "four fields of fm",
+   "modulation index and number of side bands"
+  ],
+  [
+   "phase modulation",
+   "pm equation",
+   "pm wave"
+  ]
  ]
 }

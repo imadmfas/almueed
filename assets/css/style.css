@@ -235,3 +235,9 @@ pre.code{direction:ltr;text-align:left;background:#14233c;color:#f7f3ea;border-r
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media (max-width:600px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tabs button{white-space:nowrap;flex:none}.course-head{align-items:flex-start}.course-head h1{font-size:1.6rem}}
 .dash-grid{margin-top:18px}
+.flash{position:relative;min-height:190px;border-radius:18px;cursor:pointer;perspective:1000px;margin:10px 0}
+.flash>div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;padding:18px;border-radius:18px;border:1px solid var(--line);backface-visibility:hidden;transition:transform .5s;font-size:1.1rem}
+.flash .front{background:var(--card)}.flash .front small{color:var(--muted);font-size:.8rem}
+.flash .back{background:var(--surface-2);transform:rotateY(180deg)}
+.flash.flipped .front{transform:rotateY(180deg)}.flash.flipped .back{transform:rotateY(360deg)}
+@media (max-width:600px){.tutor{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;top:56px;margin-inline:-18px;padding-inline:18px}.tutor button{flex:none;white-space:nowrap}}

@@ -402,7 +402,7 @@ export async function topicView(pid, oid, k) {
   </section>
   ${lec ? `<div class="tutor" id="tutor">
       <button data-m="explain" class="on">الشرح</button><button data-m="simple">بإيجاز</button><button data-m="example">أعطني مثالًا</button><button data-m="summary">لخّص</button>
-      <button data-m="terms">المصطلحات</button><button data-m="quiz">اختبرني</button><button data-m="harder">تمرين أصعب</button><button data-m="examprep">جهزني للامتحان</button>
+      <button data-m="listen">استمع</button><button data-m="cards">بطاقات</button><button data-m="terms">المصطلحات</button><button data-m="quiz">اختبرني</button><button data-m="harder">تمرين أصعب</button><button data-m="examprep">جهزني للامتحان</button>
       <button data-m="ai" class="ai">اشرح بالعراقي / حاورني</button></div>
     <section class="panel"><div id="tb"></div></section>`
     : `<section class="panel gap"><h2>الشرح</h2><p>لم يُكتب بعد شرح لهذه المفردة في المعيد${c.lessons ? '، مع أن للمقرر شرحًا لمفردات أخرى' : ''}. المفردة أعلاه نص رسمي من الوثيقة، ولن نولّد لها شرحًا غير مراجَع.</p>
@@ -434,12 +434,46 @@ export async function topicView(pid, oid, k) {
       quizBox(tb, qs, pct => record(pct), { title: 'اختبر فهمك للمفردة' }); tb.insertAdjacentHTML('afterbegin', labelGen); },
     harder: () => { const pool = L.quiz.concat(L.lectures.filter((_, j) => j !== w.L[1]).flatMap(l => l.questions || [])); const qs = shuffle(pool).slice(0, 4);
       quizBox(tb, qs, pct => { award(Math.round(pct / 10)); save(); }, { title: 'تمارين من بنك المقرر' }); tb.insertAdjacentHTML('afterbegin', labelGen); },
+    listen: () => {
+      const text = [lec.title, ...[...tmp.querySelectorAll('p, li, h4')].map(e => e.textContent)].join('. ').replace(/\s+/g, ' ');
+      const ok = 'speechSynthesis' in window;
+      const voices = ok ? speechSynthesis.getVoices().filter(v => /^ar/i.test(v.lang)) : [];
+      tb.innerHTML = `${labelGen}<h2>استمع إلى الشرح</h2>${ok ? `<p class="meta">يقرأ متصفحك الشرح بصوته العربي المثبت على جهازك، دون أي خدمة خارجية.${voices.length ? '' : ' لم نجد صوتًا عربيًّا مثبتًا في جهازك؛ قد تُقرأ النصوص بصوت آخر، ويمكنك تثبيت الصوت العربي من إعدادات النظام.'}</p>
+        <div class="row-links"><button class="btn small" id="sp">▶ تشغيل</button><button class="btn ghost small" id="pa">⏸ إيقاف مؤقت</button><button class="btn ghost small" id="st">■ إيقاف</button>
+        <label class="meta">السرعة <select id="rt"><option>0.8</option><option selected>1</option><option>1.2</option></select></label></div>` : '<p>متصفحك لا يدعم القراءة الصوتية.</p>'}`;
+      if (!ok) return;
+      document.getElementById('sp').onclick = () => {
+        if (speechSynthesis.paused) return speechSynthesis.resume();
+        speechSynthesis.cancel();
+        text.match(/[^.؟!]{1,220}[.؟!]?/g).forEach(ch => { const u = new SpeechSynthesisUtterance(ch); u.lang = 'ar-SA'; if (voices[0]) u.voice = voices[0]; u.rate = +document.getElementById('rt').value; speechSynthesis.speak(u); });
+        if (!t.listened) { t.listened = today(); award(3); save(); }
+      };
+      document.getElementById('pa').onclick = () => speechSynthesis.pause();
+      document.getElementById('st').onclick = () => speechSynthesis.cancel();
+    },
+    cards: () => {
+      const qs = (lec.questions || []).concat(shuffle(L.quiz).slice(0, 3));
+      if (!qs.length) { tb.innerHTML = '<p class="meta">لا بطاقات لهذه المفردة بعد.</p>'; return; }
+      let k = 0, knew = 0;
+      const draw = () => {
+        if (k >= qs.length) { tb.innerHTML = `${labelGen}<h2>انتهت البطاقات</h2><p>عرفت ${knew} من ${qs.length}.</p><button class="btn small" id="again">أعد البطاقات</button>`; t.cards = { knew, of: qs.length, d: today() }; award(knew); save(); document.getElementById('again').onclick = () => modes.cards(); return; }
+        const q = qs[k];
+        tb.innerHTML = `${labelGen}<h2>بطاقات المراجعة <small class="meta">${k + 1} من ${qs.length}</small></h2>
+          <div class="flash" id="fl" tabindex="0" role="button" aria-label="اقلب البطاقة"><div class="front">${esc(q.q)}<small>انقر لترى الإجابة</small></div><div class="back"><b><bdi>${esc(q.options[q.answer])}</bdi></b><p>${esc(q.why)}</p></div></div>
+          <div class="row-links"><button class="btn small" id="y" disabled>عرفتها</button><button class="btn ghost small" id="n" disabled>لم أعرفها</button></div>`;
+        const fl = document.getElementById('fl'); const flip = () => { fl.classList.add('flipped'); document.getElementById('y').disabled = document.getElementById('n').disabled = false; };
+        fl.onclick = flip; fl.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } };
+        document.getElementById('y').onclick = () => { knew++; k++; draw(); };
+        document.getElementById('n').onclick = () => { qs.push(q); k++; if (qs.length > 30) qs.length = 30; draw(); };
+      };
+      draw();
+    },
     examprep: () => { location.hash = `#/my/c/${pid}/${oid}/exam`; },
     ai: () => { tb.innerHTML = `<h2>المعيد الذكي (المحاورة الحرة)</h2><p>الشرح باللهجة العراقية، والمحاورة الحرة، وتصحيح إجاباتك المكتوبة، تحتاج نموذج ذكاء اصطناعي. هذه الخدمة لم تُفعَّل بعد لأن المنصة لا تشغّل خدمة مدفوعة دون موافقة صاحبها.</p>
       <p>إلى حين تفعيلها: استعمل الأدوات أعلاه، أو اطرح سؤالك على الزملاء والأساتذة في المنتدى.</p><a class="btn small" href="#/forum">اسأل في المنتدى</a>`; },
   };
   const tutor = document.getElementById('tutor');
-  const go = m => { tutor.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.m === m)); modes[m](); tb.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go)); };
+  const go = m => { if (m !== 'listen' && 'speechSynthesis' in window) speechSynthesis.cancel(); tutor.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.m === m)); modes[m](); tb.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go)); };
   tutor.querySelectorAll('button').forEach(b => b.onclick = () => go(b.dataset.m));
   go('explain');
 }
