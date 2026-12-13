@@ -1,0 +1,168 @@
+{
+ "id": "visual-basic-intro",
+ "title": "البرمجة 1: الأنظمة العددية والخوارزميات وVisual Basic",
+ "icon": "🖥️",
+ "summary": "مقدمة البرمجة: الأنظمة العددية، والخوارزميات والمخططات الانسيابية، ولغة Visual Basic وبيئتها والبرمجة بالأحداث، والمتغيرات والشروط، والحلقات وأمثلة هندسية.",
+ "kind": "syllabus",
+ "lectures": [
+  {
+   "title": "الأنظمة العددية والخوارزميات والمخططات الانسيابية",
+   "html": "<p>التحويل من العشري إلى الثنائي بالقسمة المتكررة على 2 وأخذ الباقي من الأسفل إلى الأعلى، ومن الثنائي إلى العشري بجمع قوى 2.</p> <div class='ex'>13 = 1101₂ لأن <span class='m'>8 + 4 + 0 + 1 = 13</span>.</div> <p>الخوارزمية خطوات مرتبة لحل مسألة، والمخطط الانسيابي تمثيلها بالرموز: البداية والنهاية (شكل بيضوي)، والإدخال والإخراج (متوازي أضلاع)، والمعالجة (مستطيل)، والقرار (معين)، والأسهم لاتجاه التنفيذ.</p>",
+   "questions": [
+    {
+     "q": "رمز القرار في المخطط الانسيابي:",
+     "options": [
+      "مستطيل",
+      "معين",
+      "بيضوي",
+      "دائرة"
+     ],
+     "answer": 1,
+     "why": "Decision."
+    }
+   ]
+  },
+  {
+   "title": "لغة Visual Basic: البيئة والنماذج والأدوات",
+   "html": "<p>⁦Visual Basic⁩ لغة موجهة بالأحداث: نصمم نموذجًا ⁦(Form)⁩ بأدوات (زر، ومربع نص، وعنوان)، ونكتب شفرة تنفذ عند حدث مثل النقر. والنافذة تضم صندوق الأدوات ونافذة الخصائص ومستكشف المشروع ومحرر الشفرة.</p> <pre class='code' dir='ltr'>Private Sub btnHello_Click(sender As Object, e As EventArgs) Handles btnHello.Click lblMsg.Text = \"Hello, \" &amp; txtName.Text End Sub</pre> <p class='meta'>الأمثلة بصيغة ⁦VB.NET⁩؛ وإن اعتمد المختبر ⁦Visual Basic 6⁩ فالأفكار نفسها مع فروق صياغية بسيطة.</p>",
+   "questions": [
+    {
+     "q": "البرمجة الموجهة بالأحداث تعني:",
+     "options": [
+      "تنفيذ الشفرة عند وقوع حدث كالنقر",
+      "تنفيذ من البداية للنهاية دائمًا",
+      "لا شفرة",
+      "رسم فقط"
+     ],
+     "answer": 0,
+     "why": "Event-driven."
+    }
+   ]
+  },
+  {
+   "title": "المتغيرات والعمليات والشروط",
+   "html": "<pre class='code' dir='ltr'>Dim a As Double = Val(txtA.Text) Dim b As Double = Val(txtB.Text) Dim avg As Double = (a + b) / 2 If avg &gt;= 50 Then lblResult.Text = \"Pass\" Else lblResult.Text = \"Fail\" End If</pre> <p>الأنواع: ⁦Integer⁩ و⁦Double⁩ و⁦String⁩ و⁦Boolean⁩. ومعامل ربط النصوص <code>&amp;</code>. و<code>Select Case</code> بديل لسلسلة ⁦If⁩ الطويلة.</p>",
+   "questions": [
+    {
+     "q": "معامل ربط النصوص في ⁦VB⁩:",
+     "options": [
+      "+ فقط",
+      "&",
+      "*",
+      "%"
+     ],
+     "answer": 1,
+     "why": "Concatenation."
+    }
+   ]
+  },
+  {
+   "title": "الحلقات وأمثلة هندسية",
+   "html": "<pre class='code' dir='ltr'>Dim s As Double = 0 For i As Integer = 1 To 10 s = s + i ^ 2 Next lblSum.Text = s.ToString() ' area of a circle for several radii For r As Double = 1 To 5 Step 0.5 lstOut.Items.Add(r &amp; \" -&gt; \" &amp; Math.PI * r ^ 2) Next</pre> <p>و<code>Do While ... Loop</code> عندما لا يعرف عدد التكرارات مسبقًا.</p>",
+   "questions": [
+    {
+     "q": "حلقة ⁦For⁩ مع ⁦Step 0.5⁩ من 1 إلى 5 تنفذ:",
+     "options": [
+      "9 مرات",
+      "5 مرات",
+      "10 مرات",
+      "4 مرات"
+     ],
+     "answer": 0,
+     "why": "1, 1.5, ..., 5."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "العدد الثنائي 1010 بالعشري:",
+   "options": [
+    "10",
+    "12",
+    "8",
+    "5"
+   ],
+   "answer": 0,
+   "why": "8 + 2."
+  },
+  {
+   "q": "العشري 6 بالثنائي:",
+   "options": [
+    "110",
+    "101",
+    "011",
+    "111"
+   ],
+   "answer": 0,
+   "why": "4 + 2."
+  },
+  {
+   "q": "رمز الإدخال والإخراج في المخطط:",
+   "options": [
+    "متوازي أضلاع",
+    "معين",
+    "مستطيل",
+    "بيضوي"
+   ],
+   "answer": 0,
+   "why": "I/O."
+  },
+  {
+   "q": "نافذة تغيير لون الزر وحجمه:",
+   "options": [
+    "الخصائص",
+    "الشفرة",
+    "المستكشف",
+    "الإخراج"
+   ],
+   "answer": 0,
+   "why": "Properties."
+  },
+  {
+   "q": "⁦Val(txt.Text)⁩ تستعمل لـ:",
+   "options": [
+    "تحويل النص إلى رقم",
+    "طباعة",
+    "حذف",
+    "تكرار"
+   ],
+   "answer": 0,
+   "why": "Conversion."
+  },
+  {
+   "q": "بديل سلسلة ⁦If⁩ الطويلة:",
+   "options": [
+    "Select Case",
+    "For",
+    "Dim",
+    "Sub"
+   ],
+   "answer": 0,
+   "why": "Select Case."
+  },
+  {
+   "q": "⁦Do While⁩ مناسبة عندما:",
+   "options": [
+    "لا يعرف عدد التكرارات مسبقًا",
+    "العدد معروف دائمًا",
+    "لا تكرار",
+    "للرسم"
+   ],
+   "answer": 0,
+   "why": "Indefinite loop."
+  },
+  {
+   "q": "المتغير المناسب لقيمة كسرية:",
+   "options": [
+    "Integer",
+    "Double",
+    "Boolean",
+    "String"
+   ],
+   "answer": 1,
+   "why": "Floating point."
+  }
+ ],
+ "terms": []
+}

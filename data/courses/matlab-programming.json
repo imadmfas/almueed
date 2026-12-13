@@ -1,0 +1,202 @@
+{
+ "id": "matlab-programming",
+ "title": "البرمجة بلغة MATLAB",
+ "icon": "🧮",
+ "summary": "البرمجة بلغة MATLAB: البيئة والأوامر، والمصفوفات والعمليات العنصرية والأنظمة الخطية، والإحصاء والحسابات الهندسية، والشروط والحلقات، والدوال المعرفة، والرسم ثنائي الأبعاد.",
+ "kind": "syllabus",
+ "lectures": [
+  {
+   "title": "بيئة MATLAB والأوامر الأساسية",
+   "html": "<p>نوافذ ⁦MATLAB⁩: الأوامر، ومساحة العمل، والمحرر، والمجلد الحالي. الفاصلة المنقوطة في نهاية السطر تمنع عرض النتيجة، و<code>%</code> للتعليق، و<code>clc</code> و<code>clear</code> و<code>help</code>.</p> <pre class='code' dir='ltr'>x = 5; % assign, no echo y = sqrt(x) + exp(-x) format long; pi who % list variables</pre>",
+   "questions": [
+    {
+     "q": "الفاصلة المنقوطة في نهاية سطر ⁦MATLAB⁩:",
+     "options": [
+      "تعليق",
+      "تمنع عرض النتيجة",
+      "خطأ",
+      "تنهي البرنامج"
+     ],
+     "answer": 1,
+     "why": "Suppress output."
+    }
+   ]
+  },
+  {
+   "title": "المصفوفات والمتجهات والعمليات عليها",
+   "html": "<pre class='code' dir='ltr'>v = 0:0.5:2; % [0 0.5 1 1.5 2] w = linspace(0, 1, 5); A = [1 2; 3 4]; B = A'; % transpose C = A * B; % matrix product D = A .* B; % element-wise x = A \\ [5; 6]; % solve A*x = b A(2, :) % second row</pre> <p>الفرق مهم بين الضرب المصفوفي <code>*</code> والعنصري <code>.*</code>، وكذلك <code>.^</code> و<code>./</code>. والحل الأمثل لنظام خطي بالقسمة اليسرى <code>\\</code>.</p>",
+   "questions": [
+    {
+     "q": "لتربيع كل عنصر في متجه ⁦v⁩ نكتب:",
+     "options": [
+      "v^2",
+      "v.^2",
+      "v*v",
+      "sqr(v)"
+     ],
+     "answer": 1,
+     "why": "Element-wise."
+    }
+   ]
+  },
+  {
+   "title": "الإحصاء والحسابات الهندسية الأساسية",
+   "html": "<pre class='code' dir='ltr'>data = [12 15 11 18 14]; m = mean(data); s = std(data); mx = max(data); md = median(data); p = polyfit(1:5, data, 1); % linear fit r = roots([1 -3 2]); % x^2 - 3x + 2 = 0 -&gt; 2, 1</pre>",
+   "questions": [
+    {
+     "q": "الدالة التي تحسب جذور متعددة الحدود:",
+     "options": [
+      "roots",
+      "polyfit",
+      "mean",
+      "plot"
+     ],
+     "answer": 0,
+     "why": "roots."
+    }
+   ]
+  },
+  {
+   "title": "الجمل الشرطية والحلقات",
+   "html": "<pre class='code' dir='ltr'>T = 38; if T &gt; 40 disp('hot'); elseif T &gt; 25 disp('warm'); else disp('cool'); end total = 0; for k = 1:10 total = total + k^2; end n = 0; while 2^n &lt; 1000 n = n + 1; end</pre> <p>و<code>any</code> و<code>all</code> لفحص المتجهات المنطقية. ويفضل في ⁦MATLAB⁩ العمليات المتجهة بدل الحلقات حيثما أمكن: <code>sum((1:10).^2)</code>.</p>",
+   "questions": [
+    {
+     "q": "البديل المتجه للحلقة في المثال:",
+     "options": [
+      "sum((1:10).^2)",
+      "for",
+      "while",
+      "disp"
+     ],
+     "answer": 0,
+     "why": "Vectorization."
+    }
+   ]
+  },
+  {
+   "title": "الدوال المعرفة من المستخدم وملفات الدوال",
+   "html": "<pre class='code' dir='ltr'>% file: stokes_v.m function v = stokes_v(d, rho_s, rho_w, mu) g = 9.81; v = g .* (rho_s - rho_w) .* d.^2 ./ (18 * mu); end % usage v = stokes_v(5e-5, 2650, 1000, 1e-3) % anonymous function f = @(x) x.^2 - 4; z = fzero(f, 1)</pre> <p>اسم ملف الدالة يطابق اسمها، ومتغيراتها محلية. والدوال المجهولة <code>@</code> لتعريف سريع.</p>",
+   "questions": [
+    {
+     "q": "اسم ملف الدالة يجب أن:",
+     "options": [
+      "يطابق اسم الدالة",
+      "يكون ⁦main⁩",
+      "لا يهم",
+      "يبدأ برقم"
+     ],
+     "answer": 0,
+     "why": "Convention."
+    }
+   ]
+  },
+  {
+   "title": "الرسم ثنائي الأبعاد",
+   "html": "<pre class='code' dir='ltr'>t = 0:0.1:10; c = 100 * exp(-0.3 * t); plot(t, c, 'b-', 'LineWidth', 1.5); hold on plot(t, 50 * exp(-0.3 * t), 'r--'); xlabel('Time (h)'); ylabel('Concentration (mg/L)'); legend('C0 = 100', 'C0 = 50'); grid on subplot(2,1,2); semilogy(t, c);</pre>",
+   "questions": [
+    {
+     "q": "لإبقاء الرسم السابق عند إضافة منحنى جديد:",
+     "options": [
+      "hold on",
+      "clear",
+      "clc",
+      "close"
+     ],
+     "answer": 0,
+     "why": "hold on."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "المتجه 1:3:10:",
+   "options": [
+    "[1 4 7 10]",
+    "[1 3 10]",
+    "[1 2 3]",
+    "[3 6 9]"
+   ],
+   "answer": 0,
+   "why": "Step 3."
+  },
+  {
+   "q": "⁦A'⁩ تعني:",
+   "options": [
+    "معكوس ⁦A⁩",
+    "منقول ⁦A⁩",
+    "محدد ⁦A⁩",
+    "مربع ⁦A⁩"
+   ],
+   "answer": 1,
+   "why": "Transpose."
+  },
+  {
+   "q": "لحل ⁦A x = b⁩:",
+   "options": [
+    "x = A\\b",
+    "x = b\\A",
+    "x = A*b",
+    "⁦x = b/A⁩ دائمًا"
+   ],
+   "answer": 0,
+   "why": "Left division."
+  },
+  {
+   "q": "⁦linspace(0,1,5)⁩ يعطي:",
+   "options": [
+    "5 نقاط متساوية من 0 إلى 1",
+    "0 إلى 5",
+    "مصفوفة 5×5",
+    "نقطة واحدة"
+   ],
+   "answer": 0,
+   "why": "linspace."
+  },
+  {
+   "q": "⁦std⁩ تحسب:",
+   "options": [
+    "المتوسط",
+    "الانحراف المعياري",
+    "الوسيط",
+    "المجموع"
+   ],
+   "answer": 1,
+   "why": "Standard deviation."
+  },
+  {
+   "q": "الدالة المجهولة تعرف بـ:",
+   "options": [
+    "@",
+    "#",
+    "$",
+    "&"
+   ],
+   "answer": 0,
+   "why": "Anonymous."
+  },
+  {
+   "q": "⁦semilogy⁩ يرسم:",
+   "options": [
+    "محور ⁦y⁩ لوغاريتمي",
+    "محور ⁦x⁩ لوغاريتمي",
+    "قطبي",
+    "ثلاثي الأبعاد"
+   ],
+   "answer": 0,
+   "why": "Semi-log."
+  },
+  {
+   "q": "التعليق في ⁦MATLAB⁩ يبدأ بـ:",
+   "options": [
+    "//",
+    "%",
+    "#",
+    "--"
+   ],
+   "answer": 1,
+   "why": "%."
+  }
+ ],
+ "terms": []
+}

@@ -21,85 +21,147 @@
 "w": "1",
 "t": "Introduction - Definition of computer, computer components, input units, output units",
 "k": "weekly",
-"id": "db14bd172186"
+"id": "db14bd172186",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "computer ports, identify the desktop components, time and date view and change",
 "k": "weekly",
-"id": "cc7d4803643a"
+"id": "cc7d4803643a",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
 "t": "General definition of keyboard buttons with abbreviations",
 "k": "weekly",
-"id": "870b46f6a86d"
+"id": "870b46f6a86d",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "4",
 "t": "Files and Folders (how to deal with, the difference between them, create and delete, copy , cut and paste)",
 "k": "weekly",
-"id": "1ccc3f3ca0c8"
+"id": "1ccc3f3ca0c8",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "5",
 "t": "Central process unit (components), software types, storage, computer viruses",
 "k": "weekly",
-"id": "00e6a613d169"
+"id": "00e6a613d169",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "6",
 "t": "Uninstall programs, computer networks",
 "k": "weekly",
-"id": "a23dc84a0091"
+"id": "a23dc84a0091",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "8",
 "t": "Computer digital counting systems (binary and decimal) solving examples",
 "k": "weekly",
-"id": "ef52627f9e90"
+"id": "ef52627f9e90",
+"L": [
+"visual-basic-intro",
+0
+]
 },
 {
 "w": "9",
 "t": "Algorithms and flow chart solving examples",
 "k": "weekly",
-"id": "e89cd897af6b"
+"id": "e89cd897af6b",
+"L": [
+"visual-basic-intro",
+0
+]
 },
 {
 "w": "10",
 "t": "Microsoft Office (Word, Excel, and Power point)",
 "k": "weekly",
-"id": "65b4323d2f23"
+"id": "65b4323d2f23",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
 "t": "Visual basic language definition",
 "k": "weekly",
-"id": "5e1d773fb787"
+"id": "5e1d773fb787",
+"L": [
+"visual-basic-intro",
+1
+]
 },
 {
 "w": "12",
 "t": "introduction to V.B windows",
 "k": "weekly",
-"id": "aa8f547f5de0"
+"id": "aa8f547f5de0",
+"L": [
+"visual-basic-intro",
+1
+]
 },
 {
 "w": "13",
 "t": "different examples on V. B language",
 "k": "weekly",
-"id": "104706166551"
+"id": "104706166551",
+"L": [
+"visual-basic-intro",
+2
+]
 },
 {
 "w": "14",
 "t": "Reports about different concepts including computer and programming languages",
 "k": "weekly",
-"id": "cf520bb2041a"
+"id": "cf520bb2041a",
+"L": [
+"visual-basic-intro",
+3
+]
 },
 {
 "w": "15",
 "t": "Revision about all requested subjects needed by students",
 "k": "weekly",
 "id": "517d16dc30b9"
+}
+],
+"lessons": [
+{
+"id": "visual-basic-intro",
+"title": "البرمجة 1: الأنظمة العددية والخوارزميات وVisual Basic"
+},
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -119,85 +181,147 @@
 "w": "1",
 "t": "Introduction to engineering geology",
 "k": "theoretical",
-"id": "3dc6b672e22a"
+"id": "3dc6b672e22a",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "2",
 "t": "The Solid Earth; Minerals",
 "k": "theoretical",
-"id": "ccbe2645405c"
+"id": "ccbe2645405c",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "3",
 "t": "The Solid Earth; Rocks and Rock Mechanics, and the Rock Cycle",
 "k": "theoretical",
-"id": "1a599f5b468c"
+"id": "1a599f5b468c",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "4",
 "t": "Plate Tectonics",
 "k": "theoretical",
-"id": "15fd1b6b41bd"
+"id": "15fd1b6b41bd",
+"L": [
+"engineering-geology",
+1
+]
 },
 {
 "w": "5",
 "t": "Earthquakes and its Environmental Hazards",
 "k": "theoretical",
-"id": "4b510a4a7f30"
+"id": "4b510a4a7f30",
+"L": [
+"engineering-geology",
+2
+]
 },
 {
 "w": "6",
 "t": "Magma, Volcanoes, and Volcanic Hazards",
 "k": "theoretical",
-"id": "5a5796683188"
+"id": "5a5796683188",
+"L": [
+"engineering-geology",
+2
+]
 },
 {
 "w": "8",
 "t": "Weathering, Soils, and Erosion",
 "k": "theoretical",
-"id": "86a20bfab7c8"
+"id": "86a20bfab7c8",
+"L": [
+"engineering-geology",
+3
+]
 },
 {
 "w": "9",
 "t": "Water Resources",
 "k": "theoretical",
-"id": "fdbb6c9cf7c5"
+"id": "fdbb6c9cf7c5",
+"L": [
+"engineering-geology",
+3
+]
 },
 {
 "w": "10",
 "t": "Hydrologic Hazards (Floods), Flood Assignment Handout",
 "k": "theoretical",
-"id": "11b3d3818dc5"
+"id": "11b3d3818dc5",
+"L": [
+"engineering-geology",
+4
+]
 },
 {
 "w": "11",
 "t": "Hydrologic Hazards (Floods), Flood Assignment Handout",
 "k": "theoretical",
-"id": "b8aa1d8b06df"
+"id": "b8aa1d8b06df",
+"L": [
+"engineering-geology",
+4
+]
 },
 {
 "w": "12",
 "t": "Energy and the Environment",
 "k": "theoretical",
-"id": "26e1d146c9e3"
+"id": "26e1d146c9e3",
+"L": [
+"engineering-geology",
+5
+]
 },
 {
 "w": "13",
 "t": "Energy and the Environment",
 "k": "theoretical",
-"id": "b0b779a24d26"
+"id": "b0b779a24d26",
+"L": [
+"engineering-geology",
+5
+]
 },
 {
 "w": "14",
 "t": "Waste Management and Geology, Flood Assignment Due",
 "k": "theoretical",
-"id": "46e7313d8efa"
+"id": "46e7313d8efa",
+"L": [
+"engineering-geology",
+5
+]
 },
 {
 "w": "15",
 "t": "Waste Management and Geology, Flood Assignment Due",
 "k": "theoretical",
-"id": "cc1c84046215"
+"id": "cc1c84046215",
+"L": [
+"engineering-geology",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-geology",
+"title": "الجيولوجيا الهندسية"
 }
 ]
 },
@@ -377,19 +501,31 @@
 "w": "1",
 "t": "Principles of volumetric analysis, density and specific gravity",
 "k": "weekly",
-"id": "1e9e1af3592e"
+"id": "1e9e1af3592e",
+"L": [
+"env-chemistry",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Basic rules of industrial safety",
 "k": "practical",
-"id": "b3ba075f2822"
+"id": "b3ba075f2822",
+"L": [
+"env-chemistry",
+0
+]
 },
 {
 "w": "2",
 "t": "Calculating of the equivalent weight of compounds",
 "k": "weekly",
-"id": "6f16599723ac"
+"id": "6f16599723ac",
+"L": [
+"env-chemistry",
+0
+]
 },
 {
 "w": "2",
@@ -401,7 +537,11 @@
 "w": "3",
 "t": "Methods of expressing concentrations, normality and molarity",
 "k": "weekly",
-"id": "00c91efd91ba"
+"id": "00c91efd91ba",
+"L": [
+"env-chemistry",
+1
+]
 },
 {
 "w": "3",
@@ -413,31 +553,51 @@
 "w": "4",
 "t": "Acid base equilibrium , Lewis acid – base model",
 "k": "weekly",
-"id": "dab65b3b8466"
+"id": "dab65b3b8466",
+"L": [
+"env-chemistry",
+2
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Prepare a 0.1 M hydrochloric acid solution and titrate it with a standard sodium carbonate solution (0.1 M)",
 "k": "practical",
-"id": "79f92861b60f"
+"id": "79f92861b60f",
+"L": [
+"env-chemistry",
+1
+]
 },
 {
 "w": "5",
 "t": "PH – scale examples , calculating the PH of weak acid solution , degree of ionization of weak acids",
 "k": "weekly",
-"id": "4359d4de2db6"
+"id": "4359d4de2db6",
+"L": [
+"env-chemistry",
+2
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Preparation and titration of ( 0.1 N ) of sodium hydroxide solution by dissolving it with a standard hydrochloric acid solution",
 "k": "practical",
-"id": "180b6a1f5ead"
+"id": "180b6a1f5ead",
+"L": [
+"env-chemistry",
+3
+]
 },
 {
 "w": "6",
 "t": "Calculating the PH of weak base solution , hydrolysis of salts of Weak acid and strong base",
 "k": "weekly",
-"id": "f499f86fefb7"
+"id": "f499f86fefb7",
+"L": [
+"env-chemistry",
+2
+]
 },
 {
 "w": "6",
@@ -449,55 +609,97 @@
 "w": "7",
 "t": "hydrolysis of salts of Weak acid and strong base and of salts of strong acids and weak base",
 "k": "weekly",
-"id": "22bf9f35d786"
+"id": "22bf9f35d786",
+"L": [
+"env-chemistry",
+2
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Determine the titer of each of the carbonate and sodium hydroxide in the mixture using hydrochloric acid and then weigh them in a liter of solution",
 "k": "practical",
-"id": "4617c66dff3e"
+"id": "4617c66dff3e",
+"L": [
+"env-chemistry",
+3
+]
 },
 {
 "w": "9",
 "t": "Buffer solutions, Weak acid and its salt buffer solution and Weak base and its salt Buffer solution",
 "k": "weekly",
-"id": "8131ec39cc5a"
+"id": "8131ec39cc5a",
+"L": [
+"env-chemistry",
+2
+]
 },
 {
 "w": "10",
 "t": "Acid-base titration, Strong acid- Strong base titration, Titrations of weak acids with strong bases",
 "k": "weekly",
-"id": "341f1dc5a5f3"
+"id": "341f1dc5a5f3",
+"L": [
+"env-chemistry",
+2
+]
 },
 {
 "w": "11",
 "t": "Titrations of weak bases with strong acids",
 "k": "weekly",
-"id": "628d0a8ca23f"
+"id": "628d0a8ca23f",
+"L": [
+"env-chemistry",
+2
+]
 },
 {
 "w": "12",
 "t": "Solubility of precipitate in water, Solubility of precipitate in the presence of a common ion",
 "k": "weekly",
-"id": "0485c9c632aa"
+"id": "0485c9c632aa",
+"L": [
+"env-chemistry",
+4
+]
 },
 {
 "w": "13",
 "t": "Organic chemistry, Aliphatic Compounds, saturated and unsaturated hydrocarbons,",
 "k": "weekly",
-"id": "d208c0fe45bf"
+"id": "d208c0fe45bf",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "14",
 "t": "Alcohols, Aldehydes and Ketones, carboxylic acids, Esters",
 "k": "weekly",
-"id": "6fcb32325504"
+"id": "6fcb32325504",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "15",
 "t": "Ethers, aromatic compounds",
 "k": "weekly",
-"id": "a35ff2347dbd"
+"id": "a35ff2347dbd",
+"L": [
+"env-chemistry",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "env-chemistry",
+"title": "الكيمياء (لطلبة الهندسة البيئية)"
 }
 ]
 },
@@ -517,85 +719,147 @@
 "w": "1",
 "t": "Present simple- adverb of frequency Reading related texts",
 "k": "weekly",
-"id": "803dee8d67fc"
+"id": "803dee8d67fc",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "2",
 "t": "Possessive adjectives, Reading related texts",
 "k": "weekly",
-"id": "856f666d015f"
+"id": "856f666d015f",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "3",
 "t": "There is/are Reading related texts",
 "k": "weekly",
-"id": "bdd3f0816b63"
+"id": "bdd3f0816b63",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "4",
 "t": "Was/were born, Speaking, and reading related to this subject",
 "k": "weekly",
-"id": "335f0171d672"
+"id": "335f0171d672",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "5",
 "t": "Past simple- regular and irregular Question-negative",
 "k": "weekly",
-"id": "c3776e383707"
+"id": "c3776e383707",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "6",
 "t": "Can/can’t Reading and discussing related exercises",
 "k": "weekly",
-"id": "b2e7845dbfd6"
+"id": "b2e7845dbfd6",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "8",
 "t": "Adverbs Questions and offer",
 "k": "weekly",
-"id": "9b0e90927185"
+"id": "9b0e90927185",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "9",
 "t": "Some and any, Count and un count nouns, I would like and like",
 "k": "weekly",
-"id": "660eef87a473"
+"id": "660eef87a473",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "10",
 "t": "Present continuous, Simple, and continuous",
 "k": "weekly",
-"id": "7bdf1799185a"
+"id": "7bdf1799185a",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "11",
 "t": "Future plan Reading and practicing speaking",
 "k": "weekly",
-"id": "424da8770776"
+"id": "424da8770776",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "12",
 "t": "present perfect simple and continuous Reading related texts",
 "k": "weekly",
-"id": "f08100766e0f"
+"id": "f08100766e0f",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "13",
 "t": "Reading texts Contain more than one writing pattern",
 "k": "weekly",
-"id": "538ebdbddb3c"
+"id": "538ebdbddb3c",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "14",
 "t": "Speaking: select a topic and make a conversation within groups",
 "k": "weekly",
-"id": "ce81d7a245c1"
+"id": "ce81d7a245c1",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "15",
 "t": "Vocabulary: words with more than one meaning Reading",
 "k": "weekly",
-"id": "eab6ab6f307a"
+"id": "eab6ab6f307a",
+"L": [
+"english",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -756,6 +1020,10 @@
 {
 "id": "engineering-mechanics",
 "title": "الميكانيك الهندسي (الاستاتيكا)"
+},
+{
+"id": "strength-of-materials",
+"title": "مقاومة المواد"
 }
 ]
 },
@@ -775,31 +1043,51 @@
 "w": "1",
 "t": "Introduction to environmental microbiology",
 "k": "weekly",
-"id": "5331e9e7ff9f"
+"id": "5331e9e7ff9f",
+"L": [
+"env-microbiology",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Introduction to microbiology",
 "k": "practical",
-"id": "edec896999ed"
+"id": "edec896999ed",
+"L": [
+"env-microbiology",
+0
+]
 },
 {
 "w": "2",
 "t": "Bacteria, types of bacteria, environmental bacteria",
 "k": "weekly",
-"id": "c38a1e78d44b"
+"id": "c38a1e78d44b",
+"L": [
+"env-microbiology",
+0
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Sterilization and disinfection",
 "k": "practical",
-"id": "ef19e3dc1667"
+"id": "ef19e3dc1667",
+"L": [
+"env-microbiology",
+1
+]
 },
 {
 "w": "3",
 "t": "Chemical and physical requirement for bacterial growth",
 "k": "weekly",
-"id": "d2fd25fff9a1"
+"id": "d2fd25fff9a1",
+"L": [
+"env-microbiology",
+1
+]
 },
 {
 "w": "3",
@@ -811,97 +1099,167 @@
 "w": "4",
 "t": "Biosafety and biosecurity",
 "k": "weekly",
-"id": "3b16b8f4a2e6"
+"id": "3b16b8f4a2e6",
+"L": [
+"env-microbiology",
+1
+]
 },
 {
 "w": "4",
 "t": "Lab 4: growing of bacteria in the lab",
 "k": "practical",
-"id": "7c0631d8303f"
+"id": "7c0631d8303f",
+"L": [
+"env-microbiology",
+1
+]
 },
 {
 "w": "5",
 "t": "Role of bacteria in environmental pollution",
 "k": "weekly",
-"id": "480b863bef7d"
+"id": "480b863bef7d",
+"L": [
+"env-microbiology",
+2
+]
 },
 {
 "w": "5",
 "t": "Lab 5: parasites",
 "k": "practical",
-"id": "289748de5516"
+"id": "289748de5516",
+"L": [
+"env-microbiology",
+3
+]
 },
 {
 "w": "6",
 "t": "Introduction to parasites",
 "k": "weekly",
-"id": "d693ab93bea6"
+"id": "d693ab93bea6",
+"L": [
+"env-microbiology",
+3
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Viruses",
 "k": "practical",
-"id": "2f6701548684"
+"id": "2f6701548684",
+"L": [
+"env-microbiology",
+5
+]
 },
 {
 "w": "7",
 "t": "Mid. Term Exam + cestodes",
 "k": "weekly",
-"id": "d92f9e5fbf71"
+"id": "d92f9e5fbf71",
+"L": [
+"env-microbiology",
+3
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Fungi and Algae",
 "k": "practical",
-"id": "a47fd4f99eba"
+"id": "a47fd4f99eba",
+"L": [
+"env-microbiology",
+5
+]
 },
 {
 "w": "8",
 "t": "Trematodes",
 "k": "weekly",
-"id": "fd749cf289b7"
+"id": "fd749cf289b7",
+"L": [
+"env-microbiology",
+3
+]
 },
 {
 "w": "9",
 "t": "Nematodes",
 "k": "weekly",
-"id": "1d27b03dbe86"
+"id": "1d27b03dbe86",
+"L": [
+"env-microbiology",
+3
+]
 },
 {
 "w": "10",
 "t": "Protozoa",
 "k": "weekly",
-"id": "a3e220174614"
+"id": "a3e220174614",
+"L": [
+"env-microbiology",
+4
+]
 },
 {
 "w": "11",
 "t": "Role of protozoa in environment",
 "k": "weekly",
-"id": "162e72796236"
+"id": "162e72796236",
+"L": [
+"env-microbiology",
+4
+]
 },
 {
 "w": "12",
 "t": "Viruses",
 "k": "weekly",
-"id": "f470cbcce15e"
+"id": "f470cbcce15e",
+"L": [
+"env-microbiology",
+5
+]
 },
 {
 "w": "13",
 "t": "Types of environmental viruses",
 "k": "weekly",
-"id": "91f79a542ca4"
+"id": "91f79a542ca4",
+"L": [
+"env-microbiology",
+5
+]
 },
 {
 "w": "14",
 "t": "Fungi (Mold and yeast) and their role in environment",
 "k": "weekly",
-"id": "6b9abd2233d3"
+"id": "6b9abd2233d3",
+"L": [
+"env-microbiology",
+5
+]
 },
 {
 "w": "15",
 "t": "Algae",
 "k": "weekly",
-"id": "6e196a1efb52"
+"id": "6e196a1efb52",
+"L": [
+"env-microbiology",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "env-microbiology",
+"title": "الأحياء المجهرية البيئية"
 }
 ]
 },
@@ -1095,7 +1453,11 @@
 "w": "10",
 "t": "Matrices and its operations",
 "k": "weekly",
-"id": "eb8f2e38a427"
+"id": "eb8f2e38a427",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "11",
@@ -1103,27 +1465,39 @@
 "k": "weekly",
 "id": "241b86348843",
 "L": [
-"eng-math1",
-0
+"eng-math2",
+3
 ]
 },
 {
 "w": "12",
 "t": "Polar coordinates",
 "k": "weekly",
-"id": "cca600b7cec1"
+"id": "cca600b7cec1",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "13",
 "t": "Graphs in Polar coordinates, applications",
 "k": "weekly",
-"id": "0fe9bfa75907"
+"id": "0fe9bfa75907",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "14",
 "t": "Complex numbers",
 "k": "weekly",
-"id": "14d7ad411ef6"
+"id": "14d7ad411ef6",
+"L": [
+"adv-eng-math",
+0
+]
 },
 {
 "w": "15",
@@ -1131,8 +1505,8 @@
 "k": "weekly",
 "id": "68c85d70b9e0",
 "L": [
-"eng-math1",
-8
+"adv-eng-math",
+0
 ]
 },
 {
@@ -1146,6 +1520,18 @@
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
 }
 ]
 },
@@ -1165,91 +1551,157 @@
 "w": "1",
 "t": "Introduction –Engineering construction materials, modulus of elasticity.",
 "k": "weekly",
-"id": "5b3126c97549"
+"id": "5b3126c97549",
+"L": [
+"building-materials",
+0
+]
 },
 {
 "w": "2",
 "t": "Sand, Physical and mechanical properties, specifications.",
 "k": "weekly",
-"id": "4211bb00a809"
+"id": "4211bb00a809",
+"L": [
+"building-materials",
+0
+]
 },
 {
 "w": "3",
 "t": "Bricks- production, specification, testing",
 "k": "weekly",
-"id": "e70d9c6c39e5"
+"id": "e70d9c6c39e5",
+"L": [
+"building-materials",
+1
+]
 },
 {
 "w": "4",
 "t": "Binding materials- gypsum, lime.",
 "k": "weekly",
-"id": "d34cf5353d62"
+"id": "d34cf5353d62",
+"L": [
+"building-materials",
+1
+]
 },
 {
 "w": "5",
 "t": "Wood- used of wood, specification.",
 "k": "weekly",
-"id": "72fc347ab6f8"
+"id": "72fc347ab6f8",
+"L": [
+"building-materials",
+3
+]
 },
 {
 "w": "6",
 "t": "Cement- production, type of cement, testing of cement.",
 "k": "weekly",
-"id": "891a20dc5464"
+"id": "891a20dc5464",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "7",
 "t": "Finishing materials- paints",
 "k": "weekly",
-"id": "1bb6bd548398"
+"id": "1bb6bd548398",
+"L": [
+"building-materials",
+4
+]
 },
 {
 "w": "8",
 "t": "insulating materials.",
 "k": "weekly",
-"id": "cef40745a23f"
+"id": "cef40745a23f",
+"L": [
+"building-materials",
+4
+]
 },
 {
 "w": "9",
 "t": "Tiles- roof tiles, ground tiles, stair tiles",
 "k": "weekly",
-"id": "58078c33eebc"
+"id": "58078c33eebc",
+"L": [
+"building-materials",
+4
+]
 },
 {
 "w": "10",
 "t": "Roof materials- mastic, Styropor, Styrofoam, sheet nylon roller, bituminous felt",
 "k": "weekly",
-"id": "2df3cf533822"
+"id": "2df3cf533822",
+"L": [
+"building-materials",
+4
+]
 },
 {
 "w": "11",
 "t": "Metals- brittle materials, elastic materials.",
 "k": "weekly",
-"id": "408f4dfa696c"
+"id": "408f4dfa696c",
+"L": [
+"building-materials",
+3
+]
 },
 {
 "w": "12",
 "t": "Building stones, building blocks, concrete block, Thermo Stone.",
 "k": "weekly",
-"id": "eac97415adf2"
+"id": "eac97415adf2",
+"L": [
+"building-materials",
+5
+]
 },
 {
 "w": "13",
 "t": "Water- Sanitary works- pipes",
 "k": "weekly",
-"id": "de8b3ef7c238"
+"id": "de8b3ef7c238",
+"L": [
+"building-materials",
+5
+]
 },
 {
 "w": "14",
 "t": "steel, stress and strain curve, differences between elastic and brittle materials",
 "k": "weekly",
-"id": "3b337d1b5c8c"
+"id": "3b337d1b5c8c",
+"L": [
+"building-materials",
+3
+]
 },
 {
 "w": "15",
 "t": "Glass , New building materials",
 "k": "weekly",
-"id": "43c3c5e4ad68"
+"id": "43c3c5e4ad68",
+"L": [
+"building-materials",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "building-materials",
+"title": "مواد البناء"
 }
 ]
 },
@@ -1415,91 +1867,157 @@
 "w": "1",
 "t": "Differential Equations: 1st Order Variables Separable",
 "k": "weekly",
-"id": "e0fcc572657b"
+"id": "e0fcc572657b",
+"L": [
+"diff-equations-series",
+0
+]
 },
 {
 "w": "2",
 "t": "1st Order Homogeneous Differential Equations",
 "k": "weekly",
-"id": "3d3130a3a28d"
+"id": "3d3130a3a28d",
+"L": [
+"diff-equations-series",
+0
+]
 },
 {
 "w": "3",
 "t": "1st Order Linear Differential Equations",
 "k": "weekly",
-"id": "a8529e26fbad"
+"id": "a8529e26fbad",
+"L": [
+"diff-equations-series",
+1
+]
 },
 {
 "w": "4",
 "t": "2nd Order Linear Differential Equations",
 "k": "weekly",
-"id": "b8e4ad4829bd"
+"id": "b8e4ad4829bd",
+"L": [
+"diff-equations-series",
+2
+]
 },
 {
 "w": "5",
 "t": "2nd Order Linear Differential Equations",
 "k": "weekly",
-"id": "bfc2f04e322b"
+"id": "bfc2f04e322b",
+"L": [
+"diff-equations-series",
+2
+]
 },
 {
 "w": "6",
 "t": "2nd Order Linear Differential Equations",
 "k": "weekly",
-"id": "b09b801884d2"
+"id": "b09b801884d2",
+"L": [
+"diff-equations-series",
+2
+]
 },
 {
 "w": "7",
 "t": "Higher Order Linear Differential Equations",
 "k": "weekly",
-"id": "1883452bb1fa"
+"id": "1883452bb1fa",
+"L": [
+"diff-equations-series",
+2
+]
 },
 {
 "w": "8",
 "t": "Numerical Methods",
 "k": "weekly",
-"id": "f14e006b1570"
+"id": "f14e006b1570",
+"L": [
+"diff-equations-series",
+3
+]
 },
 {
 "w": "9",
 "t": "Sequences",
 "k": "weekly",
-"id": "1b5b72c54602"
+"id": "1b5b72c54602",
+"L": [
+"diff-equations-series",
+4
+]
 },
 {
 "w": "10",
 "t": "Infinite Series",
 "k": "weekly",
-"id": "2e174c3c8694"
+"id": "2e174c3c8694",
+"L": [
+"diff-equations-series",
+4
+]
 },
 {
 "w": "11",
 "t": "Tests for Convergence & Divergence",
 "k": "weekly",
-"id": "1759f24fc274"
+"id": "1759f24fc274",
+"L": [
+"diff-equations-series",
+4
+]
 },
 {
 "w": "12",
 "t": "Tests for Convergence & Divergence",
 "k": "weekly",
-"id": "5badbc8b1ba7"
+"id": "5badbc8b1ba7",
+"L": [
+"diff-equations-series",
+4
+]
 },
 {
 "w": "13",
 "t": "Power Series",
 "k": "weekly",
-"id": "9eeb5b617fa6"
+"id": "9eeb5b617fa6",
+"L": [
+"diff-equations-series",
+5
+]
 },
 {
 "w": "14",
 "t": "Power Series",
 "k": "weekly",
-"id": "87eb9d926109"
+"id": "87eb9d926109",
+"L": [
+"diff-equations-series",
+5
+]
 },
 {
 "w": "15",
 "t": "Convergence of Power Series",
 "k": "weekly",
-"id": "6fd605d21ff6"
+"id": "6fd605d21ff6",
+"L": [
+"diff-equations-series",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "diff-equations-series",
+"title": "المعادلات التفاضلية والمتسلسلات"
 }
 ]
 },
@@ -1557,6 +2075,12 @@
 "k": "weekly",
 "id": "65e847a4e72f"
 }
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
+}
 ]
 },
 {
@@ -1581,85 +2105,147 @@
 "w": "2",
 "t": "Type of beams, type of supports (internal joints), type of applied loads and moments. (examples), Beam reactions and analyze the inclined forces. (examples)",
 "k": "weekly",
-"id": "3d159d7fe538"
+"id": "3d159d7fe538",
+"L": [
+"strength-of-materials",
+0
+]
 },
 {
 "w": "3",
 "t": "Types of cross section. A brief of the differences between axial load, normal load, shear load, bending moments, torques applied and deformation.",
 "k": "weekly",
-"id": "b752c6c25125"
+"id": "b752c6c25125",
+"L": [
+"strength-of-materials",
+2
+]
 },
 {
 "w": "4",
 "t": "Shear diagram. (examples and Quiz), Shear diagram. (examples), Moment diagram. (examples) Assignments. (Midterm exam)",
 "k": "weekly",
-"id": "4a19c0114b62"
+"id": "4a19c0114b62",
+"L": [
+"strength-of-materials",
+0
+]
 },
 {
 "w": "5",
 "t": "Moment diagram. (examples), Moment diagram., Axial force diagram and normal stress. (examples and Quiz),",
 "k": "weekly",
-"id": "9838fdc3f2c6"
+"id": "9838fdc3f2c6",
+"L": [
+"strength-of-materials",
+0
+]
 },
 {
 "w": "6",
 "t": "Stress and strain. Deformation of axially loaded members. (examples), Hooks law and poisson's ratio. (examples), Torsion. (examples) Report, Torsion. (examples), Torsion. (examples) Assignments",
 "k": "weekly",
-"id": "85f6a71ef11e"
+"id": "85f6a71ef11e",
+"L": [
+"strength-of-materials",
+1
+]
 },
 {
 "w": "7",
 "t": "Centroid and Center of Gravity. (examples), Moment of Inertia. (examples Assignments), Bending Stress. (examples),",
 "k": "weekly",
-"id": "fd2880f55c02"
+"id": "fd2880f55c02",
+"L": [
+"strength-of-materials",
+2
+]
 },
 {
 "w": "8",
 "t": "Bending Stress. (examples)",
 "k": "weekly",
-"id": "2bb8abbebaf0"
+"id": "2bb8abbebaf0",
+"L": [
+"strength-of-materials",
+3
+]
 },
 {
 "w": "9",
 "t": "Shear Stresses. (examples and Quiz),",
 "k": "weekly",
-"id": "9dbc2826988d"
+"id": "9dbc2826988d",
+"L": [
+"strength-of-materials",
+4
+]
 },
 {
 "w": "10",
 "t": "Shear Stresses. (examples), Shear Stress Distribution.",
 "k": "weekly",
-"id": "6e13effe6822"
+"id": "6e13effe6822",
+"L": [
+"strength-of-materials",
+4
+]
 },
 {
 "w": "11",
 "t": "Compound Stresses. (examples), Compound Stresses. (examples and Quiz)",
 "k": "weekly",
-"id": "c37fe7bd5e1b"
+"id": "c37fe7bd5e1b",
+"L": [
+"strength-of-materials",
+5
+]
 },
 {
 "w": "12",
 "t": "Analysis of plane stresses. (examples)",
 "k": "weekly",
-"id": "3530eea2433b"
+"id": "3530eea2433b",
+"L": [
+"strength-of-materials",
+5
+]
 },
 {
 "w": "13",
 "t": "Deflection. Assignments, Deflection by Integration. (examples) Report,",
 "k": "weekly",
-"id": "4c08031c4878"
+"id": "4c08031c4878",
+"L": [
+"strength-of-materials",
+6
+]
 },
 {
 "w": "14",
 "t": "Deflection by moment area method. (examples),",
 "k": "weekly",
-"id": "7d18a58591bb"
+"id": "7d18a58591bb",
+"L": [
+"strength-of-materials",
+6
+]
 },
 {
 "w": "15",
 "t": "Deflection. (examples)",
 "k": "weekly",
-"id": "3809f86bcd3d"
+"id": "3809f86bcd3d",
+"L": [
+"strength-of-materials",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "strength-of-materials",
+"title": "مقاومة المواد"
 }
 ]
 },
@@ -1679,127 +2265,217 @@
 "w": "1",
 "t": "General definitions, Fluid properties Viscosity, Surface tension.",
 "k": "weekly",
-"id": "ce2e462df827"
+"id": "ce2e462df827",
+"L": [
+"fluid-mechanics",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Calibration Of Bourdon Gauge",
 "k": "practical",
-"id": "5666558b5114"
+"id": "5666558b5114",
+"L": [
+"fluid-mechanics",
+1
+]
 },
 {
 "w": "2",
 "t": "Fluid statics, Manometers.",
 "k": "weekly",
-"id": "ca12947f66ae"
+"id": "ca12947f66ae",
+"L": [
+"fluid-mechanics",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Centre of Pressure",
 "k": "practical",
-"id": "0971e5da6460"
+"id": "0971e5da6460",
+"L": [
+"fluid-mechanics",
+2
+]
 },
 {
 "w": "3",
 "t": "Hydrostatic force, Force on plane surfaces, Force on curved surfaces.",
 "k": "weekly",
-"id": "bd4677ca3310"
+"id": "bd4677ca3310",
+"L": [
+"fluid-mechanics",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Flow Through an Orifice",
 "k": "practical",
-"id": "269c0bcfa921"
+"id": "269c0bcfa921",
+"L": [
+"fluid-mechanics",
+5
+]
 },
 {
 "w": "4",
 "t": "Buoyant force, Stability of floating and submerged bodies.",
 "k": "weekly",
-"id": "06b8def0a894"
+"id": "06b8def0a894",
+"L": [
+"fluid-mechanics",
+3
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Flow Through The Venturi Meter",
 "k": "practical",
-"id": "cfc7f113ee2a"
+"id": "cfc7f113ee2a",
+"L": [
+"fluid-mechanics",
+5
+]
 },
 {
 "w": "5",
 "t": "Fluid subject to acceleration,",
 "k": "weekly",
-"id": "9c0adeb67863"
+"id": "9c0adeb67863",
+"L": [
+"fluid-mechanics",
+4
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Impact of Jet",
 "k": "practical",
-"id": "4cc44aad870f"
+"id": "4cc44aad870f",
+"L": [
+"fluid-mechanics",
+6
+]
 },
 {
 "w": "6",
 "t": "The principles of fluid movement, Velocity and acceleration.",
 "k": "weekly",
-"id": "f0c41d554056"
+"id": "f0c41d554056",
+"L": [
+"fluid-mechanics",
+4
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Mass and Weight Density of water",
 "k": "practical",
-"id": "30031e29876b"
+"id": "30031e29876b",
+"L": [
+"fluid-mechanics",
+0
+]
 },
 {
 "w": "8",
 "t": "Principles of Continuity equation, Application on Continuity equation",
 "k": "weekly",
-"id": "d2d9faf2cfe5"
+"id": "d2d9faf2cfe5",
+"L": [
+"fluid-mechanics",
+4
+]
 },
 {
 "w": "9",
 "t": "Euler and Bernoulli's equation,",
 "k": "weekly",
-"id": "5bd1e4288f5a"
+"id": "5bd1e4288f5a",
+"L": [
+"fluid-mechanics",
+5
+]
 },
 {
 "w": "10",
 "t": "Principles of Momentum equation",
 "k": "weekly",
-"id": "8c19a9a1917f"
+"id": "8c19a9a1917f",
+"L": [
+"fluid-mechanics",
+6
+]
 },
 {
 "w": "11",
 "t": ", Applications of Momentum equation in bend",
 "k": "weekly",
-"id": "a3da25dc0ea2"
+"id": "a3da25dc0ea2",
+"L": [
+"fluid-mechanics",
+6
+]
 },
 {
 "w": "12",
 "t": "Applications of Momentum equation on vans.",
 "k": "weekly",
-"id": "2f1d91efddd6"
+"id": "2f1d91efddd6",
+"L": [
+"fluid-mechanics",
+6
+]
 },
 {
 "w": "13",
 "t": "Dimensional analysis",
 "k": "weekly",
-"id": "515be2806b67"
+"id": "515be2806b67",
+"L": [
+"fluid-mechanics",
+7
+]
 },
 {
 "w": "14",
 "t": "Similitude.",
 "k": "weekly",
-"id": "7a8344979c7b"
+"id": "7a8344979c7b",
+"L": [
+"fluid-mechanics",
+7
+]
 },
 {
 "w": "15",
 "t": "Real fluid flow: laminar and turbulent flow , Laminar flow through circular pipes , Turbulent flow and Moody diagram , Specifying pipe sizes ,",
 "k": "weekly",
-"id": "149dbdb9c8f4"
+"id": "149dbdb9c8f4",
+"L": [
+"fluid-mechanics",
+7
+]
 },
 {
 "w": "16",
 "t": "Head losses in laminar flow, Pipe flow applications: Flow resistance in smooth and rough pipes , Minor losses analysis of pipe lines, Fluid measurements , Open channel flow.",
 "k": "weekly",
-"id": "569c5bb04e4b"
+"id": "569c5bb04e4b",
+"L": [
+"fluid-mechanics",
+7
+]
+}
+],
+"lessons": [
+{
+"id": "fluid-mechanics",
+"title": "ميكانيك الموائع"
 }
 ]
 },
@@ -1819,37 +2495,61 @@
 "w": "1",
 "t": "Introduction to MATLAB",
 "k": "weekly",
-"id": "571fdaef7ad5"
+"id": "571fdaef7ad5",
+"L": [
+"matlab-programming",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: MATLAB environment and important commands",
 "k": "practical",
-"id": "c9b3d725c1a1"
+"id": "c9b3d725c1a1",
+"L": [
+"matlab-programming",
+0
+]
 },
 {
 "w": "2",
 "t": "The MATLAB Environment",
 "k": "weekly",
-"id": "bafca557a154"
+"id": "bafca557a154",
+"L": [
+"matlab-programming",
+0
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Linear Algebra and matrix operations",
 "k": "practical",
-"id": "aa19fe4b7605"
+"id": "aa19fe4b7605",
+"L": [
+"matlab-programming",
+1
+]
 },
 {
 "w": "3",
 "t": "STARTING WITH MATLAB AND CREATING ARRAYS",
 "k": "weekly",
-"id": "d93bfcdbeca1"
+"id": "d93bfcdbeca1",
+"L": [
+"matlab-programming",
+1
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Fundamental engineering computing and statistics",
 "k": "practical",
-"id": "9cd63f90ff71"
+"id": "9cd63f90ff71",
+"L": [
+"matlab-programming",
+2
+]
 },
 {
 "w": "4",
@@ -1861,55 +2561,91 @@
 "w": "4",
 "t": "Lab 4: Solutions to systems of linear equations",
 "k": "practical",
-"id": "0eeb92c2359f"
+"id": "0eeb92c2359f",
+"L": [
+"matlab-programming",
+1
+]
 },
 {
 "w": "5",
 "t": "Creating a one-dimensional array (vector) & Creating a two-dimensional array (matrix)",
 "k": "weekly",
-"id": "301b2d365037"
+"id": "301b2d365037",
+"L": [
+"matlab-programming",
+1
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Conditional statements (if statements, also any, all, find and other commands)",
 "k": "practical",
-"id": "30964acb62f2"
+"id": "30964acb62f2",
+"L": [
+"matlab-programming",
+3
+]
 },
 {
 "w": "6",
 "t": "MATHEMATICAL OPERATIONS WITH ARRAYS(1)",
 "k": "weekly",
-"id": "23887d4a1eac"
+"id": "23887d4a1eac",
+"L": [
+"matlab-programming",
+1
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Loops (for and while loops)",
 "k": "practical",
-"id": "4f2620327bd0"
+"id": "4f2620327bd0",
+"L": [
+"matlab-programming",
+3
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Using MATLAB for simple and complicated engineering problems (applying MATLAB to solve problems related to mechanical engineering problems; thermal/fluid and solid mechanics)",
 "k": "practical",
-"id": "004a1e6ff3c6"
+"id": "004a1e6ff3c6",
+"L": [
+"eng-analysis-lab",
+0
+]
 },
 {
 "w": "8",
 "t": "MATHEMATICAL OPERATIONS WITH ARRAYS(2)",
 "k": "weekly",
-"id": "7cf91190cabf"
+"id": "7cf91190cabf",
+"L": [
+"matlab-programming",
+1
+]
 },
 {
 "w": "9",
 "t": "USER-DEFINED FUNCTIONS AND FUNCTION FILES(1)",
 "k": "weekly",
-"id": "6e7dcad48b98"
+"id": "6e7dcad48b98",
+"L": [
+"matlab-programming",
+4
+]
 },
 {
 "w": "10",
 "t": "USER-DEFINED FUNCTIONS AND FUNCTION FILES(2)",
 "k": "weekly",
-"id": "ad5fc8ea8f5f"
+"id": "ad5fc8ea8f5f",
+"L": [
+"matlab-programming",
+4
+]
 },
 {
 "w": "11",
@@ -1921,25 +2657,47 @@
 "w": "12",
 "t": "USER-DEFINED FUNCTIONS AND FUNCTION FILES(3)",
 "k": "weekly",
-"id": "28e2bc61a20e"
+"id": "28e2bc61a20e",
+"L": [
+"matlab-programming",
+4
+]
 },
 {
 "w": "13",
 "t": "TWO-DIMENSIONAL PLOTS",
 "k": "weekly",
-"id": "826474291943"
+"id": "826474291943",
+"L": [
+"matlab-programming",
+5
+]
 },
 {
 "w": "14",
 "t": "TWO-DIMENSIONAL PLOTS",
 "k": "weekly",
-"id": "55808ffc3887"
+"id": "55808ffc3887",
+"L": [
+"matlab-programming",
+5
+]
 },
 {
 "w": "15",
 "t": "Problems",
 "k": "weekly",
 "id": "d00d5998fe42"
+}
+],
+"lessons": [
+{
+"id": "eng-analysis-lab",
+"title": "التحليلات الهندسية (تجارب MATLAB)"
+},
+{
+"id": "matlab-programming",
+"title": "البرمجة بلغة MATLAB"
 }
 ]
 },
@@ -1959,37 +2717,61 @@
 "w": "1",
 "t": "Introduction – climate change concept and background information",
 "k": "weekly",
-"id": "5b5b77bd703b"
+"id": "5b5b77bd703b",
+"L": [
+"climate-change",
+0
+]
 },
 {
 "w": "2",
 "t": "Natural Causes of climate change",
 "k": "weekly",
-"id": "21257c155025"
+"id": "21257c155025",
+"L": [
+"climate-change",
+0
+]
 },
 {
 "w": "3",
 "t": "Human activities causing climate change",
 "k": "weekly",
-"id": "ebe73e67500d"
+"id": "ebe73e67500d",
+"L": [
+"climate-change",
+0
+]
 },
 {
 "w": "4",
 "t": "Effects of climate changes on our planet’s components",
 "k": "weekly",
-"id": "0eeb2efb956b"
+"id": "0eeb2efb956b",
+"L": [
+"climate-change",
+1
+]
 },
 {
 "w": "5",
 "t": "Effects of climate changes on human’s life",
 "k": "weekly",
-"id": "595eb8f9b93e"
+"id": "595eb8f9b93e",
+"L": [
+"climate-change",
+1
+]
 },
 {
 "w": "6",
 "t": "International legislation, rules, and agreements for controlling climate change causes and effects",
 "k": "weekly",
-"id": "f37fa1a15b1c"
+"id": "f37fa1a15b1c",
+"L": [
+"climate-change",
+2
+]
 },
 {
 "w": "7",
@@ -2001,49 +2783,87 @@
 "w": "8",
 "t": "Approaches for measuring the levels of climate change level",
 "k": "weekly",
-"id": "154da5bc0ff8"
+"id": "154da5bc0ff8",
+"L": [
+"climate-change",
+2
+]
 },
 {
 "w": "9",
 "t": "Society’s Contributions to climate change mitigation",
 "k": "weekly",
-"id": "a26dc9c04ec7"
+"id": "a26dc9c04ec7",
+"L": [
+"climate-change",
+3
+]
 },
 {
 "w": "10",
 "t": "Sustainable, clean energy, green materials",
 "k": "weekly",
-"id": "bb22128c27a7"
+"id": "bb22128c27a7",
+"L": [
+"climate-change",
+3
+]
 },
 {
 "w": "11",
 "t": "Methods for producing clean energy and green materials",
 "k": "weekly",
-"id": "83e1b7e1bdbd"
+"id": "83e1b7e1bdbd",
+"L": [
+"climate-change",
+3
+]
 },
 {
 "w": "12",
 "t": "physical methods for clean energy and materials production.",
 "k": "weekly",
-"id": "9922f7134d6f"
+"id": "9922f7134d6f",
+"L": [
+"climate-change",
+3
+]
 },
 {
 "w": "13",
 "t": "Thermochemical methods for clean energy and materials production.",
 "k": "weekly",
-"id": "df2795c6d87b"
+"id": "df2795c6d87b",
+"L": [
+"climate-change",
+3
+]
 },
 {
 "w": "14",
 "t": "Biological methods for clean energy and materials production.",
 "k": "weekly",
-"id": "01de3315a0d9"
+"id": "01de3315a0d9",
+"L": [
+"climate-change",
+3
+]
 },
 {
 "w": "15",
 "t": "Waste management strategies for climate change elimination",
 "k": "weekly",
-"id": "4697da723508"
+"id": "4697da723508",
+"L": [
+"climate-change",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "climate-change",
+"title": "التغير المناخي"
 }
 ]
 },
@@ -2089,6 +2909,12 @@
 "k": "weekly",
 "id": "47c0400f1683"
 }
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
+}
 ]
 },
 {
@@ -2113,7 +2939,11 @@
 "w": "2",
 "t": "Multiple Integrals: Double Integrals, Area",
 "k": "weekly",
-"id": "337dd2e72cd3"
+"id": "337dd2e72cd3",
+"L": [
+"calculus-supplement",
+9
+]
 },
 {
 "w": "3",
@@ -2131,13 +2961,21 @@
 "w": "5",
 "t": "Vectors: Scalar & Vector Products",
 "k": "weekly",
-"id": "c4c1da56d01d"
+"id": "c4c1da56d01d",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "6",
 "t": "Normal Vectors",
 "k": "weekly",
-"id": "5ff7064e43b4"
+"id": "5ff7064e43b4",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "7",
@@ -2155,31 +2993,51 @@
 "w": "9",
 "t": "Vector Functions & Their Derivatives",
 "k": "weekly",
-"id": "edd2c88fa977"
+"id": "edd2c88fa977",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "10",
 "t": "Tangent Vectors, Velocity & Acceleration",
 "k": "weekly",
-"id": "1a256f252b42"
+"id": "1a256f252b42",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "11",
 "t": "Functions of Two or More Variables: Partial Derivatives, Chain Rules",
 "k": "weekly",
-"id": "47b58caa44bf"
+"id": "47b58caa44bf",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "12",
 "t": "Partial Derivatives",
 "k": "weekly",
-"id": "4a00b1919c3c"
+"id": "4a00b1919c3c",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "13",
 "t": "Gradients, Directional Derivatives & Tangent Planes",
 "k": "weekly",
-"id": "816d9986e38f"
+"id": "816d9986e38f",
+"L": [
+"calculus-supplement",
+8
+]
 },
 {
 "w": "14",
@@ -2192,6 +3050,16 @@
 "t": "Maxima, Minima & Saddle Points of a function over closed intertial",
 "k": "weekly",
 "id": "bcb8ecc25bf2"
+}
+],
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
 }
 ]
 },
@@ -2211,25 +3079,41 @@
 "w": "1",
 "t": "Principles of Surveying & Leveling",
 "k": "weekly",
-"id": "d22a7d1a0eb6"
+"id": "d22a7d1a0eb6",
+"L": [
+"surveying",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to Level instrument",
 "k": "practical",
-"id": "f736d762eaf2"
+"id": "f736d762eaf2",
+"L": [
+"surveying",
+0
+]
 },
 {
 "w": "2",
 "t": "Adjustment of the Level (Temporary and Permanent)",
 "k": "weekly",
-"id": "12f455748ce3"
+"id": "12f455748ce3",
+"L": [
+"surveying",
+0
+]
 },
 {
 "w": "2",
 "t": "Series leveling",
 "k": "practical",
-"id": "823d22f17c3b"
+"id": "823d22f17c3b",
+"L": [
+"surveying",
+1
+]
 },
 {
 "w": "3",
@@ -2241,31 +3125,51 @@
 "w": "3",
 "t": "Two Peg Test",
 "k": "practical",
-"id": "1333e4031619"
+"id": "1333e4031619",
+"L": [
+"surveying",
+2
+]
 },
 {
 "w": "4",
 "t": "Differential Leveling",
 "k": "weekly",
-"id": "86dd70821100"
+"id": "86dd70821100",
+"L": [
+"surveying",
+2
+]
 },
 {
 "w": "4",
 "t": "Reciprocal Leveling",
 "k": "practical",
-"id": "b8ea85c040e9"
+"id": "b8ea85c040e9",
+"L": [
+"surveying",
+2
+]
 },
 {
 "w": "5",
 "t": "Rise and Fall Method & Height of Instrument Method",
 "k": "weekly",
-"id": "8cb177878f76"
+"id": "8cb177878f76",
+"L": [
+"surveying",
+1
+]
 },
 {
 "w": "5",
 "t": "Inverted Staff reading",
 "k": "practical",
-"id": "80fb7ac8acc3"
+"id": "80fb7ac8acc3",
+"L": [
+"surveying",
+1
+]
 },
 {
 "w": "6",
@@ -2277,7 +3181,11 @@
 "w": "6",
 "t": "Longitudinal profile",
 "k": "practical",
-"id": "0784e06d3254"
+"id": "0784e06d3254",
+"L": [
+"surveying",
+3
+]
 },
 {
 "w": "7",
@@ -2289,13 +3197,21 @@
 "w": "7",
 "t": "Cross-Section",
 "k": "practical",
-"id": "a68a84fe2367"
+"id": "a68a84fe2367",
+"L": [
+"surveying",
+3
+]
 },
 {
 "w": "8",
 "t": "Longitudinal Sections (Profile)",
 "k": "weekly",
-"id": "4a8503457cdc"
+"id": "4a8503457cdc",
+"L": [
+"surveying",
+3
+]
 },
 {
 "w": "8",
@@ -2307,19 +3223,31 @@
 "w": "9",
 "t": "Cross Sections",
 "k": "weekly",
-"id": "7a63d4771505"
+"id": "7a63d4771505",
+"L": [
+"surveying",
+3
+]
 },
 {
 "w": "9",
 "t": "Introduce Theodolite instrument",
 "k": "practical",
-"id": "2b908ec2e149"
+"id": "2b908ec2e149",
+"L": [
+"surveying",
+5
+]
 },
 {
 "w": "10",
 "t": "Horizontal and vertical angle measurements",
 "k": "practical",
-"id": "9397df634ff1"
+"id": "9397df634ff1",
+"L": [
+"surveying",
+5
+]
 },
 {
 "w": "10",
@@ -2331,13 +3259,21 @@
 "w": "11",
 "t": "Areas & Volumes",
 "k": "weekly",
-"id": "28c15fcf1492"
+"id": "28c15fcf1492",
+"L": [
+"surveying",
+4
+]
 },
 {
 "w": "11",
 "t": "Measurement the width of a building using Theodolite",
 "k": "practical",
-"id": "aa628dc66019"
+"id": "aa628dc66019",
+"L": [
+"surveying",
+5
+]
 },
 {
 "w": "12",
@@ -2349,43 +3285,73 @@
 "w": "12",
 "t": "Measuring an object height using Theodolite",
 "k": "practical",
-"id": "a8583f38be2d"
+"id": "a8583f38be2d",
+"L": [
+"surveying",
+5
+]
 },
 {
 "w": "13",
 "t": "Principles of Directions and Angles",
 "k": "weekly",
-"id": "5ec8d174101a"
+"id": "5ec8d174101a",
+"L": [
+"surveying",
+6
+]
 },
 {
 "w": "13",
 "t": "Data collection using Theodolite",
 "k": "practical",
-"id": "ba297344e05b"
+"id": "ba297344e05b",
+"L": [
+"surveying",
+5
+]
 },
 {
 "w": "14",
 "t": "Traversing",
 "k": "weekly",
-"id": "1fd99357686a"
+"id": "1fd99357686a",
+"L": [
+"surveying",
+6
+]
 },
 {
 "w": "14",
 "t": "Data layout using Theodolite",
 "k": "practical",
-"id": "ad5cb8af774f"
+"id": "ad5cb8af774f",
+"L": [
+"surveying",
+6
+]
 },
 {
 "w": "15",
 "t": "Calculation of Coordinates",
 "k": "weekly",
-"id": "9969f9afed30"
+"id": "9969f9afed30",
+"L": [
+"surveying",
+6
+]
 },
 {
 "w": "15",
 "t": "2nd Exam",
 "k": "practical",
 "id": "31234ba61f25"
+}
+],
+"lessons": [
+{
+"id": "surveying",
+"title": "المساحة"
 }
 ]
 },
@@ -2405,91 +3371,157 @@
 "w": "1",
 "t": "Type of element, loads and supports",
 "k": "weekly",
-"id": "ba3fd161752a"
+"id": "ba3fd161752a",
+"L": [
+"structural-analysis",
+0
+]
 },
 {
 "w": "2",
 "t": "Determinacy of Structure",
 "k": "weekly",
-"id": "baed7d8204b5"
+"id": "baed7d8204b5",
+"L": [
+"structural-analysis",
+1
+]
 },
 {
 "w": "3",
 "t": "Stability and determinacy of beams",
 "k": "weekly",
-"id": "363b6578f376"
+"id": "363b6578f376",
+"L": [
+"structural-analysis",
+1
+]
 },
 {
 "w": "4",
 "t": "Shear and Bending Moment Diagram by Section Method",
 "k": "weekly",
-"id": "04eca3afa192"
+"id": "04eca3afa192",
+"L": [
+"structural-analysis",
+2
+]
 },
 {
 "w": "5",
 "t": "Examples for Section Method",
 "k": "weekly",
-"id": "5fb4c22c42eb"
+"id": "5fb4c22c42eb",
+"L": [
+"structural-analysis",
+2
+]
 },
 {
 "w": "6",
 "t": "Deflection of beams by unit load method",
 "k": "weekly",
-"id": "e78be418db04"
+"id": "e78be418db04",
+"L": [
+"structural-analysis",
+3
+]
 },
 {
 "w": "7",
 "t": "Examples for Deflection of beams by unit load method",
 "k": "weekly",
-"id": "739f1f91fdb8"
+"id": "739f1f91fdb8",
+"L": [
+"structural-analysis",
+3
+]
 },
 {
 "w": "8",
 "t": "Deflection of beams by moment area method",
 "k": "weekly",
-"id": "db999380bfe2"
+"id": "db999380bfe2",
+"L": [
+"structural-analysis",
+4
+]
 },
 {
 "w": "9",
 "t": "Deflection of beams by conjugate beam method",
 "k": "weekly",
-"id": "aa4e86a6bd7a"
+"id": "aa4e86a6bd7a",
+"L": [
+"structural-analysis",
+4
+]
 },
 {
 "w": "10",
 "t": "Examples for Deflection of beams by conjugate beam method",
 "k": "weekly",
-"id": "09c37b9639f4"
+"id": "09c37b9639f4",
+"L": [
+"structural-analysis",
+4
+]
 },
 {
 "w": "11",
 "t": "Analysis of indeterminate beams using consistent deformation method",
 "k": "weekly",
-"id": "a496c74dba00"
+"id": "a496c74dba00",
+"L": [
+"structural-analysis",
+5
+]
 },
 {
 "w": "12",
 "t": "Analysis of indeterminate beams using slope deflection method",
 "k": "weekly",
-"id": "a672015eee22"
+"id": "a672015eee22",
+"L": [
+"structural-analysis",
+6
+]
 },
 {
 "w": "13",
 "t": "Examples For slope deflection method",
 "k": "weekly",
-"id": "c57458ab2c77"
+"id": "c57458ab2c77",
+"L": [
+"structural-analysis",
+6
+]
 },
 {
 "w": "14",
 "t": "Analysis of indeterminate beams using moment distribution method",
 "k": "weekly",
-"id": "7e1250abf8ce"
+"id": "7e1250abf8ce",
+"L": [
+"structural-analysis",
+7
+]
 },
 {
 "w": "15",
 "t": "Examples For moment distribution method",
 "k": "weekly",
-"id": "0c4c749000a0"
+"id": "0c4c749000a0",
+"L": [
+"structural-analysis",
+7
+]
+}
+],
+"lessons": [
+{
+"id": "structural-analysis",
+"title": "التحليل الإنشائي"
 }
 ]
 },
@@ -2509,73 +3541,121 @@
 "w": "1",
 "t": "Introduction - Define and solve in ordinary differential equation and first order differential equation",
 "k": "weekly",
-"id": "54bd0b26257d"
+"id": "54bd0b26257d",
+"L": [
+"diff-equations-series",
+0
+]
 },
 {
 "w": "2",
 "t": "Application of first order differential equation",
 "k": "weekly",
-"id": "a48d224baef8"
+"id": "a48d224baef8",
+"L": [
+"diff-equations-series",
+0
+]
 },
 {
 "w": "3",
 "t": "Solve second and higher order differential equation and their application",
 "k": "weekly",
-"id": "129fd9854c23"
+"id": "129fd9854c23",
+"L": [
+"diff-equations-series",
+2
+]
 },
 {
 "w": "4",
 "t": "Theory of Laplace transform",
 "k": "weekly",
-"id": "3f31987955fe"
+"id": "3f31987955fe",
+"L": [
+"adv-eng-math",
+6
+]
 },
 {
 "w": "5",
 "t": "Theory of Laplace Inverse transform",
 "k": "weekly",
-"id": "d2fcb370b04a"
+"id": "d2fcb370b04a",
+"L": [
+"adv-eng-math",
+6
+]
 },
 {
 "w": "6",
 "t": "Fourier series",
 "k": "weekly",
-"id": "98442e3406fa"
+"id": "98442e3406fa",
+"L": [
+"adv-eng-math",
+5
+]
 },
 {
 "w": "8",
 "t": "Solution of partial differential equation : heat flow in body of homogenous material and laplace equation",
 "k": "weekly",
-"id": "39ad3a6f9d4d"
+"id": "39ad3a6f9d4d",
+"L": [
+"adv-eng-math",
+10
+]
 },
 {
 "w": "9",
 "t": "Solution of partial differential equation by use laplace equation",
 "k": "weekly",
-"id": "33da717a5ae4"
+"id": "33da717a5ae4",
+"L": [
+"adv-eng-math",
+10
+]
 },
 {
 "w": "10",
 "t": "Solve first order differential equation by use Euler, improved Euler,and Runge- Kutta methods",
 "k": "weekly",
-"id": "cd881a789c3e"
+"id": "cd881a789c3e",
+"L": [
+"diff-equations-series",
+3
+]
 },
 {
 "w": "11",
 "t": "Solve second order differential equation by use Runge- Kutta methods",
 "k": "weekly",
-"id": "e740b8b4c7a9"
+"id": "e740b8b4c7a9",
+"L": [
+"diff-equations-series",
+3
+]
 },
 {
 "w": "12",
 "t": "Simultaneous Linear equation, Gramer Rule , Gusse elimination ,Gusse Jordan ,and Gusse Seidle methods methods",
 "k": "weekly",
-"id": "8acc40af79fa"
+"id": "8acc40af79fa",
+"L": [
+"eng-analysis-lab",
+6
+]
 },
 {
 "w": "13",
 "t": "System of non- Linear equation, Newton methods, Initial Approximation methods, Bisection and False position methods",
 "k": "weekly",
-"id": "6d59f342d041"
+"id": "6d59f342d041",
+"L": [
+"eng-analysis-lab",
+4
+]
 },
 {
 "w": "14",
@@ -2588,6 +3668,20 @@
 "t": "Interpolation by use Gregory and lagrange methods",
 "k": "weekly",
 "id": "da154dd892d1"
+}
+],
+"lessons": [
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة"
+},
+{
+"id": "eng-analysis-lab",
+"title": "التحليلات الهندسية (تجارب MATLAB)"
+},
+{
+"id": "diff-equations-series",
+"title": "المعادلات التفاضلية والمتسلسلات"
 }
 ]
 },
@@ -2607,91 +3701,157 @@
 "w": "1",
 "t": "Introduction, Hydrologic Cycle",
 "k": "weekly",
-"id": "478f4e8468dd"
+"id": "478f4e8468dd",
+"L": [
+"hydrology",
+0
+]
 },
 {
 "w": "2",
 "t": "Water Budget Introduction, Water Budget",
 "k": "weekly",
-"id": "b7ef6457acec"
+"id": "b7ef6457acec",
+"L": [
+"hydrology",
+0
+]
 },
 {
 "w": "3",
 "t": "Flow measurements and units",
 "k": "weekly",
-"id": "4b8e52af2df3"
+"id": "4b8e52af2df3",
+"L": [
+"hydrology",
+0
+]
 },
 {
 "w": "4",
 "t": "Precipitation",
 "k": "weekly",
-"id": "6f3bc83b59a2"
+"id": "6f3bc83b59a2",
+"L": [
+"hydrology",
+1
+]
 },
 {
 "w": "5",
 "t": "Probability and positioning measurement of precipitation",
 "k": "weekly",
-"id": "e80de4fe24bb"
+"id": "e80de4fe24bb",
+"L": [
+"hydrology",
+1
+]
 },
 {
 "w": "6",
 "t": "rain gauges, the optimal number of precipitation measuring stations",
 "k": "weekly",
-"id": "eaf0431a5379"
+"id": "eaf0431a5379",
+"L": [
+"hydrology",
+1
+]
 },
 {
 "w": "7",
 "t": "calculation of catchment inflow from multiple rain gauges – Theissen polygons, isohyets",
 "k": "weekly",
-"id": "0403b03ae1d9"
+"id": "0403b03ae1d9",
+"L": [
+"hydrology",
+1
+]
 },
 {
 "w": "8",
 "t": "Evaporation, Evapotranspiration and water demand",
 "k": "weekly",
-"id": "47afed62fbc8"
+"id": "47afed62fbc8",
+"L": [
+"hydrology",
+2
+]
 },
 {
 "w": "9",
 "t": "Empirical equations for calculating evaporation",
 "k": "weekly",
-"id": "9cc61ae74a41"
+"id": "9cc61ae74a41",
+"L": [
+"hydrology",
+2
+]
 },
 {
 "w": "10",
 "t": "Stream flow",
 "k": "weekly",
-"id": "afe44aa9cbe3"
+"id": "afe44aa9cbe3",
+"L": [
+"hydrology",
+3
+]
 },
 {
 "w": "11",
 "t": "Measuring water levels and discharges",
 "k": "weekly",
-"id": "993a4f067dbd"
+"id": "993a4f067dbd",
+"L": [
+"hydrology",
+3
+]
 },
 {
 "w": "12",
 "t": "Infiltration",
 "k": "weekly",
-"id": "b679373e0aa7"
+"id": "b679373e0aa7",
+"L": [
+"hydrology",
+3
+]
 },
 {
 "w": "13",
 "t": "Hydrograph Analysis , standard hydrograph, standard hydrograph conversions",
 "k": "weekly",
-"id": "63df03ef9e6a"
+"id": "63df03ef9e6a",
+"L": [
+"hydrology",
+4
+]
 },
 {
 "w": "14",
 "t": "Unit Hydrograph Analysis, frequency Analysis, Peak Discharge Estimation",
 "k": "weekly",
-"id": "bb12f020f44e"
+"id": "bb12f020f44e",
+"L": [
+"hydrology",
+5
+]
 },
 {
 "w": "15",
 "t": "Flood",
 "k": "weekly",
-"id": "73709bf735a3"
+"id": "73709bf735a3",
+"L": [
+"hydrology",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "hydrology",
+"title": "الهيدرولوجيا"
 }
 ]
 },
@@ -2711,103 +3871,171 @@
 "w": "1",
 "t": "PROPERTIES AND CONTAMINANTS OF WATER",
 "k": "weekly",
-"id": "0f28b2766a7f"
+"id": "0f28b2766a7f",
+"L": [
+"water-treatment-1",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Introduction to the environmental chemistry lab",
 "k": "practical",
-"id": "91bebf4660dc"
+"id": "91bebf4660dc",
+"L": [
+"water-treatment-1",
+1
+]
 },
 {
 "w": "2",
 "t": "PROPERTIES AND CONTAMINANTS OF WATER",
 "k": "weekly",
-"id": "b61fd0dd0b7a"
+"id": "b61fd0dd0b7a",
+"L": [
+"water-treatment-1",
+0
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Determination of pH and Turbidity of water",
 "k": "practical",
-"id": "dd230f3f23de"
+"id": "dd230f3f23de",
+"L": [
+"water-treatment-1",
+1
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Determination of Conductivity and Total dissolved solids of water",
 "k": "practical",
-"id": "b0e855a8d49d"
+"id": "b0e855a8d49d",
+"L": [
+"water-treatment-1",
+1
+]
 },
 {
 "w": "3",
 "t": "Population Forecasting and Water Consumption Rate",
 "k": "weekly",
-"id": "d159b9b96844"
+"id": "d159b9b96844",
+"L": [
+"water-treatment-1",
+2
+]
 },
 {
 "w": "4",
 "t": "Population Forecasting and Water Consumption Rate",
 "k": "weekly",
-"id": "26ce5eb0da56"
+"id": "26ce5eb0da56",
+"L": [
+"water-treatment-1",
+2
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Determination of Alkalinity/Acidity of water",
 "k": "practical",
-"id": "089a67f5fe13"
+"id": "089a67f5fe13",
+"L": [
+"water-treatment-1",
+1
+]
 },
 {
 "w": "5",
 "t": "Raw Water Intake and Screening",
 "k": "weekly",
-"id": "5d6fd41130d3"
+"id": "5d6fd41130d3",
+"L": [
+"water-treatment-1",
+3
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Determination and Estimation of total solids, organic solids and inorganic solids of water",
 "k": "practical",
-"id": "ff54537ac8bd"
+"id": "ff54537ac8bd",
+"L": [
+"water-treatment-1",
+1
+]
 },
 {
 "w": "6",
 "t": "Raw Water Intake and Screening",
 "k": "weekly",
-"id": "5f835458427d"
+"id": "5f835458427d",
+"L": [
+"water-treatment-1",
+3
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Determination of harness of water",
 "k": "practical",
-"id": "faf03bd99be1"
+"id": "faf03bd99be1",
+"L": [
+"water-treatment-1",
+1
+]
 },
 {
 "w": "7",
 "t": "Raw Water Intake and Screening",
 "k": "weekly",
-"id": "a5d1f0f30afe"
+"id": "a5d1f0f30afe",
+"L": [
+"water-treatment-1",
+3
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Determination of sulfate of water",
 "k": "practical",
-"id": "97507d671983"
+"id": "97507d671983",
+"L": [
+"water-treatment-1",
+1
+]
 },
 {
 "w": "8",
 "t": "Pumps and Pumping Stations",
 "k": "weekly",
-"id": "b04b2f6511ba"
+"id": "b04b2f6511ba",
+"L": [
+"water-treatment-1",
+4
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Determination of Chlorides of water",
 "k": "practical",
-"id": "4907dfa2cf4b"
+"id": "4907dfa2cf4b",
+"L": [
+"water-treatment-1",
+1
+]
 },
 {
 "w": "9",
 "t": "Pumps and Pumping Stations",
 "k": "weekly",
-"id": "5fcfa4fc2241"
+"id": "5fcfa4fc2241",
+"L": [
+"water-treatment-1",
+4
+]
 },
 {
 "w": "9",
@@ -2819,7 +4047,11 @@
 "w": "10",
 "t": "Pumps and Pumping Stations",
 "k": "weekly",
-"id": "7aadd8a97039"
+"id": "7aadd8a97039",
+"L": [
+"water-treatment-1",
+4
+]
 },
 {
 "w": "10",
@@ -2831,7 +4063,11 @@
 "w": "11",
 "t": "Coagulation and Flocculation",
 "k": "weekly",
-"id": "c2ab84789e76"
+"id": "c2ab84789e76",
+"L": [
+"water-treatment-1",
+5
+]
 },
 {
 "w": "11",
@@ -2843,7 +4079,11 @@
 "w": "12",
 "t": "Coagulation and Flocculation",
 "k": "weekly",
-"id": "3d15566e0a28"
+"id": "3d15566e0a28",
+"L": [
+"water-treatment-1",
+5
+]
 },
 {
 "w": "12",
@@ -2855,7 +4095,11 @@
 "w": "13",
 "t": "Coagulation and Flocculation",
 "k": "weekly",
-"id": "871ceb56915d"
+"id": "871ceb56915d",
+"L": [
+"water-treatment-1",
+5
+]
 },
 {
 "w": "13",
@@ -2867,7 +4111,11 @@
 "w": "14",
 "t": "Coagulation and Flocculation",
 "k": "weekly",
-"id": "6fc64447096d"
+"id": "6fc64447096d",
+"L": [
+"water-treatment-1",
+5
+]
 },
 {
 "w": "14",
@@ -2880,6 +4128,12 @@
 "t": "Written exam",
 "k": "practical",
 "id": "a7a4e5291877"
+}
+],
+"lessons": [
+{
+"id": "water-treatment-1",
+"title": "معالجة المياه 1"
 }
 ]
 },
@@ -2899,7 +4153,11 @@
 "w": "1",
 "t": "SOIL BEHAVIOUR & SOIL FORMATION : Introduction -",
 "k": "weekly",
-"id": "1a7367104085"
+"id": "1a7367104085",
+"L": [
+"soil-mechanics",
+0
+]
 },
 {
 "w": "1",
@@ -2911,79 +4169,131 @@
 "w": "2",
 "t": "Geologic Cycle and Geological:soil formation: weathering: soil origin",
 "k": "weekly",
-"id": "bc22dd5656d3"
+"id": "bc22dd5656d3",
+"L": [
+"soil-mechanics",
+0
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Water Content Determination",
 "k": "practical",
-"id": "a803ea85b95b"
+"id": "a803ea85b95b",
+"L": [
+"soil-mechanics",
+1
+]
 },
 {
 "w": "3",
 "t": "SOIL MINERALOGY : Soil Composition and Engineering Properties : Clay Behavior",
 "k": "weekly",
-"id": "866cc806136c"
+"id": "866cc806136c",
+"L": [
+"soil-mechanics",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Specific Gravity Determination",
 "k": "practical",
-"id": "5988da568ec3"
+"id": "5988da568ec3",
+"L": [
+"soil-mechanics",
+1
+]
 },
 {
 "w": "4",
 "t": "Classification of Clay Mineral : Clay-Water Interaction : Soil Volume & Density Relationships",
 "k": "weekly",
-"id": "685da3f97bfe"
+"id": "685da3f97bfe",
+"L": [
+"soil-mechanics",
+2
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Atterberg's Limits (Liquid Limit and Plastic Limit)",
 "k": "practical",
-"id": "d83d23957557"
+"id": "d83d23957557",
+"L": [
+"soil-mechanics",
+3
+]
 },
 {
 "w": "5",
 "t": "Soil Consistency: Atterberg limits : Plasticity, Liquidity, and Consistency Indexes",
 "k": "weekly",
-"id": "4d1e36cbf3df"
+"id": "4d1e36cbf3df",
+"L": [
+"soil-mechanics",
+3
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Grain Size Analysis (Sieve test)",
 "k": "practical",
-"id": "3e65ee464c74"
+"id": "3e65ee464c74",
+"L": [
+"soil-mechanics",
+5
+]
 },
 {
 "w": "6",
 "t": "ACTIVITY OF SOILS: Relative Density: solving applied problems",
 "k": "weekly",
-"id": "a089427fa795"
+"id": "a089427fa795",
+"L": [
+"soil-mechanics",
+3
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Grain Size Analysis (Hydrometer test)",
 "k": "practical",
-"id": "fac266b3a688"
+"id": "fac266b3a688",
+"L": [
+"soil-mechanics",
+5
+]
 },
 {
 "w": "7",
 "t": "SOIL COMPACTION: Introduction:types of compaction: Factors affecting compaction: soil density test",
 "k": "weekly",
-"id": "28f04c6cb21b"
+"id": "28f04c6cb21b",
+"L": [
+"soil-mechanics",
+4
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Compaction (Moisture-Density Relationship)",
 "k": "practical",
-"id": "c25919788e28"
+"id": "c25919788e28",
+"L": [
+"soil-mechanics",
+4
+]
 },
 {
 "w": "8",
 "t": "Theory of compaction:relative compaction: solving applied problems",
 "k": "weekly",
-"id": "ba47208b35a9"
+"id": "ba47208b35a9",
+"L": [
+"soil-mechanics",
+4
+]
 },
 {
 "w": "9",
@@ -2995,37 +4305,67 @@
 "w": "10",
 "t": "SOIL CLASSIFICATION: Textural Classification ( Triangular classification )",
 "k": "weekly",
-"id": "98148ab49f2c"
+"id": "98148ab49f2c",
+"L": [
+"soil-mechanics",
+5
+]
 },
 {
 "w": "11",
 "t": "AASHTO Classification System with applied problems",
 "k": "weekly",
-"id": "6a1105f5e44f"
+"id": "6a1105f5e44f",
+"L": [
+"soil-mechanics",
+5
+]
 },
 {
 "w": "12",
 "t": "Unified Soil classification system USCS with applied problems",
 "k": "weekly",
-"id": "0afcef867067"
+"id": "0afcef867067",
+"L": [
+"soil-mechanics",
+5
+]
 },
 {
 "w": "13",
 "t": "SOIL PERMEABILITY AND FLOW: Flow of Water Through Soils: Fluid Mechanics(Hydraulic Gradient)",
 "k": "weekly",
-"id": "2ea338afe03a"
+"id": "2ea338afe03a",
+"L": [
+"soil-mechanics",
+6
+]
 },
 {
 "w": "14",
 "t": "Darcy's law: Discharge And Seepage Velocities: Constant head permeability test: Falling head permeability test",
 "k": "weekly",
-"id": "807ebfafc420"
+"id": "807ebfafc420",
+"L": [
+"soil-mechanics",
+6
+]
 },
 {
 "w": "15",
 "t": "HEADS AND ONE-DIMENSIONAL FLOW : solving applied problems",
 "k": "weekly",
-"id": "2de7cc8b3da6"
+"id": "2de7cc8b3da6",
+"L": [
+"soil-mechanics",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "soil-mechanics",
+"title": "ميكانيك التربة"
 }
 ]
 },
@@ -3045,91 +4385,157 @@
 "w": "1",
 "t": "Introduction, material flow and waste generation, source and types of solid waste",
 "k": "weekly",
-"id": "073415f23904"
+"id": "073415f23904",
+"L": [
+"solid-hazardous-waste",
+0
+]
 },
 {
 "w": "2",
 "t": "Municipal solid waste, Municipal solid waste generation, measures quantities, and factors that effect generation",
 "k": "weekly",
-"id": "76a09fdc7e68"
+"id": "76a09fdc7e68",
+"L": [
+"solid-hazardous-waste",
+1
+]
 },
 {
 "w": "3",
 "t": "Municipal solid waste characteristics, moisture content, chemical composition and heat value",
 "k": "weekly",
-"id": "0aad225ca154"
+"id": "0aad225ca154",
+"L": [
+"solid-hazardous-waste",
+1
+]
 },
 {
 "w": "4",
 "t": "Type of collection systems, Commercial waste, transfer station, site selection, type of transfer station, and location of transfer station",
 "k": "weekly",
-"id": "4366193ceb30"
+"id": "4366193ceb30",
+"L": [
+"solid-hazardous-waste",
+3
+]
 },
 {
 "w": "5",
 "t": "Introduction, ruse collection system and examples, truck for disposal, type of collection system",
 "k": "weekly",
-"id": "bccb94d40e91"
+"id": "bccb94d40e91",
+"L": [
+"solid-hazardous-waste",
+2
+]
 },
 {
 "w": "6",
 "t": "On site handling, On site storage, On site processing, and examples",
 "k": "weekly",
-"id": "b01d1ddfb05f"
+"id": "b01d1ddfb05f",
+"L": [
+"solid-hazardous-waste",
+2
+]
 },
 {
 "w": "7",
 "t": "Definitation of term, classification of Landfill, Landfilling methods",
 "k": "weekly",
-"id": "1557a3dbf1e3"
+"id": "1557a3dbf1e3",
+"L": [
+"solid-hazardous-waste",
+4
+]
 },
 {
 "w": "8",
 "t": "Type of Landfilling, Concentration and composition of land fill gases",
 "k": "weekly",
-"id": "edf8acd84307"
+"id": "edf8acd84307",
+"L": [
+"solid-hazardous-waste",
+4
+]
 },
 {
 "w": "9",
 "t": "Generation of land fill gases, Site selection",
 "k": "weekly",
-"id": "60940bde38c4"
+"id": "60940bde38c4",
+"L": [
+"solid-hazardous-waste",
+5
+]
 },
 {
 "w": "10",
 "t": "Hazardous waste definition, example of generated waste and historical review",
 "k": "weekly",
-"id": "b2ab6e0611f4"
+"id": "b2ab6e0611f4",
+"L": [
+"solid-hazardous-waste",
+6
+]
 },
 {
 "w": "11",
 "t": "Environmental legislation and regulation governing hazardous waste",
 "k": "weekly",
-"id": "746c20a08619"
+"id": "746c20a08619",
+"L": [
+"solid-hazardous-waste",
+6
+]
 },
 {
 "w": "12",
 "t": "Definition of RCRA Hazardous waste, hazardous waste management, assessment and control",
 "k": "weekly",
-"id": "c3cbad237dd5"
+"id": "c3cbad237dd5",
+"L": [
+"solid-hazardous-waste",
+6
+]
 },
 {
 "w": "13",
 "t": "Definition of light and dense non-aqueous phase liquid and example",
 "k": "weekly",
-"id": "b50ebabf427c"
+"id": "b50ebabf427c",
+"L": [
+"solid-hazardous-waste",
+6
+]
 },
 {
 "w": "14",
 "t": "Hazardous waste auditing, hazardous waste site assessment and example",
 "k": "weekly",
-"id": "866d6efd2e50"
+"id": "866d6efd2e50",
+"L": [
+"solid-hazardous-waste",
+6
+]
 },
 {
 "w": "15",
 "t": "Approaches to hazardous waste minimization remediation treatment",
 "k": "weekly",
-"id": "5d74b12998f1"
+"id": "5d74b12998f1",
+"L": [
+"solid-hazardous-waste",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "solid-hazardous-waste",
+"title": "إدارة النفايات الصلبة والخطرة"
 }
 ]
 },
@@ -3149,91 +4555,157 @@
 "w": "1",
 "t": "Introduction: How does radioactive contamination affect the environment and how can it be reduced?",
 "k": "weekly",
-"id": "24c3e21033fe"
+"id": "24c3e21033fe",
+"L": [
+"radioactive-pollution",
+0
+]
 },
 {
 "w": "2",
 "t": "Introduction: How does radioactive contamination affect the environment and how can it be reduced?",
 "k": "weekly",
-"id": "e385dc6159f4"
+"id": "e385dc6159f4",
+"L": [
+"radioactive-pollution",
+0
+]
 },
 {
 "w": "3",
 "t": "sources of radioactive contamination.",
 "k": "weekly",
-"id": "ea0e1fc3cbb0"
+"id": "ea0e1fc3cbb0",
+"L": [
+"radioactive-pollution",
+1
+]
 },
 {
 "w": "4",
 "t": "How can the phenomenon of radioactive contamination be overcome and reduced?.",
 "k": "weekly",
-"id": "a3c0d64bb4ae"
+"id": "a3c0d64bb4ae",
+"L": [
+"radioactive-pollution",
+1
+]
 },
 {
 "w": "5",
 "t": "Radioactive contamination within the industrial environment and ways to get rid of it?.",
 "k": "weekly",
-"id": "253a9add2f8f"
+"id": "253a9add2f8f",
+"L": [
+"radioactive-pollution",
+2
+]
 },
 {
 "w": "6",
 "t": "The effects of radioactive contamination on workers in the nuclear field.",
 "k": "weekly",
-"id": "b24248844270"
+"id": "b24248844270",
+"L": [
+"radioactive-pollution",
+2
+]
 },
 {
 "w": "7",
 "t": "The effects of radioactive contamination on workers in the nuclear field.",
 "k": "weekly",
-"id": "0978e1a10555"
+"id": "0978e1a10555",
+"L": [
+"radioactive-pollution",
+2
+]
 },
 {
 "w": "8",
 "t": "The effects of radioactive contamination on agriculture and agricultural crops.",
 "k": "weekly",
-"id": "aa06a6b267ff"
+"id": "aa06a6b267ff",
+"L": [
+"radioactive-pollution",
+3
+]
 },
 {
 "w": "9",
 "t": "The effects of radioactive contamination on agriculture and agricultural crops.",
 "k": "weekly",
-"id": "21ed40ab2bcf"
+"id": "21ed40ab2bcf",
+"L": [
+"radioactive-pollution",
+3
+]
 },
 {
 "w": "10",
 "t": "Effects of radioactive contamination on humans and the environment.",
 "k": "weekly",
-"id": "bef0fb8f368c"
+"id": "bef0fb8f368c",
+"L": [
+"radioactive-pollution",
+2
+]
 },
 {
 "w": "11",
 "t": "Effects of radioactive contamination on humans and the environment.",
 "k": "weekly",
-"id": "222e9f1e38e0"
+"id": "222e9f1e38e0",
+"L": [
+"radioactive-pollution",
+2
+]
 },
 {
 "w": "12",
 "t": "Effects of radioactive contamination on soil.",
 "k": "weekly",
-"id": "e450191ff996"
+"id": "e450191ff996",
+"L": [
+"radioactive-pollution",
+3
+]
 },
 {
 "w": "13",
 "t": "Effects of radioactive contamination on soil.",
 "k": "weekly",
-"id": "e6f37a46f39b"
+"id": "e6f37a46f39b",
+"L": [
+"radioactive-pollution",
+3
+]
 },
 {
 "w": "14",
 "t": "The effects of radioactive contamination on water resources.",
 "k": "weekly",
-"id": "acb1484c3b8a"
+"id": "acb1484c3b8a",
+"L": [
+"radioactive-pollution",
+3
+]
 },
 {
 "w": "15",
 "t": "The effects of radioactive contamination on water resources.",
 "k": "weekly",
-"id": "b12a4dc97e25"
+"id": "b12a4dc97e25",
+"L": [
+"radioactive-pollution",
+3
+]
+}
+],
+"lessons": [
+{
+"id": "radioactive-pollution",
+"title": "التلوث الإشعاعي"
 }
 ]
 },
@@ -3253,91 +4725,157 @@
 "w": "1",
 "t": "Definition and introduction, environment, ecology, ecosystem",
 "k": "weekly",
-"id": "0044f0f9e590"
+"id": "0044f0f9e590",
+"L": [
+"soil-pollution",
+0
+]
 },
 {
 "w": "2",
 "t": "soil science, environment pollution, soil-water and air pollution g of soil",
 "k": "weekly",
-"id": "fddf45eef116"
+"id": "fddf45eef116",
+"L": [
+"soil-pollution",
+0
+]
 },
 {
 "w": "3",
 "t": "relationships, soil pollution, forming and developing of soil, weathering and erosion",
 "k": "weekly",
-"id": "85ae23ebc561"
+"id": "85ae23ebc561",
+"L": [
+"soil-pollution",
+1
+]
 },
 {
 "w": "4",
 "t": "soil forming factors and processes, horizons developments, soil physical properties and pollution",
 "k": "weekly",
-"id": "5e7ec48a15a5"
+"id": "5e7ec48a15a5",
+"L": [
+"soil-pollution",
+1
+]
 },
 {
 "w": "5",
 "t": "texture, structure, aeration, temperature, color, density, porosity",
 "k": "weekly",
-"id": "b66d933ef20c"
+"id": "b66d933ef20c",
+"L": [
+"soil-pollution",
+2
+]
 },
 {
 "w": "6",
 "t": "void ratio, permeability, infiltration rate, soil-water and pollution, soil moisture and water content, classification, energy, movement",
 "k": "weekly",
-"id": "bf4bd1eb8bf2"
+"id": "bf4bd1eb8bf2",
+"L": [
+"soil-pollution",
+2
+]
 },
 {
 "w": "7",
 "t": "Mid-term Exam + determination. soil chemical properties and pollution,",
 "k": "weekly",
-"id": "5c9ca993e84c"
+"id": "5c9ca993e84c",
+"L": [
+"soil-pollution",
+3
+]
 },
 {
 "w": "8",
 "t": "minerals and organic colloids, ion exchange (CEC) soil pollution, salinity (EC) and alkalinity (PH), classification of saline soil, soil corrosively,",
 "k": "weekly",
-"id": "949ae4766771"
+"id": "949ae4766771",
+"L": [
+"soil-pollution",
+3
+]
 },
 {
 "w": "9",
 "t": "biological properties and pollution, organism classification, O,M Decomposition ( C: N ratio),",
 "k": "weekly",
-"id": "41850883f2b9"
+"id": "41850883f2b9",
+"L": [
+"soil-pollution",
+4
+]
 },
 {
 "w": "10",
 "t": "the carbon, nitrogen-cycle, classification of Iraqi soil for agriculture and engineering purpose Soil desertification kinds of physical, chemical and biological properties pollution",
 "k": "weekly",
-"id": "d23265477d0e"
+"id": "d23265477d0e",
+"L": [
+"soil-pollution",
+4
+]
 },
 {
 "w": "11",
 "t": "sources of pollutions ( industrial, agricultural, municipal and others), soil pollution treatment",
 "k": "weekly",
-"id": "91c11dbbc2a3"
+"id": "91c11dbbc2a3",
+"L": [
+"soil-pollution",
+5
+]
 },
 {
 "w": "12",
 "t": "soil treatment planning, kind of treatment",
 "k": "weekly",
-"id": "70a34d650cba"
+"id": "70a34d650cba",
+"L": [
+"soil-pollution",
+5
+]
 },
 {
 "w": "13",
 "t": "In or Ex Situ-physical chemical and biological",
 "k": "weekly",
-"id": "e8c884435c11"
+"id": "e8c884435c11",
+"L": [
+"soil-pollution",
+6
+]
 },
 {
 "w": "14",
 "t": "Irrigation , drainage",
 "k": "weekly",
-"id": "5a843d952e9c"
+"id": "5a843d952e9c",
+"L": [
+"soil-pollution",
+7
+]
 },
 {
 "w": "15",
 "t": "land reclamation in Iraq",
 "k": "weekly",
-"id": "a145d32dab1b"
+"id": "a145d32dab1b",
+"L": [
+"soil-pollution",
+7
+]
+}
+],
+"lessons": [
+{
+"id": "soil-pollution",
+"title": "تلوث التربة"
 }
 ]
 },
@@ -3357,103 +4895,171 @@
 "w": "1",
 "t": "Definitions of Sedimentation",
 "k": "weekly",
-"id": "e9e09b5dec50"
+"id": "e9e09b5dec50",
+"L": [
+"water-treatment-2",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Jar Test: Determination of Optimum coagulant dose.",
 "k": "practical",
-"id": "d49490df4413"
+"id": "d49490df4413",
+"L": [
+"water-treatment-1",
+6
+]
 },
 {
 "w": "2",
 "t": "Applications of sedimentation in water treatment",
 "k": "weekly",
-"id": "167df9358c72"
+"id": "167df9358c72",
+"L": [
+"water-treatment-2",
+0
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Coagulation and flocculation pilot plant of water treatment",
 "k": "practical",
-"id": "4645232c0da4"
+"id": "4645232c0da4",
+"L": [
+"water-treatment-1",
+5
+]
 },
 {
 "w": "3",
 "t": "Geometry of sedimentation tanks",
 "k": "weekly",
-"id": "be5b15da4a10"
+"id": "be5b15da4a10",
+"L": [
+"water-treatment-2",
+1
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Coagulation and flocculation pilot plant of iron remotial",
 "k": "practical",
-"id": "a0147be48121"
+"id": "a0147be48121",
+"L": [
+"water-treatment-1",
+5
+]
 },
 {
 "w": "4",
 "t": "Zones of sedimentation tank",
 "k": "weekly",
-"id": "3cdf3d4de681"
+"id": "3cdf3d4de681",
+"L": [
+"water-treatment-2",
+1
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Depth filtration",
 "k": "practical",
-"id": "5de7dd98300f"
+"id": "5de7dd98300f",
+"L": [
+"water-treatment-2",
+2
+]
 },
 {
 "w": "5",
 "t": "Types of Settling, Sedimentation of discrete particles, Terminology of sedimentation tank, Fraction of particles remotial, Flocculent Suspension, Hindered or settling Zone, Design consideration",
 "k": "weekly",
-"id": "bd39431a3a0d"
+"id": "bd39431a3a0d",
+"L": [
+"water-treatment-2",
+0
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Dissolved air flotation",
 "k": "practical",
-"id": "f4c01069122a"
+"id": "f4c01069122a",
+"L": [
+"industrial-wastewater",
+2
+]
 },
 {
 "w": "6",
 "t": "Purposes of Filtration, Requirements, Location in the Treatment Process, Mechanisms of Filtration, Classification of filters,",
 "k": "weekly",
-"id": "52bd5b3b3e7f"
+"id": "52bd5b3b3e7f",
+"L": [
+"water-treatment-2",
+2
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Reverse osmosis",
 "k": "practical",
-"id": "2c14f93b74d8"
+"id": "2c14f93b74d8",
+"L": [
+"industrial-wastewater",
+4
+]
 },
 {
 "w": "7",
 "t": "Slow Sand Filter, Rapid Sand Filter, Filter media, Filter components",
 "k": "weekly",
-"id": "096c00510f07"
+"id": "096c00510f07",
+"L": [
+"water-treatment-2",
+2
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Ion exchange",
 "k": "practical",
-"id": "b23e2ec1db71"
+"id": "b23e2ec1db71",
+"L": [
+"industrial-wastewater",
+4
+]
 },
 {
 "w": "8",
 "t": "Filter box, Underdrain system, Washwater troughs",
 "k": "weekly",
-"id": "9fc2eaf2c5d2"
+"id": "9fc2eaf2c5d2",
+"L": [
+"water-treatment-2",
+3
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Adsorption of methylene blue on activated carbon",
 "k": "practical",
-"id": "0fa61925fe7d"
+"id": "0fa61925fe7d",
+"L": [
+"industrial-wastewater",
+4
+]
 },
 {
 "w": "9",
 "t": "Filter Cleaning, The Process of Backwashing, Estimation of head losses,",
 "k": "weekly",
-"id": "cd4fe8a9def8"
+"id": "cd4fe8a9def8",
+"L": [
+"water-treatment-2",
+3
+]
 },
 {
 "w": "9",
@@ -3471,13 +5077,21 @@
 "w": "10",
 "t": "Design of rapid sand filter",
 "k": "weekly",
-"id": "cd5ca42ab461"
+"id": "cd5ca42ab461",
+"L": [
+"water-treatment-2",
+4
+]
 },
 {
 "w": "11",
 "t": "Disinfection, Points of Chlorine Application,",
 "k": "weekly",
-"id": "02e291bb2841"
+"id": "02e291bb2841",
+"L": [
+"water-treatment-2",
+5
+]
 },
 {
 "w": "11",
@@ -3489,25 +5103,55 @@
 "w": "12",
 "t": "Chlorination",
 "k": "weekly",
-"id": "8b8494848d71"
+"id": "8b8494848d71",
+"L": [
+"water-treatment-2",
+5
+]
 },
 {
 "w": "13",
 "t": "Chloramines",
 "k": "weekly",
-"id": "038e52466405"
+"id": "038e52466405",
+"L": [
+"water-treatment-2",
+6
+]
 },
 {
 "w": "14",
 "t": "Breakpoint chlorination",
 "k": "weekly",
-"id": "c0ebad22c8ca"
+"id": "c0ebad22c8ca",
+"L": [
+"water-treatment-2",
+5
+]
 },
 {
 "w": "15",
 "t": "Chlorine dosage residual",
 "k": "weekly",
-"id": "dcf06889de4f"
+"id": "dcf06889de4f",
+"L": [
+"water-treatment-2",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "water-treatment-1",
+"title": "معالجة المياه 1"
+},
+{
+"id": "water-treatment-2",
+"title": "معالجة المياه 2"
+},
+{
+"id": "industrial-wastewater",
+"title": "معالجة مياه الصرف الصناعي"
 }
 ]
 },
@@ -3527,133 +5171,227 @@
 "w": "1",
 "t": "Introduction to GIS-definitions, concept and history of developments in the field of Information systems, Components of a GIS; Sources of GIS Data, Database Management, Coordinate System and Projections in GIS, Data inputting in GIS, Data base design - editing and topology creation in GIS.",
 "k": "weekly",
-"id": "cd02cd228dd7"
+"id": "cd02cd228dd7",
+"L": [
+"gis-remote-sensing",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Georeferencing.",
 "k": "practical",
-"id": "be51f3f3f37c"
+"id": "be51f3f3f37c",
+"L": [
+"gis-remote-sensing",
+1
+]
 },
 {
 "w": "2",
 "t": "Georeferencing.",
 "k": "weekly",
-"id": "4ce81ce062af"
+"id": "4ce81ce062af",
+"L": [
+"gis-remote-sensing",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Polygons, Lines and Points digitizing.",
 "k": "practical",
-"id": "806ecbe3f0ce"
+"id": "806ecbe3f0ce",
+"L": [
+"gis-remote-sensing",
+1
+]
 },
 {
 "w": "3",
 "t": "Shapefiles.",
 "k": "weekly",
-"id": "2fc7785f2751"
+"id": "2fc7785f2751",
+"L": [
+"gis-remote-sensing",
+0
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Map Finishing.",
 "k": "practical",
-"id": "a89b044f25c0"
+"id": "a89b044f25c0",
+"L": [
+"gis-remote-sensing",
+2
+]
 },
 {
 "w": "4",
 "t": "Polygons, Lines and Points digitizing.",
 "k": "weekly",
-"id": "a33c7af9b60f"
+"id": "a33c7af9b60f",
+"L": [
+"gis-remote-sensing",
+1
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Map Symbology.",
 "k": "practical",
-"id": "75a658b7f083"
+"id": "75a658b7f083",
+"L": [
+"gis-remote-sensing",
+2
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Linkage between spatial and non-spatial data.",
 "k": "practical",
-"id": "f3d35138f3f6"
+"id": "f3d35138f3f6",
+"L": [
+"gis-remote-sensing",
+2
+]
 },
 {
 "w": "5",
 "t": "Attribute Table -Map Finishing.",
 "k": "weekly",
-"id": "3d67f85c7c02"
+"id": "3d67f85c7c02",
+"L": [
+"gis-remote-sensing",
+2
+]
 },
 {
 "w": "6",
 "t": "Map Symbology+ Midterm Exam.",
 "k": "weekly",
-"id": "f928ccad4221"
+"id": "f928ccad4221",
+"L": [
+"gis-remote-sensing",
+2
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Spatial data analysis.",
 "k": "practical",
-"id": "45d21152b6a1"
+"id": "45d21152b6a1",
+"L": [
+"gis-remote-sensing",
+3
+]
 },
 {
 "w": "7",
 "t": "Arc Toolbox and the role of GIS in Environmental Engineering practice.",
 "k": "weekly",
-"id": "5d1fc8b852e5"
+"id": "5d1fc8b852e5",
+"L": [
+"gis-remote-sensing",
+3
+]
 },
 {
 "w": "7",
 "t": "Lab 7: GIS Environmental Application.",
 "k": "practical",
-"id": "63d3919680db"
+"id": "63d3919680db",
+"L": [
+"gis-remote-sensing",
+3
+]
 },
 {
 "w": "8",
 "t": "Spatial Suitability.",
 "k": "weekly",
-"id": "66ac1f68bd3d"
+"id": "66ac1f68bd3d",
+"L": [
+"gis-remote-sensing",
+3
+]
 },
 {
 "w": "9",
 "t": "Hydrological analysis.",
 "k": "weekly",
-"id": "30263aa74101"
+"id": "30263aa74101",
+"L": [
+"gis-remote-sensing",
+3
+]
 },
 {
 "w": "10",
 "t": "Calculation of Cut and Fill quantities.",
 "k": "weekly",
-"id": "83d65a69ebd2"
+"id": "83d65a69ebd2",
+"L": [
+"gis-remote-sensing",
+3
+]
 },
 {
 "w": "11",
 "t": "Analysis of the spread of pollutants.",
 "k": "weekly",
-"id": "369b5f1f6029"
+"id": "369b5f1f6029",
+"L": [
+"gis-remote-sensing",
+3
+]
 },
 {
 "w": "12",
 "t": "Introduction to remote sensing -Fundamentals of RS.",
 "k": "weekly",
-"id": "08cfe104d405"
+"id": "08cfe104d405",
+"L": [
+"gis-remote-sensing",
+4
+]
 },
 {
 "w": "13",
 "t": "Digital images.",
 "k": "weekly",
-"id": "ef7a15936edf"
+"id": "ef7a15936edf",
+"L": [
+"gis-remote-sensing",
+4
+]
 },
 {
 "w": "14",
 "t": "Passive and active sensors. Data sources.",
 "k": "weekly",
-"id": "ee88a34833d1"
+"id": "ee88a34833d1",
+"L": [
+"gis-remote-sensing",
+4
+]
 },
 {
 "w": "15",
 "t": "Image analysis. Image enhancement, band operations and classification",
 "k": "weekly",
-"id": "40549f39ca93"
+"id": "40549f39ca93",
+"L": [
+"gis-remote-sensing",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "gis-remote-sensing",
+"title": "نظم المعلومات الجغرافية والاستشعار عن بعد"
 }
 ]
 },
@@ -3673,85 +5411,147 @@
 "w": "1",
 "t": "Introduction to engineering management & environment considerations, Relationships between project achieving team & project phases, Types of construction contracts.",
 "k": "weekly",
-"id": "1d90925d5a5d"
+"id": "1d90925d5a5d",
+"L": [
+"engineering-economics",
+0
+]
 },
 {
 "w": "2",
 "t": "Planning techniques: Arrow Diagram Network (A.O.A.) Planning techniques: Precedence Diagram Network (A.O.N.)",
 "k": "weekly",
-"id": "5120fc9c2797"
+"id": "5120fc9c2797",
+"L": [
+"engineering-economics",
+0
+]
 },
 {
 "w": "3",
 "t": "Planning techniques: line of balance (L.O.B.)",
 "k": "weekly",
-"id": "4242d48f2d17"
+"id": "4242d48f2d17",
+"L": [
+"engineering-economics",
+1
+]
 },
 {
 "w": "4",
 "t": "Time-cost relationship & envelope curve, Resource allocation & levelling, Maintenance management system, Successful management information system, Types of costs & cost control system.",
 "k": "weekly",
-"id": "a2d05111ce96"
+"id": "a2d05111ce96",
+"L": [
+"engineering-economics",
+1
+]
 },
 {
 "w": "5",
 "t": "Linear programming: Transportation problems.",
 "k": "weekly",
-"id": "ec44f7b6b1cd"
+"id": "ec44f7b6b1cd",
+"L": [
+"engineering-economics",
+2
+]
 },
 {
 "w": "6",
 "t": "Graphical method of optimization.",
 "k": "weekly",
-"id": "fac515245086"
+"id": "fac515245086",
+"L": [
+"engineering-economics",
+2
+]
 },
 {
 "w": "8",
 "t": "Preparation of Economic Feasibility Studies for Development Projects Definition and Objects of the engineering economy.",
 "k": "weekly",
-"id": "3dce54dffb73"
+"id": "3dce54dffb73",
+"L": [
+"engineering-economics",
+3
+]
 },
 {
 "w": "9",
 "t": "The projects financial methods, The relation between the management and economy engineering, Financial efficiency, Non momentary values, The economic environment.",
 "k": "weekly",
-"id": "c93a8efd80be"
+"id": "c93a8efd80be",
+"L": [
+"engineering-economics",
+3
+]
 },
 {
 "w": "10",
 "t": "Definition and Law of Supply - Demand, Competition, Monopoly, The cost elements, Cost Accounting, Break-Even Point.",
 "k": "weekly",
-"id": "2ba134e0ec34"
+"id": "2ba134e0ec34",
+"L": [
+"engineering-economics",
+3
+]
 },
 {
 "w": "11",
 "t": "Capital Return, The capital return Importance, Profit and interest, Interest and Money – Time relations, Mathematics of interest: Simple interest, compound interest.",
 "k": "weekly",
-"id": "21ca540cc7d1"
+"id": "21ca540cc7d1",
+"L": [
+"engineering-economics",
+4
+]
 },
 {
 "w": "12",
 "t": "Depreciation (types & calculations).",
 "k": "weekly",
-"id": "17536b3796a8"
+"id": "17536b3796a8",
+"L": [
+"engineering-economics",
+4
+]
 },
 {
 "w": "13",
 "t": "Comparisons between alternatives: Annual Worth Method (A.W), Comparisons between alternatives: Future Worth Method (F.W).",
 "k": "weekly",
-"id": "c69a1c50991c"
+"id": "c69a1c50991c",
+"L": [
+"engineering-economics",
+5
+]
 },
 {
 "w": "14",
 "t": "Comparisons between alternatives: Internal Rate of Returnee (I.R.R.), Comparisons between alternatives: Explicit Reinvestment Rate of Return (E.R.R.), Comparisons between alternatives: Present Worth Method (P.W).",
 "k": "weekly",
-"id": "731ec0aa72b2"
+"id": "731ec0aa72b2",
+"L": [
+"engineering-economics",
+5
+]
 },
 {
 "w": "15",
 "t": "Different plans of payment, Cash Flow, Positive & Negative Cash Flow, Factors affecting cash flows.",
 "k": "weekly",
-"id": "4ee5165de269"
+"id": "4ee5165de269",
+"L": [
+"engineering-economics",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-economics",
+"title": "الاقتصاد الهندسي والإدارة"
 }
 ]
 },
@@ -3771,85 +5571,147 @@
 "w": "1",
 "t": "Introduction of Noise (sound physics)",
 "k": "weekly",
-"id": "6351907ed3c6"
+"id": "6351907ed3c6",
+"L": [
+"noise-pollution",
+0
+]
 },
 {
 "w": "2",
 "t": "Introduction of Noise (sound physics)",
 "k": "weekly",
-"id": "98467421080c"
+"id": "98467421080c",
+"L": [
+"noise-pollution",
+0
+]
 },
 {
 "w": "3",
 "t": "Sound pressure level, sound power level &sound intensity level",
 "k": "weekly",
-"id": "ac36024ed2de"
+"id": "ac36024ed2de",
+"L": [
+"noise-pollution",
+1
+]
 },
 {
 "w": "4",
 "t": "Sound pressure level, sound power level &sound intensity level",
 "k": "weekly",
-"id": "9415609639df"
+"id": "9415609639df",
+"L": [
+"noise-pollution",
+1
+]
 },
 {
 "w": "5",
 "t": "Addition of sound pressure level",
 "k": "weekly",
-"id": "c349020520ba"
+"id": "c349020520ba",
+"L": [
+"noise-pollution",
+1
+]
 },
 {
 "w": "6",
 "t": "Sound weighting filters",
 "k": "weekly",
-"id": "f54e9d90ad79"
+"id": "f54e9d90ad79",
+"L": [
+"noise-pollution",
+3
+]
 },
 {
 "w": "8",
 "t": "Equivalent continues level",
 "k": "weekly",
-"id": "dd220d529bc1"
+"id": "dd220d529bc1",
+"L": [
+"noise-pollution",
+3
+]
 },
 {
 "w": "9",
 "t": "Propagation of sound in open area",
 "k": "weekly",
-"id": "c9ac6353216b"
+"id": "c9ac6353216b",
+"L": [
+"noise-pollution",
+4
+]
 },
 {
 "w": "10",
 "t": "Propagation of sound in closed space",
 "k": "weekly",
-"id": "f16efdf72e5a"
+"id": "f16efdf72e5a",
+"L": [
+"noise-pollution",
+4
+]
 },
 {
 "w": "11",
 "t": "Sound insulation",
 "k": "weekly",
-"id": "c4e473ba4011"
+"id": "c4e473ba4011",
+"L": [
+"noise-pollution",
+5
+]
 },
 {
 "w": "12",
 "t": "Sound insulation",
 "k": "weekly",
-"id": "7b9b4b74b6a2"
+"id": "7b9b4b74b6a2",
+"L": [
+"noise-pollution",
+5
+]
 },
 {
 "w": "13",
 "t": "Absorbent material",
 "k": "weekly",
-"id": "c4a901b59dfe"
+"id": "c4a901b59dfe",
+"L": [
+"noise-pollution",
+5
+]
 },
 {
 "w": "14",
 "t": "The environmental effects of noise",
 "k": "weekly",
-"id": "070029562884"
+"id": "070029562884",
+"L": [
+"noise-pollution",
+6
+]
 },
 {
 "w": "15",
 "t": "The environmental effects of noise",
 "k": "weekly",
-"id": "62a3d6441d62"
+"id": "62a3d6441d62",
+"L": [
+"noise-pollution",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "noise-pollution",
+"title": "التلوث الضوضائي"
 }
 ]
 },
@@ -3869,91 +5731,157 @@
 "w": "1",
 "t": "Introduction - Definition , purpose of EIA",
 "k": "weekly",
-"id": "ed2d5f527f7e"
+"id": "ed2d5f527f7e",
+"L": [
+"eia-legislation",
+0
+]
 },
 {
 "w": "2",
 "t": "Example of EIA",
 "k": "weekly",
-"id": "b6247111361e"
+"id": "b6247111361e",
+"L": [
+"eia-legislation",
+0
+]
 },
 {
 "w": "3",
 "t": "Screening, scoping, alternatives",
 "k": "weekly",
-"id": "6c24f05e6843"
+"id": "6c24f05e6843",
+"L": [
+"eia-legislation",
+1
+]
 },
 {
 "w": "4",
 "t": "Impact identification",
 "k": "weekly",
-"id": "5e5cf1620be6"
+"id": "5e5cf1620be6",
+"L": [
+"eia-legislation",
+2
+]
 },
 {
 "w": "5",
 "t": "Dimensions of prediction,",
 "k": "weekly",
-"id": "d6e9913b4775"
+"id": "d6e9913b4775",
+"L": [
+"eia-legislation",
+3
+]
 },
 {
 "w": "6",
 "t": "Methods of prediction",
 "k": "weekly",
-"id": "24829333c2af"
+"id": "24829333c2af",
+"L": [
+"eia-legislation",
+3
+]
 },
 {
 "w": "7",
 "t": "Mid term exam + Measures of significance, scoring and weighing method",
 "k": "weekly",
-"id": "679e257edd48"
+"id": "679e257edd48",
+"L": [
+"eia-legislation",
+4
+]
 },
 {
 "w": "8",
 "t": "Public consultation and participation",
 "k": "weekly",
-"id": "3f3ecc80495b"
+"id": "3f3ecc80495b",
+"L": [
+"eia-legislation",
+5
+]
 },
 {
 "w": "9",
 "t": "Consultation with legislative consultees",
 "k": "weekly",
-"id": "3e656178abd0"
+"id": "3e656178abd0",
+"L": [
+"eia-legislation",
+5
+]
 },
 {
 "w": "10",
 "t": "measuring and recording of physical, social and economic variables",
 "k": "weekly",
-"id": "0082a3b241dd"
+"id": "0082a3b241dd",
+"L": [
+"eia-legislation",
+5
+]
 },
 {
 "w": "11",
 "t": "points of audit in the EIA process",
 "k": "weekly",
-"id": "8128e0be92d0"
+"id": "8128e0be92d0",
+"L": [
+"eia-legislation",
+5
+]
 },
 {
 "w": "12",
 "t": "Review of legislation for different industries",
 "k": "weekly",
-"id": "98976e9cdebf"
+"id": "98976e9cdebf",
+"L": [
+"eia-legislation",
+6
+]
 },
 {
 "w": "13",
 "t": "Review of legislation for different industries",
 "k": "weekly",
-"id": "253dd651e585"
+"id": "253dd651e585",
+"L": [
+"eia-legislation",
+6
+]
 },
 {
 "w": "14",
 "t": "Review of legislation for different industries",
 "k": "weekly",
-"id": "8432e1115f61"
+"id": "8432e1115f61",
+"L": [
+"eia-legislation",
+6
+]
 },
 {
 "w": "15",
 "t": "Review of legislation for different industries",
 "k": "weekly",
-"id": "71b705d48ef0"
+"id": "71b705d48ef0",
+"L": [
+"eia-legislation",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "eia-legislation",
+"title": "تقييم الأثر البيئي والتشريعات"
 }
 ]
 },
@@ -3973,103 +5901,171 @@
 "w": "1",
 "t": "Introduction of industrial wastewater characteristics",
 "k": "weekly",
-"id": "960a2fcc3b01"
+"id": "960a2fcc3b01",
+"L": [
+"industrial-wastewater",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Sedimentation",
 "k": "practical",
-"id": "09d411771172"
+"id": "09d411771172",
+"L": [
+"industrial-wastewater",
+2
+]
 },
 {
 "w": "2",
 "t": "Types of pollutants, their effects on natural water resources",
 "k": "weekly",
-"id": "38e7d26f3233"
+"id": "38e7d26f3233",
+"L": [
+"industrial-wastewater",
+0
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Coagulation and flocculation",
 "k": "practical",
-"id": "ed7ac388a71a"
+"id": "ed7ac388a71a",
+"L": [
+"industrial-wastewater",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Dissolved air flotation",
 "k": "practical",
-"id": "b07f3838c874"
+"id": "b07f3838c874",
+"L": [
+"industrial-wastewater",
+2
+]
 },
 {
 "w": "3",
 "t": "Reduction methods of daily produced volume of wastewater from an industry",
 "k": "weekly",
-"id": "d177819cb4cc"
+"id": "d177819cb4cc",
+"L": [
+"industrial-wastewater",
+1
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Depth filtration",
 "k": "practical",
-"id": "fa123c0528b0"
+"id": "fa123c0528b0",
+"L": [
+"industrial-wastewater",
+2
+]
 },
 {
 "w": "4",
 "t": "The criteria for selecting suitable treatment techniques of industrial wastes.",
 "k": "weekly",
-"id": "73392bbc6b5d"
+"id": "73392bbc6b5d",
+"L": [
+"industrial-wastewater",
+1
+]
 },
 {
 "w": "5",
 "t": "Physical techniques application/coagulation, flocculation and sedimentation",
 "k": "weekly",
-"id": "062ffce2e0e4"
+"id": "062ffce2e0e4",
+"L": [
+"industrial-wastewater",
+2
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Ion exchange",
 "k": "practical",
-"id": "40dc5743119c"
+"id": "40dc5743119c",
+"L": [
+"industrial-wastewater",
+4
+]
 },
 {
 "w": "6",
 "t": "Chemical methods applications /precipitation/ oxidation",
 "k": "weekly",
-"id": "f83f7bab73ac"
+"id": "f83f7bab73ac",
+"L": [
+"industrial-wastewater",
+3
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Advanced oxidation",
 "k": "practical",
-"id": "c6c6aadae856"
+"id": "c6c6aadae856",
+"L": [
+"industrial-wastewater",
+3
+]
 },
 {
 "w": "7",
 "t": "MID TERM EXAM +Physical techniques application/ air / steam stripping",
 "k": "weekly",
-"id": "608f95e93d03"
+"id": "608f95e93d03",
+"L": [
+"industrial-wastewater",
+2
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Reverse osmosis",
 "k": "practical",
-"id": "4b00b8b5792d"
+"id": "4b00b8b5792d",
+"L": [
+"industrial-wastewater",
+4
+]
 },
 {
 "w": "8",
 "t": "Physical techniques application/ reverse osmosis",
 "k": "weekly",
-"id": "159e9ba75324"
+"id": "159e9ba75324",
+"L": [
+"industrial-wastewater",
+4
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Activated sludge process",
 "k": "practical",
-"id": "dbba1b9c4894"
+"id": "dbba1b9c4894",
+"L": [
+"industrial-wastewater",
+5
+]
 },
 {
 "w": "9",
 "t": "Physical techniques application/ adsorption process",
 "k": "weekly",
-"id": "e7c17ac31ac0"
+"id": "e7c17ac31ac0",
+"L": [
+"industrial-wastewater",
+4
+]
 },
 {
 "w": "9",
@@ -4081,43 +6077,77 @@
 "w": "10",
 "t": "Biological methods applications / aerobic treatment",
 "k": "weekly",
-"id": "815b031e43e0"
+"id": "815b031e43e0",
+"L": [
+"industrial-wastewater",
+5
+]
 },
 {
 "w": "10",
 "t": "Lab 10: Anaerobic water treatment",
 "k": "practical",
-"id": "c88fba3c6850"
+"id": "c88fba3c6850",
+"L": [
+"industrial-wastewater",
+5
+]
 },
 {
 "w": "11",
 "t": "Biological methods applications / anaerobic treatment",
 "k": "weekly",
-"id": "0c9b3e1b9e73"
+"id": "0c9b3e1b9e73",
+"L": [
+"industrial-wastewater",
+5
+]
 },
 {
 "w": "12",
 "t": "Case study of industrial wastewater treatment",
 "k": "weekly",
-"id": "5ea00963a292"
+"id": "5ea00963a292",
+"L": [
+"industrial-wastewater",
+6
+]
 },
 {
 "w": "13",
 "t": "Case study of industrial wastewater treatment",
 "k": "weekly",
-"id": "785d1f2266a3"
+"id": "785d1f2266a3",
+"L": [
+"industrial-wastewater",
+6
+]
 },
 {
 "w": "14",
 "t": "Case study of industrial wastewater treatment",
 "k": "weekly",
-"id": "3f99875946c5"
+"id": "3f99875946c5",
+"L": [
+"industrial-wastewater",
+6
+]
 },
 {
 "w": "15",
 "t": "Case study of industrial wastewater treatment",
 "k": "weekly",
-"id": "2b3655345a5a"
+"id": "2b3655345a5a",
+"L": [
+"industrial-wastewater",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "industrial-wastewater",
+"title": "معالجة مياه الصرف الصناعي"
 }
 ]
 },
@@ -4137,85 +6167,147 @@
 "w": "1",
 "t": "Introduction – definition of Morals and Ethics, Integrity, Work ethics.",
 "k": "weekly",
-"id": "d79b974d22cc"
+"id": "d79b974d22cc",
+"L": [
+"engineering-ethics",
+0
+]
 },
 {
 "w": "2",
 "t": "Scope for ethics in Engineering: Human values.",
 "k": "weekly",
-"id": "037e5338fc2c"
+"id": "037e5338fc2c",
+"L": [
+"engineering-ethics",
+0
+]
 },
 {
 "w": "3",
 "t": "Code of ethics for engineers.",
 "k": "weekly",
-"id": "657a5fabb537"
+"id": "657a5fabb537",
+"L": [
+"engineering-ethics",
+1
+]
 },
 {
 "w": "4",
 "t": "NSPE code guidelines: Fundamental Canons, Rules of Practice, Professional Obligations",
 "k": "weekly",
-"id": "e7dae4dc1cde"
+"id": "e7dae4dc1cde",
+"L": [
+"engineering-ethics",
+1
+]
 },
 {
 "w": "5",
 "t": "Iraqi code: Engineers responsibilities and rights",
 "k": "weekly",
-"id": "0ac3c12f2952"
+"id": "0ac3c12f2952",
+"L": [
+"engineering-ethics",
+1
+]
 },
 {
 "w": "6",
 "t": "Ethical Scenarios",
 "k": "weekly",
-"id": "42973e7648bd"
+"id": "42973e7648bd",
+"L": [
+"engineering-ethics",
+2
+]
 },
 {
 "w": "8",
 "t": "Morality Beliefs, Ethical theories-philosophical point of view.",
 "k": "weekly",
-"id": "d18cb5baef84"
+"id": "d18cb5baef84",
+"L": [
+"engineering-ethics",
+2
+]
 },
 {
 "w": "9",
 "t": "Ethical Dilemmas and Moral Reasoning: : Kohlberg`s theory",
 "k": "weekly",
-"id": "7ec4b4b477b6"
+"id": "7ec4b4b477b6",
+"L": [
+"engineering-ethics",
+2
+]
 },
 {
 "w": "10",
 "t": "Conflict of Interest, Confidentiality and Intellectual Property.",
 "k": "weekly",
-"id": "12fcd13ecb34"
+"id": "12fcd13ecb34",
+"L": [
+"engineering-ethics",
+3
+]
 },
 {
 "w": "11",
 "t": "Environmental Ethics.",
 "k": "weekly",
-"id": "9eebe63edca2"
+"id": "9eebe63edca2",
+"L": [
+"engineering-ethics",
+4
+]
 },
 {
 "w": "12",
 "t": "Sustainable Development.",
 "k": "weekly",
-"id": "4e779d9186b1"
+"id": "4e779d9186b1",
+"L": [
+"engineering-ethics",
+4
+]
 },
 {
 "w": "13",
 "t": "Safety: Responsibility as an engineer",
 "k": "weekly",
-"id": "4ecb36f566e5"
+"id": "4ecb36f566e5",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "14",
 "t": "Safety Management, Commitment to Safety",
 "k": "weekly",
-"id": "e60bc5b1dceb"
+"id": "e60bc5b1dceb",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "15",
 "t": "Risk and Liability in Engineering: Risk Assessment and Hazards Evaluation",
 "k": "weekly",
-"id": "f5de4e5aad57"
+"id": "f5de4e5aad57",
+"L": [
+"engineering-ethics",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-ethics",
+"title": "المشروع الهندسي وأخلاقيات المهنة"
 }
 ]
 },
@@ -4235,85 +6327,147 @@
 "w": "1",
 "t": "Introduction to air pollution and the sources of air pollution",
 "k": "weekly",
-"id": "443d2061a756"
+"id": "443d2061a756",
+"L": [
+"air-pollution",
+0
+]
 },
 {
 "w": "2",
 "t": "Gaseous pollutants",
 "k": "weekly",
-"id": "75d9a828923e"
+"id": "75d9a828923e",
+"L": [
+"air-pollution",
+0
+]
 },
 {
 "w": "3",
 "t": "Particulate pollutants",
 "k": "weekly",
-"id": "cd48b729fe09"
+"id": "cd48b729fe09",
+"L": [
+"air-pollution",
+1
+]
 },
 {
 "w": "4",
 "t": "Effects of air pollution on the environment",
 "k": "weekly",
-"id": "377754e9e020"
+"id": "377754e9e020",
+"L": [
+"air-pollution",
+1
+]
 },
 {
 "w": "5",
 "t": "Introduction to air pollution models",
 "k": "weekly",
-"id": "6e4b1db442eb"
+"id": "6e4b1db442eb",
+"L": [
+"air-pollution",
+3
+]
 },
 {
 "w": "6",
 "t": "Air pollution meteorology and The measurement and monitoring of air pollution",
 "k": "weekly",
-"id": "2da13cf6940a"
+"id": "2da13cf6940a",
+"L": [
+"air-pollution",
+3
+]
 },
 {
 "w": "8",
 "t": "Air pollution control",
 "k": "weekly",
-"id": "0c7f389651e9"
+"id": "0c7f389651e9",
+"L": [
+"air-pollution",
+4
+]
 },
 {
 "w": "9",
 "t": "Settling chamber",
 "k": "weekly",
-"id": "92713c8fa270"
+"id": "92713c8fa270",
+"L": [
+"air-pollution",
+4
+]
 },
 {
 "w": "10",
 "t": "Cyclone",
 "k": "weekly",
-"id": "5a73b39a382c"
+"id": "5a73b39a382c",
+"L": [
+"air-pollution",
+4
+]
 },
 {
 "w": "11",
 "t": "ESP",
 "k": "weekly",
-"id": "1f7d96bb2a0d"
+"id": "1f7d96bb2a0d",
+"L": [
+"air-pollution",
+5
+]
 },
 {
 "w": "12",
 "t": "Incinerator",
 "k": "weekly",
-"id": "46f98a0ebd15"
+"id": "46f98a0ebd15",
+"L": [
+"air-pollution",
+6
+]
 },
 {
 "w": "13",
 "t": "Condensation",
 "k": "weekly",
-"id": "e3e6096e3c90"
+"id": "e3e6096e3c90",
+"L": [
+"air-pollution",
+6
+]
 },
 {
 "w": "14",
 "t": "Wet scrubber , and odor",
 "k": "weekly",
-"id": "658f32f1a7d6"
+"id": "658f32f1a7d6",
+"L": [
+"air-pollution",
+5
+]
 },
 {
 "w": "15",
 "t": "Absorption",
 "k": "weekly",
-"id": "064f5306da89"
+"id": "064f5306da89",
+"L": [
+"air-pollution",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "air-pollution",
+"title": "تلوث الهواء"
 }
 ]
 },
@@ -4333,91 +6487,157 @@
 "w": "1",
 "t": "Introduction, concepts about water quality and pollution.",
 "k": "weekly",
-"id": "4c102a80a594"
+"id": "4c102a80a594",
+"L": [
+"water-quality",
+0
+]
 },
 {
 "w": "2",
 "t": "Physical properties of water.",
 "k": "weekly",
-"id": "330259179326"
+"id": "330259179326",
+"L": [
+"water-quality",
+0
+]
 },
 {
 "w": "3",
 "t": "Chemical properties of water.",
 "k": "weekly",
-"id": "ee73bbd2d4f0"
+"id": "ee73bbd2d4f0",
+"L": [
+"water-quality",
+0
+]
 },
 {
 "w": "4",
 "t": "Pollution of water, point source, non-point source.",
 "k": "weekly",
-"id": "07cc343546bf"
+"id": "07cc343546bf",
+"L": [
+"water-quality",
+1
+]
 },
 {
 "w": "5",
 "t": "Eutrophication, causes and effects.",
 "k": "weekly",
-"id": "51e15cc56ed9"
+"id": "51e15cc56ed9",
+"L": [
+"water-quality",
+1
+]
 },
 {
 "w": "6",
 "t": "Water purification processes in natural system.",
 "k": "weekly",
-"id": "104934547bd4"
+"id": "104934547bd4",
+"L": [
+"water-quality",
+2
+]
 },
 {
 "w": "7",
 "t": "Mid term exam + Hydrology relation to environmental pollution.",
 "k": "weekly",
-"id": "aee346baf4ee"
+"id": "aee346baf4ee",
+"L": [
+"water-quality",
+2
+]
 },
 {
 "w": "8",
 "t": "Reaction Kinetics",
 "k": "weekly",
-"id": "6fbe5200e3eb"
+"id": "6fbe5200e3eb",
+"L": [
+"water-quality",
+3
+]
 },
 {
 "w": "9",
 "t": "Types of Reactors",
 "k": "weekly",
-"id": "039dff8e404a"
+"id": "039dff8e404a",
+"L": [
+"water-quality",
+4
+]
 },
 {
 "w": "10",
 "t": "Fate of Contaminants in the Environments/ Sources, Transport, and Sinks",
 "k": "weekly",
-"id": "745ac2ca7a49"
+"id": "745ac2ca7a49",
+"L": [
+"water-quality",
+5
+]
 },
 {
 "w": "11",
 "t": "Fate of Contaminants in the Environments / Transformation and Degradation",
 "k": "weekly",
-"id": "5a0d98199584"
+"id": "5a0d98199584",
+"L": [
+"water-quality",
+5
+]
 },
 {
 "w": "12",
 "t": "Fate of Contaminants in the Environments/ Volatilization and Gas Absorption",
 "k": "weekly",
-"id": "2e73cbfc5b7e"
+"id": "2e73cbfc5b7e",
+"L": [
+"water-quality",
+5
+]
 },
 {
 "w": "13",
 "t": "Fate of Contaminants in the Environments/ Adsorption",
 "k": "weekly",
-"id": "ee5c85c6cb4d"
+"id": "ee5c85c6cb4d",
+"L": [
+"water-quality",
+5
+]
 },
 {
 "w": "14",
 "t": "Management practice",
 "k": "weekly",
-"id": "45b33a52a70e"
+"id": "45b33a52a70e",
+"L": [
+"water-quality",
+6
+]
 },
 {
 "w": "15",
 "t": "Total Maximum Daily Loads",
 "k": "weekly",
-"id": "eb76bd0de630"
+"id": "eb76bd0de630",
+"L": [
+"water-quality",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "water-quality",
+"title": "نوعية المياه"
 }
 ]
 }

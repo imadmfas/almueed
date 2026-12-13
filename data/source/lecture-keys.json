@@ -1230,13 +1230,16 @@
    "fourier series. arbitrary period",
    "arbitrary period",
    "even and odd functions",
-   "fourier analysis"
+   "fourier analysis",
+   "fourier series"
   ],
   [
    "laplace transform. transforms",
    "table of laplace",
    "inverse laplace",
-   "integral transforms"
+   "integral transforms",
+   "theory of laplace",
+   "laplace inverse"
   ],
   [
    "first-order",
@@ -1261,7 +1264,9 @@
   [
    "power series solution",
    "fourier series solution",
-   "laplace transform solution"
+   "laplace transform solution",
+   "partial differential",
+   "heat flow"
   ]
  ],
  "analog-communications": [
@@ -1610,13 +1615,18 @@
    "bisection"
   ],
   [
-   "newton-raphson"
+   "newton-raphson",
+   "newton methods",
+   "non- linear equation"
   ],
   [
    "numerical solution of ordinary"
   ],
   [
-   "gaussian elimination"
+   "gaussian elimination",
+   "gusse elimination",
+   "gramer rule",
+   "simultaneous linear"
   ]
  ],
  "dip-lab": [
@@ -2676,6 +2686,955 @@
    "contiki",
    "node-red",
    "data logging"
+  ]
+ ],
+ "water-treatment-1": [
+  [
+   "properties and contaminants"
+  ],
+  [
+   "ph and turbidity",
+   "conductivity",
+   "alkalinity",
+   "harness",
+   "hardness",
+   "sulfate",
+   "chlorides",
+   "total solids",
+   "environmental chemistry lab"
+  ],
+  [
+   "population forecasting",
+   "consumption rate"
+  ],
+  [
+   "raw water intake",
+   "screening"
+  ],
+  [
+   "pumps",
+   "pumping stations"
+  ],
+  [
+   "coagulation and flocculation"
+  ],
+  [
+   "jar test",
+   "flocculation design"
+  ]
+ ],
+ "water-treatment-2": [
+  [
+   "definitions of sedimentation",
+   "types of settling",
+   "discrete particles",
+   "applications of sedimentation"
+  ],
+  [
+   "geometry of sedimentation",
+   "zones of sedimentation"
+  ],
+  [
+   "purposes of filtration",
+   "slow sand",
+   "rapid sand filter",
+   "filter media",
+   "depth filtration"
+  ],
+  [
+   "filter box",
+   "underdrain",
+   "washwater",
+   "backwashing",
+   "filter cleaning",
+   "head losses"
+  ],
+  [
+   "design of rapid sand filter"
+  ],
+  [
+   "disinfection",
+   "points of chlorine",
+   "chlorination",
+   "chlorine dosage"
+  ],
+  [
+   "chloramines",
+   "breakpoint"
+  ]
+ ],
+ "water-quality": [
+  [
+   "concepts about water quality",
+   "physical properties of water",
+   "chemical properties of water"
+  ],
+  [
+   "point source",
+   "non-point",
+   "eutrophication"
+  ],
+  [
+   "purification processes in natural",
+   "hydrology relation"
+  ],
+  [
+   "reaction kinetics"
+  ],
+  [
+   "types of reactors"
+  ],
+  [
+   "fate of contaminants",
+   "volatilization",
+   "adsorption",
+   "transformation"
+  ],
+  [
+   "total maximum daily",
+   "management practice"
+  ]
+ ],
+ "air-pollution": [
+  [
+   "sources of air pollution",
+   "gaseous pollutants"
+  ],
+  [
+   "particulate pollutants",
+   "effects of air pollution"
+  ],
+  [
+   "meteorology"
+  ],
+  [
+   "air pollution models",
+   "measurement and monitoring"
+  ],
+  [
+   "settling chamber",
+   "cyclone",
+   "air pollution control"
+  ],
+  [
+   "esp",
+   "wet scrubber",
+   "odor"
+  ],
+  [
+   "incinerator",
+   "condensation",
+   "absorption"
+  ]
+ ],
+ "solid-hazardous-waste": [
+  [
+   "material flow",
+   "waste generation"
+  ],
+  [
+   "municipal solid waste characteristics",
+   "moisture content",
+   "municipal solid waste generation"
+  ],
+  [
+   "collection system",
+   "on site handling",
+   "on site storage",
+   "truck"
+  ],
+  [
+   "transfer station",
+   "commercial waste"
+  ],
+  [
+   "landfill",
+   "site selection",
+   "type of landfilling"
+  ],
+  [
+   "land fill gases",
+   "generation of land fill"
+  ],
+  [
+   "hazardous waste",
+   "rcra",
+   "non-aqueous",
+   "remediation",
+   "minimization",
+   "auditing"
+  ]
+ ],
+ "industrial-wastewater": [
+  [
+   "industrial wastewater characteristics",
+   "types of pollutants"
+  ],
+  [
+   "reduction methods",
+   "criteria for selecting"
+  ],
+  [
+   "coagulation",
+   "flocculation",
+   "sedimentation",
+   "dissolved air flotation",
+   "depth filtration",
+   "air / steam"
+  ],
+  [
+   "chemical methods",
+   "precipitation",
+   "oxidation",
+   "advanced oxidation"
+  ],
+  [
+   "ion exchange",
+   "reverse osmosis",
+   "adsorption"
+  ],
+  [
+   "biological methods",
+   "aerobic",
+   "anaerobic",
+   "activated sludge"
+  ],
+  [
+   "case study"
+  ]
+ ],
+ "noise-pollution": [
+  [
+   "sound physics"
+  ],
+  [
+   "sound pressure level",
+   "sound power level",
+   "intensity level"
+  ],
+  [
+   "addition of sound"
+  ],
+  [
+   "weighting filters",
+   "equivalent continues"
+  ],
+  [
+   "propagation of sound"
+  ],
+  [
+   "sound insulation",
+   "absorbent material"
+  ],
+  [
+   "environmental effects of noise"
+  ]
+ ],
+ "eia-legislation": [
+  [
+   "definition , purpose of eia",
+   "purpose of eia",
+   "example of eia"
+  ],
+  [
+   "screening",
+   "scoping",
+   "alternatives"
+  ],
+  [
+   "impact identification"
+  ],
+  [
+   "dimensions of prediction",
+   "methods of prediction"
+  ],
+  [
+   "measures of significance",
+   "scoring and weighing"
+  ],
+  [
+   "public consultation",
+   "legislative consultees",
+   "audit",
+   "measuring and recording"
+  ],
+  [
+   "review of legislation"
+  ]
+ ],
+ "soil-pollution": [
+  [
+   "environment, ecology",
+   "ecosystem",
+   "soil science"
+  ],
+  [
+   "soil forming",
+   "horizons",
+   "forming and developing"
+  ],
+  [
+   "texture",
+   "structure",
+   "void ratio",
+   "permeability",
+   "infiltration rate"
+  ],
+  [
+   "chemical properties",
+   "ion exchange",
+   "cec",
+   "organic colloids"
+  ],
+  [
+   "biological properties",
+   "nitrogen-cycle",
+   "carbon"
+  ],
+  [
+   "sources of pollutions",
+   "soil treatment planning",
+   "kind of treatment"
+  ],
+  [
+   "in or ex situ",
+   "physical chemical and biological"
+  ],
+  [
+   "irrigation",
+   "drainage",
+   "land reclamation",
+   "iraqi soil"
+  ]
+ ],
+ "radioactive-pollution": [
+  [
+   "how does radioactive contamination affect"
+  ],
+  [
+   "sources of radioactive",
+   "be overc",
+   "overcome"
+  ],
+  [
+   "industrial environment",
+   "workers",
+   "on humans"
+  ],
+  [
+   "agriculture",
+   "on soil",
+   "water resources"
+  ]
+ ],
+ "climate-change": [
+  [
+   "climate change concept",
+   "natural causes",
+   "human activities causing"
+  ],
+  [
+   "effects of climate changes"
+  ],
+  [
+   "international legislation",
+   "measuring the levels"
+  ],
+  [
+   "society’s contributions",
+   "sustainable, clean energy",
+   "clean energy",
+   "green materials",
+   "thermochemical",
+   "biological methods",
+   "physical methods"
+  ],
+  [
+   "waste management strategies"
+  ]
+ ],
+ "fluid-mechanics": [
+  [
+   "fluid properties",
+   "viscosity",
+   "surface ten",
+   "mass and weight density"
+  ],
+  [
+   "fluid statics",
+   "manometers",
+   "bourdon"
+  ],
+  [
+   "hydrostatic force",
+   "plane surfaces",
+   "curved",
+   "centre of pressure"
+  ],
+  [
+   "buoyant",
+   "stability of floating"
+  ],
+  [
+   "subject to acceleration",
+   "velocity and acceleration",
+   "continuity"
+  ],
+  [
+   "bernoulli",
+   "venturi",
+   "orifice"
+  ],
+  [
+   "momentum",
+   "impact of jet",
+   "bend",
+   "vans"
+  ],
+  [
+   "dimensional analysis",
+   "similitude",
+   "laminar",
+   "turbulent",
+   "head losses",
+   "pipe flow"
+  ]
+ ],
+ "soil-mechanics": [
+  [
+   "soil formation",
+   "soil behaviour",
+   "geologic cycle",
+   "weathering"
+  ],
+  [
+   "water content",
+   "specific gravity"
+  ],
+  [
+   "soil mineralogy",
+   "clay mineral",
+   "clay-water"
+  ],
+  [
+   "atterberg",
+   "consistency",
+   "activity of soils",
+   "relative density"
+  ],
+  [
+   "compaction"
+  ],
+  [
+   "classification",
+   "aashto",
+   "unified soil",
+   "grain size",
+   "sieve",
+   "hydrometer"
+  ],
+  [
+   "permeability",
+   "darcy",
+   "seepage",
+   "one-dimensional flow"
+  ]
+ ],
+ "strength-of-materials": [
+  [
+   "type of beams",
+   "type of supports",
+   "shear diagram",
+   "moment diagram",
+   "axial force"
+  ],
+  [
+   "stress and strain",
+   "axially loaded"
+  ],
+  [
+   "centroid",
+   "moment of inertia",
+   "types of cross section"
+  ],
+  [
+   "bending stress"
+  ],
+  [
+   "shear stress"
+  ],
+  [
+   "compound stresses",
+   "plane stresses"
+  ],
+  [
+   "deflection"
+  ]
+ ],
+ "structural-analysis": [
+  [
+   "type of element, loads and supports"
+  ],
+  [
+   "determinacy",
+   "stability and determinacy"
+  ],
+  [
+   "shear and bending moment",
+   "section method"
+  ],
+  [
+   "unit load"
+  ],
+  [
+   "moment area",
+   "conjugate beam"
+  ],
+  [
+   "consistent deformation"
+  ],
+  [
+   "slope deflection"
+  ],
+  [
+   "moment distribution"
+  ]
+ ],
+ "surveying": [
+  [
+   "principles of surveying",
+   "level instrument",
+   "adjustment of the level"
+  ],
+  [
+   "rise and fall",
+   "height of instrument",
+   "inverted staff",
+   "series leveling"
+  ],
+  [
+   "differential leveling",
+   "reciprocal",
+   "two peg"
+  ],
+  [
+   "longitudinal",
+   "cross-section",
+   "cross sections",
+   "profile"
+  ],
+  [
+   "areas & volumes",
+   "areas and volumes"
+  ],
+  [
+   "theodolite",
+   "horizontal and vertical angle",
+   "object height",
+   "width of a building"
+  ],
+  [
+   "directions and angles",
+   "traversing",
+   "coordinates",
+   "data layout"
+  ]
+ ],
+ "hydrology": [
+  [
+   "hydrologic cycle",
+   "water budget",
+   "flow measurements and units"
+  ],
+  [
+   "precipitation",
+   "rain gauges",
+   "catchment inflow"
+  ],
+  [
+   "evaporation",
+   "evapotranspiration",
+   "water demand"
+  ],
+  [
+   "infiltration",
+   "stream flow",
+   "measuring water levels"
+  ],
+  [
+   "hydrograph"
+  ],
+  [
+   "frequency analysis",
+   "peak discharge",
+   "flood"
+  ]
+ ],
+ "gis-remote-sensing": [
+  [
+   "introduction to gis",
+   "shapefiles"
+  ],
+  [
+   "georeferencing",
+   "digitizing"
+  ],
+  [
+   "map finishing",
+   "map symbology",
+   "attribute table",
+   "linkage between spatial"
+  ],
+  [
+   "spatial data analysis",
+   "arc toolbox",
+   "spatial suitability",
+   "hydrological analysis",
+   "cut and fill",
+   "spread of pollutants",
+   "gis environmental"
+  ],
+  [
+   "remote sensing",
+   "digital images",
+   "passive and active",
+   "data sources"
+  ],
+  [
+   "image analysis",
+   "image enhancement",
+   "band operations",
+   "classification"
+  ]
+ ],
+ "env-chemistry": [
+  [
+   "volumetric analysis",
+   "density and specific",
+   "equivalent weight",
+   "industrial safety"
+  ],
+  [
+   "expressing concentrations",
+   "normality",
+   "molarity",
+   "0.1 m hydrochloric",
+   "0.1 n"
+  ],
+  [
+   "acid base equilibrium",
+   "lewis",
+   "ph – scale",
+   "weak acid",
+   "weak base",
+   "hydrolysis of salt"
+  ],
+  [
+   "buffer",
+   "titration",
+   "titer"
+  ],
+  [
+   "solubility of precipitate"
+  ],
+  [
+   "organic chemistry",
+   "aliphatic",
+   "alcohols",
+   "aldehydes",
+   "ethers",
+   "aromatic"
+  ]
+ ],
+ "env-microbiology": [
+  [
+   "environmental microbiology",
+   "bacteria, types",
+   "introduction to microbiology"
+  ],
+  [
+   "requirement for bacterial growth",
+   "sterilization",
+   "biosafety",
+   "growing of bacteria"
+  ],
+  [
+   "role of bacteria in environmental"
+  ],
+  [
+   "parasites",
+   "cestodes",
+   "trematodes",
+   "nematodes"
+  ],
+  [
+   "protozoa"
+  ],
+  [
+   "viruses",
+   "fungi",
+   "algae"
+  ]
+ ],
+ "engineering-geology": [
+  [
+   "engineering geology",
+   "minerals",
+   "rocks and rock"
+  ],
+  [
+   "plate tectonics",
+   "rock mechanics"
+  ],
+  [
+   "earthquakes",
+   "volcan",
+   "magma"
+  ],
+  [
+   "weathering",
+   "soils, and erosion",
+   "water resources"
+  ],
+  [
+   "hydrologic hazards",
+   "flood"
+  ],
+  [
+   "energy and the environment",
+   "waste management and geology"
+  ]
+ ],
+ "building-materials": [
+  [
+   "construction materials",
+   "sand"
+  ],
+  [
+   "bricks",
+   "binding materials",
+   "gypsum",
+   "lime"
+  ],
+  [
+   "cement"
+  ],
+  [
+   "wood",
+   "metals",
+   "steel",
+   "stress and strain"
+  ],
+  [
+   "finishing materials",
+   "paints",
+   "insulating",
+   "tiles",
+   "roof materials"
+  ],
+  [
+   "building stones",
+   "blocks",
+   "glass",
+   "new building materials",
+   "sanitary works"
+  ]
+ ],
+ "matlab-programming": [
+  [
+   "introduction to matlab",
+   "matlab environment",
+   "important commands"
+  ],
+  [
+   "arrays",
+   "matrix operations",
+   "linear algebra",
+   "one-dimensional array",
+   "two-d",
+   "mathematical operations with arrays",
+   "systems of linear equations"
+  ],
+  [
+   "statistics",
+   "engineering computing"
+  ],
+  [
+   "conditional statements",
+   "loops"
+  ],
+  [
+   "user-defined functions",
+   "function files"
+  ],
+  [
+   "two-dimensional plots"
+  ]
+ ],
+ "diff-equations-series": [
+  [
+   "variables separable",
+   "homogeneous differential",
+   "ordinary differential equ",
+   "application of first order"
+  ],
+  [
+   "1st order linear"
+  ],
+  [
+   "2nd order linear",
+   "higher order linear",
+   "second and higher order"
+  ],
+  [
+   "numerical methods",
+   "euler, improv",
+   "runge- kutta",
+   "runge-kutta"
+  ],
+  [
+   "sequences",
+   "infinite series",
+   "convergence & divergence"
+  ],
+  [
+   "power series"
+  ]
+ ],
+ "engineering-economics": [
+  [
+   "engineering management",
+   "arrow diagram",
+   "planning techniques: arrow"
+  ],
+  [
+   "line of balance",
+   "time-cost",
+   "resource allocation"
+  ],
+  [
+   "linear programming",
+   "transportation problems",
+   "graphical method"
+  ],
+  [
+   "feasibility",
+   "financial methods",
+   "supply - demand",
+   "competition",
+   "monopoly"
+  ],
+  [
+   "capital return",
+   "depreciation",
+   "profit and in"
+  ],
+  [
+   "annual worth",
+   "internal rate",
+   "plans of payment",
+   "cash flow"
+  ]
+ ],
+ "engineering-ethics": [
+  [
+   "morals and ethics",
+   "integrity",
+   "scope for ethics",
+   "human values"
+  ],
+  [
+   "code of ethics",
+   "nspe",
+   "iraqi code",
+   "responsibilities and rights"
+  ],
+  [
+   "ethical theories",
+   "ethical dilemmas",
+   "kohlberg",
+   "moral reasoning",
+   "ethical scenarios"
+  ],
+  [
+   "conflict of interest",
+   "confidentiality",
+   "intellectual prope"
+  ],
+  [
+   "environmental ethics",
+   "sustainable development"
+  ],
+  [
+   "safety",
+   "risk and liability",
+   "hazard"
+  ]
+ ],
+ "visual-basic-intro": [
+  [
+   "digital counting systems",
+   "binary and decimal",
+   "algorithms and flow chart"
+  ],
+  [
+   "visual basic language definition",
+   "introduction to v.b",
+   "v.b windows"
+  ],
+  [
+   "different examples on v. b"
+  ],
+  [
+   "reports about different concepts"
+  ]
+ ],
+ "computer": [
+  [
+   "computer components",
+   "definition of computer",
+   "computer ports",
+   "desktop components",
+   "keyboard"
+  ],
+  [
+   "software types",
+   "files and folders",
+   "uninstall programs",
+   "central process unit",
+   "storage"
+  ],
+  [
+   "computer networks"
+  ],
+  [],
+  [
+   "microsoft office",
+   "word, excel"
+  ]
+ ],
+ "english": [
+  [
+   "possessive",
+   "adverb",
+   "there is",
+   "some and any",
+   "count and un count",
+   "can/can"
+  ],
+  [
+   "present simple",
+   "past simple",
+   "present continuous",
+   "future plan",
+   "present perfect",
+   "was/were"
+  ],
+  [
+   "reading texts",
+   "speaking",
+   "vocabulary",
+   "writing pattern"
   ]
  ]
 }

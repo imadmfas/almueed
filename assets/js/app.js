@@ -1,6 +1,6 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797159413';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, servicesView, homeView, renderRequestsAdmin, pullRemote } from './learn.js?v=1797159413';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797160373';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, servicesView, homeView, renderRequestsAdmin, pullRemote } from './learn.js?v=1797160373';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -167,6 +167,7 @@ async function common() {
   <div class="grid">${cs.map(courseCard).join('')}</div>
   ${s.explained ? `<section class="section"><h2>مقررات هندسية مشروحة</h2><p class="meta">مقررات أساسية تشترك فيها أقسام هندسية كثيرة، مكتوبة على مفردات رسمية موثقة، ولكل محاضرة أسئلتها، ولكل مقرر بنك أسئلة.</p><div class="grid">${(await Promise.all(s.explained.map(course))).map(courseCard).join('')}</div></section>` : ''}
   ${s.explainedMedical ? `<section class="section"><h2>مقررات الهندسة الطبية والأجهزة الطبية</h2><div class="grid">${(await Promise.all(s.explainedMedical.map(course))).map(courseCard).join('')}</div></section>` : ''}
+  ${s.explainedEnv ? `<section class="section"><h2>مقررات الهندسة البيئية والمدنية</h2><div class="grid">${(await Promise.all(s.explainedEnv.map(course))).map(courseCard).join('')}</div></section>` : ''}
   ${s.explainedOther ? `<section class="section"><h2>مقررات مشروحة في تخصصات أخرى</h2><div class="grid">${(await Promise.all(s.explainedOther.map(course))).map(courseCard).join('')}</div></section>` : ''}`, 'common', 'المواد المشتركة');
 }
 

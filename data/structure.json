@@ -380,7 +380,10 @@
   "iot-networks-protocols",
   "industrial-iot",
   "embedded-fpga",
-  "wireless-sensor-networks"
+  "wireless-sensor-networks",
+  "matlab-programming",
+  "diff-equations-series",
+  "visual-basic-intro"
  ],
  "explainedOther": [
   "financial-accounting",
@@ -396,5 +399,31 @@
   "medical-imaging",
   "medical-communications",
   "medical-chemistry-lab"
+ ],
+ "explainedEnv": [
+  "water-treatment-1",
+  "water-treatment-2",
+  "water-quality",
+  "industrial-wastewater",
+  "air-pollution",
+  "solid-hazardous-waste",
+  "noise-pollution",
+  "soil-pollution",
+  "radioactive-pollution",
+  "climate-change",
+  "eia-legislation",
+  "env-chemistry",
+  "env-microbiology",
+  "engineering-geology",
+  "fluid-mechanics",
+  "soil-mechanics",
+  "strength-of-materials",
+  "structural-analysis",
+  "surveying",
+  "hydrology",
+  "gis-remote-sensing",
+  "building-materials",
+  "engineering-economics",
+  "engineering-ethics"
  ]
 }

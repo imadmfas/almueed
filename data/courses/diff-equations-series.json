@@ -1,0 +1,202 @@
+{
+ "id": "diff-equations-series",
+ "title": "المعادلات التفاضلية والمتسلسلات",
+ "icon": "∂",
+ "summary": "المعادلات التفاضلية والمتسلسلات: معادلات الرتبة الأولى المنفصلة والمتجانسة والخطية، والرتبة الثانية والعليا بمعاملات ثابتة، والطرق العددية، والمتتابعات والمتسلسلات واختبارات التقارب، ومتسلسلات القوى.",
+ "kind": "syllabus",
+ "lectures": [
+  {
+   "title": "المعادلات التفاضلية من الرتبة الأولى: المنفصلة والمتجانسة",
+   "html": "<p><b>المنفصلة:</b> <span class='m'>dy/dx = g(x)h(y)</span> ⇒ <span class='m'>∫dy/h(y) = ∫g(x)dx</span>.</p> <p><b>المتجانسة:</b> <span class='m'>dy/dx = F(y/x)</span>؛ نعوض <span class='m'>y = vx</span> فتصبح منفصلة.</p> <div class='ex'><span class='m'>dy/dx = −ky</span> ⇒ <span class='m'>y = y₀e<sup>−kx</sup></span>، نموذج الاضمحلال والتحلل من الرتبة الأولى.</div>",
+   "questions": [
+    {
+     "q": "المتجانسة تحل بالتعويض:",
+     "options": [
+      "y = vx",
+      "y = e^x",
+      "x = y²",
+      "y = sin x"
+     ],
+     "answer": 0,
+     "why": "Homogeneous."
+    }
+   ]
+  },
+  {
+   "title": "المعادلات الخطية من الرتبة الأولى",
+   "html": "<div class='eq'>dy/dx + P(x) y = Q(x) &nbsp;&nbsp; عامل التكامل μ = e<sup>∫P dx</sup> &nbsp;&nbsp; y μ = ∫ μ Q dx + C</div> <div class='ex'><span class='m'>y' + 2y = 4</span>: <span class='m'>μ = e<sup>2x</sup></span> ⇒ <span class='m'>y = 2 + Ce<sup>−2x</sup></span>.</div> <p>تطبيق: خلط في خزان (موازنة كتلة)، وتبريد نيوتن.</p>",
+   "questions": [
+    {
+     "q": "عامل التكامل لـ ⁦y' + 3y = x⁩:",
+     "options": [
+      "e^{3x}",
+      "e^{x}",
+      "3x",
+      "e^{-3x}"
+     ],
+     "answer": 0,
+     "why": "e^{∫3dx}."
+    }
+   ]
+  },
+  {
+   "title": "المعادلات الخطية من الرتبة الثانية والعليا بمعاملات ثابتة",
+   "html": "<p>المتجانسة <span class='m'>ay'' + by' + cy = 0</span>: المعادلة المميزة <span class='m'>ar² + br + c = 0</span>.</p> <ul><li>جذران حقيقيان مختلفان: <span class='m'>y = C₁e<sup>r₁x</sup> + C₂e<sup>r₂x</sup></span>.</li><li>جذر مكرر: <span class='m'>y = (C₁ + C₂x)e<sup>rx</sup></span>.</li><li>مركبان <span class='m'>α ± iβ</span>: <span class='m'>y = e<sup>αx</sup>(C₁cosβx + C₂sinβx)</span>.</li></ul> <p>غير المتجانسة: الحل = المتمم + الخاص (بالمعاملات غير المحددة أو تغيير الوسائط). والرتب العليا بالأسلوب نفسه.</p> <div class='ex'><span class='m'>y'' − 3y' + 2y = 0</span>: ⁦r = 1⁩، 2 ⇒ <span class='m'>y = C₁e<sup>x</sup> + C₂e<sup>2x</sup></span>.</div>",
+   "questions": [
+    {
+     "q": "⁦y'' + 4y = 0⁩ حلها:",
+     "options": [
+      "C₁cos2x + C₂sin2x",
+      "C₁e^{2x} + C₂e^{-2x}",
+      "(C₁ + C₂x)e^{2x}",
+      "C₁x + C₂"
+     ],
+     "answer": 0,
+     "why": "r = ±2i."
+    }
+   ]
+  },
+  {
+   "title": "الطرق العددية لحل المعادلات التفاضلية",
+   "html": "<div class='eq'>أويلر: y<sub>n+1</sub> = y<sub>n</sub> + h f(x<sub>n</sub>, y<sub>n</sub>)</div> <p>بسيطة وخطؤها كبير. وأويلر المحسنة (هيون) تأخذ متوسط الميلين، ورونغ-كوتا من الرتبة الرابعة أدق بكثير وهي الأشيع.</p> <div class='ex'><span class='m'>y' = y</span> و<span class='m'>y(0) = 1</span> و⁦h = 0.1⁩: خطوة أويلر الأولى <span class='m'>y(0.1) ≈ 1.1</span> والحقيقية 1.10517.</div>",
+   "questions": [
+    {
+     "q": "الطريقة العددية الأدق بين هذه:",
+     "options": [
+      "أويلر",
+      "رونغ-كوتا الرابعة",
+      "التخمين",
+      "الرسم"
+     ],
+     "answer": 1,
+     "why": "RK4."
+    }
+   ]
+  },
+  {
+   "title": "المتتابعات والمتسلسلات اللانهائية واختبارات التقارب",
+   "html": "<p>المتسلسلة <span class='m'>Σaₙ</span> تتقارب إذا تقاربت مجاميعها الجزئية. اختبار الحد النوني: إذا لم يؤل ⁦aₙ⁩ إلى صفر فهي متباعدة. والهندسية <span class='m'>Σarⁿ</span> تتقارب إذا <span class='m'>|r| &lt; 1</span> ومجموعها <span class='m'>a/(1 − r)</span>. ومتسلسلة ⁦p⁩: <span class='m'>Σ1/nᵖ</span> تتقارب إذا ⁦p &gt; 1⁩.</p> <p>الاختبارات: المقارنة، والنسبة <span class='m'>L = lim|aₙ₊₁/aₙ|</span> (تقارب إذا L &lt; 1)، والجذر، والتكامل، والمتناوبة (لايبنتز).</p> <div class='ex'>⁦Σ1/n²⁩ متقاربة ⁦(p = 2)⁩، و⁦Σ1/n⁩ (التوافقية) متباعدة.</div>",
+   "questions": [
+    {
+     "q": "المتسلسلة التوافقية ⁦Σ1/n⁩:",
+     "options": [
+      "متقاربة",
+      "متباعدة",
+      "مجموعها 1",
+      "مجموعها 2"
+     ],
+     "answer": 1,
+     "why": "p = 1."
+    }
+   ]
+  },
+  {
+   "title": "متسلسلات القوى ونصف قطر التقارب",
+   "html": "<p>متسلسلة القوى <span class='m'>Σcₙ(x − a)ⁿ</span> تتقارب لـ <span class='m'>|x − a| &lt; R</span>، ونصف القطر من اختبار النسبة <span class='m'>R = lim|cₙ/cₙ₊₁|</span>، وتفحص نقطتا الطرفين منفردتين.</p> <div class='eq'>e<sup>x</sup> = Σxⁿ/n! (R = ∞) &nbsp;&nbsp; 1/(1 − x) = Σxⁿ (|x| &lt; 1)</div>",
+   "questions": [
+    {
+     "q": "نصف قطر تقارب متسلسلة ⁦e^x⁩:",
+     "options": [
+      "0",
+      "1",
+      "لانهائي",
+      "e"
+     ],
+     "answer": 2,
+     "why": "Converges everywhere."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "⁦dy/dx = xy⁩ منفصلة حلها:",
+   "options": [
+    "y = Ce^{x²/2}",
+    "y = Cx",
+    "y = x²",
+    "y = e^x"
+   ],
+   "answer": 0,
+   "why": "∫dy/y = ∫x dx."
+  },
+  {
+   "q": "جذر مكرر ⁦r = 3⁩ يعطي:",
+   "options": [
+    "(C₁ + C₂x)e^{3x}",
+    "C₁e^{3x} + C₂e^{3x}",
+    "C₁cos3x",
+    "C₁x³"
+   ],
+   "answer": 0,
+   "why": "Repeated root."
+  },
+  {
+   "q": "الحل العام لغير المتجانسة:",
+   "options": [
+    "المتمم فقط",
+    "المتمم + الخاص",
+    "الخاص فقط",
+    "صفر"
+   ],
+   "answer": 1,
+   "why": "Superposition."
+  },
+  {
+   "q": "مجموع Σ(1/2)ⁿ من ⁦n = 0⁩:",
+   "options": [
+    "1",
+    "2",
+    "0.5",
+    "متباعدة"
+   ],
+   "answer": 1,
+   "why": "1/(1 − 1/2)."
+  },
+  {
+   "q": "اختبار النسبة ⁦L = 0.5⁩ يعني:",
+   "options": [
+    "تقارب",
+    "تباعد",
+    "لا حكم",
+    "مجموعها 0.5"
+   ],
+   "answer": 0,
+   "why": "L < 1."
+  },
+  {
+   "q": "Σ1/n³:",
+   "options": [
+    "متقاربة",
+    "متباعدة",
+    "مجموعها 3",
+    "لا تعرف"
+   ],
+   "answer": 0,
+   "why": "p = 3."
+  },
+  {
+   "q": "في أويلر ⁦h⁩ هو:",
+   "options": [
+    "حجم الخطوة",
+    "الارتفاع",
+    "الحل",
+    "الخطأ"
+   ],
+   "answer": 0,
+   "why": "Step size."
+  },
+  {
+   "q": "⁦Σxⁿ⁩ تتقارب إلى ⁦1/(1 − x)⁩ عندما:",
+   "options": [
+    "|x| < 1",
+    "x > 1",
+    "دائمًا",
+    "x = 1"
+   ],
+   "answer": 0,
+   "why": "Geometric."
+  }
+ ],
+ "terms": []
+}
