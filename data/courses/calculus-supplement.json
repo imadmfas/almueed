@@ -140,6 +140,40 @@
      "why": "مصفوفة قابلة للعكس."
     }
    ]
+  },
+  {
+   "title": "المستقيمات والمستويات في الفضاء، والمشتقة الاتجاهية",
+   "html": "<div class='eq'>المستقيم: r = r₀ + t v &nbsp;&nbsp; المستوى: a(x − x₀) + b(y − y₀) + c(z − z₀) = 0 حيث (a, b, c) العمودي</div> <p>المشتقة الاتجاهية في اتجاه متجه الوحدة ⁦u⁩: <span class='m'>D<sub>u</sub>f = ∇f · u</span>، وأكبر قيمة لها <span class='m'>|∇f|</span> في اتجاه التدرج. والمماس والعمودي على منحنى مستوٍ <span class='m'>f(x, y) = c</span>: التدرج عمودي على المنحنى.</p> <div class='ex'>⁦f = x² + y²⁩ عند (1, 2) في اتجاه (3/5, 4/5): <span class='m'>∇f = (2, 4)</span>، و<span class='m'>D<sub>u</sub>f = 6/5 + 16/5 = 22/5</span>.</div>",
+   "questions": [
+    {
+     "q": "أكبر قيمة للمشتقة الاتجاهية تساوي:",
+     "options": [
+      "صفرًا",
+      "مقدار التدرج",
+      "1",
+      "مجموع المشتقات"
+     ],
+     "answer": 1,
+     "why": "في اتجاه التدرج."
+    }
+   ]
+  },
+  {
+   "title": "التكاملات الثنائية والثلاثية ومبرهنتا غرين وستوكس",
+   "html": "<div class='eq'>المساحة A = ∬ dA &nbsp; الحجم V = ∬ f(x, y) dA &nbsp; بالقطبية dA = r dr dθ &nbsp; الثلاثي ∭ f dV</div> <p>نرسم المنطقة ونحدد حدود التكامل، ونغير الترتيب أو الإحداثيات لتسهيله.</p> <div class='eq'>غرين: ∮<sub>C</sub>(P dx + Q dy) = ∬<sub>R</sub>(Q<sub>x</sub> − P<sub>y</sub>) dA &nbsp;&nbsp; ستوكس: ∮ F·dr = ∬(∇×F)·dS &nbsp;&nbsp; التباعد: ∯ F·dS = ∭ ∇·F dV</div> <p>ومساحة السطح <span class='m'>z = f(x, y)</span>: <span class='m'>S = ∬√(1 + f<sub>x</sub>² + f<sub>y</sub>²) dA</span>.</p> <div class='ex'>مساحة الدائرة بالقطبية: <span class='m'>∫₀<sup>2π</sup>∫₀<sup>a</sup> r dr dθ = πa²</span>.</div>",
+   "questions": [
+    {
+     "q": "عنصر المساحة في الإحداثيات القطبية:",
+     "options": [
+      "dr dθ",
+      "r dr dθ",
+      "r² dr dθ",
+      "dθ"
+     ],
+     "answer": 1,
+     "why": "Jacobian = r."
+    }
+   ]
   }
  ],
  "quiz": [

@@ -1727,6 +1727,20 @@
   ],
   [
    "homogeneous systems"
+  ],
+  [
+   "lines and planes",
+   "tangent and normal",
+   "directional derivative",
+   "gradient vector"
+  ],
+  [
+   "double integral",
+   "triple integral",
+   "areas and volumes",
+   "green’s theorem",
+   "green's theorem",
+   "stokes"
   ]
  ],
  "medical-physics": [
@@ -2166,6 +2180,502 @@
   ],
   [
    "chloride"
+  ]
+ ],
+ "engineering-physics": [
+  [
+   "electrical conductors",
+   "free electrons",
+   "effect of heat",
+   "electric charge"
+  ],
+  [
+   "drift speed",
+   "drift velocity",
+   "drift current",
+   "mobility",
+   "conductivity",
+   "metal resistance",
+   "electric field"
+  ],
+  [
+   "diffusion current",
+   "built-in potential"
+  ],
+  [
+   "electron emission",
+   "heat emission",
+   "light emission",
+   "field emission",
+   "secondary emission",
+   "photoelectric",
+   "work function"
+  ],
+  [
+   "introduction in semiconductors",
+   "silicon and germanium",
+   "covalent",
+   "hole",
+   "electron motion",
+   "hole motion"
+  ],
+  [
+   "pure semiconductor",
+   "density of carriers",
+   "fermi level",
+   "energy bands",
+   "carrier density"
+  ],
+  [
+   "impure semiconductor",
+   "negative type",
+   "positive type",
+   "donor",
+   "acceptor",
+   "doping",
+   "temperature",
+   "types of semiconductors"
+  ]
+ ],
+ "iot-sensors-devices": [
+  [
+   "role of sensors",
+   "sensor characteristics",
+   "classification of sensors",
+   "basic i/o",
+   "blinking led"
+  ],
+  [
+   "temperature sensor",
+   "thermistor",
+   "rtd",
+   "lm35",
+   "dht11",
+   "dht22"
+  ],
+  [
+   "pressure",
+   "force sensors",
+   "bmp280",
+   "piezoelectric",
+   "load cell"
+  ],
+  [
+   "motion and position",
+   "pir",
+   "ultrasonic",
+   "hc-sr04",
+   "accelerometer",
+   "gyroscope",
+   "mpu6050",
+   "light and proximity",
+   "ldr",
+   "tof"
+  ],
+  [
+   "electromechanical actuators",
+   "motors",
+   "relays",
+   "servos",
+   "solenoids",
+   "stepper",
+   "relay"
+  ],
+  [
+   "fluidic actuators",
+   "hydraulic",
+   "pneumatic",
+   "optical actuators",
+   "smart leds",
+   "laser diodes"
+  ],
+  [
+   "communication protocols",
+   "i2c",
+   "spi",
+   "uart",
+   "1-wire",
+   "lora/bluetooth"
+  ]
+ ],
+ "plc-automation": [
+  [
+   "industrial automation",
+   "industry 4.0",
+   "evolution of automation"
+  ],
+  [
+   "plc architecture",
+   "plcs) – hardware",
+   "hardware & software orientation",
+   "plc hardware"
+  ],
+  [
+   "ladder logic",
+   "rungs",
+   "basic gates",
+   "digital input wiring",
+   "basic output logic"
+  ],
+  [
+   "timers and counters",
+   "timer",
+   "counter",
+   "ton",
+   "ctu"
+  ],
+  [
+   "analog i/o",
+   "4-20ma",
+   "scaling",
+   "analog input",
+   "analog output"
+  ],
+  [
+   "mov",
+   "compare",
+   "math (add",
+   "sequencer",
+   "shift register",
+   "bit shift",
+   "bsl",
+   "sqo"
+  ],
+  [
+   "pid"
+  ],
+  [
+   "function block diagram",
+   "fbd"
+  ],
+  [
+   "human-machine interface",
+   "hmi"
+  ],
+  [
+   "communication protocols",
+   "rs-232",
+   "modbus",
+   "profinet",
+   "ethernet/ip",
+   "gateway concepts"
+  ]
+ ],
+ "iot-programming": [
+  [
+   "introduction to iot programming",
+   "embedded systems overview",
+   "iot architecture",
+   "hello iot"
+  ],
+  [
+   "digital & analog i/o",
+   "gpio",
+   "ldr",
+   "pwm led",
+   "actuators & control",
+   "pwm theory",
+   "stepper motor control",
+   "actuator control"
+  ],
+  [
+   "event-driven",
+   "interrupts",
+   "timers"
+  ],
+  [
+   "sensors & data acquisition",
+   "adc/dac",
+   "calibration",
+   "temperature & humidity",
+   "log readings",
+   "motion & light"
+  ],
+  [
+   "wi-fi",
+   "http",
+   "rest api",
+   "json",
+   "flask",
+   "websockets",
+   "wireless communication"
+  ],
+  [
+   "mqtt",
+   "coap",
+   "messaging"
+  ],
+  [
+   "raspberry pi",
+   "serial & i2c",
+   "device communication protocols",
+   "uart"
+  ],
+  [
+   "cloud platforms",
+   "dashboard",
+   "node-red",
+   "visualization",
+   "security",
+   "tls",
+   "operating systems",
+   "freertos",
+   "edge & fog",
+   "tinyml",
+   "future directions",
+   "digital twins",
+   "case studies"
+  ]
+ ],
+ "iot-networks-protocols": [
+  [
+   "connectivity paradigm",
+   "constraints defining iot",
+   "physical & link layer",
+   "lab environment setup",
+   "network architecture & design",
+   "design patterns"
+  ],
+  [
+   "lpwan",
+   "lorawan",
+   "nb-iot",
+   "lte-m",
+   "sigfox",
+   "the things network",
+   "payload decoder"
+  ],
+  [
+   "802.15.4",
+   "zigbee",
+   "bluetooth mesh",
+   "ble",
+   "gatt",
+   "thread"
+  ],
+  [
+   "6lowpan",
+   "ip adaptations",
+   "rpl",
+   "border router"
+  ],
+  [
+   "mqtt",
+   "coap",
+   "lwm2m",
+   "udp & dtls",
+   "transport layer",
+   "application layer",
+   "mosquitto",
+   "leshan"
+  ],
+  [
+   "security fundamentals",
+   "threat model",
+   "dtls",
+   "tls",
+   "x.509",
+   "psk",
+   "securing"
+  ],
+  [
+   "emerging trends",
+   "case studies",
+   "5g",
+   "aws iot",
+   "cloud integration",
+   "publishing from device"
+  ]
+ ],
+ "industrial-iot": [
+  [
+   "industry 4.0",
+   "iiot",
+   "evolution from automation",
+   "differences between iot"
+  ],
+  [
+   "isa-95",
+   "iira",
+   "5-layer model",
+   "ot vs. it"
+  ],
+  [
+   "edge computing",
+   "gateways",
+   "greengrass",
+   "preprocessing"
+  ],
+  [
+   "opc",
+   "opc ua",
+   "amqp",
+   "mqtt",
+   "messaging protocols",
+   "information model",
+   "address space",
+   "node-red"
+  ],
+  [
+   "industrial networking",
+   "ethernet/ip",
+   "profinet",
+   "industrial switches",
+   "vlan",
+   "managed switch"
+  ],
+  [
+   "sensing & actuation",
+   "vibration",
+   "vfd",
+   "data historian",
+   "data logging",
+   "dashboard visualization"
+  ],
+  [
+   "iiot security",
+   "defense-in-depth",
+   "nist",
+   "certificate"
+  ],
+  [
+   "case study",
+   "monitoring app",
+   "client-server",
+   "lab orientation"
+  ]
+ ],
+ "embedded-fpga": [
+  [
+   "embedded systems with fpga",
+   "intro",
+   "case studies"
+  ],
+  [
+   "fpga architecture",
+   "clbs",
+   "luts",
+   "bram",
+   "block ram",
+   "fifo",
+   "memory"
+  ],
+  [
+   "vhdl basics",
+   "entities",
+   "architectures",
+   "blink led"
+  ],
+  [
+   "combinational logic",
+   "gates, mux",
+   "decoders",
+   "mux/decoder",
+   "alu",
+   "arithmetic circuits",
+   "adders",
+   "multipliers"
+  ],
+  [
+   "sequential logic",
+   "flip-flops",
+   "counters",
+   "registers"
+  ],
+  [
+   "fsm",
+   "moore",
+   "mealy",
+   "traffic light"
+  ],
+  [
+   "design flow",
+   "synthesis",
+   "bitstream",
+   "toolchain",
+   "vivado",
+   "waveform simulation"
+  ],
+  [
+   "i/o systems",
+   "gpio",
+   "timers & clocks",
+   "plls",
+   "dividers",
+   "clock divider",
+   "uart",
+   "i2c",
+   "spi",
+   "communication interfaces",
+   "soft processor",
+   "microblaze",
+   "hw/sw co-design",
+   "accelerat"
+  ]
+ ],
+ "wireless-sensor-networks": [
+  [
+   "introduction to wireless sensor networks",
+   "wsn architecture",
+   "node design",
+   "applications and future",
+   "hello, world"
+  ],
+  [
+   "low-power operation",
+   "sleep modes",
+   "energy harvesting",
+   "current measurement"
+  ],
+  [
+   "medium access control",
+   "mac protocols",
+   "contention-based",
+   "schedule-based",
+   "physical and link layer",
+   "802.15.4"
+  ],
+  [
+   "routing protocols",
+   "flooding",
+   "hierarchical routing",
+   "data-centric",
+   "topologies",
+   "star network",
+   "mesh network",
+   "zigbee",
+   "wirelesshart",
+   "lpwan",
+   "lora"
+  ],
+  [
+   "transport layer",
+   "quality of service",
+   "congestion"
+  ],
+  [
+   "localization",
+   "synchronization",
+   "centroid",
+   "clock drift"
+  ],
+  [
+   "data management",
+   "aggregation",
+   "data fusion",
+   "in-network",
+   "security",
+   "key management",
+   "jamming",
+   "aes-128",
+   "threat model"
+  ],
+  [
+   "operating systems and middleware",
+   "tinyos",
+   "contiki",
+   "node-red",
+   "data logging"
   ]
  ]
 }

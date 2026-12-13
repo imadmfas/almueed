@@ -1,6 +1,6 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797159033';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, servicesView, homeView, renderRequestsAdmin, pullRemote } from './learn.js?v=1797159033';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797159413';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, servicesView, homeView, renderRequestsAdmin, pullRemote } from './learn.js?v=1797159413';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';

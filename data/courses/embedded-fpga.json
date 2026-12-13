@@ -1,0 +1,236 @@
+{
+ "id": "embedded-fpga",
+ "title": "الأنظمة المضمنة: FPGA وVHDL",
+ "icon": "🔲",
+ "summary": "الأنظمة المضمنة بالدوائر القابلة للبرمجة: بنية FPGA وجداول البحث، ولغة VHDL بالكيان والبنية، والدوائر التوافقية والتتابعية، وآلات الحالة، والمحاكاة ومنضدة الاختبار وسير التصميم، والتطبيقات في الأنظمة المضمنة وإنترنت الأشياء.",
+ "kind": "syllabus",
+ "lectures": [
+  {
+   "title": "مدخل إلى الأنظمة المضمنة والدوائر القابلة للبرمجة",
+   "html": "<p>النظام المضمن حاسوب مخصص لمهمة داخل جهاز أكبر. ويمكن تنفيذه بمتحكم دقيق (برمجيات متسلسلة)، أو بمعالج إشارة رقمية ⁦DSP⁩، أو بدوائر منطقية قابلة للبرمجة <b>⁦FPGA⁩</b> (عتاد متوازٍ يعاد تشكيله)، أو بدائرة متكاملة مخصصة ⁦ASIC⁩ (أداء أعلى وكلفة تصميم كبيرة).</p> <p>⁦FPGA⁩ تنفذ عمليات كثيرة في الوقت نفسه بالعتاد، فتناسب معالجة الإشارات والصور والتحكم السريع وتسريع الذكاء الاصطناعي، وتسمح بتعديل التصميم بعد التصنيع.</p>",
+   "questions": [
+    {
+     "q": "ميزة ⁦FPGA⁩ الأساسية مقارنة بالمتحكم:",
+     "options": [
+      "سهولة البرمجة بلغة ⁦C⁩ فقط",
+      "التوازي في العتاد وإعادة التشكيل",
+      "الاستهلاك الأقل دائمًا",
+      "لا حاجة لساعة"
+     ],
+     "answer": 1,
+     "why": "Parallel hardware."
+    }
+   ]
+  },
+  {
+   "title": "بنية FPGA: الكتل المنطقية وجداول البحث والتوصيلات",
+   "html": "<p>المكونات: <b>الكتل المنطقية القابلة للتشكيل</b> وفيها جداول بحث ⁦LUT⁩ (تنفذ أي دالة بعدد مداخل محدد) وقلابات ⁦D⁩، ومصفوفة <b>توصيلات قابلة للبرمجة</b>، وكتل <b>إدخال وإخراج</b>، وكتل مخصصة: ذاكرة ⁦BRAM⁩، ووحدات ⁦DSP⁩ للضرب والجمع، ومولدات الساعة ⁦PLL⁩.</p> <p>ويحفظ التشكيل غالبًا في ذاكرة ⁦SRAM⁩ فيُحمَّل عند التشغيل من ذاكرة فلاش خارجية.</p>",
+   "questions": [
+    {
+     "q": "جدول البحث ⁦LUT⁩ ذو 4 مداخل يخزن:",
+     "options": [
+      "4 بتات",
+      "16 بتًا",
+      "8 بتات",
+      "256 بتًا"
+     ],
+     "answer": 1,
+     "why": "2⁴ احتمالًا."
+    }
+   ]
+  },
+  {
+   "title": "لغة VHDL: الكيان والبنية والإشارات",
+   "html": "<p>⁦VHDL⁩ لغة وصف عتاد: نصف الدائرة، والأداة تولد منها الدائرة. التصميم <b>كيان</b> (المنافذ) و<b>بنية</b> (السلوك).</p> <pre class='code' dir='ltr'>library ieee; use ieee.std_logic_1164.all; entity half_adder is port ( a, b : in std_logic; s, c : out std_logic ); end entity; architecture rtl of half_adder is begin s &lt;= a xor b; -- concurrent assignments c &lt;= a and b; end architecture;</pre> <p>العبارات داخل البنية <b>متزامنة</b> (تعمل معًا) لا متسلسلة. والنوع <code>std_logic</code> يأخذ قيمًا منها '0' و'1' و⁦'Z'⁩ و⁦'X'⁩.</p>",
+   "questions": [
+    {
+     "q": "الجزء الذي يعرف منافذ الدائرة في ⁦VHDL⁩:",
+     "options": [
+      "architecture",
+      "entity",
+      "process",
+      "library"
+     ],
+     "answer": 1,
+     "why": "الواجهة."
+    }
+   ]
+  },
+  {
+   "title": "الدوائر التوافقية في VHDL: المختار والمفكك وwhen-else",
+   "html": "<pre class='code' dir='ltr'>-- 4-to-1 multiplexer y &lt;= d0 when sel = \"00\" else d1 when sel = \"01\" else d2 when sel = \"10\" else d3; -- 2-to-4 decoder with selected assignment with a select q &lt;= \"0001\" when \"00\", \"0010\" when \"01\", \"0100\" when \"10\", \"1000\" when others;</pre> <p>كل الحالات يجب أن تغطى ⁦(others)⁩ وإلا استنتجت الأداة ماسكات ⁦Latches⁩ غير مقصودة.</p>",
+   "questions": [
+    {
+     "q": "نسيان حالة في دائرة توافقية قد يولد:",
+     "options": [
+      "ساعة",
+      "ماسكًا غير مقصود",
+      "ذاكرة ⁦BRAM⁩",
+      "PLL"
+     ],
+     "answer": 1,
+     "why": "Inferred latch."
+    }
+   ]
+  },
+  {
+   "title": "العمليات process والدوائر التتابعية: القلابات والعدادات",
+   "html": "<pre class='code' dir='ltr'>use ieee.numeric_std.all; process(clk) begin if rising_edge(clk) then if rst = '1' then cnt &lt;= (others =&gt; '0'); else cnt &lt;= cnt + 1; -- cnt : unsigned(7 downto 0) end if; end if; end process;</pre> <p>داخل <code>process</code> تنفذ العبارات تسلسليًّا في المحاكاة، وتتحدث الإشارات في نهاية العملية، بينما المتغيرات <code>variable</code> تتحدث فورًا. ويستعمل <code>numeric_std</code> للحساب بالأنواع ⁦signed⁩ و⁦unsigned⁩.</p>",
+   "questions": [
+    {
+     "q": "تحديث الإشارة داخل ⁦process⁩ يحدث:",
+     "options": [
+      "فورًا",
+      "في نهاية العملية",
+      "لا يحدث",
+      "عند المحاكاة فقط"
+     ],
+     "answer": 1,
+     "why": "Signal vs variable."
+    }
+   ]
+  },
+  {
+   "title": "آلات الحالة المحدودة FSM",
+   "html": "<pre class='code' dir='ltr'>type state_t is (IDLE, RUN, DONE); signal st : state_t := IDLE; process(clk) begin if rising_edge(clk) then case st is when IDLE =&gt; if start = '1' then st &lt;= RUN; end if; when RUN =&gt; if finished = '1' then st &lt;= DONE; end if; when DONE =&gt; st &lt;= IDLE; end case; end if; end process; busy &lt;= '1' when st = RUN else '0'; -- Moore output</pre> <p>آلة <b>مور</b>: الخرج يعتمد على الحالة فقط. آلة <b>ميلي</b>: على الحالة والمدخل، فتستجيب أسرع بدورة لكن قد تتأثر بتذبذب المداخل.</p>",
+   "questions": [
+    {
+     "q": "في آلة مور الخرج يعتمد على:",
+     "options": [
+      "المدخل فقط",
+      "الحالة فقط",
+      "الحالة والمدخل",
+      "الساعة فقط"
+     ],
+     "answer": 1,
+     "why": "Moore."
+    }
+   ]
+  },
+  {
+   "title": "المحاكاة ومنضدة الاختبار وسير عمل التصميم",
+   "html": "<p>سير العمل: الوصف بـ ⁦VHDL ←⁩ المحاكاة الوظيفية بمنضدة اختبار ← التركيب ⁦Synthesis⁩ إلى بوابات و⁦LUT ←⁩ الوضع والتوصيل ⁦Place and Route ←⁩ تحليل التوقيت ← توليد ملف التشكيل ⁦Bitstream ←⁩ التحميل واختبار اللوحة.</p> <pre class='code' dir='ltr'>-- testbench clock and stimulus clk &lt;= not clk after 5 ns; -- 100 MHz stim: process begin rst &lt;= '1'; wait for 20 ns; rst &lt;= '0'; wait for 200 ns; assert cnt = to_unsigned(20, 8) report \"count error\" severity error; wait; end process;</pre> <p>وتحليل التوقيت يتحقق أن أطول مسار منطقي أقصر من دور الساعة، وإلا تُخفض الساعة أو يُقسَّم المسار بخطوط أنابيب.</p>",
+   "questions": [
+    {
+     "q": "الخطوة التي تحول ⁦VHDL⁩ إلى بوابات و⁦LUT⁩:",
+     "options": [
+      "المحاكاة",
+      "التركيب ⁦Synthesis⁩",
+      "التحميل",
+      "الاختبار"
+     ],
+     "answer": 1,
+     "why": "Synthesis."
+    }
+   ]
+  },
+  {
+   "title": "تطبيقات FPGA في الأنظمة المضمنة وإنترنت الأشياء",
+   "html": "<ul><li>توليد ⁦PWM⁩ متعدد القنوات بدقة عالية ومتحكمات المحركات.</li><li>واجهات سريعة: ⁦UART⁩ و⁦SPI⁩ و⁦I²C⁩ والإيثرنت مبنية بالعتاد.</li><li>معالجة الإشارات: مرشحات ⁦FIR⁩ بوحدات ⁦DSP⁩، وتحويل فورييه السريع.</li><li>معالجة الصور والفيديو في الزمن الحقيقي.</li><li>الأنظمة على شريحة ⁦SoC FPGA⁩ تجمع معالجًا (مثل ARM) مع منطق قابل للبرمجة: البرمجيات للتحكم والشبكة، والعتاد للتسريع.</li></ul> <div class='ex'>مقسم ساعة: لتوليد ⁦1 Hz⁩ من ⁦50 MHz⁩ نعد حتى <span class='m'>25,000,000 − 1</span> ثم نعكس الخرج.</div>",
+   "questions": [
+    {
+     "q": "لتوليد ⁦1 Hz⁩ بعكس الخرج من ساعة ⁦50 MHz⁩ نعد حتى:",
+     "options": [
+      "50,000,000",
+      "25,000,000 − 1",
+      "1,000",
+      "50"
+     ],
+     "answer": 1,
+     "why": "نصف الدور."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "⁦ASIC⁩ مقارنة بـ ⁦FPGA⁩:",
+   "options": [
+    "قابلة لإعادة البرمجة",
+    "أداء أعلى وكلفة تصميم أكبر وغير قابلة للتعديل",
+    "أبطأ دائمًا",
+    "لا تستعمل"
+   ],
+   "answer": 1,
+   "why": "مخصصة."
+  },
+  {
+   "q": "وحدات ⁦DSP⁩ في ⁦FPGA⁩ مخصصة لـ:",
+   "options": [
+    "التخزين",
+    "الضرب والجمع",
+    "الساعة",
+    "الإدخال"
+   ],
+   "answer": 1,
+   "why": "MAC."
+  },
+  {
+   "q": "في ⁦VHDL⁩ العبارات خارج ⁦process⁩:",
+   "options": [
+    "متسلسلة",
+    "متزامنة",
+    "تعليقات",
+    "لا تنفذ"
+   ],
+   "answer": 1,
+   "why": "Concurrent."
+  },
+  {
+   "q": "القيمة ⁦'Z'⁩ في ⁦std_logic⁩ تعني:",
+   "options": [
+    "صفر",
+    "معاوقة عالية",
+    "غير معروف",
+    "واحد"
+   ],
+   "answer": 1,
+   "why": "High impedance."
+  },
+  {
+   "q": "الدالة المستعملة لكشف الحافة الصاعدة:",
+   "options": [
+    "rising_edge",
+    "wait",
+    "after",
+    "others"
+   ],
+   "answer": 0,
+   "why": "rising_edge(clk)."
+  },
+  {
+   "q": "آلة ميلي خرجها يعتمد على:",
+   "options": [
+    "الحالة فقط",
+    "الحالة والمدخل",
+    "الساعة",
+    "لا شيء"
+   ],
+   "answer": 1,
+   "why": "Mealy."
+  },
+  {
+   "q": "إذا تجاوز المسار المنطقي دور الساعة:",
+   "options": [
+    "لا مشكلة",
+    "انتهاك توقيت: نخفض الساعة أو نقسم المسار",
+    "يزيد السرعة",
+    "تحذف الدائرة"
+   ],
+   "answer": 1,
+   "why": "Timing violation."
+  },
+  {
+   "q": "⁦SoC FPGA⁩ تجمع:",
+   "options": [
+    "معالجًا ومنطقًا قابلًا للبرمجة",
+    "ذاكرتين",
+    "متحسسين",
+    "شاشتين"
+   ],
+   "answer": 0,
+   "why": "⁦Zynq⁩ وأمثالها."
+  }
+ ],
+ "terms": []
+}

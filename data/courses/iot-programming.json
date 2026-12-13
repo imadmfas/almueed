@@ -1,0 +1,236 @@
+{
+ "id": "iot-programming",
+ "title": "برمجة إنترنت الأشياء",
+ "icon": "📡",
+ "summary": "برمجة إنترنت الأشياء: منصات Arduino وESP32 وRaspberry Pi، والإدخال والإخراج، والمقاطعات والتوقيت غير الحاجب، وقراءة المتحسسات، والاتصال بـ Wi-Fi وHTTP وJSON، وMQTT، وبرمجة البوابة بـ Python، ولوحات المراقبة وتوفير الطاقة والتحديث عن بعد.",
+ "kind": "syllabus",
+ "lectures": [
+  {
+   "title": "منصات برمجة إنترنت الأشياء: Arduino وESP32 وRaspberry Pi",
+   "html": "<ul><li><b>⁦Arduino Uno⁩:</b> متحكم ⁦AVR⁩ بسيط بلا شبكة مدمجة؛ للتعلم والتحكم المباشر.</li><li><b>⁦ESP32⁩:</b> متحكم ثنائي النواة مع ⁦Wi-Fi⁩ وبلوتوث مدمجين واستهلاك منخفض ووضع سبات عميق؛ الأكثر شيوعًا في عقد إنترنت الأشياء، ويبرمج ببيئة ⁦Arduino⁩ أو ⁦ESP-IDF⁩ أو ⁦MicroPython⁩.</li><li><b>⁦Raspberry Pi⁩:</b> حاسوب لينكس كامل؛ للبوابات ومعالجة الصور وقواعد البيانات المحلية.</li></ul> <p class='meta'>اعتمدنا ⁦ESP32⁩ مع بيئة ⁦Arduino⁩ في الأمثلة لأنها الأوسع انتشارًا؛ ويطابق المحاضر ما يعتمده المختبر.</p>",
+   "questions": [
+    {
+     "q": "المنصة التي تجمع متحكمًا و⁦Wi-Fi⁩ مدمجة بكلفة منخفضة:",
+     "options": [
+      "Arduino Uno",
+      "ESP32",
+      "متحكم 8085",
+      "PLC"
+     ],
+     "answer": 1,
+     "why": "⁦SoC⁩ لاسلكي."
+    }
+   ]
+  },
+  {
+   "title": "بنية البرنامج والإدخال والإخراج الرقمي والتناظري",
+   "html": "<p>برنامج ⁦Arduino⁩ دالتان: <code>setup()</code> مرة واحدة، و<code>loop()</code> بلا توقف.</p> <pre class='code' dir='ltr'>const int LED = 2, BTN = 4, POT = 34; void setup() { pinMode(LED, OUTPUT); pinMode(BTN, INPUT_PULLUP); Serial.begin(115200); } void loop() { int raw = analogRead(POT); // 0..4095 on ESP32 (12-bit) float v = raw * 3.3 / 4095.0; digitalWrite(LED, digitalRead(BTN) == LOW); Serial.println(v); delay(200); }</pre> <p>والـ ⁦PWM⁩ بـ <code>analogWrite</code> أو <code>ledcWrite</code> في ⁦ESP32⁩. والأفضل تجنب <code>delay</code> الطويلة واستعمال <code>millis()</code> لتنفيذ مهام متعددة دون حجب.</p>",
+   "questions": [
+    {
+     "q": "دقة المحول التناظري في ⁦ESP32⁩:",
+     "options": [
+      "8 بتات",
+      "10 بتات",
+      "12 بتًا",
+      "16 بتًا"
+     ],
+     "answer": 2,
+     "why": "0..4095."
+    }
+   ]
+  },
+  {
+   "title": "المقاطعات والمؤقتات والتوقيت غير الحاجب",
+   "html": "<pre class='code' dir='ltr'>volatile bool pressed = false; void IRAM_ATTR onPress() { pressed = true; } // keep ISR short unsigned long last = 0; void setup() { attachInterrupt(digitalPinToInterrupt(4), onPress, FALLING); } void loop() { if (pressed) { pressed = false; /* handle */ } if (millis() - last &gt;= 1000) { last = millis(); /* read sensor every 1 s */ } }</pre> <p>دالة المقاطعة قصيرة، والمتغيرات المشتركة <code>volatile</code>. وارتداد الأزرار يعالج بتأخير برمجي أو مكثف.</p>",
+   "questions": [
+    {
+     "q": "لماذا تعرف المتغيرات المشتركة مع المقاطعة ⁦volatile⁩؟",
+     "options": [
+      "لتوفير الذاكرة",
+      "لمنع المترجم من تخزينها مؤقتًا في سجل",
+      "لزيادة السرعة",
+      "لا سبب"
+     ],
+     "answer": 1,
+     "why": "تتغير خارج التدفق."
+    }
+   ]
+  },
+  {
+   "title": "قراءة المتحسسات بالمكتبات: I²C وDHT",
+   "html": "<pre class='code' dir='ltr'>#include &lt;Wire.h&gt; #include &lt;DHT.h&gt; DHT dht(15, DHT22); void setup() { Serial.begin(115200); dht.begin(); Wire.begin(21, 22); } void loop() { float t = dht.readTemperature(), h = dht.readHumidity(); if (isnan(t) || isnan(h)) { Serial.println(\"read error\"); } else { Serial.printf(\"T=%.1f H=%.1f\\n\", t, h); } delay(2000); // DHT22 needs &gt;= 2 s }</pre> <p>تحقق دائمًا من صلاحية القراءة، واحترم أقل زمن بين القراءات، وطبق ترشيحًا بسيطًا (متوسط متحرك) للقيم المتذبذبة.</p>",
+   "questions": [
+    {
+     "q": "دالة ⁦isnan⁩ تستعمل هنا لـ:",
+     "options": [
+      "التحويل",
+      "كشف فشل القراءة",
+      "الترشيح",
+      "الطباعة"
+     ],
+     "answer": 1,
+     "why": "⁦NaN⁩ عند الخطأ."
+    }
+   ]
+  },
+  {
+   "title": "الاتصال بشبكة Wi-Fi وطلبات HTTP وJSON",
+   "html": "<pre class='code' dir='ltr'>#include &lt;WiFi.h&gt; #include &lt;HTTPClient.h&gt; void setup() { WiFi.begin(SSID, PASS); while (WiFi.status() != WL_CONNECTED) delay(500); } void send(float t) { HTTPClient http; http.begin(\"https://example.com/api/readings\"); http.addHeader(\"Content-Type\", \"application/json\"); String body = String(\"{\\\"temp\\\":\") + t + \"}\"; int code = http.POST(body); http.end(); }</pre> <p>لا تكتب كلمات المرور والمفاتيح في الشفرة المنشورة؛ ضعها في ملف إعداد منفصل. وتحقق من إعادة الاتصال عند انقطاع الشبكة. ولبناء ⁦JSON⁩ أكبر تستعمل مكتبة ⁦ArduinoJson⁩.</p>",
+   "questions": [
+    {
+     "q": "ترويسة ⁦Content-Type⁩ المناسبة لإرسال ⁦JSON⁩:",
+     "options": [
+      "text/html",
+      "application/json",
+      "image/png",
+      "multipart"
+     ],
+     "answer": 1,
+     "why": "نوع المحتوى."
+    }
+   ]
+  },
+  {
+   "title": "بروتوكول MQTT: النشر والاشتراك",
+   "html": "<p>نموذج نشر واشتراك عبر وسيط ⁦(Broker)⁩: العقدة تنشر على موضوع مثل <code>farm/f1/temp</code>، والتطبيق يشترك فيه. خفيف ومناسب للشبكات الضعيفة، مع مستويات جودة الخدمة ⁦QoS 0⁩ و1 و2، والرسائل المحتفظ بها ⁦Retained⁩، ووصية الانقطاع ⁦LWT⁩.</p> <pre class='code' dir='ltr'>#include &lt;PubSubClient.h&gt; WiFiClient net; PubSubClient mqtt(net); void onMsg(char* topic, byte* p, unsigned int n) { /* command e.g. relay on/off */ } void setup() { mqtt.setServer(\"broker.local\", 1883); mqtt.setCallback(onMsg); } void loop() { if (!mqtt.connected()) { mqtt.connect(\"node-01\"); mqtt.subscribe(\"farm/f1/cmd\"); } mqtt.loop(); mqtt.publish(\"farm/f1/temp\", \"24.5\"); }</pre>",
+   "questions": [
+    {
+     "q": "في ⁦MQTT⁩ تمر الرسائل عبر:",
+     "options": [
+      "اتصال مباشر بين الأجهزة",
+      "الوسيط ⁦Broker⁩",
+      "البريد",
+      "⁦HTTP⁩ فقط"
+     ],
+     "answer": 1,
+     "why": "Publish/Subscribe."
+    }
+   ]
+  },
+  {
+   "title": "برمجة البوابة بلغة Python على Raspberry Pi",
+   "html": "<pre class='code' dir='ltr'>import json, sqlite3 import paho.mqtt.client as mqtt db = sqlite3.connect(\"readings.db\") db.execute(\"CREATE TABLE IF NOT EXISTS r(topic TEXT, value REAL, ts DATETIME DEFAULT CURRENT_TIMESTAMP)\") def on_message(client, userdata, msg): db.execute(\"INSERT INTO r(topic, value) VALUES(?, ?)\", (msg.topic, float(msg.payload))) db.commit() c = mqtt.Client() c.on_message = on_message c.connect(\"localhost\", 1883) c.subscribe(\"farm/#\") c.loop_forever()</pre> <p>البوابة تجمع رسائل العقد وتخزنها محليًّا وتنفذ قواعد بسيطة (إنذار عند تجاوز حد) وترسل الملخصات إلى السحابة. والرمز # يطابق كل المواضيع الفرعية، و+ مستوى واحدًا.</p>",
+   "questions": [
+    {
+     "q": "الموضوع ⁦farm/#⁩ يطابق:",
+     "options": [
+      "⁦farm⁩ فقط",
+      "كل المواضيع تحت ⁦farm⁩",
+      "مستوى واحدًا",
+      "لا شيء"
+     ],
+     "answer": 1,
+     "why": "Multi-level wildcard."
+    }
+   ]
+  },
+  {
+   "title": "لوحات المراقبة السحابية وتوفير الطاقة والتحديث عن بعد",
+   "html": "<ul><li><b>لوحات المراقبة:</b> منصات مثل ⁦Node-RED⁩ و⁦Grafana⁩ أو منصات سحابية تعرض البيانات وترسل الأوامر.</li><li><b>توفير الطاقة:</b> السبات العميق في ⁦ESP32⁩ بين القراءات يخفض الاستهلاك إلى ميكروأمبيرات، والاستيقاظ بمؤقت أو بمدخل.</li><li><b>التحديث عبر الهواء ⁦OTA⁩:</b> تحميل برنامج جديد للعقد دون وصلة سلكية، مع التحقق من التوقيع.</li><li><b>الأمان:</b> ⁦TLS⁩ للاتصال، ومصادقة لكل جهاز، وعدم ترك المنافذ مفتوحة.</li></ul> <pre class='code' dir='ltr'>esp_sleep_enable_timer_wakeup(600ULL * 1000000); // 10 minutes esp_deep_sleep_start();</pre>",
+   "questions": [
+    {
+     "q": "ما يحدث لبرنامج ⁦ESP32⁩ بعد الاستيقاظ من السبات العميق؟",
+     "options": [
+      "يكمل من السطر التالي",
+      "يبدأ من ⁦setup⁩ من جديد",
+      "يتوقف",
+      "يمسح نفسه"
+     ],
+     "answer": 1,
+     "why": "إعادة إقلاع."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "الدالة التي تنفذ مرة واحدة عند بدء برنامج ⁦Arduino⁩:",
+   "options": [
+    "loop",
+    "setup",
+    "main",
+    "init"
+   ],
+   "answer": 1,
+   "why": "setup."
+  },
+  {
+   "q": "⁦INPUT_PULLUP⁩ يجعل قراءة الزر عند الضغط (موصول بالأرضي):",
+   "options": [
+    "HIGH",
+    "LOW",
+    "متذبذبة",
+    "تناظرية"
+   ],
+   "answer": 1,
+   "why": "يسحب للأرض."
+  },
+  {
+   "q": "بديل ⁦delay⁩ غير الحاجب:",
+   "options": [
+    "millis",
+    "while(true)",
+    "Serial",
+    "pinMode"
+   ],
+   "answer": 0,
+   "why": "مقارنة الزمن."
+  },
+  {
+   "q": "مستوى ⁦QoS⁩ الذي يضمن الوصول مرة واحدة بالضبط:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "why": "Exactly once."
+  },
+  {
+   "q": "وصية الانقطاع ⁦LWT⁩ تخبر المشتركين بـ:",
+   "options": [
+    "قراءة جديدة",
+    "انقطاع العقدة فجأة",
+    "تحديث البرنامج",
+    "كلمة المرور"
+   ],
+   "answer": 1,
+   "why": "Last Will."
+  },
+  {
+   "q": "الحد الأدنى بين قراءات ⁦DHT22⁩:",
+   "options": [
+    "10 ms",
+    "2 s",
+    "1 min",
+    "لا حد"
+   ],
+   "answer": 1,
+   "why": "حسب صحيفة البيانات."
+  },
+  {
+   "q": "⁦OTA⁩ تعني:",
+   "options": [
+    "قراءة تناظرية",
+    "تحديث البرنامج عبر الشبكة",
+    "مقاطعة",
+    "سبات"
+   ],
+   "answer": 1,
+   "why": "Over the air."
+  },
+  {
+   "q": "حفظ كلمات مرور الشبكة في المستودع العام:",
+   "options": [
+    "مقبول",
+    "خطأ أمني",
+    "ضروري",
+    "يسرّع البرنامج"
+   ],
+   "answer": 1,
+   "why": "ملف إعداد خاص."
+  }
+ ],
+ "terms": []
+}
