@@ -97,7 +97,18 @@ async function missedQs(limit = 12) {
 
 /* ---------------- البيانات ---------------- */
 const idx = () => X.load('data/syllabi/index.json');
-const prog = id => X.load(`data/syllabi/${id}.json`);
+// معرّفات البرامج والمفردات ثابتة من المجمِّع؛ القديمة محفوظة أسماءً بديلة (alias للبرنامج، x للمفردة) فيُرحَّل التقدم السابق تلقائيًّا.
+async function resolveProg(id) { const I = await idx(); if (I.programmes.some(p => p.id === id)) return id; return I.programmes.find(p => (p.alias || []).includes(id))?.id || id; }
+function migrateTopics(P) {
+  let ch = false;
+  for (const c of P.courses) for (const w of c.weeks) if (w.x) {
+    if (S.topics[w.x] && !S.topics[w.id]) { S.topics[w.id] = S.topics[w.x]; delete S.topics[w.x]; ch = true; }
+    if (S.last?.k === w.x) { S.last.k = w.id; ch = true; }
+  }
+  if (ch) save();
+  return P;
+}
+const prog = async id => migrateTopics(await X.load(`data/syllabi/${await resolveProg(id)}.json`));
 const lesson = id => X.load(`data/courses/${id}.json`);
 const ORD = ['الأولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة'];
 const stageLabel = s => s ? `المرحلة ${ORD[+s - 1] || s}` : 'مرحلة غير محددة في الوثيقة';
@@ -112,6 +123,7 @@ const isExam = w => /exam|امتحان|preparatory|preparation week/i.test(w.t) 
 
 async function myCourses() {
   const p = S.profile; if (!p || !p.prog) return [];
+  const rid = await resolveProg(p.prog); if (rid !== p.prog) { if (S.last?.pid === p.prog) S.last.pid = rid; p.prog = rid; save(); }
   const P = await prog(p.prog);
   return P.courses.filter(c => c.stage === p.stage && (p.period === '*' || c.semester === p.period));
 }
@@ -462,10 +474,10 @@ async function examView(body, P, c) {
 /* ---------------- المفردة ---------------- */
 export async function topicView(pid, oid, k) {
   const { P, c } = await findCourse(pid, oid); if (!c) return X.notFound();
-  const ts = topicsOf(c); const i = ts.findIndex(w => w.id === k); const w = ts[i]; if (!w) return X.notFound();
+  const ts = topicsOf(c); const i = ts.findIndex(w => w.id === k || w.x === k); const w = ts[i]; if (!w) return X.notFound();
   const t = S.topics[w.id] || (S.topics[w.id] = { first: today() });
   if (!t.seen) { t.seen = today(); award(2); }
-  t.last = today(); S.last = { pid, oid, k }; save();
+  t.last = today(); S.last = { pid: await resolveProg(pid), oid, k: w.id }; save();
   let L = null, lec = null;
   if (w.L) { L = await lesson(w.L[0]); lec = L.lectures[w.L[1]]; }
   const prev = ts[i - 1], next = ts[i + 1];
@@ -708,17 +720,14 @@ export async function reviewView() {
 
 /* ---------------- الخدمات المساندة ---------------- */
 export function servicesView() {
-  const items = [['#/universities', '🏛️', 'دليل الجامعات', 'الجامعات والكليات والأقسام والبحث فيها'], ['#/common', '📘', 'المواد المشتركة والشروح', 'المواد المشتركة وشروح المقررات الهندسية'], ['#/glossary', '🔤', 'الترجمان', 'المصطلحات الأجنبية ونطقها ومعانيها'], ['#/guides', '📜', 'التعليمات الجامعية', 'المعدل والغياب والدور الثاني والدراسات العليا'], ['#/national', '🎯', 'الامتحان الوطني للكفاءة', 'الحاسوب والعربية والإنكليزية'], ['#/tools', '🧮', 'الحاسبات', 'المعدل الموزون ونسبة الغياب'], ['#/forum', '💬', 'المنتدى', 'اسأل الزملاء والأساتذة'], ['#/specialties', '🧭', 'التخصصات', 'فهرس التخصصات وأماكن تدريسها'], ['#/plan', '🗓️', 'منظِّمي الأكاديمي', 'جدول المحاضرات والواجبات والأهداف'], ['#/project', '🔬', 'مساحة البحث', 'بحث التخرج والرسالة والمصادر وتوثيقها'], ['#/postgrad', '📝', 'الدراسات العليا', 'خطة الاستعداد والكفاءة والتعليمات'], ['#/career', '💼', 'المسار المهني', 'الملف المهني والسيرة والتدريب على المقابلة'], ['#/explore', '🔎', 'استكشف اهتماماتك', 'للمقبلين على الجامعة'], ['#/learn-paths', '🧩', 'التعلم المستمر', 'مسارات من مقررات المعيد'], ['#/life', '🧭', 'مرحلتي', 'غيّر مرحلتك الأكاديمية أو المهنية']];
+  const items = [['#/universities', '🏛️', 'دليل الجامعات', 'الجامعات والكليات والأقسام والبحث فيها'], ['#/common', '📘', 'المواد المشتركة والشروح', 'المواد المشتركة وشروح المقررات الهندسية'], ['#/glossary', '🔤', 'الترجمان', 'المصطلحات الأجنبية ونطقها ومعانيها'], ['#/guides', '📜', 'التعليمات الجامعية', 'المعدل والغياب والدور الثاني والدراسات العليا'], ['#/national', '🎯', 'الامتحان الوطني للكفاءة', 'الحاسوب والعربية والإنكليزية'], ['#/tools', '🧮', 'الحاسبات', 'المعدل الموزون ونسبة الغياب'], ['#/forum', '💬', 'المنتدى', 'اسأل الزملاء والأساتذة'], ['#/specialties', '🧭', 'التخصصات', 'فهرس التخصصات وأماكن تدريسها'], ['#/plan', '🗓️', 'منظِّمي الأكاديمي', 'جدول المحاضرات والواجبات والأهداف'], ['#/project', '🔬', 'مساحة البحث', 'بحث التخرج والرسالة والمصادر وتوثيقها'], ['#/postgrad', '📝', 'الدراسات العليا', 'خطة الاستعداد والكفاءة والتعليمات'], ['#/career', '💼', 'المسار المهني', 'الملف المهني والسيرة والتدريب على المقابلة'], ['#/explore', '🔎', 'استكشف اهتماماتك', 'للمقبلين على الجامعة'], ['#/learn-paths', '🧩', 'التعلم المستمر', 'مسارات من مقررات المعيد'], ['#/life', '🧭', 'مرحلتي', 'غيّر مرحلتك الأكاديمية أو المهنية'], ['#/quality', '📊', 'الجودة والمزامنة', 'التغطية الحقيقية وسجل المزامنة وطابور الشروح']];
   X.view(`${X.pagenav('', '')}<h1>الخدمات الجامعية المساندة</h1><div class="grid svc">${items.map(([h, i, t, d]) => `<a class="card" href="${h}"><div class="tile-icon">${i}</div><h3>${t}</h3><p>${d}</p></a>`).join('')}</div>`, 'services', 'الخدمات');
 }
 
 /* ---------------- الرئيسة ---------------- */
 export async function homeView() {
   const p = S.profile; const cs = p ? await myCourses() : [];
-  const I = await idx();
-  const sum = k => I.programmes.reduce((n, x) => n + (x[k] || 0), 0);
-  const totalC = sum('courses'), totalW = sum('weeks'), slots = sum('slots'), expl = sum('explained'), lessC = sum('lessons');
-  const unis = new Set(I.programmes.map(x => x.university)).size;
+  const I = await idx(); const ST = await X.load('data/syllabi/stats.json').catch(() => null);
   let lastHtml = '';
   if (S.last && p && p.prog === S.last.pid) { const c = cs.find(c => c.oid === S.last.oid); const w = c && c.weeks.find(w => w.id === S.last.k); if (w) lastHtml = `<a class="continue" href="#/my/t/${S.last.pid}/${S.last.oid}/${S.last.k}"><small>أكمل من حيث توقفت</small><b>${esc(w.t.slice(0, 90))}</b><span>${esc(c.name)}</span></a>`; }
   X.view(`<section class="hero2">
@@ -733,9 +742,49 @@ export async function homeView() {
     <a class="card" href="#/progress"><div class="tile-icon">📈</div><h3>تقدمي</h3><p>${S.xp} نقطة · ${S.ach.length} إنجازًا</p></a>
     <a class="card" href="#/me"><div class="tile-icon">📝</div><h3>اختباراتي</h3><p>امتحانات تجريبية ومراجعة ذكية</p></a>
   </div>
-  <section class="panel coverage"><h2>قاعدة المناهج الوطنية</h2><p>نعرض فقط المفردات الرسمية الموثقة من وثائق الجامعات. المتوفر اليوم من ${I.programmes.length} برنامجًا في ${unis} جامعات: ${totalC} مقررًا، فيها ${totalW} سجلًّا من مفردات المحتوى التعليمي موزعة على ${slots} أسبوعًا تدريسيًّا.</p><p><b>جاهزية الشرح:</b> ${lessC} مقررًا له شرح من إعداد المعيد، و${expl} سجلًّا من ${totalW} مربوطًا بمحاضرة مشروحة (${Math.round(expl * 100 / totalW)}٪). المفردات الرسمية والشروح شيئان منفصلان، ونميّز بينهما في كل صفحة. وتتسع القاعدة باستمرار. إذا لم يكن قسمك فيها بعدُ فاطلبه من «منهجي».</p></section>
+  ${coverageHtml(ST, I)}
   <section class="section"><div class="section-head"><h2>خدمات جامعية مساندة</h2><a href="#/services">الكل ←</a></div>
   <div class="grid svc small">${[['#/glossary', '🔤', 'الترجمان'], ['#/tools', '🧮', 'الحاسبات'], ['#/national', '🎯', 'الكفاءة'], ['#/guides', '📜', 'التعليمات'], ['#/universities', '🏛️', 'الجامعات'], ['#/forum', '💬', 'المنتدى']].map(([h, i, t]) => `<a class="card" href="${h}"><div class="tile-icon">${i}</div><h3>${t}</h3></a>`).join('')}</div></section>`, 'home');
+}
+
+const nf = n => Number(n || 0).toLocaleString('ar-IQ');
+const fdate = iso => { try { return new Date(iso).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' }); } catch { return iso; } };
+function coverageHtml(ST, I) {
+  if (!ST) return '';
+  const pct = ST.teaching_rows ? Math.round(ST.rows_with_explanations * 100 / ST.teaching_rows) : 0;
+  return `<section class="panel coverage"><h2>قاعدة المناهج الوطنية</h2>
+  <p class="meta">آخر مزامنة ناجحة مع المجمِّع الوطني: ${fdate(ST.last_sync)} · بيانات المجمِّع بتاريخ ${fdate(ST.collector_generated_at)}</p>
+  <div class="covgrid">
+    <div><h3>المناهج الرسمية المتاحة</h3><ul class="mini">
+      <li><b>${nf(ST.institutions)} مؤسسة</b><small>${nf(ST.colleges)} كلية · ${nf(ST.departments)} قسمًا · ${nf(ST.programmes)} برنامجًا وعامًا دراسيًّا</small></li>
+      <li><b>${nf(ST.course_identities)} مقررًا مميزًا</b><small>في ${nf(ST.offerings)} طرحًا مؤسسيًّا</small></li>
+      <li><b>${nf(ST.teaching_rows)} سجل محتوى تعليمي</b><small>في ${nf(ST.teaching_weeks)} أسبوعًا تدريسيًّا (دون أسابيع الامتحانات والمراجعة)</small></li>
+      <li><b>الأعوام الدراسية</b><small>${Object.entries(ST.years).map(([y, v]) => `${y}: ${nf(v.offerings)} مقررًا`).join(' · ')}</small></li></ul></div>
+    <div><h3>جاهزية الشرح</h3><ul class="mini">
+      <li><b>${nf(ST.offerings_with_explanations)} طرحًا له شرح</b><small>${nf(ST.rows_with_explanations)} سجلًّا مربوطًا بمحاضرة مشروحة (${pct}٪)</small></li>
+      <li><b>${nf(ST.explanation_files)} ملف شرح</b><small>${nf(ST.questions)} سؤالًا · فُحصت آليًّا · ${nf(ST.reviewed_explanations)} منها راجعه مختص</small></li></ul></div>
+  </div>
+  <p class="meta">${esc(ST.coverage_note)}${ST.missing?.known_programmes_without_complete_curriculum != null ? ` ولدى المجمِّع ${nf(ST.missing.institutions_without_curriculum_evidence)} مؤسسة لم يعثر لها على وثيقة منهج بعد، ${ST.missing.fully_verified_curricula === 0 ? ' ولا يوجد حتى الآن منهج برنامج موثق بالكامل لدى المجمِّع.' : ''}` : ''} إذا لم يكن قسمك فيها بعدُ فاطلبه من «منهجي».</p></section>`;
+}
+
+/* ---------------- مركز الجودة والمزامنة (أرقام حقيقية من الملفات المزامَنة) ---------------- */
+export async function qualityView() {
+  const [ST, Q, H, QU] = await Promise.all(['data/syllabi/stats.json', 'data/quality.json', 'sync/history.json', 'data/syllabi/queue.json'].map(f => X.load(f).catch(() => null)));
+  const DN = { medical: 'الطب والصحة', law: 'القانون', islamic: 'العلوم الإسلامية', computing: 'الحاسوب', engineering: 'الهندسة', business: 'الإدارة والاقتصاد', agriculture: 'الزراعة والبيئة', languages: 'اللغات', other: 'أخرى' };
+  const byD = {}; (QU?.items || []).forEach(x => { const d = byD[x.discipline] ||= { c: 0, t: 0 }; d.c++; d.t += x.topics; });
+  const qt = Q?.totals || {};
+  X.view(`${X.pagenav('#/services', 'الخدمات')}<h1>مركز الجودة والمزامنة</h1>
+  <p class="meta">كل رقم هنا محسوب من الملفات التي يقرؤها الموقع فعلًا، ويُعاد حسابه مع كل مزامنة.</p>
+  ${ST ? coverageHtml(ST) : '<p>لم تُجرَ مزامنة بعد.</p>'}
+  <section class="panel"><h2>سجل المزامنة</h2>${H?.imports?.length ? `<ol class="mini">${H.imports.slice().reverse().slice(0, 15).map(i => `<li><b>${i.kind === 'rollback' ? 'تراجع إلى' : 'استيراد'} ${esc(i.snapshot_id)}</b><small>${fdate(i.at)} · ${nf(i.rows)} صفًّا · جديد ${nf(i.rows_added)} · معدَّل ${nf(i.rows_changed)} · مسحوب ${nf(i.rows_withdrawn)} · روابط الشروح ${nf(i.links_after)}</small></li>`).join('')}</ol>` : '<p class="meta">لا سجل بعد.</p>'}</section>
+  <section class="panel"><h2>جودة الشروح</h2><ul class="mini">
+    <li><b>${nf(qt.courses)} ملف شرح، ${nf(qt.lectures)} محاضرة، ${nf(qt.questions)} سؤالًا</b><small>مفاتيح الإجابات كلها صالحة الترقيم</small></li>
+    <li><b>${nf(qt.brief_lectures)} محاضرة موجزة (أقل من 120 كلمة)</b><small>و${nf(qt.detailed_lectures)} مفصلة (300 كلمة فأكثر)</small></li>
+    <li><b>الحالة</b><small>${Object.entries(Q?.status || {}).map(([k, v]) => `${{ auto: 'فُحص آليًّا', reviewed: 'راجعه مختص', withdrawn: 'مسحوب لخلل' }[k] || k}: ${nf(v)}`).join(' · ')}</small></li></ul></section>
+  <section class="panel"><h2>طابور إعداد المحتوى</h2><p>${nf(QU?.totals?.topics)} مفردة رسمية في ${nf(QU?.totals?.courses)} مقررًا تنتظر شرحًا، منها ${nf(QU?.totals?.sensitive_courses)} مقررًا في مجالات تحتاج مراجعة أكاديمية قبل النشر (الطب والقانون والعلوم الإسلامية).</p>
+    <ul class="mini">${Object.entries(byD).sort((a, b) => b[1].t - a[1].t).map(([d, v]) => `<li><b>${DN[d] || d}</b><small>${nf(v.c)} مقررًا · ${nf(v.t)} مفردة</small></li>`).join('')}</ul>
+    <p class="meta">${esc(QU?.rule || '')}</p>
+    <details><summary>أكبر 20 مقررًا في الطابور</summary><ol class="mini">${(QU?.items || []).slice(0, 20).map(x => `<li><a href="#/my/c/${x.prog}/${x.oid}">${esc(x.course)}</a><small>${esc(x.university)} · ${esc(x.department)} · ${esc(x.year)} · ${nf(x.topics)} مفردة · ${x.lang === 'ar' ? 'عربي' : 'إنكليزي'}</small></li>`).join('')}</ol></details></section>`, 'services', 'الجودة والمزامنة');
 }
 
 /* ---------------- طلبات المناهج (للمشرف) ---------------- */

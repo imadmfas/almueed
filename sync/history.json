@@ -1,0 +1,54 @@
+{
+ "imports": [
+  {
+   "snapshot_id": "20261213T192413-921760e8",
+   "kind": "import",
+   "at": "2026-12-13T19:45:53+00:00",
+   "rows": 4920,
+   "offerings": 300,
+   "institutions": 11,
+   "collector_generated_at": "2026-12-13T19:24:13+00:00",
+   "rows_added": 4920,
+   "rows_changed": 0,
+   "rows_withdrawn": 0,
+   "rows_unchanged": 0,
+   "offerings_added": 300,
+   "offerings_withdrawn": 0,
+   "institutions_added": 11,
+   "years": {
+    "2023-2024": 619,
+    "2024-2025": 1083,
+    "2025-2026": 2770,
+    "2026-2027": 448
+   },
+   "vs_published_rows_before": 3861,
+   "vs_published_rows_after": 4840,
+   "vs_published_kept": 3861,
+   "vs_published_new": 979,
+   "vs_published_gone": 0,
+   "links_before": 234,
+   "links_after": 234,
+   "importer": "234 مقررًا مربوطًا بشرح، 16 برنامجًا، 11 جامعات، 300 مقررًا، 4920 سجل محتوى، 3439 أسبوعًا تدريسيًّا مميزًا، 3565 سجلًّا له شرح ← /tmp/tmpdpmr1zze/syllabi"
+  },
+  {
+   "snapshot_id": "20261213T192413-921760e8",
+   "kind": "rebuild",
+   "at": "2026-12-13T19:50:31+00:00",
+   "rows": 4920,
+   "offerings": 300,
+   "institutions": 11,
+   "collector_generated_at": "2026-12-13T19:24:13+00:00",
+   "rows_added": 0,
+   "rows_changed": 0,
+   "rows_withdrawn": 0,
+   "rows_unchanged": 4920,
+   "offerings_added": 0,
+   "offerings_withdrawn": 0,
+   "institutions_added": 0,
+   "years": {},
+   "links_before": 234,
+   "links_after": 271,
+   "importer": "271 مقررًا مربوطًا بشرح، 16 برنامجًا، 11 جامعات، 300 مقررًا، 4920 سجل محتوى، 3439 أسبوعًا تدريسيًّا مميزًا، 3733 سجلًّا له شرح ← /tmp/tmpi_68pamf/syllabi"
+  }
+ ]
+}

@@ -20,22 +20,38 @@ MAP = {
     "Cloud Computing and Internet of Things Techniques Engineering Department": "هندسة تقنيات الحوسبة السحابية وإنترنت الأشياء",
     "Agriculture & Marshlands": "كلية الزراعة والأهوار",
     "Field Crops": "المحاصيل الحقلية",
+    # لا يذكر دليل القبول أقسام كلية الرافدين الجامعة؛ هذه ترجمة عرض حتى يرد الاسم الرسمي
+    "College of Engineering and Engineering Techniques": "كلية الهندسة والتقنيات الهندسية",
+    "Mechanical Power Techniques Engineering": "هندسة تقنيات ميكانيك القوى",
 }
-src = sys.argv[1] if len(sys.argv) > 1 else "iraq_weekly_topics.xlsx"
-wb = openpyxl.load_workbook(src, read_only=True)
-rows = list(wb.worksheets[0].iter_rows(values_only=True))
-H = {k: i for i, k in enumerate(rows[0])}
-g = lambda r, k: r[H[k]] if k in H else None
+import argparse, gzip
+_ap = argparse.ArgumentParser()
+_ap.add_argument("src", nargs="?", default="sync/current/snapshot.json.gz", help="لقطة json.gz أو ملف iraq_weekly_topics.xlsx")
+_ap.add_argument("--out", default="data/syllabi")
+_ap.add_argument("--no-post", action="store_true", help="لا تُعِد بناء الفقرات وتقرير الجودة")
+ARGS = _ap.parse_args()
+src = ARGS.src
+if src.endswith(".json.gz"):
+    ROWS = json.loads(gzip.decompress(pathlib.Path(src).read_bytes()))["rows"]
+else:
+    _wb = openpyxl.load_workbook(src, read_only=True)
+    _it = _wb.worksheets[0].iter_rows(values_only=True); _h = next(_it)
+    ROWS = [dict(zip(_h, r)) for r in _it]
+H = {k: 1 for r in ROWS[:1] for k in r}
+g = lambda r, k: r.get(k)
 clean = lambda s: " ".join(str(s).split()) if s not in (None, "") else ""
 dept_name = lambda s: re.sub(r"^قسم\s+", "", MAP.get(clean(s), clean(s)))
 
 progs = collections.OrderedDict()
-for r in rows[1:]:
+for r in ROWS:
     if g(r, "verification_status") != "approved":
         continue
     uni, col, dep, year = clean(g(r, "university_name_ar")), MAP.get(clean(g(r, "college_name_ar")), clean(g(r, "college_name_ar"))), dept_name(g(r, "department_name_ar")), clean(g(r, "academic_year"))
-    pid = hashlib.sha1(f"{uni}|{col}|{dep}|{year}".encode()).hexdigest()[:10]
-    p = progs.setdefault(pid, {"id": pid, "university": uni, "college": col, "department": dep, "year": year, "courses": collections.OrderedDict()})
+    legacy_pid = hashlib.sha1(f"{uni}|{col}|{dep}|{year}".encode()).hexdigest()[:10]
+    # معرّف البرنامج الثابت: من معرّفات المجمِّع، فلا يتغير بتصحيح الأسماء. والقديم يبقى اسمًا بديلًا.
+    pid = hashlib.sha1(f'{g(r, "institution_id")}|{g(r, "department_id")}|{year}'.encode()).hexdigest()[:10] if g(r, "institution_id") else legacy_pid
+    p = progs.setdefault(pid, {"id": pid, "alias": set(), "university": uni, "college": col, "department": dep, "year": year, "courses": collections.OrderedDict()})
+    if legacy_pid != pid: p["alias"].add(legacy_pid)
     oid = g(r, "offering_id")
     c = p["courses"].setdefault(oid, {
         "name": ar_name(clean(g(r, "course_name_ar")) or clean(g(r, "course_name_en"))),
@@ -47,7 +63,7 @@ for r in rows[1:]:
     if not topic:
         continue
     wk, we = clean(g(r, "week_number")), clean(g(r, "week_end"))
-    c["weeks"].append({"w": wk + (f"–{we}" if we and we != wk else ""), "t": topic, "k": clean(g(r, "teaching_track")) or clean(g(r, "content_type"))})
+    c["weeks"].append({"w": wk + (f"–{we}" if we and we != wk else ""), "t": topic, "k": clean(g(r, "teaching_track")) or clean(g(r, "content_type")), "u": clean(g(r, "weekly_topic_id"))})
 
 STOP = set("""the and of to in for with on a an its it by as at from using use their there this that be is are or into vs via lab introduction basic basics review exam final midterm week part concepts concept applications application examples example problems solved its types type definition""".split())
 STOP_AR = set("في من على إلى عن مع ثم أو و ال هذه هذا التي الذي بين عند كل حالات تطبيقية تطبيقات تمارين عرض حول".split())
@@ -90,7 +106,7 @@ if lp.exists():
     for e in json.loads(lp.read_text(encoding="utf8"))["links"]:
         for m in e["match"]:
             LINKS.setdefault(tuple(m), []).append(e["course"])
-out_dir = pathlib.Path("data/syllabi"); out_dir.mkdir(parents=True, exist_ok=True)
+out_dir = pathlib.Path(ARGS.out); out_dir.mkdir(parents=True, exist_ok=True)
 for f in out_dir.glob("*.json"):
     f.unlink()
 index = []
@@ -99,25 +115,31 @@ for p in progs.values():
     for c in p["courses"].values():
         seen, weeks = set(), []
         for w in sorted(c["weeks"], key=wkey):
-            k = (w["w"], w["t"], w["k"])
+            k = w["u"] or (w["w"], w["t"], w["k"])
             if k not in seen:
                 seen.add(k); weeks.append(w)
         c["weeks"] = weeks
         for w in weeks:
-            w["id"] = hashlib.sha1(f'{c["oid"]}|{w["w"]}|{w["k"]}|{w["t"]}'.encode()).hexdigest()[:12]
+            legacy = hashlib.sha1(f'{c["oid"]}|{w["w"]}|{w["k"]}|{w["t"]}'.encode()).hexdigest()[:12]
+            u = w.pop("u", "")
+            # معرّف المفردة الثابت مأخوذ من weekly_topic_id؛ والقديم (x) يبقى لترحيل تقدم الطلبة السابق.
+            w["id"] = u.replace("-", "")[:12] if u else legacy
+            if w["id"] != legacy: w["x"] = legacy
         lk = LINKS.get((p["university"], p["department"], c["name"]))
         if lk:
             c["lessons"] = [{"id": i, "title": json.loads(pathlib.Path(f"data/courses/{i}.json").read_text(encoding="utf8"))["title"]} for i in lk]
             match_topics(weeks, lk)
         courses.append(c)
     courses.sort(key=lambda c: (int(c["stage"]) if c["stage"].isdigit() else 9, int(c["semester"]) if c["semester"].isdigit() else 9, c["name"]))
-    body = {k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": courses}
+    p["alias"] = sorted(p["alias"])
+    body = {k: p[k] for k in ("id", "alias", "university", "college", "department", "year")} | {"courses": courses}
     (out_dir / f"{p['id']}.json").write_text(json.dumps(body, ensure_ascii=False, indent=0), encoding="utf8")
-    index.append({k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": len(courses), "weeks": sum(len(c["weeks"]) for c in courses), "lessons": sum(1 for c in courses if c.get("lessons")),
+    index.append({k: p[k] for k in ("id", "alias", "university", "college", "department", "year")} | {"courses": len(courses), "weeks": sum(len(c["weeks"]) for c in courses), "lessons": sum(1 for c in courses if c.get("lessons")),
        "explained": sum(1 for c in courses for w in c["weeks"] if w.get("L")), "slots": len({(c["oid"], w["w"]) for c in courses for w in c["weeks"]}),
        "systems": sorted({c["system"] for c in courses if c["system"]}),
        "periods": [{"stage": st, "semester": se, "courses": n} for (st, se), n in sorted(collections.Counter((c["stage"], c["semester"]) for c in courses).items())]})
 index.sort(key=lambda x: (x["department"], x["university"], x["year"]), reverse=False)
 (out_dir / "index.json").write_text(json.dumps({"source": "السجل الوطني للمناهج الجامعية العراقية (INCR) — الصفوف المعتمدة فقط", "programmes": index}, ensure_ascii=False, indent=1), encoding="utf8")
 print(f"{sum(x['lessons'] for x in index)} مقررًا مربوطًا بشرح، {len(index)} برنامجًا، {len({x['university'] for x in index})} جامعات، {sum(x['courses'] for x in index)} مقررًا، {sum(x['weeks'] for x in index)} سجل محتوى، {sum(x['slots'] for x in index)} أسبوعًا تدريسيًّا مميزًا، {sum(x['explained'] for x in index)} سجلًّا له شرح ← {out_dir}")
-import subprocess, sys as _s; subprocess.run([_s.executable, "tools/build_passages.py"], check=True); subprocess.run([_s.executable, "tools/audit_content.py"], check=True)
+if not ARGS.no_post:
+    import subprocess, sys as _s; subprocess.run([_s.executable, "tools/build_passages.py"], check=True); subprocess.run([_s.executable, "tools/audit_content.py"], check=True)

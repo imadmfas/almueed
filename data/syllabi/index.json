@@ -2,7 +2,10 @@
  "source": "السجل الوطني للمناهج الجامعية العراقية (INCR) — الصفوف المعتمدة فقط",
  "programmes": [
   {
-   "id": "76793ce39d",
+   "id": "90b8834d6c",
+   "alias": [
+    "76793ce39d"
+   ],
    "university": "جامعة البصرة",
    "college": "كلية الإدارة والاقتصاد",
    "department": "الاقتصاد",
@@ -34,7 +37,10 @@
    ]
   },
   {
-   "id": "306b923bac",
+   "id": "c0a5eda0c7",
+   "alias": [
+    "306b923bac"
+   ],
    "university": "جامعة ديالى",
    "college": "كلية التربية للعلوم الإنسانية",
    "department": "اللغة العربية",
@@ -61,7 +67,10 @@
    ]
   },
   {
-   "id": "47bc642dad",
+   "id": "bbf5b1118d",
+   "alias": [
+    "47bc642dad"
+   ],
    "university": "جامعة ذي قار",
    "college": "كلية الزراعة والأهوار",
    "department": "المحاصيل الحقلية",
@@ -86,7 +95,60 @@
    ]
   },
   {
-   "id": "e95276c12f",
+   "id": "6590e8f6d7",
+   "alias": [
+    "4c2ec0064d"
+   ],
+   "university": "كلية أشور",
+   "college": "كلية الهندسة",
+   "department": "الهندسة المدنية",
+   "year": "2025-2026",
+   "courses": 32,
+   "weeks": 512,
+   "lessons": 25,
+   "explained": 132,
+   "slots": 451,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 7
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 7
+    },
+    {
+     "stage": "3",
+     "semester": "5",
+     "courses": 6
+    },
+    {
+     "stage": "3",
+     "semester": "6",
+     "courses": 3
+    }
+   ]
+  },
+  {
+   "id": "f9479fcdc4",
+   "alias": [
+    "e95276c12f"
+   ],
    "university": "الجامعة التقنية الشمالية",
    "college": "الكلية التقنية الصحية والطبية / الدور",
    "department": "تقنيات البصريات",
@@ -111,7 +173,50 @@
    ]
   },
   {
-   "id": "3be16541f8",
+   "id": "347466b659",
+   "alias": [
+    "db619654bc"
+   ],
+   "university": "جامعة العلوم العراقية",
+   "college": "كلية التقنيات الصحية والطبية",
+   "department": "تقنيات العقم والإنجاب",
+   "year": "2026-2027",
+   "courses": 22,
+   "weeks": 330,
+   "lessons": 3,
+   "explained": 1,
+   "slots": 330,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 6
+    },
+    {
+     "stage": "2",
+     "semester": "2",
+     "courses": 7
+    }
+   ]
+  },
+  {
+   "id": "85ae8b342d",
+   "alias": [
+    "3be16541f8"
+   ],
    "university": "جامعة الفرات الأوسط التقنية",
    "college": "المعهد التقني بابل",
    "department": "تقنيات المحاسبة",
@@ -138,15 +243,18 @@
    ]
   },
   {
-   "id": "b228aad89d",
+   "id": "f10d09e980",
+   "alias": [
+    "b228aad89d"
+   ],
    "university": "جامعة البيان",
    "college": "كلية التقنيات الصحية والطبية",
    "department": "تقنيات المختبرات الطبية",
    "year": "2025-2026",
    "courses": 44,
-   "weeks": 507,
+   "weeks": 587,
    "lessons": 43,
-   "explained": 448,
+   "explained": 517,
    "slots": 44,
    "systems": [],
    "periods": [
@@ -193,7 +301,10 @@
    ]
   },
   {
-   "id": "141464f0ea",
+   "id": "1146d2e532",
+   "alias": [
+    "141464f0ea"
+   ],
    "university": "جامعة شط العرب",
    "college": "كلية العلوم",
    "department": "علوم الحاسبات",
@@ -213,7 +324,10 @@
    ]
   },
   {
-   "id": "afa25741be",
+   "id": "87a8e68259",
+   "alias": [
+    "afa25741be"
+   ],
    "university": "الجامعة المستنصرية",
    "college": "كلية الهندسة",
    "department": "هندسة البيئة",
@@ -270,7 +384,10 @@
    ]
   },
   {
-   "id": "9a13bce444",
+   "id": "cba7b233c5",
+   "alias": [
+    "9a13bce444"
+   ],
    "university": "جامعة البيان",
    "college": "الكلية التقنية الهندسية",
    "department": "هندسة تقنيات الأجهزة الطبية",
@@ -315,7 +432,10 @@
    ]
   },
   {
-   "id": "d91dd589b7",
+   "id": "57d2192799",
+   "alias": [
+    "d91dd589b7"
+   ],
    "university": "جامعة البيان",
    "college": "الكلية التقنية الهندسية",
    "department": "هندسة تقنيات الأجهزة الطبية",
@@ -360,7 +480,10 @@
    ]
   },
   {
-   "id": "0ccb85c192",
+   "id": "9fc5ae8d79",
+   "alias": [
+    "0ccb85c192"
+   ],
    "university": "جامعة البيان",
    "college": "الكلية التقنية الهندسية",
    "department": "هندسة تقنيات الحاسوب",
@@ -395,7 +518,10 @@
    ]
   },
   {
-   "id": "829a63399d",
+   "id": "2e0e7d5357",
+   "alias": [
+    "829a63399d"
+   ],
    "university": "جامعة البيان",
    "college": "الكلية التقنية الهندسية",
    "department": "هندسة تقنيات الحاسوب",
@@ -440,7 +566,10 @@
    ]
   },
   {
-   "id": "9e4e61fc21",
+   "id": "3913520eab",
+   "alias": [
+    "9e4e61fc21"
+   ],
    "university": "الجامعة التقنية الشمالية",
    "college": "الكلية التقنية الهندسية للحاسوب والذكاء الاصطناعي / الموصل",
    "department": "هندسة تقنيات الحوسبة السحابية وإنترنت الأشياء",
@@ -483,6 +612,46 @@
      "stage": "4",
      "semester": "8",
      "courses": 3
+    }
+   ]
+  },
+  {
+   "id": "36ee39872b",
+   "alias": [
+    "116aa30589"
+   ],
+   "university": "كلية الرافدين الجامعة",
+   "college": "كلية الهندسة والتقنيات الهندسية",
+   "department": "هندسة تقنيات ميكانيك القوى",
+   "year": "2025-2026",
+   "courses": 11,
+   "weeks": 137,
+   "lessons": 9,
+   "explained": 35,
+   "slots": 120,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 1
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 1
     }
    ]
   }

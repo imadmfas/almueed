@@ -1,0 +1,46 @@
+{
+ "last_sync": "2026-12-13T19:50:31+00:00",
+ "snapshot_id": "20261213T192413-921760e8",
+ "collector_generated_at": "2026-12-13T19:24:13+00:00",
+ "institutions": 11,
+ "colleges": 13,
+ "departments": 14,
+ "programmes": 16,
+ "programme_years": 16,
+ "course_identities": 257,
+ "offerings": 300,
+ "teaching_rows": 4920,
+ "teaching_weeks": 3510,
+ "years": {
+  "2023-2024": {
+   "offerings": 37,
+   "rows": 619
+  },
+  "2024-2025": {
+   "offerings": 64,
+   "rows": 1083
+  },
+  "2025-2026": {
+   "offerings": 164,
+   "rows": 2770
+  },
+  "2026-2027": {
+   "offerings": 35,
+   "rows": 448
+  }
+ },
+ "offerings_with_explanations": 271,
+ "rows_with_explanations": 3733,
+ "explanation_files": 114,
+ "explanation_files_linked": 114,
+ "reviewed_explanations": 0,
+ "assessed_explanations": 114,
+ "questions": 2026,
+ "missing": {
+  "institutions_without_curriculum_evidence": null,
+  "known_programmes_without_complete_curriculum": null,
+  "fully_verified_curricula": null,
+  "partially_verified_curricula": null
+ },
+ "coverage_note": "تغطية جزئية: الأرقام تشمل الصفوف المعتمدة لدى المجمِّع الوطني فقط، ولا تعني اكتمال مناهج البرامج."
+}

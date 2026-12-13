@@ -1,7 +1,7 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797166363';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797166363';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797166363';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797191441';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797191441';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797191441';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -30,7 +30,7 @@ const guides = () => load('data/guides.json');
 const national = () => load('data/national.json');
 const directory = () => load('data/directory.json');
 const syllabi = () => load('data/syllabi/index.json');
-const syllabus = id => load(`data/syllabi/${id}.json`);
+const syllabus = async id => { const I = await syllabi(); const r = I.programmes.some(p => p.id === id) ? id : (I.programmes.find(p => (p.alias || []).includes(id))?.id || id); return load(`data/syllabi/${r}.json`); };
 const TRACK = { theoretical: 'نظري', practical: 'عملي', mixed: 'نظري وعملي', weekly: '', unit: 'وحدة', lecture_topic: 'نظري', laboratory_activity: 'عملي', practical_topic: 'عملي', teaching_week: '', teaching_unit: 'وحدة', revision: 'مراجعة', examination: 'امتحان' };
 const sylCard = p => `<a class="card" href="#/syl/${p.id}"><span class="pill">مفردات موثقة · <bdi class="ltr">${esc(p.year)}</bdi></span><h3>${esc(p.department)}</h3><p>${esc(p.university)} — ${esc(p.college)}<br>${cnt(p.courses, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])} · ${cnt(p.weeks, ['سجل محتوى واحد', 'سجلا محتوى', 'سجلات محتوى', 'سجلًّا للمحتوى'])}${p.explained ? ` (${Math.round(p.explained * 100 / p.weeks)}٪ مشروح)` : ''}${p.lessons ? `<br><b>${cnt(p.lessons, ['مقرر مشروح', 'مقرران مشروحان', 'مقررات مشروحة', 'مقررًا مشروحًا'])}</b>` : ''}</p></a>`;
 async function sylSection(filter, title = 'المفردات الأسبوعية الموثقة') {
@@ -561,6 +561,7 @@ async function route() {
       case 'progress': return await progressView();
       case 'ask': return await askView(params);
       case 'review': return await reviewView();
+      case 'quality': return await qualityView();
       case 'life': return lifeView();
       case 'hub': return hubView();
       case 'plan': return planView();

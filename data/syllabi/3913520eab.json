@@ -1,5 +1,8 @@
 {
-"id": "9e4e61fc21",
+"id": "3913520eab",
+"alias": [
+"9e4e61fc21"
+],
 "university": "الجامعة التقنية الشمالية",
 "college": "الكلية التقنية الهندسية للحاسوب والذكاء الاصطناعي / الموصل",
 "department": "هندسة تقنيات الحوسبة السحابية وإنترنت الأشياء",
@@ -15,29 +18,32 @@
 "oid": "24613733-d193-51d4-bf2d-ba2eb1ef82c4",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "40",
+"page": "41",
 "weeks": [
+{
+"w": "1",
+"t": "Introduction to Programming C++ and Installation",
+"k": "practical",
+"id": "5c710837a697",
+"x": "42c777ee8d1a"
+},
 {
 "w": "1",
 "t": "Introduction to Programming C++ - Structure of a program - Flow Chart.",
 "k": "theoretical",
-"id": "4f13cd7b1b71",
+"id": "962d385e78b1",
+"x": "4f13cd7b1b71",
 "L": [
 "prog-cpp-essentials",
 0
 ]
 },
 {
-"w": "1",
-"t": "Introduction to Programming C++ and Installation",
-"k": "practical",
-"id": "42c777ee8d1a"
-},
-{
 "w": "2",
 "t": "Basic Programming Concepts - Variables and data types - Constants and literals - Operators and expressions - Input and output operations such as (cin>> and cout<< )",
 "k": "theoretical",
-"id": "64acaad90e9c",
+"id": "504d3518b4e1",
+"x": "64acaad90e9c",
 "L": [
 "prog-cpp-essentials",
 3
@@ -47,7 +53,8 @@
 "w": "2",
 "t": "Getting started - Structure of a program- Flow Chart.",
 "k": "practical",
-"id": "0c4ef788cf8e",
+"id": "da611bbff90a",
+"x": "0c4ef788cf8e",
 "L": [
 "prog-cpp-essentials",
 0
@@ -57,7 +64,8 @@
 "w": "3",
 "t": "Variables, assignments, Simple input, Main program - Examples and Problems",
 "k": "practical",
-"id": "8b6f29e2a5c8",
+"id": "fe97a5da7ca7",
+"x": "8b6f29e2a5c8",
 "L": [
 "prog-cpp-essentials",
 3
@@ -67,7 +75,8 @@
 "w": "4",
 "t": "If-statement, If-else, Boolean Expressions & Logical operators - Examples and Problems.",
 "k": "practical",
-"id": "6f1324e6cd83",
+"id": "b80a66b8837c",
+"x": "6f1324e6cd83",
 "L": [
 "prog-cpp-essentials",
 3
@@ -77,7 +86,8 @@
 "w": "8",
 "t": "Arrays - One-dimensional array - multi-dimensional array",
 "k": "theoretical",
-"id": "a3163299128d",
+"id": "9ac47ed68212",
+"x": "a3163299128d",
 "L": [
 "prog-cpp-essentials",
 7
@@ -87,7 +97,8 @@
 "w": "8",
 "t": "Functions, Parameters, return values - Examples and Problems.",
 "k": "practical",
-"id": "8781333c8f70",
+"id": "beb21f327c04",
+"x": "8781333c8f70",
 "L": [
 "prog-cpp-essentials",
 8
@@ -97,7 +108,8 @@
 "w": "9",
 "t": "Strings - String manipulation - operations",
 "k": "theoretical",
-"id": "82a14b18866b",
+"id": "354326c117a2",
+"x": "82a14b18866b",
 "L": [
 "prog-cpp-essentials",
 9
@@ -107,7 +119,8 @@
 "w": "10",
 "t": "Program Design and Style - Structured programming principles - Code readability and documentation Best practices in coding style",
 "k": "theoretical",
-"id": "ae51f4f42a29",
+"id": "df503685586e",
+"x": "ae51f4f42a29",
 "L": [
 "prog-cpp-essentials",
 0
@@ -117,7 +130,8 @@
 "w": "11",
 "t": "Strings and String Formatting - Examples and Problems.",
 "k": "practical",
-"id": "095d0d40fd07",
+"id": "feaeca7f4efe",
+"x": "095d0d40fd07",
 "L": [
 "prog-cpp-essentials",
 9
@@ -127,7 +141,8 @@
 "w": "13",
 "t": "Pointers - Reference operator - Dereference operator - Declaring variables of pointer types - Pointers and arrays, Pointers to pointers - void pointers - Pointers to functions.",
 "k": "theoretical",
-"id": "fb3bdd6e50fc",
+"id": "25b5517f4763",
+"x": "fb3bdd6e50fc",
 "L": [
 "prog-cpp-essentials",
 8
@@ -137,13 +152,15 @@
 "w": "14",
 "t": "Pointers - Examples and Problems.",
 "k": "practical",
-"id": "23cf0523b1d0"
+"id": "8b259dc57da8",
+"x": "23cf0523b1d0"
 },
 {
 "w": "15",
 "t": "Review",
 "k": "practical",
-"id": "a3cb8b05a670"
+"id": "71021e2532df",
+"x": "a3cb8b05a670"
 }
 ],
 "lessons": [
@@ -167,29 +184,32 @@
 "weeks": [
 {
 "w": "1",
-"t": "Constituent parts of an electrical system, Current flow in a circuit, Electromotive force and potential difference, Electrical units.",
-"k": "theoretical",
-"id": "6cb37bf73357",
-"L": [
-"elec-fund-dc",
-0
-]
-},
-{
-"w": "1",
 "t": "Lab 1: Connection of resistances in series and parallel.",
 "k": "practical",
-"id": "da238b5ee64e",
+"id": "1cb6739aeb5c",
+"x": "da238b5ee64e",
 "L": [
 "elec-fund-dc",
 3
 ]
 },
 {
-"w": "2",
-"t": "Ohm’s law, Resistors, Resistivity, Temperature rise & Temperature coefficient of resistance, Voltage & Current sources",
+"w": "1",
+"t": "Constituent parts of an electrical system, Current flow in a circuit, Electromotive force and potential difference, Electrical units.",
 "k": "theoretical",
-"id": "ea2d8fc5bc82",
+"id": "b2a39bd612d1",
+"x": "6cb37bf73357",
+"L": [
+"elec-fund-dc",
+0
+]
+},
+{
+"w": "2",
+"t": "Lab 2: Verification of Ohm’s law using hardware .",
+"k": "practical",
+"id": "15a9672239af",
+"x": "b45ef18830a1",
 "L": [
 "elec-fund-dc",
 1
@@ -197,9 +217,21 @@
 },
 {
 "w": "2",
-"t": "Lab 2: Verification of Ohm’s law using hardware .",
+"t": "Ohm’s law, Resistors, Resistivity, Temperature rise & Temperature coefficient of resistance, Voltage & Current sources",
+"k": "theoretical",
+"id": "b750239f6d1a",
+"x": "ea2d8fc5bc82",
+"L": [
+"elec-fund-dc",
+1
+]
+},
+{
+"w": "3",
+"t": "Lab 3: Verification of Ohm’s law using digital simulation.",
 "k": "practical",
-"id": "b45ef18830a1",
+"id": "849172b6b058",
+"x": "95ccbcf863ac",
 "L": [
 "elec-fund-dc",
 1
@@ -209,27 +241,19 @@
 "w": "3",
 "t": "Series circuits , Parallel circuits.",
 "k": "theoretical",
-"id": "ce9750b80f3a",
+"id": "a9ba65915230",
+"x": "ce9750b80f3a",
 "L": [
 "elec-fund-dc",
 3
 ]
 },
 {
-"w": "3",
-"t": "Lab 3: Verification of Ohm’s law using digital simulation.",
-"k": "practical",
-"id": "95ccbcf863ac",
-"L": [
-"elec-fund-dc",
-1
-]
-},
-{
 "w": "4",
 "t": "Kirchhoff’s laws.",
 "k": "theoretical",
-"id": "69fde6488225",
+"id": "719a146a4161",
+"x": "69fde6488225",
 "L": [
 "elec-fund-dc",
 6
@@ -239,7 +263,19 @@
 "w": "4",
 "t": "Lab 4: Verification of Kirchhoff’s current law and Voltage law using hardware.",
 "k": "practical",
-"id": "20a7da79e138",
+"id": "cce6ce4ff8dd",
+"x": "20a7da79e138",
+"L": [
+"elec-fund-dc",
+6
+]
+},
+{
+"w": "5",
+"t": "Lab 5: Verification of Kirchhoff’s current law and Voltage law using digital simulation.",
+"k": "practical",
+"id": "0a7c43f5281e",
+"x": "803ca656b5d0",
 "L": [
 "elec-fund-dc",
 6
@@ -249,17 +285,19 @@
 "w": "5",
 "t": "Power and energy.",
 "k": "theoretical",
-"id": "a6e2a7e42761",
+"id": "912b0d0d44f2",
+"x": "a6e2a7e42761",
 "L": [
 "elec-fund-dc",
 1
 ]
 },
 {
-"w": "5",
-"t": "Lab 5: Verification of Kirchhoff’s current law and Voltage law using digital simulation.",
+"w": "6",
+"t": "Lab 6: Determination of mesh currents using hardware.",
 "k": "practical",
-"id": "803ca656b5d0",
+"id": "5f0630087617",
+"x": "529a0d235de1",
 "L": [
 "elec-fund-dc",
 6
@@ -269,33 +307,26 @@
 "w": "6",
 "t": "Star-delta & delta-star transformation",
 "k": "theoretical",
-"id": "4197478cdc9f",
+"id": "c97078d21738",
+"x": "4197478cdc9f",
 "L": [
 "elec-fund-dc",
 7
 ]
 },
 {
-"w": "6",
-"t": "Lab 6: Determination of mesh currents using hardware.",
-"k": "practical",
-"id": "529a0d235de1",
-"L": [
-"elec-fund-dc",
-6
-]
-},
-{
 "w": "7",
 "t": "Sources transformations",
 "k": "theoretical",
-"id": "a7e0f7cdc1ec"
+"id": "a146eabcc97b",
+"x": "a7e0f7cdc1ec"
 },
 {
 "w": "7",
 "t": "Lab 7: Determination of mesh currents using digital simulation.",
 "k": "practical",
-"id": "2884cb39c0d4",
+"id": "b3bd63b9fc6b",
+"x": "2884cb39c0d4",
 "L": [
 "elec-fund-dc",
 6
@@ -305,7 +336,8 @@
 "w": "8",
 "t": "Mesh analysis.",
 "k": "theoretical",
-"id": "b0f4ffa5a207",
+"id": "2dd53540f5b6",
+"x": "b0f4ffa5a207",
 "L": [
 "elec-fund-dc",
 6
@@ -315,17 +347,8 @@
 "w": "8",
 "t": "Lab 8: Measurement of nodal voltages using hardware and digital simulation.",
 "k": "practical",
-"id": "0a974a2e17be",
-"L": [
-"elec-fund-dc",
-6
-]
-},
-{
-"w": "9",
-"t": "Nodal analysis.",
-"k": "theoretical",
-"id": "ff5802d9e4b4",
+"id": "c59d9238998f",
+"x": "0a974a2e17be",
 "L": [
 "elec-fund-dc",
 6
@@ -335,17 +358,30 @@
 "w": "9",
 "t": "Lab 9: Verification of superposition theorem using hardware .",
 "k": "practical",
-"id": "11f20b28570d",
+"id": "3693ccd94e3b",
+"x": "11f20b28570d",
 "L": [
 "elec-fund-dc",
 8
 ]
 },
 {
+"w": "9",
+"t": "Nodal analysis.",
+"k": "theoretical",
+"id": "f2890c7a08c2",
+"x": "ff5802d9e4b4",
+"L": [
+"elec-fund-dc",
+6
+]
+},
+{
 "w": "10",
 "t": "Superposition theorem.",
 "k": "theoretical",
-"id": "f5fa600f906d",
+"id": "3d8671d9b6db",
+"x": "f5fa600f906d",
 "L": [
 "elec-fund-dc",
 8
@@ -355,7 +391,8 @@
 "w": "10",
 "t": "Lab 10: Verification of superposition theorem using digital simulation.",
 "k": "practical",
-"id": "1dd8deed41b2",
+"id": "d01f663a0ce6",
+"x": "1dd8deed41b2",
 "L": [
 "elec-fund-dc",
 8
@@ -365,7 +402,8 @@
 "w": "11",
 "t": "Thevnin’s theorem",
 "k": "theoretical",
-"id": "9d18312fa4f0",
+"id": "0fd179db12b3",
+"x": "9d18312fa4f0",
 "L": [
 "elec-fund-dc",
 9
@@ -375,17 +413,8 @@
 "w": "11",
 "t": "Lab 11: Verification of Thevnin’s theorem using hardware.",
 "k": "practical",
-"id": "7a22ef887c8f",
-"L": [
-"elec-fund-dc",
-9
-]
-},
-{
-"w": "12",
-"t": "Nortan’s theorem",
-"k": "theoretical",
-"id": "1945788e32f0",
+"id": "f73807f28f80",
+"x": "7a22ef887c8f",
 "L": [
 "elec-fund-dc",
 9
@@ -395,7 +424,30 @@
 "w": "12",
 "t": "Lab 12: Verification of Thevnin’s theorem using hardware.",
 "k": "practical",
-"id": "e3d4c2042b1e",
+"id": "abb89414326e",
+"x": "e3d4c2042b1e",
+"L": [
+"elec-fund-dc",
+9
+]
+},
+{
+"w": "12",
+"t": "Nortan’s theorem",
+"k": "theoretical",
+"id": "b4e374f53f20",
+"x": "1945788e32f0",
+"L": [
+"elec-fund-dc",
+9
+]
+},
+{
+"w": "13",
+"t": "Lab 13: Verification of Nortan’s using hardware.",
+"k": "practical",
+"id": "48929af30ab9",
+"x": "a17dfc7895ec",
 "L": [
 "elec-fund-dc",
 9
@@ -405,27 +457,8 @@
 "w": "13",
 "t": "Maximum power transfer theorem.",
 "k": "theoretical",
-"id": "4eca861b6ab2",
-"L": [
-"elec-fund-dc",
-10
-]
-},
-{
-"w": "13",
-"t": "Lab 13: Verification of Nortan’s using hardware.",
-"k": "practical",
-"id": "a17dfc7895ec",
-"L": [
-"elec-fund-dc",
-9
-]
-},
-{
-"w": "14",
-"t": "Reciprocity theorem",
-"k": "theoretical",
-"id": "562b7ed5eed4",
+"id": "52b41554fda8",
+"x": "4eca861b6ab2",
 "L": [
 "elec-fund-dc",
 10
@@ -435,10 +468,22 @@
 "w": "14",
 "t": "Lab 14: Verification of Nortan’s using digital simulation.",
 "k": "practical",
-"id": "d3b5a94c62b3",
+"id": "4e839b7cdc16",
+"x": "d3b5a94c62b3",
 "L": [
 "elec-fund-dc",
 9
+]
+},
+{
+"w": "14",
+"t": "Reciprocity theorem",
+"k": "theoretical",
+"id": "5c6311f56b27",
+"x": "562b7ed5eed4",
+"L": [
+"elec-fund-dc",
+10
 ]
 }
 ],
@@ -465,23 +510,15 @@
 "w": "1",
 "t": "Lab 1: Introduction to digital laboratory kit operation",
 "k": "practical",
-"id": "aaf08dc53b06"
+"id": "009d5ed53638",
+"x": "aaf08dc53b06"
 },
 {
 "w": "1",
 "t": "Numbers Systems, Operations, and Codes: Decimal Numbers, Binary numbers.",
 "k": "theoretical",
-"id": "19464bb74cf7",
-"L": [
-"digital-logic",
-0
-]
-},
-{
-"w": "2",
-"t": "Numbers Systems, Operations, and Codes: Hexadecimal Numbers, Octal numbers.",
-"k": "theoretical",
-"id": "82e0f52f5336",
+"id": "b815999d86a5",
+"x": "19464bb74cf7",
 "L": [
 "digital-logic",
 0
@@ -491,17 +528,30 @@
 "w": "2",
 "t": "Lab 2: Logic Gates (AND, OR, NOT, NAND, NOR).",
 "k": "practical",
-"id": "96c88db8e62a",
+"id": "6dbd98c927a9",
+"x": "96c88db8e62a",
 "L": [
 "digital-logic",
 3
 ]
 },
 {
+"w": "2",
+"t": "Numbers Systems, Operations, and Codes: Hexadecimal Numbers, Octal numbers.",
+"k": "theoretical",
+"id": "e03ffca9d9c6",
+"x": "82e0f52f5336",
+"L": [
+"digital-logic",
+0
+]
+},
+{
 "w": "3",
 "t": "Numbers Systems, Operations, and Codes: Data representation ( integer and fraction) using different number systems. Conversion Between Different Numbers Systems .",
 "k": "theoretical",
-"id": "6b0f03d9d712",
+"id": "57dc4cb68921",
+"x": "6b0f03d9d712",
 "L": [
 "digital-logic",
 0
@@ -511,7 +561,19 @@
 "w": "3",
 "t": "Lab 3: Logic Gates (XOR, XNOR).",
 "k": "practical",
-"id": "dbbb2d3fdfef",
+"id": "c494c3aed5c4",
+"x": "dbbb2d3fdfef",
+"L": [
+"digital-logic",
+3
+]
+},
+{
+"w": "4",
+"t": "Lab 4: Design of (AND, OR, NOT) gates Using NAND gates.",
+"k": "practical",
+"id": "2518521211b0",
+"x": "37ab772b11c1",
 "L": [
 "digital-logic",
 3
@@ -521,27 +583,19 @@
 "w": "4",
 "t": "Numbers Systems, Operations, and Codes: Arithmetic operations using 9's and 10's Complements of Decimal Numbers. Arithmetic operations using 1's and 2's Complements of Binary Numbers.",
 "k": "theoretical",
-"id": "7e8d997b37b6",
+"id": "5c456517d275",
+"x": "7e8d997b37b6",
 "L": [
 "digital-logic",
 0
 ]
 },
 {
-"w": "4",
-"t": "Lab 4: Design of (AND, OR, NOT) gates Using NAND gates.",
-"k": "practical",
-"id": "37ab772b11c1",
-"L": [
-"digital-logic",
-3
-]
-},
-{
 "w": "5",
 "t": "Numbers Systems, Operations, and Codes: Signed Numbers, Arithmetic Operations with Signed Numbers.",
 "k": "theoretical",
-"id": "cd4af1671ae1",
+"id": "8f908e95a8ae",
+"x": "cd4af1671ae1",
 "L": [
 "digital-logic",
 0
@@ -551,7 +605,8 @@
 "w": "5",
 "t": "Lab 5: Design of (AND, OR, NOT) gates Using NOR gates.",
 "k": "practical",
-"id": "ac10daa2a5e2",
+"id": "f8c73a9db588",
+"x": "ac10daa2a5e2",
 "L": [
 "digital-logic",
 3
@@ -561,7 +616,8 @@
 "w": "6",
 "t": "Numbers Systems, Operations, and Codes: Digital Codes (BCD, Excess-3, Parity, Gray ..... etc.).",
 "k": "theoretical",
-"id": "79cf196ce027",
+"id": "d59aa9c68fa6",
+"x": "79cf196ce027",
 "L": [
 "digital-logic",
 2
@@ -571,13 +627,15 @@
 "w": "6",
 "t": "Lab 6: Implementation of logic circuits using NANAD-gate only.",
 "k": "practical",
-"id": "818d45b0b512"
+"id": "fd2d8f0e1e58",
+"x": "818d45b0b512"
 },
 {
 "w": "7",
 "t": "Logic Gates: The Inverter (NOT Gate), The AND Gate, The OR Gate.",
 "k": "theoretical",
-"id": "ce116b5ac0c3",
+"id": "0c0561432325",
+"x": "ce116b5ac0c3",
 "L": [
 "digital-logic",
 3
@@ -587,17 +645,8 @@
 "w": "7",
 "t": "Lab 7: Implementation of logic circuits using NOR-gate only.",
 "k": "practical",
-"id": "0a53a9e09b68",
-"L": [
-"digital-logic",
-3
-]
-},
-{
-"w": "8",
-"t": "Logic Gates: NAND Gate, NOR Gate, Exclusive-OR Gate and Exclusive-NOR Gates.",
-"k": "theoretical",
-"id": "4c51e5631fb9",
+"id": "f7e3b025ccb3",
+"x": "0a53a9e09b68",
 "L": [
 "digital-logic",
 3
@@ -607,7 +656,30 @@
 "w": "8",
 "t": "Lab 8: Implementation of DeMorgan theory, 1st Law",
 "k": "practical",
-"id": "539d98796ad4",
+"id": "19c1e1b5587a",
+"x": "539d98796ad4",
+"L": [
+"digital-logic",
+4
+]
+},
+{
+"w": "8",
+"t": "Logic Gates: NAND Gate, NOR Gate, Exclusive-OR Gate and Exclusive-NOR Gates.",
+"k": "theoretical",
+"id": "ab256ca5137e",
+"x": "4c51e5631fb9",
+"L": [
+"digital-logic",
+3
+]
+},
+{
+"w": "9",
+"t": "Lab 9: Implementation of DeMorgan theory, 2nd Law",
+"k": "practical",
+"id": "0a43e9200c50",
+"x": "c5c44954be9d",
 "L": [
 "digital-logic",
 4
@@ -617,17 +689,8 @@
 "w": "9",
 "t": "Boolean Algebra and Logic Simplification: Boolean Operations and Expressions.",
 "k": "theoretical",
-"id": "a272431ed0ab",
-"L": [
-"digital-logic",
-4
-]
-},
-{
-"w": "9",
-"t": "Lab 9: Implementation of DeMorgan theory, 2nd Law",
-"k": "practical",
-"id": "c5c44954be9d",
+"id": "5de4170507f4",
+"x": "a272431ed0ab",
 "L": [
 "digital-logic",
 4
@@ -637,7 +700,8 @@
 "w": "10",
 "t": "Boolean Algebra and Logic Simplification: Laws and Rules of Boolean Algebra.",
 "k": "theoretical",
-"id": "2d00f9b06563",
+"id": "838006e6bdb1",
+"x": "2d00f9b06563",
 "L": [
 "digital-logic",
 4
@@ -647,49 +711,55 @@
 "w": "10",
 "t": "Lab 10: Design of a combinational logic circuits . Part 1",
 "k": "practical",
-"id": "3a362e35ee72"
-},
-{
-"w": "11",
-"t": "Boolean Algebra and Logic Simplification Simplification Using Boolean Algebra, DeMorgan's theorems.",
-"k": "theoretical",
-"id": "b367a692b905",
-"L": [
-"digital-logic",
-4
-]
+"id": "9f54ff6202a9",
+"x": "3a362e35ee72"
 },
 {
 "w": "11",
 "t": "Lab 11: Design of a combinational logic circuits. Part 2",
 "k": "practical",
-"id": "2c86fbf0f22d"
+"id": "ea45168445c4",
+"x": "2c86fbf0f22d"
 },
 {
-"w": "12",
-"t": "Boolean Algebra and Logic Simplification The Karnaugh Map ( 1, 2 , 3 and 4 variables ) , SOP and POS Minimization.",
+"w": "11",
+"t": "Boolean Algebra and Logic Simplification Simplification Using Boolean Algebra, DeMorgan's theorems.",
 "k": "theoretical",
-"id": "33212dccf67b",
+"id": "ff530aeb3afc",
+"x": "b367a692b905",
 "L": [
 "digital-logic",
-5
+4
 ]
 },
 {
 "w": "12",
 "t": "Lab 12: Realization of Boolean equation. Part 1",
 "k": "practical",
-"id": "33dfefdf4b25",
+"id": "c915388911c1",
+"x": "33dfefdf4b25",
 "L": [
 "digital-logic",
 4
 ]
 },
 {
+"w": "12",
+"t": "Boolean Algebra and Logic Simplification The Karnaugh Map ( 1, 2 , 3 and 4 variables ) , SOP and POS Minimization.",
+"k": "theoretical",
+"id": "f29e42507e6b",
+"x": "33212dccf67b",
+"L": [
+"digital-logic",
+5
+]
+},
+{
 "w": "13",
 "t": "Combinational Logic Analysis: Basic Combinational Logic Circuits, Implementing Combinational Logic.",
 "k": "theoretical",
-"id": "da0ae08da272",
+"id": "9e45b4fc55a2",
+"x": "da0ae08da272",
 "L": [
 "digital-logic",
 6
@@ -699,7 +769,8 @@
 "w": "13",
 "t": "Lab 13: Realization of Boolean equation. Part 2",
 "k": "practical",
-"id": "cafbeb3e2880",
+"id": "ee3a376df5f8",
+"x": "cafbeb3e2880",
 "L": [
 "digital-logic",
 4
@@ -709,7 +780,8 @@
 "w": "14",
 "t": "Combinational Logic Analysis: Combinational Logic Using NAND and NOR Gates, Logic Circuit Operation with Pulse Waveform Inputs.",
 "k": "theoretical",
-"id": "ede019a579c6",
+"id": "aa64e878b35a",
+"x": "ede019a579c6",
 "L": [
 "digital-logic",
 6
@@ -719,7 +791,8 @@
 "w": "14",
 "t": "Lab 14: Review",
 "k": "practical",
-"id": "0143fa65f8dd"
+"id": "f35d7b60f7fa",
+"x": "0143fa65f8dd"
 }
 ],
 "lessons": [
@@ -739,13 +812,14 @@
 "oid": "3ee22e1a-5c03-567e-a088-277f2d4669ac",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "18",
+"page": "19",
 "weeks": [
 {
 "w": "1",
 "t": "1- Functions of Combinational Logic. Basic Adders; Half and Full Adders.",
 "k": "theoretical",
-"id": "5b9e4a8c0570",
+"id": "3dfef035f2f7",
+"x": "5b9e4a8c0570",
 "L": [
 "digital-logic",
 7
@@ -755,7 +829,19 @@
 "w": "1",
 "t": "Lab 1: Half Binary Adder",
 "k": "practical",
-"id": "7fe43de8ecf6",
+"id": "4abb2dbbd781",
+"x": "7fe43de8ecf6",
+"L": [
+"digital-logic",
+0
+]
+},
+{
+"w": "2",
+"t": "Lab 2: Full Binary Adder",
+"k": "practical",
+"id": "e68a8bb5e318",
+"x": "9cb4bb8445ac",
 "L": [
 "digital-logic",
 0
@@ -765,27 +851,8 @@
 "w": "2",
 "t": "1- Functions of Combinational Logic. Basic Subtractors; Half and Full Subtractors.",
 "k": "theoretical",
-"id": "e6ae1a07e390",
-"L": [
-"digital-logic",
-7
-]
-},
-{
-"w": "2",
-"t": "Lab 2: Full Binary Adder",
-"k": "practical",
-"id": "9cb4bb8445ac",
-"L": [
-"digital-logic",
-0
-]
-},
-{
-"w": "3",
-"t": "1- Functions of Combinational Logic. Parallel Binary Adders and Subtractors. 1's ,2's Complement Subtractor, 2's Complement Adder-Subtractor, BCD Adder, etc.",
-"k": "theoretical",
-"id": "9e6f77dbe67e",
+"id": "edc8fb7df3dd",
+"x": "e6ae1a07e390",
 "L": [
 "digital-logic",
 7
@@ -795,7 +862,30 @@
 "w": "3",
 "t": "Lab 3: Half Binary Subtractor",
 "k": "practical",
-"id": "c466fe41c3aa",
+"id": "63273b0448c2",
+"x": "c466fe41c3aa",
+"L": [
+"digital-logic",
+7
+]
+},
+{
+"w": "3",
+"t": "1- Functions of Combinational Logic. Parallel Binary Adders and Subtractors. 1's ,2's Complement Subtractor, 2's Complement Adder-Subtractor, BCD Adder, etc.",
+"k": "theoretical",
+"id": "c25d65841386",
+"x": "9e6f77dbe67e",
+"L": [
+"digital-logic",
+7
+]
+},
+{
+"w": "4",
+"t": "Lab 4: Full Binary Subtractor",
+"k": "practical",
+"id": "48ddcb2dc867",
+"x": "1eb73dfcfdf9",
 "L": [
 "digital-logic",
 7
@@ -805,27 +895,19 @@
 "w": "4",
 "t": "1- Functions of Combinational Logic. Comparators, Code converters.",
 "k": "theoretical",
-"id": "c7993f2c5271",
+"id": "67dac15b46df",
+"x": "c7993f2c5271",
 "L": [
 "digital-logic",
 8
 ]
 },
 {
-"w": "4",
-"t": "Lab 4: Full Binary Subtractor",
-"k": "practical",
-"id": "1eb73dfcfdf9",
-"L": [
-"digital-logic",
-7
-]
-},
-{
 "w": "5",
 "t": "1- Functions of Combinational Logic. Decoders, Encoders.",
 "k": "theoretical",
-"id": "8b3004648f8d",
+"id": "14b0d4b70494",
+"x": "8b3004648f8d",
 "L": [
 "digital-logic",
 8
@@ -835,7 +917,8 @@
 "w": "5",
 "t": "Lab 5: 2's Complement Adder-Subtractor",
 "k": "practical",
-"id": "a7b5c7ef2a17",
+"id": "16d9b789f075",
+"x": "a7b5c7ef2a17",
 "L": [
 "digital-logic",
 7
@@ -843,49 +926,43 @@
 },
 {
 "w": "6",
-"t": "1- Functions of Combinational Logic. Multiplexers (Data Selectors), Demultiplexer.",
-"k": "theoretical",
-"id": "d06b0183c0b0",
-"L": [
-"digital-logic",
-9
-]
-},
-{
-"w": "6",
 "t": "Lab 6: Binary Comparator",
 "k": "practical",
-"id": "d0c7feec4adc",
+"id": "3e57f3437e4f",
+"x": "d0c7feec4adc",
 "L": [
 "digital-logic",
 8
 ]
 },
 {
-"w": "7",
-"t": "2- Latches, Flip-Flops, and Timers. Latches",
+"w": "6",
+"t": "1- Functions of Combinational Logic. Multiplexers (Data Selectors), Demultiplexer.",
 "k": "theoretical",
-"id": "402efa6e0cdb",
-"L": [
-"digital-systems",
-1
-]
-},
-{
-"w": "7",
-"t": "Lab 7: Digital Multiplexer",
-"k": "practical",
-"id": "8d7a9d84988a",
+"id": "a37857ee889b",
+"x": "d06b0183c0b0",
 "L": [
 "digital-logic",
 9
 ]
 },
 {
-"w": "8",
-"t": "2- Latches, Flip-Flops, and Timers. Edge-Triggered Flip-Flops.",
+"w": "7",
+"t": "Lab 7: Digital Multiplexer",
+"k": "practical",
+"id": "0cf82313dc5f",
+"x": "8d7a9d84988a",
+"L": [
+"digital-logic",
+9
+]
+},
+{
+"w": "7",
+"t": "2- Latches, Flip-Flops, and Timers. Latches",
 "k": "theoretical",
-"id": "0ca4199d5d6b",
+"id": "d0a02a4e782e",
+"x": "402efa6e0cdb",
 "L": [
 "digital-systems",
 1
@@ -895,17 +972,30 @@
 "w": "8",
 "t": "Lab 8: DeMultiplexer.",
 "k": "practical",
-"id": "0984dfbfcbc3",
+"id": "09a7d5a21d13",
+"x": "0984dfbfcbc3",
 "L": [
 "digital-logic",
 9
 ]
 },
 {
+"w": "8",
+"t": "2- Latches, Flip-Flops, and Timers. Edge-Triggered Flip-Flops.",
+"k": "theoretical",
+"id": "ae5f64548cb4",
+"x": "0ca4199d5d6b",
+"L": [
+"digital-systems",
+1
+]
+},
+{
 "w": "9",
 "t": "2- Latches, Flip-Flops, and Timers. Flip-Flop operating ( R-S, T, J-K ,D)",
 "k": "theoretical",
-"id": "7a84f2432d48",
+"id": "525111178e72",
+"x": "7a84f2432d48",
 "L": [
 "digital-systems",
 1
@@ -915,7 +1005,19 @@
 "w": "9",
 "t": "Lab 9: Decoders",
 "k": "practical",
-"id": "2fe1f61f1ea2",
+"id": "9f06f4835737",
+"x": "2fe1f61f1ea2",
+"L": [
+"digital-logic",
+8
+]
+},
+{
+"w": "10",
+"t": "Lab 10: Encoders",
+"k": "practical",
+"id": "7a474dc7213e",
+"x": "950e83565b5e",
 "L": [
 "digital-logic",
 8
@@ -925,27 +1027,19 @@
 "w": "10",
 "t": "3- Counters Synchronous Counters.",
 "k": "theoretical",
-"id": "2214da535f69",
+"id": "cbe75d78af7f",
+"x": "2214da535f69",
 "L": [
 "digital-systems",
 4
 ]
 },
 {
-"w": "10",
-"t": "Lab 10: Encoders",
-"k": "practical",
-"id": "950e83565b5e",
-"L": [
-"digital-logic",
-8
-]
-},
-{
 "w": "11",
 "t": "3- Counters Asynchronous Counters.",
 "k": "theoretical",
-"id": "3123545ffddb",
+"id": "4aed6368d38c",
+"x": "3123545ffddb",
 "L": [
 "digital-systems",
 3
@@ -955,7 +1049,8 @@
 "w": "11",
 "t": "Lab 11: D Flip-Flop",
 "k": "practical",
-"id": "1b5fedb320fd",
+"id": "9a48fb32a453",
+"x": "1b5fedb320fd",
 "L": [
 "digital-systems",
 1
@@ -965,7 +1060,8 @@
 "w": "12",
 "t": "3- Counters Design of Counters.",
 "k": "theoretical",
-"id": "ded39b161389",
+"id": "21c6ff1fa7be",
+"x": "ded39b161389",
 "L": [
 "digital-systems",
 4
@@ -975,7 +1071,19 @@
 "w": "12",
 "t": "Lab 12: JK- Flip-Flop",
 "k": "practical",
-"id": "052cceebc590",
+"id": "a3b0294cf647",
+"x": "052cceebc590",
+"L": [
+"digital-systems",
+1
+]
+},
+{
+"w": "13",
+"t": "Lab 13: T- Flip-Flop",
+"k": "practical",
+"id": "3f7272e4d254",
+"x": "74652bbe67bb",
 "L": [
 "digital-systems",
 1
@@ -985,37 +1093,30 @@
 "w": "13",
 "t": "4- Shift Registers Basic Shift Register Operations. Serial In/Serial out Shift Registers. Serial In/Parallel out Shift Registers.",
 "k": "theoretical",
-"id": "4eaad8f718e4",
+"id": "d882e280ac78",
+"x": "4eaad8f718e4",
 "L": [
 "digital-systems",
 6
 ]
 },
 {
-"w": "13",
-"t": "Lab 13: T- Flip-Flop",
-"k": "practical",
-"id": "74652bbe67bb",
+"w": "14",
+"t": "4- Shift Registers Parallel In/Serial Out Shift Registers. Parallel In/parallel Out Shift Registers. Bidirectional Shift Registers.",
+"k": "theoretical",
+"id": "cd9b460de453",
+"x": "f1e5a2d6ddbd",
 "L": [
 "digital-systems",
-1
+6
 ]
 },
 {
 "w": "14",
 "t": "Lab 14: Review",
 "k": "practical",
-"id": "c12209a61a11"
-},
-{
-"w": "14",
-"t": "4- Shift Registers Parallel In/Serial Out Shift Registers. Parallel In/parallel Out Shift Registers. Bidirectional Shift Registers.",
-"k": "theoretical",
-"id": "f1e5a2d6ddbd",
-"L": [
-"digital-systems",
-6
-]
+"id": "fcb68b745549",
+"x": "c12209a61a11"
 }
 ],
 "lessons": [
@@ -1045,7 +1146,8 @@
 "w": "1",
 "t": "COMPLEX NUMBERS IN CARTESIAN COORDINATES AND POLAR FROM",
 "k": "theoretical",
-"id": "ac8fd043d2b6",
+"id": "6f2f7caca743",
+"x": "ac8fd043d2b6",
 "L": [
 "adv-eng-math",
 0
@@ -1055,7 +1157,8 @@
 "w": "2",
 "t": "LINEAR ALGEBRA FOR COMPLEX NUMBER IN POLAR AND CARTESIAN EULER’S FORMULA.",
 "k": "theoretical",
-"id": "982efa78cf49",
+"id": "d22042fb30ef",
+"x": "982efa78cf49",
 "L": [
 "adv-eng-math",
 2
@@ -1065,7 +1168,8 @@
 "w": "3",
 "t": "DEMOIVRE’S THEOREM TO FIND POWERS AND THE NTH ROOTS OF GIVEN COMPLEX NUMBERS",
 "k": "theoretical",
-"id": "b4bb4629fdc2",
+"id": "b2d7c79acaaa",
+"x": "b4bb4629fdc2",
 "L": [
 "adv-eng-math",
 0
@@ -1075,19 +1179,22 @@
 "w": "4",
 "t": "Functions of several variables",
 "k": "theoretical",
-"id": "ce2cead2346f"
+"id": "89803c82ef6e",
+"x": "ce2cead2346f"
 },
 {
 "w": "5",
 "t": "PARTIAL DIFFERENTIATION AND THE CHAIN RULE",
 "k": "theoretical",
-"id": "fa895d82aee1"
+"id": "c95f217758db",
+"x": "fa895d82aee1"
 },
 {
 "w": "6",
 "t": "FUNCTIONS OF A COMPLEX VARIABLE, CAUCHY-RIEMANN EQUATIONS",
 "k": "theoretical",
-"id": "6fdd5e514048",
+"id": "11d2ba8cdf2c",
+"x": "6fdd5e514048",
 "L": [
 "adv-eng-math",
 1
@@ -1097,7 +1204,8 @@
 "w": "7",
 "t": "Cartesian coordinates and vectors in space, Dot product and Cross product",
 "k": "theoretical",
-"id": "b5a1a394179d",
+"id": "e23d4c393b4a",
+"x": "b5a1a394179d",
 "L": [
 "eng-math2",
 1
@@ -1107,7 +1215,8 @@
 "w": "8",
 "t": "LINES AND PLANES IN SPACE, TANGENT AND NORMAL IN THE PLANE",
 "k": "theoretical",
-"id": "0d310c004972",
+"id": "78eb07968374",
+"x": "0d310c004972",
 "L": [
 "calculus-supplement",
 8
@@ -1117,7 +1226,8 @@
 "w": "9",
 "t": "THE TWO-DIMENSIONAL COORDINATE SYSTEM, THE THREE DIMENSIONAL COORDINATE .",
 "k": "theoretical",
-"id": "292b8cad1da9",
+"id": "9d08328743ae",
+"x": "292b8cad1da9",
 "L": [
 "eng-math2",
 8
@@ -1127,7 +1237,8 @@
 "w": "10",
 "t": "Directional derivatives, Gradient vectors",
 "k": "theoretical",
-"id": "e2dcebc89513",
+"id": "a7082d2f6349",
+"x": "e2dcebc89513",
 "L": [
 "calculus-supplement",
 8
@@ -1137,13 +1248,15 @@
 "w": "11",
 "t": "Divergence, curl and the laplacian",
 "k": "theoretical",
-"id": "92e062d21584"
+"id": "6cab94ea07bc",
+"x": "92e062d21584"
 },
 {
 "w": "12",
 "t": "Double Integral in rectangular and polar form, Areas and volumes",
 "k": "theoretical",
-"id": "73d97dea7d61",
+"id": "061ae69531e1",
+"x": "73d97dea7d61",
 "L": [
 "calculus-supplement",
 9
@@ -1153,7 +1266,8 @@
 "w": "13",
 "t": "Triple integrals in rectangular coordinates",
 "k": "theoretical",
-"id": "e6c8083115f6",
+"id": "96ab8581e0bb",
+"x": "e6c8083115f6",
 "L": [
 "calculus-supplement",
 9
@@ -1163,7 +1277,8 @@
 "w": "14",
 "t": "APPLICATIONS (SURFACE AREA, GREEN’S THEOREM AND STOKES' THEOREM)",
 "k": "theoretical",
-"id": "34d5e313d93d",
+"id": "c9f23b41ee26",
+"x": "34d5e313d93d",
 "L": [
 "calculus-supplement",
 9
@@ -1195,13 +1310,14 @@
 "oid": "3d5bce86-d54c-5ce2-adb3-a68c766e2afd",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "32",
+"page": "33",
 "weeks": [
 {
 "w": "1",
-"t": "Introduction In Electrical Conductors, Movement of Free Electrons, The Effect Of Heat on The Movement of Electrons, The Effect of An Electric Field on The Movement of Electrons.",
-"k": "theoretical",
-"id": "f268eddecf65",
+"t": "Lab 1: Introduction to Electric Charge & Conductors",
+"k": "practical",
+"id": "cc39c2408d53",
+"x": "2b589d085b84",
 "L": [
 "engineering-physics",
 0
@@ -1209,9 +1325,10 @@
 },
 {
 "w": "1",
-"t": "Lab 1: Introduction to Electric Charge & Conductors",
-"k": "practical",
-"id": "2b589d085b84",
+"t": "Introduction In Electrical Conductors, Movement of Free Electrons, The Effect Of Heat on The Movement of Electrons, The Effect of An Electric Field on The Movement of Electrons.",
+"k": "theoretical",
+"id": "dde2579ae092",
+"x": "f268eddecf65",
 "L": [
 "engineering-physics",
 0
@@ -1219,9 +1336,10 @@
 },
 {
 "w": "2",
-"t": "Drift Speed, Drift Velocity Calculation, Metal Resistance, Qualitative Conductivity, Drift Current, Mobility and Mean Free Path, Electron Density.",
-"k": "theoretical",
-"id": "76b27164fcd6",
+"t": "Lab 2: Visualizing Electric Fields and Electron Movement",
+"k": "practical",
+"id": "0c6dd455af19",
+"x": "cca35814a840",
 "L": [
 "engineering-physics",
 1
@@ -1229,9 +1347,10 @@
 },
 {
 "w": "2",
-"t": "Lab 2: Visualizing Electric Fields and Electron Movement",
-"k": "practical",
-"id": "cca35814a840",
+"t": "Drift Speed, Drift Velocity Calculation, Metal Resistance, Qualitative Conductivity, Drift Current, Mobility and Mean Free Path, Electron Density.",
+"k": "theoretical",
+"id": "cadb3e488448",
+"x": "76b27164fcd6",
 "L": [
 "engineering-physics",
 1
@@ -1241,7 +1360,8 @@
 "w": "3",
 "t": "Diffusion Current, The Result of the Drift Current and the Diffusion Current, Transferring Electrons out of the Metal, Work Function.",
 "k": "theoretical",
-"id": "b1cf4771e262",
+"id": "14bf7f38a37c",
+"x": "b1cf4771e262",
 "L": [
 "engineering-physics",
 2
@@ -1251,7 +1371,8 @@
 "w": "3",
 "t": "Lab 3: The Effect of an Electric Field on Free Electrons",
 "k": "practical",
-"id": "6441b694e73b",
+"id": "64c55c66d8fd",
+"x": "6441b694e73b",
 "L": [
 "engineering-physics",
 0
@@ -1259,29 +1380,32 @@
 },
 {
 "w": "4",
-"t": "Electron Emission: Heat Emission, The density of the electrons that are emitted from the heat.",
-"k": "theoretical",
-"id": "40ecb37c7671",
-"L": [
-"engineering-physics",
-3
-]
-},
-{
-"w": "4",
 "t": "Lab 4: Resistance and Qualitative Conductivity",
 "k": "practical",
-"id": "61d71d775987",
+"id": "750facad9f63",
+"x": "61d71d775987",
 "L": [
 "engineering-physics",
 1
 ]
 },
 {
+"w": "4",
+"t": "Electron Emission: Heat Emission, The density of the electrons that are emitted from the heat.",
+"k": "theoretical",
+"id": "e7b86404e82e",
+"x": "40ecb37c7671",
+"L": [
+"engineering-physics",
+3
+]
+},
+{
 "w": "5",
 "t": "Light Emission, Field Emission, Secondary Emission.",
 "k": "theoretical",
-"id": "4eeed4519548",
+"id": "1a07bb69c87a",
+"x": "4eeed4519548",
 "L": [
 "engineering-physics",
 3
@@ -1291,7 +1415,8 @@
 "w": "5",
 "t": "Lab 5: Introduction to Drift Velocity",
 "k": "practical",
-"id": "fdc33edb6f60",
+"id": "9989babf6c67",
+"x": "fdc33edb6f60",
 "L": [
 "engineering-physics",
 1
@@ -1301,7 +1426,8 @@
 "w": "6",
 "t": "Secondary Emission Factor , Relationship of the secondary emission factor with the particle energy.",
 "k": "theoretical",
-"id": "a6708f566ee7",
+"id": "893c6d93f749",
+"x": "a6708f566ee7",
 "L": [
 "engineering-physics",
 3
@@ -1311,7 +1437,19 @@
 "w": "6",
 "t": "Lab 6: Electron Emission: Heat and Light",
 "k": "practical",
-"id": "d1b744c0f8bf",
+"id": "95e8831c12ba",
+"x": "d1b744c0f8bf",
+"L": [
+"engineering-physics",
+3
+]
+},
+{
+"w": "7",
+"t": "Lab 7: Quantifying the Photoelectric Effect & Work Function",
+"k": "practical",
+"id": "008c4e6e0369",
+"x": "444ebee33c16",
 "L": [
 "engineering-physics",
 3
@@ -1321,27 +1459,8 @@
 "w": "7",
 "t": "Introduction in Semiconductors.",
 "k": "theoretical",
-"id": "8695d6847811",
-"L": [
-"engineering-physics",
-4
-]
-},
-{
-"w": "7",
-"t": "Lab 7: Quantifying the Photoelectric Effect & Work Function",
-"k": "practical",
-"id": "444ebee33c16",
-"L": [
-"engineering-physics",
-3
-]
-},
-{
-"w": "8",
-"t": "Silicon and Germanium, Covalent bonding of silicon, Electron in a semiconductor, Hole in semi-conductor.",
-"k": "theoretical",
-"id": "e722053ce156",
+"id": "ae3dc67f8327",
+"x": "8695d6847811",
 "L": [
 "engineering-physics",
 4
@@ -1351,17 +1470,30 @@
 "w": "8",
 "t": "Lab 8: Mid-Term Project: Electron Emission Report",
 "k": "practical",
-"id": "25824782bb2b",
+"id": "661fc6cdb261",
+"x": "25824782bb2b",
 "L": [
 "engineering-physics",
 3
 ]
 },
 {
+"w": "8",
+"t": "Silicon and Germanium, Covalent bonding of silicon, Electron in a semiconductor, Hole in semi-conductor.",
+"k": "theoretical",
+"id": "ec2a9808b612",
+"x": "e722053ce156",
+"L": [
+"engineering-physics",
+4
+]
+},
+{
 "w": "9",
 "t": "Electron Motion in the Presence of an Electric Field, Hole Motion in the Presence of an Electric Field.",
 "k": "theoretical",
-"id": "6dba3323d20e",
+"id": "3507697505d3",
+"x": "6dba3323d20e",
 "L": [
 "engineering-physics",
 4
@@ -1371,17 +1503,8 @@
 "w": "9",
 "t": "Lab 9: Introduction to Semiconductors & Doping",
 "k": "practical",
-"id": "df12e9a0eef8",
-"L": [
-"engineering-physics",
-6
-]
-},
-{
-"w": "10",
-"t": "Types of Semiconductors.",
-"k": "theoretical",
-"id": "8758f3964106",
+"id": "e53fe41899a7",
+"x": "df12e9a0eef8",
 "L": [
 "engineering-physics",
 6
@@ -1391,7 +1514,30 @@
 "w": "10",
 "t": "Lab 10: Energy Bands and the Fermi Level",
 "k": "practical",
-"id": "eac040c3f5e0",
+"id": "94d415e63aef",
+"x": "eac040c3f5e0",
+"L": [
+"engineering-physics",
+5
+]
+},
+{
+"w": "10",
+"t": "Types of Semiconductors.",
+"k": "theoretical",
+"id": "ff43c388a309",
+"x": "8758f3964106",
+"L": [
+"engineering-physics",
+6
+]
+},
+{
+"w": "11",
+"t": "Lab 11: Carrier Density in Semiconductors",
+"k": "practical",
+"id": "3a4aa7e6f420",
+"x": "f258d3a6e1d2",
 "L": [
 "engineering-physics",
 5
@@ -1401,17 +1547,8 @@
 "w": "11",
 "t": "Pure Semiconductor, Density of Carriers and states, Fermi Level.",
 "k": "theoretical",
-"id": "bc95a4681d83",
-"L": [
-"engineering-physics",
-5
-]
-},
-{
-"w": "11",
-"t": "Lab 11: Carrier Density in Semiconductors",
-"k": "practical",
-"id": "f258d3a6e1d2",
+"id": "a9a0110db4a1",
+"x": "bc95a4681d83",
 "L": [
 "engineering-physics",
 5
@@ -1421,7 +1558,8 @@
 "w": "12",
 "t": "impure semiconductor, Negative type semiconductor (n), Donor Electrons, Energy Bands, Fermi Level, The new Fermi level and the amount of change, Carrier Density.",
 "k": "theoretical",
-"id": "a5ad4ea02f78",
+"id": "c882a130e168",
+"x": "a5ad4ea02f78",
 "L": [
 "engineering-physics",
 5
@@ -1431,7 +1569,8 @@
 "w": "12",
 "t": "Lab 12: The Effect of Temperature on Semiconductors",
 "k": "practical",
-"id": "f5f5b427013f",
+"id": "f440e72c52ef",
+"x": "f5f5b427013f",
 "L": [
 "engineering-physics",
 6
@@ -1439,49 +1578,54 @@
 },
 {
 "w": "13",
+"t": "Positive type semiconductor (p), Acceptors Electrons, Energy Bands, Fermi Level, The new Fermi level and the amount of change, Carrier Density.",
+"k": "theoretical",
+"id": "7cbb6c5ef8c1",
+"x": "a5199d595dcb",
+"L": [
+"engineering-physics",
+5
+]
+},
+{
+"w": "13",
 "t": "Lab 13: Drift Current in Semiconductors",
 "k": "practical",
-"id": "e0eb2f326b5a",
+"id": "add39e45e409",
+"x": "e0eb2f326b5a",
 "L": [
 "engineering-physics",
 1
 ]
 },
 {
-"w": "13",
-"t": "Positive type semiconductor (p), Acceptors Electrons, Energy Bands, Fermi Level, The new Fermi level and the amount of change, Carrier Density.",
-"k": "theoretical",
-"id": "a5199d595dcb",
-"L": [
-"engineering-physics",
-5
-]
-},
-{
-"w": "14",
-"t": "Density of Electrons and Temperature, Fermi level relationship with temperature increase, Fermi level relationship with lowering temperature.",
-"k": "theoretical",
-"id": "28aae18ba968",
-"L": [
-"engineering-physics",
-5
-]
-},
-{
 "w": "14",
 "t": "Lab 14: Diffusion Current and Built-in Potential",
 "k": "practical",
-"id": "d1cdcbdbf292",
+"id": "4298fb90648d",
+"x": "d1cdcbdbf292",
 "L": [
 "engineering-physics",
 2
 ]
 },
 {
+"w": "14",
+"t": "Density of Electrons and Temperature, Fermi level relationship with temperature increase, Fermi level relationship with lowering temperature.",
+"k": "theoretical",
+"id": "94fa6fce711d",
+"x": "28aae18ba968",
+"L": [
+"engineering-physics",
+5
+]
+},
+{
 "w": "15",
 "t": "The effect of temperature on electron density",
 "k": "theoretical",
-"id": "fe4cc7077d1c",
+"id": "01a271405a36",
+"x": "fe4cc7077d1c",
 "L": [
 "engineering-physics",
 6
@@ -1491,7 +1635,8 @@
 "w": "15",
 "t": "Lab 15: Final Project: Designing a Semiconductor Device",
 "k": "practical",
-"id": "0e14d0c6c555"
+"id": "5bf104536c6e",
+"x": "0e14d0c6c555"
 }
 ],
 "lessons": [
@@ -1511,13 +1656,14 @@
 "oid": "27db37ca-3bc4-5cbf-8605-287ecc324119",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "64",
+"page": "65",
 "weeks": [
 {
 "w": "1",
-"t": "Role of sensors and actuators in IoT",
-"k": "theoretical",
-"id": "b4e2697944c0",
+"t": "Lab 1: Introduction to Arduino/Raspberry Pi and basic I/O (blinking LED, reading button)",
+"k": "practical",
+"id": "9286d4bad746",
+"x": "3b3f9371a4cf",
 "L": [
 "iot-sensors-devices",
 0
@@ -1525,9 +1671,10 @@
 },
 {
 "w": "1",
-"t": "Lab 1: Introduction to Arduino/Raspberry Pi and basic I/O (blinking LED, reading button)",
-"k": "practical",
-"id": "3b3f9371a4cf",
+"t": "Role of sensors and actuators in IoT",
+"k": "theoretical",
+"id": "d301514ab31f",
+"x": "b4e2697944c0",
 "L": [
 "iot-sensors-devices",
 0
@@ -1537,7 +1684,8 @@
 "w": "2",
 "t": "Lab 2: Interfacing a temperature sensor (LM35/DHT11) and displaying on serial monitor",
 "k": "practical",
-"id": "2b6d38b34940",
+"id": "3923d12eb1b3",
+"x": "2b6d38b34940",
 "L": [
 "iot-sensors-devices",
 1
@@ -1547,7 +1695,8 @@
 "w": "2",
 "t": "Sensor characteristics (accuracy, precision, sensitivity, range)",
 "k": "theoretical",
-"id": "54dece609852",
+"id": "e1dbfa6aa8e3",
+"x": "54dece609852",
 "L": [
 "iot-sensors-devices",
 0
@@ -1557,7 +1706,8 @@
 "w": "3",
 "t": "Lab 3: Humidity & temperature monitoring with DHT22 sensor",
 "k": "practical",
-"id": "87831f2e1000",
+"id": "4657c6302b93",
+"x": "87831f2e1000",
 "L": [
 "iot-sensors-devices",
 1
@@ -1567,7 +1717,8 @@
 "w": "3",
 "t": "Classification of sensors (analog/digital, active/passive)",
 "k": "theoretical",
-"id": "8d67494de756",
+"id": "576aff948406",
+"x": "8d67494de756",
 "L": [
 "iot-sensors-devices",
 0
@@ -1575,15 +1726,28 @@
 },
 {
 "w": "4",
-"t": "Lab 4: Gas detection using MQ sensor (MQ-2/MQ-135)",
-"k": "practical",
-"id": "1da12e3f841f"
+"t": "Temperature sensors (Thermistors, RTD, LM35, DHT11/22)",
+"k": "theoretical",
+"id": "18205d8723bc",
+"x": "9dd0da8542a4",
+"L": [
+"iot-sensors-devices",
+1
+]
 },
 {
 "w": "4",
+"t": "Lab 4: Gas detection using MQ sensor (MQ-2/MQ-135)",
+"k": "practical",
+"id": "95e292b97966",
+"x": "1da12e3f841f"
+},
+{
+"w": "5",
 "t": "Temperature sensors (Thermistors, RTD, LM35, DHT11/22)",
 "k": "theoretical",
-"id": "9dd0da8542a4",
+"id": "6b9f0c441cb5",
+"x": "e3e885f42724",
 "L": [
 "iot-sensors-devices",
 1
@@ -1593,47 +1757,30 @@
 "w": "5",
 "t": "Lab 5: Pressure measurement using BMP280 sensor",
 "k": "practical",
-"id": "3df555b05adb",
+"id": "77d66a8f30ad",
+"x": "3df555b05adb",
 "L": [
 "iot-sensors-devices",
 2
-]
-},
-{
-"w": "5",
-"t": "Temperature sensors (Thermistors, RTD, LM35, DHT11/22)",
-"k": "theoretical",
-"id": "e3e885f42724",
-"L": [
-"iot-sensors-devices",
-1
-]
-},
-{
-"w": "6",
-"t": "Lab 6: Ultrasonic sensor (HC-SR04) for distance measurement",
-"k": "practical",
-"id": "41351e4fc02e",
-"L": [
-"iot-sensors-devices",
-3
 ]
 },
 {
 "w": "6",
 "t": "Pressure and Force sensors (BMP280, piezoelectric, load cells)",
 "k": "theoretical",
-"id": "348df98e145f",
+"id": "0443b60f9863",
+"x": "348df98e145f",
 "L": [
 "iot-sensors-devices",
 2
 ]
 },
 {
-"w": "7",
-"t": "Motion and Position sensors (PIR, Ultrasonic, Accelerometer, Gyroscope)",
-"k": "theoretical",
-"id": "05320bece272",
+"w": "6",
+"t": "Lab 6: Ultrasonic sensor (HC-SR04) for distance measurement",
+"k": "practical",
+"id": "b7b29664e80c",
+"x": "41351e4fc02e",
 "L": [
 "iot-sensors-devices",
 3
@@ -1643,17 +1790,19 @@
 "w": "7",
 "t": "Lab 7: PIR motion detection system for smart security",
 "k": "practical",
-"id": "ca497a3d9f3d",
+"id": "3dc9a455c376",
+"x": "ca497a3d9f3d",
 "L": [
 "iot-sensors-devices",
 3
 ]
 },
 {
-"w": "8",
-"t": "Light and Proximity sensors (LDR, IR, UV, ToF sensors)",
+"w": "7",
+"t": "Motion and Position sensors (PIR, Ultrasonic, Accelerometer, Gyroscope)",
 "k": "theoretical",
-"id": "b9fa717fb578",
+"id": "6e15bd83bd58",
+"x": "05320bece272",
 "L": [
 "iot-sensors-devices",
 3
@@ -1663,7 +1812,30 @@
 "w": "8",
 "t": "Lab 8: LDR-based light sensing and automatic lighting control",
 "k": "practical",
-"id": "ad77ea9b5425",
+"id": "1ced2b40bf11",
+"x": "ad77ea9b5425",
+"L": [
+"iot-sensors-devices",
+3
+]
+},
+{
+"w": "8",
+"t": "Light and Proximity sensors (LDR, IR, UV, ToF sensors)",
+"k": "theoretical",
+"id": "5f13bb9c96ab",
+"x": "b9fa717fb578",
+"L": [
+"iot-sensors-devices",
+3
+]
+},
+{
+"w": "9",
+"t": "Lab 9: Accelerometer + Gyroscope (MPU6050) for motion tracking",
+"k": "practical",
+"id": "d47acd6de1b9",
+"x": "bc49a733664c",
 "L": [
 "iot-sensors-devices",
 3
@@ -1673,27 +1845,19 @@
 "w": "9",
 "t": "Electromechanical Actuators: Motors, Relays",
 "k": "theoretical",
-"id": "8f4142f7aa72",
+"id": "e63521a722b9",
+"x": "8f4142f7aa72",
 "L": [
 "iot-sensors-devices",
 4
 ]
 },
 {
-"w": "9",
-"t": "Lab 9: Accelerometer + Gyroscope (MPU6050) for motion tracking",
-"k": "practical",
-"id": "bc49a733664c",
-"L": [
-"iot-sensors-devices",
-3
-]
-},
-{
 "w": "10",
 "t": "Electromechanical Actuators: Servos, Solenoids",
 "k": "theoretical",
-"id": "74cc59e0ef25",
+"id": "0ee0bc9b8c14",
+"x": "74cc59e0ef25",
 "L": [
 "iot-sensors-devices",
 4
@@ -1703,53 +1867,48 @@
 "w": "10",
 "t": "Lab 10: Pulse sensor for heart rate monitoring",
 "k": "practical",
-"id": "d8650b6542ba"
-},
-{
-"w": "11",
-"t": "Electromechanical Actuators: DC Motors / Stepper Motors",
-"k": "theoretical",
-"id": "ba503432795b",
-"L": [
-"iot-sensors-devices",
-4
-]
+"id": "38674afba364",
+"x": "d8650b6542ba"
 },
 {
 "w": "11",
 "t": "Lab 11: Interfacing a relay and controlling AC load via IoT platform",
 "k": "practical",
-"id": "063681e8fc4e",
+"id": "eda51dc648d7",
+"x": "063681e8fc4e",
 "L": [
 "iot-sensors-devices",
 4
 ]
 },
 {
-"w": "12",
-"t": "Fluidic Actuators: Hydraulic actuators, Pneumatic actuators",
+"w": "11",
+"t": "Electromechanical Actuators: DC Motors / Stepper Motors",
 "k": "theoretical",
-"id": "400645d6a673",
+"id": "ffaf9e761c08",
+"x": "ba503432795b",
 "L": [
 "iot-sensors-devices",
-5
+4
 ]
 },
 {
 "w": "12",
 "t": "Lab 12: I2C/SPI communication experiment (e.g., OLED display + sensor data)",
 "k": "practical",
-"id": "5766843f75db",
+"id": "06fad5989600",
+"x": "5766843f75db",
 "L": [
 "iot-sensors-devices",
 6
 ]
 },
 {
-"w": "13",
-"t": "Optical Actuators: Smart LEDs & Laser diodes",
+"w": "12",
+"t": "Fluidic Actuators: Hydraulic actuators, Pneumatic actuators",
 "k": "theoretical",
-"id": "e11c2530cf00",
+"id": "ca2c7fd89a7e",
+"x": "400645d6a673",
 "L": [
 "iot-sensors-devices",
 5
@@ -1759,33 +1918,48 @@
 "w": "13",
 "t": "Lab 13: LoRa/Bluetooth sensor data transmission to gateway",
 "k": "practical",
-"id": "2d08148c94bf",
+"id": "ba95c08b24c8",
+"x": "2d08148c94bf",
 "L": [
 "iot-sensors-devices",
 6
 ]
 },
 {
-"w": "14",
-"t": "Sensor communication protocols (I2C, SPI)",
+"w": "13",
+"t": "Optical Actuators: Smart LEDs & Laser diodes",
 "k": "theoretical",
-"id": "65c5073e84f5",
+"id": "ea2cf1c6d160",
+"x": "e11c2530cf00",
 "L": [
 "iot-sensors-devices",
-6
+5
 ]
 },
 {
 "w": "14",
 "t": "Lab 14: Review",
 "k": "practical",
-"id": "2e4516c09a2c"
+"id": "698ef4d5b62e",
+"x": "2e4516c09a2c"
+},
+{
+"w": "14",
+"t": "Sensor communication protocols (I2C, SPI)",
+"k": "theoretical",
+"id": "e7ab33e58fdf",
+"x": "65c5073e84f5",
+"L": [
+"iot-sensors-devices",
+6
+]
 },
 {
 "w": "15",
 "t": "Sensor communication protocols (UART, 1-Wire)",
 "k": "theoretical",
-"id": "c1fa78c071cf",
+"id": "c94f6309386d",
+"x": "c1fa78c071cf",
 "L": [
 "iot-sensors-devices",
 6
@@ -1809,29 +1983,32 @@
 "oid": "c950a98d-f4e0-596d-84af-f278d3d56463",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "103",
+"page": "104",
 "weeks": [
+{
+"w": "1",
+"t": "Lab 1: Lab Orientation & Instrumentation: Familiarization with Oscilloscope, Function Generator, and Spectrum Analyzer. Measuring basic signal parameters.",
+"k": "practical",
+"id": "480dda496df1",
+"x": "02bf8fb4be9f"
+},
 {
 "w": "1",
 "t": "Introduction to Communication Systems: Elements of a communication system (Transmitter, Channel, Receiver), Need for modulation, Classification of signals (Analog, Digital), Baseband vs. Bandpass transmission.",
 "k": "theoretical",
-"id": "77bf3c8b89d2",
+"id": "4b155d3ba7fa",
+"x": "77bf3c8b89d2",
 "L": [
 "analog-communications",
 1
 ]
 },
 {
-"w": "1",
-"t": "Lab 1: Lab Orientation & Instrumentation: Familiarization with Oscilloscope, Function Generator, and Spectrum Analyzer. Measuring basic signal parameters.",
-"k": "practical",
-"id": "02bf8fb4be9f"
-},
-{
 "w": "2",
 "t": "Amplitude Modulation (AM): DSB-FC (Standard AM): Time and frequency domain representation, modulation index, power distribution (carrier vs. sidebands), efficiency.",
 "k": "theoretical",
-"id": "4aebc318c3be",
+"id": "1d289178b230",
+"x": "4aebc318c3be",
 "L": [
 "analog-communications",
 2
@@ -1841,13 +2018,15 @@
 "w": "2",
 "t": "Lab 2: Amplitude Modulation (DSB-FC): Generate an AM wave. Measure modulation index and observe over-modulation.",
 "k": "practical",
-"id": "b6c9aaec761f"
+"id": "562f0b0952e6",
+"x": "b6c9aaec761f"
 },
 {
 "w": "3",
-"t": "AM Suppressed Carrier Systems: DSB-SC: Generation using a balanced modulator. SSB-SC: Generation methods (filter and phase shift).",
-"k": "theoretical",
-"id": "5db7ce7214c3",
+"t": "Lab 3: AM Demodulation: Demodulate the AM wave using a simple diode envelope detector. Observe the effect of different RC time constants.",
+"k": "practical",
+"id": "11e90ed8f880",
+"x": "1c0417bde02c",
 "L": [
 "analog-communications",
 6
@@ -1855,9 +2034,10 @@
 },
 {
 "w": "3",
-"t": "Lab 3: AM Demodulation: Demodulate the AM wave using a simple diode envelope detector. Observe the effect of different RC time constants.",
-"k": "practical",
-"id": "1c0417bde02c",
+"t": "AM Suppressed Carrier Systems: DSB-SC: Generation using a balanced modulator. SSB-SC: Generation methods (filter and phase shift).",
+"k": "theoretical",
+"id": "c0045de34315",
+"x": "5db7ce7214c3",
 "L": [
 "analog-communications",
 6
@@ -1867,7 +2047,8 @@
 "w": "4",
 "t": "AM Demodulation & Receivers Demodulation: Envelope detector (for AM), Coherent detection (for DSB-SC, SSB-SC). Super heterodyne AM Receiver: Architecture, IF stage, image frequency.",
 "k": "theoretical",
-"id": "c8d6f2b8c478",
+"id": "214f27c8d644",
+"x": "c8d6f2b8c478",
 "L": [
 "analog-communications",
 6
@@ -1877,7 +2058,8 @@
 "w": "4",
 "t": "Lab 4: Balanced Modulator (DSB-SC): Build a balanced modulator circuit. Observe the suppressed carrier on the spectrum analyzer.",
 "k": "practical",
-"id": "9a558830b7b7",
+"id": "bba09c9efbf1",
+"x": "9a558830b7b7",
 "L": [
 "analog-communications",
 6
@@ -1885,37 +2067,42 @@
 },
 {
 "w": "5",
+"t": "Lab 5: Frequency Modulation with a VCO: Generate an FM wave using a Voltage-Controlled Oscillator. Measure the frequency deviation (Δf) as a function of modulating voltage.",
+"k": "practical",
+"id": "b4cbd3aac34e",
+"x": "b8a77b814048"
+},
+{
+"w": "5",
 "t": "Angle Modulation: Concepts Phase Modulation (PM) and Frequency Modulation (FM). Instantaneous frequency, frequency deviation (Δf), modulation index (β).",
 "k": "theoretical",
-"id": "05bf1ddaf838",
+"id": "c899a236a57c",
+"x": "05bf1ddaf838",
 "L": [
 "analog-communications",
 9
 ]
 },
 {
-"w": "5",
-"t": "Lab 5: Frequency Modulation with a VCO: Generate an FM wave using a Voltage-Controlled Oscillator. Measure the frequency deviation (Δf) as a function of modulating voltage.",
+"w": "6",
+"t": "Lab 6: FM Demodulation using PLL: Demodulate the FM wave using a PLL. Understand the lock range and capture range.",
 "k": "practical",
-"id": "b8a77b814048"
+"id": "32b32673bbf4",
+"x": "d6126d48b454"
 },
 {
 "w": "6",
 "t": "FM Analysis & Generation: Bandwidth of FM (Carson's Rule), Narrowband vs. Wideband FM. Generation: Direct (VCO) and Indirect (Armstrong) methods.",
 "k": "theoretical",
-"id": "aff5f588635c"
-},
-{
-"w": "6",
-"t": "Lab 6: FM Demodulation using PLL: Demodulate the FM wave using a PLL. Understand the lock range and capture range.",
-"k": "practical",
-"id": "d6126d48b454"
+"id": "a2d58a3dc1e5",
+"x": "aff5f588635c"
 },
 {
 "w": "7",
 "t": "FM Demodulation & Receivers Demodulation: Slope detector, Foster-Seeley discriminator, Ratio detector, PLL as FM demodulator. Superheterodyne FM receiver.",
 "k": "theoretical",
-"id": "98563282a0de",
+"id": "40b57cfffd8f",
+"x": "98563282a0de",
 "L": [
 "analog-communications",
 7
@@ -1925,7 +2112,8 @@
 "w": "7",
 "t": "Lab 7: Sampling and Aliasing: Sample a sine wave with a sampling circuit. Vary the sampling rate and observe aliasing when below the Nyquist rate.",
 "k": "practical",
-"id": "e6bd05007bde",
+"id": "d0c5ea7226da",
+"x": "e6bd05007bde",
 "L": [
 "medical-communications",
 1
@@ -1935,7 +2123,8 @@
 "w": "8",
 "t": "Digital Modulation I: Introduction Bridge from Analog to Digital: Why digital? Introduction to Bit Rate (Rb) and Baud Rate (Rs). Key metrics: BER vs. SNR. Overview of ASK, FSK, PSK, QAM.",
 "k": "theoretical",
-"id": "eb48788977b8",
+"id": "260c9842d151",
+"x": "eb48788977b8",
 "L": [
 "medical-communications",
 2
@@ -1945,13 +2134,15 @@
 "w": "8",
 "t": "Lab 8: Noise Measurement & SNR: Measure the noise floor of an amplifier circuit. Inject a signal and calculate the SNR from voltage measurements.",
 "k": "practical",
-"id": "cec7c26d012c"
+"id": "d87bfb96d5e4",
+"x": "cec7c26d012c"
 },
 {
 "w": "9",
-"t": "Digital Modulation II: Schemes Binary Schemes: Amplitude Shift Keying (ASK), Frequency Shift Keying (FSK), Phase Shift Keying (BPSK). Generation, Constellation Diagrams, Bandwidth, Demodulation (Coherent & Non- Coherent).",
-"k": "theoretical",
-"id": "0d10fd0804b4",
+"t": "Lab 9: Digital Modulation: ASK & FSK: Generate and demodulate ASK and FSK signals. Measure the output spectrum and observe the effect on BER by introducing noise.",
+"k": "practical",
+"id": "9fa62a6cf32a",
+"x": "76df60787ea2",
 "L": [
 "medical-communications",
 2
@@ -1959,9 +2150,10 @@
 },
 {
 "w": "9",
-"t": "Lab 9: Digital Modulation: ASK & FSK: Generate and demodulate ASK and FSK signals. Measure the output spectrum and observe the effect on BER by introducing noise.",
-"k": "practical",
-"id": "76df60787ea2",
+"t": "Digital Modulation II: Schemes Binary Schemes: Amplitude Shift Keying (ASK), Frequency Shift Keying (FSK), Phase Shift Keying (BPSK). Generation, Constellation Diagrams, Bandwidth, Demodulation (Coherent & Non- Coherent).",
+"k": "theoretical",
+"id": "e15c0c0d1811",
+"x": "0d10fd0804b4",
 "L": [
 "medical-communications",
 2
@@ -1971,7 +2163,8 @@
 "w": "10",
 "t": "Digital Modulation III: Advanced Schemes M-ary Schemes: QPSK, 8-PSK. Quadrature Amplitude Modulation (QAM - 16QAM, 64QAM). Concept of M-ary encoding for higher spectral efficiency. Minimum Shift Keying (MSK) as a special case of FSK.",
 "k": "theoretical",
-"id": "289ab1126875",
+"id": "3f221dc98cee",
+"x": "289ab1126875",
 "L": [
 "medical-communications",
 2
@@ -1981,7 +2174,8 @@
 "w": "10",
 "t": "Lab 10: Digital Modulation (BPSK & QPSK): Generate BPSK and QPSK signals. Use a constellation diagram display on an oscilloscope (XY mode) or software to visualize the phase shifts. Demodulate using a coherent detector.",
 "k": "practical",
-"id": "5b8a730f1c51",
+"id": "4e269d54b0ea",
+"x": "5b8a730f1c51",
 "L": [
 "medical-communications",
 2
@@ -1991,7 +2185,8 @@
 "w": "11",
 "t": "Lab 11: Pulse Amplitude Modulation (PAM): Generate a PAM signal (both natural and flat-top). Reconstruct the original signal with a LPF.",
 "k": "practical",
-"id": "8329df434ea7",
+"id": "1301e9a285cd",
+"x": "8329df434ea7",
 "L": [
 "medical-communications",
 1
@@ -2001,7 +2196,8 @@
 "w": "11",
 "t": "The Sampling Theorem: The concept of sampling. Nyquist rate, Nyquist criterion. Aliasing and how to prevent it with anti-aliasing filters.",
 "k": "theoretical",
-"id": "16dddd922d10",
+"id": "147af6cc0a1e",
+"x": "16dddd922d10",
 "L": [
 "medical-communications",
 1
@@ -2011,7 +2207,8 @@
 "w": "12",
 "t": "Analog Pulse Modulation: Pulse Amplitude Modulation (PAM): Natural and Flat-top sampling. Pulse Width Modulation (PWM). Pulse Position Modulation (PPM): Generation and demodulation concepts.",
 "k": "theoretical",
-"id": "ce32bcea410a",
+"id": "05d8f09ab31b",
+"x": "ce32bcea410a",
 "L": [
 "medical-communications",
 1
@@ -2021,7 +2218,8 @@
 "w": "12",
 "t": "Lab 12: Pulse Width Modulation (PWM): Generate PWM then Demodulate the PWM signal using a simple low-pass filter to recover the analog voltage.",
 "k": "practical",
-"id": "2fae34ed9dc6",
+"id": "8cfbd4032de1",
+"x": "2fae34ed9dc6",
 "L": [
 "medical-communications",
 1
@@ -2031,7 +2229,8 @@
 "w": "13",
 "t": "Pulse Code Modulation (PCM): The PCM process: Sampling, Quantization, Encoding. Quantization error and noise. Signal-to-Quantization- Noise Ratio (SQNR).",
 "k": "theoretical",
-"id": "4f6c91600f5d",
+"id": "2250a70292b6",
+"x": "4f6c91600f5d",
 "L": [
 "medical-communications",
 1
@@ -2041,7 +2240,8 @@
 "w": "13",
 "t": "Lab 13: Pulse Code Modulation (PCM): Simulate the PCM process in MATLAB: Sample a signal, quantize it, and encode it into a binary stream. Decode it and observe quantization error.",
 "k": "practical",
-"id": "b0443fb42cbb",
+"id": "f0c1abcb19bb",
+"x": "b0443fb42cbb",
 "L": [
 "medical-communications",
 1
@@ -2049,21 +2249,24 @@
 },
 {
 "w": "14",
-"t": "Noise in Analog Communication Systems: Types of noise (Thermal, Shot, Flicker). Signal-to-Noise Ratio (SNR), Noise Figure (NF), Noise Temperature.",
-"k": "theoretical",
-"id": "8a3e5b59b6e7"
+"t": "Lab 14: Review",
+"k": "practical",
+"id": "3dbf1de1fdbf",
+"x": "e474266bfd50"
 },
 {
 "w": "14",
-"t": "Lab 14: Review",
-"k": "practical",
-"id": "e474266bfd50"
+"t": "Noise in Analog Communication Systems: Types of noise (Thermal, Shot, Flicker). Signal-to-Noise Ratio (SNR), Noise Figure (NF), Noise Temperature.",
+"k": "theoretical",
+"id": "7ef065535ed1",
+"x": "8a3e5b59b6e7"
 },
 {
 "w": "15",
 "t": "Noise Performance Comparison: SNR calculation for AM (DSB-FC, DSB-SC, SSB-SC) and FM systems. Pre-emphasis and De-emphasis in FM. Capture effect.",
 "k": "theoretical",
-"id": "fbff0bc77cf8",
+"id": "0fe53705f265",
+"x": "fbff0bc77cf8",
 "L": [
 "analog-communications",
 6
@@ -2091,13 +2294,14 @@
 "oid": "fbe19f50-362a-57fe-a270-0180efc7e8c8",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "127",
+"page": "128",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction to Industrial Automation & Industry 4.0  Evolution of automation: Relays, PLCs, IoT.  Overview of a complete control system: Sensors, Controller, Actuators.  Concept of Industry 4.0 and IIoT (Industrial IoT).",
 "k": "theoretical",
-"id": "26374eaab2c0",
+"id": "f354e71d84b1",
+"x": "26374eaab2c0",
 "L": [
 "plc-automation",
 0
@@ -2107,7 +2311,8 @@
 "w": "1",
 "t": "Lab 1: Hardware & Software Orientation: Identify PLC hardware components; Install and navigate the programming software; Create a new project; Establish communication with the PLC.",
 "k": "practical",
-"id": "affc40794890",
+"id": "f8b00eceaf30",
+"x": "affc40794890",
 "L": [
 "plc-automation",
 1
@@ -2117,7 +2322,8 @@
 "w": "2",
 "t": "Programmable Logic Controllers (PLCs) – Hardware  PLC architecture (CPU, I/O modules, power supply).  Types of I/O: Digital (Sinking/Sourcing), Analog.  Selection criteria for PLCs.  Introduction to safety (e.g., emergency stops).",
 "k": "theoretical",
-"id": "1b519a536a9f",
+"id": "eefdd1e44249",
+"x": "1b519a536a9f",
 "L": [
 "plc-automation",
 1
@@ -2127,17 +2333,8 @@
 "w": "2",
 "t": "Lab 2: Digital Input Wiring & Verification: Wire NO/NC pushbuttons and selector switches to digital input points; Use a multimeter to verify voltage signals.",
 "k": "practical",
-"id": "c724c888cef0",
-"L": [
-"plc-automation",
-2
-]
-},
-{
-"w": "3",
-"t": "PLC Programming - Ladder Logic Fundamentals (Part 1)  Ladder Logic basics: Rungs, contacts (NO/NC), coils, branches.",
-"k": "theoretical",
-"id": "f32b2a252f30",
+"id": "f8644c33d172",
+"x": "c724c888cef0",
 "L": [
 "plc-automation",
 2
@@ -2147,7 +2344,19 @@
 "w": "3",
 "t": "Lab 3: Basic Output Logic Programming: Create a simple program to read inputs and activate a bulb (output); Download and test the program; Understand the scan cycle.",
 "k": "practical",
-"id": "c91745eabaae",
+"id": "4836458474cb",
+"x": "c91745eabaae",
+"L": [
+"plc-automation",
+2
+]
+},
+{
+"w": "3",
+"t": "PLC Programming - Ladder Logic Fundamentals (Part 1)  Ladder Logic basics: Rungs, contacts (NO/NC), coils, branches.",
+"k": "theoretical",
+"id": "70eb303aa361",
+"x": "f32b2a252f30",
 "L": [
 "plc-automation",
 2
@@ -2157,7 +2366,8 @@
 "w": "4",
 "t": "PLC Programming - Ladder Logic Fundamentals (Part 2) Programming examples for basic gates (AND, OR, NOT).",
 "k": "theoretical",
-"id": "73a7c5f2339b",
+"id": "9698bbaa21ad",
+"x": "73a7c5f2339b",
 "L": [
 "plc-automation",
 2
@@ -2167,13 +2377,15 @@
 "w": "4",
 "t": "Lab 4:",
 "k": "practical",
-"id": "6c9ffbaf5a74"
+"id": "c251b3dfc861",
+"x": "6c9ffbaf5a74"
 },
 {
 "w": "5",
-"t": "PLC Programming - Timers and Counters  Types of timers (TON, TOF, RTO).  Types of counters (CTU, CTD). Application examples (e.g., conveyor control, packaging).",
-"k": "theoretical",
-"id": "7918c4958720",
+"t": "Lab 5: Timer Applications: Program a Timer-On-Delay (TON) to create a delay; Create an alarm horn that sounds for 5 seconds after a fault is detected; Create a flashing circuit.",
+"k": "practical",
+"id": "7d572a44b8f8",
+"x": "851f5d25e764",
 "L": [
 "plc-automation",
 3
@@ -2181,9 +2393,10 @@
 },
 {
 "w": "5",
-"t": "Lab 5: Timer Applications: Program a Timer-On-Delay (TON) to create a delay; Create an alarm horn that sounds for 5 seconds after a fault is detected; Create a flashing circuit.",
-"k": "practical",
-"id": "851f5d25e764",
+"t": "PLC Programming - Timers and Counters  Types of timers (TON, TOF, RTO).  Types of counters (CTU, CTD). Application examples (e.g., conveyor control, packaging).",
+"k": "theoretical",
+"id": "e430f9d143aa",
+"x": "7918c4958720",
 "L": [
 "plc-automation",
 3
@@ -2193,7 +2406,8 @@
 "w": "6",
 "t": "Programming Timers & Counters  Timer Types, Timer Registers, Counter Types, Application Examples.",
 "k": "theoretical",
-"id": "d458d4a743ab",
+"id": "850eb92aa725",
+"x": "d458d4a743ab",
 "L": [
 "plc-automation",
 3
@@ -2203,7 +2417,8 @@
 "w": "6",
 "t": "Lab 6: Counter Applications: Program an Up-Counter (CTU) to count objects passing a sensor; Add a reset button; Use the counter value to trigger an output after a set number.",
 "k": "practical",
-"id": "342424800415",
+"id": "e7f9cb5e611a",
+"x": "342424800415",
 "L": [
 "plc-automation",
 3
@@ -2211,49 +2426,43 @@
 },
 {
 "w": "7",
-"t": "Digital & Analog I/O Processing  Discrete I/O interfacing, Analog I/O concepts (4-20mA, 0-10V), Scaling Instructions.",
-"k": "theoretical",
-"id": "4bbbc1d7dd53",
+"t": "Lab 7: Sequential Control using Bit Shift: Use a Bit Shift Register (BSL) to control a sequence of outputs (e.g., 4 lights turning on one after another).",
+"k": "practical",
+"id": "2a0d59c07995",
+"x": "3d4e7ce81a8a",
 "L": [
 "plc-automation",
-4
+5
 ]
 },
 {
 "w": "7",
-"t": "Lab 7: Sequential Control using Bit Shift: Use a Bit Shift Register (BSL) to control a sequence of outputs (e.g., 4 lights turning on one after another).",
-"k": "practical",
-"id": "3d4e7ce81a8a",
-"L": [
-"plc-automation",
-5
-]
-},
-{
-"w": "8",
-"t": "Data Handling and Math Instructions  Move (MOV), Compare (EQU, NEQ, GRT, LES), Math (ADD, SUB, MUL, DIV).",
+"t": "Digital & Analog I/O Processing  Discrete I/O interfacing, Analog I/O concepts (4-20mA, 0-10V), Scaling Instructions.",
 "k": "theoretical",
-"id": "9430e57b6e44",
+"id": "ee8fe562f362",
+"x": "4bbbc1d7dd53",
 "L": [
 "plc-automation",
-5
+4
 ]
 },
 {
 "w": "8",
 "t": "Lab 8: Analog Input Processing: Wire a potentiometer or analog sensor to an analog input module; Write a program to read the raw analog value and scale it to engineering units (e.g., 0- 100%).",
 "k": "practical",
-"id": "3414eb8770ed",
+"id": "00b1f789ecb4",
+"x": "3414eb8770ed",
 "L": [
 "plc-automation",
 4
 ]
 },
 {
-"w": "9",
-"t": "Sequencer and Shift Register Instructions  SQO, SQL, SQC; Bit Shift Left/Right (BSL/BSR); Application: Controlling a repetitive process.",
+"w": "8",
+"t": "Data Handling and Math Instructions  Move (MOV), Compare (EQU, NEQ, GRT, LES), Math (ADD, SUB, MUL, DIV).",
 "k": "theoretical",
-"id": "c08d70a75246",
+"id": "44635ce5e80d",
+"x": "9430e57b6e44",
 "L": [
 "plc-automation",
 5
@@ -2263,73 +2472,81 @@
 "w": "9",
 "t": "Lab 9: Analog Output Control: Write a program to control the speed of a motor via an analog output;",
 "k": "practical",
-"id": "0e7c561e6d26",
+"id": "b756eef72d78",
+"x": "0e7c561e6d26",
 "L": [
 "plc-automation",
 4
 ]
 },
 {
-"w": "10",
-"t": "Lab 10: HMI Integration (Part 1): Create an HMI project; Link tags to PLC addresses; Create a main screen with Start/Stop buttons and motor status indicators.",
-"k": "practical",
-"id": "6baa7531eb54",
+"w": "9",
+"t": "Sequencer and Shift Register Instructions  SQO, SQL, SQC; Bit Shift Left/Right (BSL/BSR); Application: Controlling a repetitive process.",
+"k": "theoretical",
+"id": "cd7328ddb775",
+"x": "c08d70a75246",
 "L": [
 "plc-automation",
-3
+5
 ]
 },
 {
 "w": "10",
 "t": "Introduction to PID Control  Concept of Closed-Loop Control; Proportional, Integral, Derivative actions; Auto-tuning.",
 "k": "theoretical",
-"id": "280d39e807b0",
+"id": "d0b09e13cad1",
+"x": "280d39e807b0",
 "L": [
 "plc-automation",
 6
 ]
 },
 {
-"w": "11",
-"t": "Introduction to Function Block Diagram (FBD)  FBD Elements; Comparison with LLD; Developing logic using FBD.",
-"k": "theoretical",
-"id": "99fdb9e5b601",
+"w": "10",
+"t": "Lab 10: HMI Integration (Part 1): Create an HMI project; Link tags to PLC addresses; Create a main screen with Start/Stop buttons and motor status indicators.",
+"k": "practical",
+"id": "e3fd384bc64a",
+"x": "6baa7531eb54",
 "L": [
 "plc-automation",
-7
+3
 ]
 },
 {
 "w": "11",
 "t": "Lab 11: HMI Integration (Part 2): Add a screen to display the analog sensor value.",
 "k": "practical",
-"id": "75848a1ffdfc",
+"id": "ac294650fa82",
+"x": "75848a1ffdfc",
 "L": [
 "plc-automation",
 8
 ]
 },
 {
-"w": "12",
-"t": "Human-Machine Interfaces (HMI) – Part1-  Purpose of HMI; Tags and Connectivity to PLC.",
+"w": "11",
+"t": "Introduction to Function Block Diagram (FBD)  FBD Elements; Comparison with LLD; Developing logic using FBD.",
 "k": "theoretical",
-"id": "61b2a9e024a5",
+"id": "ff8bda87eada",
+"x": "99fdb9e5b601",
 "L": [
 "plc-automation",
-8
+7
 ]
 },
 {
 "w": "12",
 "t": "Lab 12: Case Study - Bottle Filling Application",
 "k": "practical",
-"id": "d37efba24712"
+"id": "049191aaaa21",
+"x": "d37efba24712"
 },
 {
-"w": "13",
-"t": "Human-Machine Interfaces (HMI) – Part2- Designing Basic Screens (Start/Stop, Data Display, Alarms)",
+"w": "12",
+"t": "Human-Machine Interfaces (HMI) – Part1-  Purpose of HMI; Tags and Connectivity to PLC.",
 "k": "theoretical",
-"id": "f356e4a8e733",
+"id": "39f54e53f973",
+"x": "61b2a9e024a5",
 "L": [
 "plc-automation",
 8
@@ -2339,13 +2556,26 @@
 "w": "13",
 "t": "Lab 13: Case Study - Chemical Mixer Application",
 "k": "practical",
-"id": "dc6c9b72358b"
+"id": "5ec14b4e5802",
+"x": "dc6c9b72358b"
+},
+{
+"w": "13",
+"t": "Human-Machine Interfaces (HMI) – Part2- Designing Basic Screens (Start/Stop, Data Display, Alarms)",
+"k": "theoretical",
+"id": "64696bceaf2f",
+"x": "f356e4a8e733",
+"L": [
+"plc-automation",
+8
+]
 },
 {
 "w": "14",
 "t": "Industrial Communication Protocols  Overview of RS-232/485, Modbus RTU/TCP, PROFINET.",
 "k": "theoretical",
-"id": "5d3fe26d3c58",
+"id": "260ae9ed260b",
+"x": "5d3fe26d3c58",
 "L": [
 "plc-automation",
 9
@@ -2355,23 +2585,26 @@
 "w": "14",
 "t": "Lab 14: Case Study - Oil Tank Fill and Discharge",
 "k": "practical",
-"id": "acfccd9ce651"
-},
-{
-"w": "15",
-"t": "Industrial Communication Protocols  Overview of EtherNet/IP; Gateway concepts for IoT integration (MQTT, OPC UA).",
-"k": "theoretical",
-"id": "0cd9d652cfdf",
-"L": [
-"plc-automation",
-9
-]
+"id": "356b35a91270",
+"x": "acfccd9ce651"
 },
 {
 "w": "15",
 "t": "Lab 15: Review",
 "k": "practical",
-"id": "bc76e170970a"
+"id": "a307a0fcb87b",
+"x": "bc76e170970a"
+},
+{
+"w": "15",
+"t": "Industrial Communication Protocols  Overview of EtherNet/IP; Gateway concepts for IoT integration (MQTT, OPC UA).",
+"k": "theoretical",
+"id": "b94103867958",
+"x": "0cd9d652cfdf",
+"L": [
+"plc-automation",
+9
+]
 }
 ],
 "lessons": [
@@ -2391,13 +2624,14 @@
 "oid": "77c73e64-5e31-5641-90cf-5bc97c520d1b",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "121",
+"page": "123",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction to IoT Programming  IoT architecture (device–edge–cloud)  IoT programming languages ( Python)",
 "k": "theoretical",
-"id": "064d98a99ee4",
+"id": "193f7cfa2a47",
+"x": "064d98a99ee4",
 "L": [
 "iot-programming",
 0
@@ -2407,17 +2641,8 @@
 "w": "1",
 "t": "Lab 1 – Hello IoT  Control GPIO pin with Python",
 "k": "practical",
-"id": "0a6ed3e90837",
-"L": [
-"iot-programming",
-0
-]
-},
-{
-"w": "2",
-"t": "Embedded Systems Overview  Constraints: memory, performance, power",
-"k": "theoretical",
-"id": "24faf2ece58d",
+"id": "e8c390036ecf",
+"x": "0a6ed3e90837",
 "L": [
 "iot-programming",
 0
@@ -2427,17 +2652,30 @@
 "w": "2",
 "t": "Lab 2 – Digital & Analog I/O  Read LDR sensor",
 "k": "practical",
-"id": "d9580f7f334c",
+"id": "9e1cf6e10e8d",
+"x": "d9580f7f334c",
 "L": [
 "iot-programming",
 1
 ]
 },
 {
+"w": "2",
+"t": "Embedded Systems Overview  Constraints: memory, performance, power",
+"k": "theoretical",
+"id": "ec5b43f88528",
+"x": "24faf2ece58d",
+"L": [
+"iot-programming",
+0
+]
+},
+{
 "w": "3",
 "t": "Programming Foundations  Event-driven programming  GPIO, interrupts, timers",
 "k": "theoretical",
-"id": "a26d339660a0",
+"id": "38a2eb969056",
+"x": "a26d339660a0",
 "L": [
 "iot-programming",
 2
@@ -2447,7 +2685,8 @@
 "w": "3",
 "t": "Lab 3 – Temperature & Humidity  Log readings in file",
 "k": "practical",
-"id": "580e310ca8fe",
+"id": "95c495963da4",
+"x": "580e310ca8fe",
 "L": [
 "iot-programming",
 3
@@ -2457,7 +2696,8 @@
 "w": "4",
 "t": "Sensors & Data Acquisition  Analog vs digital sensors  ADC/DAC concepts  Sensor calibration & noise",
 "k": "theoretical",
-"id": "d4c324e6ccd4",
+"id": "629a751c7286",
+"x": "d4c324e6ccd4",
 "L": [
 "iot-programming",
 3
@@ -2467,7 +2707,8 @@
 "w": "4",
 "t": "Lab 4 – Motion & Light Detection  Pi Camera for motion capture",
 "k": "practical",
-"id": "497f49be70f1",
+"id": "63522551ad8d",
+"x": "497f49be70f1",
 "L": [
 "iot-programming",
 3
@@ -2477,7 +2718,8 @@
 "w": "5",
 "t": "Actuators & Control  Motors, servos, relays, solenoids  PWM theory  IoT actuation applications",
 "k": "theoretical",
-"id": "c9af29395e04",
+"id": "741f02d0adae",
+"x": "c9af29395e04",
 "L": [
 "iot-programming",
 1
@@ -2487,7 +2729,19 @@
 "w": "5",
 "t": "Lab 5 – Actuator Control I  PWM LED brightness",
 "k": "practical",
-"id": "aa1a56de5955",
+"id": "86ba4776673b",
+"x": "aa1a56de5955",
+"L": [
+"iot-programming",
+1
+]
+},
+{
+"w": "6",
+"t": "Lab 6 – Actuator Control II  Stepper motor control",
+"k": "practical",
+"id": "523bddb65e38",
+"x": "4d4dbdeb300c",
 "L": [
 "iot-programming",
 1
@@ -2497,47 +2751,41 @@
 "w": "6",
 "t": "Device Communication Protocols  UART, I2C, SPI, OneWire  Bus arbitration, speed, reliability",
 "k": "theoretical",
-"id": "142dc9675832",
+"id": "74cf8ccce243",
+"x": "142dc9675832",
 "L": [
 "iot-programming",
 6
-]
-},
-{
-"w": "6",
-"t": "Lab 6 – Actuator Control II  Stepper motor control",
-"k": "practical",
-"id": "4d4dbdeb300c",
-"L": [
-"iot-programming",
-1
-]
-},
-{
-"w": "7",
-"t": "Wireless Communication  Wi-Fi, Bluetooth/BLE, Zigbee, LoRa  Device-to-device vs device-to-cloud",
-"k": "theoretical",
-"id": "a5f9abbe806f",
-"L": [
-"iot-programming",
-4
 ]
 },
 {
 "w": "7",
 "t": "Lab 7 – Serial & I2C Communication  Send data to Pi via UART",
 "k": "practical",
-"id": "0033699163ae",
+"id": "57fc012a050b",
+"x": "0033699163ae",
 "L": [
 "iot-programming",
 6
 ]
 },
 {
+"w": "7",
+"t": "Wireless Communication  Wi-Fi, Bluetooth/BLE, Zigbee, LoRa  Device-to-device vs device-to-cloud",
+"k": "theoretical",
+"id": "c2e94e36ded8",
+"x": "a5f9abbe806f",
+"L": [
+"iot-programming",
+4
+]
+},
+{
 "w": "8",
 "t": "Application Protocols  HTTP, REST APIs  MQTT, CoAP, WebSockets  Data serialization (JSON)",
 "k": "theoretical",
-"id": "d738e96e64e0",
+"id": "214c38eb15a5",
+"x": "d738e96e64e0",
 "L": [
 "iot-programming",
 4
@@ -2547,7 +2795,8 @@
 "w": "8",
 "t": "Lab 8 – Wi-Fi Connectivity  Raspberry Pi Wi-Fi server setup",
 "k": "practical",
-"id": "301f7d174805",
+"id": "8a78389b3ec7",
+"x": "301f7d174805",
 "L": [
 "iot-programming",
 6
@@ -2557,7 +2806,8 @@
 "w": "9",
 "t": "IoT Cloud Platforms  AWS IoT, Azure IoT, Google Cloud IoT Core  Open platforms: ThingSpeak, Node-RED, Blynk",
 "k": "theoretical",
-"id": "4eefc1739cde",
+"id": "20ecabcc3a60",
+"x": "4eefc1739cde",
 "L": [
 "iot-programming",
 7
@@ -2567,7 +2817,8 @@
 "w": "9",
 "t": "Lab 9 – MQTT Messaging  Raspberry Pi: Subscribe and display data",
 "k": "practical",
-"id": "0956c92d1c0a",
+"id": "5a9856272164",
+"x": "0956c92d1c0a",
 "L": [
 "iot-programming",
 5
@@ -2577,7 +2828,8 @@
 "w": "10",
 "t": "Data Processing & Visualization  Time-series data storage  Dashboards & real-time visualization",
 "k": "theoretical",
-"id": "f093fcdfa2f6",
+"id": "51993a645e25",
+"x": "f093fcdfa2f6",
 "L": [
 "iot-programming",
 7
@@ -2587,7 +2839,8 @@
 "w": "10",
 "t": "Lab 10 – REST API Communication  Raspberry Pi: Run Flask API server",
 "k": "practical",
-"id": "74c4dac9f665",
+"id": "de3dd17ea1f8",
+"x": "74c4dac9f665",
 "L": [
 "iot-programming",
 4
@@ -2597,7 +2850,8 @@
 "w": "11",
 "t": "IoT Security  Threats: spoofing, data tampering  Encryption (TLS), authentication  Secure device provisioning",
 "k": "theoretical",
-"id": "3ca18cfa7b32",
+"id": "3352928d768e",
+"x": "3ca18cfa7b32",
 "L": [
 "iot-programming",
 7
@@ -2607,7 +2861,8 @@
 "w": "11",
 "t": "Lab 11 – Cloud Integration  Raspberry Pi: Visualize via dashboard",
 "k": "practical",
-"id": "2e941e735a2b",
+"id": "b9ee7bef7611",
+"x": "2e941e735a2b",
 "L": [
 "iot-programming",
 6
@@ -2617,7 +2872,8 @@
 "w": "12",
 "t": "IoT Operating Systems  Bare-metal vs RTOS vs Linux  FreeRTOS on microcontrollers  Raspbian OS on Raspberry Pi",
 "k": "theoretical",
-"id": "8631989356ed",
+"id": "a647b47b7ab5",
+"x": "8631989356ed",
 "L": [
 "iot-programming",
 7
@@ -2627,7 +2883,8 @@
 "w": "12",
 "t": "Lab 12 – Node-RED Dashboard  Raspberry Pi Node-RED setup",
 "k": "practical",
-"id": "ab3bfad2f60b",
+"id": "b64a8dca400b",
+"x": "ab3bfad2f60b",
 "L": [
 "iot-programming",
 7
@@ -2637,7 +2894,8 @@
 "w": "13",
 "t": "Edge & Fog Computing  Edge analytics  Gateways & local decision making  TinyML & lightweight AI",
 "k": "theoretical",
-"id": "6a08e9a3e4e4",
+"id": "229fa3e8c70b",
+"x": "6a08e9a3e4e4",
 "L": [
 "iot-programming",
 7
@@ -2647,7 +2905,8 @@
 "w": "13",
 "t": "Lab 13 – IoT Security Basics  Raspberry Pi: Encrypt MQTT or HTTP traffic",
 "k": "practical",
-"id": "5c2d31705311",
+"id": "f0255aec4c16",
+"x": "5c2d31705311",
 "L": [
 "iot-programming",
 6
@@ -2657,7 +2916,8 @@
 "w": "14",
 "t": "IoT Applications & Case Studies  Smart home, healthcare, agriculture, industry  Successes and failures",
 "k": "theoretical",
-"id": "3f3bf36375b7",
+"id": "30a61086fb40",
+"x": "3f3bf36375b7",
 "L": [
 "iot-programming",
 7
@@ -2667,23 +2927,26 @@
 "w": "14",
 "t": "REVIEW",
 "k": "practical",
-"id": "a11321b08985"
-},
-{
-"w": "15",
-"t": "Future Directions in IoT Programming  Digital twins, blockchain IoT, 5G IoT  Ethics & sustainability",
-"k": "theoretical",
-"id": "bfa5a11479c5",
-"L": [
-"iot-programming",
-7
-]
+"id": "7372fa39d99f",
+"x": "a11321b08985"
 },
 {
 "w": "15",
 "t": "REVIEW",
 "k": "practical",
-"id": "ab7be274f085"
+"id": "1467d5a52478",
+"x": "ab7be274f085"
+},
+{
+"w": "15",
+"t": "Future Directions in IoT Programming  Digital twins, blockchain IoT, 5G IoT  Ethics & sustainability",
+"k": "theoretical",
+"id": "eb95672edf0f",
+"x": "bfa5a11479c5",
+"L": [
+"iot-programming",
+7
+]
 }
 ],
 "lessons": [
@@ -2703,13 +2966,14 @@
 "oid": "efb82d80-6617-5c07-8beb-69afa7f15742",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "136",
+"page": "137",
 "weeks": [
 {
 "w": "1",
-"t": "The IoT Connectivity Paradigm: Constraints defining IoT: Power, Memory, Processing (CPS). Challenges: Scale, Heterogeneity, Operations. Overview of the adapted IoT protocol stack.",
-"k": "theoretical",
-"id": "3958e03217ae",
+"t": "Lab 1: Lab Environment Setup & Analysis Install Wireshark, MQTT clients, CoAP CLI tools. Capture and analyze a standard HTTP flow to contrast with lightweight protocols.",
+"k": "practical",
+"id": "12a315b32eba",
+"x": "d176a86e0bfd",
 "L": [
 "iot-networks-protocols",
 0
@@ -2717,9 +2981,10 @@
 },
 {
 "w": "1",
-"t": "Lab 1: Lab Environment Setup & Analysis Install Wireshark, MQTT clients, CoAP CLI tools. Capture and analyze a standard HTTP flow to contrast with lightweight protocols.",
-"k": "practical",
-"id": "d176a86e0bfd",
+"t": "The IoT Connectivity Paradigm: Constraints defining IoT: Power, Memory, Processing (CPS). Challenges: Scale, Heterogeneity, Operations. Overview of the adapted IoT protocol stack.",
+"k": "theoretical",
+"id": "7a23c687d49f",
+"x": "3958e03217ae",
 "L": [
 "iot-networks-protocols",
 0
@@ -2729,7 +2994,8 @@
 "w": "2",
 "t": "Physical & Link Layer Foundations: Role of PHY/MAC layers. unlicensed vs. licensed spectrum. Modulation techniques (FSK, CSS for LoRa). Duty cycling, listen-before-talk, and other low-power mechanisms.",
 "k": "theoretical",
-"id": "c9bcb330e0f5",
+"id": "1740683466c6",
+"x": "c9bcb330e0f5",
 "L": [
 "iot-networks-protocols",
 0
@@ -2739,17 +3005,8 @@
 "w": "2",
 "t": "Lab 2: Configuring a LoRaWAN Node (The Things Network) Program a LoRa with device credentials. Perform an Over-The-Air Activation (OTAA) join to The Things Network (TTN).",
 "k": "practical",
-"id": "5952fa20b4a5",
-"L": [
-"iot-networks-protocols",
-1
-]
-},
-{
-"w": "3",
-"t": "Low-Power Wide Area Networks (LPWAN) (Part I): LoRaWAN LoRa (Physical) vs. LoRaWAN (MAC). Network Architecture: End-devices, Gateways, Network Server, Join Server. Device classes (A, B, C). Adaptive Data Rate (ADR).",
-"k": "theoretical",
-"id": "6f54efb4aa42",
+"id": "375cf0453b9b",
+"x": "5952fa20b4a5",
 "L": [
 "iot-networks-protocols",
 1
@@ -2759,17 +3016,19 @@
 "w": "3",
 "t": "Lab 3: LoRaWAN Data Handling & Decoding Send a sensor payload from the node. Write a payload decoder function in the TTN console to parse bytes into JSON.",
 "k": "practical",
-"id": "c5b0033bee22",
+"id": "924f996bf3d2",
+"x": "c5b0033bee22",
 "L": [
 "iot-networks-protocols",
 1
 ]
 },
 {
-"w": "4",
-"t": "Low-Power Wide Area Networks (LPWAN) (Part II): NB-IoT & LTE-M: 3GPP Standardized Cellular IoT. Deployment modes (in-band, guard-band, standalone). Use cases: NB-IoT for static sensors, LTE-M for mobility and voice. Comparison vs. LoRaWAN.",
+"w": "3",
+"t": "Low-Power Wide Area Networks (LPWAN) (Part I): LoRaWAN LoRa (Physical) vs. LoRaWAN (MAC). Network Architecture: End-devices, Gateways, Network Server, Join Server. Device classes (A, B, C). Adaptive Data Rate (ADR).",
 "k": "theoretical",
-"id": "c9394b645c5c",
+"id": "ac5a20905318",
+"x": "6f54efb4aa42",
 "L": [
 "iot-networks-protocols",
 1
@@ -2779,7 +3038,30 @@
 "w": "4",
 "t": "Lab 4: Building a Bluetooth LE GATT Service Program an ESP32 to act as a BLE server with a custom service and characteristic for a sensor value. Read the value with a generic BLE client app.",
 "k": "practical",
-"id": "95bdbc46bca1",
+"id": "01463b454b3a",
+"x": "95bdbc46bca1",
+"L": [
+"iot-networks-protocols",
+2
+]
+},
+{
+"w": "4",
+"t": "Low-Power Wide Area Networks (LPWAN) (Part II): NB-IoT & LTE-M: 3GPP Standardized Cellular IoT. Deployment modes (in-band, guard-band, standalone). Use cases: NB-IoT for static sensors, LTE-M for mobility and voice. Comparison vs. LoRaWAN.",
+"k": "theoretical",
+"id": "a0cff871de39",
+"x": "c9394b645c5c",
+"L": [
+"iot-networks-protocols",
+1
+]
+},
+{
+"w": "5",
+"t": "Lab 5: Creating a Zigbee Network Set up a Zigbee coordinator on a Raspberry Pi (Zigbee2MQTT). Commission a Zigbee end- device (e.g., a sensor). Observe mesh formation and routing.",
+"k": "practical",
+"id": "8747339b5270",
+"x": "898beea24d97",
 "L": [
 "iot-networks-protocols",
 2
@@ -2789,27 +3071,8 @@
 "w": "5",
 "t": "Short-Range & Mesh Networks (part I): IEEE 802.15.4 & Zigbee: The foundation: IEEE 802.15.4 (PHY/MAC). Zigbee PRO stack: Network & Application layers. Device roles (Coordinator, Router, End-Device). Mesh routing protocols (AODV).",
 "k": "theoretical",
-"id": "46e8a1871c17",
-"L": [
-"wireless-sensor-networks",
-3
-]
-},
-{
-"w": "5",
-"t": "Lab 5: Creating a Zigbee Network Set up a Zigbee coordinator on a Raspberry Pi (Zigbee2MQTT). Commission a Zigbee end- device (e.g., a sensor). Observe mesh formation and routing.",
-"k": "practical",
-"id": "898beea24d97",
-"L": [
-"iot-networks-protocols",
-2
-]
-},
-{
-"w": "6",
-"t": "Short-Range & Mesh Networks (Part II): Bluetooth Mesh: Bluetooth Low Energy (BLE) foundation. Mesh model: Provisioning, Nodes, Relays, Friends, Low-Power Nodes. Managed flooding vs. routing. Comparison with Zigbee.",
-"k": "theoretical",
-"id": "1361df9156ad",
+"id": "f0fa73539f13",
+"x": "46e8a1871c17",
 "L": [
 "wireless-sensor-networks",
 3
@@ -2819,9 +3082,21 @@
 "w": "6",
 "t": "Lab 6: Establishing IP-based Connectivity with 6LoWPAN Configure a border router for a 6LoWPAN network (simulation with Cooja or hardware).",
 "k": "practical",
-"id": "12a5fb1d8197",
+"id": "030d1adb2834",
+"x": "12a5fb1d8197",
 "L": [
 "iot-networks-protocols",
+3
+]
+},
+{
+"w": "6",
+"t": "Short-Range & Mesh Networks (Part II): Bluetooth Mesh: Bluetooth Low Energy (BLE) foundation. Mesh model: Provisioning, Nodes, Relays, Friends, Low-Power Nodes. Managed flooding vs. routing. Comparison with Zigbee.",
+"k": "theoretical",
+"id": "1e6494fbd581",
+"x": "1361df9156ad",
+"L": [
+"wireless-sensor-networks",
 3
 ]
 },
@@ -2829,7 +3104,8 @@
 "w": "7",
 "t": "IP Adaptations for Constrained Networks: The problem with standard TCP/IP. 6LoWPAN: Header compression, fragmentation, and adaptation for IEEE 802.15.4. Enabling IPv6 on low-power radios.",
 "k": "theoretical",
-"id": "ff5f9f1d2795",
+"id": "647548bdd5b6",
+"x": "ff5f9f1d2795",
 "L": [
 "iot-networks-protocols",
 3
@@ -2839,7 +3115,8 @@
 "w": "7",
 "t": "Lab 7: Deploying a Secure MQTT Broker Install and configure Mosquitto with Password authentication and TLS encryption. Test connection using a desktop client with and without the correct credentials.",
 "k": "practical",
-"id": "177a98c36579",
+"id": "bb5ba2e3b48c",
+"x": "177a98c36579",
 "L": [
 "iot-networks-protocols",
 4
@@ -2849,7 +3126,8 @@
 "w": "8",
 "t": "Transport Layer for IoT: UDP & DTLS: Why UDP is preferred over TCP (overhead, latency, statelessness). The need for security: Datagram TLS (DTLS) for securing UDP packets.",
 "k": "theoretical",
-"id": "7005dd4564d6",
+"id": "4e52ce061af1",
+"x": "7005dd4564d6",
 "L": [
 "iot-networks-protocols",
 4
@@ -2859,7 +3137,8 @@
 "w": "8",
 "t": "Lab 8: Programming an MQTT Client Program an ESP32 to connect securely to the local MQTT broker and publish periodic sensor data (e.g., from a built-in Hall sensor) to a topic.",
 "k": "practical",
-"id": "181217a2455c",
+"id": "fd7b78b0d4d4",
+"x": "181217a2455c",
 "L": [
 "iot-networks-protocols",
 4
@@ -2869,7 +3148,8 @@
 "w": "9",
 "t": "Application Layer (Part I): MQTT & MQTT-SN: Publish-Subscribe model. Components: Broker, Clients, Topics. QoS 0,1,2. MQTT-SN (MQTT for Sensor Networks): Gateways, topic pre-registration, for non-T/IP networks.",
 "k": "theoretical",
-"id": "e400db83fd1a",
+"id": "925e906d9983",
+"x": "e400db83fd1a",
 "L": [
 "iot-networks-protocols",
 4
@@ -2879,17 +3159,8 @@
 "w": "9",
 "t": "Lab 9: Implementing MQTT-SN Set up an MQTT-SN gateway and connect a constrained device (or simulator) that uses MQTT-SN instead of MQTT. Bridge the traffic to a standard MQTT broker.",
 "k": "practical",
-"id": "18b649278cf6",
-"L": [
-"iot-networks-protocols",
-4
-]
-},
-{
-"w": "10",
-"t": "Application Layer (part II): CoAP RESTful protocol for constrained devices. Message types (Confirmable, Non-Confirmable). GET, POST, PUT, DELETE methods. Resource observation.",
-"k": "theoretical",
-"id": "2f3a61f5a3d0",
+"id": "e40d7857f193",
+"x": "18b649278cf6",
 "L": [
 "iot-networks-protocols",
 4
@@ -2899,17 +3170,19 @@
 "w": "10",
 "t": "Lab 10: CoAP Server & Client Implementation Program a device (e.g., ESP32 with CoAP library) to host a CoAP resource (e.g., /light). Use a CoAP CLI client (e.g., coap-cli) to send GET/PUT requests to change the resource state.",
 "k": "practical",
-"id": "6dc93708fff5",
+"id": "67c9adb33635",
+"x": "6dc93708fff5",
 "L": [
 "iot-networks-protocols",
 4
 ]
 },
 {
-"w": "11",
-"t": "Application Layer (Par III): LwM2M Lightweight M2M protocol for device management. Built on CoAP. Object and Resource model. Functions: Device Registration, Bootstrapping, Reporting, Remote Operations.",
+"w": "10",
+"t": "Application Layer (part II): CoAP RESTful protocol for constrained devices. Message types (Confirmable, Non-Confirmable). GET, POST, PUT, DELETE methods. Resource observation.",
 "k": "theoretical",
-"id": "794d4ebde08d",
+"id": "783dbaf89fef",
+"x": "2f3a61f5a3d0",
 "L": [
 "iot-networks-protocols",
 4
@@ -2919,7 +3192,19 @@
 "w": "11",
 "t": "Lab 11: Device Management with LwM2M Set up an LwM2M server (e.g., Leshan). Register an LwM2M client (e.g., on a simulated device). Perform operations: read device manufacturer resource, observe a resource for changes.",
 "k": "practical",
-"id": "59c61ec95c46",
+"id": "e73b900421ee",
+"x": "59c61ec95c46",
+"L": [
+"iot-networks-protocols",
+4
+]
+},
+{
+"w": "11",
+"t": "Application Layer (Par III): LwM2M Lightweight M2M protocol for device management. Built on CoAP. Object and Resource model. Functions: Device Registration, Bootstrapping, Reporting, Remote Operations.",
+"k": "theoretical",
+"id": "ed9e5e7a9866",
+"x": "794d4ebde08d",
 "L": [
 "iot-networks-protocols",
 4
@@ -2927,9 +3212,10 @@
 },
 {
 "w": "12",
-"t": "IoT Security Fundamentals (Part I) Threat model: device, network, cloud. Security goals: Confidentiality, Integrity, Availability (CIA). Principles: Least Privilege, Zero Trust. Secure boot, hardware security modules.",
-"k": "theoretical",
-"id": "23998aee4def",
+"t": "Lab 12: Securing CoAP with DTLS Configure a CoAP server to use DTLS with Pre-Shared Keys (PSK). Modify the client to connect using the correct PSK identity and key.",
+"k": "practical",
+"id": "7cfdc18921c8",
+"x": "7ee04c732848",
 "L": [
 "iot-networks-protocols",
 5
@@ -2937,19 +3223,10 @@
 },
 {
 "w": "12",
-"t": "Lab 12: Securing CoAP with DTLS Configure a CoAP server to use DTLS with Pre-Shared Keys (PSK). Modify the client to connect using the correct PSK identity and key.",
-"k": "practical",
-"id": "7ee04c732848",
-"L": [
-"iot-networks-protocols",
-5
-]
-},
-{
-"w": "13",
-"t": "IoT Security Fundamentals (Part II) Protocol Security: TLS for MQTT, DTLS for CoAP, PSK vs. X.509 Certificate-based authentication. LoRaWAN Security: Join procedure (OTAA/ABP), AES encryption layers (NwkSKey, AppSKey).",
+"t": "IoT Security Fundamentals (Part I) Threat model: device, network, cloud. Security goals: Confidentiality, Integrity, Availability (CIA). Principles: Least Privilege, Zero Trust. Secure boot, hardware security modules.",
 "k": "theoretical",
-"id": "8eb250451a94",
+"id": "aeac10c1d1cb",
+"x": "23998aee4def",
 "L": [
 "iot-networks-protocols",
 5
@@ -2959,7 +3236,30 @@
 "w": "13",
 "t": "Lab 13: Cloud Integration: AWS IoT Core Provision an IoT Thing in AWS IoT Core. Generate and attach X.509 certificates. Configure policy for least privilege.",
 "k": "practical",
-"id": "6973f42e7cd4",
+"id": "2ef36ec92ed7",
+"x": "6973f42e7cd4",
+"L": [
+"iot-networks-protocols",
+6
+]
+},
+{
+"w": "13",
+"t": "IoT Security Fundamentals (Part II) Protocol Security: TLS for MQTT, DTLS for CoAP, PSK vs. X.509 Certificate-based authentication. LoRaWAN Security: Join procedure (OTAA/ABP), AES encryption layers (NwkSKey, AppSKey).",
+"k": "theoretical",
+"id": "f585b9085ab8",
+"x": "8eb250451a94",
+"L": [
+"iot-networks-protocols",
+5
+]
+},
+{
+"w": "14",
+"t": "Lab 14: Publishing from Device to Cloud Program a device (e.g., Raspberry Pi) to use the AWS IoT Device SDK to connect securely and publish telemetry data to the AWS MQTT broker.",
+"k": "practical",
+"id": "75212ab80222",
+"x": "c03fb8946ec7",
 "L": [
 "iot-networks-protocols",
 6
@@ -2969,37 +3269,30 @@
 "w": "14",
 "t": "IoT Network Architecture & Design Patterns: Device-to-Cloud, Device-to-Gateway-to-Cloud, Peer-to-Peer. The role of edge gateways. Choosing the right stack: a decision matrix based on power, range, data rate, and cost.",
 "k": "theoretical",
-"id": "567aa3ceaf53",
+"id": "eabcb4b1db02",
+"x": "567aa3ceaf53",
 "L": [
 "iot-networks-protocols",
 0
 ]
 },
 {
-"w": "14",
-"t": "Lab 14: Publishing from Device to Cloud Program a device (e.g., Raspberry Pi) to use the AWS IoT Device SDK to connect securely and publish telemetry data to the AWS MQTT broker.",
+"w": "15",
+"t": "Lab 15: Review",
 "k": "practical",
-"id": "c03fb8946ec7",
-"L": [
-"iot-networks-protocols",
-6
-]
+"id": "556431abcd1c",
+"x": "56f987a24d20"
 },
 {
 "w": "15",
 "t": "Emerging Trends & Case Studies 5G NR for Massive IoT and Ultra-Reliable Low-Latency Communication (URLLC). Wi-SUN for utility networks. Satellite IoT (NTN). Review of real-world deployments (smart meters, agritech, asset tracking).",
 "k": "theoretical",
-"id": "88ef09a88633",
+"id": "81c52d8c426e",
+"x": "88ef09a88633",
 "L": [
 "iot-networks-protocols",
 6
 ]
-},
-{
-"w": "15",
-"t": "Lab 15: Review",
-"k": "practical",
-"id": "56f987a24d20"
 }
 ],
 "lessons": [
@@ -3023,53 +3316,58 @@
 "oid": "5556c8a0-22f1-54e6-9ac8-bb070a716627",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "146",
+"page": "147",
 "weeks": [
-{
-"w": "1",
-"t": "Introduction to Industry 4.0 & IIoT  Evolution from automation to digitization; Differences between IoT and IIoT (requirements, environment).",
-"k": "theoretical",
-"id": "26fc88c045f3",
-"L": [
-"industrial-iot",
-0
-]
-},
 {
 "w": "1",
 "t": "Lab 1: Lab Orientation & Industrial Network Setup: Identify all lab components; Cable and power up; Configure static IP addresses on all devices.",
 "k": "practical",
-"id": "6ceac746f2b9",
+"id": "5bbbaa49ef3c",
+"x": "6ceac746f2b9",
 "L": [
 "industrial-iot",
 7
 ]
 },
 {
-"w": "2",
-"t": "IIoT Architecture (ISA-95 & IIRA)  The 5-layer model: Device, Edge, Platform, Enterprise; OT vs. IT convergence; The role of the Cloud.",
+"w": "1",
+"t": "Introduction to Industry 4.0 & IIoT  Evolution from automation to digitization; Differences between IoT and IIoT (requirements, environment).",
 "k": "theoretical",
-"id": "5b8946c15991",
+"id": "c564ad40397e",
+"x": "26fc88c045f3",
 "L": [
 "industrial-iot",
-1
+0
 ]
 },
 {
 "w": "2",
 "t": "Lab 2: PLC & HMI Programming Refresher: Create a simple PLC program to read a sensor; Build a basic HMI screen to display and control values.",
 "k": "practical",
-"id": "146c3b3e7ce3",
+"id": "8ad7f4070660",
+"x": "146c3b3e7ce3",
 "L": [
 "plc-automation",
 8
 ]
 },
 {
+"w": "2",
+"t": "IIoT Architecture (ISA-95 & IIRA)  The 5-layer model: Device, Edge, Platform, Enterprise; OT vs. IT convergence; The role of the Cloud.",
+"k": "theoretical",
+"id": "b4f6c253b2e9",
+"x": "5b8946c15991",
+"L": [
+"industrial-iot",
+1
+]
+},
+{
 "w": "3",
 "t": "IIoT Sensing & Actuation  Review of sensors/actuators; Advanced IIoT sensors (vibration, vision); Integrating with PLCs; Introduction to VFDs for smart control.",
 "k": "theoretical",
-"id": "df18b28cbebe",
+"id": "49749c53d8f9",
+"x": "df18b28cbebe",
 "L": [
 "industrial-iot",
 5
@@ -3079,7 +3377,8 @@
 "w": "3",
 "t": "Lab 3: VFD Integration for Smart Control: Wire a motor to a VFD; Configure VFD parameters; Control motor from the PLC.",
 "k": "practical",
-"id": "1d614dd3b902",
+"id": "fd4e8214a5de",
+"x": "1d614dd3b902",
 "L": [
 "industrial-iot",
 5
@@ -3087,9 +3386,10 @@
 },
 {
 "w": "4",
-"t": "Industrial Networking I  Ethernet fundamentals in an industrial context; Introduction to industrial switches (managed vs. unmanaged); VLANs for network segmentation.",
-"k": "theoretical",
-"id": "0004446fa05f",
+"t": "Lab 4: Managed Switch Configuration: managed network switch; Create VLANs to segment networks.",
+"k": "practical",
+"id": "670fddfa4638",
+"x": "cac8f9686ae0",
 "L": [
 "industrial-iot",
 4
@@ -3097,19 +3397,10 @@
 },
 {
 "w": "4",
-"t": "Lab 4: Managed Switch Configuration: managed network switch; Create VLANs to segment networks.",
-"k": "practical",
-"id": "cac8f9686ae0",
-"L": [
-"industrial-iot",
-4
-]
-},
-{
-"w": "5",
-"t": "Industrial Networking II Key protocols: EtherNet/IP, PROFINET; Comparison with standard TCP/IP; Importance of determinism and latency.",
+"t": "Industrial Networking I  Ethernet fundamentals in an industrial context; Introduction to industrial switches (managed vs. unmanaged); VLANs for network segmentation.",
 "k": "theoretical",
-"id": "fcaafebb25c4",
+"id": "86d04473607a",
+"x": "0004446fa05f",
 "L": [
 "industrial-iot",
 4
@@ -3119,37 +3410,41 @@
 "w": "5",
 "t": "Lab 5: Data Historian on HMI/PLC: Configure data logging to a CSV file on an SD card or internal memory.",
 "k": "practical",
-"id": "ecddc73a4573",
+"id": "16fca44571e2",
+"x": "ecddc73a4573",
 "L": [
 "industrial-iot",
 5
 ]
 },
 {
-"w": "6",
-"t": "Data Extraction Methods & OPC Fundamentals  Methods for extracting data from PLCs/HMIs; Introduction to OPC (OLE for Process Control); OPC DA vs. OPC UA.",
+"w": "5",
+"t": "Industrial Networking II Key protocols: EtherNet/IP, PROFINET; Comparison with standard TCP/IP; Importance of determinism and latency.",
 "k": "theoretical",
-"id": "c7755d3ea9af",
+"id": "4d2759ec3a19",
+"x": "fcaafebb25c4",
 "L": [
 "industrial-iot",
-3
+4
 ]
 },
 {
 "w": "6",
 "t": "Lab 6: OPC UA Server Setup: Enable OPC UA server on the PLC; Set security policies.",
 "k": "practical",
-"id": "b11fbc7d9c42",
+"id": "52c282f56d91",
+"x": "b11fbc7d9c42",
 "L": [
 "industrial-iot",
 3
 ]
 },
 {
-"w": "7",
-"t": "OPC UA Client-Server Setup  Configure an OPC UA server on a PLC; Install and use an OPC UA client; Browse the server address space; Read/Write values.",
+"w": "6",
+"t": "Data Extraction Methods & OPC Fundamentals  Methods for extracting data from PLCs/HMIs; Introduction to OPC (OLE for Process Control); OPC DA vs. OPC UA.",
 "k": "theoretical",
-"id": "bed4d1fd79cd",
+"id": "840729a09223",
+"x": "c7755d3ea9af",
 "L": [
 "industrial-iot",
 3
@@ -3159,17 +3454,19 @@
 "w": "7",
 "t": "Lab 7: OPC UA Address Space & Discovery: Browse the server's address space; Discover endpoints.",
 "k": "practical",
-"id": "1d7abd7f1c4e",
+"id": "14e89ddfd5b7",
+"x": "1d7abd7f1c4e",
 "L": [
 "industrial-iot",
 3
 ]
 },
 {
-"w": "8",
-"t": "OPC UA Information Modeling  OPC UA information model; Address Space; Node Classes and References; Building a custom namespace.",
+"w": "7",
+"t": "OPC UA Client-Server Setup  Configure an OPC UA server on a PLC; Install and use an OPC UA client; Browse the server address space; Read/Write values.",
 "k": "theoretical",
-"id": "e0f6fd4661c7",
+"id": "2f4022b9973e",
+"x": "bed4d1fd79cd",
 "L": [
 "industrial-iot",
 3
@@ -3179,7 +3476,30 @@
 "w": "8",
 "t": "Lab 8: Node-RED & OPC UA Client Installation: Install Node-RED; Install OPC UA client nodes.",
 "k": "practical",
-"id": "e444352dfe51",
+"id": "032ef0df6c60",
+"x": "e444352dfe51",
+"L": [
+"industrial-iot",
+3
+]
+},
+{
+"w": "8",
+"t": "OPC UA Information Modeling  OPC UA information model; Address Space; Node Classes and References; Building a custom namespace.",
+"k": "theoretical",
+"id": "27df62e854c6",
+"x": "e0f6fd4661c7",
+"L": [
+"industrial-iot",
+3
+]
+},
+{
+"w": "9",
+"t": "Lab 9: Node-RED OPC Data Acquisition: Read data from the PLC's OPC UA server.",
+"k": "practical",
+"id": "1a21b37f4882",
+"x": "b6ef2aa2af80",
 "L": [
 "industrial-iot",
 3
@@ -3189,27 +3509,19 @@
 "w": "9",
 "t": "OPC UA Security Implementation  OPC UA security features; Certificate management; Configuring security policies (Sign, Sign & Encrypt); Platform independence.",
 "k": "theoretical",
-"id": "94bef33f0837",
+"id": "fb9e60e2acaf",
+"x": "94bef33f0837",
 "L": [
 "industrial-iot",
 6
 ]
 },
 {
-"w": "9",
-"t": "Lab 9: Node-RED OPC Data Acquisition: Read data from the PLC's OPC UA server.",
-"k": "practical",
-"id": "b6ef2aa2af80",
-"L": [
-"industrial-iot",
-3
-]
-},
-{
 "w": "10",
 "t": "Edge Computing & Gateways The role of the edge gateway; Data preprocessing, filtering, and buffering.",
 "k": "theoretical",
-"id": "d8c4baea2a2e",
+"id": "5e9010aed31d",
+"x": "d8c4baea2a2e",
 "L": [
 "industrial-iot",
 2
@@ -3219,7 +3531,8 @@
 "w": "10",
 "t": "Lab 10: Node-RED Dashboard Visualization: Create a web-based monitoring UI (gauges, charts, buttons).",
 "k": "practical",
-"id": "f7d3d1b13d17",
+"id": "9ca8c5a22cb6",
+"x": "f7d3d1b13d17",
 "L": [
 "industrial-iot",
 5
@@ -3227,29 +3540,32 @@
 },
 {
 "w": "11",
-"t": "Lab 11: Local MQTT Broker Setup: Install a local MQTT broker; Configure topics.",
-"k": "practical",
-"id": "ca8e0749ca7b",
-"L": [
-"industrial-iot",
-3
-]
-},
-{
-"w": "11",
 "t": "Edge Computing & Gateways Introduction to edge platforms (Node-RED, AWS Greengrass).",
 "k": "theoretical",
-"id": "cdc6fc098df6",
+"id": "7c9455a9030e",
+"x": "cdc6fc098df6",
 "L": [
 "industrial-iot",
 2
 ]
 },
 {
+"w": "11",
+"t": "Lab 11: Local MQTT Broker Setup: Install a local MQTT broker; Configure topics.",
+"k": "practical",
+"id": "dd304d69ed29",
+"x": "ca8e0749ca7b",
+"L": [
+"industrial-iot",
+3
+]
+},
+{
 "w": "12",
 "t": "IIoT Messaging Protocols (Part-1-)  Publish-Subscribe model; MQTT Core Concepts (Topics, Brokers, QoS).",
 "k": "theoretical",
-"id": "256270cfb347",
+"id": "7e00b7f137d5",
+"x": "256270cfb347",
 "L": [
 "industrial-iot",
 3
@@ -3259,17 +3575,8 @@
 "w": "12",
 "t": "Lab 12: MQTT Data Publishing: Configure Node-RED to publish data to MQTT topics.",
 "k": "practical",
-"id": "d0bc36683033",
-"L": [
-"industrial-iot",
-3
-]
-},
-{
-"w": "13",
-"t": "IIoT Messaging Protocols (Part -2-)  AMQP; Comparison with request-response (HTTP).",
-"k": "theoretical",
-"id": "1a573a05d02a",
+"id": "a76638922966",
+"x": "d0bc36683033",
 "L": [
 "industrial-iot",
 3
@@ -3279,7 +3586,30 @@
 "w": "13",
 "t": "Lab 13: Case study - Client-Server Monitoring App (Part 1): On the client laptop, build a Python application to subscribe to the MQTT broker.",
 "k": "practical",
-"id": "605fb636f7e8",
+"id": "9e496899fd2d",
+"x": "605fb636f7e8",
+"L": [
+"industrial-iot",
+7
+]
+},
+{
+"w": "13",
+"t": "IIoT Messaging Protocols (Part -2-)  AMQP; Comparison with request-response (HTTP).",
+"k": "theoretical",
+"id": "adb19642d3a6",
+"x": "1a573a05d02a",
+"L": [
+"industrial-iot",
+3
+]
+},
+{
+"w": "14",
+"t": "Lab 14: Case study - Client-Server Monitoring App (Part 2): Enhance the client application for data visualization and logging.",
+"k": "practical",
+"id": "554a2c941d2e",
+"x": "45e61b274a66",
 "L": [
 "industrial-iot",
 7
@@ -3289,27 +3619,8 @@
 "w": "14",
 "t": "IIoT Security (Part -1-)  Defense-in-depth for industrial systems; Securing the Edge and Network.",
 "k": "theoretical",
-"id": "78e656498d5b",
-"L": [
-"industrial-iot",
-6
-]
-},
-{
-"w": "14",
-"t": "Lab 14: Case study - Client-Server Monitoring App (Part 2): Enhance the client application for data visualization and logging.",
-"k": "practical",
-"id": "45e61b274a66",
-"L": [
-"industrial-iot",
-7
-]
-},
-{
-"w": "15",
-"t": "IIoT Security (Part -2-)  Securing the Platform & Data; Introduction to the NIST Cybersecurity Framework.",
-"k": "theoretical",
-"id": "2a48014d500f",
+"id": "a4cbc869d0dd",
+"x": "78e656498d5b",
 "L": [
 "industrial-iot",
 6
@@ -3319,7 +3630,19 @@
 "w": "15",
 "t": "Lab 15: Review",
 "k": "practical",
-"id": "cc8775944066"
+"id": "87e751baa747",
+"x": "cc8775944066"
+},
+{
+"w": "15",
+"t": "IIoT Security (Part -2-)  Securing the Platform & Data; Introduction to the NIST Cybersecurity Framework.",
+"k": "theoretical",
+"id": "e976f4914239",
+"x": "2a48014d500f",
+"L": [
+"industrial-iot",
+6
+]
 }
 ],
 "lessons": [
@@ -3343,49 +3666,54 @@
 "oid": "2446dddf-f511-56d5-9367-4d72b6b1c40f",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "142",
+"page": "143",
 "weeks": [
+{
+"w": "1",
+"t": "LAB 1: LAB ORIENTATION & INDUSTRIAL NETWORK SETUP: IDENTIFY ALL LAB COMPONENTS; CABLE AND POWER UP; CONFIGURE STATIC IP ADDRESSES ON ALL DEVICES.",
+"k": "practical",
+"id": "922a3f5e27ce",
+"x": "153e96168fb5"
+},
 {
 "w": "1",
 "t": "Intro: Embedded systems with FPGA.",
 "k": "theoretical",
-"id": "97fd567ccd02",
+"id": "be937e6d2bdd",
+"x": "97fd567ccd02",
 "L": [
 "embedded-fpga",
 0
 ]
 },
 {
-"w": "1",
-"t": "LAB 1: LAB ORIENTATION & INDUSTRIAL NETWORK SETUP: IDENTIFY ALL LAB COMPONENTS; CABLE AND POWER UP; CONFIGURE STATIC IP ADDRESSES ON ALL DEVICES.",
-"k": "practical",
-"id": "153e96168fb5"
-},
-{
-"w": "2",
-"t": "FPGA ARCHITECTURE: CLBS, LUTS, BRAM.",
-"k": "theoretical",
-"id": "fb8b4b0ac9cc",
-"L": [
-"embedded-fpga",
-1
-]
-},
-{
 "w": "2",
 "t": "LAB 2: FPGA TOOLCHAIN SETUP (VIVADO/QUARTUS).",
 "k": "practical",
-"id": "44fe0edd5743",
+"id": "9991a2008dcd",
+"x": "44fe0edd5743",
 "L": [
 "embedded-fpga",
 6
 ]
 },
 {
+"w": "2",
+"t": "FPGA ARCHITECTURE: CLBS, LUTS, BRAM.",
+"k": "theoretical",
+"id": "aeb933a279e1",
+"x": "fb8b4b0ac9cc",
+"L": [
+"embedded-fpga",
+1
+]
+},
+{
 "w": "3",
 "t": "DESIGN FLOW: SYNTHESIS TO BITSTREAM.",
 "k": "theoretical",
-"id": "20c97aa5f8b0",
+"id": "228f1d4888ae",
+"x": "20c97aa5f8b0",
 "L": [
 "embedded-fpga",
 6
@@ -3395,7 +3723,8 @@
 "w": "3",
 "t": "LAB 3: BLINK LED (HELLO WORLD IN VHDL).",
 "k": "practical",
-"id": "7c37a8739193",
+"id": "83dfedbfca5a",
+"x": "7c37a8739193",
 "L": [
 "embedded-fpga",
 2
@@ -3405,7 +3734,8 @@
 "w": "4",
 "t": "VHDL BASICS: ENTITIES, ARCHITECTURES.",
 "k": "theoretical",
-"id": "0b52bd532848",
+"id": "4e79f2664851",
+"x": "0b52bd532848",
 "L": [
 "embedded-fpga",
 2
@@ -3415,17 +3745,8 @@
 "w": "4",
 "t": "LAB 4: DESIGN MUX/DECODER IN VHDL.",
 "k": "practical",
-"id": "f8231c384a06",
-"L": [
-"embedded-fpga",
-3
-]
-},
-{
-"w": "5",
-"t": "COMBINATIONAL LOGIC: GATES, MUX, DECODERS.",
-"k": "theoretical",
-"id": "85d7fd36a969",
+"id": "51c3f3c34b78",
+"x": "f8231c384a06",
 "L": [
 "embedded-fpga",
 3
@@ -3435,17 +3756,30 @@
 "w": "5",
 "t": "LAB 5: BUILD COUNTERS/REGISTERS; WAVEFORM SIMULATION.",
 "k": "practical",
-"id": "dd30e8b700a4",
+"id": "2a088129d042",
+"x": "dd30e8b700a4",
 "L": [
 "embedded-fpga",
 6
 ]
 },
 {
+"w": "5",
+"t": "COMBINATIONAL LOGIC: GATES, MUX, DECODERS.",
+"k": "theoretical",
+"id": "c1b5bddcf176",
+"x": "85d7fd36a969",
+"L": [
+"embedded-fpga",
+3
+]
+},
+{
 "w": "6",
 "t": "SEQUENTIAL LOGIC: FLIP-FLOPS, COUNTERS.",
 "k": "theoretical",
-"id": "cd3bf2fda340",
+"id": "8e72388fb3ce",
+"x": "cd3bf2fda340",
 "L": [
 "embedded-fpga",
 4
@@ -3455,17 +3789,8 @@
 "w": "6",
 "t": "LAB 6: FSM: TRAFFIC LIGHT CONTROLLER.",
 "k": "practical",
-"id": "a85e406553cd",
-"L": [
-"embedded-fpga",
-5
-]
-},
-{
-"w": "7",
-"t": "FSMs: Moore vs. Mealy.",
-"k": "theoretical",
-"id": "45fb7c8b91df",
+"id": "ae5273c5a889",
+"x": "a85e406553cd",
 "L": [
 "embedded-fpga",
 5
@@ -3475,17 +3800,30 @@
 "w": "7",
 "t": "LAB 7: ALU IN VHDL (ADD/SUB/LOGIC OPS).",
 "k": "practical",
-"id": "4d8bece8824e",
+"id": "843aa0625caa",
+"x": "4d8bece8824e",
 "L": [
 "embedded-fpga",
 3
 ]
 },
 {
+"w": "7",
+"t": "FSMs: Moore vs. Mealy.",
+"k": "theoretical",
+"id": "9affccc98fd1",
+"x": "45fb7c8b91df",
+"L": [
+"embedded-fpga",
+5
+]
+},
+{
 "w": "8",
 "t": "ARITHMETIC CIRCUITS: ADDERS, MULTIPLIERS.",
 "k": "theoretical",
-"id": "49e1f11cbe07",
+"id": "51871c018fe3",
+"x": "49e1f11cbe07",
 "L": [
 "embedded-fpga",
 3
@@ -3495,17 +3833,8 @@
 "w": "8",
 "t": "LAB 8: IMPLEMENT MEMORY (RAM/ROM).",
 "k": "practical",
-"id": "a19d731a2ed8",
-"L": [
-"embedded-fpga",
-1
-]
-},
-{
-"w": "9",
-"t": "FPGA Memory: Block RAM, FIFOs.",
-"k": "theoretical",
-"id": "4617ab0ffdee",
+"id": "d55da7d0cdba",
+"x": "a19d731a2ed8",
 "L": [
 "embedded-fpga",
 1
@@ -3515,17 +3844,30 @@
 "w": "9",
 "t": "LAB 9: GPIO: SWITCHES & LED CONTROL.",
 "k": "practical",
-"id": "4f791a4545a5",
+"id": "752afd5df33d",
+"x": "4f791a4545a5",
 "L": [
 "embedded-fpga",
 7
 ]
 },
 {
+"w": "9",
+"t": "FPGA Memory: Block RAM, FIFOs.",
+"k": "theoretical",
+"id": "92abf8e5da4f",
+"x": "4617ab0ffdee",
+"L": [
+"embedded-fpga",
+1
+]
+},
+{
 "w": "10",
 "t": "I/O SYSTEMS: GPIO, LEDS, SWITCHES.",
 "k": "theoretical",
-"id": "95826990f8b2",
+"id": "7989a259f7c3",
+"x": "95826990f8b2",
 "L": [
 "embedded-fpga",
 7
@@ -3535,17 +3877,8 @@
 "w": "10",
 "t": "LAB 10: CLOCK DIVIDER DESIGN & FREQUENCY MEASUREMENT.",
 "k": "practical",
-"id": "ceab0455c74d",
-"L": [
-"embedded-fpga",
-7
-]
-},
-{
-"w": "11",
-"t": "TIMERS & CLOCKS: PLLS, DIVIDERS.",
-"k": "theoretical",
-"id": "8c6af4b8b627",
+"id": "a4f60f0b0394",
+"x": "ceab0455c74d",
 "L": [
 "embedded-fpga",
 7
@@ -3555,7 +3888,19 @@
 "w": "11",
 "t": "LAB 11: IMPLEMENT UART IN VHDL.",
 "k": "practical",
-"id": "7249eae5c21c",
+"id": "00fd1924e764",
+"x": "7249eae5c21c",
+"L": [
+"embedded-fpga",
+7
+]
+},
+{
+"w": "11",
+"t": "TIMERS & CLOCKS: PLLS, DIVIDERS.",
+"k": "theoretical",
+"id": "720f3811e587",
+"x": "8c6af4b8b627",
 "L": [
 "embedded-fpga",
 7
@@ -3565,7 +3910,8 @@
 "w": "12",
 "t": "Communication Interfaces: UART, I2C, SPI.",
 "k": "theoretical",
-"id": "c01104ed845c",
+"id": "50a1a8d8a986",
+"x": "c01104ed845c",
 "L": [
 "embedded-fpga",
 7
@@ -3575,17 +3921,8 @@
 "w": "12",
 "t": "LAB 12: IMPLEMENT SPI/I2C PROTOCOL LOGIC.",
 "k": "practical",
-"id": "37d6c1a22d6d",
-"L": [
-"embedded-fpga",
-7
-]
-},
-{
-"w": "13",
-"t": "SYSTEM-LEVEL DESIGN: SOFT PROCESSORS (MICROBLAZE).",
-"k": "theoretical",
-"id": "ae9bc090593c",
+"id": "72da3dccf73c",
+"x": "37d6c1a22d6d",
 "L": [
 "embedded-fpga",
 7
@@ -3595,7 +3932,19 @@
 "w": "13",
 "t": "LAB 13: INTEGRATE A SOFT-CORE PROCESSOR (MICROBLAZE).",
 "k": "practical",
-"id": "c6d821300db2",
+"id": "9d019ecac857",
+"x": "c6d821300db2",
+"L": [
+"embedded-fpga",
+7
+]
+},
+{
+"w": "13",
+"t": "SYSTEM-LEVEL DESIGN: SOFT PROCESSORS (MICROBLAZE).",
+"k": "theoretical",
+"id": "cd9d872f5577",
+"x": "ae9bc090593c",
 "L": [
 "embedded-fpga",
 7
@@ -3605,7 +3954,8 @@
 "w": "14",
 "t": "HW/SW CO-DESIGN: FPGA ACCELERATORS IN IOT.",
 "k": "theoretical",
-"id": "372fd17f9ae3",
+"id": "0dbd52e65873",
+"x": "372fd17f9ae3",
 "L": [
 "embedded-fpga",
 7
@@ -3615,7 +3965,8 @@
 "w": "14",
 "t": "LAB 14: CO-DESIGN TASK: ACCELERATE MATRIX MULTIPLICATION WITH FPGA.",
 "k": "practical",
-"id": "6d7daa4cde39",
+"id": "61210d76f2ad",
+"x": "6d7daa4cde39",
 "L": [
 "embedded-fpga",
 7
@@ -3623,19 +3974,21 @@
 },
 {
 "w": "15",
+"t": "LAB 15: REVIEW",
+"k": "practical",
+"id": "0dd627d52254",
+"x": "875daefad9f0"
+},
+{
+"w": "15",
 "t": "CASE STUDIES: FPGA IN IOT, AI, 5G.",
 "k": "theoretical",
-"id": "f48bfa2ff8f6",
+"id": "dceb367af4ba",
+"x": "f48bfa2ff8f6",
 "L": [
 "embedded-fpga",
 0
 ]
-},
-{
-"w": "15",
-"t": "LAB 15: REVIEW",
-"k": "practical",
-"id": "875daefad9f0"
 }
 ],
 "lessons": [
@@ -3655,13 +4008,14 @@
 "oid": "f0ff7a97-2fbd-5c24-abf4-01ffed8ba6b3",
 "period": "",
 "source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "151",
+"page": "152",
 "weeks": [
 {
 "w": "1",
 "t": "Introduction to Wireless Sensor Networks: Definition, characteristics, applications.",
 "k": "theoretical",
-"id": "6bfcd6c1cc34",
+"id": "79dc429c5c65",
+"x": "6bfcd6c1cc34",
 "L": [
 "wireless-sensor-networks",
 0
@@ -3671,7 +4025,8 @@
 "w": "1",
 "t": "Lab 1: \"Hello, World!\" of WSNs: Setup, transmit/receive \"Hello\" message.",
 "k": "practical",
-"id": "99b02e604980",
+"id": "bd73ee64c111",
+"x": "99b02e604980",
 "L": [
 "wireless-sensor-networks",
 0
@@ -3681,7 +4036,8 @@
 "w": "2",
 "t": "WSN Architecture and Node Design: Sensor node components, gateways, network architectures.",
 "k": "theoretical",
-"id": "8d4876b56580",
+"id": "3a4d71ef9bce",
+"x": "8d4876b56580",
 "L": [
 "wireless-sensor-networks",
 0
@@ -3691,53 +4047,48 @@
 "w": "2",
 "t": "Lab 2: Sensor Data Acquisition: Interface DHT22, read/transmit data.",
 "k": "practical",
-"id": "00db00a080cc"
+"id": "d538c74ddc69",
+"x": "00db00a080cc"
+},
+{
+"w": "3",
+"t": "Lab 3: Building a Simple Star Network: Central receiver, multiple end devices.",
+"k": "practical",
+"id": "a761e6841fd6",
+"x": "1203c3a37401",
+"L": [
+"wireless-sensor-networks",
+3
+]
 },
 {
 "w": "3",
 "t": "Physical and Link Layer Fundamentals: RF basics, modulation, IEEE 802.15.4.",
 "k": "theoretical",
-"id": "10bacd506ed5",
+"id": "ec43c86e9496",
+"x": "10bacd506ed5",
 "L": [
 "wireless-sensor-networks",
 2
 ]
 },
 {
-"w": "3",
-"t": "Lab 3: Building a Simple Star Network: Central receiver, multiple end devices.",
-"k": "practical",
-"id": "1203c3a37401",
-"L": [
-"wireless-sensor-networks",
-3
-]
-},
-{
-"w": "4",
-"t": "Network Topologies and Routing Protocols I: Topologies, proactive/reactive routing, flooding.",
-"k": "theoretical",
-"id": "8d2208eb062b",
-"L": [
-"wireless-sensor-networks",
-3
-]
-},
-{
 "w": "4",
 "t": "Lab 4: Low-Power Operation with Sleep Modes: Deep sleep, current measurement.",
 "k": "practical",
-"id": "a591d084972b",
+"id": "4a30c617a648",
+"x": "a591d084972b",
 "L": [
 "wireless-sensor-networks",
 1
 ]
 },
 {
-"w": "5",
-"t": "Network Topologies and Routing Protocols II: Energy-efficient, data-centric, hierarchical routing.",
+"w": "4",
+"t": "Network Topologies and Routing Protocols I: Topologies, proactive/reactive routing, flooding.",
 "k": "theoretical",
-"id": "57e48d67c973",
+"id": "ccbbf922a18b",
+"x": "8d2208eb062b",
 "L": [
 "wireless-sensor-networks",
 3
@@ -3747,17 +4098,30 @@
 "w": "5",
 "t": "Lab 5: Introduction to Zigbee with XBee Modules: XCTU configuration, point-to-point link.",
 "k": "practical",
-"id": "ee262e3ef4d6",
+"id": "9be922c3757b",
+"x": "ee262e3ef4d6",
 "L": [
 "iot-networks-protocols",
 2
 ]
 },
 {
+"w": "5",
+"t": "Network Topologies and Routing Protocols II: Energy-efficient, data-centric, hierarchical routing.",
+"k": "theoretical",
+"id": "c45928fb7d4d",
+"x": "57e48d67c973",
+"L": [
+"wireless-sensor-networks",
+3
+]
+},
+{
 "w": "6",
 "t": "Zigbee and WirelessHART: Protocol stack, device roles, network formation.",
 "k": "theoretical",
-"id": "bce4f2844632",
+"id": "0b6a713041ef",
+"x": "bce4f2844632",
 "L": [
 "wireless-sensor-networks",
 3
@@ -3767,57 +4131,63 @@
 "w": "6",
 "t": "Lab 6: Creating a Zigbee Mesh Network: Multi-hop communication.",
 "k": "practical",
-"id": "6339a232ac53",
+"id": "ef67722a5946",
+"x": "6339a232ac53",
 "L": [
 "wireless-sensor-networks",
 3
-]
-},
-{
-"w": "7",
-"t": "Low-Power Wide Area Networks (LPWAN): Characteristics, LoRaWAN, NB-IoT, Sigfox.",
-"k": "theoretical",
-"id": "ae7b9fc2c719",
-"L": [
-"iot-networks-protocols",
-1
 ]
 },
 {
 "w": "7",
 "t": "Lab 7: Data Logging and Visualization: CSV logging, Python/Matplotlib plotting.",
 "k": "practical",
-"id": "6838abaf100f",
+"id": "29bfb4857626",
+"x": "6838abaf100f",
 "L": [
 "wireless-sensor-networks",
 7
 ]
 },
 {
-"w": "8",
-"t": "Medium Access Control (MAC) Protocols: Contention-based, schedule-based, hybrid.",
+"w": "7",
+"t": "Low-Power Wide Area Networks (LPWAN): Characteristics, LoRaWAN, NB-IoT, Sigfox.",
 "k": "theoretical",
-"id": "88b4cc64f34f",
+"id": "d44a39f34a0e",
+"x": "ae7b9fc2c719",
 "L": [
-"wireless-sensor-networks",
-2
+"iot-networks-protocols",
+1
 ]
 },
 {
 "w": "8",
 "t": "Lab 8: Implementing a Simple Routing Protocol: Flooding protocol, PDR/latency.",
 "k": "practical",
-"id": "c2bf1163ebae",
+"id": "3426d2f01fa3",
+"x": "c2bf1163ebae",
 "L": [
 "wireless-sensor-networks",
 3
 ]
 },
 {
+"w": "8",
+"t": "Medium Access Control (MAC) Protocols: Contention-based, schedule-based, hybrid.",
+"k": "theoretical",
+"id": "b8a6e192e72f",
+"x": "88b4cc64f34f",
+"L": [
+"wireless-sensor-networks",
+2
+]
+},
+{
 "w": "9",
 "t": "Transport Layer and Quality of Service (QoS): Challenges, reliability, congestion control, metrics.",
 "k": "theoretical",
-"id": "201157fcbeda",
+"id": "c246f54ce697",
+"x": "201157fcbeda",
 "L": [
 "wireless-sensor-networks",
 4
@@ -3827,7 +4197,8 @@
 "w": "9",
 "t": "Lab 9: Localization Experiment: Centroid algorithm, position estimation.",
 "k": "practical",
-"id": "37ee12c385c3",
+"id": "ea9f179e85dc",
+"x": "37ee12c385c3",
 "L": [
 "wireless-sensor-networks",
 5
@@ -3835,29 +4206,32 @@
 },
 {
 "w": "10",
-"t": "Operating Systems and Middleware: TinyOS, Contiki, event-driven model, data aggregation.",
-"k": "theoretical",
-"id": "51bc02a15955",
-"L": [
-"wireless-sensor-networks",
-7
-]
-},
-{
-"w": "10",
 "t": "Lab 10: LPWAN with LoRa: Long-range data transmission, packet loss.",
 "k": "practical",
-"id": "b51b599d6c57",
+"id": "0178e5ccd950",
+"x": "b51b599d6c57",
 "L": [
 "wireless-sensor-networks",
 3
 ]
 },
 {
+"w": "10",
+"t": "Operating Systems and Middleware: TinyOS, Contiki, event-driven model, data aggregation.",
+"k": "theoretical",
+"id": "dbcffd2467f4",
+"x": "51bc02a15955",
+"L": [
+"wireless-sensor-networks",
+7
+]
+},
+{
 "w": "11",
 "t": "Data Management and Aggregation: In-network processing, data fusion, storage.",
 "k": "theoretical",
-"id": "583f8f01684e",
+"id": "a5971ed9695b",
+"x": "583f8f01684e",
 "L": [
 "wireless-sensor-networks",
 6
@@ -3867,7 +4241,8 @@
 "w": "11",
 "t": "Lab 11: Time Synchronization: Sender-receiver protocol, clock drift.",
 "k": "practical",
-"id": "90bc29dbd071",
+"id": "cf8501087978",
+"x": "90bc29dbd071",
 "L": [
 "wireless-sensor-networks",
 5
@@ -3877,7 +4252,8 @@
 "w": "12",
 "t": "Localization and Synchronization: Location algorithms, time synchronization protocols.",
 "k": "theoretical",
-"id": "2dae14675ecf",
+"id": "12bfe4d15e9b",
+"x": "2dae14675ecf",
 "L": [
 "wireless-sensor-networks",
 5
@@ -3887,7 +4263,8 @@
 "w": "12",
 "t": "Lab 12: Basic Security Implementation: AES-128 encryption/decryption.",
 "k": "practical",
-"id": "dc36f3452cbe",
+"id": "824194a1f5b5",
+"x": "dc36f3452cbe",
 "L": [
 "wireless-sensor-networks",
 6
@@ -3897,7 +4274,8 @@
 "w": "13",
 "t": "WSN Security I: Threat model, security goals, cryptography.",
 "k": "theoretical",
-"id": "f559906d82b5",
+"id": "71929565eb91",
+"x": "f559906d82b5",
 "L": [
 "wireless-sensor-networks",
 6
@@ -3907,7 +4285,8 @@
 "w": "13",
 "t": "Lab 13: Middleware with Node-RED: Raspberry Pi gateway, web dashboard.",
 "k": "practical",
-"id": "a11140e899d6",
+"id": "fb4e0f1654bb",
+"x": "a11140e899d6",
 "L": [
 "wireless-sensor-networks",
 7
@@ -3915,35 +4294,39 @@
 },
 {
 "w": "14",
+"t": "Lab 14: Review",
+"k": "practical",
+"id": "0a3a358a70bb",
+"x": "354e7d5858e7"
+},
+{
+"w": "14",
 "t": "WSN Security II: Key management, secure routing, jamming.",
 "k": "theoretical",
-"id": "3455b2abd70c",
+"id": "97c0d01d8022",
+"x": "3455b2abd70c",
 "L": [
 "wireless-sensor-networks",
 6
 ]
 },
 {
-"w": "14",
-"t": "Lab 14: Review",
+"w": "15",
+"t": "Lab 15: Review",
 "k": "practical",
-"id": "354e7d5858e7"
+"id": "6aac9a3b1a26",
+"x": "057dbe799dbb"
 },
 {
 "w": "15",
 "t": "WSN Applications and Future Trends: Case studies, sensor-cloud, energy harvesting, AI.",
 "k": "theoretical",
-"id": "5a49704dfdf0",
+"id": "f773fc149bdb",
+"x": "5a49704dfdf0",
 "L": [
 "wireless-sensor-networks",
 0
 ]
-},
-{
-"w": "15",
-"t": "Lab 15: Review",
-"k": "practical",
-"id": "057dbe799dbb"
 }
 ],
 "lessons": [

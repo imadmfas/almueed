@@ -16,3 +16,6 @@
 - `data/passages.json` يُبنى آليًّا من `data/courses/` بالأمر `python3 tools/build_passages.py` (ويستدعيه المستورد تلقائيًّا)؛ أعد بناءه بعد كل شرح جديد.
 - `data/quality.json` يُبنى بالأمر `python3 tools/audit_content.py` (ويستدعيه المستورد). الحالة الآلية لا تتجاوز «فُحص آليًّا»؛ المراجعة الأكاديمية تُسجَّل يدويًّا في `data/source/reviews.json`.
 - `assets/js/life.js` يُستورد في `app.js` برقم الإصدار نفسه.
+- **مزامنة المناهج آلية**: لا تستورد يدويًّا. المجمِّع (ويندوز) يدفع لقطة إلى فرع `curriculum-sync` عبر `tools/sync/windows/SYNC_TO_ALMUEED.bat`، وGitHub Actions (`.github/workflows/curriculum-sync.yml`) يطبقها بـ `tools/sync/apply.py`. بعد تعديل `lesson-links.json` أو أسماء المقررات أو الشروح: `python3 tools/sync/apply.py --rebuild` (يرفض أي تعديل يفك ربط شرح قائم). التراجع: `--rollback <snapshot_id>`، والسجل: `--list`.
+- معرّفات المفردات والبرامج ثابتة من المجمِّع؛ المعرّفات القديمة محفوظة (`x` للمفردة، `alias` للبرنامج) ويرحّل `learn.js` تقدم الطلبة تلقائيًّا. لا تحذفها.
+- `data/syllabi/` و`sync/` بيانات رسمية تُنقل بنصها، فهي مستثناة من فحص الألفاظ.

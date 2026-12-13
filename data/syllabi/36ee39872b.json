@@ -1,0 +1,1319 @@
+{
+"id": "36ee39872b",
+"alias": [
+"116aa30589"
+],
+"university": "كلية الرافدين الجامعة",
+"college": "كلية الهندسة والتقنيات الهندسية",
+"department": "هندسة تقنيات ميكانيك القوى",
+"year": "2025-2026",
+"courses": [
+{
+"name": "الرسم الهندسي",
+"nameEn": "Engineering Drawing",
+"code": "MPAC101",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "6ff3eddb-8068-5a35-be6b-dddd8fe2249e",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "47",
+"weeks": [
+{
+"w": "1",
+"t": "Define the Engineering Drawing, tools, types of drawing sheets, and types of lines",
+"k": "practical",
+"id": "75169883754a",
+"x": "26dcc31ac504"
+},
+{
+"w": "2",
+"t": "Introduction to AutoCAD and learning how to use the program interface",
+"k": "practical",
+"id": "8faa41aa50ac",
+"x": "8eabca4c542a"
+},
+{
+"w": "3",
+"t": "Learning how to use Draw toolbar and its content",
+"k": "practical",
+"id": "ddff85778154",
+"x": "15083c1dfa40"
+},
+{
+"w": "4",
+"t": "Learning how to use Draw toolbar and its content",
+"k": "practical",
+"id": "178a5244e4ca",
+"x": "6ae7c93069f9"
+},
+{
+"w": "5",
+"t": "Learning how to use modify toolbar and its content",
+"k": "practical",
+"id": "545619cfaca8",
+"x": "6e5064aa8fb0"
+},
+{
+"w": "6",
+"t": "Learning how to use dimension toolbar and its content and draw 2D exercises",
+"k": "practical",
+"id": "16f5e4b14c23",
+"x": "4a67c7ad3e37",
+"L": [
+"engineering-drawing-autocad",
+4
+]
+},
+{
+"w": "7",
+"t": "Theory of projection, Theory of projection 1st angle",
+"k": "practical",
+"id": "dcbe1fd189bf",
+"x": "193badf4daf2"
+},
+{
+"w": "8",
+"t": "Find the 3rd project view from 2 views",
+"k": "practical",
+"id": "2f867d77c6be",
+"x": "df1e804ab4fc"
+},
+{
+"w": "9",
+"t": "Theory of projection 3rd angle",
+"k": "practical",
+"id": "aadf1280b2e7",
+"x": "b3d8d5304343"
+},
+{
+"w": "10",
+"t": "Drawing the three projection views",
+"k": "practical",
+"id": "c7be8355521f",
+"x": "b384551143b8"
+},
+{
+"w": "11",
+"t": "Theory of Section",
+"k": "practical",
+"id": "064868f0e481",
+"x": "fa956f923fd5"
+},
+{
+"w": "12",
+"t": "Drawing the three Section views",
+"k": "practical",
+"id": "cdb44683b4cc",
+"x": "3e74b7b1f3bb"
+},
+{
+"w": "13",
+"t": "Learning 3D interface in AutoCAD",
+"k": "practical",
+"id": "b4bac6fc28ac",
+"x": "9bb2fec8262c"
+},
+{
+"w": "14",
+"t": "3D tools, 3D exercises",
+"k": "practical",
+"id": "a1e3f5489854",
+"x": "fe292e59cf7c"
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
+}
+]
+},
+{
+"name": "الرياضيات",
+"nameEn": "Mathematics",
+"code": "MPAC100",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "4b96ab4e-b03e-5998-b7cf-1abc1f372e4b",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "43",
+"weeks": [
+{
+"w": "1",
+"t": "Determinants, properties,Grammar’s rule, application of determinant",
+"k": "theoretical",
+"id": "55307a54fd45",
+"x": "7c83f1dd7318"
+},
+{
+"w": "2",
+"t": "Vectors, vectors in space, unit vector,Scalar product, vector product",
+"k": "theoretical",
+"id": "3f72507abf21",
+"x": "edd2da417f59"
+},
+{
+"w": "3",
+"t": "Trigonometric functions& relation,Graphing of functions, Trigonometric equations",
+"k": "theoretical",
+"id": "f64e97b1563c",
+"x": "114a4ac6fe92",
+"L": [
+"eng-math1",
+6
+]
+},
+{
+"w": "4",
+"t": "Function of limits, Algebraic limit,Trigonometric limit, Infinity as limit",
+"k": "theoretical",
+"id": "27d4728c97d3",
+"x": "d22d737faddb",
+"L": [
+"eng-math1",
+1
+]
+},
+{
+"w": "5",
+"t": "Derivative rule, Algebraic& Trigonometric derivative ,Chain rule, velocity& acceleration",
+"k": "theoretical",
+"id": "3f80364edf73",
+"x": "53183e1bfd43",
+"L": [
+"eng-math1",
+2
+]
+},
+{
+"w": "6",
+"t": "Inverse trigonometric functions& its derivative , Logarithm& Exponential functions& its derivative",
+"k": "theoretical",
+"id": "51a7bd1a80c9",
+"x": "3c132db87b37",
+"L": [
+"eng-math1",
+6
+]
+},
+{
+"w": "7",
+"t": "Hyperbolic functions& its derivative, Inverse hyperbolic functions& its derivative",
+"k": "theoretical",
+"id": "abbbab04424a",
+"x": "6d0f2e1d5ea1",
+"L": [
+"eng-math1",
+2
+]
+},
+{
+"w": "8",
+"t": "Integration, integrals of trigonometric& inverse functions , Integrals of logarithm& Exponential functions",
+"k": "theoretical",
+"id": "703f476f609e",
+"x": "1512f042661b",
+"L": [
+"eng-math1",
+0
+]
+},
+{
+"w": "9",
+"t": "Integrals of logarithm& Exponential functions, Integrals of hyperbolic functions& its derivative,L’Hopitals’s rules",
+"k": "theoretical",
+"id": "afaedb54adf9",
+"x": "e47cbe223880",
+"L": [
+"eng-math1",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English 1",
+"code": "MTU1002",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "e013b21b-19c3-5328-875e-f23f3b3c7192",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "57",
+"weeks": [
+{
+"w": "1",
+"t": "Parts of speech, vocabulary and comprehension",
+"k": "theoretical",
+"id": "8000da649ee2",
+"x": "4a1e85fe4d82",
+"L": [
+"english",
+2
+]
+},
+{
+"w": "2",
+"t": "Verb to be, present simple, vocabulary and comprehension.",
+"k": "theoretical",
+"id": "6efd94afd658",
+"x": "000e2dcdd3ab",
+"L": [
+"english",
+1
+]
+},
+{
+"w": "3",
+"t": "Possessive adjective, possessives, verb to have, verb to do, vocabulary and comprehension.",
+"k": "theoretical",
+"id": "f6351849f452",
+"x": "114ed609dcd5",
+"L": [
+"english",
+0
+]
+},
+{
+"w": "4",
+"t": "Definite Indefinite articles, pronouns, subject, object,",
+"k": "theoretical",
+"id": "3c00c9e2df1f",
+"x": "6078462c5622"
+},
+{
+"w": "5",
+"t": "This and that, expletive there, prepositions, vocabulary and comprehension",
+"k": "theoretical",
+"id": "44f3445a5a41",
+"x": "61426e136aa2",
+"L": [
+"english",
+2
+]
+},
+{
+"w": "6",
+"t": "Plurals, , expressions of quantity, , vocabulary and comprehension",
+"k": "theoretical",
+"id": "5d9352ce4d18",
+"x": "2a3a316356f2",
+"L": [
+"english",
+2
+]
+},
+{
+"w": "7",
+"t": "Simple past, modal verbs, auxiliary verbs,",
+"k": "theoretical",
+"id": "f01a83665516",
+"x": "ab1e8e8d0edc"
+},
+{
+"w": "8",
+"t": "Question words, asking questions, vocabulary and comprehension.",
+"k": "theoretical",
+"id": "da85d86784ee",
+"x": "a6e24ad2eaf1",
+"L": [
+"english",
+2
+]
+},
+{
+"w": "9",
+"t": "Negative and interrogative, I would like and I like, vocabulary and comprehension.",
+"k": "theoretical",
+"id": "288de95b25eb",
+"x": "8333f60de896",
+"L": [
+"english",
+2
+]
+},
+{
+"w": "10",
+"t": "Writing a composition, punctuation, vocabulary and comprehension.",
+"k": "theoretical",
+"id": "837e00afed3a",
+"x": "e23cd59a8bca",
+"L": [
+"english",
+2
+]
+},
+{
+"w": "11",
+"t": "Present continues, vocabulary and comprehension",
+"k": "theoretical",
+"id": "b38966536c1b",
+"x": "4ca15e7fc65a",
+"L": [
+"english",
+2
+]
+},
+{
+"w": "12",
+"t": "Types of questions, (yes -no) questions and (wh) questions",
+"k": "theoretical",
+"id": "7d69ede00253",
+"x": "37730b350a24"
+},
+{
+"w": "13",
+"t": "Simple past, vocabulary and comprehension",
+"k": "theoretical",
+"id": "1c4cfb9d73a8",
+"x": "61147ed1d6dc",
+"L": [
+"english",
+2
+]
+},
+{
+"w": "14",
+"t": "Simple past, revision",
+"k": "theoretical",
+"id": "a223c7b283a2",
+"x": "a7d9d095f770"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
+}
+]
+},
+{
+"name": "المواد الهندسية",
+"nameEn": "Engineering Materials",
+"code": "MPAC103",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "4dd4ef4b-fd72-5fb3-bb45-c976209a8d54",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "54",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to engineering material science and needs of engineering materials study",
+"k": "theoretical",
+"id": "52c4e712d4b8",
+"x": "6e2b8322639e"
+},
+{
+"w": "2",
+"t": "Classification of materials",
+"k": "theoretical",
+"id": "5adb0b394b53",
+"x": "ceddd15da6c3"
+},
+{
+"w": "3",
+"t": "Ionic bond, inter-atomic distance attraction forces between atoms, coordination number, covalent bond, and Metallic bond.",
+"k": "theoretical",
+"id": "c85336c56f45",
+"x": "dc35d770b3bc"
+},
+{
+"w": "4",
+"t": "Crystal structure system ,examples and diagrams with definitions",
+"k": "theoretical",
+"id": "2666a9c88155",
+"x": "70a526db40f1"
+},
+{
+"w": "5",
+"t": "Previous lattice, packing factor",
+"k": "theoretical",
+"id": "81a9247dc82d",
+"x": "a7958a0a0686"
+},
+{
+"w": "6",
+"t": "Definition of alloys, binary alloys, phase diagrams (equilibrium thermal diagrams), eutectic; solid solution",
+"k": "theoretical",
+"id": "95721092ca5f",
+"x": "01ff3f9435f8"
+},
+{
+"w": "7",
+"t": "solid solution and combination type diagram, Iron-carbon face diagram",
+"k": "theoretical",
+"id": "33acfc07a48c",
+"x": "3608694049a9"
+},
+{
+"w": "8",
+"t": "Iron-carbon cooling curve, phases, reactions, and multi phases",
+"k": "theoretical",
+"id": "d0ca0a810c97",
+"x": "3c5cdfbe6e25"
+},
+{
+"w": "9",
+"t": "Types of thermal equilibrium diagrams",
+"k": "theoretical",
+"id": "5775b80e65b8",
+"x": "a60696829ee2"
+},
+{
+"w": "10",
+"t": "Mechanical test and some types",
+"k": "theoretical",
+"id": "853ff6bbc010",
+"x": "cb5c23b5f7ef"
+},
+{
+"w": "11",
+"t": "Corrosion and types of corrosion",
+"k": "theoretical",
+"id": "f1cc7381967b",
+"x": "72882bb4b217"
+},
+{
+"w": "12",
+"t": "Composite material",
+"k": "theoretical",
+"id": "bf84921e04df",
+"x": "d40882c255eb"
+}
+]
+},
+{
+"name": "الورش الهندسية",
+"nameEn": "Workshops",
+"code": "MPAC102",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "f5d1b054-a24b-5588-96b8-5f7f971ecb32",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "50",
+"weeks": [
+{
+"w": "1",
+"t": "Casting of metals and their importance - Purpose of using castings in industry - Contents of the foundry unit - Industrial safety reserves in the foundry - Forming a sand mold for a one- piece model - Sands of molds and hearts: types, sources and properties - Additives, mixing processes and adjusting ingredients - Use of sand mixer - Handling of improvised sand - Sand",
+"k": "theoretical",
+"id": "478c463f9ded",
+"x": "c4f84bc3582d"
+}
+],
+"lessons": [
+{
+"id": "engineering-workshops",
+"title": "الورش الهندسية"
+}
+]
+},
+{
+"name": "الثرموداينمك 1",
+"nameEn": "Thermodynamics 1",
+"code": "MPAC109",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "d2214e34-cca4-50f2-9a3e-ed50130cc937",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "69",
+"weeks": [
+{
+"w": "1",
+"t": "Measurement and instruments",
+"k": "practical",
+"id": "086f7363c0f2",
+"x": "1bf05971bc27"
+},
+{
+"w": "1",
+"t": "Introductions, references, units, pressure, force, work, Temperature, unit of temperature and conversion, temperature measurements. Zeorith law of Thermodynamics. Energy, types of energy, positional, kinetic, internal and flow energy energies. Heat and work, power, enthalpy.",
+"k": "theoretical",
+"id": "ef8f0255d40a",
+"x": "396b05f4d486"
+},
+{
+"w": "2",
+"t": "First law of thermodynamics, Steady flow energy equation for open system, non-flow energy equation Transient state,",
+"k": "theoretical",
+"id": "1602b93381c4",
+"x": "7491d1d6ca03"
+},
+{
+"w": "2",
+"t": "Types of temperature measurements",
+"k": "practical",
+"id": "57eb58d72cd3",
+"x": "ede8f9bcc8e8"
+},
+{
+"w": "3",
+"t": "Measuring the velocity of air",
+"k": "practical",
+"id": "66e3fd9234ef",
+"x": "ceb015ff2762"
+},
+{
+"w": "3",
+"t": "Ideal gas, Boyle’s law and Charles law and equation of state, Specific heat at constant pressure and constant volume, Closed system processes using ideal gas. Isometric and isobaric processes",
+"k": "theoretical",
+"id": "dac8ea7ce04e",
+"x": "933fa3ffb5a0"
+},
+{
+"w": "4",
+"t": "Isothermal and adiabatic processes, Polytropic processes, Control volume processes",
+"k": "theoretical",
+"id": "5c2671f57b1e",
+"x": "988a01d28b38"
+},
+{
+"w": "4",
+"t": "Calibration of thermocouple",
+"k": "practical",
+"id": "81194a7ed517",
+"x": "643b6f0fdc6b"
+},
+{
+"w": "5",
+"t": "Joule experiment",
+"k": "practical",
+"id": "3353d6401534",
+"x": "b55650f7cca8"
+},
+{
+"w": "5",
+"t": "Vapour, phase of substance, Phase change curve on P-V diagram. Dryness fraction, liquid and vapour lines, wet vapour",
+"k": "theoretical",
+"id": "4e667b5b200c",
+"x": "a26e2f405360"
+},
+{
+"w": "6",
+"t": "Boyle Experiment",
+"k": "practical",
+"id": "dd0e64025969",
+"x": "3c9f8a6049d8"
+},
+{
+"w": "6",
+"t": "Steam tables and Examples on steam tables, Super-heated vapour, tables of super-heated tables",
+"k": "theoretical",
+"id": "e6c9596355c2",
+"x": "3dc09a6b5d30"
+},
+{
+"w": "7",
+"t": "Processes using two phase system, processes on P-V diagram, Irreversible processes Closed system, Second law of thermodynamics, heat engine, heat pump",
+"k": "theoretical",
+"id": "1e4c4882472b",
+"x": "4950213c162c"
+},
+{
+"w": "7",
+"t": "Measuring of C.V of fuel",
+"k": "practical",
+"id": "ee512462dd1a",
+"x": "3314df721920"
+},
+{
+"w": "8",
+"t": "Carnot cycle and reversed Carnot cycle. Irreversible and reversible processes",
+"k": "theoretical",
+"id": "3c495add4615",
+"x": "c08fca76177c"
+},
+{
+"w": "8",
+"t": "Measuring specific heats",
+"k": "practical",
+"id": "52f97e9e9a8e",
+"x": "ef7ba5d8a3d6"
+},
+{
+"w": "9",
+"t": "Clausius in equality for second law, Entropy on T-S and entropy calculations.",
+"k": "theoretical",
+"id": "19310d2ce39d",
+"x": "bf5b2659bc28"
+},
+{
+"w": "9",
+"t": "Finding the law of expansion",
+"k": "practical",
+"id": "5d7f6642d1f0",
+"x": "3ce008569727"
+},
+{
+"w": "10",
+"t": "Entropy for vapour, Entropy for system and surroundings, Isentropic efficiency",
+"k": "theoretical",
+"id": "02ffbdae7b74",
+"x": "f4d2b861387c"
+},
+{
+"w": "10",
+"t": "Measuring the latent heat of evaporation",
+"k": "practical",
+"id": "e0590f8762e9",
+"x": "c52e82eb2d4e"
+},
+{
+"w": "11",
+"t": "Air standard cycle, Otto cycle. Diesel and Dual cycles",
+"k": "theoretical",
+"id": "c507d9dba5d1",
+"x": "d131e8baa911"
+},
+{
+"w": "11",
+"t": "Heat pump",
+"k": "practical",
+"id": "ffdc67a7d8f7",
+"x": "25f6d20a0692"
+},
+{
+"w": "12",
+"t": "Steam power plants- Rankin Cycle, Rankin Cycle with superheated. Modified Rankin Cycle",
+"k": "theoretical",
+"id": "366b8273a63b",
+"x": "622a0f4c480f"
+},
+{
+"w": "12",
+"t": "finding of the degree of superheating",
+"k": "practical",
+"id": "f01621899171",
+"x": "455414efef1d"
+},
+{
+"w": "13",
+"t": "Modification on Carnot to use as vapour compression cycle. Vapour compression cycle,",
+"k": "theoretical",
+"id": "acd26c19b946",
+"x": "a47492a17b38"
+},
+{
+"w": "13",
+"t": "Performance of simple compression cycle",
+"k": "practical",
+"id": "f12b1f624ad8",
+"x": "dc7a2f5fe465"
+},
+{
+"w": "14",
+"t": "Actual vapour compression cycle",
+"k": "practical",
+"id": "b4d8ece2e17d",
+"x": "10a079f59220"
+},
+{
+"w": "14",
+"t": "Combustion, combustion equations, equilibrium of combustion equation. Volumetric analysis on combustion process",
+"k": "theoretical",
+"id": "b7b5db4549a7",
+"x": "4ffbeb4bb3d7"
+}
+]
+},
+{
+"name": "اللغة العربية 1",
+"nameEn": "Arabic 1",
+"code": "MTU1001",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "88006e23-fb89-5b1b-81bb-5df12280e812",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "76",
+"weeks": [
+{
+"w": "1",
+"t": "ةّيوغللا ءاطخلاأ موهفم - ةحوتفملا ءاتلاو ةطوبرملا ءاتلا ةباتك دعاوق -",
+"k": "theoretical",
+"id": "299518a38920",
+"x": "a75168a66d97"
+},
+{
+"w": "2",
+"t": "ةروصقملاو ةدودمملا فللاأ - ةّيرمقلاو ة يسّ مشلا فورحلا -",
+"k": "theoretical",
+"id": "d6c356d635f6",
+"x": "57ca9fdde8df"
+},
+{
+"w": "3",
+"t": "ءاظلاو داضلا",
+"k": "theoretical",
+"id": "93dfd257538d",
+"x": "f1d54f959966"
+},
+{
+"w": "4",
+"t": "ةزمهلا ةباتك: عطقلاو لصولا ةزمه - ةطسوتملا ةزمهلا - ةفرطتملا ةزمهلا -",
+"k": "theoretical",
+"id": "76f63f605516",
+"x": "c1594e846a95"
+},
+{
+"w": "5",
+"t": "ميقرتلا تاملعا",
+"k": "theoretical",
+"id": "434473355bef",
+"x": "92797ebad1ac"
+},
+{
+"w": "6",
+"t": "امهنيب قيرفتلاو لعفلاو مسلا",
+"k": "theoretical",
+"id": "f354d5595dc1",
+"x": "0ed7a8122ead"
+},
+{
+"w": "7",
+"t": "ليعافملا: هب لوعفملا - قلطملا لوعفملا - هلجل ألوعفملا - هيف لوعفملا - هعم لوعفملا -",
+"k": "theoretical",
+"id": "e4febbc2e3b9",
+"x": "9f4633977fc5"
+},
+{
+"w": "8",
+"t": "د دعلا",
+"k": "theoretical",
+"id": "2689164c4f59",
+"x": "4b3388409938"
+},
+{
+"w": "9",
+"t": "ةعئاشلا ةّيوغللا ءاطخلاأ تاقيبطت",
+"k": "theoretical",
+"id": "25da95fc7c2a",
+"x": "f6a23ec9a7ee"
+},
+{
+"w": "10",
+"t": "ةعئاشلا ةّيوغللا ءاطخلاأ تاقيبطت",
+"k": "theoretical",
+"id": "0d1f151467f5",
+"x": "29d861991788"
+},
+{
+"w": "11",
+"t": "رجلا فورح يناعم - ة قرافلا فللاأ ةدعاق - نيونتلاو نونلا ةدعاق -",
+"k": "theoretical",
+"id": "f4e27051ffe3",
+"x": "a2cb96352845"
+},
+{
+"w": "12",
+"t": "يرادلاإ باطخلل ةيلكشلا بناوجلا",
+"k": "theoretical",
+"id": "1a6a1a06f3f1",
+"x": "4f3e5741808c"
+},
+{
+"w": "13",
+"t": "ي رادلاإ باطخلا ةغل",
+"k": "theoretical",
+"id": "f30ee135d1e4",
+"x": "0197d997981c"
+},
+{
+"w": "14",
+"t": "ي رادلاإ باطخلا ةغل",
+"k": "theoretical",
+"id": "01919500dc97",
+"x": "8c12dff2c3e7"
+},
+{
+"w": "15",
+"t": "ناحتما",
+"k": "theoretical",
+"id": "a1e7c51cf282",
+"x": "d80b40e70dc8"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
+}
+]
+},
+{
+"name": "الميكانيك الهندسي",
+"nameEn": "Engineering Mechanics",
+"code": "MPAC108",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "fd9497ae-2519-558d-9ab9-3a2ec471a767",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "66",
+"weeks": [
+{
+"w": "1",
+"t": "STATIC: Basic principles in mechanics, Vector Quantities and forces Analysis (2d ,3d)",
+"k": "theoretical",
+"id": "1436f0cb79f4",
+"x": "d439075f8491"
+},
+{
+"w": "2",
+"t": "Equilibrium of a Particle (2d , 3d)",
+"k": "theoretical",
+"id": "51e0dce27c9d",
+"x": "ae77aeb61cbb"
+},
+{
+"w": "3",
+"t": "Force System Resultants: Moment of a Force Scalar Formulation/Moment of a Force-Vector Formulation",
+"k": "theoretical",
+"id": "e0f0c2c75437",
+"x": "b69181d5e3e7",
+"L": [
+"engineering-mechanics",
+2
+]
+},
+{
+"w": "4",
+"t": "Force System Resultants: Moment of a Force about a Specified Axis/Moment of a Couple",
+"k": "theoretical",
+"id": "18a7fd46a87f",
+"x": "b770ad6bde6c",
+"L": [
+"engineering-mechanics",
+2
+]
+},
+{
+"w": "5",
+"t": "Equilibrium of a Rigid Body: Conditions for Rigid Body Equilibrium/ Free-Body Diagrams/ Equations of Equilibrium",
+"k": "theoretical",
+"id": "12ca576163fc",
+"x": "01796d5f78c3",
+"L": [
+"engineering-mechanics",
+3
+]
+},
+{
+"w": "6",
+"t": "Equilibrium in three dimensions: Free-Body Diagrams/ Equations of Equilibrium",
+"k": "theoretical",
+"id": "8b751cc02080",
+"x": "9ad586e8af9c",
+"L": [
+"engineering-mechanics",
+3
+]
+},
+{
+"w": "7",
+"t": "Structural Analysis: Simple Trusses/ The Method of Joints/ Zero·Force Members",
+"k": "theoretical",
+"id": "788f882a5a05",
+"x": "60a86e4bf5ac",
+"L": [
+"engineering-mechanics",
+4
+]
+},
+{
+"w": "8",
+"t": "Structural Analysis:The Method of Sections/ Space Trusses/ Frames and Machines",
+"k": "theoretical",
+"id": "b8875f2de85c",
+"x": "6944d0e0ba8c",
+"L": [
+"engineering-mechanics",
+4
+]
+},
+{
+"w": "9",
+"t": "DYNAMICS: Kinematics of a Particle/ Rectilinear Kinematics: Continuous Motion",
+"k": "theoretical",
+"id": "a4a120e4c693",
+"x": "7d2cea0d0119"
+},
+{
+"w": "10",
+"t": "Motion of a Projectile",
+"k": "theoretical",
+"id": "e0f0ffd1048d",
+"x": "937e81d245ea"
+},
+{
+"w": "11",
+"t": "Absolute Dependent Motion Analysis of Two Particles",
+"k": "theoretical",
+"id": "fc4624a1badb",
+"x": "558e1faace82"
+},
+{
+"w": "12",
+"t": "Kinetics of a Particle: Force and Acceleration",
+"k": "theoretical",
+"id": "f5041af72845",
+"x": "295cbfa266d1",
+"L": [
+"engineering-mechanics",
+9
+]
+},
+{
+"w": "13",
+"t": "Kinetics of a Particle: Work and Energy/ The Work of a Force",
+"k": "theoretical",
+"id": "33c1731c97bd",
+"x": "7c7800b523f8",
+"L": [
+"engineering-mechanics",
+9
+]
+},
+{
+"w": "14",
+"t": "Principle of Work and Energy",
+"k": "theoretical",
+"id": "5f0df0d2a059",
+"x": "5b2e991479e4"
+}
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
+}
+]
+},
+{
+"name": "حقوق الإنسان والديمقراطية",
+"nameEn": "Humans Rights and Democracy",
+"code": "MTU1006",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "a64215d8-644d-5c4e-915b-922f0dd75c76",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "72",
+"weeks": [
+{
+"w": "1",
+"t": "▪ اهفادها . اهفيرعت . ناسنلا قوقح ▪ ة يوامسلا عئارشلا يفو ةميدقلا تاراضحلا يف ناسنلاإ قوقح",
+"k": "theoretical",
+"id": "064b1e73b9ed",
+"x": "97b77d014515"
+},
+{
+"w": "2",
+"t": "▪ ةبصعو ىلولأا ةيملاعلا برحلا ذنم ناسنلاإ قوقحب فارتعلا :ثيدحلاو رصاعملا خيراتلا يف ناسنلاإ قوقح ةدحتملا مملاأ ▪ ةيكيرملاأ ةيقافتلا 1950 ناسنلاإ قوقحل ةيبرولاأةيقافتللاا ناسنلاإ قوقحب يميلقلاإ فارتعلا ▪ 1994 ناسنلاإ قوقحل يبرعلا قاثيملا .1981 ناسنلاإ قوقحل يقيرفلاإ قاثيملا 1969 ناسنلا قوقحل",
+"k": "theoretical",
+"id": "9ab1a6aafecb",
+"x": "854507e1ca58"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
+}
+]
+},
+{
+"name": "ميكانيك الموائع",
+"nameEn": "Fluid Mechanics",
+"code": "MPAC202",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "7319819a-c97f-50da-aa8f-f9c9bbdcf7ed",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "91",
+"weeks": [
+{
+"w": "1",
+"t": "Fluid properties (density)",
+"k": "practical",
+"id": "1cdfc5fd4102",
+"x": "b074070184e8",
+"L": [
+"fluid-mechanics",
+0
+]
+},
+{
+"w": "1",
+"t": "Fluid Properties",
+"k": "theoretical",
+"id": "58f448baebeb",
+"x": "cd27fee2d31f",
+"L": [
+"fluid-mechanics",
+0
+]
+},
+{
+"w": "2",
+"t": "Deriving Pressure equation in fluids",
+"k": "theoretical",
+"id": "1229164cd85e",
+"x": "f59e19a55b9e"
+},
+{
+"w": "2",
+"t": "Fluid properties (viscosity)",
+"k": "practical",
+"id": "4e3f424a5f57",
+"x": "9fa3435a049e",
+"L": [
+"fluid-mechanics",
+0
+]
+},
+{
+"w": "3",
+"t": "Manometry and pressure measurements.",
+"k": "theoretical",
+"id": "28e19cb83e29",
+"x": "32269067f224"
+},
+{
+"w": "3",
+"t": "Pressure distribution",
+"k": "practical",
+"id": "fb6579bd0498",
+"x": "e1f288404be8"
+},
+{
+"w": "4",
+"t": "fluid forces on vertical surfaces",
+"k": "theoretical",
+"id": "cae8097bab41",
+"x": "4b4dc1531b74"
+},
+{
+"w": "5",
+"t": "Force on inclined surfaces and center of pressure",
+"k": "theoretical",
+"id": "57935d8c8ec9",
+"x": "3d41e9de162a"
+},
+{
+"w": "6",
+"t": "fluid forces on curved surfaces",
+"k": "theoretical",
+"id": "36b4d7be4311",
+"x": "2204dd499c35",
+"L": [
+"fluid-mechanics",
+2
+]
+},
+{
+"w": "7",
+"t": "Buoyancy and metastable center",
+"k": "theoretical",
+"id": "bac02914370d",
+"x": "3a5a1a914b88"
+},
+{
+"w": "8",
+"t": "Fluid dynamics applications",
+"k": "theoretical",
+"id": "4d209f1f3e05",
+"x": "e728c8511533"
+},
+{
+"w": "9",
+"t": "Control volume concept",
+"k": "theoretical",
+"id": "75b8c3a35115",
+"x": "1b213aad597f"
+},
+{
+"w": "10",
+"t": "Continuity",
+"k": "theoretical",
+"id": "7ca172943cdb",
+"x": "8f73bf5b751b",
+"L": [
+"fluid-mechanics",
+4
+]
+},
+{
+"w": "11",
+"t": "Momentum of fixed control volume",
+"k": "theoretical",
+"id": "2713c25bd416",
+"x": "7b480b1f1b14",
+"L": [
+"fluid-mechanics",
+6
+]
+},
+{
+"w": "12",
+"t": "momentum of moving control volume and inertial systems",
+"k": "theoretical",
+"id": "6361125c304d",
+"x": "8d88ec88b0c3",
+"L": [
+"fluid-mechanics",
+6
+]
+},
+{
+"w": "13",
+"t": "Energy equation as applied to fluid systems",
+"k": "theoretical",
+"id": "56f29266f8f9",
+"x": "d9f2634d0ef7"
+},
+{
+"w": "14",
+"t": "Fluid machinery and hydraulics.",
+"k": "theoretical",
+"id": "85cd7340c653",
+"x": "7e42ee9718cc"
+}
+],
+"lessons": [
+{
+"id": "fluid-mechanics",
+"title": "ميكانيك الموائع"
+}
+]
+},
+{
+"name": "تطبيقات الحاسوب 1",
+"nameEn": "Computer Applications 1",
+"code": "MTU1005",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "a70efa7b-c8c5-5f02-bb08-a6273a961ec6",
+"period": "",
+"source": "https://ruc.edu.iq/wp-content/uploads/2026/08/%D9%88%D8%B5%D9%81-%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A.pdf",
+"page": "114",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Networking - Setting up a basic network using routers and switches - Identifying different types of networks (LAN, WAN, etc.) - Overview of network components (cables, connectors, etc.)",
+"k": "practical",
+"id": "96257f4f8818",
+"x": "8022d5953ea2"
+},
+{
+"w": "2",
+"t": "Network Security Basics - Implementing basic security measures (firewalls, antivirus) - Conducting a risk assessment for a sample network - Exploring network security tools and software",
+"k": "practical",
+"id": "d63e51c7dc77",
+"x": "d4a9a4d303e2"
+},
+{
+"w": "3",
+"t": "E-Commerce Services - Simulating online banking transactions - Setting up an ATM simulator - Exploring mobile banking applications",
+"k": "practical",
+"id": "bf3764de5518",
+"x": "3731b599fbdd"
+},
+{
+"w": "4",
+"t": "Computer Troubleshooting Techniques - Hands-on troubleshooting of common hardware issues - Software troubleshooting exercises using diagnostic tools - Documenting troubleshooting procedures",
+"k": "practical",
+"id": "c73f06523612",
+"x": "d95ce5fca191"
+},
+{
+"w": "5",
+"t": "Introduction to AI - Exploring AI development environments (e.g., TensorFlow, PyTorch) - Basic programming exercises in AI (e.g., simple algorithms) - Discussion on the ethical considerations of AI",
+"k": "practical",
+"id": "4a4c893e03fe",
+"x": "eb0456764e50"
+},
+{
+"w": "6",
+"t": "AI in Daily Life - Analyzing the functionality of virtual assistants (Siri, Google Assistant) - Creating simple AI-based applications (chatbots, etc.) - Evaluating user interactions with AI technologies",
+"k": "practical",
+"id": "74ba93a015da",
+"x": "d53aac41539f"
+},
+{
+"w": "7",
+"t": "Applications of AI - Case studies on AI applications in healthcare and finance - Developing a simple AI model for a specific application (e.g., predictive analysis) - Group discussions on marketing and advertising with AI",
+"k": "practical",
+"id": "4788ea69675f",
+"x": "48c3b5b16662"
+},
+{
+"w": "8",
+"t": "AI and Society - Research project on the societal impact of AI technologies - Group presentations on international relations affected by AI - Discussion on the future implications of AI",
+"k": "practical",
+"id": "d8c12d60ec42",
+"x": "c1047977a552",
+"L": [
+"computer",
+4
+]
+},
+{
+"w": "9",
+"t": "Ethical Challenges in AI - Debating ethical scenarios related to AI applications - Analyzing case studies of AI ethics violations - Discussing privacy issues and surveillance implications",
+"k": "practical",
+"id": "1ec0f7895b4b",
+"x": "7c429fd5cdf5"
+},
+{
+"w": "10",
+"t": "The Future of AI - Researching recent advancements in AI technologies - Group projects on emerging technologies in AI - Presentations on future trends and predictions in AI",
+"k": "practical",
+"id": "06c18381a1b6",
+"x": "dc64563c7bfe",
+"L": [
+"computer",
+4
+]
+},
+{
+"w": "11",
+"t": "Review and Mid Exam - Review of key concepts and practical skills learned - Mock exam scenarios and feedback sessions - Q&A sessions to clarify any doubts",
+"k": "practical",
+"id": "539d45b4094e",
+"x": "0f3bd416342f"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
+}
+]
+}
+]
+}

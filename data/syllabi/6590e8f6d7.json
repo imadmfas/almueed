@@ -1,0 +1,4726 @@
+{
+"id": "6590e8f6d7",
+"alias": [
+"4c2ec0064d"
+],
+"university": "كلية أشور",
+"college": "كلية الهندسة",
+"department": "الهندسة المدنية",
+"year": "2025-2026",
+"courses": [
+{
+"name": "الحاسوب 1",
+"nameEn": "Computer I",
+"code": "AU04",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "3c72e0da-1a0b-5c12-a4df-948a83a4a27b",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "66",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to computer",
+"k": "theoretical",
+"id": "333abe82957e",
+"x": "b434083b6ad3"
+},
+{
+"w": "1",
+"t": "Lab 1: Information about hardware and software",
+"k": "practical",
+"id": "c9be672c74de",
+"x": "6f9fb6f40f8e"
+},
+{
+"w": "2",
+"t": "Essentials information about hardware and software and understand computer security.",
+"k": "theoretical",
+"id": "962d528198da",
+"x": "cd96254d6878"
+},
+{
+"w": "2",
+"t": "Lab 2: Windows operating system",
+"k": "practical",
+"id": "e86746d2dfbb",
+"x": "d68fbf79b702",
+"L": [
+"computer",
+0
+]
+},
+{
+"w": "3",
+"t": "Operation system, Microsoft windows system",
+"k": "theoretical",
+"id": "59b30631a4d2",
+"x": "2332319d0d7c",
+"L": [
+"computer",
+0
+]
+},
+{
+"w": "3",
+"t": "Lab 3 : Microsoft office programs",
+"k": "practical",
+"id": "c6d9a961a485",
+"x": "c6f8c9df98f4",
+"L": [
+"computer",
+4
+]
+},
+{
+"w": "4",
+"t": "Lab 4: Microsoft office programs",
+"k": "practical",
+"id": "ae72f55f3441",
+"x": "acd328f2cd3b",
+"L": [
+"computer",
+4
+]
+},
+{
+"w": "4",
+"t": "Microsoft office programs",
+"k": "theoretical",
+"id": "e58c510b93cb",
+"x": "619ed11c95c3",
+"L": [
+"computer",
+4
+]
+},
+{
+"w": "5",
+"t": "Lab 5: Applications on Visual basic",
+"k": "practical",
+"id": "c1df54cbef36",
+"x": "ff510526af94"
+},
+{
+"w": "5",
+"t": "Definition and applications on algorithms and flowcharts",
+"k": "theoretical",
+"id": "fccc0f3fab19",
+"x": "d437a1f8d490",
+"L": [
+"computer",
+4
+]
+},
+{
+"w": "6",
+"t": "Lab 6: Applications on Visual basic",
+"k": "practical",
+"id": "ed424e6347cc",
+"x": "1f540ff1bf29"
+},
+{
+"w": "6",
+"t": "Assignment’s discussion",
+"k": "theoretical",
+"id": "fcfac82a3e51",
+"x": "f20d64f16a14"
+},
+{
+"w": "7",
+"t": "Lab 7: Preparatory week before the final Exam",
+"k": "practical",
+"id": "d23f1833967e",
+"x": "9571bcd1739a"
+},
+{
+"w": "8",
+"t": "Programming with Visual Basic",
+"k": "theoretical",
+"id": "f5c4979a8625",
+"x": "82931ac05345"
+},
+{
+"w": "9",
+"t": "Design the profile of applications in Visual Basic",
+"k": "theoretical",
+"id": "e75cc7d27f8d",
+"x": "9bc19982c078"
+},
+{
+"w": "10",
+"t": "Variables and constants, Input and output statements",
+"k": "theoretical",
+"id": "d21bb9128b62",
+"x": "ad137de09d63"
+},
+{
+"w": "11",
+"t": "Conditional statements, Counters, Arrays",
+"k": "theoretical",
+"id": "87c264a954c4",
+"x": "cb12c91e4afb"
+},
+{
+"w": "12",
+"t": "Examples on Visual basic",
+"k": "theoretical",
+"id": "56e3c2fbcac3",
+"x": "a43ad8ebfa12"
+},
+{
+"w": "13",
+"t": "Examples on Visual basic",
+"k": "theoretical",
+"id": "177e8d7a71f7",
+"x": "256bb890ce9f"
+},
+{
+"w": "14",
+"t": "Assignment’s discussion",
+"k": "theoretical",
+"id": "bc27b6abef99",
+"x": "a1f40fcf0e2b"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
+}
+]
+},
+{
+"name": "الرسم الهندسي",
+"nameEn": "Engineering Drawing",
+"code": "AU020201012",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "482fd692-8698-5488-b7a8-b5fba2cfced4",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "20",
+"weeks": [
+{
+"w": "1",
+"t": "How to use engineering tools and paper layout with an explanation of the types of engineering lines.",
+"k": "theoretical",
+"id": "9243ba0cb833",
+"x": "ad7f6c59bced",
+"L": [
+"engineering-drawing-autocad",
+0
+]
+},
+{
+"w": "2",
+"t": "Handwriting exercises",
+"k": "theoretical",
+"id": "9330446023fb",
+"x": "e89f7970093d"
+},
+{
+"w": "3",
+"t": "Engineering Processes",
+"k": "theoretical",
+"id": "1d234f56a47c",
+"x": "d19e017c75db",
+"L": [
+"engineering-drawing-autocad",
+0
+]
+},
+{
+"w": "4",
+"t": "Engineering Processes",
+"k": "theoretical",
+"id": "2a614dd6852f",
+"x": "44cde1009902",
+"L": [
+"engineering-drawing-autocad",
+0
+]
+},
+{
+"w": "5",
+"t": "Engineering Processes",
+"k": "theoretical",
+"id": "f1965b0a7d4d",
+"x": "b21030bf3d54",
+"L": [
+"engineering-drawing-autocad",
+0
+]
+},
+{
+"w": "6",
+"t": "Projection",
+"k": "theoretical",
+"id": "108a8528e0ca",
+"x": "adc08dce5eec"
+},
+{
+"w": "7",
+"t": "Projection",
+"k": "theoretical",
+"id": "fd83d1871949",
+"x": "da02abd288b2"
+},
+{
+"w": "9",
+"t": "Projection",
+"k": "theoretical",
+"id": "156d9746ddf1",
+"x": "fd9c3178b674"
+},
+{
+"w": "10",
+"t": "dimensions",
+"k": "theoretical",
+"id": "c73dd728492b",
+"x": "c521bde7cd25",
+"L": [
+"engineering-drawing-autocad",
+4
+]
+},
+{
+"w": "11",
+"t": "Isometric projection",
+"k": "theoretical",
+"id": "97bcc8d44dec",
+"x": "7dacb769aa04",
+"L": [
+"engineering-drawing-autocad",
+1
+]
+},
+{
+"w": "12",
+"t": "Isometric projection",
+"k": "theoretical",
+"id": "3bcf9cbd8b01",
+"x": "c9385ecc139c",
+"L": [
+"engineering-drawing-autocad",
+1
+]
+},
+{
+"w": "13",
+"t": "Isometric projection",
+"k": "theoretical",
+"id": "17bd1fca85e1",
+"x": "388611348194",
+"L": [
+"engineering-drawing-autocad",
+1
+]
+},
+{
+"w": "14",
+"t": "Sectional view",
+"k": "theoretical",
+"id": "bcbd8c7b11ed",
+"x": "03b70d9adf34"
+},
+{
+"w": "15",
+"t": "Sectional view",
+"k": "theoretical",
+"id": "c6f0df414c68",
+"x": "3e19166900e0"
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
+}
+]
+},
+{
+"name": "الرياضيات 1",
+"nameEn": "Mathematics-I",
+"code": "AU020201011",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "9737eef0-bf96-5bed-a4a6-c79c7e398be3",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "16",
+"weeks": [
+{
+"w": "1",
+"t": "The Limits and Limit Laws, Finite Limits, Limits of Infinity. Limits of Rational Functions",
+"k": "theoretical",
+"id": "133daa02fbd6",
+"x": "b070b8aef12a",
+"L": [
+"eng-math1",
+7
+]
+},
+{
+"w": "2",
+"t": "Differentiation, the tangents and derivative at a point, derivative of trigonometric functions, the chain rule, implicit differentiation, L’Hôpital’s rule",
+"k": "theoretical",
+"id": "e4d328ae33cf",
+"x": "e9256b547b79",
+"L": [
+"eng-math1",
+2
+]
+},
+{
+"w": "3",
+"t": "Plotting of functions – extreme values of functions, graphs of functions. drawing different types of linear, circular, rational, and trigonometric functions",
+"k": "theoretical",
+"id": "ed7195ef1323",
+"x": "b63b5f627eea",
+"L": [
+"eng-math1",
+6
+]
+},
+{
+"w": "4",
+"t": "Integrals involving trigonometric functions",
+"k": "theoretical",
+"id": "0c7ab16628f3",
+"x": "6ea6d4afabb1",
+"L": [
+"eng-math1",
+6
+]
+},
+{
+"w": "5",
+"t": "Applications of integration: Area under the curve, area between curves, Engineering applications involving integrals",
+"k": "theoretical",
+"id": "d6a9bc5828b7",
+"x": "bbb0c93fd259",
+"L": [
+"eng-math1",
+9
+]
+},
+{
+"w": "6",
+"t": "Applications of integration: Lengths of plane curves- obtaining the length of in-plane curves",
+"k": "theoretical",
+"id": "a75702e9f034",
+"x": "63356a312787"
+},
+{
+"w": "7",
+"t": "Applications of integration: Volumes, solids of revolution using disk method",
+"k": "theoretical",
+"id": "1c5c7780b87b",
+"x": "6e1285032ee6"
+},
+{
+"w": "8",
+"t": "Inverse functions and Natural Logarithm functions",
+"k": "theoretical",
+"id": "0db980673f50",
+"x": "f4e051681b52",
+"L": [
+"eng-math1",
+0
+]
+},
+{
+"w": "9",
+"t": "Exponential functions and General Exponential functions",
+"k": "theoretical",
+"id": "5adc2492b837",
+"x": "aeaefbf4afb0",
+"L": [
+"eng-math1",
+0
+]
+},
+{
+"w": "10",
+"t": "Inverse of trigonometric functions, their derivatives, and their integration",
+"k": "theoretical",
+"id": "c46c185eae15",
+"x": "bbe0e0ba70d3",
+"L": [
+"eng-math1",
+6
+]
+},
+{
+"w": "11",
+"t": "Hyperbolic functions, their derivatives, and their integration",
+"k": "theoretical",
+"id": "d1912087304a",
+"x": "f8bfdfab21a6",
+"L": [
+"eng-math1",
+2
+]
+},
+{
+"w": "12",
+"t": "Integration by parts, tabular integration, substituting methods",
+"k": "theoretical",
+"id": "e86853082c60",
+"x": "1366a7c144cd",
+"L": [
+"eng-math1",
+5
+]
+},
+{
+"w": "13",
+"t": "Integration of partial fractions, special forms",
+"k": "theoretical",
+"id": "64e8d258365a",
+"x": "7fbca1eb4ea4",
+"L": [
+"eng-math1",
+7
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+}
+]
+},
+{
+"name": "الميكانيك الهندسي 1",
+"nameEn": "Engineering Mechanics -I",
+"code": "AU020201013",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "ce43f0e5-d7f3-5686-b811-ecacfec85d20",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "24",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction- Basic Concepts",
+"k": "theoretical",
+"id": "f02f53100b73",
+"x": "c2f567a014bb"
+},
+{
+"w": "2",
+"t": "Composition and Resolution of Forces",
+"k": "theoretical",
+"id": "5c03b56da8a9",
+"x": "7ba5667c8c13"
+},
+{
+"w": "3",
+"t": "Principle of Moments and Couples",
+"k": "theoretical",
+"id": "2262b99ce055",
+"x": "e19ed474b40f",
+"L": [
+"engineering-mechanics",
+1
+]
+},
+{
+"w": "4",
+"t": "Resultants of Force Systems",
+"k": "theoretical",
+"id": "a754237fba5f",
+"x": "9e802cfdfbe2",
+"L": [
+"engineering-mechanics",
+2
+]
+},
+{
+"w": "5",
+"t": "Resultants of Force Systems",
+"k": "theoretical",
+"id": "92233486c42e",
+"x": "280c5d4799b5",
+"L": [
+"engineering-mechanics",
+2
+]
+},
+{
+"w": "6",
+"t": "Equilibrium and Free-Body Diagram",
+"k": "theoretical",
+"id": "6e1ea632779d",
+"x": "75335ebbd023"
+},
+{
+"w": "7",
+"t": "Equilibrium and Free-Body Diagram",
+"k": "theoretical",
+"id": "c9f59760570f",
+"x": "3e8aae913efd"
+},
+{
+"w": "9",
+"t": "Frames in the Plane",
+"k": "theoretical",
+"id": "ba7491c8a1ca",
+"x": "0dd8fd0d452a"
+},
+{
+"w": "10",
+"t": "Frames in the Plane",
+"k": "theoretical",
+"id": "1c787ad47aa1",
+"x": "ef771dcd98f0"
+},
+{
+"w": "11",
+"t": "Frames in the Space",
+"k": "theoretical",
+"id": "25d3910c2240",
+"x": "772b00c1a9e2"
+},
+{
+"w": "12",
+"t": "Trusses in the Plane",
+"k": "theoretical",
+"id": "890cc5b20159",
+"x": "1684df2ffa65",
+"L": [
+"engineering-mechanics",
+4
+]
+},
+{
+"w": "13",
+"t": "Trusses in the Space",
+"k": "theoretical",
+"id": "2f140284c7ee",
+"x": "a43343281338",
+"L": [
+"engineering-mechanics",
+4
+]
+},
+{
+"w": "14",
+"t": "Centroid and Centers of Gravity.",
+"k": "theoretical",
+"id": "74f436e724be",
+"x": "a104e46a285c",
+"L": [
+"engineering-mechanics",
+7
+]
+},
+{
+"w": "15",
+"t": "Centroid and Centers of Gravity.",
+"k": "theoretical",
+"id": "33c33fcea574",
+"x": "4c36779f5877",
+"L": [
+"engineering-mechanics",
+7
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
+}
+]
+},
+{
+"name": "مواد البناء",
+"nameEn": "Construction Materials",
+"code": "AU020201014",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "a4ee5ba0-95fc-55fa-86b4-001f01f3be8d",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "29",
+"weeks": [
+{
+"w": "1",
+"t": "Mechanical properties of Engineering materials",
+"k": "theoretical",
+"id": "63b0692b82d7",
+"x": "a9b80298f899"
+},
+{
+"w": "1",
+"t": "Lab 1: Tests of Bricks (dimensions, Absorption and Efflorescence tests) Compressive Strength test",
+"k": "practical",
+"id": "7a866add32dc",
+"x": "28db0de3467f",
+"L": [
+"building-materials",
+1
+]
+},
+{
+"w": "2",
+"t": "Specification",
+"k": "theoretical",
+"id": "6bd207d4f1d0",
+"x": "4e8044dff854"
+},
+{
+"w": "2",
+"t": "Lab 2: Tests of Bricks (Compressive Strength test)",
+"k": "practical",
+"id": "86e6d2ef3241",
+"x": "c6a49a3d52ee",
+"L": [
+"building-materials",
+1
+]
+},
+{
+"w": "3",
+"t": "Bricks",
+"k": "theoretical",
+"id": "1922749e6f1a",
+"x": "66acb0a86411",
+"L": [
+"building-materials",
+1
+]
+},
+{
+"w": "3",
+"t": "Lab 3: Tests of Tiles (Dimension and Shape, Water Absorption of Tiles)",
+"k": "practical",
+"id": "a946dc08bcaa",
+"x": "f9e322f28b32",
+"L": [
+"building-materials",
+4
+]
+},
+{
+"w": "4",
+"t": "Lab 4: Tests of Tiles (Flexural Rapture test of Tiles)",
+"k": "practical",
+"id": "d197986752b2",
+"x": "134f51264647",
+"L": [
+"building-materials",
+4
+]
+},
+{
+"w": "4",
+"t": "Binding materials",
+"k": "theoretical",
+"id": "d7177e440bc0",
+"x": "b353bf504a13",
+"L": [
+"building-materials",
+1
+]
+},
+{
+"w": "5",
+"t": "Lab 5: Tests of lime (Setting time)",
+"k": "practical",
+"id": "377d528f6665",
+"x": "781ae6961c66",
+"L": [
+"building-materials",
+1
+]
+},
+{
+"w": "5",
+"t": "Wood",
+"k": "theoretical",
+"id": "b4b504772d5d",
+"x": "13f4ac6e6977",
+"L": [
+"building-materials",
+3
+]
+},
+{
+"w": "6",
+"t": "Lab 6: Tests of lime (compressive strength)",
+"k": "practical",
+"id": "84c4b57b1594",
+"x": "2a66593eab71",
+"L": [
+"building-materials",
+1
+]
+},
+{
+"w": "6",
+"t": "Finishing materials",
+"k": "theoretical",
+"id": "bb83bf0205ce",
+"x": "162ef6add2f7",
+"L": [
+"building-materials",
+4
+]
+},
+{
+"w": "7",
+"t": "Insulating material",
+"k": "theoretical",
+"id": "93c122345384",
+"x": "76e23f8ec086",
+"L": [
+"building-materials",
+4
+]
+},
+{
+"w": "7",
+"t": "Lab 7: Preparatory week before the final Exam",
+"k": "practical",
+"id": "a21a27b8ed02",
+"x": "a576b3047c16"
+},
+{
+"w": "8",
+"t": "Tiles",
+"k": "theoretical",
+"id": "785be312805f",
+"x": "888ab47a22eb",
+"L": [
+"building-materials",
+4
+]
+},
+{
+"w": "9",
+"t": "Metals",
+"k": "theoretical",
+"id": "fff93ab29ef0",
+"x": "09b374bc1a82",
+"L": [
+"building-materials",
+3
+]
+},
+{
+"w": "10",
+"t": "Building stone",
+"k": "theoretical",
+"id": "e8ffea722394",
+"x": "3b2fa95cba69"
+},
+{
+"w": "11",
+"t": "Glass",
+"k": "theoretical",
+"id": "be337b4ff874",
+"x": "9e339f87ca89",
+"L": [
+"building-materials",
+5
+]
+},
+{
+"w": "12",
+"t": "Pipes",
+"k": "theoretical",
+"id": "59e33e2633dd",
+"x": "53f469d5d1d8"
+},
+{
+"w": "13",
+"t": "water",
+"k": "theoretical",
+"id": "e171cebb9176",
+"x": "3365bf64f3ee"
+},
+{
+"w": "14",
+"t": "Sanitary works",
+"k": "theoretical",
+"id": "f1412213f00b",
+"x": "bf777e21b1ac",
+"L": [
+"building-materials",
+5
+]
+},
+{
+"w": "15",
+"t": "New building materials",
+"k": "theoretical",
+"id": "9b9ca65c3496",
+"x": "850cf57b0cb8",
+"L": [
+"building-materials",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "building-materials",
+"title": "مواد البناء"
+}
+]
+},
+{
+"name": "الإحصاء",
+"nameEn": "Statistics",
+"code": "AU020201024",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "a26ccda8-42c8-5f6f-b112-36d41416bef5",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "48",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Engineering Statistics and Types of Data",
+"k": "theoretical",
+"id": "fec20d3ec74d",
+"x": "7b774902328f"
+},
+{
+"w": "2",
+"t": "Measures of Central Tendency, Types of Mean",
+"k": "theoretical",
+"id": "fd7e2294b0fe",
+"x": "6667eb444aaf",
+"L": [
+"prob-stats-eng",
+7
+]
+},
+{
+"w": "3",
+"t": "Median, Quantiles and Mode",
+"k": "theoretical",
+"id": "c2c8b4679e40",
+"x": "416a74b6d490"
+},
+{
+"w": "4",
+"t": "Measures of Variation (Range, Mean Deviation, Standard Deviation)",
+"k": "theoretical",
+"id": "3eda1d3ba70f",
+"x": "2b1a7ac896c5"
+},
+{
+"w": "5",
+"t": "Quantiles Range, Coefficient of Variation, Standard Score",
+"k": "theoretical",
+"id": "2e36cd125176",
+"x": "32631db3c596"
+},
+{
+"w": "6",
+"t": "Types of Frequency Distributions",
+"k": "theoretical",
+"id": "9c0e05bf6452",
+"x": "c36bdc6aadbd",
+"L": [
+"prob-stats-eng",
+7
+]
+},
+{
+"w": "7",
+"t": "Graphical Display for Data",
+"k": "theoretical",
+"id": "e5ec776159f0",
+"x": "cc3ec1e36d4e",
+"L": [
+"prob-stats-eng",
+7
+]
+},
+{
+"w": "9",
+"t": "Probability Theory: Dependent and Independent Events",
+"k": "theoretical",
+"id": "63fafe9d6089",
+"x": "ee3c54aca7ef",
+"L": [
+"prob-stats-eng",
+1
+]
+},
+{
+"w": "10",
+"t": "Probability Rules: Conditional Probability, General Addition Rule",
+"k": "theoretical",
+"id": "6dcb1f3493c5",
+"x": "a99b21177bda",
+"L": [
+"prob-stats-eng",
+2
+]
+},
+{
+"w": "11",
+"t": "Permutations, Combinations, Mathematical Expectation",
+"k": "theoretical",
+"id": "5b0d403b2c0c",
+"x": "4214380b9319"
+},
+{
+"w": "12",
+"t": "Discrete Probability Distribution: Binomial Distribution and Poisson Distribution",
+"k": "theoretical",
+"id": "6d2be6ad40d1",
+"x": "0955139aadfd",
+"L": [
+"prob-stats-eng",
+5
+]
+},
+{
+"w": "13",
+"t": "Continuous Probability Distribution: Standard Normal Distribution",
+"k": "theoretical",
+"id": "b6b251d0189f",
+"x": "1adcdd6c0f86",
+"L": [
+"prob-stats-eng",
+5
+]
+},
+{
+"w": "14",
+"t": "Sampling Theory",
+"k": "theoretical",
+"id": "5550a9b60460",
+"x": "443483366edc"
+},
+{
+"w": "15",
+"t": "Statistical Estimation Theory",
+"k": "theoretical",
+"id": "23ea5e57192a",
+"x": "4fd9b5f890a8"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
+}
+]
+},
+{
+"name": "التصميم بمساعدة الحاسوب (CAD)",
+"nameEn": "Computer Aided Design (CAD)",
+"code": "AU020201022",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "4336478c-82ac-5664-b9fa-77df7a0003cc",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "38",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the AutoCAD",
+"k": "theoretical",
+"id": "2b8b49dc0bbb",
+"x": "414aebd86a39"
+},
+{
+"w": "1",
+"t": "Lab 1: Information about workspace, Quick Access Toolbar, Title Bar, Command Line.",
+"k": "practical",
+"id": "9a0f75c55f1c",
+"x": "275879d08577"
+},
+{
+"w": "2",
+"t": "Why AutoCAD? Versions of AutoCAD",
+"k": "theoretical",
+"id": "9dd02233d06e",
+"x": "031ef573d383"
+},
+{
+"w": "2",
+"t": "Lab 2: Exercises on draw command",
+"k": "practical",
+"id": "d43f858c75f9",
+"x": "8577259eb5f1"
+},
+{
+"w": "3",
+"t": "Main window of AutoCAD program",
+"k": "theoretical",
+"id": "0193cb851cd2",
+"x": "7a2a8de33e7f"
+},
+{
+"w": "3",
+"t": "Lab 3: Exercises on draw command",
+"k": "practical",
+"id": "760df85451f3",
+"x": "b48e12e30046"
+},
+{
+"w": "4",
+"t": "Drawing Tool Bar",
+"k": "theoretical",
+"id": "5ac150ae9eb2",
+"x": "a9b161212954"
+},
+{
+"w": "4",
+"t": "Lab 4: Exercises on modify command",
+"k": "practical",
+"id": "dc82a504b6f3",
+"x": "8a465bf7d137"
+},
+{
+"w": "5",
+"t": "Modified Tool Bar",
+"k": "theoretical",
+"id": "1c600ad23b07",
+"x": "5e00d6b6ff0c"
+},
+{
+"w": "5",
+"t": "Lab 5: Exercises on text and dimensions command",
+"k": "practical",
+"id": "3dd2acea9b1e",
+"x": "6d76c2d7b7b8",
+"L": [
+"engineering-drawing-autocad",
+4
+]
+},
+{
+"w": "6",
+"t": "Lab 6: Exercises on layers command",
+"k": "practical",
+"id": "4738e249fdfd",
+"x": "eaf2f2124022"
+},
+{
+"w": "6",
+"t": "Simple Project I",
+"k": "theoretical",
+"id": "bbed6a40a824",
+"x": "24f93c86961e"
+},
+{
+"w": "7",
+"t": "Lab 7: Preparatory week before the final Exam",
+"k": "practical",
+"id": "34017f3d8198",
+"x": "c719ecd48b48"
+},
+{
+"w": "7",
+"t": "Simple Project II",
+"k": "theoretical",
+"id": "86286de87428",
+"x": "f1413a6f8f6b"
+},
+{
+"w": "9",
+"t": "Dimensions",
+"k": "theoretical",
+"id": "ef22c66d4241",
+"x": "00bc02af6b1e",
+"L": [
+"engineering-drawing-autocad",
+4
+]
+},
+{
+"w": "10",
+"t": "Layers",
+"k": "theoretical",
+"id": "6141070209aa",
+"x": "db9ec6cabc11"
+},
+{
+"w": "11",
+"t": "Properties",
+"k": "theoretical",
+"id": "3824a735be49",
+"x": "e868b048edff"
+},
+{
+"w": "12",
+"t": "Navigations",
+"k": "theoretical",
+"id": "cad34186b74c",
+"x": "2340cfa6910f"
+},
+{
+"w": "13",
+"t": "Professional Project I",
+"k": "theoretical",
+"id": "cb91c07d3fbb",
+"x": "7360467fccc7"
+},
+{
+"w": "14",
+"t": "Professional Project II",
+"k": "theoretical",
+"id": "84fee9e675a8",
+"x": "563a6cf4597c"
+},
+{
+"w": "15",
+"t": "Professional Project II",
+"k": "theoretical",
+"id": "9295952ed358",
+"x": "238d07b2c689"
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
+}
+]
+},
+{
+"name": "الجيولوجيا",
+"nameEn": "Geology",
+"code": "AU020201025",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "e3a18560-01d3-5c03-b23e-ec405ae67544",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "53",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction: review of Geology and Engineering Geology.",
+"k": "theoretical",
+"id": "0266436d7cdd",
+"x": "03ec0b7eca7b",
+"L": [
+"engineering-geology",
+0
+]
+},
+{
+"w": "2",
+"t": "Structure of the Earth, types of Structure of the Earth,",
+"k": "theoretical",
+"id": "7d92c69fd528",
+"x": "5f7a4eec7fdb"
+},
+{
+"w": "3",
+"t": "Classifications and Determinacy of Rocks and Minerals.",
+"k": "theoretical",
+"id": "5d976f51b02c",
+"x": "5540bf96ae8c",
+"L": [
+"engineering-geology",
+0
+]
+},
+{
+"w": "4",
+"t": "Determination of the Historical Geology.",
+"k": "theoretical",
+"id": "77ea5571b7da",
+"x": "517a565e2bd6"
+},
+{
+"w": "5",
+"t": "Determination of the Weathering, Erosion, and soil formation.",
+"k": "theoretical",
+"id": "163bca2a0f4e",
+"x": "a9fcfe256963",
+"L": [
+"engineering-geology",
+3
+]
+},
+{
+"w": "6",
+"t": "Analysis of Structural Geology.",
+"k": "theoretical",
+"id": "3efe2349f3f1",
+"x": "6e2baed73ef2"
+},
+{
+"w": "7",
+"t": "Determinate the geology of the water supply.",
+"k": "theoretical",
+"id": "3e8b27f85168",
+"x": "351cc14e2f77"
+},
+{
+"w": "9",
+"t": "Basic Principles of Soil Mechanics",
+"k": "theoretical",
+"id": "79529eb8e237",
+"x": "73339aea2b8a"
+},
+{
+"w": "10",
+"t": "Basic Principles of Rock Mechanics",
+"k": "theoretical",
+"id": "a530aad6282c",
+"x": "3e2008904c28",
+"L": [
+"engineering-geology",
+1
+]
+},
+{
+"w": "11",
+"t": "Building Materials",
+"k": "theoretical",
+"id": "1550472b0a33",
+"x": "3f6026c5233b"
+},
+{
+"w": "12",
+"t": "Principles Characteristics of Minerals",
+"k": "theoretical",
+"id": "ef24d865a608",
+"x": "9d07ff0803da",
+"L": [
+"engineering-geology",
+0
+]
+},
+{
+"w": "13",
+"t": "Folds and Faults.",
+"k": "theoretical",
+"id": "727aaa7398de",
+"x": "0956ecf7930e"
+},
+{
+"w": "14",
+"t": "Geology of Dams, Reservoirs, and Tunnels.",
+"k": "theoretical",
+"id": "eb57b2d9042e",
+"x": "6c6648fc7bbb"
+},
+{
+"w": "15",
+"t": "Geologic maps and contour lines.",
+"k": "theoretical",
+"id": "7ca9985866ab",
+"x": "c4f832ae897b"
+},
+{
+"w": "16",
+"t": "The preparatory week before the Final Exam",
+"k": "theoretical",
+"id": "7be8668b8d49",
+"x": "cf31013be7a5"
+}
+],
+"lessons": [
+{
+"id": "engineering-geology",
+"title": "الجيولوجيا الهندسية"
+}
+]
+},
+{
+"name": "الرياضيات 2",
+"nameEn": "Mathematics-II",
+"code": "AU020201021",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "35500eb6-d2fa-5e3e-9994-7a38eb518cf6",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "34",
+"weeks": [
+{
+"w": "1",
+"t": "Sequences and Geometric Series",
+"k": "theoretical",
+"id": "e1ddce33b2fa",
+"x": "5d0eeaa744f5"
+},
+{
+"w": "2",
+"t": "Convergence and divergence",
+"k": "theoretical",
+"id": "eeb29aa60624",
+"x": "15fcc640140a"
+},
+{
+"w": "3",
+"t": "Mclaurin and Taylor series",
+"k": "theoretical",
+"id": "6e1e73ed5a8d",
+"x": "80fdcfcd3bcb"
+},
+{
+"w": "4",
+"t": "Representation of polar coordinates and graphing",
+"k": "theoretical",
+"id": "5dfe8e6d6510",
+"x": "e93d1b5b14f2"
+},
+{
+"w": "5",
+"t": "Curve length and area between curves",
+"k": "theoretical",
+"id": "a7975325df22",
+"x": "db64c172c92b"
+},
+{
+"w": "6",
+"t": "Vector definitions and basic processes",
+"k": "theoretical",
+"id": "0c9f985ddeba",
+"x": "b167e6e46a6b",
+"L": [
+"eng-math2",
+0
+]
+},
+{
+"w": "7",
+"t": "Dot product, cross product and triple product",
+"k": "theoretical",
+"id": "cd2e2ca1fc07",
+"x": "0484b29122eb",
+"L": [
+"eng-math2",
+1
+]
+},
+{
+"w": "8",
+"t": "Equations for lines and planes",
+"k": "theoretical",
+"id": "a1304f614818",
+"x": "c9010c48567f"
+},
+{
+"w": "9",
+"t": "Distance from a point to line, Distance from a point to plane and angle between planes",
+"k": "theoretical",
+"id": "3227e613cf83",
+"x": "3e6e8a0b20d0"
+},
+{
+"w": "10",
+"t": "Partial derivatives, chain rule and applications",
+"k": "theoretical",
+"id": "719ff02211d5",
+"x": "4cdae4855130"
+},
+{
+"w": "11",
+"t": "Total derivatives and applications",
+"k": "theoretical",
+"id": "9f3f0502a378",
+"x": "8440ffa99cf0"
+},
+{
+"w": "12",
+"t": "Higher order derivatives, Maxima, minima and saddle points with application",
+"k": "theoretical",
+"id": "19d3b3d7e24c",
+"x": "d0e4a14da75b"
+},
+{
+"w": "13",
+"t": "Evaluation of double integral by Cartesian coordinates",
+"k": "theoretical",
+"id": "96faac8f01df",
+"x": "332b663100a3"
+},
+{
+"w": "14",
+"t": "Evaluation of double integral by changing Cartesian coordinates to polar coordinates",
+"k": "theoretical",
+"id": "ede05f287b89",
+"x": "9b960b61ebd6"
+}
+],
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English Language I",
+"code": "AU01",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "8c28c02d-fa0f-5fc7-9c53-d20279b94e97",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "57",
+"weeks": [
+{
+"w": "1",
+"t": "Chapter 1",
+"k": "theoretical",
+"id": "a1fb8c6db728",
+"x": "bafc636d4352"
+},
+{
+"w": "2",
+"t": "Introduction, Writing skills",
+"k": "theoretical",
+"id": "b91b66fe8fc6",
+"x": "99f7b4b8680d"
+},
+{
+"w": "3",
+"t": "Chapter 2",
+"k": "theoretical",
+"id": "cfb233f595e3",
+"x": "0b8e87576e6a"
+},
+{
+"w": "4",
+"t": "Writing, writing essays (part one)",
+"k": "theoretical",
+"id": "cf1b9764e9e9",
+"x": "18fc64b8fa50"
+},
+{
+"w": "5",
+"t": "Chapter 3",
+"k": "theoretical",
+"id": "3506609ce100",
+"x": "53ff4ca19b6f"
+},
+{
+"w": "6",
+"t": "Chapter 4",
+"k": "theoretical",
+"id": "f523e78ee8ec",
+"x": "1fa0f828a1fd"
+},
+{
+"w": "7",
+"t": "Chapter 5",
+"k": "theoretical",
+"id": "3e9734a86306",
+"x": "496b39170d94"
+},
+{
+"w": "8",
+"t": "Review + Mid-term Exam",
+"k": "theoretical",
+"id": "d4cbcef39c7a",
+"x": "e0bf22b2209e"
+},
+{
+"w": "9",
+"t": "Chapter 6",
+"k": "theoretical",
+"id": "1374beac7c53",
+"x": "e74deba5d809"
+},
+{
+"w": "10",
+"t": "Chapter 7",
+"k": "theoretical",
+"id": "6850c166ac8a",
+"x": "7cdf8066f6b7"
+},
+{
+"w": "11",
+"t": "Chapter 8",
+"k": "theoretical",
+"id": "61ffe3bc1c31",
+"x": "a5e06c4a44e6"
+},
+{
+"w": "12",
+"t": "Writing, writing essays (part two)",
+"k": "theoretical",
+"id": "231b0b1a2a05",
+"x": "e1177deee627"
+},
+{
+"w": "13",
+"t": "Chapter 9",
+"k": "theoretical",
+"id": "7fc65f7d82c8",
+"x": "25301d5115c5"
+},
+{
+"w": "14",
+"t": "Chapter 10",
+"k": "theoretical",
+"id": "dc81a3c6e0cc",
+"x": "696c8234bfda"
+},
+{
+"w": "15",
+"t": "Writing, writing essays (part three)",
+"k": "theoretical",
+"id": "0d67367328c5",
+"x": "6b23791d7adb"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
+}
+]
+},
+{
+"name": "الميكانيك الهندسي 2",
+"nameEn": "Engineering Mechanics -II",
+"code": "AU020201023",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "9e377692-b357-527c-9a1f-f0f1e1b905a9",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "43",
+"weeks": [
+{
+"w": "1",
+"t": "Moment of inertia-regular shapes",
+"k": "theoretical",
+"id": "404cce39d636",
+"x": "855c3511e051",
+"L": [
+"engineering-mechanics",
+8
+]
+},
+{
+"w": "2",
+"t": "Moment of inertia-irregular shapes",
+"k": "theoretical",
+"id": "aef0386757dc",
+"x": "1f0aa1cc439d",
+"L": [
+"engineering-mechanics",
+8
+]
+},
+{
+"w": "3",
+"t": "Friction",
+"k": "theoretical",
+"id": "2d832c0e7d82",
+"x": "3f8fb57680bd",
+"L": [
+"engineering-mechanics",
+6
+]
+},
+{
+"w": "4",
+"t": "Friction",
+"k": "theoretical",
+"id": "c2b188689e04",
+"x": "c7ddb106cb5f",
+"L": [
+"engineering-mechanics",
+6
+]
+},
+{
+"w": "5",
+"t": "Newton's Second Law of Motion",
+"k": "theoretical",
+"id": "df4b026d8fbe",
+"x": "ebb3c1eb0a0d"
+},
+{
+"w": "6",
+"t": "Equation of Motion for a System of Particles",
+"k": "theoretical",
+"id": "7a84c1bc02a2",
+"x": "18f20b9c6835"
+},
+{
+"w": "7",
+"t": "Equation of Motion for a System of Particles",
+"k": "theoretical",
+"id": "f415d9f5c205",
+"x": "3cfacf237126"
+},
+{
+"w": "9",
+"t": "Principle of Work and Energy for a System of Particle",
+"k": "theoretical",
+"id": "04f3a1e666ab",
+"x": "88a945da1a8b"
+},
+{
+"w": "10",
+"t": "Principle of Work and Energy for a System of Particle",
+"k": "theoretical",
+"id": "3a015337b0bd",
+"x": "78cb6ee23ae6"
+},
+{
+"w": "11",
+"t": "Equations of Motion: General Plane Motion",
+"k": "theoretical",
+"id": "5bb041ab8b47",
+"x": "8d9ad79e2f6f"
+},
+{
+"w": "12",
+"t": "The Work of a Force",
+"k": "theoretical",
+"id": "df073cf7aec5",
+"x": "d67fc130aa69"
+},
+{
+"w": "13",
+"t": "The Work of a Couple",
+"k": "theoretical",
+"id": "18da08cf014c",
+"x": "cd4d471a3b10"
+},
+{
+"w": "14",
+"t": "Principle of Work and Energy",
+"k": "theoretical",
+"id": "1c35b8e06991",
+"x": "4eb5f570ab8e"
+},
+{
+"w": "15",
+"t": "Linear and Angular Momentum",
+"k": "theoretical",
+"id": "9d13bb68f57a",
+"x": "411bda6db638"
+}
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
+}
+]
+},
+{
+"name": "حقوق الإنسان والديمقراطية",
+"nameEn": "Democracy and Human Rights",
+"code": "AU02",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "dcb24065-a18a-511a-ad68-cae2e92deb37",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "61",
+"weeks": [
+{
+"w": "1",
+"t": "ة يساسلا ئدتبملاو فيراعتلا– ةيطارقميدلا ئدابم",
+"k": "theoretical",
+"id": "5b5d3dd1c0fc",
+"x": "b8e6650f279f"
+},
+{
+"w": "2",
+"t": "ةميدقلا تاراضحلاب اهتقلعاو ةيطارقميدلا",
+"k": "theoretical",
+"id": "e0cf9078daaf",
+"x": "4f14ebb309a3"
+},
+{
+"w": "3",
+"t": "ةيطارقميدلاب قيرغلا ةفسلفالا يار",
+"k": "theoretical",
+"id": "0e3d1bc38d2a",
+"x": "37d5c8415fbd"
+},
+{
+"w": "4",
+"t": "ة ي طارقميدلا زئاكر مها",
+"k": "theoretical",
+"id": "de39827ab462",
+"x": "2afd09e0a678"
+},
+{
+"w": "5",
+"t": "ةيسايسلا ةكراشملاو تاباختنلا",
+"k": "theoretical",
+"id": "4590d6bbbb94",
+"x": "0b994db3ccf7"
+},
+{
+"w": "6",
+"t": "ةيطارقميدلا تاموقم",
+"k": "theoretical",
+"id": "b72dfc53c9f4",
+"x": "63874740be21"
+},
+{
+"w": "7",
+"t": "ةيعامتجل او ةسايسلا ةيرحلا ني ب ام ةنراقم",
+"k": "theoretical",
+"id": "58420bb276d7",
+"x": "4a3b7380d07f"
+},
+{
+"w": "8",
+"t": "ن ندملا عمتجملاو ةيطارقميدلا",
+"k": "theoretical",
+"id": "13eee597698f",
+"x": "fa8942487ab0"
+},
+{
+"w": "9",
+"t": "مكاحلا ةبقارم– ةبقارملا",
+"k": "theoretical",
+"id": "58b8439a690b",
+"x": "bd2911021339"
+},
+{
+"w": "10",
+"t": "ةيطارقميدلا نادلبلا يف روتسدلا",
+"k": "theoretical",
+"id": "1a56713b827e",
+"x": "9a46f57942c8"
+},
+{
+"w": "11",
+"t": "تاطلسلا نيب لصفلا",
+"k": "theoretical",
+"id": "7bc8bd1bf604",
+"x": "e1985d8d527b"
+},
+{
+"w": "12",
+"t": "حلاصلا نطاوملا دادعا",
+"k": "theoretical",
+"id": "6fe51eb0b783",
+"x": "90054df4ba7f"
+},
+{
+"w": "13",
+"t": "تاعارصلا لحو ةيطارقميدلا",
+"k": "theoretical",
+"id": "b19c685c276b",
+"x": "3b51640cb79d"
+},
+{
+"w": "14",
+"t": "هدئاوف -ه طورش– يعامتجلا راوحلا",
+"k": "theoretical",
+"id": "f77fc2b71330",
+"x": "5997028d6413"
+},
+{
+"w": "15",
+"t": "يعامتجلا لفاكتلا",
+"k": "theoretical",
+"id": "5959bd13e746",
+"x": "3f098b5efc6d"
+},
+{
+"w": "16",
+"t": "the final Exam",
+"k": "theoretical",
+"id": "894c25ef107e",
+"x": "c03589d8afe6"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
+}
+]
+},
+{
+"name": "الرياضيات 3",
+"nameEn": "Mathematics-III",
+"code": "AU020202031",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "96b64386-be42-5dfb-a8c9-edc758ea5406",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "73",
+"weeks": [
+{
+"w": "1",
+"t": "Sequences and Geometric Series",
+"k": "theoretical",
+"id": "d67702b182dc",
+"x": "00ca64ce2d3f",
+"L": [
+"diff-equations-series",
+4
+]
+},
+{
+"w": "2",
+"t": "Convergence and divergence",
+"k": "theoretical",
+"id": "076e8247c960",
+"x": "936bb235dc53",
+"L": [
+"calculus-supplement",
+4
+]
+},
+{
+"w": "3",
+"t": "Maclaurin and Taylor series",
+"k": "theoretical",
+"id": "676b6c773567",
+"x": "d02330c66e8d"
+},
+{
+"w": "4",
+"t": "Matrices and determinants",
+"k": "theoretical",
+"id": "4f8287669b92",
+"x": "620a54bcaac9",
+"L": [
+"calculus-supplement",
+5
+]
+},
+{
+"w": "5",
+"t": "Vector definitions and basic processes",
+"k": "theoretical",
+"id": "198b664fe2d3",
+"x": "6774d2e89a07"
+},
+{
+"w": "6",
+"t": "Dot product, cross product and triple product",
+"k": "theoretical",
+"id": "c659aba17019",
+"x": "13ceb74d3a7f"
+},
+{
+"w": "7",
+"t": "Equations for lines and planes",
+"k": "theoretical",
+"id": "f62f8b4b1835",
+"x": "fe34bec7ddbc",
+"L": [
+"calculus-supplement",
+8
+]
+},
+{
+"w": "8",
+"t": "Distance from a point to line, Distance from a point to plane and angle between planes",
+"k": "theoretical",
+"id": "78e5c00ca7b3",
+"x": "73af777101b9"
+},
+{
+"w": "9",
+"t": "Partial derivatives, chain rule and applications",
+"k": "theoretical",
+"id": "e6937f071630",
+"x": "6e26ee04078a",
+"L": [
+"calculus-supplement",
+3
+]
+},
+{
+"w": "10",
+"t": "Total derivatives, directional derivatives and applications",
+"k": "theoretical",
+"id": "5c92f212aff7",
+"x": "ea2b152d4a8e",
+"L": [
+"calculus-supplement",
+8
+]
+},
+{
+"w": "12",
+"t": "Higher order derivatives, Maxima, minima and saddle points with application",
+"k": "theoretical",
+"id": "10281321eb07",
+"x": "a118fc890c86"
+},
+{
+"w": "13",
+"t": "Evaluation of double integral by Cartesian coordinates",
+"k": "theoretical",
+"id": "12818826efd9",
+"x": "5d861c12ad83",
+"L": [
+"calculus-supplement",
+9
+]
+},
+{
+"w": "14",
+"t": "Evaluation of double integral by changing Cartesian coordinates to polar coordinates",
+"k": "theoretical",
+"id": "aae2e8e09d31",
+"x": "514320c990a8",
+"L": [
+"calculus-supplement",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
+},
+{
+"id": "diff-equations-series",
+"title": "المعادلات التفاضلية والمتسلسلات"
+}
+]
+},
+{
+"name": "تكنولوجيا الخرسانة 1",
+"nameEn": "Concrete Technology-I",
+"code": "AU020202034",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "89acd0b3-6f04-5ca5-909f-704c74a4414c",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "88",
+"weeks": [
+{
+"w": "1",
+"t": "Consistency of cement",
+"k": "practical",
+"id": "577df41f94a4",
+"x": "e7826ad8278c"
+},
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "777ab7167373",
+"x": "15c49b436f23"
+},
+{
+"w": "2",
+"t": "Setting time of cement",
+"k": "practical",
+"id": "0f5be2ac0e8a",
+"x": "f2de01dddaa0"
+},
+{
+"w": "2",
+"t": "Portland cement",
+"k": "theoretical",
+"id": "150ea7cc663e",
+"x": "1cf7d8372d91"
+},
+{
+"w": "3",
+"t": "Compressive strength of mortar",
+"k": "practical",
+"id": "bf205afe6453",
+"x": "3826e308c5dc"
+},
+{
+"w": "3",
+"t": "Manufacturing of Portland cement",
+"k": "theoretical",
+"id": "c33d0ad0aa68",
+"x": "37d736653ab4"
+},
+{
+"w": "4",
+"t": "Chemical compounds of Portland cement",
+"k": "theoretical",
+"id": "43304d6ec49c",
+"x": "72728f998d1b"
+},
+{
+"w": "4",
+"t": "Tensile strength of mortar",
+"k": "practical",
+"id": "90abab3947f7",
+"x": "7bae4f65b7a9"
+},
+{
+"w": "5",
+"t": "Hydration of cement",
+"k": "theoretical",
+"id": "0d17f1128e86",
+"x": "e52f302b039f"
+},
+{
+"w": "5",
+"t": "Sieve analysis of aggregate",
+"k": "practical",
+"id": "38f3707f2138",
+"x": "f18fa5073916"
+},
+{
+"w": "6",
+"t": "Density of aggregate",
+"k": "practical",
+"id": "9d21f1231981",
+"x": "d243f18e4a43"
+},
+{
+"w": "6",
+"t": "The heat of hydration of cement",
+"k": "theoretical",
+"id": "dcd923758f27",
+"x": "fd261b9e0fad"
+},
+{
+"w": "7",
+"t": "The specific gravity of aggregate",
+"k": "practical",
+"id": "ec6e0637e961",
+"x": "902fd430b869"
+},
+{
+"w": "7",
+"t": "Setting time of cement",
+"k": "theoretical",
+"id": "f2734cd0517b",
+"x": "4ee0fb414509"
+},
+{
+"w": "8",
+"t": "Testing of Portland cement",
+"k": "theoretical",
+"id": "988cb0e46d52",
+"x": "43525a164776"
+},
+{
+"w": "9",
+"t": "Types of Portland cement",
+"k": "theoretical",
+"id": "9ae688714e42",
+"x": "f474516c1a9e"
+},
+{
+"w": "10",
+"t": ". Admixtures",
+"k": "theoretical",
+"id": "8e809de5beb2",
+"x": "0bf55b49851b"
+},
+{
+"w": "11",
+"t": "Types of Admixtures",
+"k": "theoretical",
+"id": "4b9c44adf2bd",
+"x": "2f9341c1435e"
+},
+{
+"w": "12",
+"t": "Aggregates",
+"k": "theoretical",
+"id": "97c979172ec9",
+"x": "93396bec21a0"
+},
+{
+"w": "13",
+"t": "Sieve Analysis of Aggregate",
+"k": "theoretical",
+"id": "739b7c1e3462",
+"x": "9eefa894d8d0"
+},
+{
+"w": "14",
+"t": "Density of Aggregate",
+"k": "theoretical",
+"id": "0b07b7378257",
+"x": "7b24e07f777f"
+}
+]
+},
+{
+"name": "مقاومة المواد 1",
+"nameEn": "Strength of Materials-I",
+"code": "AU020202032",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "7d94202b-6deb-5f00-87ff-94325902e5a5",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "78",
+"weeks": [
+{
+"w": "1",
+"t": "Stress: Introduction, Normal Stress under Axial Loading, Direct Shear Stress, Bearing Stress.",
+"k": "theoretical",
+"id": "947b03db0e18",
+"x": "483d0015157b",
+"L": [
+"strength-of-materials",
+4
+]
+},
+{
+"w": "2",
+"t": "Strain: Displacement, Deformation, and the concept of strain, Normal strain, Shear strain, Thermal strain.",
+"k": "theoretical",
+"id": "434c7b6eee00",
+"x": "e30af62b3334"
+},
+{
+"w": "3",
+"t": "Mechanical Properties of Materials: The stress-strain diagram, Hooke’s law, Poisson’s ratio.",
+"k": "theoretical",
+"id": "0b0f4ace6c40",
+"x": "bd7763649b16"
+},
+{
+"w": "4",
+"t": "Axial Deformation: Deformations in axially loaded bars, Deformations in a system of axially loaded bars, statically indeterminate axially loaded members, Thermal effects on axial deformation.",
+"k": "theoretical",
+"id": "f65e53cb829a",
+"x": "408853916013",
+"L": [
+"strength-of-materials",
+1
+]
+},
+{
+"w": "5",
+"t": "Shear Force and Bending Moment Diagrams: Shear and moment in beams, frames and arches.",
+"k": "theoretical",
+"id": "e9413202e207",
+"x": "a20706f03545",
+"L": [
+"strength-of-materials",
+0
+]
+},
+{
+"w": "6",
+"t": "Graphical method for constructing shear force and moment diagrams,",
+"k": "theoretical",
+"id": "6796d9dfd7f6",
+"x": "dbcfc476740a",
+"L": [
+"strength-of-materials",
+0
+]
+},
+{
+"w": "7",
+"t": "Discontinuity functions to represent load, shear and moment.",
+"k": "theoretical",
+"id": "b6e3405c1ad1",
+"x": "4f89b086b2f2"
+},
+{
+"w": "9",
+"t": "Torsion: Torsional shear stress and strain.",
+"k": "theoretical",
+"id": "d69aa9c26ece",
+"x": "fc99658f0e92",
+"L": [
+"strength-of-materials",
+1
+]
+},
+{
+"w": "10",
+"t": "Torsional, Deformations.",
+"k": "theoretical",
+"id": "2d5ff7f540df",
+"x": "b39739dcd23e"
+},
+{
+"w": "11",
+"t": "Statically indeterminate torsion members.",
+"k": "theoretical",
+"id": "78edc6c623f3",
+"x": "6999fce54a11"
+},
+{
+"w": "12",
+"t": "Bending Stress in Beams: Flexural strains, Normal stresses in beams.",
+"k": "theoretical",
+"id": "1dd3516ca7c4",
+"x": "9a5844b697cf",
+"L": [
+"strength-of-materials",
+3
+]
+},
+{
+"w": "13",
+"t": "Analysis of bending stresses in beams, Flexural stresses in beams of two materials.",
+"k": "theoretical",
+"id": "40393ea54776",
+"x": "93bdfdfe8ccd",
+"L": [
+"strength-of-materials",
+3
+]
+},
+{
+"w": "14",
+"t": "Bending due to an eccentric axial load, Unsymmetrical bending.",
+"k": "theoretical",
+"id": "3c2a5749b619",
+"x": "c8fd1cbd4403"
+},
+{
+"w": "15",
+"t": "Bending of curved bars.",
+"k": "theoretical",
+"id": "6007921d5c37",
+"x": "09fb176c77a5"
+}
+],
+"lessons": [
+{
+"id": "strength-of-materials",
+"title": "مقاومة المواد"
+}
+]
+},
+{
+"name": "ميكانيك الموائع 1",
+"nameEn": "Fluid Mechanics I",
+"code": "AU020202035",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "15a4347a-1e6e-5761-973a-7a0ac8846e2d",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "92",
+"weeks": [
+{
+"w": "1",
+"t": "Mass and Wight density of water",
+"k": "practical",
+"id": "9756724d4cdf",
+"x": "46886d525f23"
+},
+{
+"w": "1",
+"t": "Preliminary Remarks, The Concept of a Fluid Dimensions and Units",
+"k": "theoretical",
+"id": "9b6aafd1b3e9",
+"x": "3afe217d4e80"
+},
+{
+"w": "2",
+"t": "Properties of the fluid. Viscosity and Other Secondary Properties",
+"k": "theoretical",
+"id": "c50ee52e1e32",
+"x": "5bdea1a72cce",
+"L": [
+"fluid-mechanics",
+0
+]
+},
+{
+"w": "2",
+"t": "Calibration of Bourdon gauge",
+"k": "practical",
+"id": "c70fe04579f5",
+"x": "19ef07b6b740",
+"L": [
+"fluid-mechanics",
+1
+]
+},
+{
+"w": "3",
+"t": "Centre of pressure",
+"k": "practical",
+"id": "849327b0c9ea",
+"x": "dca4286e500a",
+"L": [
+"fluid-mechanics",
+2
+]
+},
+{
+"w": "3",
+"t": "Pressure Distribution in a Fluid, Hydrostatic Pressure Distributions",
+"k": "theoretical",
+"id": "b25d02651006",
+"x": "7164c4f7a36d"
+},
+{
+"w": "4",
+"t": "Application to Manometer, Buoyancy",
+"k": "theoretical",
+"id": "dc14bbb45bcd",
+"x": "cca843fecab1"
+},
+{
+"w": "4",
+"t": "Flow measurement using orifice",
+"k": "practical",
+"id": "e348797ed34a",
+"x": "b2768356d791",
+"L": [
+"fluid-mechanics",
+5
+]
+},
+{
+"w": "5",
+"t": "Flow through Venturi meter",
+"k": "practical",
+"id": "35339ce61f9c",
+"x": "2b65c814f4e7",
+"L": [
+"fluid-mechanics",
+5
+]
+},
+{
+"w": "5",
+"t": "Hydrostatic Forces on plane Surfaces,",
+"k": "theoretical",
+"id": "502b3ebbc387",
+"x": "f958e0070531",
+"L": [
+"fluid-mechanics",
+2
+]
+},
+{
+"w": "6",
+"t": "Impact of jet",
+"k": "practical",
+"id": "6a649201dcf5",
+"x": "0ed073f6451b",
+"L": [
+"fluid-mechanics",
+6
+]
+},
+{
+"w": "6",
+"t": "Hydrostatic Forces on curved Surfaces",
+"k": "theoretical",
+"id": "eed05ec94802",
+"x": "daf39a53bc6d",
+"L": [
+"fluid-mechanics",
+2
+]
+},
+{
+"w": "7",
+"t": "Dimensional Analysis",
+"k": "theoretical",
+"id": "83f7b32739ea",
+"x": "07e9651a4c06",
+"L": [
+"fluid-mechanics",
+7
+]
+},
+{
+"w": "9",
+"t": "Fluid Flow Concepts, One- and Two-Dimensional Flow Concepts",
+"k": "theoretical",
+"id": "3ce295401ead",
+"x": "d33a6cdd5f10"
+},
+{
+"w": "10",
+"t": "Fluid dynamics, Kinematic of fluid motion,",
+"k": "theoretical",
+"id": "bbb4e1f063b2",
+"x": "d993a8182530"
+},
+{
+"w": "11",
+"t": "Continuity equation, Application on continuity eq.",
+"k": "theoretical",
+"id": "007feaf0ff27",
+"x": "ffcec073935b",
+"L": [
+"fluid-mechanics",
+4
+]
+},
+{
+"w": "12",
+"t": "Energy equation, Application of energy equation,",
+"k": "theoretical",
+"id": "d78434d46317",
+"x": "8906d823707e"
+},
+{
+"w": "13",
+"t": "Momentum equation, Application of momentum equation",
+"k": "theoretical",
+"id": "248d39559fd3",
+"x": "e233d08b61bb",
+"L": [
+"fluid-mechanics",
+6
+]
+},
+{
+"w": "14",
+"t": "Minor and major losses, Pipes in series",
+"k": "theoretical",
+"id": "d61c3d85528f",
+"x": "29b47928258b"
+},
+{
+"w": "15",
+"t": "Open channel",
+"k": "theoretical",
+"id": "aeb310e6dad8",
+"x": "35f4d79b0b09"
+}
+],
+"lessons": [
+{
+"id": "fluid-mechanics",
+"title": "ميكانيك الموائع"
+}
+]
+},
+{
+"name": "الحاسوب 2",
+"nameEn": "Computer II",
+"code": "AU14",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "380ec65d-5161-57f8-92df-8db34700ff03",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "132",
+"weeks": [
+{
+"w": "1",
+"t": "Security and Networking: What is a network? Types of networks. Basic network components.",
+"k": "theoretical",
+"id": "3844083d960f",
+"x": "747dc984374b"
+},
+{
+"w": "1",
+"t": "Lab 1: Security and Networking: Types of networks. Basic network components.",
+"k": "practical",
+"id": "a118a7d1cb59",
+"x": "9982dd239239"
+},
+{
+"w": "2",
+"t": "Lab 2: E-Commerce: Concepts of Electronic banking services include online banking.",
+"k": "practical",
+"id": "2abb12c63320",
+"x": "1817eb463698"
+},
+{
+"w": "2",
+"t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
+"k": "theoretical",
+"id": "cc7b875f7156",
+"x": "90ee54e09999"
+},
+{
+"w": "3",
+"t": "Lab 3: Computer Troubleshooting: Identifying and solving common hardware and software.",
+"k": "practical",
+"id": "bf1ea8eac5d5",
+"x": "c7fca165f3c9"
+},
+{
+"w": "3",
+"t": "E-Commerce: Concepts of Electronic banking services this include online banking: ATM and debit card services, Phone banking, SMS banking, electronic alert, Mobile banking.",
+"k": "theoretical",
+"id": "e6df67c374d4",
+"x": "b2b490fa7b28"
+},
+{
+"w": "4",
+"t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter",
+"k": "theoretical",
+"id": "1f11ffc80e84",
+"x": "944317baa339"
+},
+{
+"w": "4",
+"t": "Lab 4: Introduction to Al: Al Techniques and Approaches, Challenges and Ethical Considerations.",
+"k": "practical",
+"id": "ad9a93dec1e1",
+"x": "442537d14b0a"
+},
+{
+"w": "5",
+"t": "Lab 5: Applications of Al 1: Education and Healthcare, Finance and Transportation.",
+"k": "practical",
+"id": "3a0cb44f367f",
+"x": "92dda72d2514"
+},
+{
+"w": "5",
+"t": "Computer Troubleshooting (Cont.): Basic troubleshooting techniques and tools for and resolving issues.",
+"k": "theoretical",
+"id": "f64b4eb02ed5",
+"x": "a4af25ac19fb"
+},
+{
+"w": "6",
+"t": "Introduction to Al: Definition of Al, History Techniques and Approaches. of Al, Al, with Quiz",
+"k": "theoretical",
+"id": "008838785a1e",
+"x": "cc5223f11a34"
+},
+{
+"w": "6",
+"t": "Lab 6: Applications of Al 2: Marketing and Advertising.",
+"k": "practical",
+"id": "408d9f1d0a6c",
+"x": "32190d741cdd"
+},
+{
+"w": "7",
+"t": "Introduction to Al (Cont.): Key Characteristics of Al, Benefits of Al, Challenges and Ethical considerations.",
+"k": "theoretical",
+"id": "1f0f09e458de",
+"x": "75f863f83ac1"
+},
+{
+"w": "7",
+"t": "Lab 7: The Role of Al in Modern Smartphones: Adaptive Learning, Real-Time Translation Services.",
+"k": "practical",
+"id": "283e6b1c00ae",
+"x": "2e9074b67de4"
+},
+{
+"w": "8",
+"t": "The Role of Al in Modern Smartphones: Al-Driven Mobile Technologies, Virtual Assistants (Siri, Google Assistant, Alexa).",
+"k": "theoretical",
+"id": "06be804d5c73",
+"x": "8d21c1a469d6"
+},
+{
+"w": "9",
+"t": "The Role of Al in Modern Smartphones (Cont.): Adaptive Learning, Real-Time Translation Services.",
+"k": "theoretical",
+"id": "f096c1829971",
+"x": "dd49cefa3480"
+},
+{
+"w": "10",
+"t": "Applications and Tools of Al: Overview of Al Applications in Various Industries, Education and Healthcare.",
+"k": "theoretical",
+"id": "4dfa4c254734",
+"x": "9e2592495b32"
+},
+{
+"w": "11",
+"t": "Applications and Tools of Al (Cont.): Transportation, Marketing and Advertising.",
+"k": "theoretical",
+"id": "9d3ef2f30732",
+"x": "63a43b79345c"
+},
+{
+"w": "12",
+"t": "Applications and Tools of Al (Cont.): Finance, Robotics and Automation Technologies.",
+"k": "theoretical",
+"id": "17510f21a661",
+"x": "1f9c359dee72"
+},
+{
+"w": "13",
+"t": "Al and Society: How Al affects social, Al and international relations, Al and the future of humanity.",
+"k": "theoretical",
+"id": "479f5ae49009",
+"x": "077e010efc78"
+},
+{
+"w": "14",
+"t": "Ethical Challenges in Al: Al ethics, privacy and surveillance, the impact of Al on the job market.",
+"k": "theoretical",
+"id": "413fac295864",
+"x": "19522639ead1"
+},
+{
+"w": "15",
+"t": "The Future of Al: Future trends in Al, recent research and emerging technologies.",
+"k": "theoretical",
+"id": "9f061d33476f",
+"x": "bc89f17d8c51"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 2",
+"nameEn": "English Language II",
+"code": "AU11",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "2f90871b-336e-5ca6-bef7-abcfa4ea3f76",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "128",
+"weeks": [
+{
+"w": "1",
+"t": "Chapter 1 Present Simple/Present Continuous",
+"k": "theoretical",
+"id": "435effea6496",
+"x": "ec5f934a87bb",
+"L": [
+"english",
+1
+]
+},
+{
+"w": "2",
+"t": "Introduction, Writing skills",
+"k": "theoretical",
+"id": "4df6457c6c79",
+"x": "b5eeb45d9a70"
+},
+{
+"w": "3",
+"t": "Chapter 2 Past Simple/Past Continuous",
+"k": "theoretical",
+"id": "ce88174b729e",
+"x": "b75c87a62026",
+"L": [
+"english",
+1
+]
+},
+{
+"w": "4",
+"t": "Writing, writing essays (part one)",
+"k": "theoretical",
+"id": "71ea1e365631",
+"x": "5db9d7952753"
+},
+{
+"w": "5",
+"t": "Chapter 3 some/any/a",
+"k": "theoretical",
+"id": "9b067d8a77ef",
+"x": "ce629fe0af63"
+},
+{
+"w": "6",
+"t": "Chapter 4 Articles and Verb patterns",
+"k": "theoretical",
+"id": "fc5217b42b98",
+"x": "def4a60ca369"
+},
+{
+"w": "7",
+"t": "Chapter 5 Comparatives/Superlatives",
+"k": "theoretical",
+"id": "be82e4bd4d7f",
+"x": "3f17519cd3bb"
+},
+{
+"w": "8",
+"t": "Review + Mid-term Exam",
+"k": "theoretical",
+"id": "3d6f8a08203a",
+"x": "162ba560e759"
+},
+{
+"w": "9",
+"t": "Chapter 6 Past Simple/Present Perfect Part 1",
+"k": "theoretical",
+"id": "a56c1a681fe9",
+"x": "cb19bb310399",
+"L": [
+"english",
+1
+]
+},
+{
+"w": "10",
+"t": "Chapter 7 Past Simple/Present Perfect Part 2",
+"k": "theoretical",
+"id": "0689c890c89f",
+"x": "361884b0545c",
+"L": [
+"english",
+1
+]
+},
+{
+"w": "11",
+"t": "Chapter 8 ever, never, for, since",
+"k": "theoretical",
+"id": "6b31ad422a9d",
+"x": "9163510c830d"
+},
+{
+"w": "12",
+"t": "Writing, writing essays (part two)",
+"k": "theoretical",
+"id": "3cfd3539d16b",
+"x": "8584f618abec"
+},
+{
+"w": "13",
+"t": "Chapter 9 (don't) have to/should",
+"k": "theoretical",
+"id": "14f149936215",
+"x": "68ef085c6550"
+},
+{
+"w": "14",
+"t": "Chapter 10 so/such",
+"k": "theoretical",
+"id": "98191b9f079f",
+"x": "8c79ebe1ffbd"
+},
+{
+"w": "15",
+"t": "Writing, writing essays (part three)",
+"k": "theoretical",
+"id": "0e09c390e97f",
+"x": "5b2faf3df594"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
+}
+]
+},
+{
+"name": "المساحة الهندسية 2",
+"nameEn": "Engineering Surveying-II",
+"code": "AU020202043",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "55600fcb-ff5b-5114-afde-0ecffb5f3a74",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "111",
+"weeks": [
+{
+"w": "1",
+"t": "Stress: Introduction, Normal Stress under Axial Loading, Direct Shear Stress, Bearing Stress.",
+"k": "theoretical",
+"id": "5ee1e8567d78",
+"x": "0f21af23a640"
+},
+{
+"w": "2",
+"t": "Strain: Displacement, Deformation, and the concept of strain, Normal strain, Shear strain, Thermal strain.",
+"k": "theoretical",
+"id": "c4d4680864e5",
+"x": "2c213e272be4"
+},
+{
+"w": "3",
+"t": "Mechanical Properties of Materials: The stress-strain diagram, Hooke’s law, Poisson’s ratio.",
+"k": "theoretical",
+"id": "19cca60b66f7",
+"x": "9c071ab23fcf"
+},
+{
+"w": "4",
+"t": "Axial Deformation: Deformations in axially loaded bars, Deformations in a system of axially loaded bars, statically indeterminate axially loaded members, Thermal effects on axial deformation.",
+"k": "theoretical",
+"id": "3e7dc1115773",
+"x": "9ba69bbd9eb1"
+},
+{
+"w": "5",
+"t": "Shear Force and Bending Moment Diagrams: Shear and moment in beams, frames and arches.",
+"k": "theoretical",
+"id": "d7173846952d",
+"x": "1775ffb176b1"
+},
+{
+"w": "6",
+"t": "Graphical method for constructing shear force and moment diagrams,",
+"k": "theoretical",
+"id": "45a1240e9bd2",
+"x": "e4474565d2f0"
+},
+{
+"w": "7",
+"t": "Discontinuity functions to represent load, shear and moment.",
+"k": "theoretical",
+"id": "91dce217f14c",
+"x": "2cae55220e46"
+},
+{
+"w": "9",
+"t": "Torsion: Torsional shear stress and strain.",
+"k": "theoretical",
+"id": "968710f7a59b",
+"x": "9b7f8dbd04f5"
+},
+{
+"w": "10",
+"t": "Torsional, Deformations.",
+"k": "theoretical",
+"id": "706c812be6d5",
+"x": "e4b7645e699c"
+},
+{
+"w": "11",
+"t": "Statically indeterminate torsion members.",
+"k": "theoretical",
+"id": "88c8a284f20d",
+"x": "8d51b784e33f"
+},
+{
+"w": "12",
+"t": "Bending Stress in Beams: Flexural strains, Normal stresses in beams.",
+"k": "theoretical",
+"id": "611934753a61",
+"x": "8e9b2eb8b910"
+},
+{
+"w": "13",
+"t": "Analysis of bending stresses in beams, Flexural stresses in beams of two materials.",
+"k": "theoretical",
+"id": "01da68876077",
+"x": "19aa5ab49e2c"
+},
+{
+"w": "14",
+"t": "Bending due to an eccentric axial load, Unsymmetrical bending.",
+"k": "theoretical",
+"id": "f57ccd0670ea",
+"x": "c1de765d4a23"
+},
+{
+"w": "15",
+"t": "Bending of curved bars.",
+"k": "theoretical",
+"id": "aa2a9074e5b8",
+"x": "b7cd38a14c97"
+}
+],
+"lessons": [
+{
+"id": "surveying",
+"title": "المساحة"
+}
+]
+},
+{
+"name": "تكنولوجيا الخرسانة 2",
+"nameEn": "Concrete Technology-II",
+"code": "AU020202045",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "01d55f0c-a97e-5298-af61-bd38e2a02a82",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "119",
+"weeks": [
+{
+"w": "1",
+"t": "properties of fresh concrete",
+"k": "theoretical",
+"id": "b5079fa1c334",
+"x": "7e74bd6c0d43"
+},
+{
+"w": "1",
+"t": "Slump test",
+"k": "practical",
+"id": "fd52fe808c2f",
+"x": "98fefb7bbead"
+},
+{
+"w": "2",
+"t": "Compaction factor",
+"k": "practical",
+"id": "b94ff53cefbd",
+"x": "a72d4833a59c"
+},
+{
+"w": "2",
+"t": "Workability of fresh concrete",
+"k": "theoretical",
+"id": "e2b0ea633902",
+"x": "1c7fe10775d6"
+},
+{
+"w": "3",
+"t": "V-time",
+"k": "practical",
+"id": "42bfb94abf3b",
+"x": "fea148548acc"
+},
+{
+"w": "3",
+"t": "Testing of fresh concrete",
+"k": "theoretical",
+"id": "e511f6465605",
+"x": "410aa36ba135"
+},
+{
+"w": "4",
+"t": "Segregation of concrete",
+"k": "theoretical",
+"id": "31c7cd0c6480",
+"x": "4cea2567535c"
+},
+{
+"w": "4",
+"t": "Compressive strength for cubes",
+"k": "practical",
+"id": "fe493efabbe8",
+"x": "0b0cdac934c9"
+},
+{
+"w": "5",
+"t": "Types of segregation",
+"k": "theoretical",
+"id": "5550bb2f07fd",
+"x": "6d4de68510e6"
+},
+{
+"w": "5",
+"t": "Compressive strength for cylinders",
+"k": "practical",
+"id": "aba4fb4f167b",
+"x": "367b6be2992e"
+},
+{
+"w": "6",
+"t": "Tensile strength",
+"k": "practical",
+"id": "c70bf3aa0b73",
+"x": "335aff5365df"
+},
+{
+"w": "6",
+"t": "bleeding of concrete",
+"k": "theoretical",
+"id": "d1106edc43bc",
+"x": "88a0dfa20e85"
+},
+{
+"w": "7",
+"t": "Flexure strength",
+"k": "practical",
+"id": "6c0ef1b1853e",
+"x": "e3f9b6134d34"
+},
+{
+"w": "7",
+"t": "Pouring of concrete",
+"k": "theoretical",
+"id": "84b4d64c6af5",
+"x": "73b1d1e3d2c8"
+},
+{
+"w": "8",
+"t": "Properties of hardened concrete",
+"k": "theoretical",
+"id": "e217fbbe7d4d",
+"x": "9a085256914a"
+},
+{
+"w": "9",
+"t": "Testing of hardened concrete",
+"k": "theoretical",
+"id": "1e393ef2a128",
+"x": "37d32692bced"
+},
+{
+"w": "10",
+"t": "Cracks of concrete",
+"k": "theoretical",
+"id": "fdd137b17b59",
+"x": "21744fae514f"
+},
+{
+"w": "11",
+"t": "Compressive strength of concrete",
+"k": "theoretical",
+"id": "607c6ffc3454",
+"x": "f7540e62fe13"
+},
+{
+"w": "12",
+"t": "Tensile strength of concrete",
+"k": "theoretical",
+"id": "26b0c4f56544",
+"x": "dc63f0aea72b"
+},
+{
+"w": "13",
+"t": "Flexure strength of concrete",
+"k": "theoretical",
+"id": "6509e6d7722c",
+"x": "e576ba6f0af9"
+},
+{
+"w": "14",
+"t": "Mixing and compaction of concrete",
+"k": "theoretical",
+"id": "d0d533071c55",
+"x": "165817046aaa"
+},
+{
+"w": "15",
+"t": "Mix design of concrete",
+"k": "theoretical",
+"id": "22be25f754f4",
+"x": "bfeb28bb6138"
+}
+]
+},
+{
+"name": "جرائم نظام البعث في العراق",
+"nameEn": "Crimes of The Baath Regime in Iraq",
+"code": "AU03",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "850ce9f2-e15c-5f35-ab51-dc9ebc37987e",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "123",
+"weeks": [
+{
+"w": "1",
+"t": "ةيئانجلا ةمكحملا نوناق يف ثعبلا ماظن مئارج",
+"k": "theoretical",
+"id": "5426e50ee99f",
+"x": "30750f2fd144"
+},
+{
+"w": "2",
+"t": "اهماسقأو مئارجلا موهفم",
+"k": "theoretical",
+"id": "ddb4769befa3",
+"x": "e070e3abdc6f"
+},
+{
+"w": "3",
+"t": "ر يجهتلا مئارج",
+"k": "theoretical",
+"id": "e9778fead5bc",
+"x": "558e33524807"
+},
+{
+"w": "4",
+"t": "ن اسنلا قوقح تاكاهتنا",
+"k": "theoretical",
+"id": "8838ef4380d6",
+"x": "4c96f3f3d7b5"
+},
+{
+"w": "5",
+"t": "ة يلودلا مئارجلا عاونا",
+"k": "theoretical",
+"id": "ae3ad5b974f4",
+"x": "e8ce7b3d5e30"
+},
+{
+"w": "6",
+"t": "اهراثأو ةيعامتجل او ةيسفنلا مئارجلا",
+"k": "theoretical",
+"id": "95cba6c8816a",
+"x": "c190dd513518"
+},
+{
+"w": "7",
+"t": "عيوجتلاو فيوختلاو بعرلا تايلأ",
+"k": "theoretical",
+"id": "5c13ec513d83",
+"x": "b58a55633ce3"
+},
+{
+"w": "8",
+"t": "يبهذملاو يقرعلا ريهطتلا ةميرج ةيلأ",
+"k": "theoretical",
+"id": "d5cc71813a72",
+"x": "918660aba351"
+},
+{
+"w": "9",
+"t": "ةيفسعتلا مئارجلا راثأ",
+"k": "theoretical",
+"id": "fd40f409fcb3",
+"x": "ab5177f50cb5"
+},
+{
+"w": "10",
+"t": "عمتجملا ةركسع",
+"k": "theoretical",
+"id": "566ff087e24e",
+"x": "073650ae8b07"
+},
+{
+"w": "11",
+"t": "نيدلا نم يثعبلا ماظنلا فقوم",
+"k": "theoretical",
+"id": "e41f74e087af",
+"x": "67f68d7974bb"
+},
+{
+"w": "12",
+"t": "ةيقارعلا نيناوقلا تاكاهتنا",
+"k": "theoretical",
+"id": "9f11a2da7387",
+"x": "b5c2f398f828"
+},
+{
+"w": "13",
+"t": "ثعبلا ماظنل ةيركسعلاو ةيسايسلا تاكاهتنلا",
+"k": "theoretical",
+"id": "11a14e958185",
+"x": "d7bd5cdd79ae"
+},
+{
+"w": "14",
+"t": "ث عبلا ماظنل زاجتحل او نوجسلا نكاما",
+"k": "theoretical",
+"id": "75492f3ac549",
+"x": "c7de832fa91b"
+},
+{
+"w": "15",
+"t": "ةيعامجلا رباقملا مئارج",
+"k": "theoretical",
+"id": "1a7482a5f132",
+"x": "5bc1d8ec71a0"
+},
+{
+"w": "16",
+"t": "the final Exam",
+"k": "theoretical",
+"id": "fe9b445fe5c0",
+"x": "14be7bc2061c"
+}
+]
+},
+{
+"name": "مقاومة المواد 2",
+"nameEn": "Strength of Materials-II",
+"code": "AU020202042",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "edc61ec9-5d6c-5136-8c98-6c3050532dc4",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "106",
+"weeks": [
+{
+"w": "1",
+"t": "Shear Stress in Beams: The shear stress formula, the first moment of area (Q), Shear stresses in beams of rectangular cross section, Shear stresses in beams of circular cross section, Shear flow in built up members, Shear stress and shear flow in thin-walled members",
+"k": "theoretical",
+"id": "45d27344f833",
+"x": "b6c2e4b8e6b9",
+"L": [
+"strength-of-materials",
+4
+]
+},
+{
+"w": "2",
+"t": "Stress Transformations: Stress at a general point in an arbitrarily loaded body.",
+"k": "theoretical",
+"id": "5ab23f98940f",
+"x": "bd56110872fe"
+},
+{
+"w": "3",
+"t": "Equilibrium method for plane stress transformations.",
+"k": "theoretical",
+"id": "b1eae3d3990b",
+"x": "c88736a44f0b"
+},
+{
+"w": "4",
+"t": "Principal stresses and maximum shear stress, Mohr’s circle for plane stress, General state of stress at a point.",
+"k": "theoretical",
+"id": "2ab193009640",
+"x": "19d1eeffd71a",
+"L": [
+"strength-of-materials",
+4
+]
+},
+{
+"w": "5",
+"t": "Strain Transformations: Transformation equations for plane strain.",
+"k": "theoretical",
+"id": "8f95f82f768e",
+"x": "334b00411288"
+},
+{
+"w": "6",
+"t": "Principal strains and maximum shearing strain.",
+"k": "theoretical",
+"id": "b939c82c4bb9",
+"x": "0a8825e230a0"
+},
+{
+"w": "7",
+"t": "Mohr’s circle for plane strain, Strain measurements and strain rosettes",
+"k": "theoretical",
+"id": "d925e42809b9",
+"x": "a8341f3ba68e"
+},
+{
+"w": "9",
+"t": "Pressure Vessels: Thin walled spherical pressure vessels, Thin walled cylindrical pressure vessels.",
+"k": "theoretical",
+"id": "0917dda96aca",
+"x": "0d5f79d45191"
+},
+{
+"w": "10",
+"t": "Combined axial and torsional loads, Principal stress in a flexural member.",
+"k": "theoretical",
+"id": "8b80adbfd150",
+"x": "a9be1142f59c"
+},
+{
+"w": "11",
+"t": "Combined Loads: General combined loadings.",
+"k": "theoretical",
+"id": "673f747b387a",
+"x": "7485173fddb2"
+},
+{
+"w": "12",
+"t": "Beam Deflections: Moment-curvature relationship, the differential equation of the elastic curve, determining deflections by integration of a moment equation.",
+"k": "theoretical",
+"id": "5694a65d66d3",
+"x": "99ca319b3744",
+"L": [
+"strength-of-materials",
+6
+]
+},
+{
+"w": "13",
+"t": "Determining deflections by integration of shear force or load equations.",
+"k": "theoretical",
+"id": "f0f5e0041a49",
+"x": "aa38f40aa50c",
+"L": [
+"strength-of-materials",
+6
+]
+},
+{
+"w": "14",
+"t": "Determining deflections by using discontinuity functions, determining deflections by the method of superposition.",
+"k": "theoretical",
+"id": "817dbb1047b1",
+"x": "5e882dd54f29",
+"L": [
+"strength-of-materials",
+6
+]
+},
+{
+"w": "15",
+"t": "Axially loaded compression members, effective length, slenderness ratio, critical load, Euler’s equation.",
+"k": "theoretical",
+"id": "9b67cad8c48c",
+"x": "6ffadd12aec4",
+"L": [
+"strength-of-materials",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "strength-of-materials",
+"title": "مقاومة المواد"
+}
+]
+},
+{
+"name": "ميكانيك الموائع 2",
+"nameEn": "Fluid Mechanics II",
+"code": "AU020202044",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "4454bfac-ab8f-569f-be39-b1935962af52",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "115",
+"weeks": [
+{
+"w": "1",
+"t": "Bernoulli’s Theorem",
+"k": "practical",
+"id": "c5b3280bc534",
+"x": "7e03967f019a",
+"L": [
+"fluid-mechanics",
+5
+]
+},
+{
+"w": "2",
+"t": "Impact of jet",
+"k": "practical",
+"id": "dd4eade51eef",
+"x": "19391bf7b30d",
+"L": [
+"fluid-mechanics",
+6
+]
+},
+{
+"w": "3",
+"t": "Flow over weirs",
+"k": "practical",
+"id": "db57a777621a",
+"x": "ad5564424716"
+},
+{
+"w": "4",
+"t": "Reynolds’s number measurement devices",
+"k": "practical",
+"id": "d250446770d9",
+"x": "a27a9187fb3d"
+},
+{
+"w": "5",
+"t": "Friction losses",
+"k": "practical",
+"id": "8dbae43f4b1b",
+"x": "ff815cb064af"
+},
+{
+"w": "6",
+"t": "Flow rate measurement in open channel",
+"k": "practical",
+"id": "81c84a39b8df",
+"x": "c43b277bd985"
+}
+],
+"lessons": [
+{
+"id": "fluid-mechanics",
+"title": "ميكانيك الموائع"
+}
+]
+},
+{
+"name": "إدارة المشاريع الإنشائية",
+"nameEn": "Construction Projects Management",
+"code": "AU020203055",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "7392b7e8-9963-571d-9385-b106b4aee8b7",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "161",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Engineering Management (Construction Project Management)",
+"k": "theoretical",
+"id": "835f12dce0fe",
+"x": "2b1e77030e7f"
+},
+{
+"w": "2",
+"t": "Construction Projects: Types, Parties, and Phases",
+"k": "theoretical",
+"id": "d1d3e02b44b5",
+"x": "bcba5f9aeb9a"
+},
+{
+"w": "3",
+"t": "Construction Contracting Methods (Project Delivery Methods)",
+"k": "theoretical",
+"id": "564e46043ee1",
+"x": "f20f2e471411"
+},
+{
+"w": "4",
+"t": "Types and Characteristics of Construction Contracts",
+"k": "theoretical",
+"id": "eda6b0fba183",
+"x": "91b7bf011712"
+},
+{
+"w": "5",
+"t": "Construction Planning Techniques (Scheduling Techniques)",
+"k": "theoretical",
+"id": "30e34374199e",
+"x": "e15189e62ca9"
+},
+{
+"w": "6",
+"t": "Scheduling Techniques: Bar Chart (Gantt Chart)",
+"k": "theoretical",
+"id": "b4cc59fb1d76",
+"x": "a2bb00a79fd4"
+},
+{
+"w": "7",
+"t": "Scheduling Techniques: Network Diagrams- Activity on Arrow",
+"k": "theoretical",
+"id": "d76c22dc41a4",
+"x": "52d80162ff0d"
+},
+{
+"w": "9",
+"t": "Scheduling Techniques: Network Diagrams- Activity on Arrow",
+"k": "theoretical",
+"id": "7f1ea62b5c05",
+"x": "7dc8175d367e"
+},
+{
+"w": "10",
+"t": "Scheduling Techniques: Network Diagrams- Activity on Node",
+"k": "theoretical",
+"id": "7410ac8e5362",
+"x": "04fdaf947299"
+},
+{
+"w": "11",
+"t": "Scheduling Techniques: PERT",
+"k": "theoretical",
+"id": "d2d064b8aed8",
+"x": "fccb834370b5"
+},
+{
+"w": "12",
+"t": "Scheduling Techniques: Line of Balance",
+"k": "theoretical",
+"id": "9103a97d6714",
+"x": "f78b5e3e1d45"
+},
+{
+"w": "13",
+"t": "Time-Cost Relationship (Optimization)- Crash Program",
+"k": "theoretical",
+"id": "d8939a780b7e",
+"x": "2613ee5fe904"
+},
+{
+"w": "14",
+"t": "Resource Allocation and Leveling",
+"k": "theoretical",
+"id": "07960a05f561",
+"x": "c05cef8ecd22"
+},
+{
+"w": "15",
+"t": "Linear Programming: Transportation Problems",
+"k": "theoretical",
+"id": "f38829a2b727",
+"x": "4262dbf7f66b"
+}
+]
+},
+{
+"name": "التحليل الإنشائي 1",
+"nameEn": "Structural Analysis-I",
+"code": "AU020203051",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "442e064f-558c-53f5-b114-55b7166fa548",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "141",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction: review to main topics of strength of materials, concepts of theory of structures.",
+"k": "theoretical",
+"id": "ce161b98729c",
+"x": "9933fa157ab9"
+},
+{
+"w": "2",
+"t": "Structural Elements, modeling of member Material and Geometry, types of loads, types of supports, Equations of Equilibrium and Equation of Conditions",
+"k": "theoretical",
+"id": "997852bc7c24",
+"x": "85816b0bdae8"
+},
+{
+"w": "3",
+"t": "Classifications of structures, Stability and Determinacy of Structures.",
+"k": "theoretical",
+"id": "c34e4bbb9b4c",
+"x": "452ca4638061",
+"L": [
+"structural-analysis",
+1
+]
+},
+{
+"w": "4",
+"t": "Analysis of Determinate Beams",
+"k": "theoretical",
+"id": "232454425301",
+"x": "a5702065b621"
+},
+{
+"w": "5",
+"t": "Analysis of Determinate Frames",
+"k": "theoretical",
+"id": "000b5e294d78",
+"x": "7a548c834359"
+},
+{
+"w": "6",
+"t": "Analysis of Determinate Trusses",
+"k": "theoretical",
+"id": "0caae302e9b6",
+"x": "30c5566c7f20"
+},
+{
+"w": "7",
+"t": "Analysis of Determinate Arches",
+"k": "theoretical",
+"id": "944a39314043",
+"x": "48e4aec09d1f"
+},
+{
+"w": "9",
+"t": "Influence Lines for Statically Determinate Beams, response to moving concentrated load, response to a uniformly distributed live load, response to a series of moving concentrated loads, absolute maximum response.",
+"k": "theoretical",
+"id": "b4e9c5794b30",
+"x": "e3e1f49f215e"
+},
+{
+"w": "10",
+"t": "Influence Lines for Statically Determinate Floor Girder",
+"k": "theoretical",
+"id": "cd9850b9eee3",
+"x": "fdb078b5a5cb"
+},
+{
+"w": "11",
+"t": "Influence Lines for Statically Determinate Frames",
+"k": "theoretical",
+"id": "5ef0b18a8dfa",
+"x": "5f538c177001"
+},
+{
+"w": "12",
+"t": "Influence Lines for Statically Determinate Truss",
+"k": "theoretical",
+"id": "0470a2b0dd7a",
+"x": "7ec8bbfcf18c"
+},
+{
+"w": "13",
+"t": "Deflection of Statically Determinate beams by Unit Load Method (Virtual Work)",
+"k": "theoretical",
+"id": "d89c9e673fda",
+"x": "fe14029f4289",
+"L": [
+"structural-analysis",
+3
+]
+},
+{
+"w": "14",
+"t": "Deflection of Statically Determinate Frames by Unit Load Method (Virtual Work)",
+"k": "theoretical",
+"id": "e1a9b15cc59b",
+"x": "bd6b73af9445",
+"L": [
+"structural-analysis",
+3
+]
+},
+{
+"w": "15",
+"t": "Deflection of Statically Determinate Trusses and Arches by Unit Load Method (Virtual Work)",
+"k": "theoretical",
+"id": "5348e934236c",
+"x": "44656120d34e",
+"L": [
+"structural-analysis",
+3
+]
+}
+],
+"lessons": [
+{
+"id": "structural-analysis",
+"title": "التحليل الإنشائي"
+}
+]
+},
+{
+"name": "الطرائق العددية",
+"nameEn": "Numerical Methods",
+"code": "AU020203054",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "1e13dad0-9d4f-5423-8957-5b8084ecef72",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "156",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction, Divided Difference, Difference Table",
+"k": "theoretical",
+"id": "287b028ded68",
+"x": "fc09f4b0487b"
+},
+{
+"w": "2",
+"t": "Interpolation, Lagrange Formula, Gregory-Newton’s Formula, Newton’s Divided Difference, Least Square Method.",
+"k": "theoretical",
+"id": "a30a754cbf17",
+"x": "caf28b2082b1"
+},
+{
+"w": "3",
+"t": "Roots of Equation; Bisection Method, The Secant Method, Newton-Raphson Method, Modified Newton-Raphson Method.",
+"k": "theoretical",
+"id": "9c0c572be5c7",
+"x": "b5d8d3787424"
+},
+{
+"w": "4",
+"t": "Solutions of Simultaneous Linear Algebraic Equation, Gaussian Elimination Method, Gauss-Jordan Method, Applications, Choleski’s Method, Gauss-Seidal Iteration, Relaxation Method",
+"k": "theoretical",
+"id": "4b0e47ab478c",
+"x": "c68854dcb637"
+},
+{
+"w": "5",
+"t": "Eigen Value Problems, Analytical Solution, Numerical Solution (Iteration Method)",
+"k": "theoretical",
+"id": "e4a126d221a0",
+"x": "b80ac36e8253"
+},
+{
+"w": "6",
+"t": "Numerical Integration, Newton-Cote Formulas, Gauss Quadrature Formulas",
+"k": "theoretical",
+"id": "72d11c47a0e0",
+"x": "0a60c40ff620"
+},
+{
+"w": "7",
+"t": "Application",
+"k": "theoretical",
+"id": "fc7d0ec35228",
+"x": "91ffa219c024"
+},
+{
+"w": "8",
+"t": "Numerical differentiation; Method of Undetermined Coefficient",
+"k": "theoretical",
+"id": "59b33af57dd8",
+"x": "0e41c40c63d1"
+},
+{
+"w": "9",
+"t": "Application",
+"k": "theoretical",
+"id": "bb6a3e2f1c20",
+"x": "d3e62462592f"
+},
+{
+"w": "10",
+"t": "Ordinary Differential Equations; Initial Value Problems; First Order Differential Equations; Taylor Series; Euler Method; Modified Euler Method; Runge-Kutta Method; Second Order Differential Equations; Euler Method; Runge-Kutta Method.",
+"k": "theoretical",
+"id": "275a616fbf27",
+"x": "e9cfef80ba1b"
+},
+{
+"w": "11",
+"t": "Boundary Value Problems",
+"k": "theoretical",
+"id": "fed861b3233e",
+"x": "988fb311e6e3"
+},
+{
+"w": "12",
+"t": "Application",
+"k": "theoretical",
+"id": "1af4577b4f92",
+"x": "407cbba5fe01"
+},
+{
+"w": "13",
+"t": "Numerical Solution of Partial Differential Equations; Finite Difference Method",
+"k": "theoretical",
+"id": "f7c8b123c40c",
+"x": "0df0e7f1cad7"
+},
+{
+"w": "14",
+"t": "Application",
+"k": "theoretical",
+"id": "47c09e5c5c6b",
+"x": "f1737db50f93"
+}
+]
+},
+{
+"name": "تصميم الخرسانة المسلحة 1",
+"nameEn": "Reinforced Concrete Design -I",
+"code": "AU020203053",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "3639bd14-6e69-56c7-ad1e-ec7495e53d17",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "151",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction- Properties of concrete, properties of reinforcing steel, loads",
+"k": "theoretical",
+"id": "f542ec0965db",
+"x": "139db8a8bef8"
+},
+{
+"w": "2",
+"t": "Working stress method",
+"k": "theoretical",
+"id": "fcdedc9f48c3",
+"x": "92a8ff46b71c"
+},
+{
+"w": "3",
+"t": "Analysis of singly reinforced concrete sections by working stress method",
+"k": "theoretical",
+"id": "fae38e77aa57",
+"x": "8112fd825b12"
+},
+{
+"w": "4",
+"t": "Design of singly reinforced concrete sections by working stress method",
+"k": "theoretical",
+"id": "8273ccaff134",
+"x": "2403950bca9f"
+},
+{
+"w": "5",
+"t": "Ultimate strength method",
+"k": "theoretical",
+"id": "8840ecfbdbfd",
+"x": "7e33caa69ca1"
+},
+{
+"w": "6",
+"t": "Analysis of singly reinforced concrete sections by ultimate strength method",
+"k": "theoretical",
+"id": "fbd7a3869f90",
+"x": "a7f3e2398d0f"
+},
+{
+"w": "7",
+"t": "Design of singly reinforced concrete sections by ultimate strength method",
+"k": "theoretical",
+"id": "5acd2bf661ef",
+"x": "f531f5265839"
+},
+{
+"w": "8",
+"t": "Analysis of doubly reinforced concrete sections",
+"k": "theoretical",
+"id": "15cdbf60cff4",
+"x": "761274f65111"
+},
+{
+"w": "9",
+"t": "design of doubly reinforced concrete sections",
+"k": "theoretical",
+"id": "525268c3c523",
+"x": "4ee5b4e76603"
+},
+{
+"w": "10",
+"t": "Analysis and design of T- sections",
+"k": "theoretical",
+"id": "47e1041654ee",
+"x": "ae3be76842a0"
+},
+{
+"w": "11",
+"t": "Analysis and design of irregular sections",
+"k": "theoretical",
+"id": "8ad9ce427253",
+"x": "291459e4c62c"
+},
+{
+"w": "12",
+"t": "Shear and diagonal tension",
+"k": "theoretical",
+"id": "4af720229ee2",
+"x": "9c9815c5ed4b"
+},
+{
+"w": "13",
+"t": "Shear analysis",
+"k": "theoretical",
+"id": "b75a6f1728cf",
+"x": "e3c094cb12ab"
+},
+{
+"w": "14",
+"t": "Design of beams for shear requirements",
+"k": "theoretical",
+"id": "f889c0d1b17c",
+"x": "ac639f41bf62"
+},
+{
+"w": "15",
+"t": "Torsion analysis and design of beams",
+"k": "theoretical",
+"id": "d765fbef1843",
+"x": "327998ca5cfb"
+}
+]
+},
+{
+"name": "ميكانيك التربة 1",
+"nameEn": "Soil Mechanics - I",
+"code": "AU020203052",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "846aba74-a3c1-5de1-b8ff-e55046ec8407",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "146",
+"weeks": [
+{
+"w": "1",
+"t": "Water content test.",
+"k": "practical",
+"id": "027a405a5eee",
+"x": "daf2d3c29ee2",
+"L": [
+"soil-mechanics",
+1
+]
+},
+{
+"w": "1",
+"t": "Introduction, definition, Texture of Soil Particles.",
+"k": "theoretical",
+"id": "432a0b14fc28",
+"x": "1a0f0410df38"
+},
+{
+"w": "2",
+"t": "Description of an individual Soil Particle, Soil Formation.",
+"k": "theoretical",
+"id": "8f4090bcf388",
+"x": "d7170c02d573",
+"L": [
+"soil-mechanics",
+0
+]
+},
+{
+"w": "2",
+"t": "Specific gravity.",
+"k": "practical",
+"id": "af66b6eb274d",
+"x": "49f88152d13f",
+"L": [
+"soil-mechanics",
+1
+]
+},
+{
+"w": "3",
+"t": "Weight-Volume Relationship.",
+"k": "theoretical",
+"id": "ad09d4f6ed14",
+"x": "b6dc6d20be47"
+},
+{
+"w": "3",
+"t": "Atterberg’s limits.",
+"k": "practical",
+"id": "e8889d7366a6",
+"x": "06e46c14028d",
+"L": [
+"soil-mechanics",
+3
+]
+},
+{
+"w": "4",
+"t": "Physical relationship.",
+"k": "theoretical",
+"id": "1e400a3e13fe",
+"x": "9709d329fcc2"
+},
+{
+"w": "4",
+"t": "Sieve analysis.",
+"k": "practical",
+"id": "2b4a1d80e574",
+"x": "2c1531d3944d",
+"L": [
+"soil-mechanics",
+5
+]
+},
+{
+"w": "5",
+"t": "Physical relationship.",
+"k": "theoretical",
+"id": "0b1547ce8854",
+"x": "486cd44f92d7"
+},
+{
+"w": "5",
+"t": "Hydrometer test.",
+"k": "practical",
+"id": "6f93b4d811c2",
+"x": "cd3c2e80640c",
+"L": [
+"soil-mechanics",
+5
+]
+},
+{
+"w": "6",
+"t": "Compaction test.",
+"k": "practical",
+"id": "a27efaf33649",
+"x": "7825b009d0b3",
+"L": [
+"soil-mechanics",
+4
+]
+},
+{
+"w": "6",
+"t": "Grain Size Distribution, Sieve Analysis, Hydrometer, Soil description and classification, Unified Soil Classification System.",
+"k": "theoretical",
+"id": "f4d7a5f67c5c",
+"x": "839b0e6458ae",
+"L": [
+"soil-mechanics",
+5
+]
+},
+{
+"w": "7",
+"t": "Soil description and classification.",
+"k": "theoretical",
+"id": "4603354796f1",
+"x": "4bcd873b20a4",
+"L": [
+"soil-mechanics",
+5
+]
+},
+{
+"w": "7",
+"t": "Field compaction determination",
+"k": "practical",
+"id": "f2b769f0c797",
+"x": "5a442011a678",
+"L": [
+"soil-mechanics",
+4
+]
+},
+{
+"w": "8",
+"t": "Plasticity Chart, Atterberg Limits, Liquidity index.",
+"k": "theoretical",
+"id": "34e4d3950b03",
+"x": "666a12bfdf70",
+"L": [
+"soil-mechanics",
+3
+]
+},
+{
+"w": "9",
+"t": "Unified Soil Classification System.",
+"k": "theoretical",
+"id": "04af78fc66df",
+"x": "6e27a821b95c",
+"L": [
+"soil-mechanics",
+5
+]
+},
+{
+"w": "10",
+"t": "Lab and field Compaction.",
+"k": "theoretical",
+"id": "fb08d05ffc76",
+"x": "1ff0f663e1d0",
+"L": [
+"soil-mechanics",
+4
+]
+},
+{
+"w": "11",
+"t": "Stress in Soil; Concept of total and effective stresses",
+"k": "theoretical",
+"id": "e2ea6d2933ad",
+"x": "c538a30dd669"
+},
+{
+"w": "12",
+"t": "Stress in Soil; distribution of stresses within a soil mass",
+"k": "theoretical",
+"id": "a7b133330a2d",
+"x": "b9b04dd94628"
+},
+{
+"w": "13",
+"t": "One dimensional flow",
+"k": "theoretical",
+"id": "1601b3434318",
+"x": "50baadf31f6c"
+},
+{
+"w": "14",
+"t": "One dimensional flow",
+"k": "theoretical",
+"id": "ee215bbe2abb",
+"x": "be3035930e45"
+},
+{
+"w": "15",
+"t": "One dimensional flow",
+"k": "theoretical",
+"id": "ab6a031539c4",
+"x": "c75afe3efc0b"
+}
+],
+"lessons": [
+{
+"id": "soil-mechanics",
+"title": "ميكانيك التربة"
+}
+]
+},
+{
+"name": "هندسة الري والبزل",
+"nameEn": "Irrigation and drainage Engineering",
+"code": "AU020203056",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "57803b83-8fcd-5a5e-ac9f-2e63f4066740",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "166",
+"weeks": [
+{
+"w": "1",
+"t": "Irrigation: Introduction, definition, purposes, necessity, soil – water – plant- relations, field capacity, permanent wilting point, available water, readily available water,",
+"k": "theoretical",
+"id": "a818666b5899",
+"x": "875d579134d7"
+},
+{
+"w": "2",
+"t": "Water resources and soil moisture, Irrigation water resources",
+"k": "theoretical",
+"id": "9617815e0816",
+"x": "ba9b5ef95306"
+},
+{
+"w": "3",
+"t": "Consumptive use: Duty of water, relation between D, B and Δ, factors affecting duty, importance of duty, different irrigation efficiencies",
+"k": "theoretical",
+"id": "4a86e727504b",
+"x": "556d959e61ac"
+},
+{
+"w": "4",
+"t": "Consumptive use direct measurements and estimation by empirical methods",
+"k": "theoretical",
+"id": "919d672f9c65",
+"x": "f24030c5de26"
+},
+{
+"w": "5",
+"t": "U Irrigation system Canals and construction: alignment of canals, distribution system, design capacity, typical cross-section",
+"k": "theoretical",
+"id": "be2316146b5f",
+"x": "f290d234f453"
+},
+{
+"w": "6",
+"t": "Silt theories and design of irrigation canals, regime canals",
+"k": "theoretical",
+"id": "7bb447dfc812",
+"x": "790087e433a1"
+},
+{
+"w": "7",
+"t": "Lining of irrigation canals",
+"k": "theoretical",
+"id": "ec828ab84f76",
+"x": "30cca615da27"
+},
+{
+"w": "9",
+"t": "Irrigation system and methods: system of irrigation, gravity and lift irrigation,",
+"k": "theoretical",
+"id": "da22f8ad24f6",
+"x": "c68e4c3d9d58"
+},
+{
+"w": "10",
+"t": "methods of irrigation (surface, subsurface, sprinkler and drip irrigation)",
+"k": "theoretical",
+"id": "d6892f088e40",
+"x": "bb38b7a4119f"
+},
+{
+"w": "11",
+"t": "Ground water: Aquifer, occurrence",
+"k": "theoretical",
+"id": "98bff70727a5",
+"x": "1d48fbb3372d"
+},
+{
+"w": "12",
+"t": "Darcy's Law and well hydraulics",
+"k": "theoretical",
+"id": "6080ea3beedb",
+"x": "a57894169dd3"
+},
+{
+"w": "13",
+"t": "U Drainage: U Definition, drainage coefficient,",
+"k": "theoretical",
+"id": "7dd2525704d1",
+"x": "c944db01a24c"
+},
+{
+"w": "14",
+"t": "closed and open drains, cross-sectional design of open and closed drains,",
+"k": "theoretical",
+"id": "4cff8b77796e",
+"x": "323c59786331"
+},
+{
+"w": "15",
+"t": "design of drain spacing, vertical drainage system",
+"k": "theoretical",
+"id": "67f60db36201",
+"x": "57cbf3bb6b80"
+}
+]
+},
+{
+"name": "الاقتصاد الهندسي",
+"nameEn": "Engineering Economy",
+"code": "AU020203066",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "89c3844e-0783-5256-8f7c-e06c8087cc5f",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "195",
+"weeks": [
+{
+"w": "1",
+"t": "Engineering Economy: Definitions and Concepts",
+"k": "theoretical",
+"id": "68677925ee4d",
+"x": "60cd1e22b899"
+},
+{
+"w": "2",
+"t": "Supply-Demand Law",
+"k": "theoretical",
+"id": "876edefcaea9",
+"x": "ed438f1f43c0"
+},
+{
+"w": "3",
+"t": "Cost Accounting",
+"k": "theoretical",
+"id": "48aa026cb13c",
+"x": "9ed0fff480e4"
+},
+{
+"w": "4",
+"t": "Break-Even Point",
+"k": "theoretical",
+"id": "daab32d12d0d",
+"x": "6da76746077c"
+},
+{
+"w": "5",
+"t": "Interest and Money–Time Relationship (The Time Value of Money)",
+"k": "theoretical",
+"id": "ebfc8f3f3e4b",
+"x": "ab954c4f153f"
+},
+{
+"w": "6",
+"t": "Methods of Calculating Interest: Simple Interest",
+"k": "theoretical",
+"id": "393142f22c68",
+"x": "d3f774309edd"
+},
+{
+"w": "7",
+"t": "Methods of Calculating Interest: Compound Interest",
+"k": "theoretical",
+"id": "c24a585561e9",
+"x": "273268d37232"
+},
+{
+"w": "9",
+"t": "Gradient Payment Series",
+"k": "theoretical",
+"id": "8fd2c437587a",
+"x": "9b4c32b100da"
+},
+{
+"w": "10",
+"t": "Non-Uniform (Uneven) Payment Series",
+"k": "theoretical",
+"id": "d3fe28e9ed3f",
+"x": "11d588743f25"
+},
+{
+"w": "11",
+"t": "Depreciation: Definitions, Classifications, and Methods",
+"k": "theoretical",
+"id": "835fc908d071",
+"x": "59abc038991a",
+"L": [
+"engineering-economics",
+4
+]
+},
+{
+"w": "12",
+"t": "Basic Methods of Conducting Economic Studies (Analysis) of Alternatives",
+"k": "theoretical",
+"id": "ce006cf8c319",
+"x": "fd8978e9f175"
+},
+{
+"w": "13",
+"t": "Decision Making Among Alternatives: Internal Rate of Return (I.R.R.)",
+"k": "theoretical",
+"id": "33ce813615e0",
+"x": "ec698d022cd2",
+"L": [
+"engineering-economics",
+5
+]
+},
+{
+"w": "14",
+"t": "Decision Making Among Alternatives: Explicit Reinvestment Rate of Return (E.R.R.)",
+"k": "theoretical",
+"id": "a9570fadaadc",
+"x": "a881ef5b3129"
+},
+{
+"w": "15",
+"t": "Decision Making Among Alternatives: Annual-Worth (A.W.) Amount & Present-Worth (P.W.) Amount",
+"k": "theoretical",
+"id": "7ed64b05f50d",
+"x": "fccd1e136653"
+}
+],
+"lessons": [
+{
+"id": "engineering-economics",
+"title": "الاقتصاد الهندسي والإدارة"
+}
+]
+},
+{
+"name": "التحليل الإنشائي 2",
+"nameEn": "Structural Analysis-II",
+"code": "AU020203061",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "d478407d-a2b5-56b8-9e41-7a958ae20f5d",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "171",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction: review to main topics of structural analysis-I",
+"k": "theoretical",
+"id": "7f95eff62b24",
+"x": "ff071aee9f6d"
+},
+{
+"w": "2",
+"t": "Consistent Deformation Method (Force or Flexible method) [f].",
+"k": "theoretical",
+"id": "506d2f2149b5",
+"x": "6c0b0dfa7eca",
+"L": [
+"structural-analysis",
+5
+]
+},
+{
+"w": "3",
+"t": "Analysis of Statically Indeterminate Beams by Method of Consistent Deformation.",
+"k": "theoretical",
+"id": "52d7b4ca22d2",
+"x": "76be26acb636",
+"L": [
+"structural-analysis",
+5
+]
+},
+{
+"w": "4",
+"t": "Analysis of Statically Indeterminate Frames (without side-sway) by Method of Consistent Deformation.",
+"k": "theoretical",
+"id": "26fa016584c0",
+"x": "2fb5b9316a64",
+"L": [
+"structural-analysis",
+5
+]
+},
+{
+"w": "5",
+"t": "Analysis of Statically Indeterminate Frames (with side-sway) by Method of Consistent Deformation.",
+"k": "theoretical",
+"id": "cf48940a5e48",
+"x": "eb6891038c1f",
+"L": [
+"structural-analysis",
+5
+]
+},
+{
+"w": "6",
+"t": "Analysis of Statically Indeterminate Trusses (with Support Redundant) by Method of Consistent Deformation.",
+"k": "theoretical",
+"id": "9c606e0ef08a",
+"x": "17011f73d805",
+"L": [
+"structural-analysis",
+5
+]
+},
+{
+"w": "7",
+"t": "Analysis of Statically Indeterminate Trusses (with Member Redundant) by Method of Consistent Deformation.",
+"k": "theoretical",
+"id": "3fac44e3a845",
+"x": "5a8b0f84c37d",
+"L": [
+"structural-analysis",
+5
+]
+},
+{
+"w": "9",
+"t": "Slope-Deflection Method (SDM).",
+"k": "theoretical",
+"id": "6aaa06fbac2d",
+"x": "add7d69a7f19"
+},
+{
+"w": "10",
+"t": "Analysis of statically Indeterminate Beams and Frames (with and without side-sway) by SDM.",
+"k": "theoretical",
+"id": "b8fb87997758",
+"x": "6844c9666804"
+},
+{
+"w": "11",
+"t": "Moment Distribution Method (MDM).",
+"k": "theoretical",
+"id": "823effa5f637",
+"x": "f7dbdf614256",
+"L": [
+"structural-analysis",
+7
+]
+},
+{
+"w": "12",
+"t": "Analysis of statically Indeterminate Beams and Frames (with side-sway) by MDM.",
+"k": "theoretical",
+"id": "f855858a645c",
+"x": "cd4122f4bc53"
+},
+{
+"w": "13",
+"t": "Analysis of statically Indeterminate Beams and Frames (with side-sway) by MDM",
+"k": "theoretical",
+"id": "949cc8a7a978",
+"x": "0fbbd2441301"
+},
+{
+"w": "14",
+"t": "Analysis of statically Indeterminate Beams and Frames (without side-sway) by MDM",
+"k": "theoretical",
+"id": "55a3c6f0c240",
+"x": "cb56dbdcd053"
+},
+{
+"w": "15",
+"t": "Analysis of statically Indeterminate Beams and Frames (without side-sway) by MDM",
+"k": "theoretical",
+"id": "5a725a72a634",
+"x": "ee303b93bf8c"
+}
+],
+"lessons": [
+{
+"id": "structural-analysis",
+"title": "التحليل الإنشائي"
+}
+]
+},
+{
+"name": "ميكانيك التربة 2",
+"nameEn": "Soil Mechanics II",
+"code": "AU020203062",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "b2727788-d5d0-5f0b-918f-0ad24fb5dc0c",
+"period": "",
+"source": "http://au.edu.iq/au/uploads/academic_description_2024/p_5.pdf",
+"page": "176",
+"weeks": [
+{
+"w": "1",
+"t": "Two dimensional flow",
+"k": "theoretical",
+"id": "7e8aa5fcd0ad",
+"x": "64cdb3954b72"
+},
+{
+"w": "1",
+"t": "Constant head method test",
+"k": "practical",
+"id": "ef53427a5082",
+"x": "ab0b407ec001"
+},
+{
+"w": "2",
+"t": "Two dimensional flow",
+"k": "theoretical",
+"id": "a3380ddaf209",
+"x": "d5e9a18d49e4"
+},
+{
+"w": "2",
+"t": "Falling head method test",
+"k": "practical",
+"id": "dca454451265",
+"x": "3344dbf78eae"
+},
+{
+"w": "3",
+"t": "Consolidation test",
+"k": "practical",
+"id": "54e8b3a897ec",
+"x": "b08529957bfd"
+},
+{
+"w": "3",
+"t": "Two dimensional flow",
+"k": "theoretical",
+"id": "fe6a4649fbb0",
+"x": "1bf03c6a5a57"
+},
+{
+"w": "4",
+"t": "Two dimensional flow",
+"k": "theoretical",
+"id": "27bec824b10f",
+"x": "f43cd992506a"
+},
+{
+"w": "4",
+"t": "Consolidation test",
+"k": "practical",
+"id": "7b2e9d93f698",
+"x": "3cd4bb9efe0e"
+},
+{
+"w": "5",
+"t": "Shear box test",
+"k": "practical",
+"id": "855787568915",
+"x": "8798ac05fd43"
+},
+{
+"w": "5",
+"t": "Consolidation theory.",
+"k": "theoretical",
+"id": "fb0d948be203",
+"x": "4542b032cbeb"
+},
+{
+"w": "6",
+"t": "Triaxial shear test",
+"k": "practical",
+"id": "76061ae16bb2",
+"x": "ad6025d1bd5b"
+},
+{
+"w": "6",
+"t": "Consolidation Settlement",
+"k": "theoretical",
+"id": "7f667ae4e09c",
+"x": "c6f58119ead6"
+},
+{
+"w": "7",
+"t": "Consolidation Settlement",
+"k": "theoretical",
+"id": "2f9ad8361804",
+"x": "c3e5a410a6a5"
+},
+{
+"w": "7",
+"t": "Unconfined shear test",
+"k": "practical",
+"id": "58a55866cd97",
+"x": "3277d5485313"
+},
+{
+"w": "8",
+"t": "Variation of stresses and pore water pressure with time under different types of loadings",
+"k": "theoretical",
+"id": "cc94eb93fca5",
+"x": "0c591514efc7"
+},
+{
+"w": "9",
+"t": "Variation of stresses and pore water pressure with time under different types of loadings",
+"k": "theoretical",
+"id": "f26aaaaad6b4",
+"x": "4983d05d5cdc"
+},
+{
+"w": "10",
+"t": "Variation of stresses and pore water pressure with time under different types of loadings",
+"k": "theoretical",
+"id": "3fdc6128200e",
+"x": "2fa3b76db44f"
+},
+{
+"w": "11",
+"t": "Shear strength concept of soil.",
+"k": "theoretical",
+"id": "415f1cca123d",
+"x": "cb29b26f405f"
+},
+{
+"w": "12",
+"t": "Stresses within a soil at any plane of loading.",
+"k": "theoretical",
+"id": "b3ac9a108873",
+"x": "ac91c1cfd44f"
+},
+{
+"w": "13",
+"t": "Stresses within a soil at any plane of loading.",
+"k": "theoretical",
+"id": "a523840f330f",
+"x": "9d3e937cb7b7"
+},
+{
+"w": "14",
+"t": "Shear strength parameters of soil from different laboratory tests.",
+"k": "theoretical",
+"id": "451001ab0df7",
+"x": "77623e660ba5"
+},
+{
+"w": "15",
+"t": "Shear strength parameters of soil from different laboratory tests.",
+"k": "theoretical",
+"id": "a05e068dda5c",
+"x": "53f34ad54480"
+}
+],
+"lessons": [
+{
+"id": "soil-mechanics",
+"title": "ميكانيك التربة"
+}
+]
+}
+]
+}

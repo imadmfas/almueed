@@ -277,3 +277,4 @@ mark{background:#f3dfa6;color:inherit;border-radius:3px;padding:0 2px}[data-them
 @media (prefers-reduced-motion:reduce){#app,.meter span,.life-opt{animation:none;transition:none}}
 [data-theme=dark] .life-opt,[data-theme=dark] .ttitem,[data-theme=dark] .hint{background:var(--surface-2)}
 @media print{.topbar,.bottomnav,.footer,.pagenav{display:none}}
+.covgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media (max-width:640px){.covgrid{grid-template-columns:1fr}}.covgrid h3{margin:.2em 0}

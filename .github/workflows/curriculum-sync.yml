@@ -1,0 +1,65 @@
+# مزامنة المناهج: حاسوب المجمِّع يدفع لقطة مُتحقَّقًا منها إلى فرع curriculum-sync،
+# وهذا المسار يتحقق منها ثانية ويطبقها تزايديًّا على main ويعيد حساب الإحصاءات. لا يحتاج أي وكيل برمجي.
+name: curriculum-sync
+on:
+  push:
+    branches: [curriculum-sync]
+    paths: ["sync/incoming/**"]
+  workflow_dispatch:
+    inputs:
+      rollback:
+        description: "معرّف لقطة محفوظة للتراجع إليها (اتركه فارغًا لتطبيق الواردة)"
+        required: false
+      preview:
+        description: "معاينة فقط دون تطبيق"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: curriculum-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, path: site }
+      - uses: actions/checkout@v4
+        if: ${{ !inputs.rollback }}
+        with: { ref: curriculum-sync, path: branch, sparse-checkout: sync/incoming }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: pip install openpyxl==3.1.5
+      - name: تطبيق اللقطة أو التراجع
+        working-directory: site
+        run: |
+          set -euo pipefail
+          if [ -n "${{ inputs.rollback }}" ]; then
+            python3 tools/sync/apply.py --rollback "${{ inputs.rollback }}" | tee ../result.json
+          else
+            rm -rf sync/incoming && mkdir -p sync && cp -r ../branch/sync/incoming sync/incoming
+            if [ "${{ inputs.preview }}" = "true" ]; then python3 tools/sync/apply.py --preview | tee ../result.json; exit 0; fi
+            python3 tools/sync/apply.py | tee ../result.json
+          fi
+      - name: الفحوص قبل النشر
+        working-directory: site
+        run: |
+          python3 tools/lint_ar.py .
+          for f in assets/js/*.js; do node --check "$f"; done
+          python3 -c "import json;[json.load(open(p)) for p in ['data/syllabi/index.json','data/syllabi/stats.json','sync/history.json']]"
+      - name: النشر على main
+        working-directory: site
+        run: |
+          if git status --porcelain | grep -q .; then
+            sed -i -E "s/\?v=[0-9]+/?v=$(date +%s)/g" index.html assets/js/app.js
+            git config user.name "almueed-sync"; git config user.email "imad982@gmail.com"
+            git add -A
+            git commit -m "مزامنة المناهج: $(python3 -c "import json;d=json.load(open('../result.json'));print(d.get('kind','import'),d['snapshot_id'],'+'+str(d.get('rows_added',0)),'~'+str(d.get('rows_changed',0)),'-'+str(d.get('rows_withdrawn',0)))" 2>/dev/null || echo تحديث)"
+            git push origin HEAD:main
+          else
+            echo "لا تغيير."
+          fi
