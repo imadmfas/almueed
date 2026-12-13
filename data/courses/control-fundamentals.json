@@ -41,7 +41,7 @@
   },
   {
    "title": "النمذجة الرياضية: الأنظمة الكهربائية",
-   "html": "<p>نكتب معادلات كيرشوف ثم نحولها بلابلاس، مع ممانعات العناصر: <span class='m'>R</span>، و<span class='m'>sL</span>، و<span class='m'>1/(sC)</span>.</p> <div class='ex'><b>دائرة ⁦RC (⁩الخرج على المتسعة):</b> <span class='m'>G(s) = V<sub>C</sub>/V<sub>i</sub> = 1/(RCs + 1)</span>، نظام من الرتبة الأولى ثابته الزمني <span class='m'>τ = RC</span>.<br> <b>دائرة ⁦RLC⁩ توالٍ (الخرج على المتسعة):</b> <span class='m'>G(s) = 1/(LCs² + RCs + 1)</span>.</div>",
+   "html": "<p>نكتب معادلات كيرشوف ثم نحولها بلابلاس، مع ممانعات العناصر: <span class='m'>R</span>، و<span class='m'>sL</span>، و<span class='m'>1/(sC)</span>.</p> <div class='ex'><b>دائرة ⁦RC⁩ (الخرج على المتسعة):</b> <span class='m'>G(s) = V<sub>C</sub>/V<sub>i</sub> = 1/(RCs + 1)</span>، نظام من الرتبة الأولى ثابته الزمني <span class='m'>τ = RC</span>.<br> <b>دائرة ⁦RLC⁩ توالٍ (الخرج على المتسعة):</b> <span class='m'>G(s) = 1/(LCs² + RCs + 1)</span>.</div>",
    "questions": [
     {
      "q": "الثابت الزمني لدائرة ⁦RC⁩ بـ ⁦R = 10 kΩ⁩ و⁦C = 100 μF⁩:",

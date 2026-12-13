@@ -7,7 +7,7 @@
  "lectures": [
   {
    "title": "التجربة 1: MATLAB في التحليل الهندسي",
-   "html": "<p class='meta'>مفردات المقرر تجارب بلغة ⁦MATLAB⁩، والأمثلة تعمل كذلك في البديل المجاني ⁦GNU Octave⁩ بتعديلات طفيفة (حزمة ⁦symbolic⁩ لأوامر لابلاس و⁦Z)⁩.</p><pre class='code'>A = [2 1; 1 3];  b = [3; 5];\nx = A \\ b                 % حل نظام خطي\nt = 0:0.01:2;  y = exp(-2*t).*sin(10*t);\nplot(t, y), grid on, xlabel(&#x27;t (s)&#x27;), ylabel(&#x27;y&#x27;)\nr = roots([1 3 2])        % جذور s^2 + 3s + 2  →  -2 و -1</pre><ul><li>العمليات عنصرًا بعنصر تُكتب بنقطة: <span class='m'>.* ./ .^</span>.</li><li>الفاصلة المنقوطة تخفي الناتج، و<span class='m'>%</span> للتعليق.</li><li>السكربت ملف .⁦m⁩، والدالة ملف باسمها: <span class='m'>function y = f(x)</span>.</li></ul>",
+   "html": "<p class='meta'>مفردات المقرر تجارب بلغة ⁦MATLAB⁩، والأمثلة تعمل كذلك في البديل المجاني ⁦GNU Octave⁩ بتعديلات طفيفة (حزمة ⁦symbolic⁩ لأوامر لابلاس وZ).</p><pre class='code'>A = [2 1; 1 3];  b = [3; 5];\nx = A \\ b                 % حل نظام خطي\nt = 0:0.01:2;  y = exp(-2*t).*sin(10*t);\nplot(t, y), grid on, xlabel(&#x27;t (s)&#x27;), ylabel(&#x27;y&#x27;)\nr = roots([1 3 2])        % جذور s^2 + 3s + 2  →  -2 و -1</pre><ul><li>العمليات عنصرًا بعنصر تُكتب بنقطة: <span class='m'>.* ./ .^</span>.</li><li>الفاصلة المنقوطة تخفي الناتج، و<span class='m'>%</span> للتعليق.</li><li>السكربت ملف .⁦m⁩، والدالة ملف باسمها: <span class='m'>function y = f(x)</span>.</li></ul>",
    "questions": [
     {
      "q": "لضرب متجهين عنصرًا بعنصر في ⁦MATLAB⁩:",

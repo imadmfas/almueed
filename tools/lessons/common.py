@@ -8,6 +8,9 @@ def _iso(m):
     if not re.search(r"[A-Za-z]", t) or not re.search(r"[\u0600-\u06FF]", ORIG[0]):
         return t
     core = t.strip().lstrip(":.").strip().rstrip(":.").strip()
+    while core.count("(") > core.count(")") and core.endswith(("(", " ")): core = core[:-1].rstrip()
+    while core.count(")") > core.count("(") and core.startswith((")", " ")): core = core[1:].lstrip()
+    if core.count("(") != core.count(")") or not re.search(r"[A-Za-z0-9]", core): return t
     if not core: return t
     i = t.index(core)
     return t[:i] + "\u2066" + core + "\u2069" + t[i + len(core):]

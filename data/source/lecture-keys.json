@@ -41,7 +41,8 @@
    "indefinite",
    "substitution",
    "by parts",
-   "integration methods"
+   "integration methods",
+   "introduction to integration"
   ],
   [
    "trigonometric functions",
@@ -344,7 +345,9 @@
    "header files",
    "input/output",
    "comments",
-   "structure"
+   "structure",
+   "introducing history",
+   "c++ environment"
   ],
   [
    "compiler",
@@ -607,7 +610,10 @@
   [
    "arithmetic instruction",
    "add two",
-   "subtract"
+   "subtract",
+   "sub two data",
+   "multiplication",
+   "division"
   ],
   [
    "logical instruction",
@@ -860,7 +866,10 @@
    "rl-lpf",
    "rl-hpf",
    "passive filters",
-   "filters types"
+   "filters types",
+   "filters (lpf",
+   "filters (bpf",
+   "passive filters"
   ],
   [
    "constant-k",
@@ -874,7 +883,9 @@
    "active filters",
    "first- order",
    "notch",
-   "band reject"
+   "band reject",
+   "active filters (lpf",
+   "active filters (bpf"
   ]
  ],
  "digital-logic": [
@@ -908,7 +919,10 @@
    "boolean",
    "demorgan",
    "de morgan",
-   "laws and rules"
+   "laws and rules",
+   "fundamentals products",
+   "sum of products",
+   "simplifying logic"
   ],
   [
    "karnaugh",
@@ -924,13 +938,15 @@
    "adders",
    "subtractors",
    "adder",
-   "subtractor"
+   "subtractor",
+   "arithmetic circuit"
   ],
   [
    "comparators",
    "code converters",
    "decoders",
-   "encoders"
+   "encoders",
+   "comparator"
   ],
   [
    "multiplexers",
@@ -944,7 +960,9 @@
    "semiconductor materials",
    "energy levels",
    "extrinsic",
-   "n- and p-type"
+   "n- and p-type",
+   "semiconductors materials",
+   "introduction -"
   ],
   [
    "diode construction",
@@ -960,7 +978,9 @@
   [
    "series diode",
    "parallel and series- parallel",
-   "dc inputs"
+   "dc inputs",
+   "diode configurations",
+   "diode networks"
   ],
   [
    "rectification",
@@ -972,6 +992,7 @@
   [
    "clipper",
    "clamper",
+   "zener diodes",
    "zener diodes"
   ],
   [
@@ -979,7 +1000,10 @@
    "transistor operation",
    "common-base",
    "common-emitter",
-   "amplifying action"
+   "amplifying action",
+   "bipolar junction transistor",
+   "common emitter transi",
+   "common collector"
   ],
   [
    "operating point",
@@ -988,7 +1012,10 @@
    "voltage-divider bias",
    "dc bias",
    "bias configurations",
-   "design operations"
+   "design operations",
+   "dc biasing bjts",
+   "multiple bjt",
+   "transistor biasing"
   ],
   [
    "switching networks",
@@ -999,7 +1026,10 @@
    "small signal",
    "re trans",
    "emitter-follower",
-   "emitter-bias"
+   "emitter-bias",
+   "bjt ac analysis",
+   "bjt transistor modeling",
+   "common emitter amplif"
   ]
  ],
  "engineering-mechanics": [
@@ -1205,7 +1235,8 @@
   [
    "laplace transform. transforms",
    "table of laplace",
-   "inverse laplace"
+   "inverse laplace",
+   "integral transforms"
   ],
   [
    "first-order",
@@ -1213,7 +1244,9 @@
    "exact odes",
    "integrating factor",
    "bernoulli",
-   "population"
+   "population",
+   "differential equation of the first",
+   "differential equations."
   ],
   [
    "second-order",
@@ -1222,7 +1255,8 @@
   [
    "nonhomogeneous odes. solution by variation",
    "variation of parameters",
-   "higher order linear"
+   "higher order linear",
+   "differential equation of nth"
   ],
   [
    "power series solution",
@@ -1607,6 +1641,531 @@
   ],
   [
    "object recognition"
+  ]
+ ],
+ "electronic-circuits": [
+  [
+   "field effect transistor",
+   "jfet",
+   "fet amplifiers"
+  ],
+  [
+   "mosfet",
+   "depletion-type",
+   "enhancement type"
+  ],
+  [
+   "jfet small-signal",
+   "fet amplifier",
+   "biasing fet"
+  ],
+  [
+   "frequency considerations",
+   "frequency response"
+  ],
+  [
+   "power amplifier",
+   "class a",
+   "class b",
+   "class c",
+   "class d",
+   "push-pull"
+  ],
+  [
+   "feedback and oscillator",
+   "oscillator"
+  ],
+  [
+   "pnpn",
+   "scr",
+   "triac"
+  ],
+  [
+   "operational amplifier",
+   "op-amp"
+  ],
+  [
+   "power supplies",
+   "voltage regulators",
+   "regulation",
+   "rectification",
+   "filtration",
+   "regulated power"
+  ]
+ ],
+ "calculus-supplement": [
+  [
+   "analytical geometry",
+   "parabola",
+   "ellipse",
+   "hyperbola"
+  ],
+  [
+   "polar coordinates"
+  ],
+  [
+   "cylindrical",
+   "spherical"
+  ],
+  [
+   "partial derivatives",
+   "del operation",
+   "vector fields"
+  ],
+  [
+   "infinite series",
+   "convergence and divergence",
+   "power series"
+  ],
+  [
+   "determinants"
+  ],
+  [
+   "area of surface",
+   "volume of revolution",
+   "length of plane curve"
+  ],
+  [
+   "homogeneous systems"
+  ]
+ ],
+ "medical-physics": [
+  [
+   "forces on and in the body",
+   "laboratory tools",
+   "friction"
+  ],
+  [
+   "skeleton",
+   "pendulum",
+   "hook"
+  ],
+  [
+   "heat & cold",
+   "heat and cold"
+  ],
+  [
+   "energy, work and power",
+   "pressure in body",
+   "blood pressure"
+  ],
+  [
+   "lungs and breathing"
+  ],
+  [
+   "cardiovascular",
+   "viscosity"
+  ],
+  [
+   "urinary"
+  ],
+  [
+   "electricity within the body"
+  ],
+  [
+   "sound in medicine",
+   "hearing",
+   "speed of sound"
+  ],
+  [
+   "light in medicine",
+   "vision",
+   "lens",
+   "laser"
+  ],
+  [
+   "diagnostic x-rays",
+   "x-ray"
+  ],
+  [
+   "nuclear medicine",
+   "radioisotopes"
+  ],
+  [
+   "radiation therapy",
+   "radiation protection"
+  ]
+ ],
+ "anatomy-physiology": [
+  [
+   "introduction to anatomy",
+   "body temperature"
+  ],
+  [
+   "chemical level",
+   "cell level",
+   "membrane transport"
+  ],
+  [
+   "tissue level",
+   "integumentary"
+  ],
+  [
+   "muscular system",
+   "skeletal system"
+  ],
+  [
+   "central nervous",
+   "peripheral nervous",
+   "autonomic"
+  ],
+  [
+   "sense and sensory"
+  ],
+  [
+   "endocrine",
+   "blood sugar"
+  ],
+  [
+   "cardiovascular",
+   "heart",
+   "blood",
+   "coagulation",
+   "hemoglobin",
+   "erythrocyte",
+   "leucocyte",
+   "platelets",
+   "blood film",
+   "blood group",
+   "complete blood count",
+   "red blood cell"
+  ],
+  [
+   "respiratory",
+   "urinary",
+   "urea"
+  ]
+ ],
+ "em-fields": [
+  [
+   "electrostatic"
+  ],
+  [
+   "gauss"
+  ],
+  [
+   "steady magnetic"
+  ],
+  [
+   "time varying magnetic"
+  ],
+  [
+   "maxwell"
+  ],
+  [
+   "plane wave"
+  ],
+  [
+   "guided waves"
+  ],
+  [
+   "transmission lines"
+  ],
+  [
+   "radiation and antennas",
+   "antennas"
+  ]
+ ],
+ "power-electronics": [
+  [
+   "introduction to power electronics"
+  ],
+  [
+   "switching devices",
+   "types and characteristic",
+   "rating"
+  ],
+  [
+   "turning – on",
+   "turning-on",
+   "protection of power devices"
+  ],
+  [
+   "triggering",
+   "controlled rectifiers, 1",
+   "half wave rectifier",
+   "single phase full wave rectifier",
+   "controlled half wave"
+  ],
+  [
+   "3 – phase",
+   "3 phase",
+   "three phase"
+  ],
+  [
+   "chopper"
+  ],
+  [
+   "a.c phase controllers",
+   "ac voltage controller"
+  ],
+  [
+   "invertor",
+   "inverter"
+  ],
+  [
+   "ups",
+   "uninterruptible",
+   "smps",
+   "switching mode",
+   "medical instruments"
+  ]
+ ],
+ "biomedical-sensors": [
+  [
+   "introduction to biomedical sensors",
+   "sensor classification",
+   "calibration"
+  ],
+  [
+   "resistance, inductance and capacitance",
+   "thermistor",
+   "rtd"
+  ],
+  [
+   "reactance variation",
+   "electromagnetic sensors",
+   "capacitive sensors",
+   "inductive sensors"
+  ],
+  [
+   "preamplifier",
+   "eeg, ecg amplifiers",
+   "heart rate"
+  ],
+  [
+   "acquire and display",
+   "biosignals",
+   "e-health",
+   "respiration rate",
+   "pulse sensor",
+   "galvanic skin"
+  ],
+  [
+   "intelligent sensors"
+  ]
+ ],
+ "medical-lab-instruments": [
+  [
+   "definition to medical instruments",
+   "introduction to medical instruments",
+   "classification of medical instrumentation"
+  ],
+  [
+   "design of hospitals",
+   "design of operating room",
+   "laboratory design"
+  ],
+  [
+   "patient safety"
+  ],
+  [
+   "laboratory instruments and tools",
+   "classification of different medical laboratories",
+   "calibration of medical laboratory"
+  ],
+  [
+   "balance",
+   "wax bath",
+   "water bath"
+  ],
+  [
+   "centrifuge"
+  ],
+  [
+   "microscope"
+  ],
+  [
+   "water distillation",
+   "oven",
+   "autoclave"
+  ],
+  [
+   "incubator"
+  ],
+  [
+   "polymerase chain reaction",
+   "pcr"
+  ],
+  [
+   "complete blood counter",
+   "cbc"
+  ]
+ ],
+ "clinical-chem-instruments": [
+  [
+   "best laboratory uses",
+   "quality control",
+   "introduction to clinical"
+  ],
+  [
+   "spectrum instruments",
+   "spectrophotometer"
+  ],
+  [
+   "ion and salt",
+   "mineral measurement",
+   "flame photometer",
+   "blood gas analyzer"
+  ],
+  [
+   "auto-analysis"
+  ],
+  [
+   "elisa"
+  ],
+  [
+   "electrical conduction",
+   "osmotic conduction"
+  ],
+  [
+   "enzyme"
+  ],
+  [
+   "protein",
+   "fats"
+  ],
+  [
+   "hemoglobin",
+   "minerals and nutrition",
+   "immunological chemistry"
+  ]
+ ],
+ "diagnostic-instruments": [
+  [
+   "fundamentals of medical instrumentation",
+   "introduction to the medical"
+  ],
+  [
+   "bioelectric signals",
+   "electrodes",
+   "physiological transducers",
+   "recording system"
+  ],
+  [
+   "biomedical recorders",
+   "ecg, emg",
+   "biomedical signals recorders"
+  ],
+  [
+   "respiratory system measurements",
+   "respiration monitoring",
+   "apnea",
+   "oximeter"
+  ],
+  [
+   "patient monitoring",
+   "coronary care"
+  ],
+  [
+   "arrhythmia",
+   "ambulatory"
+  ],
+  [
+   "vision and eye"
+  ],
+  [
+   "pulmonary function"
+  ],
+  [
+   "audiology",
+   "hearing tests"
+  ],
+  [
+   "patient safety, regulations",
+   "safety measures"
+  ]
+ ],
+ "medical-imaging": [
+  [
+   "modern imaging systems"
+  ],
+  [
+   "x-ray machines",
+   "digital radiography"
+  ],
+  [
+   "computed tomography",
+   "electrical impedance tomography"
+  ],
+  [
+   "magnetic resonance imaging"
+  ],
+  [
+   "ultrasound imaging"
+  ],
+  [
+   "thermal imaging"
+  ],
+  [
+   "magnetic resonance microscopy",
+   "virtual reality"
+  ],
+  [
+   "telemetry",
+   "telemedicine technology"
+  ]
+ ],
+ "medical-communications": [
+  [
+   "noise in communication"
+  ],
+  [
+   "sampling",
+   "pam",
+   "pwm",
+   "ppm",
+   "pcm"
+  ],
+  [
+   "digital modulation",
+   "ask",
+   "fsk",
+   "psk"
+  ],
+  [
+   "spread spectrum"
+  ],
+  [
+   "wireless sensor network"
+  ],
+  [
+   "biomedical sensor network"
+  ],
+  [
+   "mobile communication",
+   "3g",
+   "4g"
+  ],
+  [
+   "telemedicine and health"
+  ]
+ ],
+ "medical-chemistry-lab": [
+  [
+   "principals of qualitative",
+   "principles of qualitative"
+  ],
+  [
+   "1st and 2nd groups"
+  ],
+  [
+   "3rd and fifth"
+  ],
+  [
+   "quantitative (volumetric)",
+   "standard substance in titration"
+  ],
+  [
+   "primary standard",
+   "standardize secondary standard substance of hcl"
+  ],
+  [
+   "naoh",
+   "vinegar"
+  ],
+  [
+   "chloride"
   ]
  ]
 }

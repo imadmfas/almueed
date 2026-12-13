@@ -109,7 +109,7 @@
   },
   {
    "title": "التجربة 7: التعرف على الأجسام",
-   "html": "<p>بعد التقطيع نسمي الأجسام ونستخرج خصائصها ثم نصنفها.</p><pre class='code'>[Lbl, n] = bwlabel(BW2);                       % ترقيم الأجسام\nS = regionprops(Lbl, &#x27;Area&#x27;, &#x27;Centroid&#x27;, &#x27;Circularity&#x27;, &#x27;BoundingBox&#x27;);\nfor k = 1:n\n    if S(k).Circularity &gt; 0.9, type = &#x27;دائري&#x27;; else, type = &#x27;غير دائري&#x27;; end   % الاستدارة = 4πA/P²\n    rectangle(&#x27;Position&#x27;, S(k).BoundingBox, &#x27;EdgeColor&#x27;, &#x27;r&#x27;);\nend</pre><p>الخصائص: المساحة، والمحيط، والمركز، والاستدارة، والانحراف، ونسبة الأبعاد. وللتعرف المتقدم: مطابقة القوالب، والخصائص المحلية ⁦(SURF⁩ و⁦ORB)⁩، والشبكات العصبية الالتفافية.</p>",
+   "html": "<p>بعد التقطيع نسمي الأجسام ونستخرج خصائصها ثم نصنفها.</p><pre class='code'>[Lbl, n] = bwlabel(BW2);                       % ترقيم الأجسام\nS = regionprops(Lbl, &#x27;Area&#x27;, &#x27;Centroid&#x27;, &#x27;Circularity&#x27;, &#x27;BoundingBox&#x27;);\nfor k = 1:n\n    if S(k).Circularity &gt; 0.9, type = &#x27;دائري&#x27;; else, type = &#x27;غير دائري&#x27;; end   % الاستدارة = 4πA/P²\n    rectangle(&#x27;Position&#x27;, S(k).BoundingBox, &#x27;EdgeColor&#x27;, &#x27;r&#x27;);\nend</pre><p>الخصائص: المساحة، والمحيط، والمركز، والاستدارة، والانحراف، ونسبة الأبعاد. وللتعرف المتقدم: مطابقة القوالب، والخصائص المحلية (SURF وORB)، والشبكات العصبية الالتفافية.</p>",
    "questions": [
     {
      "q": "الأمر الذي يستخرج خصائص الأجسام المرقمة:",

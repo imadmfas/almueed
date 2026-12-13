@@ -183,43 +183,77 @@
 "w": "1",
 "t": "Principals of qualitative analysis.",
 "k": "practical",
-"id": "2ec7f11bd2e4"
+"id": "2ec7f11bd2e4",
+"L": [
+"medical-chemistry-lab",
+0
+]
 },
 {
 "w": "2",
 "t": "Qualitative analysis of cations of 1st and 2nd groups.",
 "k": "practical",
-"id": "d1849724982b"
+"id": "d1849724982b",
+"L": [
+"medical-chemistry-lab",
+1
+]
 },
 {
 "w": "3",
 "t": "Qualitative analysis of cations of 3rd and fifth groups.",
 "k": "practical",
-"id": "0bfc35c61fc8"
+"id": "0bfc35c61fc8",
+"L": [
+"medical-chemistry-lab",
+2
+]
 },
 {
 "w": "4",
 "t": "Introduction to Quantitative (volumetric) analysis and types of standard substance in titration, principles and calculations of titration.",
 "k": "practical",
-"id": "8ed96c285cbc"
+"id": "8ed96c285cbc",
+"L": [
+"medical-chemistry-lab",
+3
+]
 },
 {
 "w": "5",
 "t": "How to prepare solution of primary standard materials and to standardize secondary standard substance of HCl, (acid-base titration)",
 "k": "practical",
-"id": "f1233e4f3192"
+"id": "f1233e4f3192",
+"L": [
+"medical-chemistry-lab",
+4
+]
 },
 {
 "w": "6",
 "t": "Standardization secondary standard substance of NaOH and its application by determination of vinegar acidity.",
 "k": "practical",
-"id": "00beea518459"
+"id": "00beea518459",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "7",
 "t": "Determination of residual chloride in tape water by titration against silver nitrate (precipitation titration).",
 "k": "practical",
-"id": "5cd68964edcb"
+"id": "5cd68964edcb",
+"L": [
+"medical-chemistry-lab",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "medical-chemistry-lab",
+"title": "الكيمياء الطبية (التحليل النوعي والحجمي)"
 }
 ]
 },
@@ -377,13 +411,21 @@
 "w": "5",
 "t": "Plane analytical geometry, parabola & ellipse, hyperbola.",
 "k": "theoretical",
-"id": "bc90d214860d"
+"id": "bc90d214860d",
+"L": [
+"calculus-supplement",
+0
+]
 },
 {
 "w": "6",
 "t": "Polar coordinates.",
 "k": "theoretical",
-"id": "9a3ff1cb2be6"
+"id": "9a3ff1cb2be6",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "8",
@@ -449,7 +491,11 @@
 "w": "14",
 "t": "Determinants and properties of determinants.",
 "k": "theoretical",
-"id": "87cd87d7fa21"
+"id": "87cd87d7fa21",
+"L": [
+"calculus-supplement",
+5
+]
 },
 {
 "w": "15",
@@ -466,6 +512,10 @@
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
 }
 ]
 },
@@ -531,97 +581,161 @@
 "w": "1",
 "t": "Forces on and in the body.",
 "k": "theoretical",
-"id": "9114c111a436"
+"id": "9114c111a436",
+"L": [
+"medical-physics",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Introduction to laboratory tools",
 "k": "practical",
-"id": "f31dd7031560"
+"id": "f31dd7031560",
+"L": [
+"medical-physics",
+0
+]
 },
 {
 "w": "2",
 "t": "Physics of the skeleton.",
 "k": "theoretical",
-"id": "bcce894b357d"
+"id": "bcce894b357d",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2: the simple pendulum",
 "k": "practical",
-"id": "f98e896bde70"
+"id": "f98e896bde70",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "3",
 "t": "Heat & cold in medicine",
 "k": "theoretical",
-"id": "f2d8b6d504e9"
+"id": "f2d8b6d504e9",
+"L": [
+"medical-physics",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3: hook’s law",
 "k": "practical",
-"id": "382b8fb96140"
+"id": "382b8fb96140",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "4",
 "t": "Energy, work and power of the body, Pressure in body organs",
 "k": "theoretical",
-"id": "d72bfea00bf8"
+"id": "d72bfea00bf8",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "4",
 "t": "Lab 4: the blood pressure",
 "k": "practical",
-"id": "1c549744ebb9"
+"id": "1c549744ebb9",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "5",
 "t": "Physics of the lungs and breathing.",
 "k": "theoretical",
-"id": "c3319ff3c93d"
+"id": "c3319ff3c93d",
+"L": [
+"medical-physics",
+4
+]
 },
 {
 "w": "5",
 "t": "Lab 5: the friction",
 "k": "practical",
-"id": "debce44e9f3d"
+"id": "debce44e9f3d",
+"L": [
+"medical-physics",
+0
+]
 },
 {
 "w": "6",
 "t": "Physics of cardiovascular system",
 "k": "theoretical",
-"id": "932099bb0f14"
+"id": "932099bb0f14",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "6",
 "t": "Lab 6: the speed of sound",
 "k": "practical",
-"id": "2b9918270da5"
+"id": "2b9918270da5",
+"L": [
+"medical-physics",
+8
+]
 },
 {
 "w": "7",
 "t": "Lab 7: the laser",
 "k": "practical",
-"id": "1e740c74a973"
+"id": "1e740c74a973",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "8",
 "t": "Physics of urinary system.",
 "k": "theoretical",
-"id": "fad11521c7eb"
+"id": "fad11521c7eb",
+"L": [
+"medical-physics",
+6
+]
 },
 {
 "w": "8",
 "t": "Lab 8: viscosity of liquids",
 "k": "practical",
-"id": "d4cf61d02ee3"
+"id": "d4cf61d02ee3",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "9",
 "t": "Electricity within the body.",
 "k": "theoretical",
-"id": "cc48918cbb63"
+"id": "cc48918cbb63",
+"L": [
+"medical-physics",
+7
+]
 },
 {
 "w": "9",
@@ -633,43 +747,77 @@
 "w": "10",
 "t": "Sound in medicine and physics of hearing.",
 "k": "theoretical",
-"id": "4d808bc8c7e4"
+"id": "4d808bc8c7e4",
+"L": [
+"medical-physics",
+8
+]
 },
 {
 "w": "10",
 "t": "Lab 10: The convex lens",
 "k": "practical",
-"id": "96507b8519f8"
+"id": "96507b8519f8",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "11",
 "t": "Light in medicine and physics of vision.",
 "k": "theoretical",
-"id": "4bc988a04baa"
+"id": "4bc988a04baa",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "11",
 "t": "Lab 11: the concave lens",
 "k": "practical",
-"id": "8f30ba50e83a"
+"id": "8f30ba50e83a",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "12",
 "t": "Diagnostic X-rays",
 "k": "theoretical",
-"id": "2ae770dd5d02"
+"id": "2ae770dd5d02",
+"L": [
+"medical-physics",
+10
+]
 },
 {
 "w": "13",
 "t": "Physics of nuclear medicine (radioisotopes in medicine).",
 "k": "theoretical",
-"id": "220280083fcf"
+"id": "220280083fcf",
+"L": [
+"medical-physics",
+11
+]
 },
 {
 "w": "14",
 "t": "Physics of radiation therapy+ Radiation protection",
 "k": "theoretical",
-"id": "2041857dde07"
+"id": "2041857dde07",
+"L": [
+"medical-physics",
+12
+]
+}
+],
+"lessons": [
+{
+"id": "medical-physics",
+"title": "الفيزياء الطبية"
 }
 ]
 },
@@ -781,7 +929,11 @@
 "w": "1",
 "t": "Introduction to integration.",
 "k": "theoretical",
-"id": "29d3eb4d8e61"
+"id": "29d3eb4d8e61",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "2",
@@ -847,49 +999,85 @@
 "w": "8",
 "t": "Area of surface.",
 "k": "theoretical",
-"id": "55d4c47f8ce9"
+"id": "55d4c47f8ce9",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "9",
 "t": "Volume of revolution.",
 "k": "theoretical",
-"id": "6bf8dea38778"
+"id": "6bf8dea38778",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "10",
 "t": "Length of plane curve.",
 "k": "theoretical",
-"id": "d12419f2392d"
+"id": "d12419f2392d",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "11",
 "t": "Matrices and Inverse of matrix.",
 "k": "theoretical",
-"id": "2cf40be3ad62"
+"id": "2cf40be3ad62",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "12",
 "t": "Matrix Diagonalization",
 "k": "theoretical",
-"id": "d3eec63b84ba"
+"id": "d3eec63b84ba",
+"L": [
+"eng-math2",
+10
+]
 },
 {
 "w": "13",
 "t": "Solution of homogeneous systems",
 "k": "theoretical",
-"id": "2aff512c39f9"
+"id": "2aff512c39f9",
+"L": [
+"calculus-supplement",
+7
+]
 },
 {
 "w": "14",
 "t": "Eigenvalues and Eigenvectors",
 "k": "theoretical",
-"id": "21b9fbba6a15"
+"id": "21b9fbba6a15",
+"L": [
+"eng-math2",
+10
+]
 }
 ],
 "lessons": [
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
 }
 ]
 },
@@ -909,67 +1097,111 @@
 "w": "1",
 "t": "Definition to medical instruments.",
 "k": "theoretical",
-"id": "7ccaea52cbf8"
+"id": "7ccaea52cbf8",
+"L": [
+"medical-lab-instruments",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to medical instruments.",
 "k": "practical",
-"id": "ddc9a36c21ee"
+"id": "ddc9a36c21ee",
+"L": [
+"medical-lab-instruments",
+0
+]
 },
 {
 "w": "2",
 "t": "Introduction to medical instruments.",
 "k": "theoretical",
-"id": "8db158a50118"
+"id": "8db158a50118",
+"L": [
+"medical-lab-instruments",
+0
+]
 },
 {
 "w": "2",
 "t": "Classification of medical instrumentation.",
 "k": "practical",
-"id": "257a83e36c3d"
+"id": "257a83e36c3d",
+"L": [
+"medical-lab-instruments",
+0
+]
 },
 {
 "w": "3",
 "t": "Classification of medical instrumentation.",
 "k": "theoretical",
-"id": "dc27e3db5ff6"
+"id": "dc27e3db5ff6",
+"L": [
+"medical-lab-instruments",
+0
+]
 },
 {
 "w": "3",
 "t": "Medical Laboratory Instruments and Tools.",
 "k": "practical",
-"id": "64d56bbe55c0"
+"id": "64d56bbe55c0",
+"L": [
+"medical-lab-instruments",
+3
+]
 },
 {
 "w": "4",
 "t": "Design of hospitals.",
 "k": "theoretical",
-"id": "72f876f1748e"
+"id": "72f876f1748e",
+"L": [
+"medical-lab-instruments",
+1
+]
 },
 {
 "w": "4",
 "t": "Patient Safety.",
 "k": "practical",
-"id": "e0eae14f9dca"
+"id": "e0eae14f9dca",
+"L": [
+"medical-lab-instruments",
+2
+]
 },
 {
 "w": "5",
 "t": "Design of operating room.",
 "k": "theoretical",
-"id": "1ee9b4e6cc0d"
+"id": "1ee9b4e6cc0d",
+"L": [
+"medical-lab-instruments",
+1
+]
 },
 {
 "w": "5",
 "t": "Calibration of Medical Laboratory Instruments.",
 "k": "practical",
-"id": "a4ad6b460c64"
+"id": "a4ad6b460c64",
+"L": [
+"medical-lab-instruments",
+3
+]
 },
 {
 "w": "6",
 "t": "Patient Safety.",
 "k": "theoretical",
-"id": "3c335794cc09"
+"id": "3c335794cc09",
+"L": [
+"medical-lab-instruments",
+2
+]
 },
 {
 "w": "6",
@@ -981,67 +1213,117 @@
 "w": "7",
 "t": "Introduction to Balance.",
 "k": "practical",
-"id": "c5cc694e5268"
+"id": "c5cc694e5268",
+"L": [
+"medical-lab-instruments",
+4
+]
 },
 {
 "w": "8",
 "t": "Medical Laboratory Instruments and Tools-1",
 "k": "theoretical",
-"id": "d664423a9ce2"
+"id": "d664423a9ce2",
+"L": [
+"medical-lab-instruments",
+3
+]
 },
 {
 "w": "8",
 "t": "Balance and their types.",
 "k": "practical",
-"id": "f52f63bceb6c"
+"id": "f52f63bceb6c",
+"L": [
+"medical-lab-instruments",
+4
+]
 },
 {
 "w": "9",
 "t": "Medical Laboratory Instruments and Tools- 2",
 "k": "theoretical",
-"id": "d3acce859de3"
+"id": "d3acce859de3",
+"L": [
+"medical-lab-instruments",
+3
+]
 },
 {
 "w": "9",
 "t": "Wax bath.",
 "k": "practical",
-"id": "b34f99543888"
+"id": "b34f99543888",
+"L": [
+"medical-lab-instruments",
+4
+]
 },
 {
 "w": "10",
 "t": "Classification of different medical laboratories",
 "k": "theoretical",
-"id": "7288feef032b"
+"id": "7288feef032b",
+"L": [
+"medical-lab-instruments",
+3
+]
 },
 {
 "w": "10",
 "t": "Water bath.",
 "k": "practical",
-"id": "472073f10dac"
+"id": "472073f10dac",
+"L": [
+"medical-lab-instruments",
+4
+]
 },
 {
 "w": "11",
 "t": "Calibration of Medical Laboratory Instruments.",
 "k": "theoretical",
-"id": "902c6c5cf9dd"
+"id": "902c6c5cf9dd",
+"L": [
+"medical-lab-instruments",
+3
+]
 },
 {
 "w": "12",
 "t": "Introduction to Balance.",
 "k": "theoretical",
-"id": "cc5a2a2c7291"
+"id": "cc5a2a2c7291",
+"L": [
+"medical-lab-instruments",
+4
+]
 },
 {
 "w": "13",
 "t": "Balance and their types.",
 "k": "theoretical",
-"id": "8a0005e48a28"
+"id": "8a0005e48a28",
+"L": [
+"medical-lab-instruments",
+4
+]
 },
 {
 "w": "14",
 "t": "Wax bath. Water bath.",
 "k": "theoretical",
-"id": "d040599c2e21"
+"id": "d040599c2e21",
+"L": [
+"medical-lab-instruments",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "medical-lab-instruments",
+"title": "أجهزة المختبرات الطبية"
 }
 ]
 },
@@ -1061,163 +1343,277 @@
 "w": "1",
 "t": "Introduction to Anatomy and Physiology.",
 "k": "theoretical",
-"id": "bd78f83b6aaa"
+"id": "bd78f83b6aaa",
+"L": [
+"anatomy-physiology",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1 measurement of body temperature",
 "k": "practical",
-"id": "8d0525a8065a"
+"id": "8d0525a8065a",
+"L": [
+"anatomy-physiology",
+0
+]
 },
 {
 "w": "2",
 "t": "The Chemical level of Organization.",
 "k": "theoretical",
-"id": "54daf3b8cf2b"
+"id": "54daf3b8cf2b",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab 2 Coagulation",
 "k": "practical",
-"id": "464821773506"
+"id": "464821773506",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "3",
 "t": "The Cell level of Organization",
 "k": "theoretical",
-"id": "982bbf0fd314"
+"id": "982bbf0fd314",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "3",
 "t": "Lab 3 The blood",
 "k": "practical",
-"id": "93d27f57e99e"
+"id": "93d27f57e99e",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "4",
 "t": "The Tissue level of organization",
 "k": "theoretical",
-"id": "72e54e7788d7"
+"id": "72e54e7788d7",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "4",
 "t": "Lab 4 Membrane transport",
 "k": "practical",
-"id": "b7e36c02c89f"
+"id": "b7e36c02c89f",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "5",
 "t": "The Integumentary system",
 "k": "theoretical",
-"id": "1a55ea779e63"
+"id": "1a55ea779e63",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "5",
 "t": "Lab 5 Complete blood count",
 "k": "practical",
-"id": "ae13ef3094ec"
+"id": "ae13ef3094ec",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "6",
 "t": "The Muscular system",
 "k": "theoretical",
-"id": "b028f850fefe"
+"id": "b028f850fefe",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "6",
 "t": "Lab 6 Hemoglobin ( Hb ) Determination",
 "k": "practical",
-"id": "32f983a77f1f"
+"id": "32f983a77f1f",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "7",
 "t": "Lab 7 Erythrocyte Sedimentation Rate ESR",
 "k": "practical",
-"id": "d2ea7814afcf"
+"id": "d2ea7814afcf",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "8",
 "t": "The Skeletal System",
 "k": "theoretical",
-"id": "c57fbf166d9d"
+"id": "c57fbf166d9d",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "8",
 "t": "Lab 8 Total leucocyte count",
 "k": "practical",
-"id": "cceae85e285b"
+"id": "cceae85e285b",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "9",
 "t": "The Central Nervous System",
 "k": "theoretical",
-"id": "a1f10858e2b0"
+"id": "a1f10858e2b0",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "9",
 "t": "Lab 9 Total Red Blood Cell R B C count",
 "k": "practical",
-"id": "685f9d308a6c"
+"id": "685f9d308a6c",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "10",
 "t": "The Peripheral Nervous System and Autonomic Nervous System.",
 "k": "theoretical",
-"id": "3cc0f6410be5"
+"id": "3cc0f6410be5",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "10",
 "t": "Lab 10 Platelets count",
 "k": "practical",
-"id": "5561b80cb59f"
+"id": "5561b80cb59f",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "11",
 "t": "Lab 11 Blood film",
 "k": "practical",
-"id": "c37bffc55990"
+"id": "c37bffc55990",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "11",
 "t": "The Sense and Sensory System.",
 "k": "theoretical",
-"id": "4b721015b5b1"
+"id": "4b721015b5b1",
+"L": [
+"anatomy-physiology",
+5
+]
 },
 {
 "w": "12",
 "t": "Lab 12 Blood group",
 "k": "practical",
-"id": "be16590972d1"
+"id": "be16590972d1",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "12",
 "t": "The Endocrine System.",
 "k": "theoretical",
-"id": "e0914c970651"
+"id": "e0914c970651",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "13",
 "t": "The Cardiovascular System: The Heart, Blood Vessels And Blood.",
 "k": "theoretical",
-"id": "675a77dbe35a"
+"id": "675a77dbe35a",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "13",
 "t": "Lab 13 Blood sugar",
 "k": "practical",
-"id": "23e229bbf9dc"
+"id": "23e229bbf9dc",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "14",
 "t": "The Respiratory System. The Urinary System.",
 "k": "theoretical",
-"id": "df351d732d85"
+"id": "df351d732d85",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "14",
 "t": "Lab 14 Blood urea & Blood pressure",
 "k": "practical",
-"id": "e76005ec115a"
+"id": "e76005ec115a",
+"L": [
+"anatomy-physiology",
+7
+]
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
 }
 ]
 },
@@ -1237,55 +1633,91 @@
 "w": "1",
 "t": "Introduction -",
 "k": "theoretical",
-"id": "7779a9b1cb79"
+"id": "7779a9b1cb79",
+"L": [
+"electronics-fundamentals",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Diode characteristics",
 "k": "practical",
-"id": "a6cb34047fc5"
+"id": "a6cb34047fc5",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "2",
 "t": "Semiconductors materials",
 "k": "theoretical",
-"id": "b6d1475f1dc7"
+"id": "b6d1475f1dc7",
+"L": [
+"electronics-fundamentals",
+0
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Half – wave Rectifier",
 "k": "practical",
-"id": "d543107a13b8"
+"id": "d543107a13b8",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "3",
 "t": "Diode Configurations",
 "k": "theoretical",
-"id": "ae18a8e89fd6"
+"id": "ae18a8e89fd6",
+"L": [
+"electronics-fundamentals",
+3
+]
 },
 {
 "w": "3",
 "t": "Lab 3: full wave Rectifier",
 "k": "practical",
-"id": "e65711004796"
+"id": "e65711004796",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "4",
 "t": "Diode Networks with a dc and ac Source",
 "k": "theoretical",
-"id": "f4106ed479d0"
+"id": "f4106ed479d0",
+"L": [
+"electronics-fundamentals",
+3
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Filter for Halve – wave and full wave Rectifiers",
 "k": "practical",
-"id": "f2c0e11db1e0"
+"id": "f2c0e11db1e0",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "5",
 "t": "Zener Diodes",
 "k": "theoretical",
-"id": "f24449a197ca"
+"id": "f24449a197ca",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "5",
@@ -1297,7 +1729,11 @@
 "w": "6",
 "t": "Bipolar junction transistor",
 "k": "theoretical",
-"id": "6e6f309c1451"
+"id": "6e6f309c1451",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "6",
@@ -1309,55 +1745,91 @@
 "w": "7",
 "t": "Lab 7: Positive Series Clipper",
 "k": "practical",
-"id": "9305c4e38f7f"
+"id": "9305c4e38f7f",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "8",
 "t": "DC biasing BJTs",
 "k": "theoretical",
-"id": "04ec2f5a30f1"
+"id": "04ec2f5a30f1",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Negative Series Clipper",
 "k": "practical",
-"id": "26fc7e4888c9"
+"id": "26fc7e4888c9",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "9",
 "t": "Multiple BJT Networks",
 "k": "theoretical",
-"id": "f3e879719869"
+"id": "f3e879719869",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "9",
 "t": "Lab 9: positive parallel Clipper",
 "k": "practical",
-"id": "74b90b090c74"
+"id": "74b90b090c74",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "10",
 "t": "Field effect transistor and MOSFET",
 "k": "theoretical",
-"id": "50513065e745"
+"id": "50513065e745",
+"L": [
+"electronic-circuits",
+0
+]
 },
 {
 "w": "10",
 "t": "Lab 10: Negative parallel Clipper",
 "k": "practical",
-"id": "ec9be6c8fed8"
+"id": "ec9be6c8fed8",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "11",
 "t": "Depletion-Type MOSFET",
 "k": "theoretical",
-"id": "0a865899e0a9"
+"id": "0a865899e0a9",
+"L": [
+"electronic-circuits",
+1
+]
 },
 {
 "w": "11",
 "t": "Lab 11: Clamper",
 "k": "practical",
-"id": "d9c6584dd931"
+"id": "d9c6584dd931",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "12",
@@ -1369,7 +1841,11 @@
 "w": "12",
 "t": "Enhancement type MOSFET",
 "k": "theoretical",
-"id": "b3a705a81cdf"
+"id": "b3a705a81cdf",
+"L": [
+"electronic-circuits",
+1
+]
 },
 {
 "w": "13",
@@ -1381,19 +1857,37 @@
 "w": "13",
 "t": "BJT AC Analysis",
 "k": "theoretical",
-"id": "430402a6c688"
+"id": "430402a6c688",
+"L": [
+"electronics-fundamentals",
+9
+]
 },
 {
 "w": "14",
 "t": "BJT Transistor Modeling and Effect of RL and Rs",
 "k": "theoretical",
-"id": "f3fc41ec53fe"
+"id": "f3fc41ec53fe",
+"L": [
+"electronics-fundamentals",
+9
+]
 },
 {
 "w": "14",
 "t": "Lab14: Fixed RL , Variable Vi Zener Diode",
 "k": "practical",
 "id": "cdb36b214737"
+}
+],
+"lessons": [
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)"
+},
+{
+"id": "electronic-circuits",
+"title": "الدوائر الإلكترونية (الترانزستور الحقلي والمضخمات)"
 }
 ]
 },
@@ -1413,91 +1907,165 @@
 "w": "1",
 "t": "Vector analysis.",
 "k": "theoretical",
-"id": "5b9a4cf6e760"
+"id": "5b9a4cf6e760",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "2",
 "t": "Vector fields.",
 "k": "theoretical",
-"id": "a953a909662f"
+"id": "a953a909662f",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "3",
 "t": "Orthogonal vectors and Dot Product.",
 "k": "theoretical",
-"id": "3a13a50a65d7"
+"id": "3a13a50a65d7",
+"L": [
+"eng-math2",
+1
+]
 },
 {
 "w": "4",
 "t": "Parallel vectors and Cross Product.",
 "k": "theoretical",
-"id": "ce6258a68082"
+"id": "ce6258a68082",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "5",
 "t": "Partial Derivatives: Formulas for Del operation.",
 "k": "theoretical",
-"id": "12f8205920fd"
+"id": "12f8205920fd",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "6",
 "t": "Polar Coordinates.",
 "k": "theoretical",
-"id": "2d82049ac6f7"
+"id": "2d82049ac6f7",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "7",
 "t": "Mid-term Exam + Cylindrical Coordinates Systems.",
 "k": "theoretical",
-"id": "20f07220a432"
+"id": "20f07220a432",
+"L": [
+"calculus-supplement",
+2
+]
 },
 {
 "w": "8",
 "t": "Spherical Coordinates Systems.",
 "k": "theoretical",
-"id": "713a6d7c5b50"
+"id": "713a6d7c5b50",
+"L": [
+"calculus-supplement",
+2
+]
 },
 {
 "w": "9",
 "t": "Infinite series.",
 "k": "theoretical",
-"id": "580ba8f80dfc"
+"id": "580ba8f80dfc",
+"L": [
+"calculus-supplement",
+4
+]
 },
 {
 "w": "10",
 "t": "Power series.",
 "k": "theoretical",
-"id": "a075e900c686"
+"id": "a075e900c686",
+"L": [
+"calculus-supplement",
+4
+]
 },
 {
 "w": "11",
 "t": "Convergence and divergence series.",
 "k": "theoretical",
-"id": "34c157917ae2"
+"id": "34c157917ae2",
+"L": [
+"calculus-supplement",
+4
+]
 },
 {
 "w": "12",
 "t": "Differential equations.",
 "k": "theoretical",
-"id": "3dd6eaaf1c3f"
+"id": "3dd6eaaf1c3f",
+"L": [
+"adv-eng-math",
+7
+]
 },
 {
 "w": "13",
 "t": "Differential equation of the first order.",
 "k": "theoretical",
-"id": "8b0aa43695c4"
+"id": "8b0aa43695c4",
+"L": [
+"adv-eng-math",
+7
+]
 },
 {
 "w": "14",
 "t": "Differential equation of nth order.",
 "k": "theoretical",
-"id": "d45306c4d2fc"
+"id": "d45306c4d2fc",
+"L": [
+"adv-eng-math",
+9
+]
 },
 {
 "w": "15",
 "t": "Integral Transforms: Fourier series and Laplace transform.",
 "k": "theoretical",
-"id": "f1805546c290"
+"id": "f1805546c290",
+"L": [
+"adv-eng-math",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
 }
 ]
 },
@@ -1517,73 +2085,121 @@
 "w": "1",
 "t": "Introduction ,Best laboratory uses and quality control.",
 "k": "theoretical",
-"id": "3a729b1341b5"
+"id": "3a729b1341b5",
+"L": [
+"clinical-chem-instruments",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to Clinical Chemistry instrumentation",
 "k": "practical",
-"id": "d797bc4d7bcb"
+"id": "d797bc4d7bcb",
+"L": [
+"clinical-chem-instruments",
+0
+]
 },
 {
 "w": "2",
 "t": "Spectrum instruments and uses.",
 "k": "theoretical",
-"id": "dc70a57c5a7f"
+"id": "dc70a57c5a7f",
+"L": [
+"clinical-chem-instruments",
+1
+]
 },
 {
 "w": "2",
 "t": "Lab1: spectrophotometer and colorimeter, theory, principle of work, operation, component’s function, maintenance and the faults.",
 "k": "practical",
-"id": "a46ed66eb7b1"
+"id": "a46ed66eb7b1",
+"L": [
+"clinical-chem-instruments",
+1
+]
 },
 {
 "w": "3",
 "t": "Ion and salt measurement instruments",
 "k": "theoretical",
-"id": "c1acfc8eedbf"
+"id": "c1acfc8eedbf",
+"L": [
+"clinical-chem-instruments",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab2: Flame photometer, types, theory, principle of work, operation, component’s function, maintenance and the faults.",
 "k": "practical",
-"id": "622e7f69ef8b"
+"id": "622e7f69ef8b",
+"L": [
+"clinical-chem-instruments",
+2
+]
 },
 {
 "w": "4",
 "t": "Auto-analysis instruments",
 "k": "theoretical",
-"id": "558c42ce4768"
+"id": "558c42ce4768",
+"L": [
+"clinical-chem-instruments",
+3
+]
 },
 {
 "w": "4",
 "t": "Lab3: Blood gas analyzer and PH meter, theory, principle of work, operation, components function, normal results, maintenance and the faults.",
 "k": "practical",
-"id": "74b8e0046ab9"
+"id": "74b8e0046ab9",
+"L": [
+"clinical-chem-instruments",
+2
+]
 },
 {
 "w": "5",
 "t": "Mineral measurement instrument",
 "k": "theoretical",
-"id": "4a346c4cddec"
+"id": "4a346c4cddec",
+"L": [
+"clinical-chem-instruments",
+2
+]
 },
 {
 "w": "5",
 "t": "Lab4: Auto-analysis, types, theory, principle of work, operation, component’s function, maintenance and the faults.",
 "k": "practical",
-"id": "c1465af7bbec"
+"id": "c1465af7bbec",
+"L": [
+"clinical-chem-instruments",
+3
+]
 },
 {
 "w": "6",
 "t": "Elisa instrument and its uses",
 "k": "theoretical",
-"id": "6e26103881e3"
+"id": "6e26103881e3",
+"L": [
+"clinical-chem-instruments",
+4
+]
 },
 {
 "w": "6",
 "t": "Lab5: Elisa, types, theory, principle of work, operation, components function, maintenance and the faults.",
 "k": "practical",
-"id": "0ed457d001c3"
+"id": "0ed457d001c3",
+"L": [
+"clinical-chem-instruments",
+4
+]
 },
 {
 "w": "7",
@@ -1595,7 +2211,11 @@
 "w": "8",
 "t": "Electrical conduction",
 "k": "theoretical",
-"id": "9d763e947e7d"
+"id": "9d763e947e7d",
+"L": [
+"clinical-chem-instruments",
+5
+]
 },
 {
 "w": "8",
@@ -1607,7 +2227,11 @@
 "w": "9",
 "t": "Osmotic conduction",
 "k": "theoretical",
-"id": "632a8c54a9ee"
+"id": "632a8c54a9ee",
+"L": [
+"clinical-chem-instruments",
+5
+]
 },
 {
 "w": "9",
@@ -1625,37 +2249,67 @@
 "w": "10",
 "t": "Enzyme and their measurement",
 "k": "theoretical",
-"id": "a4e2e98b0c11"
+"id": "a4e2e98b0c11",
+"L": [
+"clinical-chem-instruments",
+6
+]
 },
 {
 "w": "11",
 "t": "Protein and its importance",
 "k": "theoretical",
-"id": "fcd32cc320c6"
+"id": "fcd32cc320c6",
+"L": [
+"clinical-chem-instruments",
+7
+]
 },
 {
 "w": "12",
 "t": "Fats and its importance",
 "k": "theoretical",
-"id": "c15bf042320a"
+"id": "c15bf042320a",
+"L": [
+"clinical-chem-instruments",
+7
+]
 },
 {
 "w": "13",
 "t": "Hemoglobin",
 "k": "theoretical",
-"id": "35b9f2ec26e0"
+"id": "35b9f2ec26e0",
+"L": [
+"clinical-chem-instruments",
+8
+]
 },
 {
 "w": "14",
 "t": "Minerals and nutrition",
 "k": "theoretical",
-"id": "c49cd3c1bba8"
+"id": "c49cd3c1bba8",
+"L": [
+"clinical-chem-instruments",
+8
+]
 },
 {
 "w": "15",
 "t": "Immunological chemistry",
 "k": "theoretical",
-"id": "4b68e5251958"
+"id": "4b68e5251958",
+"L": [
+"clinical-chem-instruments",
+8
+]
+}
+],
+"lessons": [
+{
+"id": "clinical-chem-instruments",
+"title": "أجهزة الكيمياء السريرية"
 }
 ]
 },
@@ -1675,121 +2329,201 @@
 "w": "1",
 "t": "Introduction about the laboratory Design.",
 "k": "theoretical",
-"id": "3e669808a6a6"
+"id": "3e669808a6a6",
+"L": [
+"medical-lab-instruments",
+1
+]
 },
 {
 "w": "1",
 "t": "Introduction about the laboratory Design",
 "k": "practical",
-"id": "e45f4c444dd1"
+"id": "e45f4c444dd1",
+"L": [
+"medical-lab-instruments",
+1
+]
 },
 {
 "w": "2",
 "t": "Definition of Centrifuge",
 "k": "theoretical",
-"id": "3fb9f9e7a4ec"
+"id": "3fb9f9e7a4ec",
+"L": [
+"medical-lab-instruments",
+5
+]
 },
 {
 "w": "2",
 "t": "Centrifuge",
 "k": "practical",
-"id": "68e8a1b017d3"
+"id": "68e8a1b017d3",
+"L": [
+"medical-lab-instruments",
+5
+]
 },
 {
 "w": "3",
 "t": "Applications of Centrifuge",
 "k": "theoretical",
-"id": "2a3307c0498b"
+"id": "2a3307c0498b",
+"L": [
+"medical-lab-instruments",
+5
+]
 },
 {
 "w": "3",
 "t": "Microscopes.",
 "k": "practical",
-"id": "96c1f00e4f34"
+"id": "96c1f00e4f34",
+"L": [
+"medical-lab-instruments",
+6
+]
 },
 {
 "w": "4",
 "t": "Definition of Microscopes.",
 "k": "theoretical",
-"id": "5c3d3c8a734f"
+"id": "5c3d3c8a734f",
+"L": [
+"medical-lab-instruments",
+6
+]
 },
 {
 "w": "4",
 "t": "Types of Microscopes.",
 "k": "practical",
-"id": "bba3e0eaf9d1"
+"id": "bba3e0eaf9d1",
+"L": [
+"medical-lab-instruments",
+6
+]
 },
 {
 "w": "5",
 "t": "Types of Microscopes.",
 "k": "theoretical",
-"id": "e68e69231696"
+"id": "e68e69231696",
+"L": [
+"medical-lab-instruments",
+6
+]
 },
 {
 "w": "5",
 "t": "Water distillation",
 "k": "practical",
-"id": "ff7666948e2d"
+"id": "ff7666948e2d",
+"L": [
+"medical-lab-instruments",
+7
+]
 },
 {
 "w": "6",
 "t": "Water distillation",
 "k": "theoretical",
-"id": "3bbba9911fdc"
+"id": "3bbba9911fdc",
+"L": [
+"medical-lab-instruments",
+7
+]
 },
 {
 "w": "6",
 "t": "Oven and its medical application.",
 "k": "practical",
-"id": "5a84199d84fe"
+"id": "5a84199d84fe",
+"L": [
+"medical-lab-instruments",
+7
+]
 },
 {
 "w": "7",
 "t": "Autoclave and its medical application.",
 "k": "practical",
-"id": "c2bf8db99d1e"
+"id": "c2bf8db99d1e",
+"L": [
+"medical-lab-instruments",
+7
+]
 },
 {
 "w": "8",
 "t": "Oven and its medical application.",
 "k": "theoretical",
-"id": "73488080e7fd"
+"id": "73488080e7fd",
+"L": [
+"medical-lab-instruments",
+7
+]
 },
 {
 "w": "8",
 "t": "Laboratory Incubators.",
 "k": "practical",
-"id": "0cfb005b4dd9"
+"id": "0cfb005b4dd9",
+"L": [
+"medical-lab-instruments",
+8
+]
 },
 {
 "w": "9",
 "t": "Autoclave and its medical application.",
 "k": "theoretical",
-"id": "1b0b9c493aea"
+"id": "1b0b9c493aea",
+"L": [
+"medical-lab-instruments",
+7
+]
 },
 {
 "w": "9",
 "t": "Polymerase chain reaction (PCR).",
 "k": "practical",
-"id": "97fffbd09f49"
+"id": "97fffbd09f49",
+"L": [
+"medical-lab-instruments",
+9
+]
 },
 {
 "w": "10",
 "t": "Definition of Laboratory incubators.",
 "k": "theoretical",
-"id": "071df4321d2f"
+"id": "071df4321d2f",
+"L": [
+"medical-lab-instruments",
+8
+]
 },
 {
 "w": "10",
 "t": "Complete Blood Counter (CBC)",
 "k": "practical",
-"id": "b1cc38b0227c"
+"id": "b1cc38b0227c",
+"L": [
+"medical-lab-instruments",
+10
+]
 },
 {
 "w": "11",
 "t": "Types of Laboratory Incubators.",
 "k": "theoretical",
-"id": "a55aa65a3743"
+"id": "a55aa65a3743",
+"L": [
+"medical-lab-instruments",
+8
+]
 },
 {
 "w": "11",
@@ -1801,19 +2535,37 @@
 "w": "12",
 "t": "Polymerase chain reaction (PCR).",
 "k": "theoretical",
-"id": "97b7a661d419"
+"id": "97b7a661d419",
+"L": [
+"medical-lab-instruments",
+9
+]
 },
 {
 "w": "13",
 "t": "Applications of (PCR)",
 "k": "theoretical",
-"id": "0d644e90aa47"
+"id": "0d644e90aa47",
+"L": [
+"medical-lab-instruments",
+9
+]
 },
 {
 "w": "14",
 "t": "Definition of Complete Blood Counter (CBC) Principle of (CBC)",
 "k": "theoretical",
-"id": "c55c35602511"
+"id": "c55c35602511",
+"L": [
+"medical-lab-instruments",
+10
+]
+}
+],
+"lessons": [
+{
+"id": "medical-lab-instruments",
+"title": "أجهزة المختبرات الطبية"
 }
 ]
 },
@@ -1833,43 +2585,71 @@
 "w": "1",
 "t": "Number system: Binary numbers, Octal numbers, Hexadecimal numbers,",
 "k": "theoretical",
-"id": "7ee1b8ca0586"
+"id": "7ee1b8ca0586",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Logic Gates (NOT, AND)",
 "k": "practical",
-"id": "f50de3f519c0"
+"id": "f50de3f519c0",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Logic Gates (OR, NAND, NOR)",
 "k": "practical",
-"id": "5c2fb1c4368f"
+"id": "5c2fb1c4368f",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "2",
 "t": "Binary codes",
 "k": "theoretical",
-"id": "36c0c80a0ff4"
+"id": "36c0c80a0ff4",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Logic Gates (XOR, XNOR)",
 "k": "practical",
-"id": "a6e2cfaef939"
+"id": "a6e2cfaef939",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "3",
 "t": "Logic gates, De Margan's theorems, Laws and theorem of Boolean algebra",
 "k": "theoretical",
-"id": "ee5408198483"
+"id": "ee5408198483",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "4",
 "t": "Arithmetic circuit, Simplifying logic circuits:",
 "k": "theoretical",
-"id": "1a97d89ac953"
+"id": "1a97d89ac953",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "4",
@@ -1881,97 +2661,161 @@
 "w": "5",
 "t": "fundamentals products, sum of products, algebraic simplification",
 "k": "theoretical",
-"id": "ac5b037b17cf"
+"id": "ac5b037b17cf",
+"L": [
+"digital-logic",
+4
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Universal Gates (NAND, NOR)",
 "k": "practical",
-"id": "03ba7879f751"
+"id": "03ba7879f751",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "6",
 "t": "Truth table to Karnaugh map",
 "k": "theoretical",
-"id": "2314084385f0"
+"id": "2314084385f0",
+"L": [
+"digital-logic",
+5
+]
 },
 {
 "w": "6",
 "t": "Lab 6: Flip-Flop",
 "k": "practical",
-"id": "2adc695dacdc"
+"id": "2adc695dacdc",
+"L": [
+"digital-systems",
+1
+]
 },
 {
 "w": "7",
 "t": "Flip – Flop: RS, RST, JK, D, FF",
 "k": "theoretical",
-"id": "8a250788c323"
+"id": "8a250788c323",
+"L": [
+"digital-systems",
+1
+]
 },
 {
 "w": "7",
 "t": "Lab 7: Adder (Half and Full Adder)",
 "k": "practical",
-"id": "f937537174c4"
+"id": "f937537174c4",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "8",
 "t": "Counters: Asynchronous counter",
 "k": "theoretical",
-"id": "dc024224ec4c"
+"id": "dc024224ec4c",
+"L": [
+"digital-systems",
+3
+]
 },
 {
 "w": "8",
 "t": "Lab 8: Subtractor (Half and Full Subtractor)",
 "k": "practical",
-"id": "acbee538014a"
+"id": "acbee538014a",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "9",
 "t": "Counters: synchronous counter",
 "k": "theoretical",
-"id": "cfe448181a08"
+"id": "cfe448181a08",
+"L": [
+"digital-systems",
+4
+]
 },
 {
 "w": "9",
 "t": "Lab 9: Comparator",
 "k": "practical",
-"id": "ff6b12596c3b"
+"id": "ff6b12596c3b",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "10",
 "t": "Shift registers: Serial in -Serial out shift register Serial in -Parallel out shift register",
 "k": "theoretical",
-"id": "1fec3af01318"
+"id": "1fec3af01318",
+"L": [
+"digital-systems",
+6
+]
 },
 {
 "w": "10",
 "t": "Lab 10: Asynchronous Binary Counter Up",
 "k": "practical",
-"id": "9e8a868daa2b"
+"id": "9e8a868daa2b",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "11",
 "t": "Shift registers: Bidirectional Shift Register",
 "k": "theoretical",
-"id": "74f542a4c795"
+"id": "74f542a4c795",
+"L": [
+"digital-systems",
+6
+]
 },
 {
 "w": "11",
 "t": "Lab 11: Asynchronous Binary Down Counter",
 "k": "practical",
-"id": "5d834a32d9de"
+"id": "5d834a32d9de",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "12",
 "t": "Multiplexer and De multiplexer",
 "k": "theoretical",
-"id": "6b324202fe91"
+"id": "6b324202fe91",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "12",
 "t": "Lab 12: Asynchronous Binary Decade Counter",
 "k": "practical",
-"id": "4de0c3967719"
+"id": "4de0c3967719",
+"L": [
+"digital-systems",
+4
+]
 },
 {
 "w": "13",
@@ -1995,7 +2839,21 @@
 "w": "14",
 "t": "Lab 14: Asynchronous Binary Counter (count from number to another)",
 "k": "practical",
-"id": "a17fdd866626"
+"id": "a17fdd866626",
+"L": [
+"digital-logic",
+0
+]
+}
+],
+"lessons": [
+{
+"id": "digital-systems",
+"title": "الأنظمة الرقمية (الدوائر التتابعية والمحولات)"
+},
+{
+"id": "digital-logic",
+"title": "المنطق الرقمي والدوائر التوافقية"
 }
 ]
 },
@@ -2015,7 +2873,11 @@
 "w": "1",
 "t": "FET Amplifiers.",
 "k": "theoretical",
-"id": "46a927a4dcd7"
+"id": "46a927a4dcd7",
+"L": [
+"electronic-circuits",
+0
+]
 },
 {
 "w": "1",
@@ -2027,7 +2889,11 @@
 "w": "2",
 "t": "JFET Small-Signal Model",
 "k": "theoretical",
-"id": "82751f7ba2df"
+"id": "82751f7ba2df",
+"L": [
+"electronic-circuits",
+2
+]
 },
 {
 "w": "2",
@@ -2039,7 +2905,11 @@
 "w": "3",
 "t": "General Frequency Considerations",
 "k": "theoretical",
-"id": "98a9211aacfd"
+"id": "98a9211aacfd",
+"L": [
+"electronic-circuits",
+3
+]
 },
 {
 "w": "3",
@@ -2051,7 +2921,11 @@
 "w": "4",
 "t": "BJT frequency response",
 "k": "theoretical",
-"id": "a2ad3e89841f"
+"id": "a2ad3e89841f",
+"L": [
+"electronic-circuits",
+3
+]
 },
 {
 "w": "4",
@@ -2063,7 +2937,11 @@
 "w": "5",
 "t": "JFET frequency response",
 "k": "theoretical",
-"id": "87e02bb62ec6"
+"id": "87e02bb62ec6",
+"L": [
+"electronic-circuits",
+3
+]
 },
 {
 "w": "5",
@@ -2075,7 +2953,11 @@
 "w": "6",
 "t": "Power amplifier.",
 "k": "theoretical",
-"id": "e90e7568a199"
+"id": "e90e7568a199",
+"L": [
+"electronic-circuits",
+4
+]
 },
 {
 "w": "6",
@@ -2093,7 +2975,11 @@
 "w": "8",
 "t": "Series-Fed Class A Amplifier",
 "k": "theoretical",
-"id": "756b9fe41b23"
+"id": "756b9fe41b23",
+"L": [
+"electronic-circuits",
+4
+]
 },
 {
 "w": "8",
@@ -2105,7 +2991,11 @@
 "w": "9",
 "t": "Class B,C and D amplifiers",
 "k": "theoretical",
-"id": "4bb1c61d753c"
+"id": "4bb1c61d753c",
+"L": [
+"electronic-circuits",
+4
+]
 },
 {
 "w": "9",
@@ -2117,7 +3007,11 @@
 "w": "10",
 "t": "Feedback and Oscillator Circuits",
 "k": "theoretical",
-"id": "75e0c048fc56"
+"id": "75e0c048fc56",
+"L": [
+"electronic-circuits",
+5
+]
 },
 {
 "w": "10",
@@ -2129,49 +3023,87 @@
 "w": "11",
 "t": "PNPN and Other Devices",
 "k": "theoretical",
-"id": "2954980d791f"
+"id": "2954980d791f",
+"L": [
+"electronic-circuits",
+6
+]
 },
 {
 "w": "11",
 "t": "Lab 11: JFET characteristics",
 "k": "practical",
-"id": "6a1b7597cb7a"
+"id": "6a1b7597cb7a",
+"L": [
+"electronic-circuits",
+0
+]
 },
 {
 "w": "12",
 "t": "Lab12: JFET amplifier",
 "k": "practical",
-"id": "f9b82e67255e"
+"id": "f9b82e67255e",
+"L": [
+"electronic-circuits",
+2
+]
 },
 {
 "w": "12",
 "t": "Operational amplifier",
 "k": "theoretical",
-"id": "c96776a1d298"
+"id": "c96776a1d298",
+"L": [
+"electronic-circuits",
+7
+]
 },
 {
 "w": "13",
 "t": "Lab13: operational amplifier (part1)",
 "k": "practical",
-"id": "ac669b2afd20"
+"id": "ac669b2afd20",
+"L": [
+"electronic-circuits",
+7
+]
 },
 {
 "w": "13",
 "t": "Operational amplifier applications",
 "k": "theoretical",
-"id": "c118be85f894"
+"id": "c118be85f894",
+"L": [
+"electronic-circuits",
+7
+]
 },
 {
 "w": "14",
 "t": "Power Supplies Voltage Regulators",
 "k": "theoretical",
-"id": "a7110bdadc0d"
+"id": "a7110bdadc0d",
+"L": [
+"electronic-circuits",
+8
+]
 },
 {
 "w": "14",
 "t": "Lab14: operational amplifier (part 2)",
 "k": "practical",
-"id": "7ebe9254a982"
+"id": "7ebe9254a982",
+"L": [
+"electronic-circuits",
+7
+]
+}
+],
+"lessons": [
+{
+"id": "electronic-circuits",
+"title": "الدوائر الإلكترونية (الترانزستور الحقلي والمضخمات)"
 }
 ]
 },
@@ -2191,67 +3123,117 @@
 "w": "1–2",
 "t": "Introduction to Biomedical Sensors General concept and terminology, Sensor classification and calibration, static and dynamic characteristics, errors and uncertainty.",
 "k": "theoretical",
-"id": "4e494dd2a6de"
+"id": "4e494dd2a6de",
+"L": [
+"biomedical-sensors",
+0
+]
 },
 {
 "w": "1–2",
 "t": "Characteristics of various Biomedical sensors(Pulse sensor, Galvanic skin Response, Glucose sensor, EMG sensor).",
 "k": "practical",
-"id": "9852674ec9bd"
+"id": "9852674ec9bd",
+"L": [
+"biomedical-sensors",
+4
+]
 },
 {
 "w": "3–4",
 "t": "Measurement of Resistance, Inductance and Capacitance using bridge circuits.",
 "k": "practical",
-"id": "7446c6ca7229"
+"id": "7446c6ca7229",
+"L": [
+"biomedical-sensors",
+1
+]
 },
 {
 "w": "5–6",
 "t": "Reactance Variation and Electromagnetic Sensors Capacitive sensors, Inductive sensors, Electromagnetic sensors, signal conditioning for reactance variation sensors,",
 "k": "theoretical",
-"id": "1cacf2151939"
+"id": "1cacf2151939",
+"L": [
+"biomedical-sensors",
+2
+]
 },
 {
 "w": "5",
 "t": "Measurement of temperature using thermistor and RTD.",
 "k": "practical",
-"id": "02e0092c338c"
+"id": "02e0092c338c",
+"L": [
+"biomedical-sensors",
+1
+]
 },
 {
 "w": "6",
 "t": "Design of preamplifiers to acquire bio-signals along with impedance matching circuit using suitable ICs.",
 "k": "practical",
-"id": "492e5f792e92"
+"id": "492e5f792e92",
+"L": [
+"biomedical-sensors",
+3
+]
 },
 {
 "w": "7–8",
 "t": "Design of EEG, ECG amplifiers and Measurement of heart rate.",
 "k": "practical",
-"id": "7a3f04fd2291"
+"id": "7a3f04fd2291",
+"L": [
+"biomedical-sensors",
+3
+]
 },
 {
 "w": "9–10",
 "t": "Acquire and display electrical and biological biosignals on a computer using the appropriate hardware and software tools.",
 "k": "practical",
-"id": "eb0fabbf67a4"
+"id": "eb0fabbf67a4",
+"L": [
+"biomedical-sensors",
+4
+]
 },
 {
 "w": "11",
 "t": "e-Health Sensor Platform V2.0 using Arduino and Raspberry Pi.",
 "k": "practical",
-"id": "55d549fad58c"
+"id": "55d549fad58c",
+"L": [
+"biomedical-sensors",
+4
+]
 },
 {
 "w": "12",
 "t": "Measurement of respiration rate.",
 "k": "practical",
-"id": "8722ae818097"
+"id": "8722ae818097",
+"L": [
+"biomedical-sensors",
+4
+]
 },
 {
 "w": "14",
 "t": "Intelligent Sensors Definition, parameters, features, operating principle , main building blocks and applications.",
 "k": "theoretical",
-"id": "a60915a7394a"
+"id": "a60915a7394a",
+"L": [
+"biomedical-sensors",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "biomedical-sensors",
+"title": "المحولات والمتحسسات الطبية الحيوية"
 }
 ]
 },
@@ -2271,67 +3253,111 @@
 "w": "1",
 "t": "Fundamentals of Medical Instrumentation.",
 "k": "theoretical",
-"id": "3cb457eac541"
+"id": "3cb457eac541",
+"L": [
+"diagnostic-instruments",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to the Medical diagnostic instrumentation lab.",
 "k": "practical",
-"id": "2a515f918431"
+"id": "2a515f918431",
+"L": [
+"diagnostic-instruments",
+0
+]
 },
 {
 "w": "2",
 "t": "Bioelectric Signals and Electrodes, Physiological Transducers, Recording System.",
 "k": "theoretical",
-"id": "c00a94096ba3"
+"id": "c00a94096ba3",
+"L": [
+"diagnostic-instruments",
+1
+]
 },
 {
 "w": "2",
 "t": "Biomedical signals recorders (ECG)",
 "k": "practical",
-"id": "d5511763677d"
+"id": "d5511763677d",
+"L": [
+"diagnostic-instruments",
+2
+]
 },
 {
 "w": "3",
 "t": "Biomedical Recorders.(ECG, EMG,EEG,EOG,VCG,PCG,.......etc.).",
 "k": "theoretical",
-"id": "99ef7c507862"
+"id": "99ef7c507862",
+"L": [
+"diagnostic-instruments",
+2
+]
 },
 {
 "w": "3",
 "t": "Biomedical signals recorders (ECG)",
 "k": "practical",
-"id": "20a908bbdc7a"
+"id": "20a908bbdc7a",
+"L": [
+"diagnostic-instruments",
+2
+]
 },
 {
 "w": "4",
 "t": "Respiratory System Measurements, Respiration Monitoring and Apnea Detection, Oximeters.",
 "k": "theoretical",
-"id": "6b43512017fb"
+"id": "6b43512017fb",
+"L": [
+"diagnostic-instruments",
+3
+]
 },
 {
 "w": "4",
 "t": "Biomedical signals recorders (EMG, EEG , ERG, EOG).",
 "k": "practical",
-"id": "5e2589bd7412"
+"id": "5e2589bd7412",
+"L": [
+"diagnostic-instruments",
+2
+]
 },
 {
 "w": "5",
 "t": "Patient Monitoring Systems, Coronary Care Unit (CCU).",
 "k": "theoretical",
-"id": "bf06a0ff6dc9"
+"id": "bf06a0ff6dc9",
+"L": [
+"diagnostic-instruments",
+4
+]
 },
 {
 "w": "5",
 "t": "( Equipments for patient monitoring systems, CCU), and ambulatory monitoring instruments.",
 "k": "practical",
-"id": "f574ff35effb"
+"id": "f574ff35effb",
+"L": [
+"diagnostic-instruments",
+4
+]
 },
 {
 "w": "6",
 "t": "Arrhythmia and Ambulatory Monitoring Instruments.",
 "k": "theoretical",
-"id": "c446ad85d76b"
+"id": "c446ad85d76b",
+"L": [
+"diagnostic-instruments",
+5
+]
 },
 {
 "w": "6",
@@ -2361,61 +3387,101 @@
 "w": "10",
 "t": "Advanced Vision and Eye Testing Instruments",
 "k": "theoretical",
-"id": "1eec910ff9b0"
+"id": "1eec910ff9b0",
+"L": [
+"diagnostic-instruments",
+6
+]
 },
 {
 "w": "10",
 "t": "Advanced vision and eye testing instruments (Ophthalmoscopy, Retinoscopy, Ocular tonometry, Slit lamp, Optical coherence tomography,.....etc).",
 "k": "practical",
-"id": "e50823985b9e"
+"id": "e50823985b9e",
+"L": [
+"diagnostic-instruments",
+6
+]
 },
 {
 "w": "11",
 "t": "Pulmonary Function System.",
 "k": "theoretical",
-"id": "d5625cc8c09e"
+"id": "d5625cc8c09e",
+"L": [
+"diagnostic-instruments",
+7
+]
 },
 {
 "w": "11",
 "t": "Advanced vision and eye testing instruments (Ophthalmoscopy, Retinoscopy, Ocular tonometry, Slit lamp, Optical coherence tomography,.....etc).",
 "k": "practical",
-"id": "0ced694f6497"
+"id": "0ced694f6497",
+"L": [
+"diagnostic-instruments",
+6
+]
 },
 {
 "w": "12",
 "t": "Pulmonary Function System.",
 "k": "theoretical",
-"id": "9619c645ab93"
+"id": "9619c645ab93",
+"L": [
+"diagnostic-instruments",
+7
+]
 },
 {
 "w": "12",
 "t": "Pulmonary function testing equipments and machines (Spirometer, Body plethysmograph., Pulmonary gas analyzer, Gas-conditioning device, Blood gas analyzer, Silverman pneumotachometer, Pulse oximeter,.....etc).",
 "k": "practical",
-"id": "10ce32f43510"
+"id": "10ce32f43510",
+"L": [
+"diagnostic-instruments",
+7
+]
 },
 {
 "w": "13",
 "t": "Equipment for Diagnostic Audiology and Hearing Tests.",
 "k": "theoretical",
-"id": "0b7c185d6f96"
+"id": "0b7c185d6f96",
+"L": [
+"diagnostic-instruments",
+8
+]
 },
 {
 "w": "13",
 "t": "Equipments for diagnostic audiology (ABR, AOE, Audiometers, Tympanometer, Hearing aid fitting systems, Balance testing equipment..... etc).",
 "k": "practical",
-"id": "c6befaee7f1e"
+"id": "c6befaee7f1e",
+"L": [
+"diagnostic-instruments",
+8
+]
 },
 {
 "w": "14",
 "t": "Patient Safety, Regulations and Safety Measures.",
 "k": "theoretical",
-"id": "26cd4b23f954"
+"id": "26cd4b23f954",
+"L": [
+"diagnostic-instruments",
+9
+]
 },
 {
 "w": "14",
 "t": "Equipments for diagnostic audiology (ABR, AOE, Audiometers, Tympanometer, Hearing aid fitting systems, Balance testing equipment..... etc).",
 "k": "practical",
-"id": "7faa684c6f1f"
+"id": "7faa684c6f1f",
+"L": [
+"diagnostic-instruments",
+8
+]
 },
 {
 "w": "15",
@@ -2428,6 +3494,12 @@
 "t": "Final test.",
 "k": "practical",
 "id": "7e7a126c91a5"
+}
+],
+"lessons": [
+{
+"id": "diagnostic-instruments",
+"title": "أجهزة التشخيص الطبي 1 (القياسات الفسيولوجية)"
 }
 ]
 },
@@ -2449,6 +3521,16 @@
 "k": "practical",
 "id": "c51b6fe4310d"
 }
+],
+"lessons": [
+{
+"id": "communication-fundamentals",
+"title": "أساسيات الاتصالات (الإشارات والمرشحات)"
+},
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة"
+}
 ]
 },
 {
@@ -2467,91 +3549,157 @@
 "w": "1",
 "t": "General review in electrostatic",
 "k": "theoretical",
-"id": "126a5109a27f"
+"id": "126a5109a27f",
+"L": [
+"em-fields",
+0
+]
 },
 {
 "w": "1",
 "t": "General review in electrostatic",
 "k": "practical",
-"id": "a126e7d3f9c4"
+"id": "a126e7d3f9c4",
+"L": [
+"em-fields",
+0
+]
 },
 {
 "w": "2",
 "t": "Gauss's law",
 "k": "theoretical",
-"id": "36cbb5383610"
+"id": "36cbb5383610",
+"L": [
+"em-fields",
+1
+]
 },
 {
 "w": "2",
 "t": "Gauss's law",
 "k": "practical",
-"id": "b7e92b612821"
+"id": "b7e92b612821",
+"L": [
+"em-fields",
+1
+]
 },
 {
 "w": "3",
 "t": "Steady magnetic field",
 "k": "theoretical",
-"id": "d264ca30332d"
+"id": "d264ca30332d",
+"L": [
+"em-fields",
+2
+]
 },
 {
 "w": "3",
 "t": "Steady magnetic field",
 "k": "practical",
-"id": "ea034151250f"
+"id": "ea034151250f",
+"L": [
+"em-fields",
+2
+]
 },
 {
 "w": "4",
 "t": "Time varying magnetic field",
 "k": "theoretical",
-"id": "5af09e3bc8aa"
+"id": "5af09e3bc8aa",
+"L": [
+"em-fields",
+3
+]
 },
 {
 "w": "4",
 "t": "Time varying magnetic field",
 "k": "practical",
-"id": "2a2771879c0a"
+"id": "2a2771879c0a",
+"L": [
+"em-fields",
+3
+]
 },
 {
 "w": "5–6",
 "t": "Maxwell's equations",
 "k": "theoretical",
-"id": "d05f75785029"
+"id": "d05f75785029",
+"L": [
+"em-fields",
+4
+]
 },
 {
 "w": "5–6",
 "t": "Maxwell's equations",
 "k": "practical",
-"id": "54af902b8e10"
+"id": "54af902b8e10",
+"L": [
+"em-fields",
+4
+]
 },
 {
 "w": "7–8",
 "t": "Plane Wave Propagation and Reflection",
 "k": "practical",
-"id": "3e5c1c4a86ba"
+"id": "3e5c1c4a86ba",
+"L": [
+"em-fields",
+5
+]
 },
 {
 "w": "8",
 "t": "Plane Wave Propagation and Reflection",
 "k": "theoretical",
-"id": "4125837d3851"
+"id": "4125837d3851",
+"L": [
+"em-fields",
+5
+]
 },
 {
 "w": "9–11",
 "t": "Guided Waves",
 "k": "theoretical",
-"id": "01739653eb7f"
+"id": "01739653eb7f",
+"L": [
+"em-fields",
+6
+]
 },
 {
 "w": "12–13",
 "t": "Transmission lines",
 "k": "theoretical",
-"id": "b87c7a5f5d12"
+"id": "b87c7a5f5d12",
+"L": [
+"em-fields",
+7
+]
 },
 {
 "w": "14–15",
 "t": "Electromagnetic Radiation and Antennas Preparing for final exam",
 "k": "theoretical",
-"id": "cf213944823e"
+"id": "cf213944823e",
+"L": [
+"em-fields",
+8
+]
+}
+],
+"lessons": [
+{
+"id": "em-fields",
+"title": "المجالات الكهرومغناطيسية"
 }
 ]
 },
@@ -2641,7 +3789,11 @@
 "w": "4",
 "t": "Lab 4: SUB two data",
 "k": "practical",
-"id": "9f31edd4ff80"
+"id": "9f31edd4ff80",
+"L": [
+"microprocessors-8085",
+7
+]
 },
 {
 "w": "5",
@@ -2657,13 +3809,21 @@
 "w": "5",
 "t": "Lab 5: multiplication of two 8-bit data",
 "k": "practical",
-"id": "7118e72b29f8"
+"id": "7118e72b29f8",
+"L": [
+"microprocessors-8085",
+7
+]
 },
 {
 "w": "6",
 "t": "Lab 6: division of two 8-bit data",
 "k": "practical",
-"id": "73c81f8b87ae"
+"id": "73c81f8b87ae",
+"L": [
+"microprocessors-8085",
+7
+]
 },
 {
 "w": "6",
@@ -2807,13 +3967,21 @@
 "w": "1",
 "t": "Introducing history and philosophy of C and C++, How C++ adds object-oriented, concepts to the C language, How C++ adds generic programming concepts to the C language, Programming language standards, and the mechanics of creating a program.",
 "k": "theoretical",
-"id": "963de6179b0d"
+"id": "963de6179b0d",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction, C++ Environment.",
 "k": "practical",
-"id": "cf5b494fb7b5"
+"id": "cf5b494fb7b5",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "2",
@@ -2849,85 +4017,143 @@
 "w": "1",
 "t": "Introduction to Modern Imaging Systems.",
 "k": "theoretical",
-"id": "4ad6c7b182a7"
+"id": "4ad6c7b182a7",
+"L": [
+"medical-imaging",
+0
+]
 },
 {
 "w": "1",
 "t": "X-ray Machines and Digital Radiography.",
 "k": "practical",
-"id": "88f0b558ded9"
+"id": "88f0b558ded9",
+"L": [
+"medical-imaging",
+1
+]
 },
 {
 "w": "2",
 "t": "X-ray Machines and Digital Radiography.",
 "k": "theoretical",
-"id": "c75f84abf1b9"
+"id": "c75f84abf1b9",
+"L": [
+"medical-imaging",
+1
+]
 },
 {
 "w": "2",
 "t": "X-ray Machines and Digital Radiography.",
 "k": "practical",
-"id": "9ba3ae053f38"
+"id": "9ba3ae053f38",
+"L": [
+"medical-imaging",
+1
+]
 },
 {
 "w": "3",
 "t": "X-ray Machines and Digital Radiography.",
 "k": "theoretical",
-"id": "f9fe1bc1a27f"
+"id": "f9fe1bc1a27f",
+"L": [
+"medical-imaging",
+1
+]
 },
 {
 "w": "4",
 "t": "X-ray Computed Tomography.",
 "k": "theoretical",
-"id": "616d727c8087"
+"id": "616d727c8087",
+"L": [
+"medical-imaging",
+2
+]
 },
 {
 "w": "5",
 "t": "X-ray Computed Tomography, Electrical Impedance Tomography.",
 "k": "theoretical",
-"id": "ba4ca76e9e39"
+"id": "ba4ca76e9e39",
+"L": [
+"medical-imaging",
+2
+]
 },
 {
 "w": "6",
 "t": "Magnetic Resonance Imaging System.",
 "k": "theoretical",
-"id": "0955eaf65e6c"
+"id": "0955eaf65e6c",
+"L": [
+"medical-imaging",
+3
+]
 },
 {
 "w": "10",
 "t": "Modern Ultrasound Imaging Systems.",
 "k": "theoretical",
-"id": "e3690973a157"
+"id": "e3690973a157",
+"L": [
+"medical-imaging",
+4
+]
 },
 {
 "w": "11",
 "t": "Thermal Imaging Systems.",
 "k": "theoretical",
-"id": "16d238346d09"
+"id": "16d238346d09",
+"L": [
+"medical-imaging",
+5
+]
 },
 {
 "w": "12",
 "t": "Magnetic Resonance Microscopy, Medical Applications of Virtual Reality Technology.",
 "k": "theoretical",
-"id": "84fe73c1fdbc"
+"id": "84fe73c1fdbc",
+"L": [
+"medical-imaging",
+6
+]
 },
 {
 "w": "13",
 "t": "Biomedical Telemetry.",
 "k": "theoretical",
-"id": "71ee8e3dbd31"
+"id": "71ee8e3dbd31",
+"L": [
+"medical-imaging",
+7
+]
 },
 {
 "w": "14",
 "t": "Telemedicine Technology.",
 "k": "theoretical",
-"id": "d908836525af"
+"id": "d908836525af",
+"L": [
+"medical-imaging",
+7
+]
 },
 {
 "w": "15",
 "t": "Recap and Final Assessments: Review of the Entire Syllabus, Preparing for final exam",
 "k": "theoretical",
 "id": "86bc6cd08e15"
+}
+],
+"lessons": [
+{
+"id": "medical-imaging",
+"title": "أجهزة التشخيص الطبي 2 (أنظمة التصوير)"
 }
 ]
 },
@@ -2947,7 +4173,11 @@
 "w": "1",
 "t": "Noise in Communication Systems",
 "k": "theoretical",
-"id": "da72a0fc3ed8"
+"id": "da72a0fc3ed8",
+"L": [
+"medical-communications",
+0
+]
 },
 {
 "w": "1–2",
@@ -2959,7 +4189,11 @@
 "w": "2–3",
 "t": "Sampling, PAM, PWM, PPM, and PCM",
 "k": "theoretical",
-"id": "46593fa16531"
+"id": "46593fa16531",
+"L": [
+"medical-communications",
+1
+]
 },
 {
 "w": "3",
@@ -2971,7 +4205,11 @@
 "w": "4–5",
 "t": "Digital Modulation Techniques",
 "k": "theoretical",
-"id": "c32daf03a22b"
+"id": "c32daf03a22b",
+"L": [
+"medical-communications",
+2
+]
 },
 {
 "w": "4",
@@ -2983,91 +4221,157 @@
 "w": "5",
 "t": "PAM",
 "k": "practical",
-"id": "0eb03d78b557"
+"id": "0eb03d78b557",
+"L": [
+"medical-communications",
+1
+]
 },
 {
 "w": "6",
 "t": "Spread Spectrum Systems",
 "k": "theoretical",
-"id": "2779ad7001c5"
+"id": "2779ad7001c5",
+"L": [
+"medical-communications",
+3
+]
 },
 {
 "w": "6",
 "t": "PWM",
 "k": "practical",
-"id": "285a3d97eedd"
+"id": "285a3d97eedd",
+"L": [
+"medical-communications",
+1
+]
 },
 {
 "w": "7",
 "t": "PPM",
 "k": "practical",
-"id": "b59119c27702"
+"id": "b59119c27702",
+"L": [
+"medical-communications",
+1
+]
 },
 {
 "w": "8",
 "t": "ASK",
 "k": "practical",
-"id": "a0b86b372a07"
+"id": "a0b86b372a07",
+"L": [
+"medical-communications",
+2
+]
 },
 {
 "w": "8",
 "t": "Wireless Sensor Network",
 "k": "theoretical",
-"id": "b7caf182f845"
+"id": "b7caf182f845",
+"L": [
+"medical-communications",
+4
+]
 },
 {
 "w": "9–10",
 "t": "Biomedical Sensor Network",
 "k": "theoretical",
-"id": "8bde6bb65dfc"
+"id": "8bde6bb65dfc",
+"L": [
+"medical-communications",
+5
+]
 },
 {
 "w": "9",
 "t": "FSK",
 "k": "practical",
-"id": "5008b5b44469"
+"id": "5008b5b44469",
+"L": [
+"medical-communications",
+2
+]
 },
 {
 "w": "10",
 "t": "PWM",
 "k": "practical",
-"id": "9de117f84d65"
+"id": "9de117f84d65",
+"L": [
+"medical-communications",
+1
+]
 },
 {
 "w": "11–12",
 "t": "Mobile Communication (3G/4G)",
 "k": "theoretical",
-"id": "cfcbee5272a3"
+"id": "cfcbee5272a3",
+"L": [
+"medical-communications",
+6
+]
 },
 {
 "w": "11",
 "t": "BPSK",
 "k": "practical",
-"id": "20db661b0e43"
+"id": "20db661b0e43",
+"L": [
+"medical-communications",
+2
+]
 },
 {
 "w": "12",
 "t": "Biomedical Sensor Network",
 "k": "practical",
-"id": "c12eae743251"
+"id": "c12eae743251",
+"L": [
+"medical-communications",
+5
+]
 },
 {
 "w": "13",
 "t": "Telemedicine and Health care Systems",
 "k": "theoretical",
-"id": "6487067d05bd"
+"id": "6487067d05bd",
+"L": [
+"medical-communications",
+7
+]
 },
 {
 "w": "13",
 "t": "Telemedicine and Health care Systems",
 "k": "practical",
-"id": "d3c889bac8e6"
+"id": "d3c889bac8e6",
+"L": [
+"medical-communications",
+7
+]
 },
 {
 "w": "14",
 "t": "IoT in Medical Applications",
 "k": "practical",
 "id": "263c8a7afaac"
+}
+],
+"lessons": [
+{
+"id": "analog-communications",
+"title": "الاتصالات التناظرية"
+},
+{
+"id": "medical-communications",
+"title": "أنظمة الاتصالات الطبية"
 }
 ]
 },
@@ -3087,169 +4391,287 @@
 "w": "1",
 "t": "Introduction to power electronics. Lect.1and 1a",
 "k": "theoretical",
-"id": "cb98558fb73e"
+"id": "cb98558fb73e",
+"L": [
+"power-electronics",
+0
+]
 },
 {
 "w": "1",
 "t": "Uncontrolled Resistive Half Wave Rectifier with Load .",
 "k": "practical",
-"id": "aec2c7d625f9"
+"id": "aec2c7d625f9",
+"L": [
+"power-electronics",
+3
+]
 },
 {
 "w": "2",
 "t": "Switching devices, power & control device",
 "k": "theoretical",
-"id": "e5ec5eed4c4e"
+"id": "e5ec5eed4c4e",
+"L": [
+"power-electronics",
+1
+]
 },
 {
 "w": "2",
 "t": "Controlled Half Wave Rectifier with Resistive Load .",
 "k": "practical",
-"id": "3ebdd1e22510"
+"id": "3ebdd1e22510",
+"L": [
+"power-electronics",
+3
+]
 },
 {
 "w": "3",
 "t": "Types and characteristic, rating (diode, transistor ...).",
 "k": "theoretical",
-"id": "731037633cb6"
+"id": "731037633cb6",
+"L": [
+"power-electronics",
+1
+]
 },
 {
 "w": "3",
 "t": "Controlled Half Wave Rectifier with Inductive Load .",
 "k": "practical",
-"id": "b7cbba81fda6"
+"id": "b7cbba81fda6",
+"L": [
+"power-electronics",
+3
+]
 },
 {
 "w": "4",
 "t": "Methods of turning – on & turning – off.",
 "k": "theoretical",
-"id": "cb886b301439"
+"id": "cb886b301439",
+"L": [
+"power-electronics",
+2
+]
 },
 {
 "w": "4",
 "t": "Single Phase Full Wave Rectifier (Bridge) /Part I.",
 "k": "practical",
-"id": "2e4b5ac7a6df"
+"id": "2e4b5ac7a6df",
+"L": [
+"power-electronics",
+3
+]
 },
 {
 "w": "5",
 "t": "Protection of power devices.",
 "k": "theoretical",
-"id": "068f4ebcf651"
+"id": "068f4ebcf651",
+"L": [
+"power-electronics",
+2
+]
 },
 {
 "w": "5",
 "t": "Single Phase Full Wave Rectifier (Bridge) /Part II.",
 "k": "practical",
-"id": "39a016141753"
+"id": "39a016141753",
+"L": [
+"power-electronics",
+3
+]
 },
 {
 "w": "6",
 "t": "Triggering & base drive circuits. Controlled rectifiers, 1 – phase",
 "k": "theoretical",
-"id": "0eab61497ac0"
+"id": "0eab61497ac0",
+"L": [
+"power-electronics",
+3
+]
 },
 {
 "w": "6",
 "t": "Three Phase Half Wave Rectifier.",
 "k": "practical",
-"id": "761fc522c968"
+"id": "761fc522c968",
+"L": [
+"power-electronics",
+3
+]
 },
 {
 "w": "7",
 "t": "Three Phase Full Wave Rectifier.",
 "k": "practical",
-"id": "fd5e81659512"
+"id": "fd5e81659512",
+"L": [
+"power-electronics",
+4
+]
 },
 {
 "w": "8",
 "t": "Controlled Rectifier 3 – phase circuits",
 "k": "theoretical",
-"id": "add8b983d274"
+"id": "add8b983d274",
+"L": [
+"power-electronics",
+4
+]
 },
 {
 "w": "8",
 "t": "Single Phase Half Bridge Inverter/ Part 1.",
 "k": "practical",
-"id": "4f1a19e86d44"
+"id": "4f1a19e86d44",
+"L": [
+"power-electronics",
+7
+]
 },
 {
 "w": "9",
 "t": "Half – wave & full – wave circuits3 phase Rectifiers.",
 "k": "theoretical",
-"id": "580eb4acb2b6"
+"id": "580eb4acb2b6",
+"L": [
+"power-electronics",
+4
+]
 },
 {
 "w": "9",
 "t": "Single Phase Half Bridge Inverter/ Part 2.",
 "k": "practical",
-"id": "27449a5cffbc"
+"id": "27449a5cffbc",
+"L": [
+"power-electronics",
+7
+]
 },
 {
 "w": "10",
 "t": "D.C choppers; step – up & step – down choppers",
 "k": "theoretical",
-"id": "b72656ddca09"
+"id": "b72656ddca09",
+"L": [
+"power-electronics",
+5
+]
 },
 {
 "w": "10",
 "t": "Single Phase Full Bridge Inverter.",
 "k": "practical",
-"id": "d62850a475f2"
+"id": "d62850a475f2",
+"L": [
+"power-electronics",
+7
+]
 },
 {
 "w": "11",
 "t": "A.C phase controllers.",
 "k": "theoretical",
-"id": "2062c84d0658"
+"id": "2062c84d0658",
+"L": [
+"power-electronics",
+6
+]
 },
 {
 "w": "11",
 "t": "Single-Phase Half Wave AC Voltage Controller.",
 "k": "practical",
-"id": "6fdfe5fae7fd"
+"id": "6fdfe5fae7fd",
+"L": [
+"power-electronics",
+6
+]
 },
 {
 "w": "12",
 "t": "Invertors, 1 – phase & 3 – phase bridges",
 "k": "theoretical",
-"id": "15355f0280f4"
+"id": "15355f0280f4",
+"L": [
+"power-electronics",
+4
+]
 },
 {
 "w": "12",
 "t": "Single-Phase Full wave AC Voltage Controller.",
 "k": "practical",
-"id": "7bf1b476a3ad"
+"id": "7bf1b476a3ad",
+"L": [
+"power-electronics",
+6
+]
 },
 {
 "w": "13",
 "t": "Some applications: a – uninterruptible power supply UPS).",
 "k": "theoretical",
-"id": "d5750d7b5354"
+"id": "d5750d7b5354",
+"L": [
+"power-electronics",
+8
+]
 },
 {
 "w": "13",
 "t": "Step-Down DC Chopper.",
 "k": "practical",
-"id": "bcc2deeae4ff"
+"id": "bcc2deeae4ff",
+"L": [
+"power-electronics",
+5
+]
 },
 {
 "w": "14",
 "t": "switching mode power supply (SMPS)",
 "k": "theoretical",
-"id": "f4388d32782b"
+"id": "f4388d32782b",
+"L": [
+"power-electronics",
+8
+]
 },
 {
 "w": "14",
 "t": "Step-Down DC Chopper.",
 "k": "practical",
-"id": "7f553f61e5a7"
+"id": "7f553f61e5a7",
+"L": [
+"power-electronics",
+5
+]
 },
 {
 "w": "15",
 "t": "Application of power Electronics in medical instruments Preparatory week before the final Exam",
 "k": "theoretical",
-"id": "617d217fc9f5"
+"id": "617d217fc9f5",
+"L": [
+"power-electronics",
+8
+]
+}
+],
+"lessons": [
+{
+"id": "power-electronics",
+"title": "إلكترونيات القدرة"
 }
 ]
 },
@@ -3281,85 +4703,141 @@
 "w": "2",
 "t": "Regulated power supplies (Rectification)",
 "k": "theoretical",
-"id": "64d5aa8c2be1"
+"id": "64d5aa8c2be1",
+"L": [
+"electronic-circuits",
+8
+]
 },
 {
 "w": "2",
 "t": "Half-wave rectifier circuits",
 "k": "practical",
-"id": "64121b61db6f"
+"id": "64121b61db6f",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "3",
 "t": "Regulated power supplies (Filtration)",
 "k": "theoretical",
-"id": "e91922f5a636"
+"id": "e91922f5a636",
+"L": [
+"electronic-circuits",
+8
+]
 },
 {
 "w": "3",
 "t": "full-wave rectifier circuits",
 "k": "practical",
-"id": "43f1e0efc6bd"
+"id": "43f1e0efc6bd",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "4",
 "t": "Regulated power supplies (Regulation)",
 "k": "theoretical",
-"id": "432a398ac36e"
+"id": "432a398ac36e",
+"L": [
+"electronic-circuits",
+8
+]
 },
 {
 "w": "4",
 "t": "Designing capacitor filters for power supplies",
 "k": "practical",
-"id": "781609b31083"
+"id": "781609b31083",
+"L": [
+"electronic-circuits",
+8
+]
 },
 {
 "w": "5",
 "t": "Clippers",
 "k": "theoretical",
-"id": "7e4d1abce4ae"
+"id": "7e4d1abce4ae",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "5",
 "t": "Building and testing voltage regulation circuits (Zener stages)",
 "k": "practical",
-"id": "6bcd3e8e1958"
+"id": "6bcd3e8e1958",
+"L": [
+"electronic-circuits",
+8
+]
 },
 {
 "w": "6",
 "t": "Building and testing voltage regulation circuits (IC Regulators)",
 "k": "practical",
-"id": "5fa75e657779"
+"id": "5fa75e657779",
+"L": [
+"electronic-circuits",
+8
+]
 },
 {
 "w": "6",
 "t": "Clampers Operations amplifiers OP-AMP applications",
 "k": "theoretical",
-"id": "f9df9302508c"
+"id": "f9df9302508c",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "7",
 "t": "Implementing and testing diode clipping circuits (negative and positive clippers)",
 "k": "practical",
-"id": "4c8fab2ecf8f"
+"id": "4c8fab2ecf8f",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "8",
 "t": "OP-AMP applications",
 "k": "theoretical",
-"id": "ba28c54a6826"
+"id": "ba28c54a6826",
+"L": [
+"electronic-circuits",
+7
+]
 },
 {
 "w": "8",
 "t": "Implementing and testing diode clipping circuits (Full-wave Clippers)",
 "k": "practical",
-"id": "168df2a74044"
+"id": "168df2a74044",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "9",
 "t": "Active filters (LPF and HPF)",
 "k": "theoretical",
-"id": "681de0f3a99b"
+"id": "681de0f3a99b",
+"L": [
+"communication-fundamentals",
+8
+]
 },
 {
 "w": "9",
@@ -3371,55 +4849,91 @@
 "w": "10",
 "t": "Active filters (BPF and BSF)",
 "k": "theoretical",
-"id": "9d4f6b1647b3"
+"id": "9d4f6b1647b3",
+"L": [
+"communication-fundamentals",
+8
+]
 },
 {
 "w": "10",
 "t": "Constructing and testing operational amplifier circuits (Inverting and non-Inverting Op-Amp)",
 "k": "practical",
-"id": "1a1d3d5fbd66"
+"id": "1a1d3d5fbd66",
+"L": [
+"electronic-circuits",
+7
+]
 },
 {
 "w": "11",
 "t": "Passive filters (LPF and HPF)",
 "k": "theoretical",
-"id": "92acf7dff06d"
+"id": "92acf7dff06d",
+"L": [
+"communication-fundamentals",
+6
+]
 },
 {
 "w": "11",
 "t": "Constructing and testing operational amplifier circuits (Comparator Op-Amp)",
 "k": "practical",
-"id": "ae5b733aa2d6"
+"id": "ae5b733aa2d6",
+"L": [
+"electronic-circuits",
+7
+]
 },
 {
 "w": "12",
 "t": "Passive filters (BPF and BSF)",
 "k": "theoretical",
-"id": "05672b7cab72"
+"id": "05672b7cab72",
+"L": [
+"communication-fundamentals",
+6
+]
 },
 {
 "w": "12",
 "t": "Constructing and testing operational amplifier circuits (Integrator and Differentiator)",
 "k": "practical",
-"id": "ea4acb1df79b"
+"id": "ea4acb1df79b",
+"L": [
+"electronic-circuits",
+7
+]
 },
 {
 "w": "13",
 "t": "Analog to digital conversion (ADC)",
 "k": "theoretical",
-"id": "184f2ec1ec6e"
+"id": "184f2ec1ec6e",
+"L": [
+"digital-systems",
+9
+]
 },
 {
 "w": "13",
 "t": "Filters (LPF and HPF)",
 "k": "practical",
-"id": "1a8dd7c37b31"
+"id": "1a8dd7c37b31",
+"L": [
+"communication-fundamentals",
+6
+]
 },
 {
 "w": "14",
 "t": "Digital to analog conversion (DAC)",
 "k": "theoretical",
-"id": "70f4947a5fc8"
+"id": "70f4947a5fc8",
+"L": [
+"digital-systems",
+10
+]
 },
 {
 "w": "14",
@@ -3432,6 +4946,24 @@
 "t": "Practical applications Preparatory week before the final Exam",
 "k": "theoretical",
 "id": "0797e21f869d"
+}
+],
+"lessons": [
+{
+"id": "digital-systems",
+"title": "الأنظمة الرقمية (الدوائر التتابعية والمحولات)"
+},
+{
+"id": "communication-fundamentals",
+"title": "أساسيات الاتصالات (الإشارات والمرشحات)"
+},
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)"
+},
+{
+"id": "electronic-circuits",
+"title": "الدوائر الإلكترونية (الترانزستور الحقلي والمضخمات)"
 }
 ]
 }
