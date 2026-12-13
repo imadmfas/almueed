@@ -21,91 +21,153 @@
 "w": "1",
 "t": "مقدمة في الإدارة إ",
 "k": "theoretical",
-"id": "aadeb5f4a77e"
+"id": "aadeb5f4a77e",
+"L": [
+"principles-management",
+0
+]
 },
 {
 "w": "2",
 "t": "تطور الفكر الإداري",
 "k": "theoretical",
-"id": "7ca608b63ee8"
+"id": "7ca608b63ee8",
+"L": [
+"principles-management",
+0
+]
 },
 {
 "w": "3",
 "t": "التخطيط",
 "k": "theoretical",
-"id": "c660cd9737c5"
+"id": "c660cd9737c5",
+"L": [
+"principles-management",
+1
+]
 },
 {
 "w": "4",
 "t": "التنظيم",
 "k": "theoretical",
-"id": "fc03d15683bb"
+"id": "fc03d15683bb",
+"L": [
+"principles-management",
+3
+]
 },
 {
 "w": "5",
 "t": "القيادة",
 "k": "theoretical",
-"id": "877ff42f09f8"
+"id": "877ff42f09f8",
+"L": [
+"principles-management",
+4
+]
 },
 {
 "w": "6",
 "t": "اتخاذ القرار",
 "k": "theoretical",
-"id": "4764f90599ae"
+"id": "4764f90599ae",
+"L": [
+"principles-management",
+2
+]
 },
 {
 "w": "7",
 "t": "التحكم إ",
 "k": "theoretical",
-"id": "ef36c09c4622"
+"id": "ef36c09c4622",
+"L": [
+"principles-management",
+4
+]
 },
 {
 "w": "8",
 "t": "القيادة الإدارية",
 "k": "theoretical",
-"id": "a36dcac10351"
+"id": "a36dcac10351",
+"L": [
+"principles-management",
+4
+]
 },
 {
 "w": "9",
 "t": "البيئة الداخلية",
 "k": "theoretical",
-"id": "26fb7ccaf4e6"
+"id": "26fb7ccaf4e6",
+"L": [
+"principles-management",
+4
+]
 },
 {
 "w": "10",
 "t": "البيئة الخارجية",
 "k": "theoretical",
-"id": "2552481fa561"
+"id": "2552481fa561",
+"L": [
+"principles-management",
+4
+]
 },
 {
 "w": "11",
 "t": "إدارة الوقت",
 "k": "theoretical",
-"id": "b0203afa60eb"
+"id": "b0203afa60eb",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "12",
 "t": "إدارة الجودة",
 "k": "theoretical",
-"id": "9c546d004a00"
+"id": "9c546d004a00",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "13",
 "t": "ثقافة المنظمة",
 "k": "theoretical",
-"id": "dad56fa7c0b8"
+"id": "dad56fa7c0b8",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "14",
 "t": "إدارة التغيير",
 "k": "theoretical",
-"id": "787a00ab5f54"
+"id": "787a00ab5f54",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "15",
 "t": "أسبوع التحضير ل المتحان النهائي",
 "k": "theoretical",
 "id": "beb44e49a9b6"
+}
+],
+"lessons": [
+{
+"id": "principles-management",
+"title": "مبادئ الإدارة"
 }
 ]
 },
@@ -125,85 +187,147 @@
 "w": "1",
 "t": "▪ Concept of Economic",
 "k": "theoretical",
-"id": "e88ec3c16cf4"
+"id": "e88ec3c16cf4",
+"L": [
+"economics-public-finance",
+0
+]
 },
 {
 "w": "2",
 "t": "▪ Definitions of Economic",
 "k": "theoretical",
-"id": "aa897f7afa70"
+"id": "aa897f7afa70",
+"L": [
+"economics-public-finance",
+0
+]
 },
 {
 "w": "3",
 "t": "▪ Microeconomics",
 "k": "theoretical",
-"id": "a691c20fccda"
+"id": "a691c20fccda",
+"L": [
+"economics-public-finance",
+0
+]
 },
 {
 "w": "4",
 "t": "▪ Macroeconomics",
 "k": "theoretical",
-"id": "ca260782249e"
+"id": "ca260782249e",
+"L": [
+"economics-public-finance",
+3
+]
 },
 {
 "w": "5",
 "t": "▪ Economic theory",
 "k": "theoretical",
-"id": "12edf321c92a"
+"id": "12edf321c92a",
+"L": [
+"economics-public-finance",
+0
+]
 },
 {
 "w": "6",
 "t": "▪ Positive economics",
 "k": "theoretical",
-"id": "e7f415b1d775"
+"id": "e7f415b1d775",
+"L": [
+"economics-public-finance",
+0
+]
 },
 {
 "w": "7",
 "t": "▪ Economic laws",
 "k": "theoretical",
-"id": "11c40bb4255a"
+"id": "11c40bb4255a",
+"L": [
+"economics-public-finance",
+0
+]
 },
 {
 "w": "8",
 "t": "▪ Applied economics",
 "k": "theoretical",
-"id": "8251ff3efc08"
+"id": "8251ff3efc08",
+"L": [
+"economics-public-finance",
+0
+]
 },
 {
 "w": "9",
 "t": "▪ Economizing Problem",
 "k": "theoretical",
-"id": "330ff14e6ed6"
+"id": "330ff14e6ed6",
+"L": [
+"economics-public-finance",
+0
+]
 },
 {
 "w": "10",
 "t": "▪ Types of Unemployment",
 "k": "theoretical",
-"id": "5548c9281f5e"
+"id": "5548c9281f5e",
+"L": [
+"economics-public-finance",
+4
+]
 },
 {
 "w": "11",
 "t": "yp p y ▪ Unemployment and Growth",
 "k": "theoretical",
-"id": "d09314531ecd"
+"id": "d09314531ecd",
+"L": [
+"economics-public-finance",
+4
+]
 },
 {
 "w": "12",
 "t": "▪ Income Accounting",
 "k": "theoretical",
-"id": "7cd34fc0d84d"
+"id": "7cd34fc0d84d",
+"L": [
+"economics-public-finance",
+3
+]
 },
 {
 "w": "13",
 "t": "▪ Demand",
 "k": "theoretical",
-"id": "64e92631395b"
+"id": "64e92631395b",
+"L": [
+"economics-public-finance",
+1
+]
 },
 {
 "w": "14",
 "t": "▪ Supply",
 "k": "theoretical",
-"id": "d7dfad05846c"
+"id": "d7dfad05846c",
+"L": [
+"economics-public-finance",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "economics-public-finance",
+"title": "مبادئ الاقتصاد والمالية العامة"
 }
 ]
 },
@@ -235,7 +359,11 @@
 "w": "3",
 "t": "المبحث الاول : ما هي السلسة الزمنية المبحث الثاني : العناصر المكونة للسلسلة الزمنية الاتجاه العام ، التغيرات الموسمية التغيرات الدورية ، التغيرات العرضية",
 "k": "theoretical",
-"id": "b64819f07d24"
+"id": "b64819f07d24",
+"L": [
+"economics-public-finance",
+1
+]
 },
 {
 "w": "4",
@@ -259,13 +387,27 @@
 "w": "7",
 "t": "المبحث السادس : قياس أثر التغيرات الدورية والعرضية",
 "k": "theoretical",
-"id": "f53c68e4b4e7"
+"id": "f53c68e4b4e7",
+"L": [
+"economics-public-finance",
+1
+]
 },
 {
 "w": "8",
 "t": "المبحث الأول : مفهوم الرقم القياسي وفوائد استخدامه",
 "k": "theoretical",
 "id": "3ff8b6b2456f"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
+},
+{
+"id": "economics-public-finance",
+"title": "مبادئ الاقتصاد والمالية العامة"
 }
 ]
 }

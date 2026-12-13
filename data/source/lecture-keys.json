@@ -20,7 +20,8 @@
    "derivative",
    "rules",
    "definition as limit",
-   "function-derivative"
+   "function-derivative",
+   "المشتقات"
   ],
   [
    "implicit",
@@ -42,12 +43,15 @@
    "substitution",
    "by parts",
    "integration methods",
-   "introduction to integration"
+   "introduction to integration",
+   "التكامالت",
+   "تكامل"
   ],
   [
    "trigonometric functions",
    "trigonometric substitution",
-   "involving trigonometric"
+   "involving trigonometric",
+   "المثلثية"
   ],
   [
    "partial fractions",
@@ -92,13 +96,16 @@
    "multiplication of matrices",
    "equality of matrices",
    "matrices and its operations",
-   "matrix"
+   "matrix",
+   "المصفوفات"
   ],
   [
    "determinant",
    "inverse",
    "nonsingular",
-   "determinants"
+   "determinants",
+   "معكوس",
+   "المحدد"
   ],
   [
    "linear equations",
@@ -106,7 +113,9 @@
    "row operations",
    "echelon",
    "rank",
-   "augmented"
+   "augmented",
+   "المعادالت الخطية",
+   "أنظمة المعادالت"
   ],
   [
    "gaussian",
@@ -555,7 +564,14 @@
    "graphical",
    "frequency",
    "central tendency",
-   "dispersion"
+   "dispersion",
+   "علم الاحصاء",
+   "تبويب البيانات",
+   "العرض البياني",
+   "النزعة المركزية",
+   "الوسيط",
+   "التشتت",
+   "الانحراف"
   ],
   [
    "relationship modelling",
@@ -3555,7 +3571,10 @@
   [
    "sequences",
    "infinite series",
-   "convergence & divergence"
+   "convergence & divergence",
+   "المتتاليات",
+   "المتسلسالت",
+   "المتتالية"
   ],
   [
    "power series"
@@ -3655,7 +3674,9 @@
    "definition of computer",
    "computer ports",
    "desktop components",
-   "keyboard"
+   "keyboard",
+   "windows",
+   "control panal"
   ],
   [
    "software types",
@@ -3667,9 +3688,13 @@
    "spss"
   ],
   [
-   "computer networks"
+   "computer networks",
+   "الانترنت",
+   "البريد الالكتروني"
   ],
-  [],
+  [
+   "اخالقيات الحاسوب"
+  ],
   [
    "microsoft office",
    "word, excel",
@@ -3688,7 +3713,11 @@
    "power point",
    "pictures",
    "writing and formatting",
-   "data"
+   "data",
+   "microsoft word",
+   "access",
+   "power point",
+   "اكسل"
   ]
  ],
  "english": [
@@ -3712,7 +3741,22 @@
    "reading texts",
    "speaking",
    "vocabulary",
-   "writing pattern"
+   "writing pattern",
+   "basic english terms",
+   "terms in management",
+   "terms in accounting",
+   "readings",
+   "accounting definition",
+   "accounting as position",
+   "accounting concept",
+   "accounting theory",
+   "accounting princip",
+   "المصتلحات",
+   "قراءات",
+   "تعريف المحاسبة",
+   "المحاسبة كمهنة",
+   "مفهوم المحاسبة",
+   "الفروض والمبادئ"
   ]
  ],
  "medical-bacteriology": [
@@ -4208,7 +4252,10 @@
    "مفهوم حقوق الانسان",
    "تعريف الحق",
    "الحق و الحرية",
-   "مراحل تطور حقوق"
+   "مراحل تطور حقوق",
+   "حقوق الانسان",
+   "المواثيق",
+   "ضمانات"
   ],
   [],
   [],
@@ -4218,6 +4265,233 @@
    "الديمقراطية",
    "الديمقراطي",
    "الاستفتاء"
+  ]
+ ],
+ "intermediate-accounting": [
+  [
+   "الحسابات الختامية",
+   "كشممف الدخل",
+   "الدخل"
+  ],
+  [
+   "توزيع الارباح",
+   "المركز المالي"
+  ],
+  [
+   "ورقة العمل",
+   "التسمويقات"
+  ],
+  [
+   "النقمممديمممة",
+   "كشف البنك",
+   "مطمممابقمممة"
+  ],
+  [
+   "بيع الموجودات",
+   "استبدال الموجودات",
+   "بيع الم"
+  ]
+ ],
+ "company-accounting": [
+  [
+   "تكوين شركات",
+   "حصص الشركا",
+   "حصص عينية",
+   "حصص نقدية",
+   "تسمية شركات"
+  ],
+  [
+   "التوزيع",
+   "توزيع الارباح",
+   "مرتبات",
+   "مسحوبات",
+   "التأمين على حياة",
+   "الحسابات الختامية"
+  ],
+  [
+   "انضمام شريك",
+   "شهرة المحل",
+   "زيادة رأ المال",
+   "اتفاق الشركا"
+  ],
+  [
+   "انفصال شريك",
+   "التسديد الى الشريك",
+   "التصفية"
+  ],
+  [
+   "المساهمة",
+   "الاسهم",
+   "الاكتتاب"
+  ]
+ ],
+ "auditing": [
+  [
+   "نشأة التدقيق",
+   "انواع التدقيق",
+   "الداخلي والخارجي"
+  ],
+  [
+   "الاخطا",
+   "الغش",
+   "الرقابة الداخلية"
+  ],
+  [
+   "صفات",
+   "ادلة الاثبات",
+   "برنامج التدقيق",
+   "حظات المدقق"
+  ],
+  [
+   "تقرير المدقق",
+   "العمليات النقدية",
+   "المصروفات النقدية",
+   "الاصول الثابتة",
+   "التشغيل الال"
+  ]
+ ],
+ "unified-accounting-system": [
+  [
+   "النظام المحاسبي الموحد"
+  ],
+  [
+   "الشراء من السوق الحارجي",
+   "الانشاء",
+   "الهدايا",
+   "تصنيع الموجودات",
+   "شطب وبيع",
+   "سجالت الجهة",
+   "المصروفات الايرادية"
+  ],
+  [
+   "مخزون",
+   "القرو",
+   "الاستثمارات الماليه",
+   "الاسهم والسندات"
+  ],
+  [
+   "الايرادات المستحقه",
+   "المصاريف المستحقة",
+   "السلف",
+   "رأ المال",
+   "الاندثار",
+   "الرواتب",
+   "التعويض"
+  ]
+ ],
+ "government-specialized-accounting": [
+  [
+   "الموازنة",
+   "المحاسبي الحك",
+   "الخزينة"
+  ],
+  [
+   "البنوك",
+   "ودائع التوفير",
+   "الاعتمادات المستنديه"
+  ],
+  [
+   "شركات النفط"
+  ]
+ ],
+ "economics-public-finance": [
+  [
+   "مفهوم علم",
+   "المشكلة الاقتصادية",
+   "concept of economic",
+   "definitions of economic",
+   "economizing",
+   "economic theory",
+   "positive economics",
+   "economic laws",
+   "applied economics",
+   "microeconomics"
+  ],
+  [
+   "الطلب",
+   "العرض",
+   "مرونة",
+   "مرونات",
+   "demand",
+   "supply"
+  ],
+  [
+   "الانتاج",
+   "تكاليف",
+   "الايرادات"
+  ],
+  [
+   "الاسواق",
+   "الناتج القومي",
+   "الدخل القومي",
+   "income accounting",
+   "macroeconomics"
+  ],
+  [
+   "النقود",
+   "التضخم",
+   "الانكماش",
+   "unemployment"
+  ],
+  [
+   "المالية العامة",
+   "النفقات العامة",
+   "الحاجات العامة"
+  ]
+ ],
+ "principles-management": [
+  [
+   "التتور",
+   "المفا يم",
+   "مقدمة في الإدارة",
+   "تطور الفكر"
+  ],
+  [
+   "الوظائف الادارية",
+   "وظائف المنشاة",
+   "التختيت",
+   "التخطيط"
+  ],
+  [
+   "اتخاذ القرار"
+  ],
+  [
+   "التنظيم",
+   "الهيكل",
+   "المستويات الادارية"
+  ],
+  [
+   "القيادة",
+   "التحكم",
+   "الرقابة",
+   "البيئة",
+   "العوامل الاقتصادية"
+  ],
+  [
+   "إدارة الوقت",
+   "إدارة الجودة",
+   "ثقافة المنظمة",
+   "إدارة التغيير"
+  ]
+ ],
+ "arabic": [
+  [
+   "الهمزة",
+   "همزة"
+  ],
+  [
+   "التاء"
+  ],
+  [
+   "العدد"
+  ],
+  [
+   "الترقيم",
+   "قواعد كتابة",
+   "الاخطا",
+   "النح",
+   "الجملة",
+   "التراكيب"
   ]
  ]
 }
