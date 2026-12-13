@@ -6,8 +6,244 @@
 "year": "2025-2026",
 "courses": [
 {
-"name": "DIGITAL LOGIC",
-"nameEn": "",
+"name": "أساسيات البرمجة",
+"nameEn": "FUNDAMENTALS OF PROGRAMMING",
+"code": "IoTTE104",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
+"page": "40",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Programming C++ - Structure of a program - Flow Chart.",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "Introduction to Programming C++ and Installation",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Basic Programming Concepts - Variables and data types - Constants and literals - Operators and expressions - Input and output operations such as (cin>> and cout<< )",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "Getting started - Structure of a program- Flow Chart.",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Variables, assignments, Simple input, Main program - Examples and Problems",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "If-statement, If-else, Boolean Expressions & Logical operators - Examples and Problems.",
+"k": "practical"
+},
+{
+"w": "8",
+"t": "Arrays - One-dimensional array - multi-dimensional array",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "Functions, Parameters, return values - Examples and Problems.",
+"k": "practical"
+},
+{
+"w": "9",
+"t": "Strings - String manipulation - operations",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "Program Design and Style - Structured programming principles - Code readability and documentation Best practices in coding style",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "Strings and String Formatting - Examples and Problems.",
+"k": "practical"
+},
+{
+"w": "13",
+"t": "Pointers - Reference operator - Dereference operator - Declaring variables of pointer types - Pointers and arrays, Pointers to pointers - void pointers - Pointers to functions.",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "Pointers - Examples and Problems.",
+"k": "practical"
+},
+{
+"w": "15",
+"t": "Review",
+"k": "practical"
+}
+],
+"lesson": "prog-cpp-essentials"
+},
+{
+"name": "أساسيات الهندسة الكهربائية",
+"nameEn": "FUNDAMENTALS OF ELECTRICAL ENGINEERING",
+"code": "IoTTE102",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
+"page": "10",
+"weeks": [
+{
+"w": "1",
+"t": "Constituent parts of an electrical system, Current flow in a circuit, Electromotive force and potential difference, Electrical units.",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "Lab 1: Connection of resistances in series and parallel.",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Ohm’s law, Resistors, Resistivity, Temperature rise & Temperature coefficient of resistance, Voltage & Current sources",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "Lab 2: Verification of Ohm’s law using hardware .",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Series circuits , Parallel circuits.",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "Lab 3: Verification of Ohm’s law using digital simulation.",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "Kirchhoff’s laws.",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "Lab 4: Verification of Kirchhoff’s current law and Voltage law using hardware.",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "Power and energy.",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "Lab 5: Verification of Kirchhoff’s current law and Voltage law using digital simulation.",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "Star-delta & delta-star transformation",
+"k": "theoretical"
+},
+{
+"w": "6",
+"t": "Lab 6: Determination of mesh currents using hardware.",
+"k": "practical"
+},
+{
+"w": "7",
+"t": "Sources transformations",
+"k": "theoretical"
+},
+{
+"w": "7",
+"t": "Lab 7: Determination of mesh currents using digital simulation.",
+"k": "practical"
+},
+{
+"w": "8",
+"t": "Mesh analysis.",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "Lab 8: Measurement of nodal voltages using hardware and digital simulation.",
+"k": "practical"
+},
+{
+"w": "9",
+"t": "Nodal analysis.",
+"k": "theoretical"
+},
+{
+"w": "9",
+"t": "Lab 9: Verification of superposition theorem using hardware .",
+"k": "practical"
+},
+{
+"w": "10",
+"t": "Superposition theorem.",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "Lab 10: Verification of superposition theorem using digital simulation.",
+"k": "practical"
+},
+{
+"w": "11",
+"t": "Thevnin’s theorem",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "Lab 11: Verification of Thevnin’s theorem using hardware.",
+"k": "practical"
+},
+{
+"w": "12",
+"t": "Nortan’s theorem",
+"k": "theoretical"
+},
+{
+"w": "12",
+"t": "Lab 12: Verification of Thevnin’s theorem using hardware.",
+"k": "practical"
+},
+{
+"w": "13",
+"t": "Maximum power transfer theorem.",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "Lab 13: Verification of Nortan’s using hardware.",
+"k": "practical"
+},
+{
+"w": "14",
+"t": "Reciprocity theorem",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "Lab 14: Verification of Nortan’s using digital simulation.",
+"k": "practical"
+}
+],
+"lesson": "elec-fund-dc"
+},
+{
+"name": "المنطق الرقمي",
+"nameEn": "DIGITAL LOGIC",
 "code": "IoTTE101",
 "stage": "1",
 "semester": "1",
@@ -158,324 +394,8 @@
 ]
 },
 {
-"name": "FUNDAMENTALS OF ELECTRICAL ENGINEERING",
-"nameEn": "",
-"code": "IoTTE102",
-"stage": "1",
-"semester": "1",
-"system": "bologna",
-"source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "10",
-"weeks": [
-{
-"w": "1",
-"t": "Constituent parts of an electrical system, Current flow in a circuit, Electromotive force and potential difference, Electrical units.",
-"k": "theoretical"
-},
-{
-"w": "1",
-"t": "Lab 1: Connection of resistances in series and parallel.",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "Ohm’s law, Resistors, Resistivity, Temperature rise & Temperature coefficient of resistance, Voltage & Current sources",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "Lab 2: Verification of Ohm’s law using hardware .",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "Series circuits , Parallel circuits.",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "Lab 3: Verification of Ohm’s law using digital simulation.",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "Kirchhoff’s laws.",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Lab 4: Verification of Kirchhoff’s current law and Voltage law using hardware.",
-"k": "practical"
-},
-{
-"w": "5",
-"t": "Power and energy.",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "Lab 5: Verification of Kirchhoff’s current law and Voltage law using digital simulation.",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "Star-delta & delta-star transformation",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "Lab 6: Determination of mesh currents using hardware.",
-"k": "practical"
-},
-{
-"w": "7",
-"t": "Sources transformations",
-"k": "theoretical"
-},
-{
-"w": "7",
-"t": "Lab 7: Determination of mesh currents using digital simulation.",
-"k": "practical"
-},
-{
-"w": "8",
-"t": "Mesh analysis.",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "Lab 8: Measurement of nodal voltages using hardware and digital simulation.",
-"k": "practical"
-},
-{
-"w": "9",
-"t": "Nodal analysis.",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "Lab 9: Verification of superposition theorem using hardware .",
-"k": "practical"
-},
-{
-"w": "10",
-"t": "Superposition theorem.",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Lab 10: Verification of superposition theorem using digital simulation.",
-"k": "practical"
-},
-{
-"w": "11",
-"t": "Thevnin’s theorem",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Lab 11: Verification of Thevnin’s theorem using hardware.",
-"k": "practical"
-},
-{
-"w": "12",
-"t": "Nortan’s theorem",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Lab 12: Verification of Thevnin’s theorem using hardware.",
-"k": "practical"
-},
-{
-"w": "13",
-"t": "Maximum power transfer theorem.",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Lab 13: Verification of Nortan’s using hardware.",
-"k": "practical"
-},
-{
-"w": "14",
-"t": "Reciprocity theorem",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Lab 14: Verification of Nortan’s using digital simulation.",
-"k": "practical"
-}
-]
-},
-{
-"name": "FUNDAMENTALS OF PROGRAMMING",
-"nameEn": "",
-"code": "IoTTE104",
-"stage": "1",
-"semester": "1",
-"system": "bologna",
-"source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "40",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction to Programming C++ - Structure of a program - Flow Chart.",
-"k": "theoretical"
-},
-{
-"w": "1",
-"t": "Introduction to Programming C++ and Installation",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "Basic Programming Concepts - Variables and data types - Constants and literals - Operators and expressions - Input and output operations such as (cin>> and cout<< )",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "Getting started - Structure of a program- Flow Chart.",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "Variables, assignments, Simple input, Main program - Examples and Problems",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "If-statement, If-else, Boolean Expressions & Logical operators - Examples and Problems.",
-"k": "practical"
-},
-{
-"w": "8",
-"t": "Arrays - One-dimensional array - multi-dimensional array",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "Functions, Parameters, return values - Examples and Problems.",
-"k": "practical"
-},
-{
-"w": "9",
-"t": "Strings - String manipulation - operations",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Program Design and Style - Structured programming principles - Code readability and documentation Best practices in coding style",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Strings and String Formatting - Examples and Problems.",
-"k": "practical"
-},
-{
-"w": "13",
-"t": "Pointers - Reference operator - Dereference operator - Declaring variables of pointer types - Pointers and arrays, Pointers to pointers - void pointers - Pointers to functions.",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Pointers - Examples and Problems.",
-"k": "practical"
-},
-{
-"w": "15",
-"t": "Review",
-"k": "practical"
-}
-]
-},
-{
-"name": "APPLIED MATHEMATICS",
-"nameEn": "",
-"code": "IoTTE108",
-"stage": "1",
-"semester": "2",
-"system": "bologna",
-"source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "23",
-"weeks": [
-{
-"w": "1",
-"t": "COMPLEX NUMBERS IN CARTESIAN COORDINATES AND POLAR FROM",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "LINEAR ALGEBRA FOR COMPLEX NUMBER IN POLAR AND CARTESIAN EULER’S FORMULA.",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "DEMOIVRE’S THEOREM TO FIND POWERS AND THE NTH ROOTS OF GIVEN COMPLEX NUMBERS",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Functions of several variables",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "PARTIAL DIFFERENTIATION AND THE CHAIN RULE",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "FUNCTIONS OF A COMPLEX VARIABLE, CAUCHY-RIEMANN EQUATIONS",
-"k": "theoretical"
-},
-{
-"w": "7",
-"t": "Cartesian coordinates and vectors in space, Dot product and Cross product",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "LINES AND PLANES IN SPACE, TANGENT AND NORMAL IN THE PLANE",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "THE TWO-DIMENSIONAL COORDINATE SYSTEM, THE THREE DIMENSIONAL COORDINATE .",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Directional derivatives, Gradient vectors",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Divergence, curl and the laplacian",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Double Integral in rectangular and polar form, Areas and volumes",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Triple integrals in rectangular coordinates",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "APPLICATIONS (SURFACE AREA, GREEN’S THEOREM AND STOKES' THEOREM)",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "DIGITAL CIRCUITS",
-"nameEn": "",
+"name": "الدوائر الرقمية",
+"nameEn": "DIGITAL CIRCUITS",
 "code": "IoTTE106",
 "stage": "1",
 "semester": "2",
@@ -626,8 +546,90 @@
 ]
 },
 {
-"name": "ENGINEERING PHYSICS",
-"nameEn": "",
+"name": "الرياضيات التطبيقية",
+"nameEn": "APPLIED MATHEMATICS",
+"code": "IoTTE108",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
+"page": "23",
+"weeks": [
+{
+"w": "1",
+"t": "COMPLEX NUMBERS IN CARTESIAN COORDINATES AND POLAR FROM",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "LINEAR ALGEBRA FOR COMPLEX NUMBER IN POLAR AND CARTESIAN EULER’S FORMULA.",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "DEMOIVRE’S THEOREM TO FIND POWERS AND THE NTH ROOTS OF GIVEN COMPLEX NUMBERS",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "Functions of several variables",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "PARTIAL DIFFERENTIATION AND THE CHAIN RULE",
+"k": "theoretical"
+},
+{
+"w": "6",
+"t": "FUNCTIONS OF A COMPLEX VARIABLE, CAUCHY-RIEMANN EQUATIONS",
+"k": "theoretical"
+},
+{
+"w": "7",
+"t": "Cartesian coordinates and vectors in space, Dot product and Cross product",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "LINES AND PLANES IN SPACE, TANGENT AND NORMAL IN THE PLANE",
+"k": "theoretical"
+},
+{
+"w": "9",
+"t": "THE TWO-DIMENSIONAL COORDINATE SYSTEM, THE THREE DIMENSIONAL COORDINATE .",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "Directional derivatives, Gradient vectors",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "Divergence, curl and the laplacian",
+"k": "theoretical"
+},
+{
+"w": "12",
+"t": "Double Integral in rectangular and polar form, Areas and volumes",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "Triple integrals in rectangular coordinates",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "APPLICATIONS (SURFACE AREA, GREEN’S THEOREM AND STOKES' THEOREM)",
+"k": "theoretical"
+}
+]
+},
+{
+"name": "الفيزياء الهندسية",
+"nameEn": "ENGINEERING PHYSICS",
 "code": "IoTTE110",
 "stage": "1",
 "semester": "2",
@@ -788,8 +790,8 @@
 ]
 },
 {
-"name": "IOT SENSORS AND DEVICES",
-"nameEn": "",
+"name": "متحسسات إنترنت الأشياء وأجهزته",
+"nameEn": "IOT SENSORS AND DEVICES",
 "code": "IoTTE208",
 "stage": "2",
 "semester": "4",
@@ -945,8 +947,8 @@
 ]
 },
 {
-"name": "DIGITAL COMMUNICATION SYSTEMS",
-"nameEn": "",
+"name": "أنظمة الاتصالات الرقمية",
+"nameEn": "DIGITAL COMMUNICATION SYSTEMS",
 "code": "IoTTE307",
 "stage": "3",
 "semester": "6",
@@ -1102,8 +1104,8 @@
 ]
 },
 {
-"name": "DIGITAL CONTROL AND AUTOMATION",
-"nameEn": "",
+"name": "السيطرة الرقمية والأتمتة",
+"nameEn": "DIGITAL CONTROL AND AUTOMATION",
 "code": "IoTTE312",
 "stage": "3",
 "semester": "6",
@@ -1264,8 +1266,8 @@
 ]
 },
 {
-"name": "IOT PROGRAMMING",
-"nameEn": "",
+"name": "برمجة إنترنت الأشياء",
+"nameEn": "IOT PROGRAMMING",
 "code": "IoTTE311",
 "stage": "3",
 "semester": "6",
@@ -1426,8 +1428,8 @@
 ]
 },
 {
-"name": "IOT NETWORKS AND PROTOCOLS",
-"nameEn": "",
+"name": "شبكات إنترنت الأشياء وبروتوكولاتها",
+"nameEn": "IOT NETWORKS AND PROTOCOLS",
 "code": "IoTTE404",
 "stage": "4",
 "semester": "7",
@@ -1588,170 +1590,8 @@
 ]
 },
 {
-"name": "EMBEDDED SYSTEMS",
-"nameEn": "",
-"code": "IoTTE408",
-"stage": "4",
-"semester": "8",
-"system": "bologna",
-"source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
-"page": "142",
-"weeks": [
-{
-"w": "1",
-"t": "Intro: Embedded systems with FPGA.",
-"k": "theoretical"
-},
-{
-"w": "1",
-"t": "LAB 1: LAB ORIENTATION & INDUSTRIAL NETWORK SETUP: IDENTIFY ALL LAB COMPONENTS; CABLE AND POWER UP; CONFIGURE STATIC IP ADDRESSES ON ALL DEVICES.",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "FPGA ARCHITECTURE: CLBS, LUTS, BRAM.",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "LAB 2: FPGA TOOLCHAIN SETUP (VIVADO/QUARTUS).",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "DESIGN FLOW: SYNTHESIS TO BITSTREAM.",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "LAB 3: BLINK LED (HELLO WORLD IN VHDL).",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "VHDL BASICS: ENTITIES, ARCHITECTURES.",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "LAB 4: DESIGN MUX/DECODER IN VHDL.",
-"k": "practical"
-},
-{
-"w": "5",
-"t": "COMBINATIONAL LOGIC: GATES, MUX, DECODERS.",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "LAB 5: BUILD COUNTERS/REGISTERS; WAVEFORM SIMULATION.",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "SEQUENTIAL LOGIC: FLIP-FLOPS, COUNTERS.",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "LAB 6: FSM: TRAFFIC LIGHT CONTROLLER.",
-"k": "practical"
-},
-{
-"w": "7",
-"t": "FSMs: Moore vs. Mealy.",
-"k": "theoretical"
-},
-{
-"w": "7",
-"t": "LAB 7: ALU IN VHDL (ADD/SUB/LOGIC OPS).",
-"k": "practical"
-},
-{
-"w": "8",
-"t": "ARITHMETIC CIRCUITS: ADDERS, MULTIPLIERS.",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "LAB 8: IMPLEMENT MEMORY (RAM/ROM).",
-"k": "practical"
-},
-{
-"w": "9",
-"t": "FPGA Memory: Block RAM, FIFOs.",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "LAB 9: GPIO: SWITCHES & LED CONTROL.",
-"k": "practical"
-},
-{
-"w": "10",
-"t": "I/O SYSTEMS: GPIO, LEDS, SWITCHES.",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "LAB 10: CLOCK DIVIDER DESIGN & FREQUENCY MEASUREMENT.",
-"k": "practical"
-},
-{
-"w": "11",
-"t": "TIMERS & CLOCKS: PLLS, DIVIDERS.",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "LAB 11: IMPLEMENT UART IN VHDL.",
-"k": "practical"
-},
-{
-"w": "12",
-"t": "Communication Interfaces: UART, I2C, SPI.",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "LAB 12: IMPLEMENT SPI/I2C PROTOCOL LOGIC.",
-"k": "practical"
-},
-{
-"w": "13",
-"t": "SYSTEM-LEVEL DESIGN: SOFT PROCESSORS (MICROBLAZE).",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "LAB 13: INTEGRATE A SOFT-CORE PROCESSOR (MICROBLAZE).",
-"k": "practical"
-},
-{
-"w": "14",
-"t": "HW/SW CO-DESIGN: FPGA ACCELERATORS IN IOT.",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "LAB 14: CO-DESIGN TASK: ACCELERATE MATRIX MULTIPLICATION WITH FPGA.",
-"k": "practical"
-},
-{
-"w": "15",
-"t": "CASE STUDIES: FPGA IN IOT, AI, 5G.",
-"k": "theoretical"
-},
-{
-"w": "15",
-"t": "LAB 15: REVIEW",
-"k": "practical"
-}
-]
-},
-{
-"name": "INDUSTRIAL IOT",
-"nameEn": "",
+"name": "إنترنت الأشياء الصناعي",
+"nameEn": "INDUSTRIAL IOT",
 "code": "IoTTE410",
 "stage": "4",
 "semester": "8",
@@ -1912,8 +1752,170 @@
 ]
 },
 {
-"name": "WIRELESS SENSOR NETWORKS",
-"nameEn": "",
+"name": "الأنظمة المضمنة",
+"nameEn": "EMBEDDED SYSTEMS",
+"code": "IoTTE408",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"source": "https://caitc.ntu.edu.iq/wp-content/uploads/2025/11/MODULE-DESCRIPTOR.pdf",
+"page": "142",
+"weeks": [
+{
+"w": "1",
+"t": "Intro: Embedded systems with FPGA.",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "LAB 1: LAB ORIENTATION & INDUSTRIAL NETWORK SETUP: IDENTIFY ALL LAB COMPONENTS; CABLE AND POWER UP; CONFIGURE STATIC IP ADDRESSES ON ALL DEVICES.",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "FPGA ARCHITECTURE: CLBS, LUTS, BRAM.",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "LAB 2: FPGA TOOLCHAIN SETUP (VIVADO/QUARTUS).",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "DESIGN FLOW: SYNTHESIS TO BITSTREAM.",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "LAB 3: BLINK LED (HELLO WORLD IN VHDL).",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "VHDL BASICS: ENTITIES, ARCHITECTURES.",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "LAB 4: DESIGN MUX/DECODER IN VHDL.",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "COMBINATIONAL LOGIC: GATES, MUX, DECODERS.",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "LAB 5: BUILD COUNTERS/REGISTERS; WAVEFORM SIMULATION.",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "SEQUENTIAL LOGIC: FLIP-FLOPS, COUNTERS.",
+"k": "theoretical"
+},
+{
+"w": "6",
+"t": "LAB 6: FSM: TRAFFIC LIGHT CONTROLLER.",
+"k": "practical"
+},
+{
+"w": "7",
+"t": "FSMs: Moore vs. Mealy.",
+"k": "theoretical"
+},
+{
+"w": "7",
+"t": "LAB 7: ALU IN VHDL (ADD/SUB/LOGIC OPS).",
+"k": "practical"
+},
+{
+"w": "8",
+"t": "ARITHMETIC CIRCUITS: ADDERS, MULTIPLIERS.",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "LAB 8: IMPLEMENT MEMORY (RAM/ROM).",
+"k": "practical"
+},
+{
+"w": "9",
+"t": "FPGA Memory: Block RAM, FIFOs.",
+"k": "theoretical"
+},
+{
+"w": "9",
+"t": "LAB 9: GPIO: SWITCHES & LED CONTROL.",
+"k": "practical"
+},
+{
+"w": "10",
+"t": "I/O SYSTEMS: GPIO, LEDS, SWITCHES.",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "LAB 10: CLOCK DIVIDER DESIGN & FREQUENCY MEASUREMENT.",
+"k": "practical"
+},
+{
+"w": "11",
+"t": "TIMERS & CLOCKS: PLLS, DIVIDERS.",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "LAB 11: IMPLEMENT UART IN VHDL.",
+"k": "practical"
+},
+{
+"w": "12",
+"t": "Communication Interfaces: UART, I2C, SPI.",
+"k": "theoretical"
+},
+{
+"w": "12",
+"t": "LAB 12: IMPLEMENT SPI/I2C PROTOCOL LOGIC.",
+"k": "practical"
+},
+{
+"w": "13",
+"t": "SYSTEM-LEVEL DESIGN: SOFT PROCESSORS (MICROBLAZE).",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "LAB 13: INTEGRATE A SOFT-CORE PROCESSOR (MICROBLAZE).",
+"k": "practical"
+},
+{
+"w": "14",
+"t": "HW/SW CO-DESIGN: FPGA ACCELERATORS IN IOT.",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "LAB 14: CO-DESIGN TASK: ACCELERATE MATRIX MULTIPLICATION WITH FPGA.",
+"k": "practical"
+},
+{
+"w": "15",
+"t": "CASE STUDIES: FPGA IN IOT, AI, 5G.",
+"k": "theoretical"
+},
+{
+"w": "15",
+"t": "LAB 15: REVIEW",
+"k": "practical"
+}
+]
+},
+{
+"name": "شبكات المتحسسات اللاسلكية",
+"nameEn": "WIRELESS SENSOR NETWORKS",
 "code": "IoTTE411",
 "stage": "4",
 "semester": "8",

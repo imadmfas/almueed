@@ -6,8 +6,265 @@
 "year": "2023-2024",
 "courses": [
 {
-"name": "Chemistry",
-"nameEn": "",
+"name": "البرمجة 1",
+"nameEn": "Programming I",
+"code": "MU02041015",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "63",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction - Definition of computer, computer components, input units, output units",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "computer ports, identify the desktop components, time and date view and change",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "General definition of keyboard buttons with abbreviations",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Files and Folders (how to deal with, the difference between them, create and delete, copy , cut and paste)",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Central process unit (components), software types, storage, computer viruses",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Uninstall programs, computer networks",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Computer digital counting systems (binary and decimal) solving examples",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Algorithms and flow chart solving examples",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Microsoft Office (Word, Excel, and Power point)",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Visual basic language definition",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "introduction to V.B windows",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "different examples on V. B language",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Reports about different concepts including computer and programming languages",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Revision about all requested subjects needed by students",
+"k": "weekly"
+}
+]
+},
+{
+"name": "الجيولوجيا الهندسية",
+"nameEn": "Engineering Geology",
+"code": "MU02041013",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "54",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to engineering geology",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "The Solid Earth; Minerals",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "The Solid Earth; Rocks and Rock Mechanics, and the Rock Cycle",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "Plate Tectonics",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "Earthquakes and its Environmental Hazards",
+"k": "theoretical"
+},
+{
+"w": "6",
+"t": "Magma, Volcanoes, and Volcanic Hazards",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "Weathering, Soils, and Erosion",
+"k": "theoretical"
+},
+{
+"w": "9",
+"t": "Water Resources",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "Hydrologic Hazards (Floods), Flood Assignment Handout",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "Hydrologic Hazards (Floods), Flood Assignment Handout",
+"k": "theoretical"
+},
+{
+"w": "12",
+"t": "Energy and the Environment",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "Energy and the Environment",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "Waste Management and Geology, Flood Assignment Due",
+"k": "theoretical"
+},
+{
+"w": "15",
+"t": "Waste Management and Geology, Flood Assignment Due",
+"k": "theoretical"
+}
+]
+},
+{
+"name": "الرياضيات 1",
+"nameEn": "Mathematics I",
+"code": "MU02041011",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "45",
+"weeks": [
+{
+"w": "1",
+"t": "Inequalities, Absolute value, Function, domain ,Range",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Even and odd function, Symmetry , Combining functions, Composition functions",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Shifting Graphs. Trigonometric functions",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Trigonometric Graphs and identities. Limits, limit at infinity",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Limit of Trigonometric functions. Continuity",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Differentiation, rules, Chain rule, implicit diff.",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "Mid .term exam",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Newton method approximation.",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Integration, the 2nd. Fundamental theorem of integral.",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Applications Area, Volume",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Length of curve ,surface area",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Inverse functions and their derivatives.",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Logarithms, exponential functions",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Hyperbolic functions, inverse Of hyperbolic functions",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Derivatives and integrals of hyperbolic funs.",
+"k": "weekly"
+},
+{
+"w": "16",
+"t": "Preparatory week before the midterm Exam",
+"k": "weekly"
+}
+],
+"lesson": "eng-math1"
+},
+{
+"name": "الكيمياء",
+"nameEn": "Chemistry",
 "code": "MU02041014",
 "stage": "1",
 "semester": "1",
@@ -123,172 +380,8 @@
 ]
 },
 {
-"name": "Engineering Geology",
-"nameEn": "",
-"code": "MU02041013",
-"stage": "1",
-"semester": "1",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "54",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction to engineering geology",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "The Solid Earth; Minerals",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "The Solid Earth; Rocks and Rock Mechanics, and the Rock Cycle",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Plate Tectonics",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "Earthquakes and its Environmental Hazards",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "Magma, Volcanoes, and Volcanic Hazards",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "Weathering, Soils, and Erosion",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "Water Resources",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Hydrologic Hazards (Floods), Flood Assignment Handout",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Hydrologic Hazards (Floods), Flood Assignment Handout",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Energy and the Environment",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Energy and the Environment",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Waste Management and Geology, Flood Assignment Due",
-"k": "theoretical"
-},
-{
-"w": "15",
-"t": "Waste Management and Geology, Flood Assignment Due",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "Engineering Mechanics",
-"nameEn": "",
-"code": "MU02041012",
-"stage": "1",
-"semester": "1",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "50",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction Engineering Mechanics: Basic Quantities, Idealizations, Units of Measurement, Conversion of Units, Basic principles, forces and components of forces in space",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "principle of moments, Couples",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "Resultants of force system",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Equilibrium of force system (planar systems",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "free body diagram, Equations of equilibrium",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "Trusses, method of joints, method of sections",
-"k": "theoretical"
-},
-{
-"w": "7",
-"t": "Equilibrium of force system (space systems)",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "Friction, law of friction, applications,",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Centroid and center of gravity, centroids of area",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Centroids determined by integration, Centroids of composite figures",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Moments of inertia, definition of moment of inertia, Polar moment of inertia, radius of gyration",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "The parallel-Axis theorem for Areas",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Moment of inertia by integration, product of inertia",
-"k": "theoretical"
-},
-{
-"w": "15",
-"t": "Kinetics – Force, Mass, and Acceleration",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "English Language I",
-"nameEn": "",
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English Language I",
 "code": "MU01",
 "stage": "1",
 "semester": "1",
@@ -369,448 +462,90 @@
 ]
 },
 {
-"name": "Mathematics I",
-"nameEn": "",
-"code": "MU02041011",
+"name": "الميكانيك الهندسي",
+"nameEn": "Engineering Mechanics",
+"code": "MU02041012",
 "stage": "1",
 "semester": "1",
 "system": "bologna",
 "source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "45",
+"page": "50",
 "weeks": [
 {
 "w": "1",
-"t": "Inequalities, Absolute value, Function, domain ,Range",
-"k": "weekly"
+"t": "Introduction Engineering Mechanics: Basic Quantities, Idealizations, Units of Measurement, Conversion of Units, Basic principles, forces and components of forces in space",
+"k": "theoretical"
 },
 {
 "w": "2",
-"t": "Even and odd function, Symmetry , Combining functions, Composition functions",
-"k": "weekly"
+"t": "principle of moments, Couples",
+"k": "theoretical"
 },
 {
 "w": "3",
-"t": "Shifting Graphs. Trigonometric functions",
-"k": "weekly"
+"t": "Resultants of force system",
+"k": "theoretical"
 },
 {
 "w": "4",
-"t": "Trigonometric Graphs and identities. Limits, limit at infinity",
-"k": "weekly"
+"t": "Equilibrium of force system (planar systems",
+"k": "theoretical"
 },
 {
 "w": "5",
-"t": "Limit of Trigonometric functions. Continuity",
-"k": "weekly"
+"t": "free body diagram, Equations of equilibrium",
+"k": "theoretical"
 },
 {
 "w": "6",
-"t": "Differentiation, rules, Chain rule, implicit diff.",
-"k": "weekly"
+"t": "Trusses, method of joints, method of sections",
+"k": "theoretical"
 },
 {
 "w": "7",
-"t": "Mid .term exam",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Newton method approximation.",
-"k": "weekly"
+"t": "Equilibrium of force system (space systems)",
+"k": "theoretical"
 },
 {
 "w": "9",
-"t": "Integration, the 2nd. Fundamental theorem of integral.",
-"k": "weekly"
+"t": "Friction, law of friction, applications,",
+"k": "theoretical"
 },
 {
 "w": "10",
-"t": "Applications Area, Volume",
-"k": "weekly"
+"t": "Centroid and center of gravity, centroids of area",
+"k": "theoretical"
 },
 {
 "w": "11",
-"t": "Length of curve ,surface area",
-"k": "weekly"
+"t": "Centroids determined by integration, Centroids of composite figures",
+"k": "theoretical"
 },
 {
 "w": "12",
-"t": "Inverse functions and their derivatives.",
-"k": "weekly"
+"t": "Moments of inertia, definition of moment of inertia, Polar moment of inertia, radius of gyration",
+"k": "theoretical"
 },
 {
 "w": "13",
-"t": "Logarithms, exponential functions",
-"k": "weekly"
+"t": "The parallel-Axis theorem for Areas",
+"k": "theoretical"
 },
 {
 "w": "14",
-"t": "Hyperbolic functions, inverse Of hyperbolic functions",
-"k": "weekly"
+"t": "Moment of inertia by integration, product of inertia",
+"k": "theoretical"
 },
 {
 "w": "15",
-"t": "Derivatives and integrals of hyperbolic funs.",
-"k": "weekly"
-},
-{
-"w": "16",
-"t": "Preparatory week before the midterm Exam",
-"k": "weekly"
+"t": "Kinetics – Force, Mass, and Acceleration",
+"k": "theoretical"
 }
 ]
 },
 {
-"name": "Programming I",
-"nameEn": "",
-"code": "MU02041015",
-"stage": "1",
-"semester": "1",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "63",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction - Definition of computer, computer components, input units, output units",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "computer ports, identify the desktop components, time and date view and change",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "General definition of keyboard buttons with abbreviations",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Files and Folders (how to deal with, the difference between them, create and delete, copy , cut and paste)",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Central process unit (components), software types, storage, computer viruses",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Uninstall programs, computer networks",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Computer digital counting systems (binary and decimal) solving examples",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Algorithms and flow chart solving examples",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Microsoft Office (Word, Excel, and Power point)",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Visual basic language definition",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "introduction to V.B windows",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "different examples on V. B language",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Reports about different concepts including computer and programming languages",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Revision about all requested subjects needed by students",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Construction Materials",
-"nameEn": "",
-"code": "MU02041022",
-"stage": "1",
-"semester": "2",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "77",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction –Engineering construction materials, modulus of elasticity.",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Sand, Physical and mechanical properties, specifications.",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Bricks- production, specification, testing",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Binding materials- gypsum, lime.",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Wood- used of wood, specification.",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Cement- production, type of cement, testing of cement.",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "Finishing materials- paints",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "insulating materials.",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Tiles- roof tiles, ground tiles, stair tiles",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Roof materials- mastic, Styropor, Styrofoam, sheet nylon roller, bituminous felt",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Metals- brittle materials, elastic materials.",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Building stones, building blocks, concrete block, Thermo Stone.",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Water- Sanitary works- pipes",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "steel, stress and strain curve, differences between elastic and brittle materials",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Glass , New building materials",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Engineering Drawing",
-"nameEn": "",
-"code": "MU02041023",
-"stage": "1",
-"semester": "2",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "81",
-"weeks": [
-{
-"w": "1",
-"t": "The importance of engineering drawing",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "Types of engineering lines",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "Geometric applications",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "Engineering operations",
-"k": "practical"
-},
-{
-"w": "5",
-"t": "Engineering process applications",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "The three downfalls",
-"k": "practical"
-},
-{
-"w": "7",
-"t": "Mid term exam + Three drop applications",
-"k": "practical"
-},
-{
-"w": "8",
-"t": "Hidden line and predicate",
-"k": "practical"
-},
-{
-"w": "9",
-"t": "Hider and Underlay apps",
-"k": "practical"
-},
-{
-"w": "10",
-"t": "circles in the three planes",
-"k": "practical"
-},
-{
-"w": "11",
-"t": "Circuit applications in the three projections",
-"k": "practical"
-},
-{
-"w": "12",
-"t": "cut projections",
-"k": "practical"
-},
-{
-"w": "13",
-"t": "Geometric dimensions",
-"k": "practical"
-},
-{
-"w": "14",
-"t": "Isometric",
-"k": "practical"
-},
-{
-"w": "15",
-"t": "The lost site",
-"k": "practical"
-}
-]
-},
-{
-"name": "Mathematics II",
-"nameEn": "",
-"code": "MU02041021",
-"stage": "1",
-"semester": "2",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "73",
-"weeks": [
-{
-"w": "1",
-"t": "Trigonometric substitutions",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Integration involving ax2+bx+c",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Integration by parts, tabular method.",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Integration powers of sine , cosine, secant and tangent",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Integration by partial fractions.",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Integration involving rational exponent",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "Mid. Term Exam.",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Improper integrals",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "L’Hopital rule",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Matrices and its operations",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Determinants, solving linear systems using determinants",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Polar coordinates",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Graphs in Polar coordinates, applications",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Complex numbers",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Roots of complex numbers",
-"k": "weekly"
-},
-{
-"w": "16",
-"t": "Preparatory week before the midterm Exam",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Microbiology",
-"nameEn": "",
+"name": "الأحياء المجهرية",
+"nameEn": "Microbiology",
 "code": "MU02041024",
 "stage": "1",
 "semester": "2",
@@ -931,8 +666,275 @@
 ]
 },
 {
-"name": "Engineering Statistics",
-"nameEn": "",
+"name": "الرسم الهندسي",
+"nameEn": "Engineering Drawing",
+"code": "MU02041023",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "81",
+"weeks": [
+{
+"w": "1",
+"t": "The importance of engineering drawing",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Types of engineering lines",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Geometric applications",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "Engineering operations",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "Engineering process applications",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "The three downfalls",
+"k": "practical"
+},
+{
+"w": "7",
+"t": "Mid term exam + Three drop applications",
+"k": "practical"
+},
+{
+"w": "8",
+"t": "Hidden line and predicate",
+"k": "practical"
+},
+{
+"w": "9",
+"t": "Hider and Underlay apps",
+"k": "practical"
+},
+{
+"w": "10",
+"t": "circles in the three planes",
+"k": "practical"
+},
+{
+"w": "11",
+"t": "Circuit applications in the three projections",
+"k": "practical"
+},
+{
+"w": "12",
+"t": "cut projections",
+"k": "practical"
+},
+{
+"w": "13",
+"t": "Geometric dimensions",
+"k": "practical"
+},
+{
+"w": "14",
+"t": "Isometric",
+"k": "practical"
+},
+{
+"w": "15",
+"t": "The lost site",
+"k": "practical"
+}
+]
+},
+{
+"name": "الرياضيات 2",
+"nameEn": "Mathematics II",
+"code": "MU02041021",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "73",
+"weeks": [
+{
+"w": "1",
+"t": "Trigonometric substitutions",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Integration involving ax2+bx+c",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Integration by parts, tabular method.",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Integration powers of sine , cosine, secant and tangent",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Integration by partial fractions.",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Integration involving rational exponent",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "Mid. Term Exam.",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Improper integrals",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "L’Hopital rule",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Matrices and its operations",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Determinants, solving linear systems using determinants",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Polar coordinates",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Graphs in Polar coordinates, applications",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Complex numbers",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Roots of complex numbers",
+"k": "weekly"
+},
+{
+"w": "16",
+"t": "Preparatory week before the midterm Exam",
+"k": "weekly"
+}
+],
+"lesson": "eng-math1"
+},
+{
+"name": "مواد البناء",
+"nameEn": "Construction Materials",
+"code": "MU02041022",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "77",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction –Engineering construction materials, modulus of elasticity.",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Sand, Physical and mechanical properties, specifications.",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Bricks- production, specification, testing",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Binding materials- gypsum, lime.",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Wood- used of wood, specification.",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Cement- production, type of cement, testing of cement.",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "Finishing materials- paints",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "insulating materials.",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Tiles- roof tiles, ground tiles, stair tiles",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Roof materials- mastic, Styropor, Styrofoam, sheet nylon roller, bituminous felt",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Metals- brittle materials, elastic materials.",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Building stones, building blocks, concrete block, Thermo Stone.",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Water- Sanitary works- pipes",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "steel, stress and strain curve, differences between elastic and brittle materials",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Glass , New building materials",
+"k": "weekly"
+}
+]
+},
+{
+"name": "الإحصاء الهندسي",
+"nameEn": "Engineering Statistics",
 "code": "MU02042033",
 "stage": "2",
 "semester": "3",
@@ -1018,8 +1020,229 @@
 ]
 },
 {
-"name": "Fluid mechanics",
-"nameEn": "",
+"name": "الرياضيات 3",
+"nameEn": "Mathematics III",
+"code": "MU02042031",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "100",
+"weeks": [
+{
+"w": "1",
+"t": "Differential Equations: 1st Order Variables Separable",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "1st Order Homogeneous Differential Equations",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "1st Order Linear Differential Equations",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "2nd Order Linear Differential Equations",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "2nd Order Linear Differential Equations",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "2nd Order Linear Differential Equations",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "Higher Order Linear Differential Equations",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Numerical Methods",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Sequences",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Infinite Series",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Tests for Convergence & Divergence",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Tests for Convergence & Divergence",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Power Series",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Power Series",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Convergence of Power Series",
+"k": "weekly"
+}
+]
+},
+{
+"name": "حقوق الإنسان",
+"nameEn": "Human Rights",
+"code": "MU02",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "129",
+"weeks": [
+{
+"w": "1",
+"t": "حيذمً نا ف ٚساعت كحنا -قٕ مح ٌ اس َلا -حياشكنا",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "صئاصخ قوقح ناسنلا",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "رهاظم ميركتلا يهللا",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "ةنراقم نيب تاراضحلا ةمبدقلا عم مها تانايدلا",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "تايقافتلا ةيلودلا",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "ةاوفطلا",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "هارملا",
+"k": "weekly"
+}
+]
+},
+{
+"name": "مقاومة المواد",
+"nameEn": "Strength of Materials",
+"code": "MU02042032",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "105",
+"weeks": [
+{
+"w": "1",
+"t": "Definitions and instructions of this semester, chapters, quizzes, exams, learning and teaching resources. Also a simple preview of the difference between mechanical engineering and strength of material.",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Type of beams, type of supports (internal joints), type of applied loads and moments. (examples), Beam reactions and analyze the inclined forces. (examples)",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Types of cross section. A brief of the differences between axial load, normal load, shear load, bending moments, torques applied and deformation.",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Shear diagram. (examples and Quiz), Shear diagram. (examples), Moment diagram. (examples) Assignments. (Midterm exam)",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Moment diagram. (examples), Moment diagram., Axial force diagram and normal stress. (examples and Quiz),",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Stress and strain. Deformation of axially loaded members. (examples), Hooks law and poisson's ratio. (examples), Torsion. (examples) Report, Torsion. (examples), Torsion. (examples) Assignments",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "Centroid and Center of Gravity. (examples), Moment of Inertia. (examples Assignments), Bending Stress. (examples),",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Bending Stress. (examples)",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Shear Stresses. (examples and Quiz),",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Shear Stresses. (examples), Shear Stress Distribution.",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Compound Stresses. (examples), Compound Stresses. (examples and Quiz)",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Analysis of plane stresses. (examples)",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Deflection. Assignments, Deflection by Integration. (examples) Report,",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Deflection by moment area method. (examples),",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Deflection. (examples)",
+"k": "weekly"
+}
+]
+},
+{
+"name": "ميكانيك الموائع",
+"nameEn": "Fluid mechanics",
 "code": "MU02042035",
 "stage": "2",
 "semester": "3",
@@ -1135,440 +1358,8 @@
 ]
 },
 {
-"name": "Human Rights",
-"nameEn": "",
-"code": "MU02",
-"stage": "2",
-"semester": "3",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "129",
-"weeks": [
-{
-"w": "1",
-"t": "حيذمً نا ف ٚساعت كحنا -قٕ مح ٌ اس َلا -حياشكنا",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "صئاصخ قوقح ناسنلا",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "رهاظم ميركتلا يهللا",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "ةنراقم نيب تاراضحلا ةمبدقلا عم مها تانايدلا",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "تايقافتلا ةيلودلا",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "ةاوفطلا",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "هارملا",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Mathematics III",
-"nameEn": "",
-"code": "MU02042031",
-"stage": "2",
-"semester": "3",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "100",
-"weeks": [
-{
-"w": "1",
-"t": "Differential Equations: 1st Order Variables Separable",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "1st Order Homogeneous Differential Equations",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "1st Order Linear Differential Equations",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "2nd Order Linear Differential Equations",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "2nd Order Linear Differential Equations",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "2nd Order Linear Differential Equations",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "Higher Order Linear Differential Equations",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Numerical Methods",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Sequences",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Infinite Series",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Tests for Convergence & Divergence",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Tests for Convergence & Divergence",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Power Series",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Power Series",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Convergence of Power Series",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Strength of Materials",
-"nameEn": "",
-"code": "MU02042032",
-"stage": "2",
-"semester": "3",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "105",
-"weeks": [
-{
-"w": "1",
-"t": "Definitions and instructions of this semester, chapters, quizzes, exams, learning and teaching resources. Also a simple preview of the difference between mechanical engineering and strength of material.",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Type of beams, type of supports (internal joints), type of applied loads and moments. (examples), Beam reactions and analyze the inclined forces. (examples)",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Types of cross section. A brief of the differences between axial load, normal load, shear load, bending moments, torques applied and deformation.",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Shear diagram. (examples and Quiz), Shear diagram. (examples), Moment diagram. (examples) Assignments. (Midterm exam)",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Moment diagram. (examples), Moment diagram., Axial force diagram and normal stress. (examples and Quiz),",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Stress and strain. Deformation of axially loaded members. (examples), Hooks law and poisson's ratio. (examples), Torsion. (examples) Report, Torsion. (examples), Torsion. (examples) Assignments",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "Centroid and Center of Gravity. (examples), Moment of Inertia. (examples Assignments), Bending Stress. (examples),",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Bending Stress. (examples)",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Shear Stresses. (examples and Quiz),",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Shear Stresses. (examples), Shear Stress Distribution.",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Compound Stresses. (examples), Compound Stresses. (examples and Quiz)",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Analysis of plane stresses. (examples)",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Deflection. Assignments, Deflection by Integration. (examples) Report,",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Deflection by moment area method. (examples),",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Deflection. (examples)",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Climate change",
-"nameEn": "",
-"code": "MU02042045",
-"stage": "2",
-"semester": "4",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "159",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction – climate change concept and background information",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Natural Causes of climate change",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Human activities causing climate change",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Effects of climate changes on our planet’s components",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Effects of climate changes on human’s life",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "International legislation, rules, and agreements for controlling climate change causes and effects",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "Mid-term Exam + Unit-Step Forcing, Forced Response, the RLC Circuit",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Approaches for measuring the levels of climate change level",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Society’s Contributions to climate change mitigation",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Sustainable, clean energy, green materials",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Methods for producing clean energy and green materials",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "physical methods for clean energy and materials production.",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Thermochemical methods for clean energy and materials production.",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Biological methods for clean energy and materials production.",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Waste management strategies for climate change elimination",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Democracy",
-"nameEn": "",
-"code": "MU03",
-"stage": "2",
-"semester": "4",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "163",
-"weeks": [
-{
-"w": "1",
-"t": "ح ٛساسلا ء٘ ذتثً نأ ف ٚساعتنا– ح ٛطاشمًٚ ذنا ء٘ داثي",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "حًٚ ذمنا خاساضحنات آ تللعا ٔ ح ٛطاشمًٚ ذنا",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "ح ٛطاشمًٚ ذنات ك ٚشغلا حفسلفانا ٘ اس",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "ح ٛطاشم ٚذنا ضئاكس ىْ ا",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "ح ٛسا ٛسنا حكساشً نأ خاتاخت َلا",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Mathematics IV",
-"nameEn": "",
-"code": "MU02042041",
-"stage": "2",
-"semester": "4",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "134",
-"weeks": [
-{
-"w": "1",
-"t": "Integrals",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Multiple Integrals: Double Integrals, Area",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Multiple Integrals: Physical Applications",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Lagrange Multipliers",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Vectors: Scalar & Vector Products",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Normal Vectors",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "Parametric Equations, Equations of Lines & Planes",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Parametric Equations, Equations of Lines & Planes",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Vector Functions & Their Derivatives",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Tangent Vectors, Velocity & Acceleration",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Functions of Two or More Variables: Partial Derivatives, Chain Rules",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Partial Derivatives",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Gradients, Directional Derivatives & Tangent Planes",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Maxima, Minima & Saddle Points",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Maxima, Minima & Saddle Points of a function over closed interval",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Programming II",
-"nameEn": "",
+"name": "البرمجة 2",
+"nameEn": "Programming II",
 "code": "MU02042043",
 "stage": "2",
 "semester": "4",
@@ -1684,8 +1475,219 @@
 ]
 },
 {
-"name": "Surveying",
-"nameEn": "",
+"name": "التغير المناخي",
+"nameEn": "Climate change",
+"code": "MU02042045",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "159",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction – climate change concept and background information",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Natural Causes of climate change",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Human activities causing climate change",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Effects of climate changes on our planet’s components",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Effects of climate changes on human’s life",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "International legislation, rules, and agreements for controlling climate change causes and effects",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "Mid-term Exam + Unit-Step Forcing, Forced Response, the RLC Circuit",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Approaches for measuring the levels of climate change level",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Society’s Contributions to climate change mitigation",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Sustainable, clean energy, green materials",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Methods for producing clean energy and green materials",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "physical methods for clean energy and materials production.",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Thermochemical methods for clean energy and materials production.",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Biological methods for clean energy and materials production.",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Waste management strategies for climate change elimination",
+"k": "weekly"
+}
+]
+},
+{
+"name": "الديمقراطية",
+"nameEn": "Democracy",
+"code": "MU03",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "163",
+"weeks": [
+{
+"w": "1",
+"t": "ح ٛساسلا ء٘ ذتثً نأ ف ٚساعتنا– ح ٛطاشمًٚ ذنا ء٘ داثي",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "حًٚ ذمنا خاساضحنات آ تللعا ٔ ح ٛطاشمًٚ ذنا",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "ح ٛطاشمًٚ ذنات ك ٚشغلا حفسلفانا ٘ اس",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "ح ٛطاشم ٚذنا ضئاكس ىْ ا",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "ح ٛسا ٛسنا حكساشً نأ خاتاخت َلا",
+"k": "weekly"
+}
+]
+},
+{
+"name": "الرياضيات 4",
+"nameEn": "Mathematics IV",
+"code": "MU02042041",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "134",
+"weeks": [
+{
+"w": "1",
+"t": "Integrals",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Multiple Integrals: Double Integrals, Area",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Multiple Integrals: Physical Applications",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Lagrange Multipliers",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Vectors: Scalar & Vector Products",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Normal Vectors",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "Parametric Equations, Equations of Lines & Planes",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Parametric Equations, Equations of Lines & Planes",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Vector Functions & Their Derivatives",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Tangent Vectors, Velocity & Acceleration",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Functions of Two or More Variables: Partial Derivatives, Chain Rules",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Partial Derivatives",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Gradients, Directional Derivatives & Tangent Planes",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Maxima, Minima & Saddle Points",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Maxima, Minima & Saddle Points of a function over closed interval",
+"k": "weekly"
+}
+]
+},
+{
+"name": "المساحة",
+"nameEn": "Surveying",
 "code": "MU02042044",
 "stage": "2",
 "semester": "4",
@@ -1846,299 +1848,8 @@
 ]
 },
 {
-"name": "Hydrology",
-"nameEn": "",
-"code": "MU02043056",
-"stage": "3",
-"semester": "5",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "197",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction, Hydrologic Cycle",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Water Budget Introduction, Water Budget",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Flow measurements and units",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Precipitation",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Probability and positioning measurement of precipitation",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "rain gauges, the optimal number of precipitation measuring stations",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "calculation of catchment inflow from multiple rain gauges – Theissen polygons, isohyets",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Evaporation, Evapotranspiration and water demand",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Empirical equations for calculating evaporation",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Stream flow",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Measuring water levels and discharges",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Infiltration",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Hydrograph Analysis , standard hydrograph, standard hydrograph conversions",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Unit Hydrograph Analysis, frequency Analysis, Peak Discharge Estimation",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Flood",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Numerical and Engineering Analysis",
-"nameEn": "",
-"code": "MU02043053",
-"stage": "3",
-"semester": "5",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "181",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction - Define and solve in ordinary differential equation and first order differential equation",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Application of first order differential equation",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Solve second and higher order differential equation and their application",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Theory of Laplace transform",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Theory of Laplace Inverse transform",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Fourier series",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Solution of partial differential equation : heat flow in body of homogenous material and laplace equation",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Solution of partial differential equation by use laplace equation",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Solve first order differential equation by use Euler, improved Euler,and Runge- Kutta methods",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Solve second order differential equation by use Runge- Kutta methods",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Simultaneous Linear equation, Gramer Rule , Gusse elimination ,Gusse Jordan ,and Gusse Seidle methods methods",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "System of non- Linear equation, Newton methods, Initial Approximation methods, Bisection and False position methods",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Finite differences :FWD,BWD and central differences",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Interpolation by use Gregory and lagrange methods",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Soil Mechanics",
-"nameEn": "",
-"code": "MU02043054",
-"stage": "3",
-"semester": "5",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "187",
-"weeks": [
-{
-"w": "1",
-"t": "SOIL BEHAVIOUR & SOIL FORMATION : Introduction -",
-"k": "weekly"
-},
-{
-"w": "1",
-"t": "Lab 1: Introduction to soil Mechanics Lab and Report sections",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "Geologic Cycle and Geological:soil formation: weathering: soil origin",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Lab 2: Water Content Determination",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "SOIL MINERALOGY : Soil Composition and Engineering Properties : Clay Behavior",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Lab 3: Specific Gravity Determination",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "Classification of Clay Mineral : Clay-Water Interaction : Soil Volume & Density Relationships",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Lab 4: Atterberg's Limits (Liquid Limit and Plastic Limit)",
-"k": "practical"
-},
-{
-"w": "5",
-"t": "Soil Consistency: Atterberg limits : Plasticity, Liquidity, and Consistency Indexes",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Lab 5: Grain Size Analysis (Sieve test)",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "ACTIVITY OF SOILS: Relative Density: solving applied problems",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Lab 6: Grain Size Analysis (Hydrometer test)",
-"k": "practical"
-},
-{
-"w": "7",
-"t": "SOIL COMPACTION: Introduction:types of compaction: Factors affecting compaction: soil density test",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "Lab 7: Compaction (Moisture-Density Relationship)",
-"k": "practical"
-},
-{
-"w": "8",
-"t": "Theory of compaction:relative compaction: solving applied problems",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Mid Term Exam 1",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "SOIL CLASSIFICATION: Textural Classification ( Triangular classification )",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "AASHTO Classification System with applied problems",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Unified Soil classification system USCS with applied problems",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "SOIL PERMEABILITY AND FLOW: Flow of Water Through Soils: Fluid Mechanics(Hydraulic Gradient)",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Darcy's law: Discharge And Seepage Velocities: Constant head permeability test: Falling head permeability test",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "HEADS AND ONE-DIMENSIONAL FLOW : solving applied problems",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Structural Analysis",
-"nameEn": "",
+"name": "التحليل الإنشائي",
+"nameEn": "Structural Analysis",
 "code": "MU02043052",
 "stage": "3",
 "semester": "5",
@@ -2224,8 +1935,177 @@
 ]
 },
 {
-"name": "Water Treatment I",
-"nameEn": "",
+"name": "التحليلات العددية والهندسية",
+"nameEn": "Numerical and Engineering Analysis",
+"code": "MU02043053",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "181",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction - Define and solve in ordinary differential equation and first order differential equation",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Application of first order differential equation",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Solve second and higher order differential equation and their application",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Theory of Laplace transform",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Theory of Laplace Inverse transform",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Fourier series",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Solution of partial differential equation : heat flow in body of homogenous material and laplace equation",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Solution of partial differential equation by use laplace equation",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Solve first order differential equation by use Euler, improved Euler,and Runge- Kutta methods",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Solve second order differential equation by use Runge- Kutta methods",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Simultaneous Linear equation, Gramer Rule , Gusse elimination ,Gusse Jordan ,and Gusse Seidle methods methods",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "System of non- Linear equation, Newton methods, Initial Approximation methods, Bisection and False position methods",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Finite differences :FWD,BWD and central differences",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Interpolation by use Gregory and lagrange methods",
+"k": "weekly"
+}
+]
+},
+{
+"name": "الهيدرولوجيا",
+"nameEn": "Hydrology",
+"code": "MU02043056",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "197",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction, Hydrologic Cycle",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Water Budget Introduction, Water Budget",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Flow measurements and units",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Precipitation",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Probability and positioning measurement of precipitation",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "rain gauges, the optimal number of precipitation measuring stations",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "calculation of catchment inflow from multiple rain gauges – Theissen polygons, isohyets",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Evaporation, Evapotranspiration and water demand",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Empirical equations for calculating evaporation",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Stream flow",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Measuring water levels and discharges",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Infiltration",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Hydrograph Analysis , standard hydrograph, standard hydrograph conversions",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Unit Hydrograph Analysis, frequency Analysis, Peak Discharge Estimation",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Flood",
+"k": "weekly"
+}
+]
+},
+{
+"name": "معالجة المياه 1",
+"nameEn": "Water Treatment I",
 "code": "MU02043051",
 "stage": "3",
 "semester": "5",
@@ -2381,304 +2261,130 @@
 ]
 },
 {
-"name": "GIS and Remote Sensing",
-"nameEn": "",
-"code": "MU02043066",
+"name": "ميكانيك التربة",
+"nameEn": "Soil Mechanics",
+"code": "MU02043054",
 "stage": "3",
-"semester": "6",
+"semester": "5",
 "system": "bologna",
 "source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "233",
+"page": "187",
 "weeks": [
 {
 "w": "1",
-"t": "Introduction to GIS-definitions, concept and history of developments in the field of Information systems, Components of a GIS; Sources of GIS Data, Database Management, Coordinate System and Projections in GIS, Data inputting in GIS, Data base design - editing and topology creation in GIS.",
+"t": "SOIL BEHAVIOUR & SOIL FORMATION : Introduction -",
 "k": "weekly"
 },
 {
 "w": "1",
-"t": "Lab 1: Georeferencing.",
+"t": "Lab 1: Introduction to soil Mechanics Lab and Report sections",
 "k": "practical"
 },
 {
 "w": "2",
-"t": "Georeferencing.",
+"t": "Geologic Cycle and Geological:soil formation: weathering: soil origin",
 "k": "weekly"
 },
 {
 "w": "2",
-"t": "Lab 2: Polygons, Lines and Points digitizing.",
+"t": "Lab 2: Water Content Determination",
 "k": "practical"
 },
 {
 "w": "3",
-"t": "Shapefiles.",
+"t": "SOIL MINERALOGY : Soil Composition and Engineering Properties : Clay Behavior",
 "k": "weekly"
 },
 {
 "w": "3",
-"t": "Lab 3: Map Finishing.",
+"t": "Lab 3: Specific Gravity Determination",
 "k": "practical"
 },
 {
 "w": "4",
-"t": "Polygons, Lines and Points digitizing.",
+"t": "Classification of Clay Mineral : Clay-Water Interaction : Soil Volume & Density Relationships",
 "k": "weekly"
 },
 {
 "w": "4",
-"t": "Lab 4: Map Symbology.",
+"t": "Lab 4: Atterberg's Limits (Liquid Limit and Plastic Limit)",
 "k": "practical"
 },
 {
 "w": "5",
-"t": "Lab 5: Linkage between spatial and non-spatial data.",
-"k": "practical"
+"t": "Soil Consistency: Atterberg limits : Plasticity, Liquidity, and Consistency Indexes",
+"k": "weekly"
 },
 {
 "w": "5",
-"t": "Attribute Table -Map Finishing.",
+"t": "Lab 5: Grain Size Analysis (Sieve test)",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "ACTIVITY OF SOILS: Relative Density: solving applied problems",
 "k": "weekly"
 },
 {
 "w": "6",
-"t": "Map Symbology+ Midterm Exam.",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Lab 6: Spatial data analysis.",
+"t": "Lab 6: Grain Size Analysis (Hydrometer test)",
 "k": "practical"
 },
 {
 "w": "7",
-"t": "Arc Toolbox and the role of GIS in Environmental Engineering practice.",
+"t": "SOIL COMPACTION: Introduction:types of compaction: Factors affecting compaction: soil density test",
 "k": "weekly"
 },
 {
 "w": "7",
-"t": "Lab 7: GIS Environmental Application.",
+"t": "Lab 7: Compaction (Moisture-Density Relationship)",
 "k": "practical"
 },
 {
 "w": "8",
-"t": "Spatial Suitability.",
+"t": "Theory of compaction:relative compaction: solving applied problems",
 "k": "weekly"
 },
 {
 "w": "9",
-"t": "Hydrological analysis.",
+"t": "Mid Term Exam 1",
 "k": "weekly"
 },
 {
 "w": "10",
-"t": "Calculation of Cut and Fill quantities.",
+"t": "SOIL CLASSIFICATION: Textural Classification ( Triangular classification )",
 "k": "weekly"
 },
 {
 "w": "11",
-"t": "Analysis of the spread of pollutants.",
+"t": "AASHTO Classification System with applied problems",
 "k": "weekly"
 },
 {
 "w": "12",
-"t": "Introduction to remote sensing -Fundamentals of RS.",
+"t": "Unified Soil classification system USCS with applied problems",
 "k": "weekly"
 },
 {
 "w": "13",
-"t": "Digital images.",
+"t": "SOIL PERMEABILITY AND FLOW: Flow of Water Through Soils: Fluid Mechanics(Hydraulic Gradient)",
 "k": "weekly"
 },
 {
 "w": "14",
-"t": "Passive and active sensors. Data sources.",
+"t": "Darcy's law: Discharge And Seepage Velocities: Constant head permeability test: Falling head permeability test",
 "k": "weekly"
 },
 {
 "w": "15",
-"t": "Image analysis. Image enhancement, band operations and classification",
+"t": "HEADS AND ONE-DIMENSIONAL FLOW : solving applied problems",
 "k": "weekly"
 }
 ]
 },
 {
-"name": "Radiation Pollution",
-"nameEn": "",
-"code": "MU02043063",
-"stage": "3",
-"semester": "6",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "215",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction: How does radioactive contamination affect the environment and how can it be reduced?",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Introduction: How does radioactive contamination affect the environment and how can it be reduced?",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "sources of radioactive contamination.",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "How can the phenomenon of radioactive contamination be overcome and reduced?.",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Radioactive contamination within the industrial environment and ways to get rid of it?.",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "The effects of radioactive contamination on workers in the nuclear field.",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "The effects of radioactive contamination on workers in the nuclear field.",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "The effects of radioactive contamination on agriculture and agricultural crops.",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "The effects of radioactive contamination on agriculture and agricultural crops.",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Effects of radioactive contamination on humans and the environment.",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Effects of radioactive contamination on humans and the environment.",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Effects of radioactive contamination on soil.",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Effects of radioactive contamination on soil.",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "The effects of radioactive contamination on water resources.",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "The effects of radioactive contamination on water resources.",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Soil Pollution",
-"nameEn": "",
-"code": "MU02043064",
-"stage": "3",
-"semester": "6",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "222",
-"weeks": [
-{
-"w": "1",
-"t": "Definition and introduction, environment, ecology, ecosystem",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "soil science, environment pollution, soil-water and air pollution g of soil",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "relationships, soil pollution, forming and developing of soil, weathering and erosion",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "soil forming factors and processes, horizons developments, soil physical properties and pollution",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "texture, structure, aeration, temperature, color, density, porosity",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "void ratio, permeability, infiltration rate, soil-water and pollution, soil moisture and water content, classification, energy, movement",
-"k": "weekly"
-},
-{
-"w": "7",
-"t": "Mid-term Exam + determination. soil chemical properties and pollution,",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "minerals and organic colloids, ion exchange (CEC) soil pollution, salinity (EC) and alkalinity (PH), classification of saline soil, soil corrosively,",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "biological properties and pollution, organism classification, O,M Decomposition ( C: N ratio),",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "the carbon, nitrogen-cycle, classification of Iraqi soil for agriculture and engineering purpose Soil desertification kinds of physical, chemical and biological properties pollution",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "sources of pollutions ( industrial, agricultural, municipal and others), soil pollution treatment",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "soil treatment planning, kind of treatment",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "In or Ex Situ-physical chemical and biological",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Irrigation , drainage",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "land reclamation in Iraq",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Solid and hazardous waste management",
-"nameEn": "",
+"name": "إدارة النفايات الصلبة والخطرة",
+"nameEn": "Solid and hazardous waste management",
 "code": "MU02043065",
 "stage": "3",
 "semester": "6",
@@ -2764,8 +2470,182 @@
 ]
 },
 {
-"name": "Water Treatment II",
-"nameEn": "",
+"name": "التلوث الإشعاعي",
+"nameEn": "Radiation Pollution",
+"code": "MU02043063",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "215",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction: How does radioactive contamination affect the environment and how can it be reduced?",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Introduction: How does radioactive contamination affect the environment and how can it be reduced?",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "sources of radioactive contamination.",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "How can the phenomenon of radioactive contamination be overcome and reduced?.",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Radioactive contamination within the industrial environment and ways to get rid of it?.",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "The effects of radioactive contamination on workers in the nuclear field.",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "The effects of radioactive contamination on workers in the nuclear field.",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "The effects of radioactive contamination on agriculture and agricultural crops.",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "The effects of radioactive contamination on agriculture and agricultural crops.",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Effects of radioactive contamination on humans and the environment.",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Effects of radioactive contamination on humans and the environment.",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Effects of radioactive contamination on soil.",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Effects of radioactive contamination on soil.",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "The effects of radioactive contamination on water resources.",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "The effects of radioactive contamination on water resources.",
+"k": "weekly"
+}
+]
+},
+{
+"name": "تلوث التربة",
+"nameEn": "Soil Pollution",
+"code": "MU02043064",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "222",
+"weeks": [
+{
+"w": "1",
+"t": "Definition and introduction, environment, ecology, ecosystem",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "soil science, environment pollution, soil-water and air pollution g of soil",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "relationships, soil pollution, forming and developing of soil, weathering and erosion",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "soil forming factors and processes, horizons developments, soil physical properties and pollution",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "texture, structure, aeration, temperature, color, density, porosity",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "void ratio, permeability, infiltration rate, soil-water and pollution, soil moisture and water content, classification, energy, movement",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "Mid-term Exam + determination. soil chemical properties and pollution,",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "minerals and organic colloids, ion exchange (CEC) soil pollution, salinity (EC) and alkalinity (PH), classification of saline soil, soil corrosively,",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "biological properties and pollution, organism classification, O,M Decomposition ( C: N ratio),",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "the carbon, nitrogen-cycle, classification of Iraqi soil for agriculture and engineering purpose Soil desertification kinds of physical, chemical and biological properties pollution",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "sources of pollutions ( industrial, agricultural, municipal and others), soil pollution treatment",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "soil treatment planning, kind of treatment",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "In or Ex Situ-physical chemical and biological",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Irrigation , drainage",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "land reclamation in Iraq",
+"k": "weekly"
+}
+]
+},
+{
+"name": "معالجة المياه 2",
+"nameEn": "Water Treatment II",
 "code": "MU02043061",
 "stage": "3",
 "semester": "6",
@@ -2906,8 +2786,130 @@
 ]
 },
 {
-"name": "Engineering Economy and Management",
-"nameEn": "",
+"name": "نظم المعلومات الجغرافية والاستشعار عن بعد",
+"nameEn": "GIS and Remote Sensing",
+"code": "MU02043066",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "233",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to GIS-definitions, concept and history of developments in the field of Information systems, Components of a GIS; Sources of GIS Data, Database Management, Coordinate System and Projections in GIS, Data inputting in GIS, Data base design - editing and topology creation in GIS.",
+"k": "weekly"
+},
+{
+"w": "1",
+"t": "Lab 1: Georeferencing.",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Georeferencing.",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Lab 2: Polygons, Lines and Points digitizing.",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Shapefiles.",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Lab 3: Map Finishing.",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "Polygons, Lines and Points digitizing.",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Lab 4: Map Symbology.",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "Lab 5: Linkage between spatial and non-spatial data.",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "Attribute Table -Map Finishing.",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Map Symbology+ Midterm Exam.",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Lab 6: Spatial data analysis.",
+"k": "practical"
+},
+{
+"w": "7",
+"t": "Arc Toolbox and the role of GIS in Environmental Engineering practice.",
+"k": "weekly"
+},
+{
+"w": "7",
+"t": "Lab 7: GIS Environmental Application.",
+"k": "practical"
+},
+{
+"w": "8",
+"t": "Spatial Suitability.",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Hydrological analysis.",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Calculation of Cut and Fill quantities.",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Analysis of the spread of pollutants.",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Introduction to remote sensing -Fundamentals of RS.",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Digital images.",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Passive and active sensors. Data sources.",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Image analysis. Image enhancement, band operations and classification",
+"k": "weekly"
+}
+]
+},
+{
+"name": "الاقتصاد الهندسي والإدارة",
+"nameEn": "Engineering Economy and Management",
 "code": "MU02044074",
 "stage": "4",
 "semester": "7",
@@ -2988,8 +2990,90 @@
 ]
 },
 {
-"name": "Environmental Impact Assessments and Legislation",
-"nameEn": "",
+"name": "التلوث الضوضائي",
+"nameEn": "Noise Pollution",
+"code": "MU02044073",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "250",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction of Noise (sound physics)",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Introduction of Noise (sound physics)",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Sound pressure level, sound power level &sound intensity level",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Sound pressure level, sound power level &sound intensity level",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Addition of sound pressure level",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Sound weighting filters",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Equivalent continues level",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Propagation of sound in open area",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Propagation of sound in closed space",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "Sound insulation",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Sound insulation",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Absorbent material",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "The environmental effects of noise",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "The environmental effects of noise",
+"k": "weekly"
+}
+]
+},
+{
+"name": "تقييم الأثر البيئي والتشريعات",
+"nameEn": "Environmental Impact Assessments and Legislation",
 "code": "MU02044075",
 "stage": "4",
 "semester": "7",
@@ -3075,8 +3159,8 @@
 ]
 },
 {
-"name": "Industrial Wastewater Treatment",
-"nameEn": "",
+"name": "معالجة مياه الصرف الصناعي",
+"nameEn": "Industrial Wastewater Treatment",
 "code": "MU02044072",
 "stage": "4",
 "semester": "7",
@@ -3212,172 +3296,8 @@
 ]
 },
 {
-"name": "Noise Pollution",
-"nameEn": "",
-"code": "MU02044073",
-"stage": "4",
-"semester": "7",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "250",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction of Noise (sound physics)",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Introduction of Noise (sound physics)",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Sound pressure level, sound power level &sound intensity level",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Sound pressure level, sound power level &sound intensity level",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Addition of sound pressure level",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Sound weighting filters",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Equivalent continues level",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Propagation of sound in open area",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Propagation of sound in closed space",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "Sound insulation",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Sound insulation",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Absorbent material",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "The environmental effects of noise",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "The environmental effects of noise",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Air Pollution",
-"nameEn": "",
-"code": "MU02044082",
-"stage": "4",
-"semester": "8",
-"system": "bologna",
-"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
-"page": "270",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction to air pollution and the sources of air pollution",
-"k": "weekly"
-},
-{
-"w": "2",
-"t": "Gaseous pollutants",
-"k": "weekly"
-},
-{
-"w": "3",
-"t": "Particulate pollutants",
-"k": "weekly"
-},
-{
-"w": "4",
-"t": "Effects of air pollution on the environment",
-"k": "weekly"
-},
-{
-"w": "5",
-"t": "Introduction to air pollution models",
-"k": "weekly"
-},
-{
-"w": "6",
-"t": "Air pollution meteorology and The measurement and monitoring of air pollution",
-"k": "weekly"
-},
-{
-"w": "8",
-"t": "Air pollution control",
-"k": "weekly"
-},
-{
-"w": "9",
-"t": "Settling chamber",
-"k": "weekly"
-},
-{
-"w": "10",
-"t": "Cyclone",
-"k": "weekly"
-},
-{
-"w": "11",
-"t": "ESP",
-"k": "weekly"
-},
-{
-"w": "12",
-"t": "Incinerator",
-"k": "weekly"
-},
-{
-"w": "13",
-"t": "Condensation",
-"k": "weekly"
-},
-{
-"w": "14",
-"t": "Wet scrubber , and odor",
-"k": "weekly"
-},
-{
-"w": "15",
-"t": "Absorption",
-"k": "weekly"
-}
-]
-},
-{
-"name": "Engineering Project &Ethics",
-"nameEn": "",
+"name": "المشروع الهندسي وأخلاقيات المهنة",
+"nameEn": "Engineering Project &Ethics",
 "code": "MU02044085",
 "stage": "4",
 "semester": "8",
@@ -3458,8 +3378,90 @@
 ]
 },
 {
-"name": "Water Quality",
-"nameEn": "",
+"name": "تلوث الهواء",
+"nameEn": "Air Pollution",
+"code": "MU02044082",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"source": "https://uomustansiriyah.edu.iq/media/attachments/151/151_2024_05_11%2101_12_04_AM.pdf",
+"page": "270",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to air pollution and the sources of air pollution",
+"k": "weekly"
+},
+{
+"w": "2",
+"t": "Gaseous pollutants",
+"k": "weekly"
+},
+{
+"w": "3",
+"t": "Particulate pollutants",
+"k": "weekly"
+},
+{
+"w": "4",
+"t": "Effects of air pollution on the environment",
+"k": "weekly"
+},
+{
+"w": "5",
+"t": "Introduction to air pollution models",
+"k": "weekly"
+},
+{
+"w": "6",
+"t": "Air pollution meteorology and The measurement and monitoring of air pollution",
+"k": "weekly"
+},
+{
+"w": "8",
+"t": "Air pollution control",
+"k": "weekly"
+},
+{
+"w": "9",
+"t": "Settling chamber",
+"k": "weekly"
+},
+{
+"w": "10",
+"t": "Cyclone",
+"k": "weekly"
+},
+{
+"w": "11",
+"t": "ESP",
+"k": "weekly"
+},
+{
+"w": "12",
+"t": "Incinerator",
+"k": "weekly"
+},
+{
+"w": "13",
+"t": "Condensation",
+"k": "weekly"
+},
+{
+"w": "14",
+"t": "Wet scrubber , and odor",
+"k": "weekly"
+},
+{
+"w": "15",
+"t": "Absorption",
+"k": "weekly"
+}
+]
+},
+{
+"name": "نوعية المياه",
+"nameEn": "Water Quality",
 "code": "MU02044084",
 "stage": "4",
 "semester": "8",

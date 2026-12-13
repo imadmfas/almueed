@@ -1,5 +1,5 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797152605';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797153449';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -30,7 +30,7 @@ const directory = () => load('data/directory.json');
 const syllabi = () => load('data/syllabi/index.json');
 const syllabus = id => load(`data/syllabi/${id}.json`);
 const TRACK = { theoretical: 'نظري', practical: 'عملي', mixed: 'نظري وعملي', weekly: '', unit: 'وحدة', lecture_topic: 'نظري', laboratory_activity: 'عملي', practical_topic: 'عملي', teaching_week: '', teaching_unit: 'وحدة', revision: 'مراجعة', examination: 'امتحان' };
-const sylCard = p => `<a class="card" href="#/syl/${p.id}"><span class="pill">مفردات موثقة · <bdi class="ltr">${esc(p.year)}</bdi></span><h3>${esc(p.department)}</h3><p>${esc(p.university)} — ${esc(p.college)}<br>${cnt(p.courses, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])} · ${cnt(p.weeks, ['موضوع واحد', 'موضوعان', 'موضوعات', 'موضوعًا'])} أسبوعيًّا</p></a>`;
+const sylCard = p => `<a class="card" href="#/syl/${p.id}"><span class="pill">مفردات موثقة · <bdi class="ltr">${esc(p.year)}</bdi></span><h3>${esc(p.department)}</h3><p>${esc(p.university)} — ${esc(p.college)}<br>${cnt(p.courses, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])} · ${cnt(p.weeks, ['موضوع واحد', 'موضوعان', 'موضوعات', 'موضوعًا'])} أسبوعيًّا${p.lessons ? `<br><b>${cnt(p.lessons, ['مقرر مشروح', 'مقرران مشروحان', 'مقررات مشروحة', 'مقررًا مشروحًا'])}</b>` : ''}</p></a>`;
 async function sylSection(filter, title = 'المفردات الأسبوعية الموثقة') {
   let idx; try { idx = await syllabi(); } catch { return ''; }
   const list = idx.programmes.filter(filter);
@@ -48,11 +48,13 @@ async function sylView(id) {
   <h1>${esc(p.department)}</h1>
   <p>${esc(p.university)} — ${esc(p.college)} · العام الدراسي <bdi class="ltr">${esc(p.year)}</bdi> · ${cnt(p.courses.length, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])}</p>
   <input type="text" id="cfil" placeholder="ابحث عن مقرر أو موضوع…">
-  <div id="clist">${[...groups.entries()].map(([g, cs]) => `<section class="section" data-g><h2>${gTitle(g)}</h2>${cs.map(([c, i]) => `<details class="lecture" data-c="${esc(norm(c.name + ' ' + c.nameEn + ' ' + c.weeks.map(w => w.t).join(' ')))}"><summary><span class="num">${c.weeks.length}</span><bdi>${esc(c.name)}</bdi>${c.code ? ` <span class="pill ltr">${esc(c.code)}</span>` : ''}</summary><div class="body">
+  <div id="clist">${[...groups.entries()].map(([g, cs]) => `<section class="section" data-g><h2>${gTitle(g)}</h2>${cs.map(([c, i]) => `<details class="lecture" data-c="${esc(norm(c.name + ' ' + c.nameEn + ' ' + c.weeks.map(w => w.t).join(' ')))}"><summary><span class="num">${c.weeks.length}</span><bdi>${esc(c.name)}</bdi>${c.lesson ? ' <span class="pill">مشروح</span>' : ''}${c.code ? ` <span class="pill ltr">${esc(c.code)}</span>` : ''}</summary><div class="body">
     ${c.nameEn ? `<p class="meta ltr">${esc(c.nameEn)}</p>` : ''}
     <ol class="weeks">${c.weeks.map(w => `<li><b>الأسبوع ${esc(w.w)}</b>${TRACK[w.k] ? ` <span class="pill">${TRACK[w.k]}</span>` : ''}<div dir="auto">${esc(w.t)}</div></li>`).join('')}</ol>
     ${c.source ? `<p class="meta"><a href="${esc(c.source)}" target="_blank" rel="noopener">الوثيقة الرسمية${c.page ? ` (ص ${esc(c.page)})` : ''}</a></p>` : ''}
+    ${c.lesson ? `<p><a class="btn small" href="#/course/${c.lesson}/lectures">الشرح وبنك الأسئلة والاختبار ←</a></p>` : ''}
     <p><a href="#/forum">اسأل عن هذا المقرر في المنتدى ←</a></p></div></details>`).join('')}</section>`).join('')}</div>`, 'universities', p.department);
+  store.set('lastSyl', { id: p.id, name: `${p.department} — ${p.university}` });
   const f = document.getElementById('cfil');
   f.oninput = () => { const n = norm(f.value.trim()); document.querySelectorAll('[data-c]').forEach(d => { d.hidden = n && !d.dataset.c.includes(n); if (n && !d.hidden) d.open = true; }); };
 }
@@ -154,14 +156,15 @@ async function home() {
   </section>`, 'home');
 }
 
-const courseCard = c => `<a class="card" href="#/course/${c.id}"><div class="tile-icon">${c.icon}</div><h3>${esc(c.title)}</h3><p>${c.lectures.length} محاضرات · ${c.quiz.length} سؤالًا</p></a>`;
+const courseCard = c => `<a class="card" href="#/course/${c.id}"><div class="tile-icon">${c.icon}</div><h3>${esc(c.title)}</h3><p>${cnt(c.lectures.length, ['محاضرة واحدة', 'محاضرتان', 'محاضرات', 'محاضرة'])} · ${cnt(c.quiz.length + c.lectures.reduce((n, l) => n + (l.questions ? l.questions.length : 0), 0), ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا'])}</p></a>`;
 
 async function common() {
   const s = await structure();
   const cs = await Promise.all(s.common.map(course));
   view(`${pagenav('', '')}<h1>المواد المشتركة</h1>
   <p>مواد يدرسها طلبة المرحلة الأولى في أغلب الكليات، مهما كان اختصاصهم.</p>
-  <div class="grid">${cs.map(courseCard).join('')}</div>`, 'common', 'المواد المشتركة');
+  <div class="grid">${cs.map(courseCard).join('')}</div>
+  ${s.explained ? `<section class="section"><h2>مقررات هندسية مشروحة</h2><p class="meta">مقررات أساسية في المرحلة الأولى لأقسام هندسية كثيرة، مكتوبة على مفردات رسمية موثقة، ولكل محاضرة أسئلتها، ولكل مقرر بنك أسئلة.</p><div class="grid">${(await Promise.all(s.explained.map(course))).map(courseCard).join('')}</div></section>` : ''}`, 'common', 'المواد المشتركة');
 }
 
 async function courseView(id, tab = 'lectures') {
@@ -172,7 +175,8 @@ async function courseView(id, tab = 'lectures') {
   const tabs = [...(c.syllabus ? [['syllabus', 'المفردات']] : []), ['lectures', 'المحاضرات'], ['quiz', c.syllabus ? 'الاختبارات' : 'بنك الأسئلة'], ...(terms.length ? [['terms', 'المصطلحات']] : []), ['forum', 'اسأل عن المادة']];
   const s = await structure();
   const home = c.dept ? findDept(s, c.dept) : null;
-  const backHref = home ? `#/dept/${home.d.id}` : '#/common', backLabel = home ? home.d.name : 'المواد المشتركة';
+  const ls = c.kind === 'syllabus' ? store.get('lastSyl', null) : null;
+  const backHref = home ? `#/dept/${home.d.id}` : ls ? `#/syl/${ls.id}` : '#/common', backLabel = home ? home.d.name : ls ? ls.name : 'المواد المشتركة';
   view(`${pagenav(backHref, backLabel)}
   <div class="crumbs"><a href="${backHref}">${esc(backLabel)}</a> / ${esc(c.title)}</div>
   ${c.meta ? `<p class="meta">${esc(c.meta)}</p>` : ''}
@@ -200,7 +204,7 @@ async function courseView(id, tab = 'lectures') {
 function quiz(el, c) {
   let answered = 0, right = 0;
   const best = store.get('best:' + c.id, null);
-  el.innerHTML = c.quiz.map((q, i) => `${q.passage ? `<div class="card ltr" style="margin-bottom:10px">${esc(q.passage)}</div>` : ''}<div class="q" data-i="${i}"><b>${i + 1}. ${esc(q.q)}</b><div class="opts">${q.options.map((o, j) => `<button type="button" class="opt" data-j="${j}">${esc(o)}</button>`).join('')}</div><div class="why" hidden></div></div>`).join('')
+  el.innerHTML = c.quiz.map((q, i) => `${q.passage ? `<div class="card ltr" style="margin-bottom:10px">${esc(q.passage)}</div>` : ''}<div class="q" data-i="${i}"><b>${i + 1}. ${esc(q.q)}</b><div class="opts">${q.options.map((o, j) => `<button type="button" class="opt" data-j="${j}"><bdi>${esc(o)}</bdi></button>`).join('')}</div><div class="why" hidden></div></div>`).join('')
     + `<div class="score"><span id="scoreTxt">أجب عن الأسئلة لترى نتيجتك${best != null ? ` · أفضل نتيجة سابقة: ${best}٪` : ''}</span><button class="btn small" id="again">أعد الاختبار</button></div>`;
   el.querySelectorAll('.q').forEach(box => {
     const q = c.quiz[box.dataset.i];

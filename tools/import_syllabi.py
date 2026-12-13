@@ -10,6 +10,8 @@
 """
 import json, sys, re, pathlib, hashlib, collections
 import openpyxl
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from course_names_ar import ar_name
 
 # مطابقة أسماء INCR غير العربية أو المختلفة بأسماء دليل القبول المركزي
 MAP = {
@@ -35,8 +37,8 @@ for r in rows[1:]:
     p = progs.setdefault(pid, {"id": pid, "university": uni, "college": col, "department": dep, "year": year, "courses": collections.OrderedDict()})
     oid = g(r, "offering_id")
     c = p["courses"].setdefault(oid, {
-        "name": clean(g(r, "course_name_ar")) or clean(g(r, "course_name_en")),
-        "nameEn": clean(g(r, "course_name_en")) if clean(g(r, "course_name_ar")) else "",
+        "name": ar_name(clean(g(r, "course_name_ar")) or clean(g(r, "course_name_en"))),
+        "nameEn": "" if clean(g(r, "course_name_ar")) else clean(g(r, "course_name_en")),
         "code": clean(g(r, "course_code")), "stage": clean(g(r, "academic_stage")), "semester": clean(g(r, "semester")),
         "system": clean(g(r, "academic_system")), "source": clean(g(r, "source_url")), "page": clean(g(r, "source_page")),
         "weeks": []})
@@ -50,6 +52,12 @@ def wkey(x):
     m = re.match(r"\d+", x["w"] or "")
     return int(m.group()) if m else 999
 
+LINKS = {}
+lp = pathlib.Path("data/source/lesson-links.json")
+if lp.exists():
+    for e in json.loads(lp.read_text(encoding="utf8"))["links"]:
+        for m in e["match"]:
+            LINKS[tuple(m)] = e["course"]
 out_dir = pathlib.Path("data/syllabi"); out_dir.mkdir(parents=True, exist_ok=True)
 for f in out_dir.glob("*.json"):
     f.unlink()
@@ -63,11 +71,14 @@ for p in progs.values():
             if k not in seen:
                 seen.add(k); weeks.append(w)
         c["weeks"] = weeks
+        lk = LINKS.get((p["university"], p["department"], c["name"]))
+        if lk:
+            c["lesson"] = lk
         courses.append(c)
     courses.sort(key=lambda c: (int(c["stage"]) if c["stage"].isdigit() else 9, int(c["semester"]) if c["semester"].isdigit() else 9, c["name"]))
     body = {k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": courses}
     (out_dir / f"{p['id']}.json").write_text(json.dumps(body, ensure_ascii=False, indent=0), encoding="utf8")
-    index.append({k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": len(courses), "weeks": sum(len(c["weeks"]) for c in courses)})
+    index.append({k: p[k] for k in ("id", "university", "college", "department", "year")} | {"courses": len(courses), "weeks": sum(len(c["weeks"]) for c in courses), "lessons": sum(1 for c in courses if c.get("lesson"))})
 index.sort(key=lambda x: (x["department"], x["university"], x["year"]), reverse=False)
 (out_dir / "index.json").write_text(json.dumps({"source": "السجل الوطني للمناهج الجامعية العراقية (INCR) — الصفوف المعتمدة فقط", "programmes": index}, ensure_ascii=False, indent=1), encoding="utf8")
-print(f"{len(index)} برنامجًا، {sum(x['courses'] for x in index)} مقررًا، {sum(x['weeks'] for x in index)} موضوعًا أسبوعيًّا ← {out_dir}")
+print(f"{sum(x['lessons'] for x in index)} مقررًا مربوطًا بشرح، {len(index)} برنامجًا، {sum(x['courses'] for x in index)} مقررًا، {sum(x['weeks'] for x in index)} موضوعًا أسبوعيًّا ← {out_dir}")

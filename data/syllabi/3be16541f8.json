@@ -6,73 +6,6 @@
 "year": "2024-2025",
 "courses": [
 {
-"name": "اإلحصاء",
-"nameEn": "",
-"code": "",
-"stage": "1",
-"semester": "",
-"system": "annual",
-"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
-"page": "64",
-"weeks": [
-{
-"w": "1",
-"t": "علم االحصاء، تعريفه ، اهميته، عالقته بالعلوم االخرى statistics تعريف ، الطريقة االحصائية مراجعة الطريقة . االحصائية",
-"k": "teaching_week"
-},
-{
-"w": "2–3",
-"t": "ا تصنيف وتبويب البيانات ، تكوين",
-"k": "teaching_week"
-},
-{
-"w": "4–5",
-"t": "العرض البياني : للبيانات المبوبة- أ– . المدرج التكراري ب– المضلع . التكراري ج– . المنحني التكراري د– المنحني التكراري للتجمع الصاعد . والنازل",
-"k": "teaching_week"
-},
-{
-"w": "6",
-"t": "يق اس النزعة المركزية ، مفهومها واستخداماتها ، الوسط الحسابي في البيانات هير المبوبة وال بيانات المبوبة (طريقة م طولة . ) طريقة مختصرة Averages or Measures of Central Tendency",
-"k": "teaching_week"
-},
-{
-"w": "7–8",
-"t": "، الوسيط ، تعريفه طرق حسابه للبيانات هير المبوبة والمبوبة . حسابيا وبيانيا ، المنوال مفهومه ،حسابه للبيانات هير المبوبة والمبوبة(طريقة بيرسون حسابيا وبيانيا . ) The Mediau",
-"k": "teaching_week"
-},
-{
-"w": "9",
-"t": "مقاييس ال تشتت ، مفهومها واستخداماتها ، Disperison المدى للبيانات هير ، المبوبة والمبوبة االنحراف الربيعي للبيانات هير المبوبة . ا",
-"k": "teaching_week"
-},
-{
-"w": "10",
-"t": "االنحراف الربيعي للبيانات المبوبة حسابيا وبيانيا . Semi-Inter – Quartile – Range ا",
-"k": "teaching_week"
-},
-{
-"w": "11",
-"t": "االنحراف الم توسط ، ،مفهومه واهميته طرق حسابه للبيانات هير المبوبة ا",
-"k": "teaching_week"
-},
-{
-"w": "12–13",
-"t": "االنحراف القياسي (المعياري)،مفهومه ، واهميته طرق حسابه للبيانات هير المبوبة والمبوبة Standard Deviation ا",
-"k": "teaching_week"
-},
-{
-"w": "14",
-"t": "االرتباط البسيط ،مفهومه ، طرق حسابه للبيانات هير المبوبة( طريقة مطولة .) وطريقة مختصرة Simple",
-"k": "teaching_week"
-},
-{
-"w": "15",
-"t": "معامل ارتباط person للبيانات المبوبة",
-"k": "teaching_week"
-}
-]
-},
-{
 "name": "اقتصاد ومالية عامة",
 "nameEn": "",
 "code": "",
@@ -160,255 +93,74 @@
 ]
 },
 {
-"name": "اللغة العربية",
+"name": "الإحصاء",
 "nameEn": "",
 "code": "",
 "stage": "1",
 "semester": "",
 "system": "annual",
 "source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
-"page": "70",
-"weeks": [
-{
-"w": "1–5",
-"t": "النح و والصرف ،(األسما ، األفعال .)الضمائر",
-"k": "teaching_week"
-},
-{
-"w": "6–10",
-"t": "ب نا الجملة .والتراكيب النحوية",
-"k": "teaching_week"
-},
-{
-"w": "15–20",
-"t": "مفهوم االخطا . اللغوية قواعد كتابة التا المربوطة والتا المفتوحة",
-"k": "teaching_week"
-}
-]
-},
-{
-"name": "تطبيقات الحاسوب",
-"nameEn": "",
-"code": "",
-"stage": "1",
-"semester": "",
-"system": "annual",
-"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
-"page": "41",
-"weeks": [
-{
-"w": "3–12",
-"t": "ا ن افذ Windows Control panal التعامل مع النافذه قائمة البدايهstart",
-"k": "teaching_week"
-},
-{
-"w": "13–14",
-"t": "اخالقيات الحاسوب",
-"k": "teaching_week"
-},
-{
-"w": "15–26",
-"t": "معالج النصوص Microsoft word زرOffice الصفحه الرئي يه Home ادراجinsert تخطيط الصفحه page layout",
-"k": "teaching_week"
-},
-{
-"w": "27–30",
-"t": "االنترنت",
-"k": "teaching_week"
-}
-]
-},
-{
-"name": "حقوق االنسان",
-"nameEn": "",
-"code": "",
-"stage": "1",
-"semester": "",
-"system": "annual",
-"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
-"page": "54",
+"page": "64",
 "weeks": [
 {
 "w": "1",
-"t": "الع،قة بين حقوق االنسان والحريات . العامة في االع،ن العالمي لحقوق االنسان",
+"t": "علم االحصاء، تعريفه ، اهميته، عالقته بالعلوم االخرى statistics تعريف ، الطريقة االحصائية مراجعة الطريقة . االحصائية",
 "k": "teaching_week"
 },
 {
-"w": "2",
-"t": "في المواثيق االقليمية والدساتير . الوطنية",
+"w": "2–3",
+"t": "ا تصنيف وتبويب البيانات ، تكوين",
 "k": "teaching_week"
 },
 {
-"w": "3",
-"t": "اشكال واصناف حقوق االنسان والترابط بينها",
-"k": "teaching_week"
-},
-{
-"w": "4",
-"t": ". المواثيق الدولية",
-"k": "teaching_week"
-},
-{
-"w": "5",
-"t": "حقوق االنسان االقتصادية واالجتماعية والثقافية وحقوق االنسان المدنية . والسياسية ا",
+"w": "4–5",
+"t": "العرض البياني : للبيانات المبوبة- أ– . المدرج التكراري ب– المضلع . التكراري ج– . المنحني التكراري د– المنحني التكراري للتجمع الصاعد . والنازل",
 "k": "teaching_week"
 },
 {
 "w": "6",
-"t": "حقوق االنسان الحديثة : الحق في التنمية،الحق في البي ة النظيفة،الحق في التضامن ،الحق ) في االس،م ...الخ",
+"t": "يق اس النزعة المركزية ، مفهومها واستخداماتها ، الوسط الحسابي في البيانات هير المبوبة وال بيانات المبوبة (طريقة م طولة . ) طريقة مختصرة Averages or Measures of Central Tendency",
 "k": "teaching_week"
 },
 {
-"w": "7",
-"t": "الترابط بين حقوق االنسان كل ال يتجز",
-"k": "teaching_week"
-},
-{
-"w": "8",
-"t": "ضمانات احترام وحماية حقوق االنسان اثر ازدواجية القضا على . الحريات العامة",
+"w": "7–8",
+"t": "، الوسيط ، تعريفه طرق حسابه للبيانات هير المبوبة والمبوبة . حسابيا وبيانيا ، المنوال مفهومه ،حسابه للبيانات هير المبوبة والمبوبة(طريقة بيرسون حسابيا وبيانيا . ) The Mediau",
 "k": "teaching_week"
 },
 {
 "w": "9",
-"t": "ضمانات احترام وحماية حقوق االنسان على الصعيد الوطني",
+"t": "مقاييس ال تشتت ، مفهومها واستخداماتها ، Disperison المدى للبيانات هير ، المبوبة والمبوبة االنحراف الربيعي للبيانات هير المبوبة . ا",
 "k": "teaching_week"
 },
 {
 "w": "10",
-"t": "الضمانات في الدستور والقوانين",
-"k": "teaching_week"
-},
-{
-"w": "12",
-"t": "ضمانات الحرية العامة",
-"k": "teaching_week"
-},
-{
-"w": "13",
-"t": "التقاضي او التظلم . غير القضائي",
-"k": "teaching_week"
-},
-{
-"w": "14",
-"t": ". الطعن القضائي : تحديد مسؤولية الدولة عن اعمالها . الشرعية",
-"k": "teaching_week"
-},
-{
-"w": "17",
-"t": ". مجلس الدولة وضعية القضاة . قانونيا",
-"k": "teaching_week"
-},
-{
-"w": "18",
-"t": "الحريات العامة بمقتضى الفقه االدار",
-"k": "teaching_week"
-},
-{
-"w": "19",
-"t": "المبادا العامة التي تحكم الفقه االدار في مجال الحريات العامة",
-"k": "teaching_week"
-},
-{
-"w": "20",
-"t": "مفهوم المساواة : التطور التاريخي . لمفهوم المساواة : التطور الحديث . لفكرة المساواة المساواة بين الجنسين المساواة بين االفراد تبع معتقداتهم . وعنصرهم",
-"k": "teaching_week"
-}
-]
-},
-{
-"name": "قرا ات محاسبية",
-"nameEn": "",
-"code": "",
-"stage": "1",
-"semester": "",
-"system": "annual",
-"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
-"page": "50",
-"weeks": [
-{
-"w": "1",
-"t": "التعريف بالمصتلحات االنكليزية األساسية",
-"k": "teaching_week"
-},
-{
-"w": "2",
-"t": "التعرف على المصتلحات األساسية ف التخصصات اإلدارية",
-"k": "teaching_week"
-},
-{
-"w": "3",
-"t": "التعرف على المصتلحات األساسية ف اختصاص المحاسبة",
-"k": "teaching_week"
-},
-{
-"w": "4",
-"t": "قراءات لمواضيع مختارة ف مجال التخصصات اإلدارية",
-"k": "teaching_week"
-},
-{
-"w": "5",
-"t": "، تعريف المحاسبة فروع المحاسبة",
-"k": "teaching_week"
-},
-{
-"w": "6",
-"t": "،المحاسبة كمهنة المنظمات والمعا د المتخصصة",
-"k": "teaching_week"
-},
-{
-"w": "7",
-"t": "قراءة لموضوع حول مفهوم المحاسبة",
-"k": "teaching_week"
-},
-{
-"w": "9",
-"t": "مصتلحات الفروض والمبادئ المحاسبية",
-"k": "teaching_week"
-},
-{
-"w": "10",
-"t": "قراءات ف نظرية المحاسبة ، مداخل ومنا ج الفكر المحاسب",
+"t": "االنحراف الربيعي للبيانات المبوبة حسابيا وبيانيا . Semi-Inter – Quartile – Range ا",
 "k": "teaching_week"
 },
 {
 "w": "11",
-"t": "قراءات ف نظرية المحاسبة، أشكال ومختتات",
+"t": "االنحراف الم توسط ، ،مفهومه واهميته طرق حسابه للبيانات هير المبوبة ا",
 "k": "teaching_week"
 },
 {
-"w": "13",
-"t": "لجا إعداد المعايير المحاسبية",
+"w": "12–13",
+"t": "االنحراف القياسي (المعياري)،مفهومه ، واهميته طرق حسابه للبيانات هير المبوبة والمبوبة Standard Deviation ا",
 "k": "teaching_week"
 },
 {
 "w": "14",
-"t": "قراءات ف معايير المحاسبة المالية",
+"t": "االرتباط البسيط ،مفهومه ، طرق حسابه للبيانات هير المبوبة( طريقة مطولة .) وطريقة مختصرة Simple",
 "k": "teaching_week"
 },
 {
 "w": "15",
-"t": "قراءات ف معايير المحاسبة الحكومية",
-"k": "teaching_week"
-},
-{
-"w": "16",
-"t": "، القيود المحاسبة نماذج مختلفة",
-"k": "teaching_week"
-},
-{
-"w": "17",
-"t": "،القيود المحاسبية ،قراءات متعددة الجوانب الشكلية",
-"k": "teaching_week"
-},
-{
-"w": "19",
-"t": "قراءات لمواضيع ف حساب المتاجرة",
+"t": "معامل ارتباط person للبيانات المبوبة",
 "k": "teaching_week"
 }
 ]
 },
 {
-"name": "لغة انكليزية",
+"name": "اللغة الإنكليزية",
 "nameEn": "",
 "code": "",
 "stage": "1",
@@ -535,6 +287,254 @@
 {
 "w": "30",
 "t": "Terms of capital and debits",
+"k": "teaching_week"
+}
+]
+},
+{
+"name": "اللغة العربية",
+"nameEn": "",
+"code": "",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
+"page": "70",
+"weeks": [
+{
+"w": "1–5",
+"t": "النح و والصرف ،(األسما ، األفعال .)الضمائر",
+"k": "teaching_week"
+},
+{
+"w": "6–10",
+"t": "ب نا الجملة .والتراكيب النحوية",
+"k": "teaching_week"
+},
+{
+"w": "15–20",
+"t": "مفهوم االخطا . اللغوية قواعد كتابة التا المربوطة والتا المفتوحة",
+"k": "teaching_week"
+}
+]
+},
+{
+"name": "تطبيقات الحاسوب",
+"nameEn": "",
+"code": "",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
+"page": "41",
+"weeks": [
+{
+"w": "3–12",
+"t": "ا ن افذ Windows Control panal التعامل مع النافذه قائمة البدايهstart",
+"k": "teaching_week"
+},
+{
+"w": "13–14",
+"t": "اخالقيات الحاسوب",
+"k": "teaching_week"
+},
+{
+"w": "15–26",
+"t": "معالج النصوص Microsoft word زرOffice الصفحه الرئي يه Home ادراجinsert تخطيط الصفحه page layout",
+"k": "teaching_week"
+},
+{
+"w": "27–30",
+"t": "االنترنت",
+"k": "teaching_week"
+}
+]
+},
+{
+"name": "حقوق الإنسان",
+"nameEn": "",
+"code": "",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
+"page": "54",
+"weeks": [
+{
+"w": "1",
+"t": "الع،قة بين حقوق االنسان والحريات . العامة في االع،ن العالمي لحقوق االنسان",
+"k": "teaching_week"
+},
+{
+"w": "2",
+"t": "في المواثيق االقليمية والدساتير . الوطنية",
+"k": "teaching_week"
+},
+{
+"w": "3",
+"t": "اشكال واصناف حقوق االنسان والترابط بينها",
+"k": "teaching_week"
+},
+{
+"w": "4",
+"t": ". المواثيق الدولية",
+"k": "teaching_week"
+},
+{
+"w": "5",
+"t": "حقوق االنسان االقتصادية واالجتماعية والثقافية وحقوق االنسان المدنية . والسياسية ا",
+"k": "teaching_week"
+},
+{
+"w": "6",
+"t": "حقوق االنسان الحديثة : الحق في التنمية،الحق في البي ة النظيفة،الحق في التضامن ،الحق ) في االس،م ...الخ",
+"k": "teaching_week"
+},
+{
+"w": "7",
+"t": "الترابط بين حقوق االنسان كل ال يتجز",
+"k": "teaching_week"
+},
+{
+"w": "8",
+"t": "ضمانات احترام وحماية حقوق االنسان اثر ازدواجية القضا على . الحريات العامة",
+"k": "teaching_week"
+},
+{
+"w": "9",
+"t": "ضمانات احترام وحماية حقوق االنسان على الصعيد الوطني",
+"k": "teaching_week"
+},
+{
+"w": "10",
+"t": "الضمانات في الدستور والقوانين",
+"k": "teaching_week"
+},
+{
+"w": "12",
+"t": "ضمانات الحرية العامة",
+"k": "teaching_week"
+},
+{
+"w": "13",
+"t": "التقاضي او التظلم . غير القضائي",
+"k": "teaching_week"
+},
+{
+"w": "14",
+"t": ". الطعن القضائي : تحديد مسؤولية الدولة عن اعمالها . الشرعية",
+"k": "teaching_week"
+},
+{
+"w": "17",
+"t": ". مجلس الدولة وضعية القضاة . قانونيا",
+"k": "teaching_week"
+},
+{
+"w": "18",
+"t": "الحريات العامة بمقتضى الفقه االدار",
+"k": "teaching_week"
+},
+{
+"w": "19",
+"t": "المبادا العامة التي تحكم الفقه االدار في مجال الحريات العامة",
+"k": "teaching_week"
+},
+{
+"w": "20",
+"t": "مفهوم المساواة : التطور التاريخي . لمفهوم المساواة : التطور الحديث . لفكرة المساواة المساواة بين الجنسين المساواة بين االفراد تبع معتقداتهم . وعنصرهم",
+"k": "teaching_week"
+}
+]
+},
+{
+"name": "قراءات محاسبية",
+"nameEn": "",
+"code": "",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
+"page": "50",
+"weeks": [
+{
+"w": "1",
+"t": "التعريف بالمصتلحات االنكليزية األساسية",
+"k": "teaching_week"
+},
+{
+"w": "2",
+"t": "التعرف على المصتلحات األساسية ف التخصصات اإلدارية",
+"k": "teaching_week"
+},
+{
+"w": "3",
+"t": "التعرف على المصتلحات األساسية ف اختصاص المحاسبة",
+"k": "teaching_week"
+},
+{
+"w": "4",
+"t": "قراءات لمواضيع مختارة ف مجال التخصصات اإلدارية",
+"k": "teaching_week"
+},
+{
+"w": "5",
+"t": "، تعريف المحاسبة فروع المحاسبة",
+"k": "teaching_week"
+},
+{
+"w": "6",
+"t": "،المحاسبة كمهنة المنظمات والمعا د المتخصصة",
+"k": "teaching_week"
+},
+{
+"w": "7",
+"t": "قراءة لموضوع حول مفهوم المحاسبة",
+"k": "teaching_week"
+},
+{
+"w": "9",
+"t": "مصتلحات الفروض والمبادئ المحاسبية",
+"k": "teaching_week"
+},
+{
+"w": "10",
+"t": "قراءات ف نظرية المحاسبة ، مداخل ومنا ج الفكر المحاسب",
+"k": "teaching_week"
+},
+{
+"w": "11",
+"t": "قراءات ف نظرية المحاسبة، أشكال ومختتات",
+"k": "teaching_week"
+},
+{
+"w": "13",
+"t": "لجا إعداد المعايير المحاسبية",
+"k": "teaching_week"
+},
+{
+"w": "14",
+"t": "قراءات ف معايير المحاسبة المالية",
+"k": "teaching_week"
+},
+{
+"w": "15",
+"t": "قراءات ف معايير المحاسبة الحكومية",
+"k": "teaching_week"
+},
+{
+"w": "16",
+"t": "، القيود المحاسبة نماذج مختلفة",
+"k": "teaching_week"
+},
+{
+"w": "17",
+"t": "،القيود المحاسبية ،قراءات متعددة الجوانب الشكلية",
+"k": "teaching_week"
+},
+{
+"w": "19",
+"t": "قراءات لمواضيع ف حساب المتاجرة",
 "k": "teaching_week"
 }
 ]
@@ -828,6 +828,138 @@
 ]
 },
 {
+"name": "اللغة الإنكليزية",
+"nameEn": "",
+"code": "",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
+"page": "122",
+"weeks": [
+{
+"w": "1",
+"t": "Definition of basic English terms",
+"k": "teaching_week"
+},
+{
+"w": "2",
+"t": "Learn basic terms in management",
+"k": "teaching_week"
+},
+{
+"w": "3",
+"t": "Learn basic terms in accounting",
+"k": "teaching_week"
+},
+{
+"w": "4",
+"t": "Readings of selective subjects in management",
+"k": "teaching_week"
+},
+{
+"w": "5",
+"t": "Accounting definition,type of accounting",
+"k": "teaching_week"
+},
+{
+"w": "6–8",
+"t": "Accounting as position , organizations and specialized insistutions",
+"k": "teaching_week"
+},
+{
+"w": "9",
+"t": "Readings of accounting concept",
+"k": "teaching_week"
+},
+{
+"w": "10",
+"t": "Terms of accounting theory",
+"k": "teaching_week"
+},
+{
+"w": "11",
+"t": "Terms of accounting principles and hypothesis",
+"k": "teaching_week"
+},
+{
+"w": "12",
+"t": "Readings in accounting theory, methodologies of accounting science",
+"k": "teaching_week"
+},
+{
+"w": "13",
+"t": "Readings in accounting theory,diagrams charts",
+"k": "teaching_week"
+},
+{
+"w": "14–16",
+"t": "International organizations and associations in accounting",
+"k": "teaching_week"
+},
+{
+"w": "17–18",
+"t": "Committees responsible of preparing accounting principles",
+"k": "teaching_week"
+},
+{
+"w": "19",
+"t": "Readings in financial accounting principles",
+"k": "teaching_week"
+},
+{
+"w": "20",
+"t": "Readings in public accounting principles",
+"k": "teaching_week"
+},
+{
+"w": "21",
+"t": "Accounting entries (examples)",
+"k": "teaching_week"
+},
+{
+"w": "22",
+"t": "Accounting entries(formal aspects)",
+"k": "teaching_week"
+},
+{
+"w": "23",
+"t": "Terms of trading account",
+"k": "teaching_week"
+},
+{
+"w": "24",
+"t": "Readings in trading account",
+"k": "teaching_week"
+},
+{
+"w": "25",
+"t": "Terms of expenditures",
+"k": "teaching_week"
+},
+{
+"w": "26",
+"t": "Terms of revenues",
+"k": "teaching_week"
+},
+{
+"w": "27–28",
+"t": "Readings in profit and loss topics",
+"k": "teaching_week"
+},
+{
+"w": "29",
+"t": "As sets terms",
+"k": "teaching_week"
+},
+{
+"w": "30",
+"t": "Terms of capital and debits",
+"k": "teaching_week"
+}
+]
+},
+{
 "name": "المحاسبة المتوسطة",
 "nameEn": "",
 "code": "",
@@ -1064,138 +1196,6 @@
 {
 "w": "26–30",
 "t": "مشاريع حسب التخصص",
-"k": "teaching_week"
-}
-]
-},
-{
-"name": "لغة انكليزية",
-"nameEn": "",
-"code": "",
-"stage": "2",
-"semester": "",
-"system": "annual",
-"source": "https://iba.atu.edu.iq/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2024-2025%D9%84%D9%82%D8%B3%D9%85-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9.pdf",
-"page": "122",
-"weeks": [
-{
-"w": "1",
-"t": "Definition of basic English terms",
-"k": "teaching_week"
-},
-{
-"w": "2",
-"t": "Learn basic terms in management",
-"k": "teaching_week"
-},
-{
-"w": "3",
-"t": "Learn basic terms in accounting",
-"k": "teaching_week"
-},
-{
-"w": "4",
-"t": "Readings of selective subjects in management",
-"k": "teaching_week"
-},
-{
-"w": "5",
-"t": "Accounting definition,type of accounting",
-"k": "teaching_week"
-},
-{
-"w": "6–8",
-"t": "Accounting as position , organizations and specialized insistutions",
-"k": "teaching_week"
-},
-{
-"w": "9",
-"t": "Readings of accounting concept",
-"k": "teaching_week"
-},
-{
-"w": "10",
-"t": "Terms of accounting theory",
-"k": "teaching_week"
-},
-{
-"w": "11",
-"t": "Terms of accounting principles and hypothesis",
-"k": "teaching_week"
-},
-{
-"w": "12",
-"t": "Readings in accounting theory, methodologies of accounting science",
-"k": "teaching_week"
-},
-{
-"w": "13",
-"t": "Readings in accounting theory,diagrams charts",
-"k": "teaching_week"
-},
-{
-"w": "14–16",
-"t": "International organizations and associations in accounting",
-"k": "teaching_week"
-},
-{
-"w": "17–18",
-"t": "Committees responsible of preparing accounting principles",
-"k": "teaching_week"
-},
-{
-"w": "19",
-"t": "Readings in financial accounting principles",
-"k": "teaching_week"
-},
-{
-"w": "20",
-"t": "Readings in public accounting principles",
-"k": "teaching_week"
-},
-{
-"w": "21",
-"t": "Accounting entries (examples)",
-"k": "teaching_week"
-},
-{
-"w": "22",
-"t": "Accounting entries(formal aspects)",
-"k": "teaching_week"
-},
-{
-"w": "23",
-"t": "Terms of trading account",
-"k": "teaching_week"
-},
-{
-"w": "24",
-"t": "Readings in trading account",
-"k": "teaching_week"
-},
-{
-"w": "25",
-"t": "Terms of expenditures",
-"k": "teaching_week"
-},
-{
-"w": "26",
-"t": "Terms of revenues",
-"k": "teaching_week"
-},
-{
-"w": "27–28",
-"t": "Readings in profit and loss topics",
-"k": "teaching_week"
-},
-{
-"w": "29",
-"t": "As sets terms",
-"k": "teaching_week"
-},
-{
-"w": "30",
-"t": "Terms of capital and debits",
 "k": "teaching_week"
 }
 ]

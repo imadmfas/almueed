@@ -6,8 +6,91 @@
 "year": "2025-2026",
 "courses": [
 {
-"name": "Botany",
-"nameEn": "",
+"name": "الرياضيات",
+"nameEn": "Mathematics",
+"code": "AGR101",
+"stage": "1",
+"semester": "1",
+"system": "",
+"source": "https://am.utq.edu.iq/wp-content/uploads/sites/18/2026/09/2025-2026-1-3.pdf",
+"page": "41",
+"weeks": [
+{
+"w": "1",
+"t": "Definition of Matrices and Some Famous Matrices and Operations on Matrices: Addition, Subtraction, and Multiplication",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "Multiplication of Matrices by a Real Number: Inverse of a Matrix with Respect to Addition and Multiplication",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "Equality of Matrices / Exercises",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "Intervals and Their Types",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "Functions: Definition and Graphing Functions",
+"k": "theoretical"
+},
+{
+"w": "6",
+"t": "Determining Domain and Range and Graphing Functions",
+"k": "theoretical"
+},
+{
+"w": "7",
+"t": "Shifting Function Data: Shifting the Graph Up, Down, Left, and Right",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "Trigonometric Functions",
+"k": "theoretical"
+},
+{
+"w": "9",
+"t": "Relationships Between Trigonometric Functions and Derivation of Trigonometric Functions and Exercises",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "Limits: Definition and Methods of Finding Them",
+"k": "theoretical"
+},
+{
+"w": "12",
+"t": "Exercises on Methods of Finding Limits",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "Limit of Circular Functions and Continuity: Definition of Continuity",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "Derivative and Rules of Derivatives for Algebraic Functions: Implicit Differentiation",
+"k": "theoretical"
+},
+{
+"w": "15",
+"t": "Higher-Order Derivatives",
+"k": "theoretical"
+}
+],
+"lesson": "eng-math2"
+},
+{
+"name": "علم النبات",
+"nameEn": "Botany",
 "code": "BOTA122",
 "stage": "1",
 "semester": "1",
@@ -158,90 +241,8 @@
 ]
 },
 {
-"name": "Mathematics",
-"nameEn": "",
-"code": "AGR101",
-"stage": "1",
-"semester": "1",
-"system": "",
-"source": "https://am.utq.edu.iq/wp-content/uploads/sites/18/2026/09/2025-2026-1-3.pdf",
-"page": "41",
-"weeks": [
-{
-"w": "1",
-"t": "Definition of Matrices and Some Famous Matrices and Operations on Matrices: Addition, Subtraction, and Multiplication",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "Multiplication of Matrices by a Real Number: Inverse of a Matrix with Respect to Addition and Multiplication",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "Equality of Matrices / Exercises",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Intervals and Their Types",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "Functions: Definition and Graphing Functions",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "Determining Domain and Range and Graphing Functions",
-"k": "theoretical"
-},
-{
-"w": "7",
-"t": "Shifting Function Data: Shifting the Graph Up, Down, Left, and Right",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "Trigonometric Functions",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "Relationships Between Trigonometric Functions and Derivation of Trigonometric Functions and Exercises",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Limits: Definition and Methods of Finding Them",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Exercises on Methods of Finding Limits",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Limit of Circular Functions and Continuity: Definition of Continuity",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Derivative and Rules of Derivatives for Algebraic Functions: Implicit Differentiation",
-"k": "theoretical"
-},
-{
-"w": "15",
-"t": "Higher-Order Derivatives",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "Plant Chemistry",
-"nameEn": "",
+"name": "كيمياء النبات",
+"nameEn": "Plant Chemistry",
 "code": "PLCH124",
 "stage": "1",
 "semester": "1",
@@ -402,8 +403,8 @@
 ]
 },
 {
-"name": "Principles of Field Crops",
-"nameEn": "",
+"name": "مبادئ المحاصيل الحقلية",
+"nameEn": "Principles of Field Crops",
 "code": "AGR104",
 "stage": "1",
 "semester": "1",
@@ -559,8 +560,8 @@
 ]
 },
 {
-"name": "Plant Anatomy",
-"nameEn": "",
+"name": "تشريح النبات",
+"nameEn": "Plant Anatomy",
 "code": "PLAN125",
 "stage": "1",
 "semester": "2",
@@ -721,8 +722,8 @@
 ]
 },
 {
-"name": "Principles of Animal Production",
-"nameEn": "",
+"name": "مبادئ الإنتاج الحيواني",
+"nameEn": "Principles of Animal Production",
 "code": "AGR103",
 "stage": "1",
 "semester": "2",
@@ -883,8 +884,8 @@
 ]
 },
 {
-"name": "Principles of Soil Science",
-"nameEn": "",
+"name": "مبادئ علم التربة",
+"nameEn": "Principles of Soil Science",
 "code": "AGR105",
 "stage": "1",
 "semester": "2",

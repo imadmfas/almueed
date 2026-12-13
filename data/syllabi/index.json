@@ -8,7 +8,8 @@
    "department": "الاقتصاد",
    "year": "2025-2026",
    "courses": 3,
-   "weeks": 37
+   "weeks": 37,
+   "lessons": 0
   },
   {
    "id": "306b923bac",
@@ -17,7 +18,8 @@
    "department": "اللغة العربية",
    "year": "2026-2027",
    "courses": 3,
-   "weeks": 52
+   "weeks": 52,
+   "lessons": 0
   },
   {
    "id": "47bc642dad",
@@ -26,7 +28,8 @@
    "department": "المحاصيل الحقلية",
    "year": "2025-2026",
    "courses": 7,
-   "weeks": 190
+   "weeks": 190,
+   "lessons": 1
   },
   {
    "id": "e95276c12f",
@@ -35,7 +38,8 @@
    "department": "تقنيات البصريات",
    "year": "2026-2027",
    "courses": 10,
-   "weeks": 66
+   "weeks": 66,
+   "lessons": 0
   },
   {
    "id": "3be16541f8",
@@ -44,7 +48,8 @@
    "department": "تقنيات المحاسبة",
    "year": "2024-2025",
    "courses": 18,
-   "weeks": 261
+   "weeks": 261,
+   "lessons": 0
   },
   {
    "id": "b228aad89d",
@@ -53,7 +58,8 @@
    "department": "تقنيات المختبرات الطبية",
    "year": "2025-2026",
    "courses": 44,
-   "weeks": 515
+   "weeks": 515,
+   "lessons": 0
   },
   {
    "id": "141464f0ea",
@@ -62,7 +68,8 @@
    "department": "علوم الحاسبات",
    "year": "2024-2025",
    "courses": 1,
-   "weeks": 16
+   "weeks": 16,
+   "lessons": 0
   },
   {
    "id": "afa25741be",
@@ -71,7 +78,8 @@
    "department": "هندسة البيئة",
    "year": "2023-2024",
    "courses": 37,
-   "weeks": 619
+   "weeks": 619,
+   "lessons": 2
   },
   {
    "id": "9a13bce444",
@@ -80,7 +88,8 @@
    "department": "هندسة تقنيات الأجهزة الطبية",
    "year": "2024-2025",
    "courses": 27,
-   "weeks": 474
+   "weeks": 474,
+   "lessons": 4
   },
   {
    "id": "d91dd589b7",
@@ -89,7 +98,8 @@
    "department": "هندسة تقنيات الأجهزة الطبية",
    "year": "2025-2026",
    "courses": 27,
-   "weeks": 474
+   "weeks": 474,
+   "lessons": 4
   },
   {
    "id": "0ccb85c192",
@@ -98,7 +108,8 @@
    "department": "هندسة تقنيات الحاسوب",
    "year": "2024-2025",
    "courses": 18,
-   "weeks": 332
+   "weeks": 332,
+   "lessons": 6
   },
   {
    "id": "829a63399d",
@@ -107,7 +118,8 @@
    "department": "هندسة تقنيات الحاسوب",
    "year": "2025-2026",
    "courses": 26,
-   "weeks": 453
+   "weeks": 453,
+   "lessons": 6
   },
   {
    "id": "9e4e61fc21",
@@ -116,7 +128,8 @@
    "department": "هندسة تقنيات الحوسبة السحابية وإنترنت الأشياء",
    "year": "2025-2026",
    "courses": 14,
-   "weeks": 380
+   "weeks": 380,
+   "lessons": 2
   }
  ]
 }

@@ -6,90 +6,46 @@
 "year": "2025-2026",
 "courses": [
 {
-"name": "Differential Mathematics",
-"nameEn": "",
-"code": "07011103",
+"name": "أساسيات الهندسة الكهربائية (التيار المستمر)",
+"nameEn": "Fundamentals of Electrical Engineering (DC)",
+"code": "07011101",
 "stage": "1",
 "semester": "1",
 "system": "",
 "source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "30",
+"page": "24",
 "weeks": [
 {
 "w": "1",
-"t": "Limits and Continuity",
+"t": "Symbols and abbreviations, Units, Electric circuits, and its elements.",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "Introduction to electrical elements, sources, and measuring devices related to electrical circuits.",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "The direct–current network (Ohm’s law, Kirchhoff’s voltage and current laws & their use in network).",
 "k": "theoretical"
 },
 {
 "w": "2",
-"t": "Transcendental functions- trigonometric functions, and their inverses.",
-"k": "theoretical"
+"t": "Resistance measurement based on AVO meter readings and color code identification.",
+"k": "practical"
 },
 {
 "w": "3",
-"t": "Transcendental functions-Hyperbolic and inverse hyperbolic functions",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Transcendental functions-Exponential function and logarithmic function.",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "Plane analytical geometry, parabola & ellipse, hyperbola.",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "Polar coordinates.",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "Theory and rules of derivatives",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "Implicit Differentiation and Chain rules.",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Derivatives of trigonometric functions Derivatives of inverse trigonometric functions.",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Derivatives of the exponential and natural logarithms functions.",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Derivatives of Hyperbolic and inverse hyperbolic functions.",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Applications of the derivatives.",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Determinants and properties of determinants.",
-"k": "theoretical"
-},
-{
-"w": "15",
-"t": "Solution of Linear equations by Cramer’s rule. + Preparatory week before the final Exam",
-"k": "theoretical"
+"t": "Verification of Ohm's Law",
+"k": "practical"
 }
-]
+],
+"lesson": "elec-fund-dc"
 },
 {
-"name": "Engineering Drawing",
-"nameEn": "",
+"name": "الرسم الهندسي",
+"nameEn": "Engineering Drawing",
 "code": "07011104",
 "stage": "1",
 "semester": "1",
@@ -165,8 +121,55 @@
 ]
 },
 {
-"name": "English Language 1",
-"nameEn": "",
+"name": "الكيمياء الطبية",
+"nameEn": "MEDICAL CHEMISTRY",
+"code": "07011107",
+"stage": "1",
+"semester": "1",
+"system": "",
+"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
+"page": "37",
+"weeks": [
+{
+"w": "1",
+"t": "Principals of qualitative analysis.",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Qualitative analysis of cations of 1st and 2nd groups.",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Qualitative analysis of cations of 3rd and fifth groups.",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "Introduction to Quantitative (volumetric) analysis and types of standard substance in titration, principles and calculations of titration.",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "How to prepare solution of primary standard materials and to standardize secondary standard substance of HCl, (acid-base titration)",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "Standardization secondary standard substance of NaOH and its application by determination of vinegar acidity.",
+"k": "practical"
+},
+{
+"w": "7",
+"t": "Determination of residual chloride in tape water by titration against silver nitrate (precipitation titration).",
+"k": "practical"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English Language 1",
 "code": "07011106",
 "stage": "1",
 "semester": "1",
@@ -247,169 +250,91 @@
 ]
 },
 {
-"name": "Fundamentals of Electrical Engineering (DC)",
-"nameEn": "",
-"code": "07011101",
+"name": "رياضيات التفاضل",
+"nameEn": "Differential Mathematics",
+"code": "07011103",
 "stage": "1",
 "semester": "1",
 "system": "",
 "source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "24",
+"page": "30",
 "weeks": [
 {
 "w": "1",
-"t": "Symbols and abbreviations, Units, Electric circuits, and its elements.",
-"k": "theoretical"
-},
-{
-"w": "1",
-"t": "Introduction to electrical elements, sources, and measuring devices related to electrical circuits.",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "The direct–current network (Ohm’s law, Kirchhoff’s voltage and current laws & their use in network).",
+"t": "Limits and Continuity",
 "k": "theoretical"
 },
 {
 "w": "2",
-"t": "Resistance measurement based on AVO meter readings and color code identification.",
-"k": "practical"
+"t": "Transcendental functions- trigonometric functions, and their inverses.",
+"k": "theoretical"
 },
 {
 "w": "3",
-"t": "Verification of Ohm's Law",
-"k": "practical"
-}
-]
-},
-{
-"name": "MEDICAL CHEMISTRY",
-"nameEn": "",
-"code": "07011107",
-"stage": "1",
-"semester": "1",
-"system": "",
-"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "37",
-"weeks": [
-{
-"w": "1",
-"t": "Principals of qualitative analysis.",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "Qualitative analysis of cations of 1st and 2nd groups.",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "Qualitative analysis of cations of 3rd and fifth groups.",
-"k": "practical"
+"t": "Transcendental functions-Hyperbolic and inverse hyperbolic functions",
+"k": "theoretical"
 },
 {
 "w": "4",
-"t": "Introduction to Quantitative (volumetric) analysis and types of standard substance in titration, principles and calculations of titration.",
-"k": "practical"
+"t": "Transcendental functions-Exponential function and logarithmic function.",
+"k": "theoretical"
 },
 {
 "w": "5",
-"t": "How to prepare solution of primary standard materials and to standardize secondary standard substance of HCl, (acid-base titration)",
-"k": "practical"
+"t": "Plane analytical geometry, parabola & ellipse, hyperbola.",
+"k": "theoretical"
 },
 {
 "w": "6",
-"t": "Standardization secondary standard substance of NaOH and its application by determination of vinegar acidity.",
-"k": "practical"
+"t": "Polar coordinates.",
+"k": "theoretical"
 },
 {
-"w": "7",
-"t": "Determination of residual chloride in tape water by titration against silver nitrate (precipitation titration).",
-"k": "practical"
-}
-]
-},
-{
-"name": "Engineering Workshops",
-"nameEn": "",
-"code": "07011205",
-"stage": "1",
-"semester": "2",
-"system": "",
-"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "61",
-"weeks": [
-{
-"w": "1",
-"t": "Lab 1: Lathe workshop: various measuring devices and how to use them. How to operate the lathe and use different tools and cutting tools",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "Lab 2: Welding and gas welding, and familiarization with the devices and equipment used. Point welding, familiarization with the devices and equipment used, and carrying out a simple exercise.",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "Lab 3: Electrical transformers: their types magnetic circuits; electrical circuits; opening transformers; taking information from the old transformer for primary and secondary coils measuring the wire diameters of the transformer; measuring the plastic coil template rewinding primary and secondary coils.",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "Lab 4: Drawing a circuit for establishing two roads using a two-way switch is a practical application of the circuit. Identifying electrical collectors-their types, their use, thermal follow- ups, and time position.",
-"k": "practical"
-},
-{
-"w": "5",
-"t": "Lab 5: Training on making electrical installations (establishing inside tubes).Pipe cutting process: dental work, pipe bending, using drag springs.",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "Lab 6: How to use the different measuring devices in the workshop (such as a multimeter, oscilloscope, etc.).",
-"k": "practical"
-},
-{
-"w": "7",
-"t": "Lab 7: How to use caustics: types of caustics used in the workshop; caustic welding training. Types of solder used: auxiliary materials for soldering; soldering some wires with each other and with some components. How to use a soldering iron and a soldering absorbent kit such as a solder sucker or solder remover, training on some electronic components, and lifting them from the printed plate. Various printed electronic circuits, identifying how to install them, and the installation of various electronic components on them. Lab 8- Coil types, methods of checking them, electrical transformers, types, checking, auto- transformer, the difference between an auto-transformer and an ordinary transformer. The different types of capacitors in terms of the type of insulator used between the capacitor plates, the effort that the capacitor bears, and reading the values of the capacitors using the different methods used in coding How to check the amplifiers and how to switch them. Making connections of the capacitors in parallel, series, and mixed on the printed board with the examination.",
-"k": "practical"
+"w": "8",
+"t": "Theory and rules of derivatives",
+"k": "theoretical"
 },
 {
 "w": "9",
-"t": "Lab 9: The different types of switches used in electronic devices and their examination methods, the current that each switch bears, and the use of each type.Types of fuses used in electronic circuits, types and diameters of wires used and diameters of wires used in fuses, the current that each type bears, and how to repair fuses",
-"k": "practical"
+"t": "Implicit Differentiation and Chain rules.",
+"k": "theoretical"
 },
 {
 "w": "10",
-"t": "Lab 10: The different types of resistors, in terms of the material they are made of and the capacity they can withstand, How to read the values of the resistors in different ways Variable and special resistors (VDR-PYC-NTC) how to check them. Make a circuit to connect the resistors in series, make a circuit to connect the resistors in parallel, make a circuit to connect the resistors in series and parallel, and check the circuit.",
-"k": "practical"
+"t": "Derivatives of trigonometric functions Derivatives of inverse trigonometric functions.",
+"k": "theoretical"
 },
 {
 "w": "11",
-"t": "Lab 11: Types of semiconductor diodes and transistors and finding the equivalents. Semiconductor check, diode check, transistor check",
-"k": "practical"
+"t": "Derivatives of the exponential and natural logarithms functions.",
+"k": "theoretical"
 },
 {
 "w": "12",
-"t": "Lab 12: How to read the electronic map and track faults on the electronic map. Introduce the student to how to design electronic circuits on the printed board.",
-"k": "practical"
+"t": "Derivatives of Hyperbolic and inverse hyperbolic functions.",
+"k": "theoretical"
 },
 {
 "w": "13",
-"t": "Lab 13: How to install and solder electronic components on the printed board. Implementation of a simple electronic circuit on the printed board.",
-"k": "practical"
+"t": "Applications of the derivatives.",
+"k": "theoretical"
 },
 {
 "w": "14",
-"t": "Lab 14: Integrated electronic circuits: identify the types of these circuits. Cautery for soldering integrated circuits, the correct method of soldering integrated circuits, and removing solder from circuits for the purpose of lifting and replacing.",
-"k": "practical"
-}
-]
+"t": "Determinants and properties of determinants.",
+"k": "theoretical"
 },
 {
-"name": "Fundamentals of Electrical Engineering (AC)",
-"nameEn": "",
+"w": "15",
+"t": "Solution of Linear equations by Cramer’s rule. + Preparatory week before the final Exam",
+"k": "theoretical"
+}
+],
+"lesson": "eng-math1"
+},
+{
+"name": "أساسيات الهندسة الكهربائية (التيار المتناوب)",
+"nameEn": "Fundamentals of Electrical Engineering (AC)",
 "code": "07011202",
 "stage": "1",
 "semester": "2",
@@ -432,93 +357,12 @@
 "t": "AC in resistive circuits Current & voltage in an inductive circuit",
 "k": "theoretical"
 }
-]
+],
+"lesson": "elec-circuits-ac"
 },
 {
-"name": "Integral Mathematics",
-"nameEn": "",
-"code": "07011204",
-"stage": "1",
-"semester": "2",
-"system": "",
-"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "89",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction to integration.",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "Methods of integration and Basics of Definite and indefinite Integration.",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "Integration of trigonometric and inverse functions.",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Integration of the exponential functions.",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "Integration of logarithmic functions.",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "Integration of Hyperbolic and inverse hyperbolic functions.",
-"k": "theoretical"
-},
-{
-"w": "7",
-"t": "Mid-term Exam + numerical integration and applications of the definite integrals.",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "Area of surface.",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "Volume of revolution.",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Length of plane curve.",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Matrices and Inverse of matrix.",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Matrix Diagonalization",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Solution of homogeneous systems",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Eigenvalues and Eigenvectors",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "Medical physics",
-"nameEn": "",
+"name": "الفيزياء الطبية",
+"nameEn": "Medical physics",
 "code": "07011201",
 "stage": "1",
 "semester": "2",
@@ -649,8 +493,295 @@
 ]
 },
 {
-"name": "Anatomy & Physiology",
-"nameEn": "",
+"name": "الورش الهندسية",
+"nameEn": "Engineering Workshops",
+"code": "07011205",
+"stage": "1",
+"semester": "2",
+"system": "",
+"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
+"page": "61",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1: Lathe workshop: various measuring devices and how to use them. How to operate the lathe and use different tools and cutting tools",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Lab 2: Welding and gas welding, and familiarization with the devices and equipment used. Point welding, familiarization with the devices and equipment used, and carrying out a simple exercise.",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Lab 3: Electrical transformers: their types magnetic circuits; electrical circuits; opening transformers; taking information from the old transformer for primary and secondary coils measuring the wire diameters of the transformer; measuring the plastic coil template rewinding primary and secondary coils.",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "Lab 4: Drawing a circuit for establishing two roads using a two-way switch is a practical application of the circuit. Identifying electrical collectors-their types, their use, thermal follow- ups, and time position.",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "Lab 5: Training on making electrical installations (establishing inside tubes).Pipe cutting process: dental work, pipe bending, using drag springs.",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "Lab 6: How to use the different measuring devices in the workshop (such as a multimeter, oscilloscope, etc.).",
+"k": "practical"
+},
+{
+"w": "7",
+"t": "Lab 7: How to use caustics: types of caustics used in the workshop; caustic welding training. Types of solder used: auxiliary materials for soldering; soldering some wires with each other and with some components. How to use a soldering iron and a soldering absorbent kit such as a solder sucker or solder remover, training on some electronic components, and lifting them from the printed plate. Various printed electronic circuits, identifying how to install them, and the installation of various electronic components on them. Lab 8- Coil types, methods of checking them, electrical transformers, types, checking, auto- transformer, the difference between an auto-transformer and an ordinary transformer. The different types of capacitors in terms of the type of insulator used between the capacitor plates, the effort that the capacitor bears, and reading the values of the capacitors using the different methods used in coding How to check the amplifiers and how to switch them. Making connections of the capacitors in parallel, series, and mixed on the printed board with the examination.",
+"k": "practical"
+},
+{
+"w": "9",
+"t": "Lab 9: The different types of switches used in electronic devices and their examination methods, the current that each switch bears, and the use of each type.Types of fuses used in electronic circuits, types and diameters of wires used and diameters of wires used in fuses, the current that each type bears, and how to repair fuses",
+"k": "practical"
+},
+{
+"w": "10",
+"t": "Lab 10: The different types of resistors, in terms of the material they are made of and the capacity they can withstand, How to read the values of the resistors in different ways Variable and special resistors (VDR-PYC-NTC) how to check them. Make a circuit to connect the resistors in series, make a circuit to connect the resistors in parallel, make a circuit to connect the resistors in series and parallel, and check the circuit.",
+"k": "practical"
+},
+{
+"w": "11",
+"t": "Lab 11: Types of semiconductor diodes and transistors and finding the equivalents. Semiconductor check, diode check, transistor check",
+"k": "practical"
+},
+{
+"w": "12",
+"t": "Lab 12: How to read the electronic map and track faults on the electronic map. Introduce the student to how to design electronic circuits on the printed board.",
+"k": "practical"
+},
+{
+"w": "13",
+"t": "Lab 13: How to install and solder electronic components on the printed board. Implementation of a simple electronic circuit on the printed board.",
+"k": "practical"
+},
+{
+"w": "14",
+"t": "Lab 14: Integrated electronic circuits: identify the types of these circuits. Cautery for soldering integrated circuits, the correct method of soldering integrated circuits, and removing solder from circuits for the purpose of lifting and replacing.",
+"k": "practical"
+}
+]
+},
+{
+"name": "رياضيات التكامل",
+"nameEn": "Integral Mathematics",
+"code": "07011204",
+"stage": "1",
+"semester": "2",
+"system": "",
+"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
+"page": "89",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to integration.",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "Methods of integration and Basics of Definite and indefinite Integration.",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "Integration of trigonometric and inverse functions.",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "Integration of the exponential functions.",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "Integration of logarithmic functions.",
+"k": "theoretical"
+},
+{
+"w": "6",
+"t": "Integration of Hyperbolic and inverse hyperbolic functions.",
+"k": "theoretical"
+},
+{
+"w": "7",
+"t": "Mid-term Exam + numerical integration and applications of the definite integrals.",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "Area of surface.",
+"k": "theoretical"
+},
+{
+"w": "9",
+"t": "Volume of revolution.",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "Length of plane curve.",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "Matrices and Inverse of matrix.",
+"k": "theoretical"
+},
+{
+"w": "12",
+"t": "Matrix Diagonalization",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "Solution of homogeneous systems",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "Eigenvalues and Eigenvectors",
+"k": "theoretical"
+}
+],
+"lesson": "eng-math1"
+},
+{
+"name": "أجهزة المختبرات الطبية 1",
+"nameEn": "Laboratory Medical Instrumentation I",
+"code": "07012101",
+"stage": "2",
+"semester": "3",
+"system": "",
+"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
+"page": "123",
+"weeks": [
+{
+"w": "1",
+"t": "Definition to medical instruments.",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "Introduction to medical instruments.",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Introduction to medical instruments.",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "Classification of medical instrumentation.",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Classification of medical instrumentation.",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "Medical Laboratory Instruments and Tools.",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "Design of hospitals.",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "Patient Safety.",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "Design of operating room.",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "Calibration of Medical Laboratory Instruments.",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "Patient Safety.",
+"k": "theoretical"
+},
+{
+"w": "6",
+"t": "Classification of different medical lab.",
+"k": "practical"
+},
+{
+"w": "7",
+"t": "Introduction to Balance.",
+"k": "practical"
+},
+{
+"w": "8",
+"t": "Medical Laboratory Instruments and Tools-1",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "Balance and their types.",
+"k": "practical"
+},
+{
+"w": "9",
+"t": "Medical Laboratory Instruments and Tools- 2",
+"k": "theoretical"
+},
+{
+"w": "9",
+"t": "Wax bath.",
+"k": "practical"
+},
+{
+"w": "10",
+"t": "Classification of different medical laboratories",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "Water bath.",
+"k": "practical"
+},
+{
+"w": "11",
+"t": "Calibration of Medical Laboratory Instruments.",
+"k": "theoretical"
+},
+{
+"w": "12",
+"t": "Introduction to Balance.",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "Balance and their types.",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "Wax bath. Water bath.",
+"k": "theoretical"
+}
+]
+},
+{
+"name": "التشريح ووظائف الأعضاء",
+"nameEn": "Anatomy & Physiology",
 "code": "07012105",
 "stage": "2",
 "semester": "3",
@@ -796,8 +927,8 @@
 ]
 },
 {
-"name": "Electronic Circuits I",
-"nameEn": "",
+"name": "الدوائر الإلكترونية 1",
+"nameEn": "Electronic Circuits I",
 "code": "07012102",
 "stage": "2",
 "semester": "3",
@@ -943,8 +1074,8 @@
 ]
 },
 {
-"name": "Engineering Mathematics",
-"nameEn": "",
+"name": "الرياضيات الهندسية",
+"nameEn": "Engineering Mathematics",
 "code": "07012104",
 "stage": "2",
 "semester": "3",
@@ -1030,202 +1161,8 @@
 ]
 },
 {
-"name": "Laboratory Medical Instrumentation I",
-"nameEn": "",
-"code": "07012101",
-"stage": "2",
-"semester": "3",
-"system": "",
-"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "123",
-"weeks": [
-{
-"w": "1",
-"t": "Definition to medical instruments.",
-"k": "theoretical"
-},
-{
-"w": "1",
-"t": "Introduction to medical instruments.",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "Introduction to medical instruments.",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "Classification of medical instrumentation.",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "Classification of medical instrumentation.",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "Medical Laboratory Instruments and Tools.",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "Design of hospitals.",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Patient Safety.",
-"k": "practical"
-},
-{
-"w": "5",
-"t": "Design of operating room.",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "Calibration of Medical Laboratory Instruments.",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "Patient Safety.",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "Classification of different medical lab.",
-"k": "practical"
-},
-{
-"w": "7",
-"t": "Introduction to Balance.",
-"k": "practical"
-},
-{
-"w": "8",
-"t": "Medical Laboratory Instruments and Tools-1",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "Balance and their types.",
-"k": "practical"
-},
-{
-"w": "9",
-"t": "Medical Laboratory Instruments and Tools- 2",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "Wax bath.",
-"k": "practical"
-},
-{
-"w": "10",
-"t": "Classification of different medical laboratories",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Water bath.",
-"k": "practical"
-},
-{
-"w": "11",
-"t": "Calibration of Medical Laboratory Instruments.",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Introduction to Balance.",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Balance and their types.",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Wax bath. Water bath.",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "Biomedical Transducers and Sensors",
-"nameEn": "",
-"code": "07012205",
-"stage": "2",
-"semester": "4",
-"system": "",
-"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "162",
-"weeks": [
-{
-"w": "1–2",
-"t": "Introduction to Biomedical Sensors General concept and terminology, Sensor classification and calibration, static and dynamic characteristics, errors and uncertainty.",
-"k": "theoretical"
-},
-{
-"w": "1–2",
-"t": "Characteristics of various Biomedical sensors(Pulse sensor, Galvanic skin Response, Glucose sensor, EMG sensor).",
-"k": "practical"
-},
-{
-"w": "3–4",
-"t": "Measurement of Resistance, Inductance and Capacitance using bridge circuits.",
-"k": "practical"
-},
-{
-"w": "5–6",
-"t": "Reactance Variation and Electromagnetic Sensors Capacitive sensors, Inductive sensors, Electromagnetic sensors, signal conditioning for reactance variation sensors,",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "Measurement of temperature using thermistor and RTD.",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "Design of preamplifiers to acquire bio-signals along with impedance matching circuit using suitable ICs.",
-"k": "practical"
-},
-{
-"w": "7–8",
-"t": "Design of EEG, ECG amplifiers and Measurement of heart rate.",
-"k": "practical"
-},
-{
-"w": "9–10",
-"t": "Acquire and display electrical and biological biosignals on a computer using the appropriate hardware and software tools.",
-"k": "practical"
-},
-{
-"w": "11",
-"t": "e-Health Sensor Platform V2.0 using Arduino and Raspberry Pi.",
-"k": "practical"
-},
-{
-"w": "12",
-"t": "Measurement of respiration rate.",
-"k": "practical"
-},
-{
-"w": "14",
-"t": "Intelligent Sensors Definition, parameters, features, operating principle , main building blocks and applications.",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "Clinical Chemistry instrumentation",
-"nameEn": "",
+"name": "أجهزة الكيمياء السريرية",
+"nameEn": "Clinical Chemistry instrumentation",
 "code": "07012204",
 "stage": "2",
 "semester": "4",
@@ -1356,8 +1293,140 @@
 ]
 },
 {
-"name": "Digital Electronics",
-"nameEn": "",
+"name": "أجهزة المختبرات الطبية 2",
+"nameEn": "Laboratory Medical Instrumentation II",
+"code": "07012202",
+"stage": "2",
+"semester": "4",
+"system": "",
+"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
+"page": "140",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction about the laboratory Design.",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "Introduction about the laboratory Design",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Definition of Centrifuge",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "Centrifuge",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Applications of Centrifuge",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "Microscopes.",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "Definition of Microscopes.",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "Types of Microscopes.",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "Types of Microscopes.",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "Water distillation",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "Water distillation",
+"k": "theoretical"
+},
+{
+"w": "6",
+"t": "Oven and its medical application.",
+"k": "practical"
+},
+{
+"w": "7",
+"t": "Autoclave and its medical application.",
+"k": "practical"
+},
+{
+"w": "8",
+"t": "Oven and its medical application.",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "Laboratory Incubators.",
+"k": "practical"
+},
+{
+"w": "9",
+"t": "Autoclave and its medical application.",
+"k": "theoretical"
+},
+{
+"w": "9",
+"t": "Polymerase chain reaction (PCR).",
+"k": "practical"
+},
+{
+"w": "10",
+"t": "Definition of Laboratory incubators.",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "Complete Blood Counter (CBC)",
+"k": "practical"
+},
+{
+"w": "11",
+"t": "Types of Laboratory Incubators.",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "Faults and maintenance of medical lab. instruments",
+"k": "practical"
+},
+{
+"w": "12",
+"t": "Polymerase chain reaction (PCR).",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "Applications of (PCR)",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "Definition of Complete Blood Counter (CBC) Principle of (CBC)",
+"k": "theoretical"
+}
+]
+},
+{
+"name": "الإلكترونيات الرقمية",
+"nameEn": "Digital Electronics",
 "code": "07012203",
 "stage": "2",
 "semester": "4",
@@ -1508,8 +1577,8 @@
 ]
 },
 {
-"name": "Electronic Circuits II",
-"nameEn": "",
+"name": "الدوائر الإلكترونية 2",
+"nameEn": "Electronic Circuits II",
 "code": "07012201",
 "stage": "2",
 "semester": "4",
@@ -1655,254 +1724,75 @@
 ]
 },
 {
-"name": "Laboratory Medical Instrumentation II",
-"nameEn": "",
-"code": "07012202",
+"name": "المحولات والمتحسسات الطبية الحيوية",
+"nameEn": "Biomedical Transducers and Sensors",
+"code": "07012205",
 "stage": "2",
 "semester": "4",
 "system": "",
 "source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "140",
+"page": "162",
 "weeks": [
 {
-"w": "1",
-"t": "Introduction about the laboratory Design.",
+"w": "1–2",
+"t": "Introduction to Biomedical Sensors General concept and terminology, Sensor classification and calibration, static and dynamic characteristics, errors and uncertainty.",
 "k": "theoretical"
 },
 {
-"w": "1",
-"t": "Introduction about the laboratory Design",
+"w": "1–2",
+"t": "Characteristics of various Biomedical sensors(Pulse sensor, Galvanic skin Response, Glucose sensor, EMG sensor).",
 "k": "practical"
 },
 {
-"w": "2",
-"t": "Definition of Centrifuge",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "Centrifuge",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "Applications of Centrifuge",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "Microscopes.",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "Definition of Microscopes.",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Types of Microscopes.",
-"k": "practical"
-},
-{
-"w": "5",
-"t": "Types of Microscopes.",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "Water distillation",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "Water distillation",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "Oven and its medical application.",
-"k": "practical"
-},
-{
-"w": "7",
-"t": "Autoclave and its medical application.",
-"k": "practical"
-},
-{
-"w": "8",
-"t": "Oven and its medical application.",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "Laboratory Incubators.",
-"k": "practical"
-},
-{
-"w": "9",
-"t": "Autoclave and its medical application.",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "Polymerase chain reaction (PCR).",
-"k": "practical"
-},
-{
-"w": "10",
-"t": "Definition of Laboratory incubators.",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Complete Blood Counter (CBC)",
-"k": "practical"
-},
-{
-"w": "11",
-"t": "Types of Laboratory Incubators.",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Faults and maintenance of medical lab. instruments",
-"k": "practical"
-},
-{
-"w": "12",
-"t": "Polymerase chain reaction (PCR).",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Applications of (PCR)",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Definition of Complete Blood Counter (CBC) Principle of (CBC)",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "Computer Programming and Applications (C++ programming)",
-"nameEn": "",
-"code": "07013105",
-"stage": "3",
-"semester": "5",
-"system": "",
-"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "204",
-"weeks": [
-{
-"w": "1",
-"t": "Introducing history and philosophy of C and C++, How C++ adds object-oriented, concepts to the C language, How C++ adds generic programming concepts to the C language, Programming language standards, and the mechanics of creating a program.",
-"k": "theoretical"
-},
-{
-"w": "1",
-"t": "Introduction, C++ Environment.",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "How to create a C++ program, general format for a C++ program, “#include” directive, The main() function, how to use the “cout” object for output, how to place comments in a C++ program, how and when to use “endl”, how to declare and use variables, how to use the “cin” object for input, and how to define and use simple functions.",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "Electromagnetic Fields",
-"nameEn": "",
-"code": "07013103",
-"stage": "3",
-"semester": "5",
-"system": "",
-"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "179",
-"weeks": [
-{
-"w": "1",
-"t": "General review in electrostatic",
-"k": "theoretical"
-},
-{
-"w": "1",
-"t": "General review in electrostatic",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "Gauss's law",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "Gauss's law",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "Steady magnetic field",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "Steady magnetic field",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "Time varying magnetic field",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Time varying magnetic field",
+"w": "3–4",
+"t": "Measurement of Resistance, Inductance and Capacitance using bridge circuits.",
 "k": "practical"
 },
 {
 "w": "5–6",
-"t": "Maxwell's equations",
+"t": "Reactance Variation and Electromagnetic Sensors Capacitive sensors, Inductive sensors, Electromagnetic sensors, signal conditioning for reactance variation sensors,",
 "k": "theoretical"
 },
 {
-"w": "5–6",
-"t": "Maxwell's equations",
+"w": "5",
+"t": "Measurement of temperature using thermistor and RTD.",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "Design of preamplifiers to acquire bio-signals along with impedance matching circuit using suitable ICs.",
 "k": "practical"
 },
 {
 "w": "7–8",
-"t": "Plane Wave Propagation and Reflection",
+"t": "Design of EEG, ECG amplifiers and Measurement of heart rate.",
 "k": "practical"
 },
 {
-"w": "8",
-"t": "Plane Wave Propagation and Reflection",
-"k": "theoretical"
+"w": "9–10",
+"t": "Acquire and display electrical and biological biosignals on a computer using the appropriate hardware and software tools.",
+"k": "practical"
 },
 {
-"w": "9–11",
-"t": "Guided Waves",
-"k": "theoretical"
+"w": "11",
+"t": "e-Health Sensor Platform V2.0 using Arduino and Raspberry Pi.",
+"k": "practical"
 },
 {
-"w": "12–13",
-"t": "Transmission lines",
-"k": "theoretical"
+"w": "12",
+"t": "Measurement of respiration rate.",
+"k": "practical"
 },
 {
-"w": "14–15",
-"t": "Electromagnetic Radiation and Antennas Preparing for final exam",
+"w": "14",
+"t": "Intelligent Sensors Definition, parameters, features, operating principle , main building blocks and applications.",
 "k": "theoretical"
 }
 ]
 },
 {
-"name": "Medical Diagnostic Instrumentation I",
-"nameEn": "",
+"name": "أجهزة التشخيص الطبي 1",
+"nameEn": "Medical Diagnostic Instrumentation I",
 "code": "07013101",
 "stage": "3",
 "semester": "5",
@@ -2048,8 +1938,112 @@
 ]
 },
 {
-"name": "Microprocessor",
-"nameEn": "",
+"name": "الإشارات والأنظمة",
+"nameEn": "Signals and Systems",
+"code": "07013104",
+"stage": "3",
+"semester": "5",
+"system": "",
+"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
+"page": "198",
+"weeks": [
+{
+"w": "1",
+"t": "SIGNAL REPRESENTATIONS",
+"k": "practical"
+}
+]
+},
+{
+"name": "المجالات الكهرومغناطيسية",
+"nameEn": "Electromagnetic Fields",
+"code": "07013103",
+"stage": "3",
+"semester": "5",
+"system": "",
+"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
+"page": "179",
+"weeks": [
+{
+"w": "1",
+"t": "General review in electrostatic",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "General review in electrostatic",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Gauss's law",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "Gauss's law",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Steady magnetic field",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "Steady magnetic field",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "Time varying magnetic field",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "Time varying magnetic field",
+"k": "practical"
+},
+{
+"w": "5–6",
+"t": "Maxwell's equations",
+"k": "theoretical"
+},
+{
+"w": "5–6",
+"t": "Maxwell's equations",
+"k": "practical"
+},
+{
+"w": "7–8",
+"t": "Plane Wave Propagation and Reflection",
+"k": "practical"
+},
+{
+"w": "8",
+"t": "Plane Wave Propagation and Reflection",
+"k": "theoretical"
+},
+{
+"w": "9–11",
+"t": "Guided Waves",
+"k": "theoretical"
+},
+{
+"w": "12–13",
+"t": "Transmission lines",
+"k": "theoretical"
+},
+{
+"w": "14–15",
+"t": "Electromagnetic Radiation and Antennas Preparing for final exam",
+"k": "theoretical"
+}
+]
+},
+{
+"name": "المعالجات الدقيقة",
+"nameEn": "Microprocessor",
 "code": "07013102",
 "stage": "3",
 "semester": "5",
@@ -2180,25 +2174,117 @@
 ]
 },
 {
-"name": "Signals and Systems",
-"nameEn": "",
-"code": "07013104",
+"name": "برمجة الحاسوب وتطبيقاتها (لغة C++)",
+"nameEn": "Computer Programming and Applications (C++ programming)",
+"code": "07013105",
 "stage": "3",
 "semester": "5",
 "system": "",
 "source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "198",
+"page": "204",
 "weeks": [
 {
 "w": "1",
-"t": "SIGNAL REPRESENTATIONS",
+"t": "Introducing history and philosophy of C and C++, How C++ adds object-oriented, concepts to the C language, How C++ adds generic programming concepts to the C language, Programming language standards, and the mechanics of creating a program.",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "Introduction, C++ Environment.",
 "k": "practical"
+},
+{
+"w": "2",
+"t": "How to create a C++ program, general format for a C++ program, “#include” directive, The main() function, how to use the “cout” object for output, how to place comments in a C++ program, how and when to use “endl”, how to declare and use variables, how to use the “cin” object for input, and how to define and use simple functions.",
+"k": "theoretical"
 }
 ]
 },
 {
-"name": "Medical Communication systems",
-"nameEn": "",
+"name": "أجهزة التشخيص الطبي 2",
+"nameEn": "Medical Diagnostic Instrumentation II",
+"code": "07013201",
+"stage": "3",
+"semester": "6",
+"system": "",
+"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
+"page": "222",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Modern Imaging Systems.",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "X-ray Machines and Digital Radiography.",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "X-ray Machines and Digital Radiography.",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "X-ray Machines and Digital Radiography.",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "X-ray Machines and Digital Radiography.",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "X-ray Computed Tomography.",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "X-ray Computed Tomography, Electrical Impedance Tomography.",
+"k": "theoretical"
+},
+{
+"w": "6",
+"t": "Magnetic Resonance Imaging System.",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "Modern Ultrasound Imaging Systems.",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "Thermal Imaging Systems.",
+"k": "theoretical"
+},
+{
+"w": "12",
+"t": "Magnetic Resonance Microscopy, Medical Applications of Virtual Reality Technology.",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "Biomedical Telemetry.",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "Telemedicine Technology.",
+"k": "theoretical"
+},
+{
+"w": "15",
+"t": "Recap and Final Assessments: Review of the Entire Syllabus, Preparing for final exam",
+"k": "theoretical"
+}
+]
+},
+{
+"name": "أنظمة الاتصالات الطبية",
+"nameEn": "Medical Communication systems",
 "code": "07013203",
 "stage": "3",
 "semester": "6",
@@ -2314,242 +2400,8 @@
 ]
 },
 {
-"name": "Medical Diagnostic Instrumentation II",
-"nameEn": "",
-"code": "07013201",
-"stage": "3",
-"semester": "6",
-"system": "",
-"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "222",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction to Modern Imaging Systems.",
-"k": "theoretical"
-},
-{
-"w": "1",
-"t": "X-ray Machines and Digital Radiography.",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "X-ray Machines and Digital Radiography.",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "X-ray Machines and Digital Radiography.",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "X-ray Machines and Digital Radiography.",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "X-ray Computed Tomography.",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "X-ray Computed Tomography, Electrical Impedance Tomography.",
-"k": "theoretical"
-},
-{
-"w": "6",
-"t": "Magnetic Resonance Imaging System.",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Modern Ultrasound Imaging Systems.",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Thermal Imaging Systems.",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Magnetic Resonance Microscopy, Medical Applications of Virtual Reality Technology.",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Biomedical Telemetry.",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Telemedicine Technology.",
-"k": "theoretical"
-},
-{
-"w": "15",
-"t": "Recap and Final Assessments: Review of the Entire Syllabus, Preparing for final exam",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "Medical Electronic Systems",
-"nameEn": "",
-"code": "07013202",
-"stage": "3",
-"semester": "6",
-"system": "",
-"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
-"page": "228",
-"weeks": [
-{
-"w": "1",
-"t": "Introduction to medical electronic systems",
-"k": "theoretical"
-},
-{
-"w": "1",
-"t": "Introduction to Multism",
-"k": "practical"
-},
-{
-"w": "2",
-"t": "Regulated power supplies (Rectification)",
-"k": "theoretical"
-},
-{
-"w": "2",
-"t": "Half-wave rectifier circuits",
-"k": "practical"
-},
-{
-"w": "3",
-"t": "Regulated power supplies (Filtration)",
-"k": "theoretical"
-},
-{
-"w": "3",
-"t": "full-wave rectifier circuits",
-"k": "practical"
-},
-{
-"w": "4",
-"t": "Regulated power supplies (Regulation)",
-"k": "theoretical"
-},
-{
-"w": "4",
-"t": "Designing capacitor filters for power supplies",
-"k": "practical"
-},
-{
-"w": "5",
-"t": "Clippers",
-"k": "theoretical"
-},
-{
-"w": "5",
-"t": "Building and testing voltage regulation circuits (Zener stages)",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "Building and testing voltage regulation circuits (IC Regulators)",
-"k": "practical"
-},
-{
-"w": "6",
-"t": "Clampers Operations amplifiers OP-AMP applications",
-"k": "theoretical"
-},
-{
-"w": "7",
-"t": "Implementing and testing diode clipping circuits (negative and positive clippers)",
-"k": "practical"
-},
-{
-"w": "8",
-"t": "OP-AMP applications",
-"k": "theoretical"
-},
-{
-"w": "8",
-"t": "Implementing and testing diode clipping circuits (Full-wave Clippers)",
-"k": "practical"
-},
-{
-"w": "9",
-"t": "Active filters (LPF and HPF)",
-"k": "theoretical"
-},
-{
-"w": "9",
-"t": "Designing and evaluating clamping circuits",
-"k": "practical"
-},
-{
-"w": "10",
-"t": "Active filters (BPF and BSF)",
-"k": "theoretical"
-},
-{
-"w": "10",
-"t": "Constructing and testing operational amplifier circuits (Inverting and non-Inverting Op-Amp)",
-"k": "practical"
-},
-{
-"w": "11",
-"t": "Passive filters (LPF and HPF)",
-"k": "theoretical"
-},
-{
-"w": "11",
-"t": "Constructing and testing operational amplifier circuits (Comparator Op-Amp)",
-"k": "practical"
-},
-{
-"w": "12",
-"t": "Passive filters (BPF and BSF)",
-"k": "theoretical"
-},
-{
-"w": "12",
-"t": "Constructing and testing operational amplifier circuits (Integrator and Differentiator)",
-"k": "practical"
-},
-{
-"w": "13",
-"t": "Analog to digital conversion (ADC)",
-"k": "theoretical"
-},
-{
-"w": "13",
-"t": "Filters (LPF and HPF)",
-"k": "practical"
-},
-{
-"w": "14",
-"t": "Digital to analog conversion (DAC)",
-"k": "theoretical"
-},
-{
-"w": "14",
-"t": "Filters (PBF and PSF)",
-"k": "practical"
-},
-{
-"w": "15",
-"t": "Practical applications Preparatory week before the final Exam",
-"k": "theoretical"
-}
-]
-},
-{
-"name": "Power Electronics",
-"nameEn": "",
+"name": "إلكترونيات القدرة",
+"nameEn": "Power Electronics",
 "code": "07013204",
 "stage": "3",
 "semester": "6",
@@ -2695,6 +2547,158 @@
 {
 "w": "15",
 "t": "Application of power Electronics in medical instruments Preparatory week before the final Exam",
+"k": "theoretical"
+}
+]
+},
+{
+"name": "الأنظمة الإلكترونية الطبية",
+"nameEn": "Medical Electronic Systems",
+"code": "07013202",
+"stage": "3",
+"semester": "6",
+"system": "",
+"source": "https://albayan.edu.iq/apd/eng/mit2026.pdf",
+"page": "228",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to medical electronic systems",
+"k": "theoretical"
+},
+{
+"w": "1",
+"t": "Introduction to Multism",
+"k": "practical"
+},
+{
+"w": "2",
+"t": "Regulated power supplies (Rectification)",
+"k": "theoretical"
+},
+{
+"w": "2",
+"t": "Half-wave rectifier circuits",
+"k": "practical"
+},
+{
+"w": "3",
+"t": "Regulated power supplies (Filtration)",
+"k": "theoretical"
+},
+{
+"w": "3",
+"t": "full-wave rectifier circuits",
+"k": "practical"
+},
+{
+"w": "4",
+"t": "Regulated power supplies (Regulation)",
+"k": "theoretical"
+},
+{
+"w": "4",
+"t": "Designing capacitor filters for power supplies",
+"k": "practical"
+},
+{
+"w": "5",
+"t": "Clippers",
+"k": "theoretical"
+},
+{
+"w": "5",
+"t": "Building and testing voltage regulation circuits (Zener stages)",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "Building and testing voltage regulation circuits (IC Regulators)",
+"k": "practical"
+},
+{
+"w": "6",
+"t": "Clampers Operations amplifiers OP-AMP applications",
+"k": "theoretical"
+},
+{
+"w": "7",
+"t": "Implementing and testing diode clipping circuits (negative and positive clippers)",
+"k": "practical"
+},
+{
+"w": "8",
+"t": "OP-AMP applications",
+"k": "theoretical"
+},
+{
+"w": "8",
+"t": "Implementing and testing diode clipping circuits (Full-wave Clippers)",
+"k": "practical"
+},
+{
+"w": "9",
+"t": "Active filters (LPF and HPF)",
+"k": "theoretical"
+},
+{
+"w": "9",
+"t": "Designing and evaluating clamping circuits",
+"k": "practical"
+},
+{
+"w": "10",
+"t": "Active filters (BPF and BSF)",
+"k": "theoretical"
+},
+{
+"w": "10",
+"t": "Constructing and testing operational amplifier circuits (Inverting and non-Inverting Op-Amp)",
+"k": "practical"
+},
+{
+"w": "11",
+"t": "Passive filters (LPF and HPF)",
+"k": "theoretical"
+},
+{
+"w": "11",
+"t": "Constructing and testing operational amplifier circuits (Comparator Op-Amp)",
+"k": "practical"
+},
+{
+"w": "12",
+"t": "Passive filters (BPF and BSF)",
+"k": "theoretical"
+},
+{
+"w": "12",
+"t": "Constructing and testing operational amplifier circuits (Integrator and Differentiator)",
+"k": "practical"
+},
+{
+"w": "13",
+"t": "Analog to digital conversion (ADC)",
+"k": "theoretical"
+},
+{
+"w": "13",
+"t": "Filters (LPF and HPF)",
+"k": "practical"
+},
+{
+"w": "14",
+"t": "Digital to analog conversion (DAC)",
+"k": "theoretical"
+},
+{
+"w": "14",
+"t": "Filters (PBF and PSF)",
+"k": "practical"
+},
+{
+"w": "15",
+"t": "Practical applications Preparatory week before the final Exam",
 "k": "theoretical"
 }
 ]
