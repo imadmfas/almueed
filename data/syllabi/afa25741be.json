@@ -260,7 +260,12 @@
 "k": "weekly"
 }
 ],
-"lesson": "eng-math1"
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+}
+]
 },
 {
 "name": "الكيمياء",
@@ -540,6 +545,12 @@
 "w": "15",
 "t": "Kinetics – Force, Mass, and Acceleration",
 "k": "theoretical"
+}
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
 }
 ]
 },
@@ -843,7 +854,12 @@
 "k": "weekly"
 }
 ],
-"lesson": "eng-math1"
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+}
+]
 },
 {
 "name": "مواد البناء",
@@ -1018,7 +1034,12 @@
 "k": "weekly"
 }
 ],
-"lesson": "prob-stats-eng"
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
+}
+]
 },
 {
 "name": "الرياضيات 3",

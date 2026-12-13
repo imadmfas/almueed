@@ -86,7 +86,12 @@
 "k": "practical"
 }
 ],
-"lesson": "prog-cpp-essentials"
+"lessons": [
+{
+"id": "prog-cpp-essentials",
+"title": "أساسيات البرمجة بلغة C++‎"
+}
+]
 },
 {
 "name": "أساسيات الهندسة الكهربائية",
@@ -239,7 +244,12 @@
 "k": "practical"
 }
 ],
-"lesson": "elec-fund-dc"
+"lessons": [
+{
+"id": "elec-fund-dc",
+"title": "أساسيات الهندسة الكهربائية (التيار المستمر)"
+}
+]
 },
 {
 "name": "المنطق الرقمي",
@@ -390,6 +400,12 @@
 "w": "14",
 "t": "Lab 14: Review",
 "k": "practical"
+}
+],
+"lessons": [
+{
+"id": "digital-logic",
+"title": "المنطق الرقمي والدوائر التوافقية"
 }
 ]
 },
@@ -542,6 +558,16 @@
 "w": "14",
 "t": "4- Shift Registers Parallel In/Serial Out Shift Registers. Parallel In/parallel Out Shift Registers. Bidirectional Shift Registers.",
 "k": "theoretical"
+}
+],
+"lessons": [
+{
+"id": "digital-systems",
+"title": "الأنظمة الرقمية (الدوائر التتابعية والمحولات)"
+},
+{
+"id": "digital-logic",
+"title": "المنطق الرقمي والدوائر التوافقية"
 }
 ]
 },

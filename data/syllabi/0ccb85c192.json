@@ -116,7 +116,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "elec-fund-dc"
+"lessons": [
+{
+"id": "elec-fund-dc",
+"title": "أساسيات الهندسة الكهربائية (التيار المستمر)"
+}
+]
 },
 {
 "name": "الرسم الهندسي",
@@ -236,7 +241,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "eng-math1"
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+}
+]
 },
 {
 "name": "الورش الهندسية",
@@ -421,7 +431,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "prog-cpp-essentials"
+"lessons": [
+{
+"id": "prog-cpp-essentials",
+"title": "أساسيات البرمجة بلغة C++‎"
+}
+]
 },
 {
 "name": "الأنظمة الرقمية",
@@ -569,7 +584,12 @@
 "k": "practical"
 }
 ],
-"lesson": "digital-systems"
+"lessons": [
+{
+"id": "digital-systems",
+"title": "الأنظمة الرقمية (الدوائر التتابعية والمحولات)"
+}
+]
 },
 {
 "name": "الدوائر الكهربائية",
@@ -692,7 +712,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "elec-circuits-ac"
+"lessons": [
+{
+"id": "elec-circuits-ac",
+"title": "الدوائر الكهربائية (التيار المتناوب)"
+}
+]
 },
 {
 "name": "الرياضيات 2",
@@ -765,7 +790,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "eng-math2"
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+}
+]
 },
 {
 "name": "أساسيات الإلكترونيات",
@@ -881,6 +911,12 @@
 "w": "15",
 "t": "CE Emitter-Bias Configuration Emitter-Follower Configuration Common-Base Configuration",
 "k": "theoretical"
+}
+],
+"lessons": [
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)"
 }
 ]
 },
@@ -1030,7 +1066,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "communication-fundamentals"
+"lessons": [
+{
+"id": "communication-fundamentals",
+"title": "أساسيات الاتصالات (الإشارات والمرشحات)"
+}
+]
 },
 {
 "name": "البرمجة الكيانية",
@@ -1183,7 +1224,12 @@
 "k": "practical"
 }
 ],
-"lesson": "oop-cpp"
+"lessons": [
+{
+"id": "oop-cpp",
+"title": "البرمجة الكيانية بلغة C++‎"
+}
+]
 },
 {
 "name": "الرياضيات الهندسية",
@@ -1266,7 +1312,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "prob-stats-eng"
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
+}
+]
 },
 {
 "name": "الأجهزة والقياسات",
@@ -1409,7 +1460,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "instrumentation-measurement"
+"lessons": [
+{
+"id": "instrumentation-measurement",
+"title": "الأجهزة والقياسات"
+}
+]
 },
 {
 "name": "الاتصالات التناظرية",
@@ -1574,7 +1630,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "python-programming"
+"lessons": [
+{
+"id": "python-programming",
+"title": "البرمجة بلغة بايثون"
+}
+]
 },
 {
 "name": "الدوائر الإلكترونية",
@@ -1891,7 +1952,12 @@
 "k": "theoretical"
 }
 ],
-"lesson": "microprocessors-8085"
+"lessons": [
+{
+"id": "microprocessors-8085",
+"title": "المعالجات الدقيقة"
+}
+]
 }
 ]
 }

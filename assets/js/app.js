@@ -1,5 +1,5 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797154405';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload } from './forum.js?v=1797154629';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -48,11 +48,11 @@ async function sylView(id) {
   <h1>${esc(p.department)}</h1>
   <p>${esc(p.university)} — ${esc(p.college)} · العام الدراسي <bdi class="ltr">${esc(p.year)}</bdi> · ${cnt(p.courses.length, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])}</p>
   <input type="text" id="cfil" placeholder="ابحث عن مقرر أو موضوع…">
-  <div id="clist">${[...groups.entries()].map(([g, cs]) => `<section class="section" data-g><h2>${gTitle(g)}</h2>${cs.map(([c, i]) => `<details class="lecture" data-c="${esc(norm(c.name + ' ' + c.nameEn + ' ' + c.weeks.map(w => w.t).join(' ')))}"><summary><span class="num">${c.weeks.length}</span><bdi>${esc(c.name)}</bdi>${c.lesson ? ' <span class="pill">مشروح</span>' : ''}${c.code ? ` <span class="pill ltr">${esc(c.code)}</span>` : ''}</summary><div class="body">
+  <div id="clist">${[...groups.entries()].map(([g, cs]) => `<section class="section" data-g><h2>${gTitle(g)}</h2>${cs.map(([c, i]) => `<details class="lecture" data-c="${esc(norm(c.name + ' ' + c.nameEn + ' ' + c.weeks.map(w => w.t).join(' ')))}"><summary><span class="num">${c.weeks.length}</span><bdi>${esc(c.name)}</bdi>${c.lessons ? ' <span class="pill">مشروح</span>' : ''}${c.code ? ` <span class="pill ltr">${esc(c.code)}</span>` : ''}</summary><div class="body">
     ${c.nameEn ? `<p class="meta ltr">${esc(c.nameEn)}</p>` : ''}
     <ol class="weeks">${c.weeks.map(w => `<li><b>الأسبوع ${esc(w.w)}</b>${TRACK[w.k] ? ` <span class="pill">${TRACK[w.k]}</span>` : ''}<div dir="auto">${esc(w.t)}</div></li>`).join('')}</ol>
     ${c.source ? `<p class="meta"><a href="${esc(c.source)}" target="_blank" rel="noopener">الوثيقة الرسمية${c.page ? ` (ص ${esc(c.page)})` : ''}</a></p>` : ''}
-    ${c.lesson ? `<p><a class="btn small" href="#/course/${c.lesson}/lectures">الشرح وبنك الأسئلة والاختبار ←</a></p>` : ''}
+    ${c.lessons ? `<p>${c.lessons.map(l => `<a class="btn small" href="#/course/${l.id}/lectures">${c.lessons.length > 1 ? 'شرح: ' + esc(l.title) : 'الشرح وبنك الأسئلة والاختبار'} ←</a>`).join(' ')}</p>` : ''}
     <p><a href="#/forum">اسأل عن هذا المقرر في المنتدى ←</a></p></div></details>`).join('')}</section>`).join('')}</div>`, 'universities', p.department);
   store.set('lastSyl', { id: p.id, name: `${p.department} — ${p.university}` });
   const f = document.getElementById('cfil');

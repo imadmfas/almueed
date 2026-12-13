@@ -744,7 +744,12 @@
 "k": "teaching_week"
 }
 ],
-"lesson": "financial-accounting"
+"lessons": [
+{
+"id": "financial-accounting",
+"title": "المحاسبة المالية (المبادئ)"
+}
+]
 },
 {
 "name": "أصول التدقيق",
@@ -1494,7 +1499,12 @@
 "k": "teaching_week"
 }
 ],
-"lesson": "cost-accounting"
+"lessons": [
+{
+"id": "cost-accounting",
+"title": "محاسبة الكلفة"
+}
+]
 },
 {
 "name": "محاسبة متخصصة",
