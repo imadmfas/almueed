@@ -8,7 +8,10 @@
    "domain",
    "range",
    "odd",
-   "even"
+   "even",
+   "intervals",
+   "shifting function",
+   "graphing function"
   ],
   [
    "limit",
@@ -21,7 +24,9 @@
    "rules",
    "definition as limit",
    "function-derivative",
-   "المشتقات"
+   "المشتقات",
+   "higher-order derivatives",
+   "rules of derivatives"
   ],
   [
    "implicit",
@@ -3035,35 +3040,55 @@
   [
    "environment, ecology",
    "ecosystem",
-   "soil science"
+   "soil science",
+   "soil concept"
   ],
   [
    "soil forming",
    "horizons",
-   "forming and developing"
+   "forming and developing",
+   "soil formation",
+   "soil profile"
   ],
   [
    "texture",
    "structure",
    "void ratio",
    "permeability",
-   "infiltration rate"
+   "infiltration rate",
+   "physical properties",
+   "bulk density",
+   "true density",
+   "porosity",
+   "sand, clay",
+   "soil water",
+   "moisture content"
   ],
   [
    "chemical properties",
    "ion exchange",
    "cec",
-   "organic colloids"
+   "organic colloids",
+   "chemical properties",
+   "colloids",
+   "ph and ec",
+   "carbonate",
+   "dissolved positive",
+   "dissolved negative"
   ],
   [
    "biological properties",
    "nitrogen-cycle",
-   "carbon"
+   "carbon",
+   "biological properties",
+   "organic matter",
+   "fungi and bacteria"
   ],
   [
    "sources of pollutions",
    "soil treatment planning",
-   "kind of treatment"
+   "kind of treatment",
+   "soil sampling"
   ],
   [
    "in or ex situ",
@@ -3073,7 +3098,11 @@
    "irrigation",
    "drainage",
    "land reclamation",
-   "iraqi soil"
+   "iraqi soil",
+   "salinity and alkalinity",
+   "classification and management of soils in iraq",
+   "soil fertility",
+   "plant nutrition"
   ]
  ],
  "radioactive-pollution": [
@@ -3456,7 +3485,8 @@
   [
    "engineering geology",
    "minerals",
-   "rocks and rock"
+   "rocks and rock",
+   "rocks and minerals"
   ],
   [
    "plate tectonics",
@@ -4492,6 +4522,169 @@
    "النح",
    "الجملة",
    "التراكيب"
+  ]
+ ],
+ "plant-botany-anatomy": [
+  [
+   "nature of botany",
+   "preparing slides",
+   "methods for preparing",
+   "introduction to plant anatomy",
+   "tools and materials",
+   "preparing plant slides"
+  ],
+  [
+   "plant cell",
+   "cell wall",
+   "cellular division",
+   "cell and wall",
+   "chemical composition of the wal",
+   "studying the plant cell"
+  ],
+  [
+   "meristematic",
+   "sprouting tissues",
+   "secretory",
+   "primary growth"
+  ],
+  [
+   "permanent",
+   "simple plant tissues",
+   "complex plant tissues",
+   "vascular tissues",
+   "studying plant tissues"
+  ],
+  [
+   "root",
+   "stem",
+   "wood"
+  ],
+  [
+   "leaf",
+   "bud"
+  ],
+  [
+   "flower",
+   "fruit",
+   "seed"
+  ],
+  [
+   "anatomical adaptations",
+   "comparative anatomy",
+   "pathological"
+  ]
+ ],
+ "plant-chemistry": [
+  [
+   "introduction to plant chemistry",
+   "chemical composition of plant cell",
+   "water in plants",
+   "tools and materials",
+   "water content"
+  ],
+  [
+   "pigments",
+   "chlorophyll",
+   "photosynthesis"
+  ],
+  [
+   "carbohydrates",
+   "type of sugar",
+   "starch",
+   "proteins",
+   "amino acids",
+   "fats and lipids",
+   "isolation of plant proteins"
+  ],
+  [
+   "respiration",
+   "minerals",
+   "vitamins",
+   "fertilizers",
+   "acidity (ph)"
+  ],
+  [
+   "hormones",
+   "secondary compounds",
+   "environmental factors"
+  ]
+ ],
+ "field-crops-principles": [
+  [
+   "introduction to field crops",
+   "division of field crops",
+   "plant families",
+   "leguminous"
+  ],
+  [
+   "seed diagnosis",
+   "diagnosing field crop seeds",
+   "germination",
+   "amount of seed",
+   "grading",
+   "purity",
+   "seed multiplication"
+  ],
+  [
+   "light",
+   "temperature",
+   "wind",
+   "water and its importance",
+   "dehydration"
+  ],
+  [
+   "soil factors",
+   "fertilizers"
+  ],
+  [
+   "crop succession",
+   "weeds",
+   "soil preparation",
+   "field visit",
+   "cultivation"
+  ]
+ ],
+ "animal-production": [
+  [
+   "introduction to animal production",
+   "relationship between animal production",
+   "production potential in iraq"
+  ],
+  [
+   "cows",
+   "dairy cow breeds",
+   "beef cow",
+   "buffalo",
+   "sheep breeds"
+  ],
+  [
+   "milking",
+   "breastfeeding",
+   "young calves",
+   "pregnant cows",
+   "milk production"
+  ],
+  [
+   "feed",
+   "pasture",
+   "nutritional needs",
+   "compound stomach",
+   "rough and concentrated"
+  ],
+  [
+   "reproductive",
+   "artificial insemination",
+   "reproduction"
+  ],
+  [
+   "housing",
+   "barns",
+   "barn accessories",
+   "farm records",
+   "numbering",
+   "spraying and dipping",
+   "poultry",
+   "eggs"
   ]
  ]
 }
