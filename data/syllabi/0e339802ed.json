@@ -1,0 +1,4114 @@
+{
+"id": "0e339802ed",
+"alias": [
+"1d022742f9"
+],
+"university": "جامعة تكنولوجيا المعلومات والأتصالات",
+"college": "كلية معلوماتية الأعمال",
+"department": "تكنولوجيا معلومات الأعمال",
+"year": "2024-2025",
+"courses": [
+{
+"name": "Discrete Mathematics",
+"nameEn": "Discrete Mathematics",
+"code": "IBT105",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "9dc57588-3643-5581-98a9-cee53d85049b",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "55",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction in Discrete Mathematics",
+"k": "theoretical",
+"id": "fb2df31ecb2f",
+"x": "4d9e1a31b44e"
+},
+{
+"w": "2",
+"t": "Sets and Functions",
+"k": "theoretical",
+"id": "d587e2899af2",
+"x": "1bc2e2fff089"
+},
+{
+"w": "3",
+"t": "Functions and Relations",
+"k": "theoretical",
+"id": "3c27cc8320d0",
+"x": "0fbb0bad08c8"
+},
+{
+"w": "4",
+"t": "Basic Logic",
+"k": "theoretical",
+"id": "988e4e9dc858",
+"x": "d9b84aea6d0a"
+},
+{
+"w": "5",
+"t": "Basic Logic (Cont.)",
+"k": "theoretical",
+"id": "375c54d72dc7",
+"x": "78784a0455a2"
+},
+{
+"w": "6",
+"t": "Discrete Probability",
+"k": "theoretical",
+"id": "935382b42a13",
+"x": "54bb539d4c33"
+},
+{
+"w": "7",
+"t": "Basics of Counting",
+"k": "theoretical",
+"id": "6d03b8c67a9f",
+"x": "8efa7802426c"
+},
+{
+"w": "8",
+"t": "Basics of Counting (Cont.)",
+"k": "theoretical",
+"id": "8adb245e4432",
+"x": "11ae549fa4e3"
+},
+{
+"w": "9",
+"t": "Discrete Probability",
+"k": "theoretical",
+"id": "484ff849bb40",
+"x": "a660852a1541"
+},
+{
+"w": "10",
+"t": "Graphs Theory",
+"k": "theoretical",
+"id": "c69316a746b8",
+"x": "2a891c28af29"
+},
+{
+"w": "11",
+"t": "Trees",
+"k": "theoretical",
+"id": "40771ea46332",
+"x": "84dd7b9a8663"
+},
+{
+"w": "12",
+"t": "Properties of Integers",
+"k": "theoretical",
+"id": "0e85dbbc84b6",
+"x": "727105b74d28"
+},
+{
+"w": "13",
+"t": "Boolean Algebra",
+"k": "theoretical",
+"id": "0fc69042d1d5",
+"x": "7c7b6abef258"
+},
+{
+"w": "14",
+"t": "Finite state machines",
+"k": "theoretical",
+"id": "f905d0f62f1d",
+"x": "d61f0b32d08b"
+},
+{
+"w": "15",
+"t": "Preparatory week + final exam",
+"k": "theoretical",
+"id": "26ee0acea79e",
+"x": "6098d6df8a05"
+}
+]
+},
+{
+"name": "English (I)",
+"nameEn": "English (I)",
+"code": "ENG102",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "7c2704ee-5118-540b-86ed-50a1d38e8e28",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "71",
+"weeks": [
+{
+"w": "1",
+"t": "Unit 1/ Introduction Hello, 2.1 Vocabulary, Everyday English",
+"k": "theoretical",
+"id": "3795dec52f37",
+"x": "24316cae6301"
+},
+{
+"w": "2",
+"t": "Unit 2 /Your World Countries, 2.2 Listening, Questions, Adjectives",
+"k": "theoretical",
+"id": "d2d42d212005",
+"x": "f9b60c53984e"
+},
+{
+"w": "3",
+"t": "Reading, Listening, Everyday 2.3 English, Don’t forget",
+"k": "theoretical",
+"id": "130949d68359",
+"x": "b2ae533970ae"
+},
+{
+"w": "4",
+"t": "Unit 3/ All about you 2 4 Jobs, Questions and Negatives, Negatives and Questions, Listening Questions, Listening",
+"k": "theoretical",
+"id": "17e4f57b2ad2",
+"x": "ade9c5676836"
+},
+{
+"w": "6",
+"t": "Unit 4 / Family and Friends 2. 5 Possessives, Vocabulary, has/ have, Listening",
+"k": "theoretical",
+"id": "7ff8a0bf467d",
+"x": "6c7dde9e75a8"
+},
+{
+"w": "8",
+"t": "Reading, Pronunciation, 2. 6 Everyday English",
+"k": "theoretical",
+"id": "c43085aecc90",
+"x": "90354049409c"
+},
+{
+"w": "9",
+"t": "Unit 5 / The way I Live, 2. 8 Sports / food/ drink, Things I like, Present simple",
+"k": "theoretical",
+"id": "d1de55caca28",
+"x": "311dd1c33a95"
+},
+{
+"w": "10",
+"t": "Listening, Vocabulary, Everyday 2 9 English, Dont forget",
+"k": "theoretical",
+"id": "c422317df9d9",
+"x": "285f4d317118"
+},
+{
+"w": "12",
+"t": "Unit 6 / Every Day 2 10 The Time, Present Simple- he/ she/ it Do/ does/ am/ is/ are",
+"k": "theoretical",
+"id": "07b6becc2d81",
+"x": "4c4b8b75b911"
+},
+{
+"w": "13",
+"t": "Unit 7 / My Favorites 2 12 Question (Why? Because)",
+"k": "theoretical",
+"id": "804b34b15364",
+"x": "9d6beed1066d"
+},
+{
+"w": "14",
+"t": "Present Continuous Tense",
+"k": "theoretical",
+"id": "0e3d7815d20e",
+"x": "aa4790861d64"
+},
+{
+"w": "15",
+"t": "Week 15 Present Perfect Tense",
+"k": "theoretical",
+"id": "84185a15c690",
+"x": "58fadc63c68c"
+}
+]
+},
+{
+"name": "Human Rights and Democracy",
+"nameEn": "Human Rights and Democracy",
+"code": "DHR103",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "c7447b9e-c574-5040-9e0b-9f7457ab3856",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "65",
+"weeks": [
+{
+"w": "1",
+"t": "ناسنلا قوقحب فيرعتلا",
+"k": "theoretical",
+"id": "ab0649b70421",
+"x": "c3c0e331ba3a"
+},
+{
+"w": "2",
+"t": "ثيدحلا رصعلا يف ناسنلا قوقح ةركف روطت",
+"k": "theoretical",
+"id": "f8064280e123",
+"x": "7b87cbe2baa3"
+},
+{
+"w": "3",
+"t": "ناسنلا قوقحل ةيلودلا ةيعرشو يلودلا عمتجملا",
+"k": "theoretical",
+"id": "e3bc4926cbca",
+"x": "d78f8e13033c"
+},
+{
+"w": "4",
+"t": "ناسنلاأ قوقح ةسرامم ىلع ةبترتملا دويقلاو هتايلوؤسمو ناسنلا تابجاو .",
+"k": "theoretical",
+"id": "93e04c6027b0",
+"x": "65e8e6d25730"
+},
+{
+"w": "5",
+"t": "ناسنلاأ قوقح نع عافدلاب ةينعملا ةيلودلا تائيهلاو تامظنم",
+"k": "theoretical",
+"id": "e3e79811bca9",
+"x": "e7ea02f85506"
+},
+{
+"w": "6",
+"t": "ناسنلاأ قوقحل ةدحتملا مملا تايلآ",
+"k": "theoretical",
+"id": "b228e6fd5ede",
+"x": "1ecb4d0833c6"
+},
+{
+"w": "7",
+"t": "ةيطارقميدلا",
+"k": "theoretical",
+"id": "0f4f1ed4364d",
+"x": "c596a004422e"
+},
+{
+"w": "8",
+"t": "ناحتما",
+"k": "theoretical",
+"id": "735ac05506af",
+"x": "48b04362584d"
+},
+{
+"w": "9",
+"t": "يطارقميدلا ماظنلا تامس",
+"k": "theoretical",
+"id": "ef8f3de4b0d0",
+"x": "7013541ea67a"
+},
+{
+"w": "10",
+"t": "ةيطارقميدلاو روتسدلا",
+"k": "theoretical",
+"id": "1cea6aa6daaa",
+"x": "68ef1bd72147"
+},
+{
+"w": "11",
+"t": "تاباختنلا",
+"k": "theoretical",
+"id": "357c6ce7113f",
+"x": "03b370306521"
+},
+{
+"w": "12",
+"t": "ديشرلا مكحلا",
+"k": "theoretical",
+"id": "ae4ec96453fa",
+"x": "bfe593ac1dc3"
+},
+{
+"w": "13",
+"t": "ةرصاعملا ةيطارقميدلا",
+"k": "theoretical",
+"id": "52afadd25e37",
+"x": "33da994c557d"
+},
+{
+"w": "14",
+"t": "يجولونكتلا مدقتلاو ةئبول او ةيطارقميدلا نيب ةقلاعلا",
+"k": "theoretical",
+"id": "e550a9ce5743",
+"x": "72d3f52210b7"
+},
+{
+"w": "15",
+"t": "ناسنلا قوقحو ةيطارقميدلا نيب ةقلاعلا",
+"k": "theoretical",
+"id": "1ce1afdcb511",
+"x": "464722fb607e"
+}
+]
+},
+{
+"name": "Principles of Accounting",
+"nameEn": "Principles of Accounting",
+"code": "IBT103",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "d649c7c2-76c4-54f2-aa34-9c0b4a091e85",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "50",
+"weeks": [
+{
+"w": "1",
+"t": "Single entry",
+"k": "practical",
+"id": "03854c5f4d48",
+"x": "a05cb0cd2874"
+},
+{
+"w": "1",
+"t": "History and development of accounting",
+"k": "theoretical",
+"id": "3492ec1539c8",
+"x": "1e7d6f3e30d0"
+},
+{
+"w": "2",
+"t": "T- account method",
+"k": "practical",
+"id": "8daca4b16dbd",
+"x": "31cf6558690c"
+},
+{
+"w": "2",
+"t": "Conceptual framework of accounting",
+"k": "theoretical",
+"id": "b2654b4e5f90",
+"x": "59bd218394bc"
+},
+{
+"w": "3",
+"t": "Accounting Cycle",
+"k": "theoretical",
+"id": "14a323b3041c",
+"x": "ed0d89d6166f"
+},
+{
+"w": "3",
+"t": "Accounting equation method",
+"k": "practical",
+"id": "20e291dad2c2",
+"x": "e02b4df650b3"
+},
+{
+"w": "4",
+"t": "Double entry",
+"k": "practical",
+"id": "02c974869963",
+"x": "85d9bc2dd53e"
+},
+{
+"w": "4",
+"t": "Single entry",
+"k": "theoretical",
+"id": "54cbfb59f737",
+"x": "dbf082bd6fef"
+},
+{
+"w": "5",
+"t": "T- account method",
+"k": "theoretical",
+"id": "c6987a7a394c",
+"x": "7a87f598056c"
+},
+{
+"w": "5",
+"t": "Cash, receivables and inventory",
+"k": "practical",
+"id": "f95cc985b52b",
+"x": "c01bdcb85867"
+},
+{
+"w": "6",
+"t": "Accounting equation method",
+"k": "theoretical",
+"id": "19e1895f6bd7",
+"x": "63da0f1aaa88"
+},
+{
+"w": "6",
+"t": "Fixed assets and their depreciation",
+"k": "practical",
+"id": "55977b3e8263",
+"x": "354ad8bdbce2"
+},
+{
+"w": "7",
+"t": "Registration adjustments and final accounts",
+"k": "practical",
+"id": "006d7097e3fc",
+"x": "d064ebe3f148"
+},
+{
+"w": "7",
+"t": "First exam",
+"k": "theoretical",
+"id": "109506d208b6",
+"x": "39e190e9ab08"
+},
+{
+"w": "8",
+"t": "Double entry",
+"k": "theoretical",
+"id": "ea88436f62eb",
+"x": "985eea0365d2"
+},
+{
+"w": "9",
+"t": "Double entry",
+"k": "theoretical",
+"id": "2cb297a79a98",
+"x": "41656ae78a14"
+},
+{
+"w": "10",
+"t": "Cash, receivables and inventory",
+"k": "theoretical",
+"id": "240f68cd9d0a",
+"x": "dc3dd2dbb14b"
+},
+{
+"w": "11",
+"t": "Cash, receivables and inventory",
+"k": "theoretical",
+"id": "aa1e91dff517",
+"x": "f6adb226d1d8"
+},
+{
+"w": "12",
+"t": "Fixed assets and their depreciation",
+"k": "theoretical",
+"id": "fd962e1464cf",
+"x": "494fcd01c06b"
+},
+{
+"w": "13",
+"t": "Registration adjustments and final accounts",
+"k": "theoretical",
+"id": "7297acf0631a",
+"x": "c3294d48b32d"
+},
+{
+"w": "14",
+"t": "Registration adjustments and final accounts",
+"k": "theoretical",
+"id": "be949fa4d973",
+"x": "91533d3eb783"
+}
+]
+},
+{
+"name": "Programming Fundamentals (I)",
+"nameEn": "Programming Fundamentals (I)",
+"code": "IBT101",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "fd9a4be6-65fe-525b-8f5c-03914f06b5c9",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "43",
+"weeks": [
+{
+"w": "1",
+"t": "'- programming languages - kinds of programming languages - why python",
+"k": "practical",
+"id": "8a3afa3eec9f",
+"x": "ff0c09cb8ab0"
+},
+{
+"w": "1",
+"t": "An Overview of Computers, Programming Languages and Compiler & Interpreter",
+"k": "theoretical",
+"id": "e04f9a60728a",
+"x": "4c58b07c9446"
+},
+{
+"w": "2",
+"t": "Algorithms and flowchart (I)",
+"k": "theoretical",
+"id": "1e4e578aa00d",
+"x": "34b3642700a5"
+},
+{
+"w": "2",
+"t": "'- install star-uml to draw the flowchart - execute simple examples",
+"k": "practical",
+"id": "ee9ef1ef61cf",
+"x": "a6a09a8a456a"
+},
+{
+"w": "3",
+"t": "'- using flowchart to implement the algorithms - implement examples",
+"k": "practical",
+"id": "c0d62fe62c17",
+"x": "52b7e762ea71"
+},
+{
+"w": "3",
+"t": "Algorithms and flowchart (II)",
+"k": "theoretical",
+"id": "fc53c5772ee0",
+"x": "6edd89620d86"
+},
+{
+"w": "4",
+"t": "'- Learning how to Write first python programs",
+"k": "practical",
+"id": "cdf6fdbe5a53",
+"x": "9309757d3fca"
+},
+{
+"w": "4",
+"t": "Algorithms and flowchart (II)",
+"k": "theoretical",
+"id": "d9f690f3be76",
+"x": "0b1162c37380"
+},
+{
+"w": "5",
+"t": "Python Programming Language",
+"k": "theoretical",
+"id": "916b9b690221",
+"x": "8b43469f7129"
+},
+{
+"w": "5",
+"t": "'- Using Python Casting, Arithmetic operators, Comparison operators and Assignment operators",
+"k": "practical",
+"id": "e3ff60e21766",
+"x": "c2ef234cf026"
+},
+{
+"w": "6",
+"t": "Python Variables and Python Data types",
+"k": "theoretical",
+"id": "2da99a9ee76c",
+"x": "994d7896d286"
+},
+{
+"w": "6",
+"t": "'- Using Python Logical operators, Bitwise operators and Python Special operators - Learning and debugging Syntax Errors, Runtime Errors and Logic Errors",
+"k": "practical",
+"id": "bf1e195055f8",
+"x": "5ef553fac9af"
+},
+{
+"w": "7",
+"t": "Python Casting and Python operators (I)",
+"k": "theoretical",
+"id": "3590938ab73a",
+"x": "5a55476e184d"
+},
+{
+"w": "7",
+"t": "'- Using Python Numbers and Math Module",
+"k": "practical",
+"id": "5fa033f09c18",
+"x": "641a0a4e9894"
+},
+{
+"w": "8",
+"t": "'- Mid1",
+"k": "practical",
+"id": "484d5a893993",
+"x": "b383950cd9e4"
+},
+{
+"w": "9",
+"t": "Python operators (II) and python Errors",
+"k": "theoretical",
+"id": "9c6a252f164c",
+"x": "d1cf422e6630"
+},
+{
+"w": "9",
+"t": "'- Python programs for Control Structure I",
+"k": "practical",
+"id": "b90157d5ceb9",
+"x": "e01d5ceadf0e"
+},
+{
+"w": "10",
+"t": "Python Numbers and Math Module",
+"k": "theoretical",
+"id": "929c685cd61f",
+"x": "1e1671c3679a"
+},
+{
+"w": "10",
+"t": "'- Python programs for Control Structure II",
+"k": "practical",
+"id": "e0008aa78c9a",
+"x": "1c0060e4d366"
+},
+{
+"w": "11",
+"t": "Control Structure (I)",
+"k": "theoretical",
+"id": "0de10985f689",
+"x": "ba30baf76f66"
+},
+{
+"w": "11",
+"t": "'- Python programs for Iterations I",
+"k": "practical",
+"id": "892bcff9ce00",
+"x": "39cdba9882bd"
+},
+{
+"w": "12",
+"t": "'- Python programs for Iterations II",
+"k": "practical",
+"id": "7785ca36692a",
+"x": "34778c671498"
+},
+{
+"w": "12",
+"t": "Control Structure (II)",
+"k": "theoretical",
+"id": "aed87b0e4ca5",
+"x": "c0cd05666460"
+},
+{
+"w": "13",
+"t": "'- Python programs for Strings",
+"k": "practical",
+"id": "13ae86bee2b3",
+"x": "d0e96468976f"
+},
+{
+"w": "13",
+"t": "Iterations (I)",
+"k": "theoretical",
+"id": "644aae32320c",
+"x": "a96431937cbe"
+},
+{
+"w": "14",
+"t": "Iterations (II)",
+"k": "theoretical",
+"id": "62a22bbce27f",
+"x": "e89bde491048"
+},
+{
+"w": "14",
+"t": "'- Python String method - Examples",
+"k": "practical",
+"id": "f653cfa09238",
+"x": "43668bbff356"
+},
+{
+"w": "15",
+"t": "'- Mid2",
+"k": "practical",
+"id": "4f8df5f110b8",
+"x": "0f3a0369d884"
+},
+{
+"w": "15",
+"t": "Preparatory Week then final exam",
+"k": "theoretical",
+"id": "9f2f61bde3c1",
+"x": "8fbe5fd566c0"
+}
+]
+},
+{
+"name": "Computational Paradigms",
+"nameEn": "Computational Paradigms",
+"code": "BIC111",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "cb9e92de-3f85-5519-ad5e-eef639cda4c9",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "93",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Computational Paradigms",
+"k": "theoretical",
+"id": "b6a8376eb143",
+"x": "07f942d9a8e3"
+},
+{
+"w": "2",
+"t": "Imperative Paradigm",
+"k": "theoretical",
+"id": "26e07c680e4b",
+"x": "e9ddf426942d"
+},
+{
+"w": "3",
+"t": "Functional Paradigm",
+"k": "theoretical",
+"id": "a5702acef160",
+"x": "49313a93d28b"
+},
+{
+"w": "4",
+"t": "Logic-Based Paradigm",
+"k": "theoretical",
+"id": "1377cb77b452",
+"x": "21cc37062c0d"
+},
+{
+"w": "5",
+"t": "Probabilistic Paradigm",
+"k": "theoretical",
+"id": "af889f52f8ba",
+"x": "35ac628f9653"
+},
+{
+"w": "6",
+"t": "Comparison and Contrast of Paradigms",
+"k": "theoretical",
+"id": "31b344fe9ded",
+"x": "9974569947ed"
+},
+{
+"w": "7",
+"t": "Hybrid and Emerging Paradigms",
+"k": "theoretical",
+"id": "f80da655e83f",
+"x": "c5f3601d03cf"
+},
+{
+"w": "9",
+"t": "Emerging computational models",
+"k": "theoretical",
+"id": "92175b7dde00",
+"x": "7da8ed65b16c"
+},
+{
+"w": "10",
+"t": "Advanced Topics",
+"k": "theoretical",
+"id": "e69b1c7ef198",
+"x": "6275bee72148"
+},
+{
+"w": "11",
+"t": "Parallel and distributed computing paradigms",
+"k": "theoretical",
+"id": "58cf508038fb",
+"x": "e6992bd44b35"
+},
+{
+"w": "12",
+"t": "Concurrent programming and synchronization techniques",
+"k": "theoretical",
+"id": "b1c1ab0222a3",
+"x": "bff4e0ef120f"
+},
+{
+"w": "13",
+"t": "Meta-programming and reflective paradigms",
+"k": "theoretical",
+"id": "2416f1260b0a",
+"x": "9c11eabab64e"
+},
+{
+"w": "14",
+"t": "Project Work and Presentations",
+"k": "theoretical",
+"id": "58d2be32dbba",
+"x": "9d9aab51c508"
+},
+{
+"w": "15",
+"t": "Preparatory Week then final exam",
+"k": "theoretical",
+"id": "6f14b58bf3c2",
+"x": "b146236d1cf5"
+}
+]
+},
+{
+"name": "English (II)",
+"nameEn": "English (II)",
+"code": "ENG002",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "6584750f-621a-5d8f-b5d5-49fb3b31d483",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "103",
+"weeks": [
+{
+"w": "1",
+"t": "Unit 1/ Question words/ parts of speech/ Types of tenses/ Social Expression",
+"k": "theoretical",
+"id": "95772f21a405",
+"x": "bae396c21800"
+},
+{
+"w": "2",
+"t": "Unit 2 / present simple tense/ present continuous tense / Present Simple vs Present Continuous/ Have got and Have- Collocation",
+"k": "theoretical",
+"id": "a7068e4e19b8",
+"x": "a1d5bcdb8eb5"
+},
+{
+"w": "3",
+"t": "Unit3/ Past simple / Past continuous/ Time expressions in English/ A suffix/ make negative/ Irregular verbs .",
+"k": "theoretical",
+"id": "46692d45760e",
+"x": "16e909458258"
+},
+{
+"w": "4",
+"t": "Unit 4/ Countable nouns & Uncountable nouns/ Article in English/ Quantifiers",
+"k": "theoretical",
+"id": "b53cacd2f5e5",
+"x": "63d50c87ed84"
+},
+{
+"w": "5",
+"t": "Unit 5 / verb patterns /-Future intention/-like doing & Would like to do",
+"k": "theoretical",
+"id": "75531f06993d",
+"x": "98e1ea38643f"
+},
+{
+"w": "6",
+"t": "Unit6 / Comparative and superlative adjectives/ Synonyms and antonyms/Dirction",
+"k": "theoretical",
+"id": "8d00ac23c135",
+"x": "ff908dd46e9d"
+},
+{
+"w": "8",
+"t": "Unit 7 / Present perfect and past simple/ For and since/ past participles/adverbs",
+"k": "theoretical",
+"id": "039e468d9482",
+"x": "4a25d1b13328"
+},
+{
+"w": "9",
+"t": "Unit8 / should-must/Compound nouns/jobs",
+"k": "theoretical",
+"id": "96a34910c0d4",
+"x": "0d7e7a9094d5"
+},
+{
+"w": "10",
+"t": "Unit9/Time and conational clause / what if",
+"k": "theoretical",
+"id": "632130a5bd66",
+"x": "a967f7a29e64"
+},
+{
+"w": "11",
+"t": "Unit 10 / Verb patterns/ Infinitives / Exclamations",
+"k": "theoretical",
+"id": "21c3e56fcd45",
+"x": "859b1dc13369"
+},
+{
+"w": "12",
+"t": "Unit 11 / passives/ verbs and past participles/verbs and nouns that go together",
+"k": "theoretical",
+"id": "25d527636db2",
+"x": "f11c67b49acd"
+},
+{
+"w": "13",
+"t": "Unit12 / Second conational/might / phrasal verbs / social excretions",
+"k": "theoretical",
+"id": "f085e6e9889a",
+"x": "0ab01fdc5094"
+},
+{
+"w": "14",
+"t": "Unit13/ present perfect Continues/ present perfect simple versus continues/ word formation Adverbs",
+"k": "theoretical",
+"id": "56484ce83857",
+"x": "b1440cb5a053"
+},
+{
+"w": "15",
+"t": "Preparation to the final exam",
+"k": "theoretical",
+"id": "1ff71568b4a0",
+"x": "d510f4ed3e7d"
+}
+]
+},
+{
+"name": "Human Resources Management",
+"nameEn": "Human Resources Management",
+"code": "BIC123",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "10def826-4f50-5179-8b47-b0a4a285de4c",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "82",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction To Human Resource Management",
+"k": "theoretical",
+"id": "edbc6deb9b4b",
+"x": "fee3efc04cd4"
+},
+{
+"w": "2",
+"t": "Human Resource Management trends and Approaches",
+"k": "theoretical",
+"id": "ca1bafa23b82",
+"x": "1608422d4404"
+},
+{
+"w": "3",
+"t": "The H. R. Function, role, goals, planning , IS and job analysis .",
+"k": "theoretical",
+"id": "3d395871b8b3",
+"x": "d8882c4e40a6"
+},
+{
+"w": "4",
+"t": "Performance Appraisal",
+"k": "theoretical",
+"id": "a131037cf2f3",
+"x": "5f27afc9429f"
+},
+{
+"w": "5",
+"t": "Job evaluation",
+"k": "theoretical",
+"id": "0375a10b98ba",
+"x": "1b1dec443bc9"
+},
+{
+"w": "6",
+"t": "Training and development",
+"k": "theoretical",
+"id": "283a65b513ce",
+"x": "2c3bcee8f7e5"
+},
+{
+"w": "7",
+"t": "Succession planning",
+"k": "theoretical",
+"id": "883b531cb5bf",
+"x": "5dcf078ddd2d"
+},
+{
+"w": "9",
+"t": "Employee health and safety",
+"k": "theoretical",
+"id": "2eb9cca55a8d",
+"x": "a550a0d462fd"
+},
+{
+"w": "10",
+"t": "Workplace negotiation processes",
+"k": "theoretical",
+"id": "2bc4fede337f",
+"x": "b3c025d19818"
+},
+{
+"w": "11",
+"t": "Strategic reward management",
+"k": "theoretical",
+"id": "7f676efde986",
+"x": "3a8aa1e9c4df"
+},
+{
+"w": "12",
+"t": "Work design challenges in a global environment",
+"k": "theoretical",
+"id": "8780bf7a43d6",
+"x": "e355672d0daf"
+},
+{
+"w": "13",
+"t": "Talent attraction and selection",
+"k": "theoretical",
+"id": "0c597f2e8d99",
+"x": "16b2be9c42f2"
+},
+{
+"w": "14",
+"t": "Talent retention and development Evaluating SHRM : Towards the future",
+"k": "theoretical",
+"id": "bddaf979ddbd",
+"x": "4a120ab52afc"
+},
+{
+"w": "15",
+"t": "Preparatory Week and final exam",
+"k": "theoretical",
+"id": "9e18cb884781",
+"x": "9da5560519bf"
+}
+]
+},
+{
+"name": "Probability and Statistics",
+"nameEn": "Probability and Statistics",
+"code": "BIC122",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "5db517f1-0cd9-50bf-a780-56a3ee98d0bb",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "88",
+"weeks": [
+{
+"w": "1",
+"t": "Overview of main topics in Statistics &Axioms of Probability",
+"k": "theoretical",
+"id": "b495a0c0020f",
+"x": "7b6fb46a1551"
+},
+{
+"w": "2",
+"t": "Random variable and Probability Function (Sample space , Events )",
+"k": "theoretical",
+"id": "391622b90784",
+"x": "b751297df9b2"
+},
+{
+"w": "3",
+"t": "Probability Theory",
+"k": "theoretical",
+"id": "b54dff394a42",
+"x": "fe58627e7c28"
+},
+{
+"w": "4",
+"t": "Conditional Probability , Independent Events",
+"k": "theoretical",
+"id": "eede5a48ce91",
+"x": "81e09504f9b1"
+},
+{
+"w": "5",
+"t": "Combination & Permutation",
+"k": "theoretical",
+"id": "3c1efe0a9b9b",
+"x": "9ceb8eb54769"
+},
+{
+"w": "6",
+"t": "Types of Data ( Data Description , Descriptive Statistics , Exploratory Data Analysis )",
+"k": "theoretical",
+"id": "ecd0f14093b3",
+"x": "cddbebaac804"
+},
+{
+"w": "7",
+"t": "Probability distributions( Bernoulli distribution , Binomial distribution )",
+"k": "theoretical",
+"id": "8ef03f829714",
+"x": "8c138f65c727"
+},
+{
+"w": "9",
+"t": "Binomial distribution ,Poisson distribution , Examples",
+"k": "theoretical",
+"id": "96dfbba9bd9e",
+"x": "4e0cec30fa87"
+},
+{
+"w": "10",
+"t": "Continuous Probability distributions - Continuous Uniform Distribution - Examples",
+"k": "theoretical",
+"id": "8f816bcbdd5a",
+"x": "600143742bf8"
+},
+{
+"w": "11",
+"t": "Exponential distribution , Normal distribution",
+"k": "theoretical",
+"id": "c6228a8df70c",
+"x": "38156ffee57d"
+},
+{
+"w": "12",
+"t": "Estimation",
+"k": "theoretical",
+"id": "0f4875730b20",
+"x": "04568d58714e"
+},
+{
+"w": "13",
+"t": "The method of moments",
+"k": "theoretical",
+"id": "4a8197a36fdb",
+"x": "18dc0c37db39"
+},
+{
+"w": "14",
+"t": "Measures of central tendency (Mean Mode Median Variance ,standard deviation,)",
+"k": "theoretical",
+"id": "5175d1608d80",
+"x": "e74c916a8dbf"
+},
+{
+"w": "15",
+"t": "Preparatory Week then final exam",
+"k": "theoretical",
+"id": "e38e62875bdf",
+"x": "27a14ea2f2f8"
+}
+]
+},
+{
+"name": "Computer Network",
+"nameEn": "Computer Network",
+"code": "IBT205",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "b5aa08a7-954c-5f7a-ae09-a6e8696dcf9d",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "124",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1:",
+"k": "practical",
+"id": "470192aedc86",
+"x": "9bd0ea4f2c8f"
+},
+{
+"w": "2",
+"t": "Lab 2:",
+"k": "practical",
+"id": "7fcb475fa60c",
+"x": "09a32509db17"
+},
+{
+"w": "3",
+"t": "Lab 3:",
+"k": "practical",
+"id": "4208ffd199f5",
+"x": "3c4eb84e5390"
+},
+{
+"w": "4",
+"t": "Lab 4:",
+"k": "practical",
+"id": "dd5ce301265a",
+"x": "23a935c98d26"
+},
+{
+"w": "5",
+"t": "Lab 5:",
+"k": "practical",
+"id": "e855f24085ce",
+"x": "2320cab2f90d"
+},
+{
+"w": "6",
+"t": "Lab 6:",
+"k": "practical",
+"id": "5e5fc8672831",
+"x": "1858e0488ca0"
+},
+{
+"w": "7",
+"t": "Lab 7:",
+"k": "practical",
+"id": "a9a7856aad7a",
+"x": "3d916ea24454"
+}
+]
+},
+{
+"name": "Data Structures",
+"nameEn": "Data Structures",
+"code": "BIC212",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "0f16b62c-7316-538d-9c52-3104665db571",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "129",
+"weeks": [
+{
+"w": "1",
+"t": "Data structures, abstract data types, design patterns, algorithm",
+"k": "theoretical",
+"id": "3cf5798d3155",
+"x": "444b96dc3651"
+},
+{
+"w": "1",
+"t": "Lab 1:",
+"k": "practical",
+"id": "db92791f7770",
+"x": "f5be7064ca4d"
+},
+{
+"w": "2",
+"t": "Arrays, Linked Lists, and Recursion Using Arrays Singly Linked Lists",
+"k": "theoretical",
+"id": "1a800b1896a1",
+"x": "38500c7f43ba"
+},
+{
+"w": "2",
+"t": "Lab 2:",
+"k": "practical",
+"id": "df186fcfbdf6",
+"x": "e8eb990454ae"
+},
+{
+"w": "3",
+"t": "Arrays, Linked Lists, and Recursion Doubly Linked Lists",
+"k": "theoretical",
+"id": "a267a29785f0",
+"x": "ff957be466c8"
+},
+{
+"w": "3",
+"t": "Lab 3:",
+"k": "practical",
+"id": "fb11f096a8b3",
+"x": "5dab15705139"
+},
+{
+"w": "4",
+"t": "Lab 4:",
+"k": "practical",
+"id": "4f99811af5f0",
+"x": "5f8e3175b3f3"
+},
+{
+"w": "4",
+"t": "Arrays, Linked Lists, and Recursion",
+"k": "theoretical",
+"id": "89878cd2451d",
+"x": "0628ce0d9802"
+},
+{
+"w": "5",
+"t": "Lab 5:",
+"k": "practical",
+"id": "837b6b5ba24d",
+"x": "1143b7f846a7"
+},
+{
+"w": "5",
+"t": "Stacks, Queues, and Double-Ended Queues (Queues and Stacks)",
+"k": "theoretical",
+"id": "e15a2f5629d1",
+"x": "90e109a455c4"
+},
+{
+"w": "6",
+"t": "Stacks, Queues, and Double-Ended Queues (Queues Double-Ended Queues)",
+"k": "theoretical",
+"id": "7297483ef999",
+"x": "172dad76cf11"
+},
+{
+"w": "6",
+"t": "Lab 6:",
+"k": "practical",
+"id": "e291f65af29d",
+"x": "a411f0addfc4"
+},
+{
+"w": "7",
+"t": "Week 7 First test",
+"k": "theoretical",
+"id": "8efb9bb3a195",
+"x": "15041a5f7d7a"
+},
+{
+"w": "7",
+"t": "Lab 7:",
+"k": "practical",
+"id": "cd698d340bd5",
+"x": "6b2f9fd47473"
+},
+{
+"w": "8",
+"t": "List and Iterator ADTs Vectors Lists",
+"k": "theoretical",
+"id": "de5846041914",
+"x": "9c2bc48259ce"
+},
+{
+"w": "9",
+"t": "Infix Notation Prefix (Polish) Algorithm",
+"k": "theoretical",
+"id": "aced3d3b3035",
+"x": "05a84e9e417a"
+},
+{
+"w": "10",
+"t": "Postfix (Reverse-Polish) Notation Algorithm",
+"k": "theoretical",
+"id": "ec0694208048",
+"x": "230be855e4c9"
+},
+{
+"w": "11",
+"t": "Definition of Tree, Level and Depth, Terminology, Representation of Trees., Binary Trees, Abstract Data Type -Binary Tree, Binary Tree Representations",
+"k": "theoretical",
+"id": "8a354ad94a0f",
+"x": "0ce8a66d9aef"
+},
+{
+"w": "12",
+"t": "Arithmetic Expression Using BT. Inorder Traversal (recursive version). Preorder Traversal (recursive version). Postorder Traversal (recursive version)",
+"k": "theoretical",
+"id": "0005c1c82601",
+"x": "bd6f3595dd5a"
+},
+{
+"w": "13",
+"t": "Graph part (Definition., Examples for Graph, Complete Graph., Subgraph and Path., Simple Path and Style and Degree)",
+"k": "theoretical",
+"id": "e14454b22575",
+"x": "85885bb306b1"
+},
+{
+"w": "14",
+"t": "ADT for Graph. (Graph Representations, Some Graph Operation)",
+"k": "theoretical",
+"id": "0778ebc4b8a4",
+"x": "6b0a2bbd4a3e"
+},
+{
+"w": "15",
+"t": "Second Test",
+"k": "theoretical",
+"id": "874a9ad62ef9",
+"x": "7c52cda165f6"
+}
+]
+},
+{
+"name": "Marketing management",
+"nameEn": "Marketing management",
+"code": "BIC213",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "f7e763ed-1667-5b76-8018-73629bb827d9",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "134",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1:",
+"k": "practical",
+"id": "392e4e370798",
+"x": "44f9d2c7e4d4"
+},
+{
+"w": "1",
+"t": "An Overview of marketing management and value of marketing.",
+"k": "theoretical",
+"id": "b266bb891c26",
+"x": "9f563c660937"
+},
+{
+"w": "2",
+"t": "Lab 2:",
+"k": "practical",
+"id": "645a5c3d9758",
+"x": "b16dd8985439"
+},
+{
+"w": "2",
+"t": "Marketing decisions making .. case study",
+"k": "theoretical",
+"id": "d46be3150070",
+"x": "b8fb5809e1bc"
+},
+{
+"w": "3",
+"t": "Marketing flow chart",
+"k": "theoretical",
+"id": "2965926a1d2a",
+"x": "05acbcf46599"
+},
+{
+"w": "3",
+"t": "Lab 3:",
+"k": "practical",
+"id": "b009cf268315",
+"x": "3d20122c47c2"
+},
+{
+"w": "4",
+"t": "Marketing management Report (Class Workshop )",
+"k": "theoretical",
+"id": "196d34fe62d3",
+"x": "f9f05f32567b"
+},
+{
+"w": "4",
+"t": "Lab 4:",
+"k": "practical",
+"id": "52c955638265",
+"x": "ab669c9c4a56"
+},
+{
+"w": "5",
+"t": "Core marketing concepts (needs , wants and demands- marketing channels-value and satisfaction – supply chain) – home work with Nike case study",
+"k": "theoretical",
+"id": "479c4f6a7454",
+"x": "c2e2f69ac55c"
+},
+{
+"w": "5",
+"t": "Lab 5:",
+"k": "practical",
+"id": "aa7274510ce1",
+"x": "214f19d5fd0a"
+},
+{
+"w": "6",
+"t": "Core marketing concepts (competition- Marketing environment )",
+"k": "theoretical",
+"id": "4eaf34391a48",
+"x": "87b2f71132e2"
+},
+{
+"w": "6",
+"t": "Lab 6:",
+"k": "practical",
+"id": "6457f3b3ccd3",
+"x": "c4472f58094c"
+},
+{
+"w": "7",
+"t": "Lab 7:",
+"k": "practical",
+"id": "029cae00dffc",
+"x": "58e33345c8fe"
+},
+{
+"w": "8",
+"t": "The new marketing realities ( technology- globalization-social responsibility) home work with google case study .",
+"k": "theoretical",
+"id": "26c32ea39fe2",
+"x": "fc5eb984dc80"
+},
+{
+"w": "9",
+"t": "Developing marketing strategies and plans .",
+"k": "theoretical",
+"id": "1d13372ad5e3",
+"x": "e2ea7eb0cbb3"
+},
+{
+"w": "10",
+"t": "Successful CMO with STEEL Case study ( discussion with evaluation)",
+"k": "theoretical",
+"id": "b65674745c2d",
+"x": "4b9d51995686"
+},
+{
+"w": "11",
+"t": "Marketing innovation with Netflix , Loan bright and Vodafone case study ( discussion with evaluation)",
+"k": "theoretical",
+"id": "0ccc990bff2a",
+"x": "c17724f41cd3"
+},
+{
+"w": "12",
+"t": "From marketing plans to marketing actions , collecting information and forecasting demands",
+"k": "theoretical",
+"id": "dad58c97d6df",
+"x": "1cd71813bbd7"
+},
+{
+"w": "13",
+"t": "Applying marketing discussions with case study ( Assignment ), analyzing consumer markets",
+"k": "theoretical",
+"id": "00686a8819f5",
+"x": "8e12385fcb00"
+},
+{
+"w": "14",
+"t": "Applying marketing discussions with case study ( Assignment ), analyzing consumer markets",
+"k": "theoretical",
+"id": "86eec6141f76",
+"x": "11a753f3eedf"
+},
+{
+"w": "15",
+"t": "Preparatory Week",
+"k": "theoretical",
+"id": "f755e694ebf3",
+"x": "e27e2623810c"
+}
+]
+},
+{
+"name": "Object Oriented Programming I",
+"nameEn": "Object Oriented Programming I",
+"code": "IBT202",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "31a282a0-0b23-5e98-aa1c-905f25c7c1cf",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "111",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1:",
+"k": "practical",
+"id": "4d1fa1fce0a8",
+"x": "ff044da75d61"
+},
+{
+"w": "1",
+"t": "Programming Paradigm",
+"k": "theoretical",
+"id": "6a7445e5e98b",
+"x": "dd4b66af1185"
+},
+{
+"w": "2",
+"t": "Lab 2:",
+"k": "practical",
+"id": "14c7504e6523",
+"x": "31d6f159b490"
+},
+{
+"w": "2",
+"t": "Functions overview",
+"k": "theoretical",
+"id": "b1ab56ebfd36",
+"x": "e1f103daa065"
+},
+{
+"w": "3",
+"t": "Overview of OOP Terminology",
+"k": "theoretical",
+"id": "0b9d15b5b674",
+"x": "3e3ddaf5ffe7"
+},
+{
+"w": "3",
+"t": "Lab 3:",
+"k": "practical",
+"id": "36e82b863a25",
+"x": "e1dc249b2a13"
+},
+{
+"w": "4",
+"t": "Classes and objects",
+"k": "theoretical",
+"id": "130d6806bf2d",
+"x": "863ff831b56e"
+},
+{
+"w": "4",
+"t": "Lab 4:",
+"k": "practical",
+"id": "22ca38c09712",
+"x": "91470c53ac27"
+},
+{
+"w": "5",
+"t": "Lab 5:",
+"k": "practical",
+"id": "4ac7f779ef54",
+"x": "7d3f319d7c88"
+},
+{
+"w": "5",
+"t": "Built-In Class Attributes",
+"k": "theoretical",
+"id": "c397e8c61f62",
+"x": "788415527354"
+},
+{
+"w": "6",
+"t": "Lab 6:",
+"k": "practical",
+"id": "4d00d2060e8f",
+"x": "c1875f0cb996"
+},
+{
+"w": "6",
+"t": "Organizing the modules",
+"k": "theoretical",
+"id": "82efadb2095f",
+"x": "aa8bebc6d3cd"
+},
+{
+"w": "7",
+"t": "Lab 7:",
+"k": "practical",
+"id": "440c6f130b0c",
+"x": "30fb7685330c"
+},
+{
+"w": "7",
+"t": "Case study",
+"k": "theoretical",
+"id": "565ad8e2858b",
+"x": "60afe214c275"
+},
+{
+"w": "8",
+"t": "Mid Term Exam1",
+"k": "theoretical",
+"id": "3ce519d0d13f",
+"x": "448694c1cf2e"
+},
+{
+"w": "9",
+"t": "Inheritance, Multiple inheritance",
+"k": "theoretical",
+"id": "a6a02a17886c",
+"x": "62fa1336efd2"
+},
+{
+"w": "10",
+"t": "Data hiding",
+"k": "theoretical",
+"id": "b43c33896685",
+"x": "093fd50c23cf"
+},
+{
+"w": "11",
+"t": "Encapsulation",
+"k": "theoretical",
+"id": "4bb661d9db60",
+"x": "6b547a0e12e2"
+},
+{
+"w": "12",
+"t": "Object Oriented System Design for the Sample Problem",
+"k": "theoretical",
+"id": "22e6d164e56d",
+"x": "738b99667dca"
+},
+{
+"w": "13",
+"t": "Object Oriented System Design for the Sample Problem",
+"k": "theoretical",
+"id": "e6309c672003",
+"x": "eaf74d36b2a6"
+},
+{
+"w": "14",
+"t": "Revision exercises and putting all together",
+"k": "theoretical",
+"id": "30a75794d13c",
+"x": "fdc203aee7fd"
+},
+{
+"w": "15",
+"t": "Preparatory Week",
+"k": "theoretical",
+"id": "5445522598c7",
+"x": "84b50cdf6c30"
+}
+]
+},
+{
+"name": "Algorithm and Complexity",
+"nameEn": "Algorithm and Complexity",
+"code": "BIC222",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "87b0592d-dd11-58ff-9820-da2ce538271d",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "173",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1:",
+"k": "practical",
+"id": "018584dcb2f7",
+"x": "cf657d481bac"
+},
+{
+"w": "1",
+"t": "Introduction Problems and algorithms Pseudo-code for algorithm description Efficiency and Measures of performance",
+"k": "theoretical",
+"id": "b0fa49313c37",
+"x": "69d759ae3b6e"
+},
+{
+"w": "2",
+"t": "Lab 2:",
+"k": "practical",
+"id": "0a03585371f2",
+"x": "7c4cdd7ae6bf"
+},
+{
+"w": "2",
+"t": "Algorithm analysis Model of computation Asymptotic behavior",
+"k": "theoretical",
+"id": "f6c9e434dfe3",
+"x": "68493cbf6e57"
+},
+{
+"w": "3",
+"t": "Algorithm analysis the worst, average and best cases Verification of an analysis",
+"k": "theoretical",
+"id": "3dc1145c6c29",
+"x": "50eca08c3d4c"
+},
+{
+"w": "3",
+"t": "Lab 3:",
+"k": "practical",
+"id": "d6b31f7616f3",
+"x": "8d1c3f4b85ef"
+},
+{
+"w": "4",
+"t": "Internal Sorting Algorithms: Bubble Sort, Insertion Sort, Selection Sort",
+"k": "theoretical",
+"id": "00cc76e3d39f",
+"x": "f7fb007dafbd"
+},
+{
+"w": "4",
+"t": "Lab 4:",
+"k": "practical",
+"id": "d4427319e9ea",
+"x": "e4f1b5c7b44a"
+},
+{
+"w": "5",
+"t": "Internal Sorting Algorithms: Quick Sort, Shell Sort, Tree Sort",
+"k": "theoretical",
+"id": "29b5d3cbe148",
+"x": "c81b528b86da"
+},
+{
+"w": "5",
+"t": "Lab 5:",
+"k": "practical",
+"id": "2cd1c815475f",
+"x": "ddc6d76b403e"
+},
+{
+"w": "6",
+"t": "External Sorting Algorithms: Merge Sort, Balance Two way Merge Sort",
+"k": "theoretical",
+"id": "a506355508af",
+"x": "bea442e8f971"
+},
+{
+"w": "6",
+"t": "Lab 6:",
+"k": "practical",
+"id": "e1c7ac2add6d",
+"x": "c5e15cd7e0f3"
+},
+{
+"w": "7",
+"t": "Lab 7:",
+"k": "practical",
+"id": "5fcb555a1dd0",
+"x": "7f234edad250"
+},
+{
+"w": "7",
+"t": "Algorithmic Strategies: Brute-force algorithms, Greedy algorithms",
+"k": "theoretical",
+"id": "d062599a5909",
+"x": "bcf39a32ee42"
+},
+{
+"w": "9",
+"t": "Algorithmic Strategies: Divide-and-conquer (cross-reference SDF/Algorithms and Design/Problem-solving strategies)",
+"k": "theoretical",
+"id": "2267ce9d19cf",
+"x": "cdd77a05da19"
+},
+{
+"w": "10",
+"t": "Algorithmic Strategies: Recursive backtracking, Dynamic Programming",
+"k": "theoretical",
+"id": "f55181ade0c2",
+"x": "f468712f6024"
+},
+{
+"w": "11",
+"t": "Graphs: Basic definitions and applications, Graph traversal, Testing bipartiteness, Connectivity in directed graphs",
+"k": "theoretical",
+"id": "4fed9b408c4c",
+"x": "ee2562e18bcc"
+},
+{
+"w": "12",
+"t": "Algorithmic Strategies: Branch-and-bound Heuristics Reduction: transform-and-conquer",
+"k": "theoretical",
+"id": "925be763a31e",
+"x": "4d2b0f11c503"
+},
+{
+"w": "13",
+"t": "Dynamic Programming Shortest paths revisited Longest increasing subsequences approach",
+"k": "theoretical",
+"id": "5e9ab682df34",
+"x": "171526a7c270"
+},
+{
+"w": "14",
+"t": "matrix multiplication shortest paths Independent sets in trees",
+"k": "theoretical",
+"id": "702ee6bd0a89",
+"x": "e1dc500efaca"
+}
+]
+},
+{
+"name": "Cost Accounting",
+"nameEn": "Cost Accounting",
+"code": "BIT210",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "ae10d88a-d814-5213-8926-c92eb887b5ac",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "163",
+"weeks": [
+{
+"w": "1",
+"t": "An Introduction to Cost Terms and Purposes",
+"k": "theoretical",
+"id": "2c08871a2501",
+"x": "a3c7862e8d91"
+},
+{
+"w": "2",
+"t": "Costs Behave",
+"k": "theoretical",
+"id": "24f59f7ca84c",
+"x": "293fa5664666"
+},
+{
+"w": "3",
+"t": "Cost-Volume-Profit Analysis 1",
+"k": "theoretical",
+"id": "f6034d2f41d2",
+"x": "0793e31fd3e4"
+},
+{
+"w": "4",
+"t": "Cost-Volume-Profit Analysis 2",
+"k": "theoretical",
+"id": "02102277520f",
+"x": "4fd4f60590c5"
+},
+{
+"w": "5",
+"t": "Job Costing 1",
+"k": "theoretical",
+"id": "8b3ab468ca3e",
+"x": "ab3b00034e60"
+},
+{
+"w": "6",
+"t": "Job Costing 2",
+"k": "theoretical",
+"id": "c86ee86b2dca",
+"x": "9ecf205d6b57"
+},
+{
+"w": "7",
+"t": "Process Costing 1",
+"k": "theoretical",
+"id": "4a0d5d5916b6",
+"x": "ac2c62df1213"
+},
+{
+"w": "8",
+"t": "Mid-Term Exam 1",
+"k": "theoretical",
+"id": "f7da2d9d0956",
+"x": "2dbad99a904c"
+},
+{
+"w": "9",
+"t": "Process Costing 2",
+"k": "theoretical",
+"id": "d22f2c94d410",
+"x": "f03b11d1f509"
+},
+{
+"w": "10",
+"t": "Activity-Based Costing 1",
+"k": "theoretical",
+"id": "56d6c1563126",
+"x": "44321ad679d0"
+},
+{
+"w": "11",
+"t": "Activity-Based Costing 2",
+"k": "theoretical",
+"id": "f1a854d7136a",
+"x": "fee1be19fc19"
+},
+{
+"w": "12",
+"t": "Master Budget",
+"k": "theoretical",
+"id": "ff14a0720d5c",
+"x": "3fb11cdb2636"
+},
+{
+"w": "13",
+"t": "Decision Making",
+"k": "theoretical",
+"id": "f4218b1aff53",
+"x": "de9fcbba4786"
+},
+{
+"w": "14",
+"t": "Mid-Term Exam 2",
+"k": "theoretical",
+"id": "8d77bb7d2360",
+"x": "3dc409650a37"
+},
+{
+"w": "15",
+"t": "Preparatory Week",
+"k": "theoretical",
+"id": "46a94da463f8",
+"x": "47dc650bf9e7"
+}
+]
+},
+{
+"name": "Database Fundamentals",
+"nameEn": "Database Fundamentals",
+"code": "IBT200",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "6b9e5446-d3c6-5ca5-b8ea-0aac6352b1ce",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "146",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1:",
+"k": "practical",
+"id": "63ad9670d9a9",
+"x": "cc867bd701c0"
+},
+{
+"w": "2",
+"t": "Lab 2:",
+"k": "practical",
+"id": "6d969f206029",
+"x": "58083e5d2b8e"
+},
+{
+"w": "3",
+"t": "Lab 3:",
+"k": "practical",
+"id": "5100b3109995",
+"x": "6db171d3cba7"
+},
+{
+"w": "4",
+"t": "Lab 4:",
+"k": "practical",
+"id": "983d63201825",
+"x": "7b697164e63e"
+},
+{
+"w": "5",
+"t": "Lab 5:",
+"k": "practical",
+"id": "0c0651651dde",
+"x": "3bd1ea61b05f"
+},
+{
+"w": "6",
+"t": "Lab 6:",
+"k": "practical",
+"id": "e1d16751bccc",
+"x": "f2c016eecc37"
+},
+{
+"w": "7",
+"t": "Lab 7:",
+"k": "practical",
+"id": "0064ed0f021d",
+"x": "c50a08ca8c34"
+}
+]
+},
+{
+"name": "Object Oriented Programming II",
+"nameEn": "Object Oriented Programming II",
+"code": "IBT206",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "fa7ba45f-1fa8-52b6-ac11-ad304aa5a3d7",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "150",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1:",
+"k": "practical",
+"id": "2cf382eae25a",
+"x": "44b378b2c838"
+},
+{
+"w": "2",
+"t": "Lab 2:",
+"k": "practical",
+"id": "43b5806d3e5e",
+"x": "7680dbd01e73"
+},
+{
+"w": "3",
+"t": "Lab 3:",
+"k": "practical",
+"id": "6fe45a657783",
+"x": "68f75e3cebcc"
+},
+{
+"w": "4",
+"t": "Lab 4:",
+"k": "practical",
+"id": "d46f787b1f04",
+"x": "84ce67f6f226"
+},
+{
+"w": "5",
+"t": "Lab 5:",
+"k": "practical",
+"id": "b597fa5ca348",
+"x": "56e68b0873c5"
+},
+{
+"w": "6",
+"t": "Lab 6:",
+"k": "practical",
+"id": "fb3d47f7c163",
+"x": "76613e459397"
+},
+{
+"w": "7",
+"t": "Lab 7:",
+"k": "practical",
+"id": "d37762ccdbfb",
+"x": "0026c3e211c0"
+}
+]
+},
+{
+"name": "Web Application Development",
+"nameEn": "Web Application Development",
+"code": "IBT208",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "2978cb08-ea6b-530a-a25d-6e5d0c249a6f",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "157",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction of PHP",
+"k": "theoretical",
+"id": "cb876fdd9598",
+"x": "5c59aeefcbda"
+},
+{
+"w": "1",
+"t": "Lab 1:",
+"k": "practical",
+"id": "cca2f5a79cda",
+"x": "362b43b6f0b3"
+},
+{
+"w": "2",
+"t": "Installing Web Servers and Creating PHP Programs",
+"k": "theoretical",
+"id": "a03968f6eada",
+"x": "2706ce7f9b14"
+},
+{
+"w": "2",
+"t": "Lab 2:",
+"k": "practical",
+"id": "e5457469211a",
+"x": "7927d09f7ffc"
+},
+{
+"w": "3",
+"t": "Lab 3:",
+"k": "practical",
+"id": "0685258c0219",
+"x": "343a54d3e957"
+},
+{
+"w": "3",
+"t": "Converting Between Data Types And Operator and Expression",
+"k": "theoretical",
+"id": "9947c5bfeab0",
+"x": "45b9e89fa6e5"
+},
+{
+"w": "4",
+"t": "Conditionals",
+"k": "theoretical",
+"id": "006b7c6cd000",
+"x": "33410a332de7"
+},
+{
+"w": "4",
+"t": "Lab 4:",
+"k": "practical",
+"id": "1573074e9471",
+"x": "e87438e9d472"
+},
+{
+"w": "5",
+"t": "Loops",
+"k": "theoretical",
+"id": "7a61c24cf4b7",
+"x": "a29220cbe0ff"
+},
+{
+"w": "5",
+"t": "Lab 5:",
+"k": "practical",
+"id": "c2acfce54f58",
+"x": "fe13f82408e1"
+},
+{
+"w": "6",
+"t": "PHP Functions",
+"k": "theoretical",
+"id": "2a237019b3cf",
+"x": "892842ef52b6"
+},
+{
+"w": "6",
+"t": "Lab 6:",
+"k": "practical",
+"id": "3e4f3585055a",
+"x": "de3d59b18121"
+},
+{
+"w": "7",
+"t": "Lab 7:",
+"k": "practical",
+"id": "60e2cd2e1485",
+"x": "3b4526897111"
+},
+{
+"w": "7",
+"t": "PHP Array",
+"k": "theoretical",
+"id": "fb9b87c606aa",
+"x": "7de2e122dad9"
+},
+{
+"w": "8",
+"t": "First Test (Theoretical and Practical)",
+"k": "theoretical",
+"id": "2805df752482",
+"x": "3eb5b4a3a03a"
+},
+{
+"w": "9",
+"t": "String Manipulation",
+"k": "theoretical",
+"id": "f7927fb4f6dc",
+"x": "68044e75bf3c"
+},
+{
+"w": "10",
+"t": "Introduction of Data Driven Websites, MySQL and SQL",
+"k": "theoretical",
+"id": "96756bfeef44",
+"x": "9152ae0e280d"
+},
+{
+"w": "11",
+"t": "Querying Web Databases (Part 1)",
+"k": "theoretical",
+"id": "93fb0f29535b",
+"x": "a315a0d387dc"
+},
+{
+"w": "12",
+"t": "Querying Web Databases (Part 2)",
+"k": "theoretical",
+"id": "62de7ded4f85",
+"x": "c9774e42095b"
+},
+{
+"w": "13",
+"t": "User-Driven Querying",
+"k": "theoretical",
+"id": "290e0af55691",
+"x": "cf60d362af76"
+},
+{
+"w": "14",
+"t": "Validation on the Server and Client",
+"k": "theoretical",
+"id": "6823352b0274",
+"x": "74e49834e2ff"
+},
+{
+"w": "15",
+"t": "Second Test (Theoretical and Practical)",
+"k": "theoretical",
+"id": "da3b844fa5f8",
+"x": "d869248e6d2a"
+}
+]
+},
+{
+"name": "الرياضيات",
+"nameEn": "Mathematics",
+"code": "BIC250",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "889c0834-74ac-50e9-9bd4-c5f034a29e72",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "178",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction in Mathematics",
+"k": "theoretical",
+"id": "56f9d88ca94c",
+"x": "4c99d883519f"
+},
+{
+"w": "2",
+"t": "Sets and Functions",
+"k": "theoretical",
+"id": "f1312941166c",
+"x": "d5f7c8d95231"
+},
+{
+"w": "3",
+"t": "Functions and Relations",
+"k": "theoretical",
+"id": "e2eb9b379a97",
+"x": "2907ac15dd5e"
+},
+{
+"w": "4",
+"t": "Basic Logic",
+"k": "theoretical",
+"id": "ac49b2b78966",
+"x": "51fbfac8f631"
+},
+{
+"w": "5",
+"t": "Basic Logic (Cont.)",
+"k": "theoretical",
+"id": "377d188284b1",
+"x": "db290f258768"
+},
+{
+"w": "6",
+"t": "Probability",
+"k": "theoretical",
+"id": "9701159b0125",
+"x": "e0769a86939c"
+},
+{
+"w": "7",
+"t": "Basics of Counting",
+"k": "theoretical",
+"id": "a4057fe624aa",
+"x": "ce03e7ffe187"
+},
+{
+"w": "8",
+"t": "Basics of Counting (Cont.)",
+"k": "theoretical",
+"id": "878f582609cc",
+"x": "2cd3e342e8a0"
+},
+{
+"w": "9",
+"t": "2 Probability",
+"k": "theoretical",
+"id": "d2bc8076a73c",
+"x": "39024b5f40b2"
+},
+{
+"w": "10",
+"t": "Graphs Theory",
+"k": "theoretical",
+"id": "69eb3b3b5961",
+"x": "e59d92db3380"
+},
+{
+"w": "11",
+"t": "Trees",
+"k": "theoretical",
+"id": "98e65e138316",
+"x": "125bd86ea128"
+},
+{
+"w": "12",
+"t": "Properties of Integers",
+"k": "theoretical",
+"id": "ab5a03dc0f1f",
+"x": "e2b4f236c263"
+},
+{
+"w": "13",
+"t": "Boolean Algebra",
+"k": "theoretical",
+"id": "d07ca08942f8",
+"x": "48811984e98d"
+},
+{
+"w": "14",
+"t": "Finite state machines",
+"k": "theoretical",
+"id": "c529f5bcb2dc",
+"x": "732efdb0407b"
+},
+{
+"w": "15",
+"t": "Preparatory week + final exam",
+"k": "theoretical",
+"id": "f535fbd171f3",
+"x": "9c26028025ff"
+}
+]
+},
+{
+"name": "Graphics and Visualization",
+"nameEn": "Graphics and Visualization",
+"code": "BIE302",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "9e04650e-5d93-5e72-a004-c3f7072c0466",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "234",
+"weeks": [
+{
+"w": "1",
+"t": "An ability to Learn the Introduction of Computer Graphics",
+"k": "theoretical",
+"id": "bad54c373c8e",
+"x": "3947b0f931de"
+},
+{
+"w": "2",
+"t": "An ability to understand the Vectors, types of vectors, measurement associated with vectors, manipulation on vectors",
+"k": "theoretical",
+"id": "9b719c62fe40",
+"x": "35767c61dba1"
+},
+{
+"w": "3",
+"t": "An ability to understand the Line, drawing lines, Methods of drawing lines",
+"k": "theoretical",
+"id": "09251f9c3143",
+"x": "9bd6b60ea24d"
+},
+{
+"w": "4",
+"t": "To understand Drawing curves",
+"k": "theoretical",
+"id": "54573fb61ae9",
+"x": "b082cbcef292"
+},
+{
+"w": "5",
+"t": "To understand Drawing curves",
+"k": "theoretical",
+"id": "058512fab88e",
+"x": "aaad4d4c82fb"
+},
+{
+"w": "6",
+"t": "To understand Transformations: Translation, Scaling, Rotation",
+"k": "theoretical",
+"id": "06cf642bf936",
+"x": "3565c9be94b4"
+},
+{
+"w": "7",
+"t": "The ability to use and understand the Window and Viewport",
+"k": "theoretical",
+"id": "8a15f029f644",
+"x": "9023cfaec429"
+},
+{
+"w": "8",
+"t": "Individual assessment",
+"k": "theoretical",
+"id": "cacbea4af5df",
+"x": "3c6a4ed75add"
+},
+{
+"w": "9",
+"t": "An ability to understand the Clipping",
+"k": "theoretical",
+"id": "0bd95803174f",
+"x": "2b11b02b2e21"
+},
+{
+"w": "10",
+"t": "To understand the Polygon, Types of Polygons, Positive orientation, Negative orientation",
+"k": "theoretical",
+"id": "853f352e4801",
+"x": "024f3d05a0af"
+},
+{
+"w": "11",
+"t": "The ability to understand the Three-dimensional, Coordinate System, Vectors in 3D, Transformation",
+"k": "theoretical",
+"id": "927452401238",
+"x": "3c5b7a036c02"
+},
+{
+"w": "12",
+"t": "The ability to use and understand Projection and 3D Line",
+"k": "theoretical",
+"id": "a1f7d394cd9d",
+"x": "2d86dce35089"
+},
+{
+"w": "13",
+"t": "The ability to understand the Normal Vector and Shadow Projection",
+"k": "theoretical",
+"id": "882fc5e5065e",
+"x": "2c33dac0f70e"
+},
+{
+"w": "14",
+"t": "Understand the Spline Curve",
+"k": "theoretical",
+"id": "560ef1b2aef4",
+"x": "3d6d8f523083"
+},
+{
+"w": "15",
+"t": "Individual assessment",
+"k": "theoretical",
+"id": "33bc89faf049",
+"x": "44ada7442eec"
+}
+]
+},
+{
+"name": "Information Security",
+"nameEn": "Information Security",
+"code": "IBT304",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "118c30b0-d75b-5cdd-a522-58482f0d9209",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "218",
+"weeks": [
+{
+"w": "1",
+"t": "Understand the qualifications to develop the process.",
+"k": "theoretical",
+"id": "8bb276d1e675",
+"x": "422b80a450fb"
+},
+{
+"w": "2",
+"t": "Understand the qualifications to develop the process.",
+"k": "theoretical",
+"id": "46b5cc5e15dc",
+"x": "81febafbe5b9"
+},
+{
+"w": "3",
+"t": "Understand the qualifications to develop the process.",
+"k": "theoretical",
+"id": "43e3c9d920eb",
+"x": "e949222e9a3c"
+},
+{
+"w": "4",
+"t": "Ability to analysis Scope of work problems and define a suitable tool to solve it.",
+"k": "theoretical",
+"id": "ca90e7ae41a6",
+"x": "da49b781fbb3"
+},
+{
+"w": "5",
+"t": "Ability to analysis Scope of work problems and define a suitable tool to solve it.",
+"k": "theoretical",
+"id": "e0d21cb54ce5",
+"x": "2f45523efcfc"
+},
+{
+"w": "6",
+"t": "Ability to analysis Scope of work problems and define a suitable tool to solve it.",
+"k": "theoretical",
+"id": "6e8a0160502e",
+"x": "d7845664768e"
+},
+{
+"w": "7",
+"t": "Ability to implement the computers’ knowledge and tools to use to it in.",
+"k": "theoretical",
+"id": "f85275c1a63a",
+"x": "2768cb4c76c6"
+},
+{
+"w": "8",
+"t": "Understand the qualifications to develop the process.",
+"k": "theoretical",
+"id": "bef302e5e950",
+"x": "1ab77986ad55"
+},
+{
+"w": "9",
+"t": "Ability to implement the computers’ knowledge and tools to use to it in",
+"k": "theoretical",
+"id": "726fe9b2aefe",
+"x": "41c3f55aae4a"
+},
+{
+"w": "10",
+"t": "Ability to implement the computers’ knowledge and tools to use to it in",
+"k": "theoretical",
+"id": "06c4ad31b5db",
+"x": "743fb19bd9b0"
+},
+{
+"w": "11",
+"t": "Ability to implement the computers’ knowledge and tools to use to it in",
+"k": "theoretical",
+"id": "8eac7b8e3e47",
+"x": "27402d36fd46"
+},
+{
+"w": "12",
+"t": "Ability to implement the computers’ knowledge and tools to use to it in",
+"k": "theoretical",
+"id": "52c0029fdfac",
+"x": "88c389c2f7fd"
+},
+{
+"w": "13",
+"t": "Ability to implement the computers’ knowledge and tools to use to it in",
+"k": "theoretical",
+"id": "774878678216",
+"x": "8ad000f94e40"
+},
+{
+"w": "14",
+"t": "Ability to implement the computers’ knowledge and tools to use to it in",
+"k": "theoretical",
+"id": "bbedd61e4fda",
+"x": "6d1eb6b9eb80"
+},
+{
+"w": "15",
+"t": "Ability to analysis Scope of work problems and define a suitable tool to solve it.",
+"k": "theoretical",
+"id": "b9f802cc3488",
+"x": "f7e028887638"
+}
+]
+},
+{
+"name": "Internet of Things",
+"nameEn": "Internet of Things",
+"code": "BIC352",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "57bc558b-cccd-5cd3-a4d1-5a24a8d2c4f2",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "230",
+"weeks": [
+{
+"w": "1",
+"t": "The IoT Landscape",
+"k": "theoretical",
+"id": "da6c83144352",
+"x": "3c06187fde8e"
+},
+{
+"w": "2",
+"t": "IoT Devices",
+"k": "theoretical",
+"id": "5ad9b9ec442f",
+"x": "4978fa881344"
+},
+{
+"w": "3",
+"t": "IoT System Architectures",
+"k": "theoretical",
+"id": "1bff4388a323",
+"x": "062e63421153"
+},
+{
+"w": "4",
+"t": "Platform design",
+"k": "theoretical",
+"id": "86d87c9d8249",
+"x": "e3268f8ef472"
+},
+{
+"w": "5",
+"t": "Event Driven system analysis",
+"k": "theoretical",
+"id": "a8653316de28",
+"x": "df7b4e96f047"
+},
+{
+"w": "6",
+"t": "Industrial IoT",
+"k": "theoretical",
+"id": "426abd16e23f",
+"x": "6dc00c07fd5d"
+},
+{
+"w": "7",
+"t": "Security and safety",
+"k": "theoretical",
+"id": "b4dba97c4192",
+"x": "3f7941877d83"
+},
+{
+"w": "9",
+"t": "Generic application security",
+"k": "theoretical",
+"id": "bb3cfe8fa7ea",
+"x": "c81dc0e6008e"
+},
+{
+"w": "10",
+"t": "Fuzzy testing for security",
+"k": "theoretical",
+"id": "a1acae852791",
+"x": "54cd4dc774a4"
+},
+{
+"w": "11",
+"t": "Armet approach",
+"k": "theoretical",
+"id": "e9aa6656bfbc",
+"x": "853ece1a8cff"
+},
+{
+"w": "12",
+"t": "Network Security",
+"k": "theoretical",
+"id": "aeebb3c94262",
+"x": "cb8767d5ca27"
+},
+{
+"w": "13",
+"t": "Environmental interaction",
+"k": "theoretical",
+"id": "1a761dd6b7b0",
+"x": "d9a252987d5a"
+},
+{
+"w": "14",
+"t": "Stochastic event populations",
+"k": "theoretical",
+"id": "b7810d51797e",
+"x": "07012245a5ce"
+}
+]
+},
+{
+"name": "Mobile Applications Development",
+"nameEn": "Mobile Applications Development",
+"code": "IBT302",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "921e4669-7a4a-5fcf-b48a-810632df15ee",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "214",
+"weeks": [
+{
+"w": "1",
+"t": "Subject Introduction and Syllabus",
+"k": "theoretical",
+"id": "aba85cd354e8",
+"x": "f5db464c46f6"
+},
+{
+"w": "2",
+"t": "Mobile Eco System, Operators and Networks",
+"k": "theoretical",
+"id": "8398009eac7d",
+"x": "6ffd93be6109"
+},
+{
+"w": "3",
+"t": "Mobile Devices, In the Beginning and Mobile Generations",
+"k": "theoretical",
+"id": "3f4fce712af9",
+"x": "c9b7be37f2a5"
+},
+{
+"w": "4",
+"t": "Platforms, Operating System and Applications",
+"k": "theoretical",
+"id": "3233d758dbb1",
+"x": "e127745f6e2b"
+},
+{
+"w": "5",
+"t": "First Test",
+"k": "theoretical",
+"id": "8605c333a3b6",
+"x": "90627803a57c"
+},
+{
+"w": "6",
+"t": "Activities",
+"k": "theoretical",
+"id": "604d42d1087b",
+"x": "9daf03640dbb"
+},
+{
+"w": "7",
+"t": "Services",
+"k": "theoretical",
+"id": "77af35d79c43",
+"x": "5c38bb6fa751"
+},
+{
+"w": "8",
+"t": "Intent, Permissions and Application Resources",
+"k": "theoretical",
+"id": "2d507330e729",
+"x": "65610f16467b"
+},
+{
+"w": "9",
+"t": "Holyday",
+"k": "theoretical",
+"id": "deacf9027c79",
+"x": "5b942c0a1502"
+},
+{
+"w": "10",
+"t": "Second Test",
+"k": "theoretical",
+"id": "d1f76797fd3b",
+"x": "53694530f716"
+},
+{
+"w": "11",
+"t": "View and Control 1",
+"k": "theoretical",
+"id": "019ca19f2309",
+"x": "e0d7fc5226e1"
+},
+{
+"w": "12",
+"t": "Control 2 and Layout",
+"k": "theoretical",
+"id": "8b4b694d9841",
+"x": "ce38c0f17b0b"
+},
+{
+"w": "13",
+"t": "Hybrid Applications",
+"k": "theoretical",
+"id": "b99959f05828",
+"x": "f77e5f7631ee"
+},
+{
+"w": "14",
+"t": "Cross Platform",
+"k": "theoretical",
+"id": "d20693096b46",
+"x": "74ced2e03ebd"
+},
+{
+"w": "15",
+"t": "Review",
+"k": "theoretical",
+"id": "dff9df11f360",
+"x": "6540b680aff4"
+}
+]
+},
+{
+"name": "Project Management",
+"nameEn": "Project Management",
+"code": "BIT324",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "62e45223-de0b-5c17-8539-7ba8d8415049",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "226",
+"weeks": [
+{
+"w": "1",
+"t": "What is Project Management",
+"k": "theoretical",
+"id": "ac85607f2fbf",
+"x": "124251c9b7fb"
+},
+{
+"w": "2",
+"t": "A Structured Project Management Methodology",
+"k": "theoretical",
+"id": "8b1dbe2d6a7a",
+"x": "2a1d83adc4e1"
+},
+{
+"w": "3",
+"t": "Waterfall Development, Parallel Development and Phased Development",
+"k": "theoretical",
+"id": "15fc677a96c3",
+"x": "2dd0a4e62c3c"
+},
+{
+"w": "4",
+"t": "Types of Information Systems Management",
+"k": "theoretical",
+"id": "32382f3d5def",
+"x": "8a0d608c8e87"
+},
+{
+"w": "5",
+"t": "Transaction Processing Systems and Management Information Systems",
+"k": "theoretical",
+"id": "d6fa726e5e92",
+"x": "60d2eeabf9a1"
+},
+{
+"w": "6",
+"t": "Decision Support Systems and Executive Information Systems",
+"k": "theoretical",
+"id": "354229a0c1fb",
+"x": "2488f49bbfbf"
+},
+{
+"w": "7",
+"t": "Strategic Project Management Common Elements Systems",
+"k": "theoretical",
+"id": "27d19a94f73c",
+"x": "c88916825bc2"
+},
+{
+"w": "8",
+"t": "The Stages of a Project Management",
+"k": "theoretical",
+"id": "b2560aa96840",
+"x": "ccbd6ee754b1"
+},
+{
+"w": "9",
+"t": "Why Should We Manage Projects?",
+"k": "theoretical",
+"id": "7ac20ece3b17",
+"x": "f491640b28f6"
+},
+{
+"w": "10",
+"t": "Systems Development Life Cycle",
+"k": "theoretical",
+"id": "a6c8b45c31ad",
+"x": "f252bd7f2e90"
+},
+{
+"w": "11",
+"t": "What is a design methodology of Project Management?",
+"k": "theoretical",
+"id": "5ec66068ae01",
+"x": "c974de5c2157"
+},
+{
+"w": "12",
+"t": "Phases of project Design",
+"k": "theoretical",
+"id": "9537852414ff",
+"x": "2805301ccd10"
+},
+{
+"w": "13",
+"t": "Goals for the Design of a Project.",
+"k": "theoretical",
+"id": "61c089de610d",
+"x": "a472a83a9f8c"
+},
+{
+"w": "14",
+"t": "Developing Enterprise Systems with Intelligent Agent Technology",
+"k": "theoretical",
+"id": "63909d627c8c",
+"x": "064dbefc68da"
+},
+{
+"w": "15",
+"t": "A full-lifecycle solution development process and An intelligent agent can:",
+"k": "theoretical",
+"id": "f45f103ecdd6",
+"x": "a6a34cb49080"
+}
+]
+},
+{
+"name": "Software Engineering (II)",
+"nameEn": "Software Engineering (II)",
+"code": "BIC320",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "bb022ac4-cb08-5f95-9c6c-9118f7b3e964",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "222",
+"weeks": [
+{
+"w": "1",
+"t": "Review about the Software Engineering I",
+"k": "theoretical",
+"id": "e0c0b78b5d30",
+"x": "1de31979efda"
+},
+{
+"w": "2",
+"t": "Software development : Source Code Control(1)",
+"k": "theoretical",
+"id": "ac2568c193c1",
+"x": "67a12fae2333"
+},
+{
+"w": "3",
+"t": "Software development : Source Code Control(2)",
+"k": "theoretical",
+"id": "1f206ef81fdd",
+"x": "8f6badc279b9"
+},
+{
+"w": "4",
+"t": "Software development : Programming Tips and Tricks",
+"k": "theoretical",
+"id": "c5e9ffb124b5",
+"x": "47b220efd664"
+},
+{
+"w": "5",
+"t": "Validate Results",
+"k": "theoretical",
+"id": "65ca85e3af9d",
+"x": "d28c60ebdf2e"
+},
+{
+"w": "7",
+"t": "Software Testing(1)",
+"k": "theoretical",
+"id": "1573f00b6882",
+"x": "f820d9b682b1"
+},
+{
+"w": "8",
+"t": "Software Testing(2)",
+"k": "theoretical",
+"id": "d3b3e128d638",
+"x": "3a92adc5cd32"
+},
+{
+"w": "9",
+"t": "Software evolution (Part 1): Evolution processes and legacy Systems",
+"k": "theoretical",
+"id": "c1c189d650e3",
+"x": "968183780dda"
+},
+{
+"w": "10",
+"t": "Software evolution (Part 2): Software maintenance",
+"k": "theoretical",
+"id": "2a6d82e0f1ac",
+"x": "c5beaa453d04"
+},
+{
+"w": "11",
+"t": "Software test",
+"k": "theoretical",
+"id": "26f1aac54893",
+"x": "97eac5089a66"
+},
+{
+"w": "12",
+"t": "Software quality assurance(1)",
+"k": "theoretical",
+"id": "5baa007036fa",
+"x": "dd5a558649a8"
+},
+{
+"w": "13",
+"t": "Software quality assurance(2)",
+"k": "theoretical",
+"id": "1bb8c11d9755",
+"x": "49fb72cfdded"
+},
+{
+"w": "14",
+"t": "Service-Oriented Software Engineering",
+"k": "theoretical",
+"id": "aec9aceaf748",
+"x": "f9a921b955b7"
+},
+{
+"w": "15",
+"t": "Mid exam (2)",
+"k": "theoretical",
+"id": "c5fcc20313a5",
+"x": "672178ecba24"
+}
+]
+},
+{
+"name": "Business Intelligence",
+"nameEn": "Business Intelligence",
+"code": "IBT406",
+"stage": "4",
+"semester": "1",
+"system": "bologna",
+"oid": "5811fcb3-bde3-5754-93e6-e6a10a48a3e7",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "244",
+"weeks": [
+{
+"w": "1",
+"t": "1. The Benefits of BI 2. Automated Decision Making",
+"k": "theoretical",
+"id": "1cc37ee776ea",
+"x": "59c5609b80a8"
+},
+{
+"w": "2",
+"t": "1. Successful BI Implementation 2. Major tools and techniques of business intelligence",
+"k": "theoretical",
+"id": "cf17d77dc4a7",
+"x": "fc52b44041b0"
+},
+{
+"w": "3",
+"t": "1. Characteristics of Data Warehousing 2. Data warehousing process overview",
+"k": "theoretical",
+"id": "752e242ece80",
+"x": "13070320194c"
+},
+{
+"w": "4",
+"t": "security issues, and future trends",
+"k": "theoretical",
+"id": "55f14284a097",
+"x": "fd16413e0147"
+},
+{
+"w": "5",
+"t": "1. Definition and scope 2. Design and implementation",
+"k": "theoretical",
+"id": "c36e8015eb36",
+"x": "5dc7a8ae6ba9"
+},
+{
+"w": "6",
+"t": "Data Mining Concepts And Definitions",
+"k": "theoretical",
+"id": "a82e468e8ca6",
+"x": "98114da33070"
+},
+{
+"w": "7",
+"t": "How Data Mining Works",
+"k": "theoretical",
+"id": "a6d933539695",
+"x": "909cc206484a"
+},
+{
+"w": "8",
+"t": "First test",
+"k": "theoretical",
+"id": "192d99216665",
+"x": "5fe4984d2b4b"
+},
+{
+"w": "9",
+"t": "Data Mining Applications",
+"k": "theoretical",
+"id": "989597b6e4fe",
+"x": "2003f92f0294"
+},
+{
+"w": "10",
+"t": "Data Mining Process",
+"k": "theoretical",
+"id": "2d15c1970022",
+"x": "f677263607cb"
+},
+{
+"w": "11",
+"t": "Text Mining Concepts and Definitions Natural language processing (NLP)",
+"k": "theoretical",
+"id": "79a3609b7ae8",
+"x": "5f9eaa249aca"
+},
+{
+"w": "12",
+"t": "Natural Language Processing Challenges",
+"k": "theoretical",
+"id": "49307ce8150b",
+"x": "eaa3a73c94bc"
+},
+{
+"w": "13",
+"t": "Text Mining Applications",
+"k": "theoretical",
+"id": "7604db97955a",
+"x": "c3cd2098c7cf"
+},
+{
+"w": "14",
+"t": "Text Mining Process",
+"k": "theoretical",
+"id": "797b7f721115",
+"x": "cc281b174cf5"
+},
+{
+"w": "15",
+"t": "Second Test",
+"k": "theoretical",
+"id": "cd79a3e667a0",
+"x": "55ea339d8c5b"
+}
+]
+},
+{
+"name": "Human Computer Interaction",
+"nameEn": "Human Computer Interaction",
+"code": "BIT412",
+"stage": "4",
+"semester": "1",
+"system": "bologna",
+"oid": "6c6f88b4-d7b8-5c79-99eb-327b903f653c",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "253",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to HCI and course description",
+"k": "theoretical",
+"id": "cc1a84e43d1d",
+"x": "6546f3fb643b"
+},
+{
+"w": "2",
+"t": "Task – centered system design: task – centered process, development of task examples, evaluation of designs through a task- centered walk- through, evaluation of designs through a task – centered walk- through",
+"k": "theoretical",
+"id": "3754dd2648e9",
+"x": "d8f92ea1ff2a"
+},
+{
+"w": "3",
+"t": "User- centered design and prototyping: assumptions, participatory design, methods for involving the user, prototyping, low fidelity prototypes, medium fidelity",
+"k": "theoretical",
+"id": "3d77b0606fbe",
+"x": "698cb574df76"
+},
+{
+"w": "4",
+"t": "Prototypes, wizard of Oz examples",
+"k": "theoretical",
+"id": "f46e773b397a",
+"x": "d5ef8e74fbdd"
+},
+{
+"w": "5",
+"t": "Methods for evaluation of interfaces with users: goals of evaluation, approaches, ethics, introspection, extracting the conceptual model, direct observation.",
+"k": "theoretical",
+"id": "882b412f2b97",
+"x": "c805e881ba5f"
+},
+{
+"w": "6",
+"t": "Methods for evaluation of interfaces with users: constructive interaction, interview and questionnaires, continuous evaluation via user feedback and field studies, choosing an evaluation method.",
+"k": "theoretical",
+"id": "d644dd8ab9b5",
+"x": "7cb1c0397090"
+},
+{
+"w": "7",
+"t": "Psychology of everyday things: psychopathology of everyday things, examples, concepts for designing everyday things.",
+"k": "theoretical",
+"id": "2d126efd32b3",
+"x": "61765bbe8d03"
+},
+{
+"w": "8",
+"t": "First Test (Theoretical and Practical)",
+"k": "theoretical",
+"id": "b55256f7c4c7",
+"x": "8a6c497d4775"
+},
+{
+"w": "9",
+"t": "Beyond screen design: characteristics of good representations, information visualization, Tufte's guidelines, visual variables, metaphors, direct manipulation",
+"k": "theoretical",
+"id": "b6215b235417",
+"x": "0be773fd0fce"
+},
+{
+"w": "10",
+"t": "Graphical screen design: graphical design concepts, components of visible language, graphical design by grids",
+"k": "theoretical",
+"id": "f35c8845351b",
+"x": "929d7459ac9f"
+},
+{
+"w": "11",
+"t": "Design principles and usability heuristics: design principles, principles of support usability, golden rules and heuristics, HCI patterns",
+"k": "theoretical",
+"id": "c8bdbc607130",
+"x": "581f65a7a297"
+},
+{
+"w": "12",
+"t": "HCI design standards: process- oriented standard, product- oriented standard, strengths and limitations of HCI standard",
+"k": "theoretical",
+"id": "c7b92ee5e19d",
+"x": "f59e63a54832"
+},
+{
+"w": "13",
+"t": "Past and future of HCI: the past, present and future, perceptual interfaces, context- awareness and perception",
+"k": "theoretical",
+"id": "97de748bb6d9",
+"x": "a13f1a028cf3"
+},
+{
+"w": "14",
+"t": "Student projects presentation",
+"k": "theoretical",
+"id": "b37420102d83",
+"x": "a056222276d2"
+},
+{
+"w": "15",
+"t": "Second Test (Theoretical and Practical)",
+"k": "theoretical",
+"id": "378112915599",
+"x": "e6840fbc360a"
+}
+]
+},
+{
+"name": "IT Security and Risk Management",
+"nameEn": "IT Security and Risk Management",
+"code": "BIC453",
+"stage": "4",
+"semester": "1",
+"system": "bologna",
+"oid": "6e98a50d-a2af-578a-811f-38f77b1cc6a8",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "263",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction Data Security",
+"k": "theoretical",
+"id": "a68e1eb21430",
+"x": "5b5e41e3873e"
+},
+{
+"w": "2",
+"t": "Theory Data Encryption Standard (DES)",
+"k": "theoretical",
+"id": "820440d71576",
+"x": "ec552ec4c56c"
+},
+{
+"w": "3",
+"t": "Key Security DES",
+"k": "theoretical",
+"id": "d8b3a7f6ebed",
+"x": "8d2d4342577d"
+},
+{
+"w": "4",
+"t": "Practice Data Encryption Standard (DES) and Alternatives",
+"k": "theoretical",
+"id": "931737301ae0",
+"x": "1c0b1d6a1bba"
+},
+{
+"w": "5",
+"t": "Modular Arithmetic and More Historical Ciphers",
+"k": "theoretical",
+"id": "36ce6ebed14f",
+"x": "e8989ba62081"
+},
+{
+"w": "6",
+"t": "Introduction to Public-Key Cryptography",
+"k": "theoretical",
+"id": "6ee878a57f06",
+"x": "67419add8a6e"
+},
+{
+"w": "7",
+"t": "Multipliccative Inverse",
+"k": "theoretical",
+"id": "50c75d5c1a49",
+"x": "485ebbb59be4"
+},
+{
+"w": "8",
+"t": "The RSA Cryptosystem",
+"k": "theoretical",
+"id": "2d8302102ea9",
+"x": "49e30c20f5ee"
+},
+{
+"w": "9",
+"t": "Diffie–Hellman Key Exchange",
+"k": "theoretical",
+"id": "b4f8b3a43a57",
+"x": "15764666a935"
+},
+{
+"w": "10",
+"t": "Kerberos",
+"k": "theoretical",
+"id": "d1da908b77e9",
+"x": "0e14e3fa717b"
+},
+{
+"w": "11",
+"t": "The Advanced Encryption Standard (AES)",
+"k": "theoretical",
+"id": "f8238e7a53a5",
+"x": "75223405811e"
+},
+{
+"w": "12",
+"t": "The Advanced Encryption Standard (AES) II",
+"k": "theoretical",
+"id": "8c25e1fa2efb",
+"x": "34c33430c6da"
+},
+{
+"w": "13",
+"t": "Security Network",
+"k": "theoretical",
+"id": "32f7293a9aef",
+"x": "6e9e9d8ca630"
+},
+{
+"w": "14",
+"t": "Security Enterprise",
+"k": "theoretical",
+"id": "5d77ff31b04d",
+"x": "f01d7a9a8908"
+},
+{
+"w": "15",
+"t": "Security Application",
+"k": "theoretical",
+"id": "c4c0a81623da",
+"x": "b82ce9b9b4c3"
+}
+]
+},
+{
+"name": "Project (I)",
+"nameEn": "Project (I)",
+"code": "BIT411",
+"stage": "4",
+"semester": "1",
+"system": "bologna",
+"oid": "12cf0a06-156c-5bd3-952a-57bc8ccbafc3",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "259",
+"weeks": [
+{
+"w": "1",
+"t": "عيراشملا نع ثحبلا ةدرفنملا",
+"k": "theoretical",
+"id": "7fb54c776db8",
+"x": "1c40b50715e3"
+},
+{
+"w": "2",
+"t": "لوح تارواحملا بابساو عورشملا رايتخلا )بلاط لك نم عورشملا ديدحت(",
+"k": "theoretical",
+"id": "c7088ef8b309",
+"x": "caa3e22ca193"
+},
+{
+"w": "3",
+"t": "لوح تارواحملا عورشملا ) نيعوبسأ ةدم ءاطعإ(",
+"k": "theoretical",
+"id": "52f3f93cd28e",
+"x": "1094d69d27fa"
+},
+{
+"w": "4",
+"t": "لوح تارواحملا عورشملا )قيبطتلا ةيفيك(",
+"k": "theoretical",
+"id": "8dbc2b299139",
+"x": "04c7c1add742"
+},
+{
+"w": "5",
+"t": "تادرفملا ةشقانم )يرظن(ةيميمصتلا",
+"k": "theoretical",
+"id": "e46159cb35d7",
+"x": "a1434dbeb0fd"
+},
+{
+"w": "6",
+"t": "تادرفملا ةشقانم ةيميمصتلا )يقيبطتو يرظن(",
+"k": "theoretical",
+"id": "0864b4d00c60",
+"x": "89b56d646c3e"
+},
+{
+"w": "7",
+"t": "لكل ةيركفلا تاهجوتلا ةهجلا ديدحتو عورشم ةديفتسملا )يرظن(",
+"k": "theoretical",
+"id": "b7a0ca2399f1",
+"x": "4342e3c8d9f6"
+},
+{
+"w": "8",
+"t": "First test",
+"k": "theoretical",
+"id": "f24ad980da3b",
+"x": "bdba09348ec8"
+},
+{
+"w": "9",
+"t": "لكل ةيركفلا تاهجوتلا ةهجلا ديدحتو عورشم ةديفتسملا )يلمع(",
+"k": "theoretical",
+"id": "cb6f5a581ba6",
+"x": "ab791860ece2"
+},
+{
+"w": "10",
+"t": "ريظانملا طيطخت",
+"k": "theoretical",
+"id": "20b6a6438736",
+"x": "b3b97c89a16d"
+},
+{
+"w": "11",
+"t": "جذامنلا ذيفنت",
+"k": "theoretical",
+"id": "ab5acabad1b7",
+"x": "87a2a3a1428d"
+},
+{
+"w": "12",
+"t": "عيراشملا ميدقت",
+"k": "theoretical",
+"id": "176c5370d3a9",
+"x": "126acb9fdd63"
+},
+{
+"w": "13",
+"t": "تاظحلاملا ءاطعا",
+"k": "theoretical",
+"id": "447e30b4451d",
+"x": "fdfa6dfc2435"
+},
+{
+"w": "14",
+"t": "Second test",
+"k": "theoretical",
+"id": "054e3d7e1a9b",
+"x": "9231f6d0b237"
+}
+]
+},
+{
+"name": "Total Quality Management",
+"nameEn": "Total Quality Management",
+"code": "IBT402",
+"stage": "4",
+"semester": "1",
+"system": "bologna",
+"oid": "dff4eebb-0208-519c-bcc0-b28798973573",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "239",
+"weeks": [
+{
+"w": "1",
+"t": "The Foundations of Total Quality Management",
+"k": "theoretical",
+"id": "6e62985760e1",
+"x": "3a21f3713740"
+},
+{
+"w": "2",
+"t": "Key Aspects of the Quality System",
+"k": "theoretical",
+"id": "b678afdd99fd",
+"x": "2e1b548da0af"
+},
+{
+"w": "3",
+"t": "TQM Tools and the Improvement Cycle",
+"k": "theoretical",
+"id": "8b86a04ff942",
+"x": "178d089e33f1"
+},
+{
+"w": "4",
+"t": "Conformance and Non-conformance to Quality Standards",
+"k": "theoretical",
+"id": "878435ad65bc",
+"x": "7fb216bd6373"
+},
+{
+"w": "5",
+"t": "The Quality Organization Within an Organization",
+"k": "theoretical",
+"id": "5aa688da3a6a",
+"x": "df46423ce8d5"
+},
+{
+"w": "6",
+"t": "Control of Quality Records",
+"k": "theoretical",
+"id": "6e5ea0b64d1f",
+"x": "6ba6280fb507"
+},
+{
+"w": "7",
+"t": "First test (Theoretical and Practical)",
+"k": "theoretical",
+"id": "b60fb4ed20f5",
+"x": "0a2afd422d09"
+},
+{
+"w": "8",
+"t": "Internal Quality Audits",
+"k": "theoretical",
+"id": "621cb9eefd22",
+"x": "1cf5c0a81d30"
+}
+]
+},
+{
+"name": "Big Data Analytics",
+"nameEn": "Big Data Analytics",
+"code": "IBE402",
+"stage": "4",
+"semester": "2",
+"system": "bologna",
+"oid": "d7131d03-8442-59a8-9fc5-0dadbc1cdf52",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "290",
+"weeks": [
+{
+"w": "1",
+"t": "Big Data Introduction",
+"k": "theoretical",
+"id": "f40f8a3f39b8",
+"x": "f8e2ffdb3b2d"
+},
+{
+"w": "2",
+"t": "Characteristics of Big data",
+"k": "theoretical",
+"id": "eef35e3bf1dc",
+"x": "8972cc7e1e91"
+},
+{
+"w": "3",
+"t": "HDFS(Hadoop Distributed File System)",
+"k": "theoretical",
+"id": "4899993f32c3",
+"x": "f5c66ea7b619"
+},
+{
+"w": "4",
+"t": "Predictive Analytics on Big Data",
+"k": "theoretical",
+"id": "0dde8693a9e8",
+"x": "13d6fe1727f3"
+},
+{
+"w": "5",
+"t": "Getting Value out of Big Data",
+"k": "theoretical",
+"id": "6fdee4b65a4d",
+"x": "821566e851e6"
+},
+{
+"w": "6",
+"t": "First Exam",
+"k": "theoretical",
+"id": "977c6f110d14",
+"x": "e1a8cd55161e"
+},
+{
+"w": "7",
+"t": "Introduction to Spark & Architecture",
+"k": "theoretical",
+"id": "143b6df8d72e",
+"x": "05f1dbb6087f"
+},
+{
+"w": "8",
+"t": "Spark Transformation & Action",
+"k": "theoretical",
+"id": "edcf8e50d236",
+"x": "6bc317fc5dde"
+},
+{
+"w": "9",
+"t": "WHAT IS MACHINE LEARNING",
+"k": "theoretical",
+"id": "683746a7f6f0",
+"x": "902b2448024d"
+},
+{
+"w": "10",
+"t": "LINEAR REGRESSION",
+"k": "theoretical",
+"id": "88ddc4405e83",
+"x": "3589a5f5bf65"
+},
+{
+"w": "11",
+"t": "Machine Learning Algorithm K-means using Map Reduce for Big Data Analytics",
+"k": "theoretical",
+"id": "49bbfe3aa45a",
+"x": "62a0b0b7b00a"
+},
+{
+"w": "12",
+"t": "Parallel K-means using Map Reduce on Big Data Cluster Analysis",
+"k": "theoretical",
+"id": "a0677aaaeb9d",
+"x": "3d6c0b350869"
+},
+{
+"w": "13",
+"t": "Case Study Session",
+"k": "theoretical",
+"id": "ce5dc5ad3907",
+"x": "72900f13a449"
+},
+{
+"w": "14",
+"t": "Case Study Session",
+"k": "theoretical",
+"id": "e8674ecca188",
+"x": "3f58eda952b8"
+},
+{
+"w": "15",
+"t": "Second Exam",
+"k": "theoretical",
+"id": "9a35834781b2",
+"x": "62192122b9ba"
+}
+]
+},
+{
+"name": "Cloud Computing",
+"nameEn": "Cloud Computing",
+"code": "IBT404",
+"stage": "4",
+"semester": "2",
+"system": "bologna",
+"oid": "2fc86810-3427-5f67-924a-69394fd3c091",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "269",
+"weeks": [
+{
+"w": "1",
+"t": "Course Orientation + Cloud Computing Foundations, Cloudonomics, and cloud models: IaaS, PaaS, SaaS",
+"k": "theoretical",
+"id": "8200c7014558",
+"x": "0a39081ae3f6"
+},
+{
+"w": "2",
+"t": "Networking, IP, HTTP, REST, VPC",
+"k": "theoretical",
+"id": "3a5250cf280a",
+"x": "0cd1bc65e901"
+},
+{
+"w": "3",
+"t": "Serverless Computing",
+"k": "theoretical",
+"id": "f7d3fc6ffd2d",
+"x": "854604863ed4"
+},
+{
+"w": "4",
+"t": "Big Data Programming: MapReduce model, Hadoop, YARN, Spark and HDFS",
+"k": "theoretical",
+"id": "cff29a93f62f",
+"x": "d1dcd93cff1b"
+},
+{
+"w": "5",
+"t": "Data Storage Part 1: Cloud-based Storage (Object, filesystem, architial)",
+"k": "theoretical",
+"id": "280ca1112e77",
+"x": "abf7ccde0d34"
+},
+{
+"w": "6",
+"t": "Data Storage Part 2: Cloud-based Databases and Data warehousing (RDBMS, NewSQL, NoSQL)",
+"k": "theoretical",
+"id": "4ec27765aab9",
+"x": "f2cc26cb5d5a"
+},
+{
+"w": "7",
+"t": "Data Storage Part 3: Scalable Data Storage (Caching, HBase, Spark SQL, HIVE, Queues, PubSub systems)",
+"k": "theoretical",
+"id": "4d118a377a8f",
+"x": "de9d19dc73db"
+},
+{
+"w": "8",
+"t": "First test",
+"k": "theoretical",
+"id": "4b5660b1bc80",
+"x": "35ac6f28eebc"
+},
+{
+"w": "9",
+"t": "Cloud Based Analytics: Data Cube, Columnar storage, Data Lake",
+"k": "theoretical",
+"id": "222da9ebfc5c",
+"x": "17b3816d3fbf"
+},
+{
+"w": "10",
+"t": "Graph Processing, Graph Databases and Machine Learning in the Cloud",
+"k": "theoretical",
+"id": "42006a2409cd",
+"x": "044050c5e025"
+},
+{
+"w": "11",
+"t": "Fast Data Processing and Streaming in the Cloud",
+"k": "theoretical",
+"id": "b78718078190",
+"x": "48912c519572"
+},
+{
+"w": "12",
+"t": "Virtualization, Containers and Docker",
+"k": "theoretical",
+"id": "df7f80e71e81",
+"x": "230dbf5fce4a"
+},
+{
+"w": "13",
+"t": "Container Orchestration Part 1: Docker Swarm, ECS and ACI",
+"k": "theoretical",
+"id": "422800844445",
+"x": "0b34ae3bde91"
+},
+{
+"w": "14",
+"t": "Future Developments in the Cloud, Course Wrap-up",
+"k": "theoretical",
+"id": "fe985e4c7703",
+"x": "03dc9dddfb54"
+},
+{
+"w": "15",
+"t": "Second test",
+"k": "theoretical",
+"id": "e3156a69bab8",
+"x": "dd76d9bccfed"
+}
+]
+},
+{
+"name": "Feasibility Study",
+"nameEn": "Feasibility Study",
+"code": "BIC460",
+"stage": "4",
+"semester": "2",
+"system": "bologna",
+"oid": "280afe07-2951-5b08-bb7a-17eb8d8bf675",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "273",
+"weeks": [
+{
+"w": "1",
+"t": "An introduction to feasibility study – pre identification",
+"k": "theoretical",
+"id": "1f6e39a66b62",
+"x": "6854d2751d94"
+},
+{
+"w": "2",
+"t": "Identification and exploration of business scenarios",
+"k": "theoretical",
+"id": "3cc51dfa6479",
+"x": "f3757ecd6e62"
+},
+{
+"w": "3",
+"t": "Market research",
+"k": "theoretical",
+"id": "86eca224cefc",
+"x": "73561ad74548"
+},
+{
+"w": "4",
+"t": "Demand forecasting",
+"k": "theoretical",
+"id": "4afb5bc35601",
+"x": "0ac715130800"
+},
+{
+"w": "5",
+"t": "Marketing management",
+"k": "theoretical",
+"id": "43f55a560639",
+"x": "1369623b35a1"
+},
+{
+"w": "6",
+"t": "Planning phase",
+"k": "theoretical",
+"id": "4ba298fb5f46",
+"x": "404e11855b27"
+},
+{
+"w": "7",
+"t": "Construction & operational phase",
+"k": "theoretical",
+"id": "dc2afa12da79",
+"x": "5cbdf1bb1d22"
+},
+{
+"w": "8",
+"t": "First test",
+"k": "theoretical",
+"id": "0237318f3ad4",
+"x": "84609ff6b185"
+},
+{
+"w": "9",
+"t": "Estimate total capital requirements- total investment costs",
+"k": "theoretical",
+"id": "1d26d11fa1df",
+"x": "076953d26cb6"
+},
+{
+"w": "10",
+"t": "Financial statements",
+"k": "theoretical",
+"id": "b1dcb431d02c",
+"x": "06614076c6eb"
+},
+{
+"w": "11",
+"t": "Economics of operation",
+"k": "theoretical",
+"id": "9a9179498b73",
+"x": "ec094cb70107"
+},
+{
+"w": "12",
+"t": "The legal and Organizational Study",
+"k": "theoretical",
+"id": "34d0f7f5a698",
+"x": "8c830ba0b8cd"
+},
+{
+"w": "13",
+"t": "Feasibility Study Decisions",
+"k": "theoretical",
+"id": "0a415e59d750",
+"x": "8c500a300726"
+},
+{
+"w": "14",
+"t": "Second test",
+"k": "theoretical",
+"id": "6bca0d1603f7",
+"x": "f513a8e0b271"
+}
+]
+},
+{
+"name": "Project (II)",
+"nameEn": "Project (II)",
+"code": "BIT420",
+"stage": "4",
+"semester": "2",
+"system": "bologna",
+"oid": "823b99b1-ab8f-5d17-a2f6-579be44ddc90",
+"period": "",
+"source": "https://uoitc.edu.iq/wp-content/uploads/2025/07/programme-specificationBITThe_Bologna_Process.pdf",
+"page": "284",
+"weeks": [
+{
+"w": "1",
+"t": "عيراشملا نع ثحبلا ةدرفنملا",
+"k": "theoretical",
+"id": "2434d5b64d80",
+"x": "1dd562a07c12"
+},
+{
+"w": "2",
+"t": "لوح تارواحملا بابساو عورشملا رايتخلا )بلاط لك نم عورشملا ديدحت(",
+"k": "theoretical",
+"id": "7d93772cb2cc",
+"x": "01f417730151"
+},
+{
+"w": "3",
+"t": "لوح تارواحملا عورشملا",
+"k": "theoretical",
+"id": "0b4ae72be5ea",
+"x": "b3db8a1ba990"
+},
+{
+"w": "4",
+"t": "لوح تارواحملا عورشملا )قيبطتلا ةيفيك(",
+"k": "theoretical",
+"id": "e1f651ed3733",
+"x": "5657fdfc4afb"
+},
+{
+"w": "5",
+"t": "تادرفملا ةشقانم )يرظن(ةيميمصتلا",
+"k": "theoretical",
+"id": "a1d858f7b476",
+"x": "eca8caac7bbc"
+},
+{
+"w": "6",
+"t": "تادرفملا ةشقانم ةيميمصتلا )يقيبطتو يرظن(",
+"k": "theoretical",
+"id": "eec555cd9f99",
+"x": "d4b372b1bb74"
+},
+{
+"w": "7",
+"t": "لكل ةيركفلا تاهجوتلا ةهجلا ديدحتو عورشم ةديفتسملا )يرظن(",
+"k": "theoretical",
+"id": "3f719f68b036",
+"x": "1cf0cac50d5b"
+},
+{
+"w": "8",
+"t": "First test",
+"k": "theoretical",
+"id": "dfdbc4776562",
+"x": "cf22daa1e404"
+},
+{
+"w": "9",
+"t": "لكل ةيركفلا تاهجوتلا ةهجلا ديدحتو عورشم ةديفتسملا )يلمع(",
+"k": "theoretical",
+"id": "2e05a766aee7",
+"x": "419bbcdcda95"
+},
+{
+"w": "10",
+"t": "ريظانملا طيطخت",
+"k": "theoretical",
+"id": "dc0c17c92490",
+"x": "a2f09d1c4ecd"
+},
+{
+"w": "11",
+"t": "جذامنلا ذيفنت",
+"k": "theoretical",
+"id": "e1bf6cfe016f",
+"x": "69c8729a4541"
+},
+{
+"w": "12",
+"t": "عيراشملا ميدقت",
+"k": "theoretical",
+"id": "9f95df6a2288",
+"x": "2cd95d17d3f8"
+},
+{
+"w": "13",
+"t": "تاظحلاملا ءاطعا",
+"k": "theoretical",
+"id": "1ff943229727",
+"x": "cd24ed12e3aa"
+},
+{
+"w": "14",
+"t": "Second test",
+"k": "theoretical",
+"id": "72004ef9b417",
+"x": "de936831e88b"
+}
+]
+}
+]
+}

@@ -37,6 +37,69 @@
    ]
   },
   {
+   "id": "a06c85f274",
+   "alias": [
+    "24bcf22b5b"
+   ],
+   "university": "كلية بغداد للعلوم الطبية",
+   "college": "كلية بغداد للعلوم الطبية",
+   "department": "الصيدلة",
+   "year": "2026-2027",
+   "courses": 29,
+   "weeks": 289,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 289,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 1
+    },
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "2",
+     "courses": 5
+    },
+    {
+     "stage": "3",
+     "semester": "2",
+     "courses": 3
+    },
+    {
+     "stage": "4",
+     "semester": "1",
+     "courses": 1
+    },
+    {
+     "stage": "4",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "5",
+     "semester": "1",
+     "courses": 3
+    },
+    {
+     "stage": "5",
+     "semester": "2",
+     "courses": 3
+    }
+   ]
+  },
+  {
    "id": "c0a5eda0c7",
    "alias": [
     "306b923bac"
@@ -292,6 +355,61 @@
      "stage": "4",
      "semester": "1",
      "courses": 7
+    },
+    {
+     "stage": "4",
+     "semester": "2",
+     "courses": 4
+    }
+   ]
+  },
+  {
+   "id": "0e339802ed",
+   "alias": [
+    "1d022742f9"
+   ],
+   "university": "جامعة تكنولوجيا المعلومات والأتصالات",
+   "college": "كلية معلوماتية الأعمال",
+   "department": "تكنولوجيا معلومات الأعمال",
+   "year": "2024-2025",
+   "courses": 34,
+   "weeks": 518,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 463,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "2",
+     "courses": 6
+    },
+    {
+     "stage": "3",
+     "semester": "2",
+     "courses": 6
+    },
+    {
+     "stage": "4",
+     "semester": "1",
+     "courses": 5
     },
     {
      "stage": "4",
