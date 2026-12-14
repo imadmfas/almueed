@@ -66,7 +66,7 @@ const ACH = [
   ['exam', 'امتحان تجريبي', 'أكملت امتحانًا تجريبيًّا', () => (S.examsDone || 0) >= 1],
 ];
 function checkAch() { ACH.forEach(([id, , , f]) => { if (!S.ach.includes(id) && f()) { S.ach.push(id); toast(`إنجاز جديد: ${ACH.find(a => a[0] === id)[1]}`); celebrate(); } }); }
-function celebrate() { if (!X?.icon || document.documentElement.classList.contains('calm') || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const d = document.createElement('div'); d.className = 'achieve'; d.setAttribute('aria-hidden', 'true'); d.innerHTML = `<span class="ring2"></span><span class="medal">${X.icon('achievements')}</span>`; document.body.appendChild(d); setTimeout(() => d.remove(), 1500); }
+function celebrate() { if (!X?.icon || document.documentElement.classList.contains('calm') || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const d = document.createElement('div'); d.className = 'achieve'; d.setAttribute('aria-hidden', 'true'); d.innerHTML = `<span class="ring2"></span><span class="medal">${X.icon('achievements', 'ic ic3')}</span>`; document.body.appendChild(d); setTimeout(() => d.remove(), 1500); }
 function toast(msg) {
   const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t);
   setTimeout(() => t.classList.add('show'), 20); setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 400); }, 2600);
@@ -703,7 +703,7 @@ function bindAsk(root, { only = null, hint = '' } = {}) {
 export async function askView(params = new URLSearchParams()) {
   const cs = await myCourses(); const p = S.profile;
   const mine = [...new Set(cs.flatMap(c => (c.lessons || []).map(l => l.id)))];
-  X.view(`${X.pagenav('#/me', 'منهجي')}<div class="askhead"><span class="mueed-avatar" aria-hidden="true">${X.icon('spark')}</span><div><h1 style="margin:0">اسأل المعيد</h1><p class="meta" style="margin:0">يجيبك من شروح المعيد المراجَعة، ويذكر لك مصدر كل فقرة.</p></div></div>
+  X.view(`${X.pagenav('#/me', 'منهجي')}<div class="askhead"><span class="mueed-avatar" aria-hidden="true">${X.icon('tutor', 'ic ic3')}</span><div><h1 style="margin:0">اسأل المعيد</h1><p class="meta" style="margin:0">يجيبك من شروح المعيد المراجَعة، ويذكر لك مصدر كل فقرة.</p></div></div>
   <section class="panel">${askBox()}
   <div class="chips" aria-label="أسئلة مقترحة">${['ما الفرق بين التيار المتناوب والمستمر؟', 'عرّف الترخيم', 'ما قانون أوم؟', 'ما عمود الشعر عند المرزوقي؟'].map(q => `<button type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div>
   <label class="meta">نطاق البحث <select id="askScope" data-mine="${mine.join(',')}">${mine.length ? '<option value="mine">شروح مقرراتي</option>' : ''}<option value="all">كل شروح المعيد</option></select></label></section>

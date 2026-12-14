@@ -67,18 +67,24 @@ function ensureSprite() {
   const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
   s.setAttribute('aria-hidden', 'true'); s.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden';
   // الأنماط تُكتب في الشكل نفسه: أنماط الصفحة لا تعبر إلى ظل عنصر <use>
-  const paint = v => v.replace(/class="s"/g, 'fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"').replace(/class="d"/g, 'fill="currentColor" fill-opacity=".2" stroke="none"');
-  s.innerHTML = Object.entries(P).map(([k, v]) => `<symbol id="i-${k}" viewBox="0 0 24 24">${paint(v)}</symbol>`).join('');
+  // المتغيرات المخصصة تعبر بالوراثة، فتتحكم طبقات الأيقونة المجسمة في اللون والتعبئة
+  const paint = v => v.replace(/class="s"/g, 'style="fill:none;stroke:var(--i-stroke,currentColor);stroke-width:var(--i-sw,1.75);stroke-linecap:round;stroke-linejoin:round"').replace(/class="d"/g, 'style="fill:var(--i-fill,currentColor);fill-opacity:var(--i-fo,.2);stroke:none"');
+  s.innerHTML = '<defs><linearGradient id="ig-face" gradientUnits="userSpaceOnUse" x1="4" y1="2" x2="18" y2="23"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#F4F7FF"/><stop offset="1" stop-color="#D9E3FF"/></linearGradient></defs>' + Object.entries(P).map(([k, v]) => `<symbol id="i-${k}" viewBox="0 0 24 24">${paint(v)}</symbol>`).join('');
   document.body.prepend(s);
 }
-export const icon = (name, cls = 'ic') => { ensureSprite(); return `<svg class="${cls}" aria-hidden="true" focusable="false"><use href="#i-${P[name] ? name : 'curriculum'}"/></svg>`; };
+export const icon = (name, cls = 'ic') => {
+  ensureSprite(); const h = `#i-${P[name] ? name : 'curriculum'}`;
+  // ic3: أيقونة مجسمة من طبقتين، ظل بارز تحت وجه زجاجي مضيء
+  if (/\bic3\b/.test(cls)) return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use class="l-sh" href="${h}" width="24" height="24"/><use class="l-face" href="${h}" width="24" height="24"/></svg>`;
+  return `<svg class="${cls}" aria-hidden="true" focusable="false"><use href="${h}"/></svg>`;
+};
 export const tone = name => TONE[name] || 'blue';
-export const iconTile = (name) => `<span class="itile t-${tone(name)}">${icon(name)}</span>`;
+export const iconTile = (name) => `<span class="itile t-${tone(name)}">${icon(name, 'ic ic3')}</span>`;
 export function upgradeIcons(root = document) {
   ensureSprite();
   root.querySelectorAll('.tile-icon:not([data-ic]), .li-ic:not([data-ic])').forEach(el => {
     const raw = el.textContent.trim().replace(/️/g, '');
     const name = el.dataset.icon || EMO[raw] || EMO[[...raw][0]] || 'curriculum';
-    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); el.innerHTML = icon(name);
+    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); el.innerHTML = icon(name, 'ic ic3');
   });
 }

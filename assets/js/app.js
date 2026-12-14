@@ -1,9 +1,9 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797245608';
-import { upgradeIcons, icon } from './icons.js?v=1797245608';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797245608';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797245608';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797245608';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797246774';
+import { upgradeIcons, icon } from './icons.js?v=1797246774';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797246774';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797246774';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797246774';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';

@@ -282,3 +282,41 @@ html.calm *,html.calm *::before,html.calm *::after{animation:none!important;tran
 .lecture summary .num,.score,.filters button.on,.tutor button.on{background:var(--solid);color:var(--solid-fg);border-color:var(--solid)}
 .brand-name{font-family:"Amiri Brand","Amiri",serif}
 .hero3 .slogan{font-weight:700}
+
+/* ---------- الأيقونات المجسمة (بلاط زجاجي مضيء) ---------- */
+.ic3{overflow:visible}
+.ic3 .l-sh{--i-fill:rgba(6,12,30,.42);--i-fo:1;--i-stroke:rgba(6,12,30,.45);--i-sw:2.1;transform:translate(.55px,1.15px)}
+.ic3 .l-face{--i-fill:url(#ig-face);--i-fo:.5;--i-stroke:url(#ig-face);--i-sw:1.9}
+.itile,.tile-icon.itile{position:relative;isolation:isolate;border:0;color:#fff;
+  background:
+    radial-gradient(120% 85% at 28% 12%,color-mix(in srgb,var(--tc) 35%,#fff) 0%,transparent 55%),
+    linear-gradient(155deg,color-mix(in srgb,var(--tc) 82%,#fff) 0%,var(--tc) 42%,color-mix(in srgb,var(--tc) 55%,#0B1426) 100%);
+  box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),inset 0 -5px 9px rgba(5,10,28,.32),inset 0 0 0 1px rgba(255,255,255,.14),
+    0 12px 22px -10px color-mix(in srgb,var(--tc) 85%,transparent),0 3px 6px -2px rgba(5,10,28,.28);
+  transform-style:preserve-3d}
+.itile::before{content:"";position:absolute;inset:3px 5px 52% 5px;border-radius:12px 12px 40% 40%/12px 12px 70% 70%;
+  background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));z-index:-1;pointer-events:none}
+.itile::after{content:"";position:absolute;left:14%;right:14%;bottom:-9px;height:10px;border-radius:50%;z-index:-2;pointer-events:none;
+  background:radial-gradient(closest-side,color-mix(in srgb,var(--tc) 70%,transparent),transparent);filter:blur(2px);opacity:.7}
+.itile .ic3{filter:drop-shadow(0 0 3px rgba(255,255,255,.35)) drop-shadow(0 1px 1px rgba(5,10,28,.25))}
+[data-theme=dark] .itile{box-shadow:inset 0 1.5px 0 rgba(255,255,255,.5),inset 0 -5px 9px rgba(0,0,0,.4),inset 0 0 0 1px rgba(255,255,255,.12),
+    0 14px 26px -10px color-mix(in srgb,var(--tc) 90%,transparent),0 0 18px -6px color-mix(in srgb,var(--tc) 60%,transparent)}
+.t-blue{--tc:#3D7BEA}.t-navy{--tc:#3F5F96}[data-theme=dark] .t-blue{--tc:#4E8BFF}[data-theme=dark] .t-navy{--tc:#5576B0}
+.t-gold{--tc:#D39A2E}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  html:not(.calm) .card{perspective:700px}
+  html:not(.calm) .card:hover .itile{transform:translateY(-3px) rotateX(14deg) rotateY(-16deg) scale(1.06)}
+}
+.mueed-avatar{background:radial-gradient(110% 80% at 30% 12%,#C4B5FD 0%,transparent 55%),linear-gradient(155deg,#8B5CF6,#4F46E5 50%,#23B5C5);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.55),inset 0 -6px 12px rgba(5,10,28,.35),0 14px 30px -10px rgba(99,102,241,.8),0 0 26px -6px rgba(35,181,197,.6)}
+.mueed-avatar .ic3{width:38px;height:38px;filter:drop-shadow(0 0 5px rgba(160,240,255,.7))}
+.achieve .medal .ic3 .l-face{--i-fill:#FFF6DD;--i-stroke:#FFF6DD}
+.achieve .medal .ic3{filter:drop-shadow(0 2px 3px rgba(60,35,0,.5))}
+
+.itile.t-blue{--tc:#3D7BEA}.itile.t-violet{--tc:#8B5CF6}.itile.t-emerald{--tc:#17A673}.itile.t-cyan{--tc:#1FA9BA}.itile.t-gold{--tc:#D39A2E}.itile.t-coral{--tc:#E5664F}.itile.t-navy{--tc:#3F5F96}
+[data-theme=dark] .itile.t-blue{--tc:#4E8BFF}[data-theme=dark] .itile.t-navy{--tc:#5576B0}
+.itile,.tile-icon.itile{width:54px;height:54px;border-radius:17px}
+.itile .ic3{width:31px;height:31px}
+.ic3 .l-face{--i-fo:.62}
+.bento2 .b-lg .itile{width:66px;height:66px;border-radius:20px}.bento2 .b-lg .itile .ic3{width:38px;height:38px}
+.itile.t-navy,[data-theme=dark] .itile.t-navy{--tc:#5B6BD8}
