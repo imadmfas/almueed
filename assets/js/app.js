@@ -1,7 +1,9 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797193379';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797193379';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797193379';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797245608';
+import { upgradeIcons, icon } from './icons.js?v=1797245608';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797245608';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797245608';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797245608';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -113,11 +115,28 @@ function setActive(key) {
   document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === key));
 }
 function view(html, navKey, title) {
+  document.body.classList.remove('reading');
   app.innerHTML = html;
   app.classList.remove('pin'); void app.offsetWidth; app.classList.add('pin');
+  upgradeIcons(app); cardLight(app);
   setActive(navKey);
   document.title = title ? `${title} — المعيد` : 'المعيد — رفيق الطالب الجامعي';
   window.scrollTo(0, 0);
+}
+
+// الواجهة الأولى: البطل مرسوم مسبقًا في index.html؛ نُبقيه ونحدّث أجزاءه فقط حتى لا يُعاد رسم أكبر عنصر في الصفحة
+function viewKeepHero(heroHtml, restHtml, navKey) {
+  const h0 = document.getElementById('hero0');
+  if (!h0 || h0.parentNode !== app) return false;
+  const tmp = document.createElement('div'); tmp.innerHTML = heroHtml; const h1 = tmp.firstElementChild;
+  ['.cta', '.hstats', '.sync-note'].forEach(sel => { const a = h0.querySelector(sel), b = h1.querySelector(sel); if (a && b) a.replaceWith(b); });
+  const who = h1.querySelector('.who'); if (who) h0.querySelector('.cta').after(who);
+  h0.removeAttribute('id');
+  [...app.children].forEach(n => { if (n !== h0) n.remove(); });
+  h0.insertAdjacentHTML('afterend', restHtml);
+  setActive(navKey); document.title = 'المعيد — رفيق الطالب الجامعي';
+  upgradeIcons(app); cardLight(app);
+  return true;
 }
 
 /* ---------- الصفحات ---------- */
@@ -604,9 +623,15 @@ document.getElementById('menuBtn').onclick = e => {
   const n = document.getElementById('mainnav'); n.classList.toggle('open');
   e.currentTarget.setAttribute('aria-expanded', n.classList.contains('open'));
 };
+document.querySelectorAll('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); });
+const calmBtn = document.getElementById('calmBtn');
+const syncCalm = () => { const on = document.documentElement.classList.contains('calm'); calmBtn.setAttribute('aria-pressed', on); calmBtn.textContent = on ? 'تشغيل الحركة الزخرفية' : 'إيقاف الحركة الزخرفية'; };
+calmBtn.onclick = () => { const on = document.documentElement.classList.toggle('calm'); try { localStorage.setItem('almueed:calm', on ? '1' : '0'); } catch {} syncCalm(); document.dispatchEvent(new Event('almueed:calm')); };
+syncCalm();
 document.getElementById('themeBtn').onclick = () => {
   const r = document.documentElement; const t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; store.set('theme', t);
 };
-initLearn({ view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady });
+initLearn({ view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, upgrade: upgradeIcons, field: knowledgeField, counters, kmap: knowledgeMap, heroArt, viewKeepHero });
 initLife({ view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
-finishLogin().finally(() => pullRemote().finally(route));
+// نرسم الصفحة فورًا، ثم نزامن الحساب في الخلفية ونعيد الرسم إن وصل سجل أحدث
+finishLogin().finally(() => { route(); pullRemote().then(changed => { if (changed) route(); }).catch(() => {}); });
