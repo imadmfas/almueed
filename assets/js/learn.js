@@ -835,6 +835,10 @@ export async function homeView() {
     // الطالب العائد: بطاقة ترحيب وتقدم حقيقي ومهام قادمة بدل البطل التعريفي
     const rest = restHtml.replace(lastHtml, ''); const bento = rest.match(/<div class="bento2">[\s\S]*?<\/a><\/div>/)?.[0] || '';
     X.view(returningHtml(p, cs).replace('<!--BENTO-->', `<h2 class="sr-only">خدماتك الجامعية</h2>${bento}`) + rest.replace(bento, ''), 'home');
+  } else if (PG_LIFE.includes(life)) {
+    // طالب الدراسات العليا والباحث: بطاقة ترحيب بمشروعه البحثي وموعده ومهامه
+    const bento = restHtml.match(/<div class="bento2">[\s\S]*?<\/a><\/div>/)?.[0] || '';
+    X.view(pgHtml(life).replace('<!--BENTO-->', `<h2 class="sr-only">خدماتك</h2>${bento}`) + restHtml.replace(bento, ''), 'home');
   } else if (!X.viewKeepHero(heroHtml, restHtml, 'home')) X.view(heroHtml + restHtml, 'home');
   X.upgrade(app); const cv = app.querySelector('.hero3 canvas'); if (cv) X.field(cv); X.counters(app);
   app.querySelector('[data-retry]')?.addEventListener('click', () => location.reload());
@@ -936,4 +940,38 @@ export async function renderRequestsAdmin(el) {
     const csv = '﻿' + [cols.join(','), ...data.map(r => cols.map(c => q(r[c])).join(','))].join('\n');
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = `curriculum_requests_${today()}.csv`; a.click();
   };
+}
+
+// لوحة طالب الدراسات العليا والباحث: كل ما فيها من مساحة البحث ومركز الدراسات العليا والمنظِّم الذي يكتبه بنفسه
+export const PG_LIFE = ['pg_applicant', 'masters', 'phd', 'researcher'];
+function pgHtml(life) {
+  const w = S.work || {}; const P = w.project; const pg = w.pg || {};
+  const LBL = { pg_applicant: 'متقدم إلى الدراسات العليا', masters: 'طالب ماجستير', phd: 'طالب دكتوراه', researcher: 'باحث' };
+  const KIND = { final: 'بحث تخرج', masters: 'رسالة ماجستير', phd: 'أطروحة دكتوراه' };
+  const ms = P?.ms || []; const mDone = ms.filter(m => m.done).length; const pct = ms.length ? Math.round(mDone * 100 / ms.length) : 0;
+  const next = ms.find(m => !m.done);
+  const days = pg.date ? Math.ceil((new Date(pg.date) - new Date(today())) / 864e5) : null;
+  const inDays = d => { const n = -daysAgo(d); return n < 0 ? `متأخرة ${nf(-n)} يومًا` : n === 0 ? 'اليوم' : n === 1 ? 'غدًا' : `بعد ${nf(n)} أيام`; };
+  const tasks = (X.pendingTasks ? X.pendingTasks() : []).slice(0, 3);
+  const app = life === 'pg_applicant';
+  const cta = app ? ['#/postgrad', 'مركز الدراسات العليا'] : P ? ['#/project', life === 'masters' ? 'واصل رسالتك' : life === 'phd' ? 'واصل أطروحتك' : 'واصل بحثك'] : ['#/project', 'أنشئ مساحة بحثك'];
+  const up = [
+    ...(next ? [`<li><a href="#/project?t=ms">${X.icon('research')}<span><b>المرحلة التالية: ${esc(next.t)}</b><small>${next.due ? inDays(next.due) : 'دون موعد بعد'}</small></span></a></li>`] : []),
+    ...(days != null && days >= 0 ? [`<li><a href="#/postgrad">${X.icon('postgrad')}<span><b>${esc(pg.goal ? `امتحان ${pg.goal}` : 'موعد التقديم أو الامتحان')}</b><small>${days === 0 ? 'اليوم' : `بقي ${nf(days)} يومًا`}</small></span></a></li>`] : []),
+    ...tasks.map(t => `<li><a href="#/plan">${X.icon('organizer')}<span><b>${esc(t.t)}</b><small>${t.due ? inDays(t.due) : 'دون موعد'}</small></span></a></li>`)];
+  const src = (w.sources || []).length, meet = (w.meetings || []).length;
+  return `<section class="greet" aria-labelledby="gT">
+    <div class="g-txt"><span class="g-hi">أهلًا بك في المعيد · ${LBL[life]}</span>
+      <h1 id="gT">${P?.title ? esc(P.title) : app ? 'طريقك إلى الدراسات العليا' : 'مساحتك البحثية'}</h1>
+      <p class="g-who">${P ? `${KIND[P.k] || 'مشروع بحثي'} · ${mDone ? `أنجزت ${nf(mDone)} من ${nf(ms.length)} مراحل` : `${nf(ms.length)} مرحلة أمامك`}` : app ? (pg.goal || days != null ? [pg.goal ? `هدفك: ${esc(pg.goal)}` : '', days != null && days >= 0 ? (days ? `بقي ${nf(days)} يومًا على موعدك` : 'موعدك اليوم') : ''].filter(Boolean).join(' · ') : 'حدّد هدفك وموعدك لتظهر لك خطة أسبوعية') : 'العنوان والمراحل والمصادر ولقاءات المشرف في مكان واحد'}</p>
+      <div class="g-cta"><a class="btn" href="${cta[0]}">${cta[1]}</a><a class="btn ghost" href="${app ? '#/national' : '#/plan'}">${app ? 'تدرّب على الكفاءة' : 'منظِّمي'}</a></div></div>
+    <div class="g-art" aria-hidden="true">${X.art(app ? 'postgrad' : 'research', 'art3') || ''}</div>
+  </section>
+  ${P && ms.length ? `<section class="pcard" aria-label="تقدم مشروعك البحثي">
+    <div class="pc-top"><b>تقدم ${KIND[P.k] || 'مشروعك'}</b><span class="pc-pct">${mDone ? `${nf(pct)}٪` : 'لم تبدأ بعد'}</span></div>
+    <div class="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="نسبة المراحل المنجزة"><span style="width:${pct}%"></span></div>
+    <p class="meta">${[mDone ? `أنجزت ${nf(mDone)} من ${nf(ms.length)} مراحل` : `المرحلة الأولى: ${esc(ms[0].t)}`, src ? `${nf(src)} مصدرًا موثقًا` : 'لم تضف مصادر بعد', meet ? `${nf(meet)} لقاءً مع المشرف` : ''].filter(Boolean).join(' · ')}</p></section>` : ''}
+  <!--BENTO-->
+  ${up.length ? `<section class="panel upnext"><h2 class="hic" data-hicon="organizer">ما ينتظرك</h2><ul class="uplist">${up.join('')}</ul></section>` : ''}
+  <section class="weekly" aria-label="خلاصتك"><b>خلاصتك</b>${src || meet ? `${src ? `<span>${nf(src)} مصدرًا موثقًا</span>` : ''}${meet ? `<span>${nf(meet)} لقاءً مع المشرف</span>` : ''}<span>${nf(S.xp)} نقطة</span>` : '<span>أضف أول مصدر أو لقاء مع المشرف في مساحة البحث، فتظهر خلاصتك هنا.</span>'}</section>`;
 }
