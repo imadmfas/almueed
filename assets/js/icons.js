@@ -1,3 +1,4 @@
+import { ART, ART_DEFS, ART_META } from './art.js?v=1797249570';
 // «المعيد» — منظومة الأيقونات: رسم أصلي على شبكة 24×24، خط 1.75، زوايا مدوّرة، وطبقة ثنائية اللون.
 // كل أيقونة: طبقة تعبئة شفافة (.d) + خطوط (.s). اللون من متغير --ic في الحاوية.
 const P = {
@@ -69,7 +70,9 @@ function ensureSprite() {
   // الأنماط تُكتب في الشكل نفسه: أنماط الصفحة لا تعبر إلى ظل عنصر <use>
   // المتغيرات المخصصة تعبر بالوراثة، فتتحكم طبقات الأيقونة المجسمة في اللون والتعبئة
   const paint = v => v.replace(/class="s"/g, 'style="fill:none;stroke:var(--i-stroke,currentColor);stroke-width:var(--i-sw,1.75);stroke-linecap:round;stroke-linejoin:round"').replace(/class="d"/g, 'style="fill:var(--i-fill,currentColor);fill-opacity:var(--i-fo,.2);stroke:none"');
-  s.innerHTML = '<defs><linearGradient id="ig-face" gradientUnits="userSpaceOnUse" x1="4" y1="2" x2="18" y2="23"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#F4F7FF"/><stop offset="1" stop-color="#D9E3FF"/></linearGradient></defs>' + Object.entries(P).map(([k, v]) => `<symbol id="i-${k}" viewBox="0 0 24 24">${paint(v)}</symbol>`).join('');
+  // تدرجات الرسوم المجسمة موجودة في index.html مسبقًا؛ تُضاف هنا فقط إن غابت
+  const artDefs = document.getElementById('ab-blue') ? '' : ART_DEFS;
+  s.innerHTML = '<defs>' + artDefs + '<linearGradient id="ig-face" gradientUnits="userSpaceOnUse" x1="4" y1="2" x2="18" y2="23"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#F4F7FF"/><stop offset="1" stop-color="#D9E3FF"/></linearGradient></defs>' + Object.entries(P).map(([k, v]) => `<symbol id="i-${k}" viewBox="0 0 24 24">${paint(v)}</symbol>`).join('');
   document.body.prepend(s);
 }
 export const icon = (name, cls = 'ic') => {
@@ -78,13 +81,18 @@ export const icon = (name, cls = 'ic') => {
   if (/\bic3\b/.test(cls)) return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use class="l-sh" href="${h}" width="24" height="24"/><use class="l-face" href="${h}" width="24" height="24"/></svg>`;
   return `<svg class="${cls}" aria-hidden="true" focusable="false"><use href="${h}"/></svg>`;
 };
-export const tone = name => TONE[name] || 'blue';
-export const iconTile = (name) => `<span class="itile t-${tone(name)}">${icon(name, 'ic ic3')}</span>`;
+export const tone = name => ART_META[name]?.tone || ({ navy: 'indigo' })[TONE[name]] || TONE[name] || 'blue';
+// رسم مجسم من عائلة «المعيد» (64×64)؛ يُرجع null إن لم يكن للاسم رسم
+export const art = (name, cls = 'art3') => ART[name] ? `<svg class="${cls}" viewBox="0 0 64 64" aria-hidden="true" focusable="false">${ART[name]}</svg>` : null;
+export const hasArt = name => !!ART[name];
+export const iconTile = (name) => `<span class="itile ${ART[name] ? 'art' : ''} t-${tone(name)}">${art(name) || icon(name, 'ic ic3')}</span>`;
 export function upgradeIcons(root = document) {
   ensureSprite();
+  // عناوين اللوحات: أيقونة صغيرة من العائلة نفسها قبل العنوان
+  root.querySelectorAll('[data-hicon]:not([data-ic])').forEach(h => { h.dataset.ic = 1; const a = art(h.dataset.hicon, 'art3 hart'); if (a) h.insertAdjacentHTML('afterbegin', a); });
   root.querySelectorAll('.tile-icon:not([data-ic]), .li-ic:not([data-ic])').forEach(el => {
     const raw = el.textContent.trim().replace(/️/g, '');
     const name = el.dataset.icon || EMO[raw] || EMO[[...raw][0]] || 'curriculum';
-    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); el.innerHTML = icon(name, 'ic ic3');
+    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); if (ART[name]) el.classList.add('art'); el.innerHTML = art(name) || icon(name, 'ic ic3');
   });
 }

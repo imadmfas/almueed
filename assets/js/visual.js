@@ -1,3 +1,4 @@
+import { ART } from './art.js?v=1797249570';
 // «المعيد» — الخلفية المعرفية المتحركة، والعدّادات، وخريطة المعرفة الوطنية.
 // كلها خفيفة: لوحة واحدة بعشرات العقد، تتوقف حين تُخفى الصفحة أو تخرج اللوحة من الشاشة،
 // وتُرسم إطارًا ثابتًا واحدًا عند تفضيل تقليل الحركة أو تفعيل «وضع الهدوء».
@@ -16,15 +17,19 @@ export function knowledgeField(canvas) {
   };
   const size = () => { const r = canvas.getBoundingClientRect(); W = r.width; H = r.height; canvas.width = W * dpr; canvas.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); seed(); };
   const LINK = () => Math.min(170, Math.max(110, W / 7));
+  const dark = () => document.documentElement.dataset.theme === 'dark';
+  // الكثافة تخفت خلف النص: النص في جهة اليمين على الشاشات العريضة، وفي الأسفل على الهاتف
+  const fade = (x, y) => W > 720 ? Math.max(.12, Math.min(1, (W * .62 - x) / (W * .3))) : Math.max(.15, Math.min(1, (H * .42 - y) / (H * .3)));
   const draw = (t) => {
     ctx.clearRect(0, 0, W, H);
-    const L = LINK();
+    const L = LINK(), dk = dark();
+    const C = dk ? { g: '212,166,78', c: '35,181,197', ng: 'rgba(240,211,138,', nc: 'rgba(150,220,230,' } : { g: '168,120,30', c: '20,110,140', ng: 'rgba(176,124,26,', nc: 'rgba(30,90,150,' };
     for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
       const a = nodes[i], b = nodes[j], dx = a.x - b.x, dy = a.y - b.y, d = Math.hypot(dx, dy);
-      if (d < L) { const o = (1 - d / L) * .28; ctx.strokeStyle = a.gold || b.gold ? `rgba(212,166,78,${o})` : `rgba(35,181,197,${o * .8})`; ctx.lineWidth = .8; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      if (d < L) { const o = (1 - d / L) * (dk ? .28 : .22) * Math.min(fade(a.x, a.y), fade(b.x, b.y)); ctx.strokeStyle = a.gold || b.gold ? `rgba(${C.g},${o})` : `rgba(${C.c},${o * .8})`; ctx.lineWidth = .8; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
         if (!calm() && pulses.length < 6 && Math.random() < .0009) pulses.push({ a, b, p: 0 }); }
     }
-    for (const n of nodes) { ctx.fillStyle = n.gold ? 'rgba(240,211,138,.85)' : 'rgba(150,220,230,.7)'; ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, 6.283); ctx.fill(); }
+    for (const n of nodes) { const f = fade(n.x, n.y); ctx.fillStyle = n.gold ? `${C.ng}${(.85 * f).toFixed(2)})` : `${C.nc}${((dk ? .7 : .5) * f).toFixed(2)})`; ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, 6.283); ctx.fill(); }
     pulses = pulses.filter(p => (p.p += .012) < 1);
     for (const p of pulses) { const x = p.a.x + (p.b.x - p.a.x) * p.p, y = p.a.y + (p.b.y - p.a.y) * p.p; const g = ctx.createRadialGradient(x, y, 0, x, y, 7); g.addColorStop(0, 'rgba(240,211,138,.9)'); g.addColorStop(1, 'rgba(240,211,138,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, 7, 0, 6.283); ctx.fill(); }
   };
@@ -36,8 +41,9 @@ export function knowledgeField(canvas) {
   const go = () => { if (calm()) { draw(0); return; } if (!raf) raf = requestAnimationFrame(step); };
   size(); draw(0); go();
   new ResizeObserver(() => { size(); draw(0); }).observe(canvas);
-  new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) go(); }).observe(canvas);
-  document.addEventListener('visibilitychange', go);
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; canvas.parentElement?.classList.toggle('off', !visible); if (visible) go(); }).observe(canvas);
+  document.addEventListener('almueed:theme', () => draw(0));
+  document.addEventListener('visibilitychange', () => { canvas.parentElement?.classList.toggle('off', document.hidden); go(); });
   document.addEventListener('almueed:calm', () => { draw(0); go(); });
 }
 
@@ -75,36 +81,57 @@ export function knowledgeMap(el, I, esc) {
     });
   });
   const pct = n => n.rows ? Math.round(n.expl * 100 / n.rows) : 0;
+  // اسم المؤسسة كاملًا على سطرين عند الحاجة، بلا قص، مع هالة تفصله عن الخطوط
+  const wrap = t => { const w = t.split(' '); if (t.length <= 14 || w.length < 2) return [t]; let best = 1, d = 1e9; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(' ').length, b = w.slice(i).join(' ').length, x = Math.max(a, b); if (x < d) { d = x; best = i; } } return [w.slice(0, best).join(' '), w.slice(best).join(' ')]; };
+  const placed = [];
+  const label = n => { const L = wrap(n.label.replace(/^(جامعة|كلية) /, '')), w = Math.max(...L.map(l => l.length)) * 7.8, h = L.length * 16 + 6;
+    // تفادي التراكب: يبتعد الاسم شعاعيًّا حتى لا يلامس اسمًا سبقه
+    let off = n.r + 8; const box = o => { const x = n.x + Math.cos(n.a) * o, y = n.y + Math.sin(n.a) * o, an = Math.cos(n.a) > .25 ? 'end' : Math.cos(n.a) < -.25 ? 'start' : 'middle'; const x0 = an === 'end' ? x - w : an === 'start' ? x : x - w / 2; return [x0, y - h / 2, x0 + w, y + h / 2]; };
+    for (let k = 0; k < 9 && placed.some(b => { const a = box(off); return a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1]; }); k++) off += 15;
+    placed.push(box(off)); return label0(n, L, off); };
+  const label0 = (n, L, off) => { const cx = n.x + Math.cos(n.a) * off, cy = n.y + Math.sin(n.a) * off + 5 - (L.length - 1) * 8 * (Math.sin(n.a) < -.3 ? 1 : Math.sin(n.a) > .3 ? 0 : .5);
+    const anchor = Math.cos(n.a) > .25 ? 'end' : Math.cos(n.a) < -.25 ? 'start' : 'middle';
+    return `<text x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="${anchor}" class="km-label">${L.map((l, i) => `<tspan x="${cx.toFixed(1)}" dy="${i ? 16 : 0}">${esc(l)}</tspan>`).join('')}</text>`; };
   el.innerHTML = `<svg viewBox="0 0 ${S} ${S}" class="kmap-svg" role="group" aria-label="خريطة المعرفة: ${unis.length} مؤسسة و${progs.length} برنامجًا وعامًا دراسيًّا في قاعدة المناهج">
     <defs><radialGradient id="kmglow"><stop offset="0" stop-color="#D4A64E" stop-opacity=".55"/><stop offset="1" stop-color="#D4A64E" stop-opacity="0"/></radialGradient></defs>
     <circle cx="${C}" cy="${C}" r="${R1}" class="km-orbit"/><circle cx="${C}" cy="${C}" r="${R2}" class="km-orbit"/>
     ${links.map(([a, b, c, d, t], i) => `<line x1="${a.toFixed(1)}" y1="${b.toFixed(1)}" x2="${c.toFixed(1)}" y2="${d.toFixed(1)}" class="km-link km-${t}" style="--d:${(i % 12) * .25}s"/>`).join('')}
     <circle cx="${C}" cy="${C}" r="62" fill="url(#kmglow)"/><circle cx="${C}" cy="${C}" r="30" class="km-core"/><text x="${C}" y="${C + 6}" class="km-core-t">العراق</text>
     ${nodes.map((n, i) => `<g class="km-node km-${n.t}" tabindex="0" role="${n.t === 'p' ? 'link' : 'img'}" data-i="${i}" aria-label="${esc(n.label)}: ${n.rows} سجل، ${pct(n)}٪ مشروح">
+<circle class="km-hit" cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${(n.t === 'p' ? 17 : n.r + 12).toFixed(1)}"/>
       <circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${n.r.toFixed(1)}" style="--pct:${pct(n)}"/>
-      ${n.t === 'u' ? `<text x="${(n.x + Math.cos(n.a) * (n.r + 6)).toFixed(1)}" y="${(n.y + Math.sin(n.a) * (n.r + 6) + 4).toFixed(1)}" text-anchor="${Math.cos(n.a) > .2 ? 'end' : Math.cos(n.a) < -.2 ? 'start' : 'middle'}" class="km-label">${esc(n.label.replace(/^(جامعة|كلية) /, '').slice(0, 18))}</text>` : ''}</g>`).join('')}
-  </svg><div class="km-tip" role="status" aria-live="polite">مرّر أو اضغط على أي عقدة لترى تغطيتها الحقيقية.</div>`;
+      ${n.t === 'u' ? label(n) : ''}</g>`).join('')}
+  </svg><div class="km-tip" role="status" aria-live="polite">مرّر أو اضغط على أي عقدة لترى تغطيتها الحقيقية.</div>
+  <details class="km-list"><summary>عرض الخريطة قائمةً</summary><ul>${unis.map(U => { const rows = U.ps.reduce((n, p) => n + p.weeks, 0), ex = U.ps.reduce((n, p) => n + (p.explained || 0), 0);
+    return `<li><b>${esc(U.u)}</b><span>${U.ps.length} برنامج وعام · ${rows.toLocaleString('ar-IQ')} سجل · ${rows ? Math.round(ex * 100 / rows) : 0}٪ مشروح · تغطية جزئية</span><ul>${U.ps.map(p => `<li><a href="#/syl/${p.id}">${esc(p.department)} (${esc(p.year)})</a> <small>${p.weeks.toLocaleString('ar-IQ')} سجل · ${p.weeks ? Math.round((p.explained || 0) * 100 / p.weeks) : 0}٪ مشروح</small></li>`).join('')}</ul></li>`; }).join('')}</ul></details>`;
   const tip = el.querySelector('.km-tip');
   const show = n => { tip.innerHTML = n.t === 'u' ? `<b>${esc(n.label)}</b> · ${n.n} برنامج وعام · ${n.rows.toLocaleString('ar-IQ')} سجل محتوى · ${pct(n)}٪ منها مشروح · تغطية جزئية` : `<b>${esc(n.label)}</b> · ${esc(n.uni)} · ${n.rows.toLocaleString('ar-IQ')} سجل · ${pct(n)}٪ مشروح · اضغط لفتح المنهج`; };
+  // اللمس: الضغطة الأولى تعرض التغطية، والثانية على العقدة نفسها تفتح المنهج
+  let touch = false, armed = null;
   el.querySelectorAll('.km-node').forEach(g => { const n = nodes[+g.dataset.i];
-    g.addEventListener('pointerenter', () => show(n)); g.addEventListener('focus', () => show(n));
-    if (n.t === 'p') { const go = () => location.hash = `#/syl/${n.id}`; g.addEventListener('click', go); g.addEventListener('keydown', e => { if (e.key === 'Enter') go(); }); } });
+    g.addEventListener('pointerdown', e => { touch = e.pointerType !== 'mouse'; });
+    g.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') show(n); }); g.addEventListener('focus', () => show(n));
+    g.addEventListener('click', () => { if (n.t !== 'p') { show(n); armed = n; return; }
+      if (touch && armed !== n) { show(n); tip.insertAdjacentHTML('beforeend', ' · اضغط مرة ثانية لفتح المنهج'); armed = n; el.querySelectorAll('.km-node.sel').forEach(x => x.classList.remove('sel')); g.classList.add('sel'); return; }
+      location.hash = `#/syl/${n.id}`; });
+    if (n.t === 'p') g.addEventListener('keydown', e => { if (e.key === 'Enter') location.hash = `#/syl/${n.id}`; }); });
 }
 
-// تكوين بصري أصلي بجانب العنوان: كتاب مفتوح تخرج منه مدارات المعرفة (SVG خفيف، يدور ببطء)
-export const heroArt = () => `<svg class="hero-art" viewBox="0 0 320 320" aria-hidden="true">
-  <defs><linearGradient id="hg1" x1="0" x2="1"><stop offset="0" stop-color="#F0D38A"/><stop offset="1" stop-color="#D4A64E"/></linearGradient>
-  <radialGradient id="hg2"><stop offset="0" stop-color="#23B5C5" stop-opacity=".35"/><stop offset="1" stop-color="#23B5C5" stop-opacity="0"/></radialGradient></defs>
-  <circle cx="160" cy="150" r="120" fill="url(#hg2)"/>
-  <g class="orb o1"><ellipse cx="160" cy="140" rx="128" ry="46" fill="none" stroke="#23B5C5" stroke-opacity=".45" stroke-dasharray="3 7"/><circle cx="288" cy="140" r="5" fill="#23B5C5"/><circle cx="60" cy="168" r="3.5" fill="#8FE3EC"/></g>
-  <g class="orb o2"><ellipse cx="160" cy="140" rx="104" ry="104" fill="none" stroke="#D4A64E" stroke-opacity=".35" stroke-dasharray="2 9"/><circle cx="160" cy="36" r="4.5" fill="#F0D38A"/><circle cx="246" cy="200" r="3" fill="#F0D38A"/></g>
-  <g class="orb o3"><ellipse cx="160" cy="140" rx="70" ry="132" fill="none" stroke="#8B5CF6" stroke-opacity=".4" stroke-dasharray="2 8"/><circle cx="104" cy="60" r="3.5" fill="#B49CFF"/></g>
-  <g fill="none" stroke="url(#hg1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M160 238c-26-16-58-20-92-12v-82c34-8 66-4 92 12z" fill="rgba(212,166,78,.10)"/><path d="M160 238c26-16 58-20 92-12v-82c-34-8-66-4-92 12z" fill="rgba(212,166,78,.16)"/>
-    <path d="M160 156v82M84 160c22-4 44-2 62 6M84 180c22-4 44-2 62 6M176 166c18-8 40-10 62-6M176 186c18-8 40-10 62-6"/></g>
-  <g stroke="#F0D38A" stroke-opacity=".7" stroke-width="1.2"><path d="M160 150L118 96M160 150l46-62M160 150l6-74"/></g>
-  <circle cx="118" cy="96" r="4" fill="#F0D38A"/><circle cx="206" cy="88" r="5" fill="#23B5C5"/><circle cx="166" cy="76" r="3.5" fill="#B49CFF"/>
+// تكوين بصري أصلي بجانب العنوان: كتاب مجسم في مركز شبكة أكاديمية، حوله خدمات المعيد على مدارين
+// (البحث، والدراسات العليا، والمعيد الذكي، والجامعات، والمسار المهني، والتقدم)
+export const heroArt = () => {
+  const sat = [['research', 66, 70], ['postgrad', 250, 58], ['tutor', 288, 170], ['career', 248, 268], ['directory', 70, 268], ['progress', 30, 168]];
+  const node = ([n, x, y], i) => `<g class="sat s${i}" style="--d:${(i * .9).toFixed(1)}s"><circle cx="${x}" cy="${y}" r="27" class="sat-bg"/><svg x="${x - 21}" y="${y - 21}" width="42" height="42" viewBox="0 0 64 64">${ART[n]}</svg></g>`;
+  return `<svg class="hero-art" viewBox="0 0 320 330" aria-hidden="true">
+  <defs><radialGradient id="hg2"><stop offset="0" stop-color="#23B5C5" stop-opacity=".32"/><stop offset=".6" stop-color="#D4A64E" stop-opacity=".10"/><stop offset="1" stop-color="#23B5C5" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="160" cy="168" r="150" fill="url(#hg2)"/>
+  <ellipse cx="160" cy="168" rx="134" ry="118" class="ring r1"/><ellipse cx="160" cy="168" rx="92" ry="80" class="ring r2"/>
+  <g class="links">${sat.map(([, x, y]) => `<path d="M160 168L${x} ${y}"/>`).join('')}</g>
+  <ellipse cx="160" cy="238" rx="62" ry="10" class="plinth"/>
+  <svg x="88" y="92" width="144" height="144" viewBox="0 0 64 64" class="core">${ART.curriculum}</svg>
+  ${sat.map(node).join('')}
 </svg>`;
+};
 
 // ضوء يتبع المؤشر على البطاقات (سطح المكتب فقط)
 export function cardLight(root) {

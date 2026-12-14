@@ -1,9 +1,9 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797246774';
-import { upgradeIcons, icon } from './icons.js?v=1797246774';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797246774';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797246774';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797246774';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797249570';
+import { upgradeIcons, icon } from './icons.js?v=1797249570';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797249570';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797249570';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797249570';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -117,7 +117,9 @@ function setActive(key) {
 function view(html, navKey, title) {
   document.body.classList.remove('reading');
   app.innerHTML = html;
-  app.classList.remove('pin'); void app.offsetWidth; app.classList.add('pin');
+  // حركة دخول قصيرة عند الانتقال بين الأقسام فقط؛ التنقل داخل القسم نفسه (مفردة إلى مفردة) فوري
+  const sec = (location.hash.split('/')[1] || '').split('?')[0];
+  if (sec !== view.sec) { app.classList.remove('pin'); void app.offsetWidth; app.classList.add('pin'); view.sec = sec; }
   upgradeIcons(app); cardLight(app);
   setActive(navKey);
   document.title = title ? `${title} — المعيد` : 'المعيد — رفيق الطالب الجامعي';
@@ -628,9 +630,20 @@ const calmBtn = document.getElementById('calmBtn');
 const syncCalm = () => { const on = document.documentElement.classList.contains('calm'); calmBtn.setAttribute('aria-pressed', on); calmBtn.textContent = on ? 'تشغيل الحركة الزخرفية' : 'إيقاف الحركة الزخرفية'; };
 calmBtn.onclick = () => { const on = document.documentElement.classList.toggle('calm'); try { localStorage.setItem('almueed:calm', on ? '1' : '0'); } catch {} syncCalm(); document.dispatchEvent(new Event('almueed:calm')); };
 syncCalm();
-document.getElementById('themeBtn').onclick = () => {
-  const r = document.documentElement; const t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; store.set('theme', t);
-};
+// تبديل الوضع بانتقال لوني ناعم (عبر View Transitions حيث يدعمها المتصفح)، دون أي إزاحة في التخطيط
+function applyTheme(t, animate = true) {
+  const r = document.documentElement; if (r.dataset.theme === t) return;
+  const set = () => { r.dataset.theme = t; syncThemeBtn(); document.dispatchEvent(new Event('almueed:theme')); };
+  const still = r.classList.contains('calm') || matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!animate || still) return set();
+  if (document.startViewTransition) return document.startViewTransition(set);
+  r.classList.add('theme-anim'); set(); setTimeout(() => r.classList.remove('theme-anim'), 360);
+}
+function syncThemeBtn() { const b = document.getElementById('themeBtn'); if (!b) return; const d = document.documentElement.dataset.theme === 'dark'; b.setAttribute('aria-pressed', String(d)); b.setAttribute('aria-label', d ? 'التبديل إلى الوضع الفاتح' : 'التبديل إلى الوضع الداكن'); }
+document.getElementById('themeBtn').onclick = () => { const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; store.set('theme', t); applyTheme(t); };
+// ما دام الطالب لم يختر وضعًا بنفسه، يتبع المعيد إعداد جهازه حتى لو تغيّر أثناء التصفح
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', e => { if (store.get('theme', null) == null) applyTheme(e.matches ? 'dark' : 'light'); });
+syncThemeBtn();
 initLearn({ view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, upgrade: upgradeIcons, field: knowledgeField, counters, kmap: knowledgeMap, heroArt, viewKeepHero });
 initLife({ view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
 // نرسم الصفحة فورًا، ثم نزامن الحساب في الخلفية ونعيد الرسم إن وصل سجل أحدث
