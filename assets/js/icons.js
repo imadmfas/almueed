@@ -1,4 +1,4 @@
-import { ART, ART_DEFS, ART_META } from './art.js?v=1797249570';
+import { ART, ART_DEFS, ART_META } from './art.js?v=1797254253';
 // «المعيد» — منظومة الأيقونات: رسم أصلي على شبكة 24×24، خط 1.75، زوايا مدوّرة، وطبقة ثنائية اللون.
 // كل أيقونة: طبقة تعبئة شفافة (.d) + خطوط (.s). اللون من متغير --ic في الحاوية.
 const P = {
@@ -33,6 +33,8 @@ const P = {
   interview: '<rect class="d" x="9" y="3" width="6" height="11" rx="3"/><rect class="s" x="9" y="3" width="6" height="11" rx="3"/><path class="s" d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/>',
   home: '<path class="d" d="M5 10.5L12 4.5l7 6V20H5z"/><path class="s" d="M3.5 11.5L12 4.5l8.5 7M5.5 10v10h13V10M10 20v-5h4v5"/>',
   menu: '<path class="s" d="M4 7h16M4 12h16M4 17h10"/>',
+  speak: '<path class="d" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="s" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>',
+  close: '<path class="s" d="M6 6l12 12M18 6L6 18"/>',
   shield: '<path class="d" d="M12 3l7.5 3v5.5c0 4.5-3.2 8-7.5 9.5-4.3-1.5-7.5-5-7.5-9.5V6z"/><path class="s" d="M12 3l7.5 3v5.5c0 4.5-3.2 8-7.5 9.5-4.3-1.5-7.5-5-7.5-9.5V6zM9 12l2.2 2.2L15.5 10"/>',
   medical: '<path class="d" d="M12 20.5s-8-4.8-8-10.4A4.4 4.4 0 0 1 12 7.7a4.4 4.4 0 0 1 8 2.4c0 5.6-8 10.4-8 10.4z"/><path class="s" d="M12 20.5s-8-4.8-8-10.4A4.4 4.4 0 0 1 12 7.7a4.4 4.4 0 0 1 8 2.4c0 5.6-8 10.4-8 10.4zM12 10.5v5M9.5 13h5"/>',
   bio: '<path class="d" d="M8 3c0 6 8 6 8 12s-8 6-8 6"/><path class="s" d="M8 3c0 6 8 6 8 9s-8 3-8 9M16 3c0 6-8 6-8 9s8 3 8 9M9 6.5h6M9.5 17.5h5M10.5 9.5h3M10.5 14.5h3"/>',
@@ -93,6 +95,6 @@ export function upgradeIcons(root = document) {
   root.querySelectorAll('.tile-icon:not([data-ic]), .li-ic:not([data-ic])').forEach(el => {
     const raw = el.textContent.trim().replace(/️/g, '');
     const name = el.dataset.icon || EMO[raw] || EMO[[...raw][0]] || 'curriculum';
-    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); if (ART[name]) el.classList.add('art'); el.innerHTML = art(name) || icon(name, 'ic ic3');
+    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); if (ART[name]) el.classList.add('art'); el.innerHTML = art(name) || icon(name, 'ic ic3'); el.closest('.card')?.classList.add(`tc-${tone(name)}`);
   });
 }

@@ -51,7 +51,7 @@ export function hubView() {
   const mDone = w.project ? w.project.ms.filter(m => m.done).length : 0;
   const pending = o.tasks.filter(t => !t.done).sort((a, b) => (a.due || '9').localeCompare(b.due || '9'));
   const cv = w.career ? cvScore(w.career) : 0;
-  X.view(`${X.pagenav('', '')}<section class="dash-head"><div><p class="meta">مرحلتك</p><h1>${L[1]} ${L[2]}</h1><p>${L[3]}</p></div>
+  X.view(`${X.pagenav('', '')}<section class="dash-head"><div><p class="meta">مرحلتك</p><h1 class="hic" data-hicon="${({ prospective: 'explore', undergrad: 'curriculum', final: 'project', graduate: 'career', pg_applicant: 'postgrad', masters: 'library', phd: 'research', researcher: 'flask', professional: 'jobs' })[L[0]] || 'life'}">${L[2]}</h1><p>${L[3]}</p></div>
     <div class="dash-stats"><div><b>${St().xp}</b><small>نقطة خبرة</small></div><div><b>${pending.length}</b><small>مهمة قائمة</small></div><div><b>${w.project ? `${mDone}/${w.project.ms.length}` : '—'}</b><small>مراحل البحث</small></div></div></section>
   <div class="row-links"><a class="btn ghost small" href="#/life">تغيير مرحلتي</a><a class="btn ghost small" href="#/services">كل الخدمات</a></div>
   <div class="bento">${tiles.map(([h, i, t, d], k) => `<a class="card bento-${k}" href="${h}"><div class="tile-icon">${i}</div><h3>${t}</h3><p>${d}</p></a>`).join('')}</div>

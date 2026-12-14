@@ -25,7 +25,7 @@
 - `curriculum` (blue): منهجي. الرمز: كتاب مفتوح بشريط ذهبي. الحركة عند التفاعل: صفحة تنقلب. الملف: `assets/icons/svg/curriculum.svg`
 - `tutor` (violet): المعيد الذكي. الرمز: رأس مساعد ذكي بشاشة مضيئة. الحركة عند التفاعل: تضيء العينان. الملف: `assets/icons/svg/tutor.svg`
 - `exam` (emerald): اختباراتي. الرمز: لوح امتحان عليه علامة صح. الحركة عند التفاعل: ترسم علامة الصح. الملف: `assets/icons/svg/exam.svg`
-- `progress` (cyan): تقدمي. الرمز: أعمدة صاعدة وسهم ذهبي. الحركة عند التفاعل: تنمو الأعمدة. الملف: `assets/icons/svg/progress.svg`
+- `progress` (emerald): تقدمي. الرمز: أعمدة صاعدة وسهم ذهبي. الحركة عند التفاعل: تنمو الأعمدة. الملف: `assets/icons/svg/progress.svg`
 - `directory` (indigo): دليل الجامعات. الرمز: مبنى جامعي بأعمدة وشعار ذهبي. الحركة عند التفاعل: يرتفع المبنى. الملف: `assets/icons/svg/directory.svg`
 - `translator` (cyan): الترجمان. الرمز: فقاعتا حوار: حرف عربي وحرف لاتيني. الحركة عند التفاعل: تتقدم الفقاعة. الملف: `assets/icons/svg/translator.svg`
 - `research` (cyan): مساحة البحث. الرمز: مجهر بعدسة مضيئة. الحركة عند التفاعل: يميل المجهر نحو العينة. الملف: `assets/icons/svg/research.svg`
@@ -41,7 +41,7 @@
 - `career` (coral): المسار المهني. الرمز: حقيبة عمل بقفل ذهبي. الحركة عند التفاعل: ترتفع الحقيبة. الملف: `assets/icons/svg/career.svg`
 - `skills` (emerald): المهارات. الرمز: طبقات مهارة متراكبة. الحركة عند التفاعل: تنفصل الطبقات. الملف: `assets/icons/svg/skills.svg`
 - `jobs` (indigo): الوظائف. الرمز: عدسة بحث تكشف حقيبة عمل. الحركة عند التفاعل: تتحرك العدسة. الملف: `assets/icons/svg/jobs.svg`
-- `community` (cyan): المنتدى. الرمز: ثلاثة زملاء متحاورين. الحركة عند التفاعل: يقترب الزملاء. الملف: `assets/icons/svg/community.svg`
+- `community` (coral): المنتدى. الرمز: ثلاثة زملاء متحاورين. الحركة عند التفاعل: يقترب الزملاء. الملف: `assets/icons/svg/community.svg`
 - `achievements` (gold): إنجازاتي. الرمز: كأس تتويج بنجمة. الحركة عند التفاعل: لمعة تعبر الكأس. الملف: `assets/icons/svg/achievements.svg`
 - `profile` (blue): ملفي. الرمز: بطاقة شخصية بصورة. الحركة عند التفاعل: تبرز البطاقة. الملف: `assets/icons/svg/profile.svg`
 - `guides` (indigo): التعليمات الجامعية. الرمز: وثيقة رسمية بختم وشريط. الحركة عند التفاعل: يرتفع الختم. الملف: `assets/icons/svg/guides.svg`

@@ -77,7 +77,7 @@ ART = {
 <path d="M39.5 26.5h3.5M39.5 31.5h3.5M22.5 40h19M22.5 45h12" stroke="#B5C4DC" stroke-width="2.2" stroke-linecap="round"/>
 <path d="M16 15.5q7-2 16-1.6" {GLOSS}/>'''),
 
-'progress': ('cyan', 'تقدمي', 'أعمدة صاعدة وسهم ذهبي', 'تنمو الأعمدة', '''
+'progress': ('emerald', 'تقدمي', 'أعمدة صاعدة وسهم ذهبي', 'تنمو الأعمدة', '''
 <rect x="9" y="46" width="46" height="7" rx="3.5" fill="{D}"/>
 <rect x="9" y="44" width="46" height="5" rx="2.5" fill="{L}"/>
 <g class="a-bar"><rect x="15.5" y="35.5" width="9" height="10" rx="2.4" fill="{D}"/><rect x="14" y="34" width="9" height="10.5" rx="2.4" fill="{B}"/></g>
@@ -229,7 +229,7 @@ ART = {
 <rect x="19" y="24" width="16" height="11" rx="2.5" fill="#E5664F"/><path d="M24 24v-2a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 30 22v2" stroke="#9E3220" stroke-width="1.6" fill="none"/>
 <path d="M15 21a13 13 0 0 1 8-7" {GLOSS}/>'''),
 
-'community': ('cyan', 'المنتدى', 'ثلاثة زملاء متحاورين', 'يقترب الزملاء', '''
+'community': ('coral', 'المنتدى', 'ثلاثة زملاء متحاورين', 'يقترب الزملاء', '''
 <g fill="{L}"><circle cx="15" cy="25" r="6"/><path d="M5 45a10 10 0 0 1 20 0v3H5z"/><circle cx="49" cy="25" r="6"/><path d="M39 45a10 10 0 0 1 20 0v3H39z"/></g>
 <circle cx="32" cy="21" r="8.5" fill="{D}" transform="translate(0 2)"/><circle cx="32" cy="21" r="8.5" fill="{B}"/>
 <path d="M18 50a14 14 0 0 1 28 0v3H18z" fill="{D}" transform="translate(0 2)"/><path d="M18 50a14 14 0 0 1 28 0v3H18z" fill="{B}"/>
