@@ -1,9 +1,10 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797249570';
-import { upgradeIcons, icon } from './icons.js?v=1797249570';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797249570';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView } from './life.js?v=1797249570';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797249570';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797255610';
+import { initShell, settingsView } from './shell.js?v=1797255610';
+import { upgradeIcons, icon, art } from './icons.js?v=1797255610';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797255610';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797255610';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797255610';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -22,7 +23,8 @@ const store = {
   set(k, v) { try { localStorage.setItem('almueed:' + k, JSON.stringify(v)); } catch {} }
 };
 async function load(path) {
-  if (!cache[path]) cache[path] = fetch(path + (VER ? '?v=' + VER : '')).then(r => { if (!r.ok) throw new Error(path); return r.json(); }).catch(e => { delete cache[path]; throw e; });
+  // ALMUEED_ROOT تضبطه نسخة المعاينة فقط (rc/) لتقرأ البيانات من مجلد الإنتاج نفسه
+  if (!cache[path]) cache[path] = fetch((window.ALMUEED_ROOT || '') + path + (VER ? '?v=' + VER : '')).then(r => { if (!r.ok) throw new Error(path); return r.json(); }).catch(e => { delete cache[path]; throw e; });
   return cache[path];
 }
 const structure = () => load('data/structure.json');
@@ -254,7 +256,7 @@ function quiz(el, c) {
   el.querySelector('#again').onclick = () => quiz(el, c);
 }
 
-const termCard = t => `<div class="term"><div class="en"><button class="speak" type="button" data-say="${esc(t.en.replace(/\s*\(.*\)/, ''))}" aria-label="استمع">🔊</button>${esc(t.en)}</div><div class="ar">${esc(t.ar)}</div><div class="pr">يُنطق: ${esc(t.pron)}</div><div>${esc(t.def)}</div><div class="ex">${esc(t.example)}</div></div>`;
+const termCard = t => `<div class="term"><div class="en"><button class="speak" type="button" data-say="${esc(t.en.replace(/\s*\(.*\)/, ''))}" aria-label="استمع إلى النطق">${icon('speak', 'ic')}</button>${esc(t.en)}</div><div class="ar">${esc(t.ar)}</div><div class="pr">يُنطق: ${esc(t.pron)}</div><div>${esc(t.def)}</div><div class="ex">${esc(t.example)}</div></div>`;
 
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-say]');
@@ -267,7 +269,7 @@ async function glossaryView(params) {
   const g = await glossary();
   let field = params.get('f') || 'all', q = params.get('q') || '';
   view(`${pagenav('', '')}<h1>ترجمان المصطلحات</h1>
-  <p>${g.terms.length} مصطلحًا في ${Object.keys(g.fields).length} حقول، ويزداد العدد تباعًا. اضغط 🔊 لتسمع النطق.</p>
+  <p>${g.terms.length} مصطلحًا في ${Object.keys(g.fields).length} حقول، ويزداد العدد تباعًا. اضغط زر النطق لتسمع المصطلح.</p>
   <input type="text" id="gq" placeholder="ابحث بالعربية أو الإنكليزية…" value="${esc(q)}">
   <div class="filters" id="gf"><button data-f="all">الكل</button>${Object.entries(g.fields).map(([k, v]) => `<button data-f="${k}">${v}</button>`).join('')}</div>
   <div class="grid" id="glist"></div>
@@ -330,12 +332,12 @@ async function guideView(id) {
 function toolsView(params) {
   const t = params.get('t');
   view(`${pagenav('', '')}<h1>الحاسبات</h1>
-  <section class="card" id="gpa"><h2>🧮 حاسبة المعدل الموزون</h2>
+  <section class="card" id="gpa"><h2 class="hic" data-hicon="calculator">حاسبة المعدل الموزون</h2>
   <p>أدخل كل مادة بوحداتها ودرجتها.</p>
   <div id="rows"></div>
   <button class="btn ghost small" id="addRow" type="button">+ مادة</button>
   <div class="result" id="gpaOut"></div></section>
-  <section class="card section" id="absence"><h2>📅 حاسبة نسبة الغياب</h2>
+  <section class="card section" id="absence"><h2 class="hic" data-hicon="organizer">حاسبة نسبة الغياب</h2>
   <div class="calc-row three">
     <label>مجموع ساعات المادة في الفصل<input type="number" id="hTotal" min="1" value="45"></label>
     <label>ساعات غيابك<input type="number" id="hAbs" min="0" value="0"></label>
@@ -611,6 +613,7 @@ async function route() {
       case 'national': return await nationalView(p[1]);
       case 'upload': view(`${pagenav(params.get('d') ? `#/dept/${params.get('d')}` : '', 'القسم')}<h1>أرسل مفردات أو ملزمة</h1><div id="up"></div>`, 'colleges', 'رفع المحتوى'); return renderUpload(document.getElementById('up'), params.get('d') || '', await structure());
       case 'about': return about();
+      case 'settings': return settingsView();
       case 'admin': view(`${pagenav('#/forum', 'المنتدى')}<h1>لوحة المشرف</h1><div id="adm"></div><div id="reqadm" class="section"></div>`, 'forum', 'لوحة المشرف'); renderRequestsAdmin(document.getElementById('reqadm')); return renderAdmin(document.getElementById('adm'));
       case 'forum':
         if (p[1] === 'q') { view(`${pagenav('#/forum', 'المنتدى')}<div id="fq"></div>`, 'forum', 'سؤال'); return renderQuestion(document.getElementById('fq'), +p[2]); }
@@ -621,10 +624,7 @@ async function route() {
   } catch (e) { console.error(e); notFound(); }
 }
 window.addEventListener('hashchange', route);
-document.getElementById('menuBtn').onclick = e => {
-  const n = document.getElementById('mainnav'); n.classList.toggle('open');
-  e.currentTarget.setAttribute('aria-expanded', n.classList.contains('open'));
-};
+
 document.querySelectorAll('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); });
 const calmBtn = document.getElementById('calmBtn');
 const syncCalm = () => { const on = document.documentElement.classList.contains('calm'); calmBtn.setAttribute('aria-pressed', on); calmBtn.textContent = on ? 'تشغيل الحركة الزخرفية' : 'إيقاف الحركة الزخرفية'; };
@@ -644,7 +644,8 @@ document.getElementById('themeBtn').onclick = () => { const t = document.documen
 // ما دام الطالب لم يختر وضعًا بنفسه، يتبع المعيد إعداد جهازه حتى لو تغيّر أثناء التصفح
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', e => { if (store.get('theme', null) == null) applyTheme(e.matches ? 'dark' : 'light'); });
 syncThemeBtn();
-initLearn({ view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, upgrade: upgradeIcons, field: knowledgeField, counters, kmap: knowledgeMap, heroArt, viewKeepHero });
+initShell({ icon, art, store, applyTheme, view, pagenav });
+initLearn({ view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, art, pendingTasks, upgrade: upgradeIcons, field: knowledgeField, counters, kmap: knowledgeMap, heroArt, viewKeepHero });
 initLife({ view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
 // نرسم الصفحة فورًا، ثم نزامن الحساب في الخلفية ونعيد الرسم إن وصل سجل أحدث
 finishLogin().finally(() => { route(); pullRemote().then(changed => { if (changed) route(); }).catch(() => {}); });
