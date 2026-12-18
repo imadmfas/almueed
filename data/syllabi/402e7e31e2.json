@@ -1,0 +1,656 @@
+{
+"id": "402e7e31e2",
+"alias": [
+"5f751b0159"
+],
+"university": "كلية الوركاء الجامعة",
+"college": "كلية الوركاء الجامعة",
+"department": "علوم التحليلات المرضية",
+"year": "2026-2027",
+"courses": [
+{
+"name": "اساسيات المناعة",
+"nameEn": "",
+"code": "Path 203",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "8d70dc2e-9248-5bc1-a7d0-a22a53656502",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%B1_%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A_1_%D8%B9%D9%84%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA_2.docx-2026-2027.pdf",
+"page": "83",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة في علم المناعة والمفاهيم الأس اسية",
+"k": "weekly",
+"id": "4edf13057b17",
+"x": "527d9c5193c8"
+},
+{
+"w": "2",
+"t": "الجهاز المناعي والأعضاء والأنسجة اللمفاوية",
+"k": "weekly",
+"id": "97f5a4e7cce0",
+"x": "6e4a62ff6d6b"
+},
+{
+"w": "3",
+"t": "المناعة الفطرية ) y Innate Immunit (",
+"k": "weekly",
+"id": "1f0600895dce",
+"x": "daf0fc08d6b0"
+},
+{
+"w": "4",
+"t": "المناعة المكتسبة ( Adaptive ) Immunity",
+"k": "weekly",
+"id": "7ed11ad37c2c",
+"x": "b59365d01988"
+},
+{
+"w": "5",
+"t": "الخاليا المناعية ووظائفها",
+"k": "weekly",
+"id": "fb5f56a78802",
+"x": "29dd68658733"
+},
+{
+"w": "6",
+"t": "المستضدات ) Antigens )",
+"k": "weekly",
+"id": "d26563e7402a",
+"x": "7e24081ccb96"
+},
+{
+"w": "7",
+"t": "الاستجابة المناعية الخلطية والخلوية",
+"k": "weekly",
+"id": "db6faf140eb3",
+"x": "d659f7ef3f87"
+},
+{
+"w": "8",
+"t": "نظام المتممة ( Complement ) System",
+"k": "weekly",
+"id": "c1dfb5d8bcba",
+"x": "4c20af2bfe6f"
+},
+{
+"w": "10",
+"t": "فرط الحساسية ( Hypersensitivity (",
+"k": "weekly",
+"id": "fcc840c9c688",
+"x": "25757291e4f2"
+},
+{
+"w": "11",
+"t": "فرط الحساسية ( nsitivity Hyperse )",
+"k": "weekly",
+"id": "9afdd36bc4a4",
+"x": "6222d124cfea"
+},
+{
+"w": "12",
+"t": "أمراض المناعة الذاتية ( Autoimmunity )",
+"k": "weekly",
+"id": "69b0d877de1e",
+"x": "fc5337cd369f"
+},
+{
+"w": "13",
+"t": "نقص المناعة ( Immunodeficiency )",
+"k": "weekly",
+"id": "7d26e54ceca4",
+"x": "5784ba1673cd"
+},
+{
+"w": "14",
+"t": "المناعة ضد البكت ريا والفيروسات والطفيليات والفطريات",
+"k": "weekly",
+"id": "b3285462a430",
+"x": "abb8cce93d10"
+}
+]
+},
+{
+"name": "بكتريا طبية",
+"nameEn": "",
+"code": "Path 202",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "e89b01c8-72e4-5eea-b008-2df6216e92ea",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%B1_%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A_1_%D8%B9%D9%84%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA_2.docx-2026-2027.pdf",
+"page": "66",
+"weeks": [
+{
+"w": "1",
+"t": "ft Medical bacterial terminology ft Specimen management ft General concepts for specimen collection and handling ft Appropriate collection techniques ft Specimen transport ft Specimen preservation ft Specimen storage labeling ft Specimen requisition.",
+"k": "weekly",
+"id": "d0d7caf36d8a",
+"x": "f6cd77aaf467"
+},
+{
+"w": "3",
+"t": "Infection of Digestive System part 1 ft Anatomy ft Normal flora of digestive system ft Gastrointestinal tract diseases ft THE Vibrios ft Vibrio cholerae Enterotoxin ft Diagnostic Laboratory Tests and Treatment ft Salmonella ft Pathogenesis and Clinical Findings ft Diagnostic Laboratory Tests and Treatment",
+"k": "weekly",
+"id": "a57e79e1fd63",
+"x": "5218b4268293"
+},
+{
+"w": "4",
+"t": "Infection of Digestive System part 2 ft THE SHIGELLAE ft Morphology and Identification ft Pathogenesis and Pathology ft Diagnostic Laboratory Tests and treatment ft Escherishia coli ft E coli–associated diarrheal diseases ft Helicobacter pylori ft Morphology and Identification ft Pathogenesis and Pathology ft Diagnostic Laboratory Tests ft Campylobacter jejuni ft Morphology and Identification ft Pathogenesis and Pathology ft Diagnostic Laboratory Tests",
+"k": "weekly",
+"id": "6fa6a0d6bc82",
+"x": "05efe2b112fe"
+},
+{
+"w": "5",
+"t": "ft Respiratory Tract (R.T) ft ANATOMY ft Normal Microbiota of the Respiratory System",
+"k": "weekly",
+"id": "2a4dbd846af1",
+"x": "2a5d1889bd57"
+},
+{
+"w": "6",
+"t": "ft MYCOBACTERIUM TUBERCULOSIS ft Pathogenesis ft Primary Route of Transmission ft Specimen collection and transport ft Antimicrobial susceptibility testing and therapy",
+"k": "weekly",
+"id": "ce9932942e8b",
+"x": "1b9856617a4d"
+},
+{
+"w": "7",
+"t": "ft Pathology ft Laboratory diagnosi1s ft Morphology and Identification ft Antimicrobial susceptibilities",
+"k": "weekly",
+"id": "de6b2df8a223",
+"x": "6198f3ad5293"
+},
+{
+"w": "8",
+"t": "ft Staphylococci ft Virulence factor ft Pathogenesis ft Morphology and identification ft Diagnostic Laboratory Tests ft Susceptibility Testing ft Bordetella pertussis ft Pathogenesis ft Morphology and Identification ft Diagnostic Laboratory Tests ft Treatment",
+"k": "weekly",
+"id": "9736e17b34f2",
+"x": "8038738756fb"
+},
+{
+"w": "9",
+"t": "ft Streptococcus pneumoniae ft Klebsiella pneumoniae ft Legionella pneumophila ft",
+"k": "weekly",
+"id": "590bde22ac2c",
+"x": "75b9d3881953"
+},
+{
+"w": "10",
+"t": "ft Skin, Soft Tissue, and Wound Infections ft Anatomy of the skin ft Resident Microbial Flora of the Skin ft SKIN AND SOFT TISSUE INFECTIONS ft INFECTIONS OF THE EPIDERMIS AND DERMIS ft INFECTIONS OF THE SUBCUTANEOUS TISSUES ft INFECTIONS OF THE MUSCLE FASCIA AND MUSCLES",
+"k": "weekly",
+"id": "aad302c0b443",
+"x": "1913200f1eda"
+},
+{
+"w": "11",
+"t": "ft WOUND INFECTIONS( postoperative, bite and burn wounds) ft LABORATORY DIAGNOSTIC PROCEDURES INFECTIONS OF THE EPIDERMIS",
+"k": "weekly",
+"id": "70f26ad5af0b",
+"x": "d97d5116a47d"
+},
+{
+"w": "12",
+"t": "ft Genital Tract Infections ft RESIDENT MICROBIAL FLORA ft SEXUALLY TRANSMITTED DISEASES AND OTHER GENITAL TRACT INFECTIONS ft GENITAL TRACT INFECTIONS ft LABORATORY DIAGNOSIS OF GENITAL TRACT INFECTIONS LOWER GENITAL TRACT INFECTIONS ft Urethritis, Cervicitis, and Vaginitis ft Neisseria gonorrhea",
+"k": "weekly",
+"id": "81a00c4292ec",
+"x": "36223d2fd4e9"
+},
+{
+"w": "14",
+"t": "ft Infection of central nervous system ft ANATOMY ft Cerebrospinal Fluid ft ROUTES OF INFECTION ft DISEASES OF THE CENTRAL NERVOUS SYSTEM ft Meningitis ft Pathogenesis ft Clinical Manifestations. ft ENCEPHALITIS/MENINGOENCEPHALIT IS ft LABORATORY DIAGNOSIS OF CENTRAL NERVOUS SYSTEM INFECTIONS ft Direct Detection of Etiologic Agents ft Haemophilus influenzae and Neisseria meningitides",
+"k": "weekly",
+"id": "5c0dd70a0f03",
+"x": "ada4b4d443f1"
+}
+]
+},
+{
+"name": "تحضيرات مختبرية",
+"nameEn": "",
+"code": "Path 204",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "468c5057-b1f7-5d04-aa81-4365bbd1f98c",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%B1_%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A_1_%D8%B9%D9%84%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA_2.docx-2026-2027.pdf",
+"page": "74",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة في التحضيرات المختبرية والسالمة المختبرية",
+"k": "weekly",
+"id": "44d811982c56",
+"x": "94a5ee5ce0d6"
+},
+{
+"w": "2",
+"t": "الأدوات والأجهزة المختبرية وطرق .استخدامها",
+"k": "weekly",
+"id": "276f36eabd74",
+"x": "f51476b79514"
+},
+{
+"w": "3",
+"t": "نمو البكتيريا واستقالبها",
+"k": "weekly",
+"id": "267fbc47e9c3",
+"x": "f92d03495e63"
+},
+{
+"w": "4",
+"t": "وحدات القياس والحسابات المختبرية وتحضير المحاليل",
+"k": "weekly",
+"id": "a9bc218b5ac6",
+"x": "023583fa8322"
+},
+{
+"w": "5",
+"t": "ا لمحاليل المنظمة ( Buffers ) ودرجة الحموضة) pH (",
+"k": "weekly",
+"id": "a2d7c973055f",
+"x": "8c056337f4a9"
+},
+{
+"w": "6",
+"t": "جمع العينات المختبرية .وطرق حفظها ونقلها",
+"k": "weekly",
+"id": "4c32753ae2a8",
+"x": "14b656e96b99"
+},
+{
+"w": "7",
+"t": "تحضير الأوساط الزرعية وطرق تعقيمها",
+"k": "weekly",
+"id": "1f2aa6188057",
+"x": "94b43f5463b8"
+},
+{
+"w": "8",
+"t": "طرق الزرع والعزل الميكروبي الأساسية",
+"k": "weekly",
+"id": "8f5de74c4d8f",
+"x": "d27a1cea776c"
+},
+{
+"w": "9",
+"t": "لتثبيت وتحضير العينات .للفحص المجهري",
+"k": "weekly",
+"id": "e135dac83cc6",
+"x": "c863a502c1dd"
+},
+{
+"w": "10",
+"t": "تحضير الشرائح المجهرية .وطرق صبغها",
+"k": "weekly",
+"id": "e94b99a31f0a",
+"x": "4de505db7f62"
+},
+{
+"w": "11",
+"t": "الصبغات المختبرية .الأساسية وتطبيقاتها",
+"k": "weekly",
+"id": "a320864ed52b",
+"x": "270dc2094074"
+},
+{
+"w": "12",
+"t": "تحضير عينات الدم .والفحوصات الأساسية",
+"k": "weekly",
+"id": "31b9de8edc93",
+"x": "745884aada0d"
+},
+{
+"w": "13",
+"t": "تحضير عينات البول .والبراز للفحص المختبري",
+"k": "weekly",
+"id": "5df6cb50b8c8",
+"x": "2b848cac6a87"
+},
+{
+"w": "14",
+"t": "ت حضير العينات النسيجية .والخلوية بصورة أساسية",
+"k": "weekly",
+"id": "18f793ec7877",
+"x": "0d3faa906d21"
+}
+]
+},
+{
+"name": "جرائم البعث",
+"nameEn": "",
+"code": "UOB 205",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "595c8a65-6ccf-5b16-b293-22bfbd05d799",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%B1_%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A_1_%D8%B9%D9%84%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA_2.docx-2026-2027.pdf",
+"page": "87",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة عن نظام البعث في العراق والخلفية التاريخية والسياسية",
+"k": "weekly",
+"id": "0cb6cc0a7105",
+"x": "b7f832b62849"
+},
+{
+"w": "2",
+"t": "مفهوم الجرائم ضد الإنسانية والإبادة الجماعية والجرائم الدولية",
+"k": "weekly",
+"id": "21d12a25bdf6",
+"x": "2c117fb88c4d"
+},
+{
+"w": "3",
+"t": "القمع السياسي والاعتقالات والتعذيب والاختفاء القسري",
+"k": "weekly",
+"id": "eea6afcd054b",
+"x": "06c965e6ca07"
+},
+{
+"w": "4",
+"t": "الجرائم المرتكبة بحق الشعب الكردي والتهجير القسري",
+"k": "weekly",
+"id": "2917e90e45b4",
+"x": "fa81e0bb1e87"
+},
+{
+"w": "5",
+"t": "( حملة الأنفال1987 – 1988) وأبرز أحداثها",
+"k": "weekly",
+"id": "70d7876c02b1",
+"x": "68e3d8bd63db"
+},
+{
+"w": "6",
+"t": "مجزرة حلبجة واستخدام الأسلحة الكيميائية وآثارها الإنسانية",
+"k": "weekly",
+"id": "58ffc3310e9e",
+"x": "e1a7f20ae9e0"
+},
+{
+"w": "7",
+"t": "الجرائم المرتبطة بالحرب العراقية الإيرانية والمقابر الجماعية",
+"k": "weekly",
+"id": "e0fd608c52fb",
+"x": "1d4bbc47a1f7"
+},
+{
+"w": "8",
+"t": "أحداث عام1991 والانتفاضة الشعبانية في العراق",
+"k": "weekly",
+"id": "7a4bc471926d",
+"x": "c773e21fc469"
+},
+{
+"w": "9",
+"t": "جرائم القتل الجماعي والإعدامات والاعتداء على المعارضين",
+"k": "weekly",
+"id": "9f03460ef10c",
+"x": "47ad8a762483"
+},
+{
+"w": "10",
+"t": ":المقابر الجماعية مفهومها وأسبابها وطرق توثيقها",
+"k": "weekly",
+"id": "fb1bbd4dd018",
+"x": "ded19066d511"
+},
+{
+"w": "12",
+"t": "تجفيف الأهوار والتهجير القسري لسكان مناطق الأ هوار",
+"k": "weekly",
+"id": "3d20d77d04cf",
+"x": "4e57aa10557e"
+},
+{
+"w": "13",
+"t": "تدمير المدن والقرى والبساتين والموارد البيئية",
+"k": "weekly",
+"id": "4af27e49c519",
+"x": "497941a0ee52"
+},
+{
+"w": "14",
+"t": "استهداف العلماء ورجال الدين والأحزاب والشخصيات الوطنية",
+"k": "weekly",
+"id": "ba78038dfee6",
+"x": "b4ab44e3ccbf"
+}
+]
+},
+{
+"name": "زراعة أنسجة حيوانية",
+"nameEn": "",
+"code": "Path 209",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "f2ec9402-7c8c-5017-9ed7-7aec421d1ccb",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%B1_%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A_1_%D8%B9%D9%84%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA_2.docx-2026-2027.pdf",
+"page": "59",
+"weeks": [
+{
+"w": "1",
+"t": "مدخل عن علم الانسجة والتقنيات التي يتم اعتمادها في الفحص النسيجي",
+"k": "weekly",
+"id": "046d6f6e8e9e",
+"x": "edc88602ccc1"
+},
+{
+"w": "2",
+"t": "( الأنسجة الطالئية )الجزء الاول",
+"k": "weekly",
+"id": "6f3886bc8848",
+"x": "6dec50a3e963"
+},
+{
+"w": "3",
+"t": "الأنسجة الطالئية (الجزء2 )",
+"k": "weekly",
+"id": "f0f079725fa4",
+"x": "af6f84f3d05c"
+},
+{
+"w": "4",
+"t": "( الأنسجة الرابطة )تصنيف",
+"k": "weekly",
+"id": "c8a6f9c3e97d",
+"x": "508b0b4c4dc7"
+},
+{
+"w": "5",
+"t": "الانسجة الرابطة ال خاصة",
+"k": "weekly",
+"id": "f552a6df5d40",
+"x": "94ba3deae3b9"
+},
+{
+"w": "6",
+"t": "الانسجة الرابطة الهيكلية(الغضروف )والعظم",
+"k": "weekly",
+"id": "f4f3f505ef86",
+"x": "24acd63aa7ad"
+},
+{
+"w": "7",
+"t": "ا ألنسجة العضلية (انواع العضالت وتركيب النسيج )العضلي",
+"k": "weekly",
+"id": "2903288d5d36",
+"x": "c85f98b05cfc"
+},
+{
+"w": "8",
+"t": "الأنسجة العصبية(الجهاز العصبي المركزي )والمحيطي",
+"k": "weekly",
+"id": "8741545d482f",
+"x": "08c39b88559a"
+},
+{
+"w": "9",
+"t": "( الأنسجة اللمفاوية )الاعضاء اللمفية",
+"k": "weekly",
+"id": "14f4169db3ef",
+"x": "2a2ab736788d"
+},
+{
+"w": "10",
+"t": "الجهاز التنفسي الرئتين والاقنية )التنفسية",
+"k": "weekly",
+"id": "c082d2680448",
+"x": "3d453cf904b5"
+},
+{
+"w": "11",
+"t": "الجهاز الهضمي (الجزء1 )",
+"k": "weekly",
+"id": "d9c8b4775d3b",
+"x": "aac5ac9f8edd"
+},
+{
+"w": "12",
+"t": "الجهاز الهضمي (الجزء 2 )",
+"k": "weekly",
+"id": "567645b3f5c6",
+"x": "9b428f4da5f4"
+},
+{
+"w": "13",
+"t": "أنسجة الجهاز البولي",
+"k": "weekly",
+"id": "7af1370d93f2",
+"x": "d14a269938f0"
+},
+{
+"w": "14",
+"t": "الجهاز الت ناسلي الذكري",
+"k": "weekly",
+"id": "0504f78eedfa",
+"x": "400be42c04af"
+},
+{
+"w": "15",
+"t": "الجهاز التناسلي الأنثوي",
+"k": "weekly",
+"id": "11969d715387",
+"x": "b754392310f8"
+}
+]
+},
+{
+"name": "فسلجة بشرية",
+"nameEn": "",
+"code": "Path 200",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "4e9f1bc8-f9ec-52bd-aba9-f09c1dc1e12a",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%B1_%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A_1_%D8%B9%D9%84%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA_2.docx-2026-2027.pdf",
+"page": "78",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة عامة في علم الفسلجة والخاليا",
+"k": "weekly",
+"id": "d281ecd15288",
+"x": "1a55878ea321"
+},
+{
+"w": "2",
+"t": "الجهاز الهضمي 1",
+"k": "weekly",
+"id": "baa63218cffc",
+"x": "0043cf485dc9"
+},
+{
+"w": "4",
+"t": "الجهاز التنفسي",
+"k": "weekly",
+"id": "7e9ccd17d30f",
+"x": "75561fc89de4"
+},
+{
+"w": "5",
+"t": "الجهاز العضلي",
+"k": "weekly",
+"id": "a067c745251f",
+"x": "b81ef99fb8f2"
+},
+{
+"w": "7",
+"t": "الجهاز العصبي",
+"k": "weekly",
+"id": "884261eef8e4",
+"x": "550563966496"
+},
+{
+"w": "8",
+"t": "الغدد الصم",
+"k": "weekly",
+"id": "5ae6e3e0a4b6",
+"x": "19ebc727cfc5"
+},
+{
+"w": "9",
+"t": "الجهاز القلبي والوعائي",
+"k": "weekly",
+"id": "a96adb2db41b",
+"x": "0c245f683197"
+},
+{
+"w": "10",
+"t": "الجهاز المناعي",
+"k": "weekly",
+"id": "7fa1d1f22a80",
+"x": "0362b6d421f3"
+},
+{
+"w": "11",
+"t": "الجهاز اللحافي",
+"k": "weekly",
+"id": "6ba7dd07679f",
+"x": "fd79c042c5d7"
+},
+{
+"w": "12",
+"t": "الجهاز الهيكلي",
+"k": "weekly",
+"id": "d2e4efae9413",
+"x": "2b1f1ead570a"
+},
+{
+"w": "13",
+"t": "الجهاز البولي",
+"k": "weekly",
+"id": "73f699bdc937",
+"x": "94bf51f1adf8"
+},
+{
+"w": "14",
+"t": "الجهاز التناسلي الذكري",
+"k": "weekly",
+"id": "64c7d0e8ee33",
+"x": "bd068bd625be"
+},
+{
+"w": "15",
+"t": "الجهاز التناسلي الأنثوي",
+"k": "weekly",
+"id": "d6de11ae61ef",
+"x": "a9570b594501"
+}
+]
+}
+]
+}

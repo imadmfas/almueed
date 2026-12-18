@@ -37,6 +37,36 @@
    ]
   },
   {
+   "id": "a8768803f5",
+   "alias": [
+    "ba60b3139b"
+   ],
+   "university": "جامعة العين",
+   "college": "كلية طب الأسنان",
+   "department": "التشخيص الفمي",
+   "year": "2026-2027",
+   "courses": 3,
+   "weeks": 54,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 3,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "3",
+     "semester": "",
+     "courses": 2
+    },
+    {
+     "stage": "5",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
    "id": "d579d6bd36",
    "alias": [
     "cb9444501b"
@@ -82,6 +112,39 @@
     {
      "stage": "3",
      "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "985e78257b",
+   "alias": [
+    "1e066b0de4"
+   ],
+   "university": "كلية الوركاء الجامعة",
+   "college": "كلية الوركاء الجامعة",
+   "department": "الصيدلة",
+   "year": "2026-2027",
+   "courses": 6,
+   "weeks": 30,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 30,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 1
+    },
+    {
+     "stage": "3",
+     "semester": "1",
      "courses": 1
     }
    ]
@@ -221,6 +284,41 @@
      "stage": "2",
      "semester": "",
      "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "61e6ec65a5",
+   "alias": [
+    "f1e5f5f756"
+   ],
+   "university": "كلية المامون الجامعة",
+   "college": "كلية التربية",
+   "department": "اللغة الإنجليزية",
+   "year": "2026-2027",
+   "courses": 6,
+   "weeks": 143,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 143,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "2",
+     "semester": "",
+     "courses": 3
+    },
+    {
+     "stage": "3",
+     "semester": "",
+     "courses": 1
+    },
+    {
+     "stage": "4",
+     "semester": "",
+     "courses": 2
     }
    ]
   },
@@ -569,6 +667,31 @@
    ]
   },
   {
+   "id": "402e7e31e2",
+   "alias": [
+    "5f751b0159"
+   ],
+   "university": "كلية الوركاء الجامعة",
+   "college": "كلية الوركاء الجامعة",
+   "department": "علوم التحليلات المرضية",
+   "year": "2026-2027",
+   "courses": 6,
+   "weeks": 80,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 80,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 6
+    }
+   ]
+  },
+  {
    "id": "e8c8504597",
    "alias": [
     "b2a81a3747"
@@ -645,6 +768,51 @@
    ]
   },
   {
+   "id": "6c2934ce63",
+   "alias": [
+    "6148a48c74"
+   ],
+   "university": "جامعة العين",
+   "college": "كلية طب الأسنان",
+   "department": "فرع الجراحة",
+   "year": "2026-2027",
+   "courses": 7,
+   "weeks": 137,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 7,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 1
+    },
+    {
+     "stage": "2",
+     "semester": "",
+     "courses": 1
+    },
+    {
+     "stage": "3",
+     "semester": "",
+     "courses": 1
+    },
+    {
+     "stage": "4",
+     "semester": "",
+     "courses": 3
+    },
+    {
+     "stage": "5",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
    "id": "f61676a7a3",
    "alias": [
     "fec5654b81"
@@ -653,17 +821,157 @@
    "college": "كلية طب الأسنان",
    "department": "فرع العلوم الأساسية",
    "year": "2026-2027",
-   "courses": 1,
-   "weeks": 30,
+   "courses": 3,
+   "weeks": 114,
    "lessons": 1,
    "explained": 9,
-   "slots": 30,
+   "slots": 74,
    "systems": [
     "annual"
    ],
    "periods": [
     {
      "stage": "1",
+     "semester": "",
+     "courses": 3
+    }
+   ]
+  },
+  {
+   "id": "6d674824a4",
+   "alias": [
+    "57ed9c48ef"
+   ],
+   "university": "جامعة العين",
+   "college": "كلية طب الأسنان",
+   "department": "فرع العلوم الطبية الأساسية",
+   "year": "2026-2027",
+   "courses": 7,
+   "weeks": 274,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 7,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 2
+    },
+    {
+     "stage": "2",
+     "semester": "",
+     "courses": 3
+    },
+    {
+     "stage": "3",
+     "semester": "",
+     "courses": 2
+    }
+   ]
+  },
+  {
+   "id": "de50d1ae80",
+   "alias": [
+    "940171799c"
+   ],
+   "university": "جامعة العين",
+   "college": "كلية طب الأسنان",
+   "department": "فرع المعالجة",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 48,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 1,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "7da8b6b427",
+   "alias": [
+    "45730745ae"
+   ],
+   "university": "كلية الصفوة الجامعة",
+   "college": "كلية طب الأسنان",
+   "department": "فرع تقويم الأسنان",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 15,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 15,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "43bb0ef414",
+   "alias": [
+    "028dcd0c1e"
+   ],
+   "university": "جامعة الكفيل",
+   "college": "كلية طب الأسنان",
+   "department": "فرع جراحة الفم والتشخيص الفمي",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 45,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 30,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "2",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "267abcfeb8",
+   "alias": [
+    "cefd530150"
+   ],
+   "university": "جامعة العين",
+   "college": "كلية طب الأسنان",
+   "department": "فرع صناعة الأسنان",
+   "year": "2026-2027",
+   "courses": 2,
+   "weeks": 60,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 2,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "2",
+     "semester": "",
+     "courses": 1
+    },
+    {
+     "stage": "3",
      "semester": "",
      "courses": 1
     }

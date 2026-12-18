@@ -9,6 +9,622 @@
 "year": "2026-2027",
 "courses": [
 {
+"name": "الأحياء الطبية",
+"nameEn": "",
+"code": "108BL",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "5c60ba7e-3e07-59a7-a7b3-8fc5ef8b9a05",
+"period": "",
+"source": "https://dentistry.dep.alsafwa.edu.iq/wp-content/uploads/2026/11/%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%B1-%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D8%AF%D9%85%D8%AC.pdf",
+"page": "31",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory safety",
+"k": "practical",
+"id": "f2f574252987",
+"x": "ec66931af395"
+},
+{
+"w": "2",
+"t": "Microscope",
+"k": "practical",
+"id": "7bc19fb58b21",
+"x": "154771565060"
+},
+{
+"w": "2",
+"t": "Bacteriology",
+"k": "theoretical",
+"id": "baf4f5ad5647",
+"x": "c265f9d4bc3a"
+},
+{
+"w": "3",
+"t": "Human Genetics (part 1)",
+"k": "theoretical",
+"id": "7b4e9c29fc24",
+"x": "270743721e70"
+},
+{
+"w": "3",
+"t": "Types of animal cells",
+"k": "practical",
+"id": "f4775f856106",
+"x": "e9617c0a40c0"
+},
+{
+"w": "4",
+"t": "Human Genetics (part 2)",
+"k": "theoretical",
+"id": "5aa332735b0c",
+"x": "112d195d5b77"
+},
+{
+"w": "4",
+"t": "Bacteriology",
+"k": "practical",
+"id": "9e64319287b1",
+"x": "27f700268e1a"
+},
+{
+"w": "5",
+"t": "Simple epithelial cells",
+"k": "practical",
+"id": "860be68513d3",
+"x": "9a331c83dca7"
+},
+{
+"w": "5",
+"t": "Immunity",
+"k": "theoretical",
+"id": "f15d8948d1fd",
+"x": "d25d484f60a2"
+},
+{
+"w": "6",
+"t": "Stratified epithelial cell",
+"k": "practical",
+"id": "0fdb05029663",
+"x": "ae3d75551a50"
+},
+{
+"w": "6",
+"t": "Cell structure",
+"k": "theoretical",
+"id": "9c3d7d40889e",
+"x": "c7443e4b220d"
+},
+{
+"w": "7",
+"t": "Elements of connective tissue",
+"k": "practical",
+"id": "b5b65374f0b1",
+"x": "e2c79afce591"
+},
+{
+"w": "7",
+"t": "Cell organelle",
+"k": "theoretical",
+"id": "d635961115c1",
+"x": "a4f5cd0e2145"
+},
+{
+"w": "8",
+"t": "Epithelial tissue",
+"k": "theoretical",
+"id": "4e2de0a7fac1",
+"x": "ff0d64028313"
+},
+{
+"w": "8",
+"t": "Proper connective tissue",
+"k": "practical",
+"id": "626c568327fb",
+"x": "567086ace476"
+},
+{
+"w": "9",
+"t": "Glandular tissue",
+"k": "theoretical",
+"id": "9781d1eff670",
+"x": "f91e1abed95a"
+},
+{
+"w": "9",
+"t": "Specialized connective tissue Bone",
+"k": "practical",
+"id": "c67d7d9c15b9",
+"x": "b9c5c2a170c4"
+},
+{
+"w": "10",
+"t": "Specialized connective tissue Cartilage",
+"k": "practical",
+"id": "4f4990ce33b6",
+"x": "d57902a6d0f6"
+},
+{
+"w": "10",
+"t": "Proper connective tissue",
+"k": "theoretical",
+"id": "a8dc14ea1092",
+"x": "372fd27c0012"
+},
+{
+"w": "11",
+"t": "Specialized connective tissue Blood",
+"k": "practical",
+"id": "3b99875385bf",
+"x": "d1b12dd233b8"
+},
+{
+"w": "11",
+"t": "Specialized connective tissue",
+"k": "theoretical",
+"id": "c40dff4f56b7",
+"x": "016aab2f316f"
+},
+{
+"w": "12",
+"t": "Glandular tissue Part 1",
+"k": "practical",
+"id": "cf815542a38c",
+"x": "b8f220783da0"
+},
+{
+"w": "12",
+"t": "Muscular tissue",
+"k": "theoretical",
+"id": "e7dd1190af17",
+"x": "a887a5d1c130"
+},
+{
+"w": "13",
+"t": "Nervous tissue",
+"k": "theoretical",
+"id": "0bf909750ba4",
+"x": "b210a760c813"
+},
+{
+"w": "13",
+"t": "Glandular tissue Part 2",
+"k": "practical",
+"id": "45f27ec5355b",
+"x": "ca3d290951cf"
+},
+{
+"w": "14",
+"t": "Muscular tissue",
+"k": "practical",
+"id": "483cf60445e4",
+"x": "db3e81721111"
+},
+{
+"w": "14",
+"t": "Stem cells",
+"k": "theoretical",
+"id": "855481a1d57c",
+"x": "bbb133c7440c"
+},
+{
+"w": "15",
+"t": "Nervous tissue",
+"k": "practical",
+"id": "7515012410fe",
+"x": "cf06e0202f14"
+},
+{
+"w": "16",
+"t": "Transport across cell membrane",
+"k": "theoretical",
+"id": "1e364aeee010",
+"x": "8b12e695627e"
+},
+{
+"w": "16",
+"t": "Entamoeba spp",
+"k": "practical",
+"id": "8089da339e23",
+"x": "61729efe7d78"
+},
+{
+"w": "17",
+"t": "Cellular metabolism",
+"k": "theoretical",
+"id": "a87a94097d2e",
+"x": "755e49fcd579"
+},
+{
+"w": "17",
+"t": "Giardia lambelia and Trichmonas spp",
+"k": "practical",
+"id": "ffb2866dae8c",
+"x": "d7319acfcc61"
+},
+{
+"w": "18",
+"t": "Cell division(mitosis)",
+"k": "theoretical",
+"id": "ddf52aae0693",
+"x": "5130a69253c7"
+},
+{
+"w": "18",
+"t": "Leishmania sp",
+"k": "practical",
+"id": "eb4986f7e20c",
+"x": "fe1d6b645976"
+},
+{
+"w": "19",
+"t": "Trypanosoma spp",
+"k": "practical",
+"id": "130a60ab33e8",
+"x": "1c7eebebae34"
+},
+{
+"w": "19",
+"t": "Cell division (meiosis)",
+"k": "theoretical",
+"id": "f6d1a6d097b2",
+"x": "b943af861c57"
+},
+{
+"w": "20",
+"t": "Cellular interaction (stable interaction)",
+"k": "theoretical",
+"id": "4bd550905be2",
+"x": "cfb31d1cf8b0"
+},
+{
+"w": "20",
+"t": "Plasmodium spp",
+"k": "practical",
+"id": "a48c388a9200",
+"x": "deeb68e25833"
+},
+{
+"w": "21",
+"t": "Cellular interaction (transient interaction)",
+"k": "theoretical",
+"id": "31965bec737b",
+"x": "afd0c142a1df"
+},
+{
+"w": "21",
+"t": "Balantidium spp",
+"k": "practical",
+"id": "6e6611609b21",
+"x": "fb371295836e"
+},
+{
+"w": "22",
+"t": "Faciola hepatica",
+"k": "practical",
+"id": "9cebe84779d6",
+"x": "08672217f5c9"
+},
+{
+"w": "22",
+"t": "Introduction to biotechnology",
+"k": "theoretical",
+"id": "b26c941cc6aa",
+"x": "11c0d9d418f2"
+},
+{
+"w": "23",
+"t": "Introduction to parasitology",
+"k": "theoretical",
+"id": "bca853e3a7ed",
+"x": "02eef3aba55a"
+},
+{
+"w": "23",
+"t": "Schistosoma spp",
+"k": "practical",
+"id": "fdcf244ea091",
+"x": "38c2dea5908b"
+},
+{
+"w": "24",
+"t": "Protozoa: sarcodina",
+"k": "theoretical",
+"id": "8ee8e8753e1e",
+"x": "e37d77bbadc5"
+},
+{
+"w": "24",
+"t": "Echinococcus granulosus",
+"k": "practical",
+"id": "acfbd5fecb8a",
+"x": "8960f2b246d1"
+},
+{
+"w": "25",
+"t": "Protozoa: flagellata",
+"k": "theoretical",
+"id": "4432598096f3",
+"x": "4704ca2381a4"
+},
+{
+"w": "25",
+"t": "Taenia saginata",
+"k": "practical",
+"id": "5ee08421a1e4",
+"x": "d6f1b1f90104"
+},
+{
+"w": "26",
+"t": "Protozoa: ciliataand sporozoa",
+"k": "theoretical",
+"id": "43925ff7896d",
+"x": "84fce518f6a6"
+},
+{
+"w": "26",
+"t": "Taenia solium",
+"k": "practical",
+"id": "6c9e1447a250",
+"x": "31c1c7fdd0fe"
+},
+{
+"w": "27",
+"t": "Ancylstoma spp",
+"k": "practical",
+"id": "56a490353a75",
+"x": "6cff2ca46226"
+},
+{
+"w": "27",
+"t": "Platyhelminthes: trematoda",
+"k": "theoretical",
+"id": "f769e0c4fdee",
+"x": "bb590f00591d"
+},
+{
+"w": "28",
+"t": "Platyhelminthes: cestoda",
+"k": "theoretical",
+"id": "8ac3db4f3f8c",
+"x": "8ff8759603d1"
+},
+{
+"w": "28",
+"t": "Ascaris spp",
+"k": "practical",
+"id": "a43c3757945c",
+"x": "f3055d0e572e"
+},
+{
+"w": "29",
+"t": "Nematoda",
+"k": "theoretical",
+"id": "43a01bda8b68",
+"x": "c6c7e960d66e"
+},
+{
+"w": "29",
+"t": "Enterobius vermicularis",
+"k": "practical",
+"id": "b91ff7afbbaa",
+"x": "676e84a1c4fb"
+}
+]
+},
+{
+"name": "الفيزياء الطبية",
+"nameEn": "",
+"code": "MP104",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "b9eb17b4-1ecb-57f0-a2d7-5cda5f9acdf7",
+"period": "",
+"source": "https://dentistry.dep.alsafwa.edu.iq/wp-content/uploads/2026/11/%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%B1-%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D8%AF%D9%85%D8%AC.pdf",
+"page": "27",
+"weeks": [
+{
+"w": "1–2",
+"t": "Terminology Terms: Medical Physics, physical medicine, Physical therapy, Health Physics, Radiological Physics, clinical physics. Modeling, Accuracy, Precision, False Positive, False Negative.",
+"k": "theoretical",
+"id": "783412044727",
+"x": "1d5122f8156f"
+},
+{
+"w": "1–2",
+"t": "Guidelines of Medical Physics Lab and Rules must be obeyed by the students Graphing Techniques",
+"k": "practical",
+"id": "f2fdbcb70c63",
+"x": "e54a762922a8"
+},
+{
+"w": "3–4",
+"t": "Ohm’s law: - verify ohm’s law - to find the value of different values of resistance",
+"k": "practical",
+"id": "425309333c48",
+"x": "9ca4f187a521"
+},
+{
+"w": "3–4",
+"t": "Force on &in body: Static forces :( type of levers with medical examples). Dynamic forces (Centrifuge",
+"k": "theoretical",
+"id": "ff0f85d08e24",
+"x": "312516e2ec52"
+},
+{
+"w": "5–6",
+"t": "Physics of the skeleton: Bones:(Function of bones, Composition of bone, bone remodeling, compact and trabecular bone) Stress-strain curve :( compressive and tensile stress, young modulus). Bone joints :( Synovial fluid, coefficient of a joint).",
+"k": "theoretical",
+"id": "0ef6316ee06c",
+"x": "2de1ffd05e2a"
+},
+{
+"w": "5–6",
+"t": "Semiconductors (junction diode): To determine the characteristics of the semiconductors Comparison between omic and non-omic resistance",
+"k": "practical",
+"id": "23135085fb87",
+"x": "f293e95eab59"
+},
+{
+"w": "7–8",
+"t": "Cathode Ray Oscilloscope - Measurement of deflection sensitivity of D. C. voltage. - Measurement of deflection sensitivity of A. C. voltage",
+"k": "practical",
+"id": "4b702ed99f6b",
+"x": "2f9b797db4d3"
+},
+{
+"w": "7–8",
+"t": "Heat and cold in medicine: Physical basis of heat and temperature, Temperature scales, Converting Temperatures, Temperature in Dentistry, Thermal expansion, (Linear, Area, Volume Thermal Expansion), Thermometry, Heat therapy, Thermography, Cold in medicine and cryosurgery. Thermal conductivity.",
+"k": "theoretical",
+"id": "b74832c6c5dc",
+"x": "77e25fff003f"
+},
+{
+"w": "9–10",
+"t": "The focal length of convex lens: -Rough value of focal length of different convex lenses, -A graphical method of measuring of focal length, Comparison between these methods and the given value.",
+"k": "practical",
+"id": "0b6b0dc5e129",
+"x": "21df6f3a8fe4"
+},
+{
+"w": "9–10",
+"t": "Energy, work and power of the body: First law of thermodynamic. Energy change in the body (Met, Basal metabolic rate (BMR). Work and power. Efficiency heat losses from the body. Anaerobic phase and aerobic phase. Hypothalamus (body's thermostat). Heat lost by (radiation, convection, evaporation of sweat and respiration).",
+"k": "theoretical",
+"id": "23de6373439a",
+"x": "50c7c678cf4d"
+},
+{
+"w": "11–12",
+"t": "Pressure Definition, absolute pressure, gauge pressure, negative pressure, unit of pressure. Measurement of pressure in the body (Manometer). Pressure inside the skull. Eye pressure. Pressure in the skeleton. Pressure in the urinary bladder. Boyle’s law: (pressure while diving). HOT (hyperbaric oxygen therapy).",
+"k": "theoretical",
+"id": "4a97b770e70a",
+"x": "81d81fc7018c"
+},
+{
+"w": "11–12",
+"t": "Hook's law: -To verify Hook's law and determine the force constant of the spring. -To determine the work done by stretching the spring.",
+"k": "practical",
+"id": "6449b6c944de",
+"x": "d29d14130ca5"
+},
+{
+"w": "13–14",
+"t": "Focal length of concave mirror: - Locating the radius of curvature - Determining the focal length",
+"k": "practical",
+"id": "129d9db4918c",
+"x": "15a3d2c8d55c"
+},
+{
+"w": "13–14",
+"t": "Electricity within the body: Electrical potential of nerves (resting potential, action potential in myelinated and unmyelinated nerves) Electromyogram (EMG). Electrical potential in the heart (electrocardiogram ECG). Electroencephalogram (EEG)",
+"k": "theoretical",
+"id": "eddd87af2faa",
+"x": "e38114277008"
+},
+{
+"w": "15–16",
+"t": "Sound in medicine: Properties of sound. Stethoscope (including heart sound). mechanism of hearing",
+"k": "theoretical",
+"id": "8066c0f428e8",
+"x": "2f2bec6002cf"
+},
+{
+"w": "17–18",
+"t": "Ultrasound (A-scan, B-scan, M-scan and Doppler effect). Physiological effect of ultrasound in therapy",
+"k": "theoretical",
+"id": "2c33fe3a47fb",
+"x": "437201ffbf2c"
+},
+{
+"w": "17–18",
+"t": "Boyle’s law: -To verify Boyle's law - To measure the pressure of the atmosphere",
+"k": "practical",
+"id": "3f95b8274eca",
+"x": "7f27e068338a"
+},
+{
+"w": "19–20",
+"t": "Inverse Square law: - To verify the inverse square law - Radiation shielding by different thicknesses of a certain material",
+"k": "practical",
+"id": "22b2d63856e1",
+"x": "d0b442a777dd"
+},
+{
+"w": "19–20",
+"t": "Light in medicine: Light nature, Planck Equation, (Reflection, Refraction and Absorption of Light, Properties of light), Diffuse reflection, Specular reflection, Phototherapy, Application of ultraviolet and infrared light in medicine, Tanning and Skin Cancer",
+"k": "theoretical",
+"id": "4677f01aacf1",
+"x": "4fea95450da0"
+},
+{
+"w": "21–22",
+"t": "Laser in medicine. What is laser? Application of laser in medicine Atomic Transitions, Population inversion, Laser Typical Characteristics, General Applications of Laser, Laser Dental Applications, reshape gum tissue, Laser aided teeth whitening, Laser Drill.",
+"k": "theoretical",
+"id": "78f00f5f30b9",
+"x": "18ebf6fa1973"
+},
+{
+"w": "21–22",
+"t": "Viscosity of a liquid - To determine the viscosity of a medium using a small sphere falls with a constant terminal velocity. - To verify Stokes' law",
+"k": "practical",
+"id": "e568ce387d5c",
+"x": "f572f3620b6f"
+},
+{
+"w": "23–24",
+"t": "Physics of eye and vision: Focusing element of the eye (cornea, lens). Element of the eye (pupil, aqueous humor, vitreous humor, sclera). Visual acuity, Snellen chart, optical density.",
+"k": "theoretical",
+"id": "7eecd6e23ee0",
+"x": "0e95e063951f"
+},
+{
+"w": "23–24",
+"t": "Velocity of the sound - To measure the velocity of the sound by using a resonance tube, closed at one end, at room temperature. - Calculated the theoretical and practical values of the velocity of sound and comparing between them.",
+"k": "practical",
+"id": "ba252ab57dc9",
+"x": "b11fc3ff213e"
+},
+{
+"w": "25–26",
+"t": "The focal length of a converging lens - To determine the focal length of a converging lens by lens displacement method using conjugate foci. - To calculate curvature value of this converging lens",
+"k": "practical",
+"id": "110b3e64435e",
+"x": "af51795c5609"
+},
+{
+"w": "25–26",
+"t": "Physics of diagnostic X ray: Properties of X-ray, production of X- ray. Absorption of X-ray, contrast media-ray image (penumbra, grid, and intensifying screens). Radiation to patients from X-ray (filters).",
+"k": "theoretical",
+"id": "66e70a5968ca",
+"x": "75d43f45d03e"
+},
+{
+"w": "27–28",
+"t": "Simple Pendulum -To determine the periodic time and its variation with the length of the pendulum -To calculate the acceleration of free fall",
+"k": "practical",
+"id": "5a6b1bf1700f",
+"x": "aec7a5d3e9d3"
+},
+{
+"w": "27–28",
+"t": "Physics of nuclear medicine: Radioactivity decay, half-life, units. Basic instrumentation and its medical application (GM tube, Photomultiplier tube, scintillation detector, solid state detector). Therapy with radioactivity. Radiation doses in nuclear medicine.",
+"k": "theoretical",
+"id": "827447e9bed8",
+"x": "54108a9741a1"
+},
+{
+"w": "29–30",
+"t": "Physics of radiation therapy: The dose units (Rad and Gray). Principles of radiation therapy. Brach therapy, quality factor (QF).",
+"k": "theoretical",
+"id": "991072fea3bb",
+"x": "33ec6d965007"
+}
+]
+},
+{
 "name": "الكيمياء الطبية",
 "nameEn": "",
 "code": "106CH",

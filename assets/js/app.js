@@ -1,13 +1,13 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797615034';
-import { initShell, settingsView } from './shell.js?v=1797615034';
-import { upgradeIcons, icon, art } from './icons.js?v=1797615034';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797615034';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797615034';
-import * as ret from './retrieval.js?v=1797615034';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1797615034';
-import { initNational, nationalRoute } from './national.js?v=1797615034';
-import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797615034';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797625686';
+import { initShell, settingsView } from './shell.js?v=1797625686';
+import { upgradeIcons, icon, art } from './icons.js?v=1797625686';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797625686';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797625686';
+import * as ret from './retrieval.js?v=1797625686';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1797625686';
+import { initNational, nationalRoute } from './national.js?v=1797625686';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797625686';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';

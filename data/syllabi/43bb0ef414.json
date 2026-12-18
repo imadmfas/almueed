@@ -1,0 +1,341 @@
+{
+"id": "43bb0ef414",
+"alias": [
+"028dcd0c1e"
+],
+"university": "جامعة الكفيل",
+"college": "كلية طب الأسنان",
+"department": "فرع جراحة الفم والتشخيص الفمي",
+"year": "2026-2027",
+"courses": [
+{
+"name": "General anatomy",
+"nameEn": "General anatomy",
+"code": "DNK2-GA",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "63c3d67e-c5b9-5e24-a5be-563649a2a13e",
+"period": "",
+"source": "https://en.alkafeel.edu.iq/public/en/save_file/files/eb4773302bffd19b274d9e500d420fe6_.pdf",
+"page": "23",
+"weeks": [
+{
+"w": "1",
+"t": "Nasal cavity and paranasal sinus",
+"k": "theoretical",
+"id": "ba115043a18c",
+"x": "5c8141ee136f"
+},
+{
+"w": "1",
+"t": "Nasal cavity and paranasal sinus",
+"k": "practical",
+"id": "bfbabd941222",
+"x": "56a7a39da096"
+},
+{
+"w": "2",
+"t": "The orbit",
+"k": "theoretical",
+"id": "07353da234bb",
+"x": "36ab376f78ee"
+},
+{
+"w": "2",
+"t": "The orbit",
+"k": "practical",
+"id": "a8989f982ebe",
+"x": "f180d97d4bef"
+},
+{
+"w": "3",
+"t": "The air",
+"k": "practical",
+"id": "2e8b23e88c85",
+"x": "9459367b22c0"
+},
+{
+"w": "3",
+"t": "The air",
+"k": "theoretical",
+"id": "d52374744086",
+"x": "39098a5d74be"
+},
+{
+"w": "4",
+"t": "The cranial fossa",
+"k": "theoretical",
+"id": "500384341ccd",
+"x": "afb64a0f596e"
+},
+{
+"w": "4",
+"t": "The cranial fossa",
+"k": "practical",
+"id": "53233f279013",
+"x": "ab8cb65a103b"
+},
+{
+"w": "5",
+"t": "The brain",
+"k": "theoretical",
+"id": "97cceaf4b881",
+"x": "473201f8ed9e"
+},
+{
+"w": "5",
+"t": "The brain",
+"k": "practical",
+"id": "aa024132b2a2",
+"x": "d74323a0efa9"
+},
+{
+"w": "6",
+"t": "The cranial nerve",
+"k": "practical",
+"id": "5949e614f23b",
+"x": "aff29935efeb"
+},
+{
+"w": "6",
+"t": "The cranial nerve",
+"k": "theoretical",
+"id": "e402e8bb6fa9",
+"x": "4e6d7101f174"
+},
+{
+"w": "7",
+"t": "The base of the skull",
+"k": "practical",
+"id": "4207cfb12f7b",
+"x": "a725a5f88822"
+},
+{
+"w": "7",
+"t": "The base of the skull",
+"k": "theoretical",
+"id": "f53b35176761",
+"x": "2712ed982d07"
+},
+{
+"w": "8",
+"t": "Temperal and infratemperal fossa",
+"k": "theoretical",
+"id": "26420275de91",
+"x": "3e9e90c9d9ac"
+},
+{
+"w": "8",
+"t": "Temperal and infratemperal fossa",
+"k": "practical",
+"id": "9c4483c921fa",
+"x": "bff620977f3b"
+},
+{
+"w": "9",
+"t": "The neck part one",
+"k": "theoretical",
+"id": "6325f9d898f5",
+"x": "54c9f5fa3f40"
+},
+{
+"w": "9",
+"t": "The neck part one",
+"k": "practical",
+"id": "ac821a11902c",
+"x": "acae292e2234"
+},
+{
+"w": "10",
+"t": "The neck part two",
+"k": "theoretical",
+"id": "ba8e26511054",
+"x": "cab5bfc4b364"
+},
+{
+"w": "10",
+"t": "The neck part two",
+"k": "practical",
+"id": "e445032558f4",
+"x": "50868aee28bc"
+},
+{
+"w": "11",
+"t": "Deep neck part one",
+"k": "practical",
+"id": "316fab06a445",
+"x": "450304d2c265"
+},
+{
+"w": "11",
+"t": "Deep neck part one",
+"k": "theoretical",
+"id": "46bbe142d6c3",
+"x": "dc004de27d57"
+},
+{
+"w": "12",
+"t": "Deep neck part two",
+"k": "practical",
+"id": "621410a6e1c3",
+"x": "7ad0233a735b"
+},
+{
+"w": "12",
+"t": "Deep neck part two",
+"k": "theoretical",
+"id": "c689e57f09e2",
+"x": "9aa91043fac1"
+},
+{
+"w": "13",
+"t": "pharynx",
+"k": "practical",
+"id": "038426c12aa9",
+"x": "bf9f4a5a6e9c"
+},
+{
+"w": "13",
+"t": "pharynx",
+"k": "theoretical",
+"id": "beee4644b785",
+"x": "43357bd3ea39"
+},
+{
+"w": "14",
+"t": "larynx",
+"k": "theoretical",
+"id": "49d8733f5a53",
+"x": "52b5b64931ef"
+},
+{
+"w": "14",
+"t": "larynx",
+"k": "practical",
+"id": "8f98fc979f62",
+"x": "1728248f8afa"
+},
+{
+"w": "15",
+"t": "Main vessels of the neck",
+"k": "theoretical",
+"id": "0c19fe45a34d",
+"x": "2138a66c9ac6"
+},
+{
+"w": "15",
+"t": "Main vessels of the neck",
+"k": "practical",
+"id": "715377fabf6f",
+"x": "6c8a37836a70"
+},
+{
+"w": "16",
+"t": "The back part one",
+"k": "theoretical",
+"id": "02edc243c37f",
+"x": "b41fcbe775fd"
+},
+{
+"w": "17",
+"t": "The back part two",
+"k": "theoretical",
+"id": "7caaf4a0c7a4",
+"x": "3c93e863d458"
+},
+{
+"w": "18",
+"t": "Thoracic wall",
+"k": "theoretical",
+"id": "9cd92dc120e7",
+"x": "af7a5c6234e3"
+},
+{
+"w": "19",
+"t": "Thoracic cavity",
+"k": "theoretical",
+"id": "e2f3b4e3e9e6",
+"x": "c8536a758d26"
+},
+{
+"w": "20",
+"t": "Mediastinum",
+"k": "theoretical",
+"id": "104f70fc4736",
+"x": "1addc9dadb86"
+},
+{
+"w": "21",
+"t": "Heart",
+"k": "theoretical",
+"id": "5c6df0c5f877",
+"x": "b0f4df7f075b"
+},
+{
+"w": "22",
+"t": "Main vessel of chest",
+"k": "theoretical",
+"id": "2bf05210054d",
+"x": "47908348489e"
+},
+{
+"w": "23",
+"t": "Abdominal wall",
+"k": "theoretical",
+"id": "9946d5beb7b4",
+"x": "104d5bd18a1f"
+},
+{
+"w": "24",
+"t": "The abdominal viscera",
+"k": "theoretical",
+"id": "20b327d9f9dc",
+"x": "733c1d0984d6"
+},
+{
+"w": "25",
+"t": "The abdominal viscera",
+"k": "theoretical",
+"id": "d1b4912afb87",
+"x": "0502511f63ba"
+},
+{
+"w": "26",
+"t": "The abdominal viscera",
+"k": "theoretical",
+"id": "5ca8fbf74960",
+"x": "ce5b9eb5099a"
+},
+{
+"w": "27",
+"t": "The abdominal viscera",
+"k": "theoretical",
+"id": "fa508612a45c",
+"x": "0c2c5c4e9b92"
+},
+{
+"w": "28",
+"t": "The abdominal viscera",
+"k": "theoretical",
+"id": "83361f69d6e9",
+"x": "a4e0c90336fc"
+},
+{
+"w": "29",
+"t": "Upper limb",
+"k": "theoretical",
+"id": "0c801dc00483",
+"x": "ffda02576257"
+},
+{
+"w": "30",
+"t": "Lower limb",
+"k": "theoretical",
+"id": "90128d0cbb35",
+"x": "511b3479f134"
+}
+]
+}
+]
+}

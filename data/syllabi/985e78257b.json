@@ -1,0 +1,306 @@
+{
+"id": "985e78257b",
+"alias": [
+"1e066b0de4"
+],
+"university": "كلية الوركاء الجامعة",
+"college": "كلية الوركاء الجامعة",
+"department": "الصيدلة",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Analytic chemistry",
+"nameEn": "Analytic chemistry",
+"code": "PANA 1.1.4.6",
+"stage": "1",
+"semester": "1",
+"system": "",
+"oid": "41396ff0-8989-5895-8e19-44c718af4db0",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%A7%D9%84%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9-2026-2027.pdf",
+"page": "37",
+"weeks": [
+{
+"w": "1–8",
+"t": "Introduction to Analytical Chemistry: Types and roles in drug development and QC . Review of Basic Concepts: Concentration units, standards, solution preparation . Introduction to Pharmacopoeias: USP, BP, monographs, specifications . Case Study: Interpreting pharmacopoeial .monographs and ICH Q2(R1) overview. Gravimetric Analysis: Precipitation, weighing, error sources. Volumetric Analysis I: Acid-base titrations, indicators, pH, calculations",
+"k": "weekly",
+"id": "73060806fb06",
+"x": "67bf378ca044"
+},
+{
+"w": "9–15",
+"t": "Volumetric Analysis II: Precipitation and Complexometric titrations (Mohr, EDTA) Redox Titrations: Principles, iodometry, permanganometry Statistical Evaluation of Data: Mean, SD, confidence limits, Q-test, Grubbs test UV-Visible Spectrophotometry: Principles, Beer’s Law, applications Electrochemical Methods: Potentiometry, Conductometry Introduction to Chromatography: TLC, paper chromatography",
+"k": "weekly",
+"id": "e4787367d0c8",
+"x": "2a27eaa6caaf"
+}
+]
+},
+{
+"name": "Biostatistics",
+"nameEn": "Biostatistics",
+"code": "PBIOS 1.1.2.2",
+"stage": "1",
+"semester": "1",
+"system": "",
+"oid": "c84eb769-a534-5f51-b84a-a938e9bd1c5c",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%A7%D9%84%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9-2026-2027.pdf",
+"page": "46",
+"weeks": [
+{
+"w": "1–2",
+"t": "Fundamentals of biostatistics and descriptive statistics",
+"k": "weekly",
+"id": "2f5e12b19905",
+"x": "64546aa9b66a"
+},
+{
+"w": "3",
+"t": "Fundamentals of biostatistics and descriptive statistics",
+"k": "weekly",
+"id": "17a311fe7722",
+"x": "e74ffbfca3ef"
+},
+{
+"w": "4",
+"t": "integration and differentiation",
+"k": "weekly",
+"id": "b0e6561611a0",
+"x": "dc4b691346fb"
+},
+{
+"w": "5–6",
+"t": "Application of the area under the curve",
+"k": "weekly",
+"id": "65e30a80bbc6",
+"x": "335a66bfe863"
+}
+]
+},
+{
+"name": "Medical Terminology",
+"nameEn": "Medical Terminology",
+"code": "PTERM 1.1.1.3",
+"stage": "1",
+"semester": "1",
+"system": "",
+"oid": "9eeca6d0-c5bd-5e05-a7f8-e26b62dc1f28",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%A7%D9%84%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9-2026-2027.pdf",
+"page": "33",
+"weeks": [
+{
+"w": "1–8",
+"t": "Introduction and body organization. Respiratory system. Urinary system. Integumentary system . The reproductive system. The gastrointestinal tract The heart and cardiovascular system.",
+"k": "weekly",
+"id": "2cb2cfeafc79",
+"x": "f94e8d62b761"
+},
+{
+"w": "9–15",
+"t": "Gynecology, pregnancy, and childbirth The eye. The nervous system and behavioral disorders. Musculoskeletal System . Lymphatic and immune system.",
+"k": "weekly",
+"id": "6958a87f8a1e",
+"x": "cd9120359636"
+}
+]
+},
+{
+"name": "الفيزياء الطبية",
+"nameEn": "Medical physics",
+"code": "PPCS 1.1.2.4",
+"stage": "1",
+"semester": "1",
+"system": "",
+"oid": "e2dd167a-6642-510c-afb5-f1f22a36e391",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%A7%D9%84%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9-2026-2027.pdf",
+"page": "30",
+"weeks": [
+{
+"w": "1",
+"t": "General concepts: Method of physics and standards; thermodynamics system and system properties; conservation of energy principle 1",
+"k": "weekly",
+"id": "429e9ce8d094",
+"x": "6f21353340c5"
+},
+{
+"w": "2",
+"t": "Pressure; temperature and temperature scales (Celsius, Fahrenheit, Kelvin); equation of state; ideal gas and real gas; general law of gases.",
+"k": "weekly",
+"id": "fe09a800b4a1",
+"x": "68a9a9bb4d67"
+},
+{
+"w": "3",
+"t": "Heat and energy; work and mechanical forms of work; power; the 1st law of thermodynamics; Boyles and Charles law .",
+"k": "weekly",
+"id": "22100782cfc5",
+"x": "bfcb7c8178c3"
+},
+{
+"w": "4–5",
+"t": "Medical Devices for: Blood Glucose Monitoring ,Parenteral Infusion Devices , Cardiac Output Measurement",
+"k": "weekly",
+"id": "a7788b1deaf4",
+"x": "8b3fd6e5a66e"
+},
+{
+"w": "6",
+"t": "Implantable Cardiac Pacemakers",
+"k": "weekly",
+"id": "f804ada6dca5",
+"x": "4ef3016d9bc4"
+},
+{
+"w": "7–8",
+"t": "Electrocardiogram ECG",
+"k": "weekly",
+"id": "ddf8bb249a62",
+"x": "e296a7aaeea2"
+},
+{
+"w": "9",
+"t": "Radiation: Kirshoffs law; planks law; Stefan- Boltzman law; Wiens law; Black body and Albedo; Heat transfer (radiation, convection, conduction).",
+"k": "weekly",
+"id": "e091485e0cfe",
+"x": "39a9b9db9082"
+},
+{
+"w": "10",
+"t": "X-Ray and X-Ray spectra; absorption of X- Ray; U.V and IR effects; medical and biological effects of radiation;",
+"k": "weekly",
+"id": "626be546de4d",
+"x": "5a64a0e17075"
+},
+{
+"w": "11",
+"t": "Radiotherapy, radioactive iodine",
+"k": "weekly",
+"id": "929311974fb5",
+"x": "3f1d5d9e201c"
+},
+{
+"w": "12–13",
+"t": "Magnetic Resonance Imaging MRI",
+"k": "weekly",
+"id": "43b921673eec",
+"x": "a7ecbf280713"
+},
+{
+"w": "14",
+"t": "Computed Tomography CT scan",
+"k": "weekly",
+"id": "00f19fc92191",
+"x": "54a1f647227e"
+},
+{
+"w": "15",
+"t": "Diffusion and rheology",
+"k": "weekly",
+"id": "0a3c25565836",
+"x": "8960cb5187e9"
+}
+]
+},
+{
+"name": "Physiology II",
+"nameEn": "Physiology II",
+"code": "PPHSI 2.1.4.4",
+"stage": "2",
+"semester": "1",
+"system": "",
+"oid": "df5bf0ff-ea52-5616-8f0b-25d4710bf477",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%A7%D9%84%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9-2026-2027.pdf",
+"page": "58",
+"weeks": [
+{
+"w": "1–3",
+"t": "Muscle",
+"k": "weekly",
+"id": "ca080f2fa6a6",
+"x": "d4637773d37b"
+},
+{
+"w": "4–6",
+"t": "Cardiovascular",
+"k": "weekly",
+"id": "1975510c4c97",
+"x": "8352e64f8ac6"
+},
+{
+"w": "7–9",
+"t": "The Immune system",
+"k": "weekly",
+"id": "daa9497fa7eb",
+"x": "d122558566df"
+},
+{
+"w": "10–11",
+"t": "Regulation of organic metabolism and energy balance",
+"k": "weekly",
+"id": "05ecc63c231d",
+"x": "0cebe1010726"
+}
+]
+},
+{
+"name": "Pharmaceutical Technology I",
+"nameEn": "Pharmaceutical Technology I",
+"code": "Pharm 3.3.1.4",
+"stage": "3",
+"semester": "1",
+"system": "",
+"oid": "947e5efd-63d9-50fa-8cfb-b496d37707c3",
+"period": "",
+"source": "https://warkauni.edu.iq/wp-content/uploads/2026/09/%D8%A7%D9%84%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9-2026-2027.pdf",
+"page": "93",
+"weeks": [
+{
+"w": "1–3",
+"t": "ft Dispersed systems: their classification; comparisons between different systems. ft Solutions and types of solutions. ft Solubility: Factors affecting solubility; expression of dissolution; dissolution rate versus solubility; preparation of solutions containing non-volatile materials. ft Emulsions: Preparation techniques and quality evaluation. (partical)",
+"k": "weekly",
+"id": "210f92d1ba7a",
+"x": "69965f776f04"
+},
+{
+"w": "4–6",
+"t": "ft Official solutions; classification of official solutions;",
+"k": "weekly",
+"id": "c9bcf33dcb85",
+"x": "a327c0b820fd"
+},
+{
+"w": "7–9",
+"t": "ft Definition and methods of clarification; filter aids in clarification. ft Preparation of solutions using mixed solvent systems; spirits, and elixirs. ft Extraction; maceration",
+"k": "weekly",
+"id": "45696c52a511",
+"x": "3e1caa98711a"
+},
+{
+"w": "10",
+"t": "ft Tinctures; fluid extracts; extracts of resins and oleoresins. ft Capsules: Preparation techniques and quality evaluation. .(partical)",
+"k": "weekly",
+"id": "49369b629def",
+"x": "5fadc2e60dd4"
+},
+{
+"w": "11–12",
+"t": "ft Colloidal dispersions; lyophilic; lyophobic. ft Capsules: Preparation techniques and quality evaluation. .(partical)",
+"k": "weekly",
+"id": "692920b95f61",
+"x": "af1406a1bac4"
+},
+{
+"w": "13–14",
+"t": "ft Coarse dispersion; suspensions. ft Semisolid dosage forms: Preparation techniques and quality evaluation. .(partical)",
+"k": "weekly",
+"id": "fced76a777d4",
+"x": "3f7f59b08343"
+}
+]
+}
+]
+}

@@ -1,16 +1,16 @@
 {
- "last_sync": "2026-12-18T17:02:11+00:00",
- "snapshot_id": "20261218T140720-44122dc2",
- "collector_generated_at": "2026-12-18T14:07:20.487380+00:00",
- "institutions": 23,
- "colleges": 25,
- "departments": 27,
- "programmes": 29,
- "programme_years": 29,
- "course_identities": 394,
- "offerings": 437,
- "teaching_rows": 8356,
- "teaching_weeks": 5980,
+ "last_sync": "2026-12-18T20:28:05+00:00",
+ "snapshot_id": "20261218T201804-618f22f0",
+ "collector_generated_at": "2026-12-18T20:18:04.194406+00:00",
+ "institutions": 27,
+ "colleges": 29,
+ "departments": 37,
+ "programmes": 39,
+ "programme_years": 39,
+ "course_identities": 436,
+ "offerings": 479,
+ "teaching_rows": 9326,
+ "teaching_weeks": 6383,
  "years": {
   "2023-2024": {
    "offerings": 37,
@@ -25,8 +25,8 @@
    "rows": 3063
   },
   "2026-2027": {
-   "offerings": 121,
-   "rows": 3073
+   "offerings": 163,
+   "rows": 4043
   }
  },
  "offerings_with_explanations": 360,
@@ -37,10 +37,10 @@
  "assessed_explanations": 131,
  "questions": 2409,
  "missing": {
-  "institutions_without_curriculum_evidence": 103,
-  "known_programmes_without_complete_curriculum": 29,
+  "institutions_without_curriculum_evidence": 99,
+  "known_programmes_without_complete_curriculum": 40,
   "fully_verified_curricula": 0,
-  "partially_verified_curricula": 36
+  "partially_verified_curricula": 47
  },
  "coverage_note": "تغطية جزئية: الأرقام تشمل الصفوف المعتمدة لدى المجمِّع الوطني فقط، ولا تعني اكتمال مناهج البرامج."
 }
