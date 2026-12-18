@@ -5774,5 +5774,177 @@
    "إدارة واستعمالات",
    "classification and management of soils"
   ]
+ ],
+ "data-structures": [
+  [
+   "data structures, abstract data",
+   "abstract data types",
+   "design patterns"
+  ],
+  [
+   "arrays, linked lists",
+   "singly linked",
+   "doubly linked",
+   "recursion"
+  ],
+  [
+   "stacks, queues",
+   "double-ended",
+   "stack",
+   "queue"
+  ],
+  [
+   "list and iterator",
+   "vectors lists",
+   "iterator"
+  ],
+  [
+   "infix",
+   "prefix",
+   "postfix",
+   "polish"
+  ],
+  [
+   "definition of tree",
+   "tree",
+   "traversal",
+   "inorder"
+  ],
+  [
+   "graph"
+  ]
+ ],
+ "algorithms-complexity": [
+  [
+   "problems and algorithms",
+   "pseudo-code",
+   "pseudo code"
+  ],
+  [
+   "algorithm analysis",
+   "asymptotic",
+   "worst, average",
+   "model of computation"
+  ],
+  [
+   "internal sorting",
+   "bubble sort",
+   "insertion sort",
+   "quick sort",
+   "shell sort",
+   "tree sort"
+  ],
+  [
+   "external sorting",
+   "merge sort",
+   "two way merge"
+  ],
+  [
+   "brute-force",
+   "greedy",
+   "divide-and-conquer"
+  ],
+  [
+   "backtracking",
+   "dynamic programming",
+   "branch-and-bound",
+   "longest increasing",
+   "matrix multiplication",
+   "independent sets"
+  ],
+  [
+   "graphs: basic",
+   "graph traversal",
+   "bipartite",
+   "shortest paths",
+   "reduction"
+  ]
+ ],
+ "web-php-mysql": [
+  [
+   "introduction of php",
+   "web servers",
+   "creating php"
+  ],
+  [
+   "data types",
+   "operator and expression"
+  ],
+  [
+   "conditionals",
+   "loops",
+   "functions"
+  ],
+  [
+   "php array",
+   "string manipulation"
+  ],
+  [
+   "data driven",
+   "mysql and sql",
+   "querying web databases"
+  ],
+  [
+   "user-driven",
+   "validation on the server"
+  ]
+ ],
+ "discrete-math": [
+  [
+   "sets and functions",
+   "functions and relations",
+   "introduction in discrete"
+  ],
+  [
+   "basic logic"
+  ],
+  [
+   "basics of counting"
+  ],
+  [
+   "discrete probability"
+  ],
+  [
+   "graphs theory",
+   "trees"
+  ],
+  [
+   "properties of integers",
+   "boolean algebra",
+   "finite state"
+  ]
+ ],
+ "crypto-security": [
+  [
+   "introduction data security",
+   "data security"
+  ],
+  [
+   "modular arithmetic",
+   "historical ciphers",
+   "multipliccative inverse",
+   "multiplicative inverse"
+  ],
+  [
+   "data encryption standard",
+   "des"
+  ],
+  [
+   "advanced encryption standard",
+   "aes"
+  ],
+  [
+   "public-key",
+   "rsa"
+  ],
+  [
+   "diffie",
+   "kerberos"
+  ],
+  [
+   "security network",
+   "security enterprise",
+   "security application"
+  ]
  ]
 }

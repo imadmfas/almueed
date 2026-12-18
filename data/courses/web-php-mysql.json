@@ -1,0 +1,268 @@
+{
+ "id": "web-php-mysql",
+ "title": "تطوير تطبيقات الويب (PHP وMySQL)",
+ "icon": "🌐",
+ "summary": "تطوير تطبيقات الويب: مدخل إلى PHP وخادم الويب، وأنواع البيانات والعوامل، والشروط والحلقات والدوال، والمصفوفات والنصوص، والمواقع المعتمدة على MySQL والاستعلام الآمن، والنماذج والتحقق في الخادم والعميل.",
+ "kind": "syllabus",
+ "lectures": [
+  {
+   "title": "مدخل إلى PHP وتثبيت خادم الويب",
+   "html": "<p>⁦PHP⁩ لغة برمجة تعمل على <b>الخادم</b>: يطلب المتصفح صفحة <span class='m'>.php</span>، فينفذ الخادم الشفرة ويرسل الناتج ⁦HTML⁩ فقط، فلا يرى المستخدم الشفرة.</p> <p>بيئة التطوير المحلية حزمة مثل ⁦XAMPP⁩ تضم ⁦Apache⁩ (خادم الويب) و⁦MySQL⁩ (قاعدة البيانات) و⁦PHP⁩. توضع الملفات في مجلد <span class='m'>htdocs</span> وتُفتح من <span class='m'>http://localhost/</span>.</p><pre class='code'>&lt;?php\n  $name = \"المعيد\";\n  echo \"مرحبًا من $name\";   // المتغيرات تبدأ بـ $\n?&gt;</pre>",
+   "questions": [
+    {
+     "q": "أين تُنفذ شفرة ⁦PHP⁩؟",
+     "options": [
+      "في المتصفح",
+      "في الخادم",
+      "في قاعدة البيانات",
+      "في نظام التشغيل للمستخدم"
+     ],
+     "answer": 1,
+     "why": "يصل المتصفحَ الناتجُ فقط."
+    },
+    {
+     "q": "في ⁦XAMPP⁩ يُشغّل الملف من المجلد:",
+     "options": [
+      "htdocs",
+      "Windows",
+      "Program Files",
+      "Desktop"
+     ],
+     "answer": 0,
+     "why": "جذر خادم ⁦Apache⁩ المحلي."
+    }
+   ]
+  },
+  {
+   "title": "أنواع البيانات والتحويل والعوامل والتعابير",
+   "html": "<p>أنواع ⁦PHP: string⁩ و⁦int⁩ و⁦float⁩ و⁦bool⁩ و⁦array⁩ و⁦object⁩ و⁦NULL⁩. والنوع يُحدد ديناميكيًّا من القيمة، ويُفحص بـ <span class='m'>gettype()</span> و<span class='m'>var_dump()</span>.</p> <p><b>التحويل:</b> صريح <span class='m'>(int)\"42\"</span> أو ضمني <span class='m'>\"5\" + 3 = 8</span>. والموازنة <span class='m'>==</span> تقارن القيمة بعد التحويل، و<span class='m'>===</span> تقارن القيمة والنوع معًا.</p> <p>العوامل: حسابية <span class='m'>+ − * / % **</span>، وربط النصوص بالنقطة <span class='m'>.</span>، ومنطقية <span class='m'>&amp;&amp; || !</span>، وإسناد مركب <span class='m'>+= .=</span>.</p> <div class='ex'><span class='m'>\"5\" == 5</span> صحيح، و<span class='m'>\"5\" === 5</span> خطأ.</div>",
+   "questions": [
+    {
+     "q": "عامل ربط النصوص في ⁦PHP⁩:",
+     "options": [
+      "+",
+      ".",
+      "&",
+      ","
+     ],
+     "answer": 1,
+     "why": "النقطة."
+    },
+    {
+     "q": "ناتج 7 % 3:",
+     "options": [
+      "1",
+      "2",
+      "2.33",
+      "0"
+     ],
+     "answer": 0,
+     "why": "باقي القسمة."
+    }
+   ]
+  },
+  {
+   "title": "الشروط والحلقات والدوال",
+   "html": "<pre class='code'>if ($grade >= 50) { echo \"ناجح\"; } elseif ($grade >= 45) { echo \"قرار\"; } else { echo \"راسب\"; }\n\nswitch ($day) { case \"Fri\": echo \"عطلة\"; break; default: echo \"دوام\"; }\n\nfor ($i = 1; $i <= 5; $i++) { echo $i; }\nwhile ($n > 0) { $n--; }\nforeach ($marks as $subject => $m) { echo \"$subject: $m\"; }\n\nfunction area($w, $h = 1) { return $w * $h; }   // قيمة افتراضية\necho area(4, 3);   // 12</pre><p>المتغيرات داخل الدالة محلية؛ ولاستعمال متغير خارجي يُمرر وسيطًا أو يُعلن بـ global. ويُمرَّر الوسيط بالمرجع بإضافة <span class='m'>&amp;</span> قبله.</p>",
+   "questions": [
+    {
+     "q": "الحلقة الأنسب للمرور على عناصر مصفوفة ترابطية:",
+     "options": [
+      "for",
+      "foreach",
+      "do-while",
+      "switch"
+     ],
+     "answer": 1,
+     "why": "تعطي المفتاح والقيمة."
+    },
+    {
+     "q": "في ⁦function f($x, $y = 2)⁩، قيمة ⁦f(3)⁩ إذا كانت تعيد ⁦$x * $y⁩:",
+     "options": [
+      "3",
+      "5",
+      "6",
+      "خطأ"
+     ],
+     "answer": 2,
+     "why": "⁦y⁩ تأخذ القيمة الافتراضية 2."
+    }
+   ]
+  },
+  {
+   "title": "المصفوفات ومعالجة النصوص",
+   "html": "<p>المصفوفة المفهرسة <span class='m'>$a = [10, 20, 30];</span> والترابطية <span class='m'>$s = [\"ali\" =&gt; 90, \"sara\" =&gt; 85];</span> ومتعددة الأبعاد مصفوفة داخل مصفوفة.</p> <p>دوال مهمة: <span class='m'>count</span> و<span class='m'>array_push</span> و<span class='m'>in_array</span> و<span class='m'>sort/rsort</span> و<span class='m'>asort/ksort</span> و<span class='m'>implode/explode</span>.</p> <h4>النصوص</h4><p><span class='m'>strlen</span> و<span class='m'>strtoupper</span> و<span class='m'>str_replace</span> و<span class='m'>substr</span> و<span class='m'>strpos</span> و<span class='m'>trim</span>. وللعربية تُستعمل دوال ⁦mb_⁩ مثل <span class='m'>mb_strlen($t, 'UTF-8')</span> لأن الحرف العربي أكثر من بايت.</p> <div class='ex'><span class='m'>explode(\",\", \"a,b,c\")</span> تعطي مصفوفة من ثلاثة عناصر.</div>",
+   "questions": [
+    {
+     "q": "الدالة التي تحول نصًّا مفصولًا بفواصل إلى مصفوفة:",
+     "options": [
+      "implode",
+      "explode",
+      "count",
+      "trim"
+     ],
+     "answer": 1,
+     "why": "⁦explode⁩ تقسم."
+    },
+    {
+     "q": "لحساب طول نص عربي بدقة نستعمل:",
+     "options": [
+      "strlen",
+      "mb_strlen",
+      "count",
+      "sizeof"
+     ],
+     "answer": 1,
+     "why": "الحرف العربي متعدد البايتات."
+    }
+   ]
+  },
+  {
+   "title": "المواقع المعتمدة على البيانات: MySQL وSQL والاستعلام من PHP",
+   "html": "<p>الموقع المعتمد على البيانات يخزن محتواه في قاعدة بيانات علائقية (جداول من صفوف وأعمدة ومفتاح أساس)، ويولد صفحاته منها.</p><pre class='code'>CREATE TABLE students (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(100), grade INT);\nINSERT INTO students (name, grade) VALUES ('Ali', 88);\nSELECT name, grade FROM students WHERE grade >= 50 ORDER BY grade DESC;\nUPDATE students SET grade = 90 WHERE id = 1;\nDELETE FROM students WHERE id = 1;</pre><h4>الاتصال من ⁦PHP⁩ بـ ⁦PDO⁩</h4><pre class='code'>$db = new PDO(\"mysql:host=localhost;dbname=uni;charset=utf8mb4\", \"root\", \"\");\n$st = $db->prepare(\"SELECT * FROM students WHERE grade >= ?\");\n$st->execute([$min]);\nforeach ($st->fetchAll(PDO::FETCH_ASSOC) as $row) echo $row['name'];</pre><p>الاستعلام المُهيّأ ⁦(prepared)⁩ يفصل البيانات عن نص الاستعلام فيمنع حقن ⁦SQL⁩، ولذلك لا تُدمج مدخلات المستخدم في نص الاستعلام مباشرة.</p>",
+   "questions": [
+    {
+     "q": "الأمر الذي يعدل بيانات صف قائم:",
+     "options": [
+      "INSERT",
+      "UPDATE",
+      "SELECT",
+      "CREATE"
+     ],
+     "answer": 1,
+     "why": "UPDATE ... SET ... WHERE."
+    },
+    {
+     "q": "الحماية الأساسية من حقن ⁦SQL⁩:",
+     "options": [
+      "الاستعلامات المهيأة ⁦prepared statements⁩",
+      "إخفاء الأخطاء",
+      "استعمال ⁦GET⁩",
+      "تكبير الجدول"
+     ],
+     "answer": 0,
+     "why": "البيانات تُمرر منفصلة."
+    }
+   ]
+  },
+  {
+   "title": "الاستعلام الذي يقوده المستخدم والتحقق في الخادم والعميل",
+   "html": "<p>يرسل المستخدم بيانات بنموذج ⁦HTML⁩: بطريقة <b>⁦GET⁩</b> (تظهر في الرابط، للبحث) أو <b>⁦POST⁩</b> (في جسم الطلب، للبيانات الحساسة والطويلة)، وتُقرأ في ⁦PHP⁩ من <span class='m'>$_GET</span> و<span class='m'>$_POST</span>.</p><pre class='code'>&lt;form method=\"get\" action=\"search.php\"&gt;&lt;input name=\"q\"&gt;&lt;/form&gt;\n// search.php\n$q = trim($_GET['q'] ?? '');\n$st = $db->prepare(\"SELECT * FROM books WHERE title LIKE ?\");\n$st->execute([\"%$q%\"]);</pre><h4>التحقق ⁦Validation⁩</h4> <ul><li><b>في العميل:</b> بسمات ⁦HTML⁩ مثل ⁦required⁩ و⁦type=\"email\"⁩ و⁦pattern⁩، أو بـ ⁦JavaScript⁩، لتحسين التجربة فقط لأن المستخدم يستطيع تجاوزه.</li> <li><b>في الخادم:</b> إلزامي: <span class='m'>filter_var($e, FILTER_VALIDATE_EMAIL)</span>، وفحص الأطوال والأنواع، وترميز المخرجات بـ <span class='m'>htmlspecialchars</span> لمنع حقن السكربت ⁦XSS⁩.</li></ul>",
+   "questions": [
+    {
+     "q": "لماذا لا يكفي التحقق في العميل؟",
+     "options": [
+      "لأنه بطيء",
+      "لأن المستخدم يستطيع تجاوزه",
+      "لأنه لا يعمل في الهاتف",
+      "لأنه يمنع الإرسال"
+     ],
+     "answer": 1,
+     "why": "التحقق في الخادم إلزامي."
+    },
+    {
+     "q": "الدالة التي تمنع تنفيذ وسوم ⁦HTML⁩ القادمة من المستخدم عند عرضها:",
+     "options": [
+      "htmlspecialchars",
+      "strlen",
+      "explode",
+      "count"
+     ],
+     "answer": 0,
+     "why": "ترمّز < و>."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "المتغيرات في ⁦PHP⁩ تبدأ بالرمز:",
+   "options": [
+    "#",
+    "$",
+    "@",
+    "&"
+   ],
+   "answer": 1,
+   "why": "$name."
+  },
+  {
+   "q": "ناتج \"10\" + 5 في ⁦PHP⁩:",
+   "options": [
+    "105",
+    "15",
+    "خطأ",
+    "\"105\""
+   ],
+   "answer": 1,
+   "why": "تحويل ضمني إلى عدد."
+  },
+  {
+   "q": "الطريقة الأنسب لإرسال كلمة مرور من نموذج:",
+   "options": [
+    "GET",
+    "POST",
+    "الرابط",
+    "الكعكة دون تشفير"
+   ],
+   "answer": 1,
+   "why": "لا تظهر في الرابط."
+  },
+  {
+   "q": "الأمر ⁦SQL⁩ لجلب البيانات:",
+   "options": [
+    "SELECT",
+    "INSERT",
+    "DROP",
+    "ALTER"
+   ],
+   "answer": 0,
+   "why": "استعلام القراءة."
+  },
+  {
+   "q": "ناتج ⁦count([3, 5, 7])⁩:",
+   "options": [
+    "3",
+    "15",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "عدد العناصر."
+  },
+  {
+   "q": "=== في ⁦PHP⁩ تقارن:",
+   "options": [
+    "القيمة فقط",
+    "القيمة والنوع",
+    "الطول",
+    "العنوان في الذاكرة"
+   ],
+   "answer": 1,
+   "why": "مطابقة تامة."
+  },
+  {
+   "q": "حزمة تضم ⁦Apache⁩ و⁦MySQL⁩ و⁦PHP⁩ للتطوير المحلي:",
+   "options": [
+    "XAMPP",
+    "Photoshop",
+    "Excel",
+    "Git"
+   ],
+   "answer": 0,
+   "why": "بيئة محلية."
+  },
+  {
+   "q": "العبارة ⁦WHERE grade >= 50⁩ تفيد:",
+   "options": [
+    "الترتيب",
+    "التصفية",
+    "الحذف",
+    "الإنشاء"
+   ],
+   "answer": 1,
+   "why": "تشترط الصفوف."
+  }
+ ],
+ "terms": []
+}

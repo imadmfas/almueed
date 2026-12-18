@@ -1,15 +1,15 @@
 {
 "generated": "2026-12-18",
 "totals": {
-"courses": 121,
-"lectures": 927,
-"questions": 2196,
-"words": 66656,
-"brief_lectures": 886,
+"courses": 126,
+"lectures": 960,
+"questions": 2302,
+"words": 69710,
+"brief_lectures": 915,
 "detailed_lectures": 0
 },
 "status": {
-"auto": 121
+"auto": 126
 },
 "courses": {
 "adv-eng-math": {
@@ -69,6 +69,24 @@
 51,
 71,
 43
+],
+"brief": 7,
+"issues": []
+},
+"algorithms-complexity": {
+"status": "auto",
+"lectures": 7,
+"questions": 22,
+"words": 608,
+"cited": 0,
+"depth": [
+75,
+96,
+109,
+81,
+76,
+95,
+76
 ],
 "brief": 7,
 "issues": []
@@ -454,6 +472,42 @@
 "brief": 14,
 "issues": []
 },
+"crypto-security": {
+"status": "auto",
+"lectures": 7,
+"questions": 22,
+"words": 714,
+"cited": 0,
+"depth": [
+76,
+108,
+95,
+82,
+131,
+126,
+96
+],
+"brief": 5,
+"issues": []
+},
+"data-structures": {
+"status": "auto",
+"lectures": 7,
+"questions": 22,
+"words": 668,
+"cited": 0,
+"depth": [
+99,
+131,
+87,
+62,
+106,
+98,
+85
+],
+"brief": 6,
+"issues": []
+},
 "diagnostic-instruments": {
 "status": "auto",
 "lectures": 10,
@@ -551,6 +605,23 @@
 67
 ],
 "brief": 7,
+"issues": []
+},
+"discrete-math": {
+"status": "auto",
+"lectures": 6,
+"questions": 20,
+"words": 566,
+"cited": 0,
+"depth": [
+107,
+92,
+83,
+81,
+77,
+126
+],
+"brief": 5,
 "issues": []
 },
 "economics-public-finance": {
@@ -2271,6 +2342,23 @@
 62
 ],
 "brief": 7,
+"issues": []
+},
+"web-php-mysql": {
+"status": "auto",
+"lectures": 6,
+"questions": 20,
+"words": 498,
+"cited": 0,
+"depth": [
+60,
+76,
+91,
+68,
+117,
+86
+],
+"brief": 6,
 "issues": []
 },
 "wireless-sensor-networks": {

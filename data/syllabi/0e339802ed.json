@@ -25,98 +25,154 @@
 "t": "Introduction in Discrete Mathematics",
 "k": "theoretical",
 "id": "fb2df31ecb2f",
-"x": "4d9e1a31b44e"
+"x": "4d9e1a31b44e",
+"L": [
+"discrete-math",
+0
+]
 },
 {
 "w": "2",
 "t": "Sets and Functions",
 "k": "theoretical",
 "id": "d587e2899af2",
-"x": "1bc2e2fff089"
+"x": "1bc2e2fff089",
+"L": [
+"discrete-math",
+0
+]
 },
 {
 "w": "3",
 "t": "Functions and Relations",
 "k": "theoretical",
 "id": "3c27cc8320d0",
-"x": "0fbb0bad08c8"
+"x": "0fbb0bad08c8",
+"L": [
+"discrete-math",
+0
+]
 },
 {
 "w": "4",
 "t": "Basic Logic",
 "k": "theoretical",
 "id": "988e4e9dc858",
-"x": "d9b84aea6d0a"
+"x": "d9b84aea6d0a",
+"L": [
+"discrete-math",
+1
+]
 },
 {
 "w": "5",
 "t": "Basic Logic (Cont.)",
 "k": "theoretical",
 "id": "375c54d72dc7",
-"x": "78784a0455a2"
+"x": "78784a0455a2",
+"L": [
+"discrete-math",
+1
+]
 },
 {
 "w": "6",
 "t": "Discrete Probability",
 "k": "theoretical",
 "id": "935382b42a13",
-"x": "54bb539d4c33"
+"x": "54bb539d4c33",
+"L": [
+"discrete-math",
+3
+]
 },
 {
 "w": "7",
 "t": "Basics of Counting",
 "k": "theoretical",
 "id": "6d03b8c67a9f",
-"x": "8efa7802426c"
+"x": "8efa7802426c",
+"L": [
+"discrete-math",
+2
+]
 },
 {
 "w": "8",
 "t": "Basics of Counting (Cont.)",
 "k": "theoretical",
 "id": "8adb245e4432",
-"x": "11ae549fa4e3"
+"x": "11ae549fa4e3",
+"L": [
+"discrete-math",
+2
+]
 },
 {
 "w": "9",
 "t": "Discrete Probability",
 "k": "theoretical",
 "id": "484ff849bb40",
-"x": "a660852a1541"
+"x": "a660852a1541",
+"L": [
+"discrete-math",
+3
+]
 },
 {
 "w": "10",
 "t": "Graphs Theory",
 "k": "theoretical",
 "id": "c69316a746b8",
-"x": "2a891c28af29"
+"x": "2a891c28af29",
+"L": [
+"discrete-math",
+4
+]
 },
 {
 "w": "11",
 "t": "Trees",
 "k": "theoretical",
 "id": "40771ea46332",
-"x": "84dd7b9a8663"
+"x": "84dd7b9a8663",
+"L": [
+"discrete-math",
+4
+]
 },
 {
 "w": "12",
 "t": "Properties of Integers",
 "k": "theoretical",
 "id": "0e85dbbc84b6",
-"x": "727105b74d28"
+"x": "727105b74d28",
+"L": [
+"discrete-math",
+5
+]
 },
 {
 "w": "13",
 "t": "Boolean Algebra",
 "k": "theoretical",
 "id": "0fc69042d1d5",
-"x": "7c7b6abef258"
+"x": "7c7b6abef258",
+"L": [
+"discrete-math",
+5
+]
 },
 {
 "w": "14",
 "t": "Finite state machines",
 "k": "theoretical",
 "id": "f905d0f62f1d",
-"x": "d61f0b32d08b"
+"x": "d61f0b32d08b",
+"L": [
+"discrete-math",
+5
+]
 },
 {
 "w": "15",
@@ -124,6 +180,12 @@
 "k": "theoretical",
 "id": "26ee0acea79e",
 "x": "6098d6df8a05"
+}
+],
+"lessons": [
+{
+"id": "discrete-math",
+"title": "الرياضيات المتقطعة"
 }
 ]
 },
@@ -1526,7 +1588,11 @@
 "t": "Data structures, abstract data types, design patterns, algorithm",
 "k": "theoretical",
 "id": "3cf5798d3155",
-"x": "444b96dc3651"
+"x": "444b96dc3651",
+"L": [
+"data-structures",
+0
+]
 },
 {
 "w": "1",
@@ -1540,7 +1606,11 @@
 "t": "Arrays, Linked Lists, and Recursion Using Arrays Singly Linked Lists",
 "k": "theoretical",
 "id": "1a800b1896a1",
-"x": "38500c7f43ba"
+"x": "38500c7f43ba",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "2",
@@ -1554,7 +1624,11 @@
 "t": "Arrays, Linked Lists, and Recursion Doubly Linked Lists",
 "k": "theoretical",
 "id": "a267a29785f0",
-"x": "ff957be466c8"
+"x": "ff957be466c8",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "3",
@@ -1575,7 +1649,11 @@
 "t": "Arrays, Linked Lists, and Recursion",
 "k": "theoretical",
 "id": "89878cd2451d",
-"x": "0628ce0d9802"
+"x": "0628ce0d9802",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "5",
@@ -1589,14 +1667,22 @@
 "t": "Stacks, Queues, and Double-Ended Queues (Queues and Stacks)",
 "k": "theoretical",
 "id": "e15a2f5629d1",
-"x": "90e109a455c4"
+"x": "90e109a455c4",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "6",
 "t": "Stacks, Queues, and Double-Ended Queues (Queues Double-Ended Queues)",
 "k": "theoretical",
 "id": "7297483ef999",
-"x": "172dad76cf11"
+"x": "172dad76cf11",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "6",
@@ -1624,49 +1710,77 @@
 "t": "List and Iterator ADTs Vectors Lists",
 "k": "theoretical",
 "id": "de5846041914",
-"x": "9c2bc48259ce"
+"x": "9c2bc48259ce",
+"L": [
+"data-structures",
+3
+]
 },
 {
 "w": "9",
 "t": "Infix Notation Prefix (Polish) Algorithm",
 "k": "theoretical",
 "id": "aced3d3b3035",
-"x": "05a84e9e417a"
+"x": "05a84e9e417a",
+"L": [
+"data-structures",
+4
+]
 },
 {
 "w": "10",
 "t": "Postfix (Reverse-Polish) Notation Algorithm",
 "k": "theoretical",
 "id": "ec0694208048",
-"x": "230be855e4c9"
+"x": "230be855e4c9",
+"L": [
+"data-structures",
+4
+]
 },
 {
 "w": "11",
 "t": "Definition of Tree, Level and Depth, Terminology, Representation of Trees., Binary Trees, Abstract Data Type -Binary Tree, Binary Tree Representations",
 "k": "theoretical",
 "id": "8a354ad94a0f",
-"x": "0ce8a66d9aef"
+"x": "0ce8a66d9aef",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "12",
 "t": "Arithmetic Expression Using BT. Inorder Traversal (recursive version). Preorder Traversal (recursive version). Postorder Traversal (recursive version)",
 "k": "theoretical",
 "id": "0005c1c82601",
-"x": "bd6f3595dd5a"
+"x": "bd6f3595dd5a",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "13",
 "t": "Graph part (Definition., Examples for Graph, Complete Graph., Subgraph and Path., Simple Path and Style and Degree)",
 "k": "theoretical",
 "id": "e14454b22575",
-"x": "85885bb306b1"
+"x": "85885bb306b1",
+"L": [
+"data-structures",
+6
+]
 },
 {
 "w": "14",
 "t": "ADT for Graph. (Graph Representations, Some Graph Operation)",
 "k": "theoretical",
 "id": "0778ebc4b8a4",
-"x": "6b0a2bbd4a3e"
+"x": "6b0a2bbd4a3e",
+"L": [
+"data-structures",
+6
+]
 },
 {
 "w": "15",
@@ -1674,6 +1788,12 @@
 "k": "theoretical",
 "id": "874a9ad62ef9",
 "x": "7c52cda165f6"
+}
+],
+"lessons": [
+{
+"id": "data-structures",
+"title": "هياكل البيانات"
 }
 ]
 },
@@ -2058,7 +2178,11 @@
 "t": "Introduction Problems and algorithms Pseudo-code for algorithm description Efficiency and Measures of performance",
 "k": "theoretical",
 "id": "b0fa49313c37",
-"x": "69d759ae3b6e"
+"x": "69d759ae3b6e",
+"L": [
+"algorithms-complexity",
+0
+]
 },
 {
 "w": "2",
@@ -2072,14 +2196,22 @@
 "t": "Algorithm analysis Model of computation Asymptotic behavior",
 "k": "theoretical",
 "id": "f6c9e434dfe3",
-"x": "68493cbf6e57"
+"x": "68493cbf6e57",
+"L": [
+"algorithms-complexity",
+1
+]
 },
 {
 "w": "3",
 "t": "Algorithm analysis the worst, average and best cases Verification of an analysis",
 "k": "theoretical",
 "id": "3dc1145c6c29",
-"x": "50eca08c3d4c"
+"x": "50eca08c3d4c",
+"L": [
+"algorithms-complexity",
+1
+]
 },
 {
 "w": "3",
@@ -2093,7 +2225,11 @@
 "t": "Internal Sorting Algorithms: Bubble Sort, Insertion Sort, Selection Sort",
 "k": "theoretical",
 "id": "00cc76e3d39f",
-"x": "f7fb007dafbd"
+"x": "f7fb007dafbd",
+"L": [
+"algorithms-complexity",
+2
+]
 },
 {
 "w": "4",
@@ -2107,7 +2243,11 @@
 "t": "Internal Sorting Algorithms: Quick Sort, Shell Sort, Tree Sort",
 "k": "theoretical",
 "id": "29b5d3cbe148",
-"x": "c81b528b86da"
+"x": "c81b528b86da",
+"L": [
+"algorithms-complexity",
+2
+]
 },
 {
 "w": "5",
@@ -2121,7 +2261,11 @@
 "t": "External Sorting Algorithms: Merge Sort, Balance Two way Merge Sort",
 "k": "theoretical",
 "id": "a506355508af",
-"x": "bea442e8f971"
+"x": "bea442e8f971",
+"L": [
+"algorithms-complexity",
+3
+]
 },
 {
 "w": "6",
@@ -2142,49 +2286,83 @@
 "t": "Algorithmic Strategies: Brute-force algorithms, Greedy algorithms",
 "k": "theoretical",
 "id": "d062599a5909",
-"x": "bcf39a32ee42"
+"x": "bcf39a32ee42",
+"L": [
+"algorithms-complexity",
+4
+]
 },
 {
 "w": "9",
 "t": "Algorithmic Strategies: Divide-and-conquer (cross-reference SDF/Algorithms and Design/Problem-solving strategies)",
 "k": "theoretical",
 "id": "2267ce9d19cf",
-"x": "cdd77a05da19"
+"x": "cdd77a05da19",
+"L": [
+"algorithms-complexity",
+4
+]
 },
 {
 "w": "10",
 "t": "Algorithmic Strategies: Recursive backtracking, Dynamic Programming",
 "k": "theoretical",
 "id": "f55181ade0c2",
-"x": "f468712f6024"
+"x": "f468712f6024",
+"L": [
+"algorithms-complexity",
+5
+]
 },
 {
 "w": "11",
 "t": "Graphs: Basic definitions and applications, Graph traversal, Testing bipartiteness, Connectivity in directed graphs",
 "k": "theoretical",
 "id": "4fed9b408c4c",
-"x": "ee2562e18bcc"
+"x": "ee2562e18bcc",
+"L": [
+"algorithms-complexity",
+6
+]
 },
 {
 "w": "12",
 "t": "Algorithmic Strategies: Branch-and-bound Heuristics Reduction: transform-and-conquer",
 "k": "theoretical",
 "id": "925be763a31e",
-"x": "4d2b0f11c503"
+"x": "4d2b0f11c503",
+"L": [
+"algorithms-complexity",
+5
+]
 },
 {
 "w": "13",
 "t": "Dynamic Programming Shortest paths revisited Longest increasing subsequences approach",
 "k": "theoretical",
 "id": "5e9ab682df34",
-"x": "171526a7c270"
+"x": "171526a7c270",
+"L": [
+"algorithms-complexity",
+5
+]
 },
 {
 "w": "14",
 "t": "matrix multiplication shortest paths Independent sets in trees",
 "k": "theoretical",
 "id": "702ee6bd0a89",
-"x": "e1dc500efaca"
+"x": "e1dc500efaca",
+"L": [
+"algorithms-complexity",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "algorithms-complexity",
+"title": "الخوارزميات وتعقيدها"
 }
 ]
 },
@@ -2462,7 +2640,11 @@
 "t": "Introduction of PHP",
 "k": "theoretical",
 "id": "cb876fdd9598",
-"x": "5c59aeefcbda"
+"x": "5c59aeefcbda",
+"L": [
+"web-php-mysql",
+0
+]
 },
 {
 "w": "1",
@@ -2476,7 +2658,11 @@
 "t": "Installing Web Servers and Creating PHP Programs",
 "k": "theoretical",
 "id": "a03968f6eada",
-"x": "2706ce7f9b14"
+"x": "2706ce7f9b14",
+"L": [
+"web-php-mysql",
+0
+]
 },
 {
 "w": "2",
@@ -2497,14 +2683,22 @@
 "t": "Converting Between Data Types And Operator and Expression",
 "k": "theoretical",
 "id": "9947c5bfeab0",
-"x": "45b9e89fa6e5"
+"x": "45b9e89fa6e5",
+"L": [
+"web-php-mysql",
+1
+]
 },
 {
 "w": "4",
 "t": "Conditionals",
 "k": "theoretical",
 "id": "006b7c6cd000",
-"x": "33410a332de7"
+"x": "33410a332de7",
+"L": [
+"web-php-mysql",
+2
+]
 },
 {
 "w": "4",
@@ -2518,7 +2712,11 @@
 "t": "Loops",
 "k": "theoretical",
 "id": "7a61c24cf4b7",
-"x": "a29220cbe0ff"
+"x": "a29220cbe0ff",
+"L": [
+"web-php-mysql",
+2
+]
 },
 {
 "w": "5",
@@ -2532,7 +2730,11 @@
 "t": "PHP Functions",
 "k": "theoretical",
 "id": "2a237019b3cf",
-"x": "892842ef52b6"
+"x": "892842ef52b6",
+"L": [
+"web-php-mysql",
+2
+]
 },
 {
 "w": "6",
@@ -2553,7 +2755,11 @@
 "t": "PHP Array",
 "k": "theoretical",
 "id": "fb9b87c606aa",
-"x": "7de2e122dad9"
+"x": "7de2e122dad9",
+"L": [
+"web-php-mysql",
+3
+]
 },
 {
 "w": "8",
@@ -2567,42 +2773,66 @@
 "t": "String Manipulation",
 "k": "theoretical",
 "id": "f7927fb4f6dc",
-"x": "68044e75bf3c"
+"x": "68044e75bf3c",
+"L": [
+"web-php-mysql",
+3
+]
 },
 {
 "w": "10",
 "t": "Introduction of Data Driven Websites, MySQL and SQL",
 "k": "theoretical",
 "id": "96756bfeef44",
-"x": "9152ae0e280d"
+"x": "9152ae0e280d",
+"L": [
+"web-php-mysql",
+4
+]
 },
 {
 "w": "11",
 "t": "Querying Web Databases (Part 1)",
 "k": "theoretical",
 "id": "93fb0f29535b",
-"x": "a315a0d387dc"
+"x": "a315a0d387dc",
+"L": [
+"web-php-mysql",
+4
+]
 },
 {
 "w": "12",
 "t": "Querying Web Databases (Part 2)",
 "k": "theoretical",
 "id": "62de7ded4f85",
-"x": "c9774e42095b"
+"x": "c9774e42095b",
+"L": [
+"web-php-mysql",
+4
+]
 },
 {
 "w": "13",
 "t": "User-Driven Querying",
 "k": "theoretical",
 "id": "290e0af55691",
-"x": "cf60d362af76"
+"x": "cf60d362af76",
+"L": [
+"web-php-mysql",
+5
+]
 },
 {
 "w": "14",
 "t": "Validation on the Server and Client",
 "k": "theoretical",
 "id": "6823352b0274",
-"x": "74e49834e2ff"
+"x": "74e49834e2ff",
+"L": [
+"web-php-mysql",
+5
+]
 },
 {
 "w": "15",
@@ -2610,6 +2840,12 @@
 "k": "theoretical",
 "id": "da3b844fa5f8",
 "x": "d869248e6d2a"
+}
+],
+"lessons": [
+{
+"id": "web-php-mysql",
+"title": "تطوير تطبيقات الويب (PHP وMySQL)"
 }
 ]
 },
@@ -2985,6 +3221,12 @@
 "k": "theoretical",
 "id": "b9f802cc3488",
 "x": "f7e028887638"
+}
+],
+"lessons": [
+{
+"id": "crypto-security",
+"title": "أمن المعلومات والتشفير وإدارة المخاطر"
 }
 ]
 },
@@ -3738,105 +3980,171 @@
 "t": "Introduction Data Security",
 "k": "theoretical",
 "id": "a68e1eb21430",
-"x": "5b5e41e3873e"
+"x": "5b5e41e3873e",
+"L": [
+"crypto-security",
+0
+]
 },
 {
 "w": "2",
 "t": "Theory Data Encryption Standard (DES)",
 "k": "theoretical",
 "id": "820440d71576",
-"x": "ec552ec4c56c"
+"x": "ec552ec4c56c",
+"L": [
+"crypto-security",
+2
+]
 },
 {
 "w": "3",
 "t": "Key Security DES",
 "k": "theoretical",
 "id": "d8b3a7f6ebed",
-"x": "8d2d4342577d"
+"x": "8d2d4342577d",
+"L": [
+"crypto-security",
+2
+]
 },
 {
 "w": "4",
 "t": "Practice Data Encryption Standard (DES) and Alternatives",
 "k": "theoretical",
 "id": "931737301ae0",
-"x": "1c0b1d6a1bba"
+"x": "1c0b1d6a1bba",
+"L": [
+"crypto-security",
+2
+]
 },
 {
 "w": "5",
 "t": "Modular Arithmetic and More Historical Ciphers",
 "k": "theoretical",
 "id": "36ce6ebed14f",
-"x": "e8989ba62081"
+"x": "e8989ba62081",
+"L": [
+"crypto-security",
+1
+]
 },
 {
 "w": "6",
 "t": "Introduction to Public-Key Cryptography",
 "k": "theoretical",
 "id": "6ee878a57f06",
-"x": "67419add8a6e"
+"x": "67419add8a6e",
+"L": [
+"crypto-security",
+4
+]
 },
 {
 "w": "7",
 "t": "Multipliccative Inverse",
 "k": "theoretical",
 "id": "50c75d5c1a49",
-"x": "485ebbb59be4"
+"x": "485ebbb59be4",
+"L": [
+"crypto-security",
+1
+]
 },
 {
 "w": "8",
 "t": "The RSA Cryptosystem",
 "k": "theoretical",
 "id": "2d8302102ea9",
-"x": "49e30c20f5ee"
+"x": "49e30c20f5ee",
+"L": [
+"crypto-security",
+4
+]
 },
 {
 "w": "9",
 "t": "Diffie–Hellman Key Exchange",
 "k": "theoretical",
 "id": "b4f8b3a43a57",
-"x": "15764666a935"
+"x": "15764666a935",
+"L": [
+"crypto-security",
+5
+]
 },
 {
 "w": "10",
 "t": "Kerberos",
 "k": "theoretical",
 "id": "d1da908b77e9",
-"x": "0e14e3fa717b"
+"x": "0e14e3fa717b",
+"L": [
+"crypto-security",
+5
+]
 },
 {
 "w": "11",
 "t": "The Advanced Encryption Standard (AES)",
 "k": "theoretical",
 "id": "f8238e7a53a5",
-"x": "75223405811e"
+"x": "75223405811e",
+"L": [
+"crypto-security",
+3
+]
 },
 {
 "w": "12",
 "t": "The Advanced Encryption Standard (AES) II",
 "k": "theoretical",
 "id": "8c25e1fa2efb",
-"x": "34c33430c6da"
+"x": "34c33430c6da",
+"L": [
+"crypto-security",
+3
+]
 },
 {
 "w": "13",
 "t": "Security Network",
 "k": "theoretical",
 "id": "32f7293a9aef",
-"x": "6e9e9d8ca630"
+"x": "6e9e9d8ca630",
+"L": [
+"crypto-security",
+6
+]
 },
 {
 "w": "14",
 "t": "Security Enterprise",
 "k": "theoretical",
 "id": "5d77ff31b04d",
-"x": "f01d7a9a8908"
+"x": "f01d7a9a8908",
+"L": [
+"crypto-security",
+6
+]
 },
 {
 "w": "15",
 "t": "Security Application",
 "k": "theoretical",
 "id": "c4c0a81623da",
-"x": "b82ce9b9b4c3"
+"x": "b82ce9b9b4c3",
+"L": [
+"crypto-security",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "crypto-security",
+"title": "أمن المعلومات والتشفير وإدارة المخاطر"
 }
 ]
 },
