@@ -1,0 +1,37 @@
+{
+ "rows": 5457,
+ "institutions_directory": 130,
+ "institutions_collector": 129,
+ "institutions_with_syllabi": 23,
+ "institutions_without_syllabi": 107,
+ "collector_without_evidence": 103,
+ "collector_with_evidence_not_integrated": [
+  "Erbil polytechnic university",
+  "جامعة القادسية",
+  "جامعة المثنى"
+ ],
+ "directory_not_in_collector": [
+  "الجامعة التقنية في أربيل",
+  "الجامعة التقنية في دهوك",
+  "جامعة السليمانية",
+  "جامعة السليمانية التقنية",
+  "جامعة جابر بن حيان للعلوم الطبية والصيدلانية",
+  "جامعة جرمو",
+  "جامعة حلبجة",
+  "جامعة دهوك",
+  "جامعة رابرين",
+  "جامعة زاخو",
+  "جامعة سوران",
+  "جامعة صلاح الدين",
+  "جامعة كردستان",
+  "جامعة كرميان التقنية",
+  "جامعة كويه",
+  "جامعة هولير الطبية",
+  "ديوان الوقف السني",
+  "ديوان الوقف الشيعي"
+ ],
+ "rows_from_directory": 2705,
+ "rows_discovered": 2715,
+ "rows_with_syllabi": 80,
+ "unmatched_programmes": []
+}

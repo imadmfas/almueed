@@ -221,7 +221,7 @@ async function examSetup(I, s) {
   ${run ? `<div class="card nx-resume"><b>لديك اختبار لم يكتمل في ${esc(I.subjects[run.s].title)}.</b> <a class="btn small" href="#/national/${run.s}/exam?go=1">أكمله</a> <button class="btn small ghost" id="nxdrop">ألغه</button></div>` : ''}
   <form id="nxset" class="card nx-setup">
     <fieldset><legend>عدد الأسئلة</legend>${v.questions.map((k, i) => `<label class="nx-radio"><input type="radio" name="n" value="${k}" ${i ? '' : 'checked'}> ${qn(k)}</label>`).join('')}${v.questions_note ? `<p class="meta">${esc(v.questions_note)}</p>` : ''}</fieldset>
-    <fieldset><legend>درجتك المستهدفة (لمقارنة نتيجتك)</legend><select name="target"><option value="">بلا درجة مستهدفة</option>${v.pass.map(p => `<option value="${p.mark}" ${String(p.mark) + '|' + p.label === lastT ? 'selected' : ''} data-l="${esc(p.label)}">${esc(p.label)} — ${num(p.mark)}</option>`).join('')}</select></fieldset>
+    <fieldset><legend>درجتك المستهدفة (لمقارنة نتيجتك)</legend><select name="target" aria-label="درجتك المستهدفة"><option value="">بلا درجة مستهدفة</option>${v.pass.map(p => `<option value="${p.mark}" ${String(p.mark) + '|' + p.label === lastT ? 'selected' : ''} data-l="${esc(p.label)}">${esc(p.label)} — ${num(p.mark)}</option>`).join('')}</select></fieldset>
     <p class="meta">${esc(I.weights_note)}</p>
     <button class="btn" type="submit">ابدأ الاختبار</button>
   </form>`, 'national', 'اختبار تجريبي');

@@ -410,6 +410,10 @@ export async function courseEnv(pid, oid, tab = 'topics') {
   show(tabs.some(t => t[0] === tab) ? tab : 'topics');
 }
 
+// تنبيه المحتوى الحساس (الطب والقانون والعلوم الإسلامية) قبل اعتماده من مختص
+const SENS = { medicine: 'طبي أو صيدلاني', law: 'قانوني', islamic: 'شرعي' };
+export const sensWarn = f => `<div class="sens-warn" role="note"><b>شرح ${SENS[f] || ''} لم يراجعه مختص بعد.</b> كتبه المعيد على المفردات الرسمية للدراسة والمراجعة، ولا يُعتمد عليه في التشخيص أو العلاج أو الفتوى أو الرأي القانوني؛ المرجع أستاذ المقرر والمصادر المقررة.</div>`;
+
 /* ---------------- الاختبار التفاعلي ---------------- */
 function quizBox(el, qs, onDone, { title = '', onAnswer = noteAnswer } = {}) {
   let answered = 0, right = 0; const wrong = [];
@@ -528,7 +532,7 @@ export async function topicView(pid, oid, k) {
   if (rOn) { const setR = on => { document.body.classList.toggle('reading', on); rOn.setAttribute('aria-pressed', on); if (on) tb?.scrollIntoView({ block: 'start' }); }; rOn.onclick = () => setR(true); rOff.onclick = () => setR(false); }
   const QQ = await X.load('data/quality.json').catch(() => null); const qc = QQ?.courses?.[L.id];
   const nW = qc?.depth?.[w.L[1]];
-  const qline = qc ? `<p class="meta qstat">حالة الشرح: ${qc.status === 'reviewed' ? 'راجعه مختص' : 'فُحص آليًّا (مفاتيح الإجابات والتكرار)، ولم يُراجَع أكاديميًّا بعد'}${nW ? ` · ${nW < 120 ? 'شرح موجز' : nW < 300 ? 'شرح متوسط' : 'شرح مفصل'} (${nW} كلمة)` : ''} · حدّد أي كلمة لتعرف معناها</p>` : '';
+  const qline = (qc?.sensitive && qc.status !== 'reviewed' ? sensWarn(qc.field) : '') + (qc ? `<p class="meta qstat">حالة الشرح: ${qc.status === 'reviewed' ? 'راجعه مختص' : 'فُحص آليًّا (مفاتيح الإجابات والتكرار)، ولم يُراجَع أكاديميًّا بعد'}${nW ? ` · ${nW < 120 ? 'شرح موجز' : nW < 300 ? 'شرح متوسط' : 'شرح مفصل'} (${nW} كلمة)` : ''} · حدّد أي كلمة لتعرف معناها</p>` : '');
   bindLookup(tb);
   const record = pct => {
     t.att = (t.att || 0) + 1; const firstMaster = (t.best || 0) < 80 && pct >= 80;

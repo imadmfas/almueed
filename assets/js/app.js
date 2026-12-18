@@ -1,13 +1,13 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797613088';
-import { initShell, settingsView } from './shell.js?v=1797613088';
-import { upgradeIcons, icon, art } from './icons.js?v=1797613088';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797613088';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797613088';
-import * as ret from './retrieval.js?v=1797613088';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1797613088';
-import { initNational, nationalRoute } from './national.js?v=1797613088';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797613088';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797613605';
+import { initShell, settingsView } from './shell.js?v=1797613605';
+import { upgradeIcons, icon, art } from './icons.js?v=1797613605';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797613605';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797613605';
+import * as ret from './retrieval.js?v=1797613605';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1797613605';
+import { initNational, nationalRoute } from './national.js?v=1797613605';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797613605';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -219,6 +219,7 @@ async function courseView(id, tab = 'lectures', openL = 0) {
   <div class="crumbs"><a href="${backHref}">${esc(backLabel)}</a> / ${esc(c.title)}</div>
   ${c.meta ? `<p class="meta">${esc(c.meta)}</p>` : ''}
   <h1>${c.icon} ${esc(c.title)}</h1><p>${esc(c.summary)}</p>
+  ${await (async () => { const Q = await load('data/quality.json').catch(() => null); const qc = Q?.courses?.[id]; return qc?.sensitive && qc.status !== 'reviewed' ? sensWarn(qc.field) : ''; })()}
   <div class="tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" class="${k === tab ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div>
   <div id="tabBody"></div>`, home ? 'colleges' : 'common', c.title);
 
@@ -485,16 +486,42 @@ async function universitiesView(params) {
   inp.oninput = draw; if (q) draw();
 }
 
+// مؤشرات التغطية الستة لكل مؤسسة: لا تُوصف أي مؤسسة بالاكتمال إلا بعد التحقق من كل مراحلها ومقرراتها ومراجعتها
+async function coverageHtml(u) {
+  let idx; try { idx = await syllabi(); } catch { idx = { programmes: [] }; }
+  const ps = idx.programmes.filter(p => norm(p.university) === norm(u.name));
+  const depts = u.colleges.reduce((n, c) => n + Math.max(1, c.departments.length), 0);
+  const courses = ps.reduce((n, p) => n + p.courses, 0), weeks = ps.reduce((n, p) => n + p.weeks, 0), expl = ps.reduce((n, p) => n + (p.explained || 0), 0);
+  const row = (ok, label, detail) => `<li class="cov ${ok === true ? 'ok' : ok === 'part' ? 'part' : 'no'}"><b>${label}</b><span>${detail}</span></li>`;
+  return `<section class="panel covp"><h2 style="margin-top:0">حالة بيانات المؤسسة في المعيد</h2><ul class="covl">
+    ${row(true, 'مدرجة في الدليل الوزاري', 'دليل الطالب للقبول المركزي 2026–2027')}
+    ${row(u.colleges.length ? true : ps.length ? 'part' : false, 'الكليات والأقسام', u.colleges.length ? `${u.colleges.length} كلية أو معهد و${depts} قسمًا من الدليل` : ps.length ? 'لا يفصّلها الدليل؛ المعروض أدناه من وثائق المفردات الرسمية فقط' : 'لا يفصّلها الدليل الوزاري، ولم تصل وثيقة رسمية بها')}
+    ${row(ps.length ? 'part' : false, 'المقررات الرسمية', ps.length ? `${courses} مقررًا موثقًا في ${ps.length} ${ps.length > 2 ? 'برامج' : 'برنامج'}${u.colleges.length ? ` من أصل ${depts} قسمًا` : ''}` : 'لم يعثر المجمِّع على وثيقة مقررات رسمية بعد')}
+    ${row(weeks ? 'part' : false, 'المفردات الأسبوعية', weeks ? `${weeks} سجلًّا موثقًا بمصدره` : 'غير متاحة')}
+    ${row(expl ? 'part' : false, 'الشروح التعليمية', weeks ? `${Math.round(expl * 100 / weeks)}٪ من المفردات الموثقة لها شرح` : 'لا شروح لعدم توافر المفردات')}
+    ${row(false, 'المراجعة الأكاديمية', 'لم يراجع مختص شروح هذه المؤسسة بعد')}
+  </ul><p class="meta">التغطية جزئية ما لم تُوثق كل مراحل الأقسام ومقرراتها وتُراجع. إن كانت لديك وثيقة منهج رسمية لقسمك فأرسلها من <a href="#/upload">صفحة الرفع</a>.</p></section>`;
+}
+// كليات المؤسسة وأقسامها كما وردت في وثائق المفردات الرسمية، حين لا يفصّلها الدليل الوزاري
+async function sylColleges(u) {
+  let idx; try { idx = await syllabi(); } catch { return `<div class="empty">تُضاف كليات هذه الجامعة وأقسامها تباعًا.</div>`; }
+  const ps = idx.programmes.filter(p => norm(p.university) === norm(u.name));
+  if (!ps.length) return `<div class="empty">لا يفصّل الدليل الوزاري كليات هذه المؤسسة وأقسامها، ولم تصل إلى المعيد وثيقة منهج رسمية لها بعد. <a href="#/upload">أرسل وثيقة قسمك</a>.</div>`;
+  const byC = new Map(); ps.forEach(p => { if (!byC.has(p.college)) byC.set(p.college, []); byC.get(p.college).push(p); });
+  return `<p class="meta">مأخوذة من وثائق المفردات الرسمية التي وثقها المجمِّع، وقد لا تشمل كل كليات المؤسسة.</p>` + [...byC.entries()].map(([c, list]) => `<section class="card section"><h2 style="margin-top:0">${esc(c)}</h2><div class="filters">${list.map(p => `<a class="btn small ghost" href="#/syl/${p.id}">${esc(p.department)} <span class="meta">(${p.courses} مقررًا)</span></a>`).join('')}</div></section>`).join('');
+}
+
 async function uniView(id) {
   const X = await dirIdx();
   const u = X.D.universities.find(x => x.id === id); if (!u) return notFound();
   view(`${pagenav('#/universities', 'الجامعات')}<div class="crumbs"><a href="#/universities">الجامعات</a> / ${esc(u.name)}</div>
   <h1>${esc(u.name)}</h1>
   <p>${u.colleges.length ? `${cnt(u.colleges.length, ['كلية أو معهد واحد', 'كليتان', 'كليات ومعاهد', 'كلية ومعهدًا'])}، و${cnt(u.colleges.reduce((n, c) => n + Math.max(1, c.departments.length), 0), W_DEPT)}` : `${esc(u.kind)}${u.gov ? ' · ' + esc(u.gov) : ''}`}${u.site ? ` · <a href="https://${esc(u.site.replace(/^https?:\/\//, ''))}" target="_blank" rel="noopener" class="ltr">${esc(u.site)}</a>` : ''}</p>
+  ${await coverageHtml(u)}
   ${u.colleges.length ? `<input type="text" id="cq" placeholder="ابحث عن كلية أو قسم في ${esc(u.name)}…">` : ''}
   <div id="cols">${u.colleges.length ? u.colleges.map(c => `<section class="card section" data-c="${esc(norm(c.name + ' ' + c.departments.join(' ')))}"><h2 style="margin-top:0">${esc(c.name)}</h2>${c.branches && c.branches.length ? `<p class="meta">يقبل خريجي الفرع: ${c.branches.map(esc).join('، ')}</p>` : ''}
     <div class="filters">${(c.departments.length ? c.departments : [null]).map(dn => { const name = ALIAS[progName(c.name, dn)] || progName(c.name, dn); return `<a class="btn small ghost" href="${spHref(spKey(name))}">${esc(dn || name)}</a>`; }).join('')}</div></section>`).join('')
-    : `<div class="empty">تُضاف كليات هذه الجامعة وأقسامها تباعًا.</div>`}</div>
+    : await sylColleges(u)}</div>
   ${await sylSection(p => norm(p.university) === norm(u.name))}`, 'universities', u.name);
   const cq = document.getElementById('cq');
   if (cq) cq.oninput = () => { const n = norm(cq.value.trim()); document.querySelectorAll('[data-c]').forEach(el => el.hidden = n && !el.dataset.c.includes(n)); };
@@ -548,7 +575,7 @@ async function searchView(params) {
 
   }
   view(`${pagenav('', '')}<h1>البحث</h1>
-  <form class="searchbox" style="max-width:none" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)"><input name="q" type="text" value="${esc(q)}" style="border:1px solid var(--line)"><button class="btn">بحث</button></form>
+  <form class="searchbox" style="max-width:none" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)"><input name="q" type="search" aria-label="ابحث في المعيد" value="${esc(q)}" style="border:1px solid var(--line)"><button class="btn">بحث</button></form>
   <div class="search-results section">${nq ? ((res.length || (dres && dres.unis.length + dres.cols.length + dres.sps.length)) ? (dres && (dres.unis.length + dres.cols.length + dres.sps.length) ? dirResultsHtml(dres) : '') + (res.length ? `<h3 class="section">في المحتوى (${res.length})</h3>` + res.join('') : '') : `<div class="empty">لا نتائج لـ «${esc(q)}». اطرح سؤالك في <a href="#/forum">المنتدى</a>.</div>`) : ''}</div>`, '', 'البحث');
 }
 
@@ -557,6 +584,25 @@ function about() {
   <p>في الجامعات العربية يرافق المعيدُ الطالبَ في القاعات والمختبرات، فيعيد شرح المحاضرة ويجيب عن أسئلته. وعلى هذا المعنى بُنيت المنصة: رفيق للطالب الجامعي العراقي في كل الاختصاصات العلمية والإنسانية.</p>
   <p>تبدأ المنصة بالمواد المشتركة وترجمان المصطلحات والتعليمات الجامعية والمنتدى، ثم تتسع إلى مواد كل قسم بالتعاون مع الأساتذة.</p>
   <p>فكرة المنصة وإدارتها: الأستاذ الدكتور عماد محمد فرحان.</p></div>`, '', 'عن المنصة');
+}
+function privacyView() {
+  view(`${pagenav('#/about', 'عن المنصة')}<h1>الخصوصية وشروط الاستخدام</h1>
+  <section class="card"><h2 style="margin-top:0">ما الذي يُحفظ وأين</h2><ul>
+    <li><b>في متصفحك فقط</b> (دون حساب): ملفك الدراسي، وتقدمك في المفردات والاختبارات، وسجل أخطائك، ونتائج الاختبارات الوطنية التجريبية، وتفضيلات العرض. لا تغادر جهازك، وتستطيع تصديرها أو مسحها من صفحة <a href="#/progress">تقدمي</a>.</li>
+    <li><b>في حسابك</b> إن سجلت الدخول من المنتدى: الاسم والبريد الإلكتروني، ونسخة من سجل تعلمك للمزامنة بين أجهزتك، وما تنشره في المنتدى، وما ترسله من وثائق أو طلبات إضافة قسمك. تُحفظ في قاعدة بيانات Supabase بصلاحيات تمنع غيرك من قراءة سجل تعلمك.</li>
+    <li>لا تستعمل المنصة إعلانات ولا أدوات تتبع أو تحليل لسلوك المستخدمين.</li>
+    <li>«اسأل المعيد» يبحث داخل الشروح في متصفحك، ولا يرسل سؤالك إلى أي خدمة خارجية.</li></ul></section>
+  <section class="card section"><h2 style="margin-top:0">حقوقك</h2><ul>
+    <li>تصدير سجلك ملفًّا، ومسحه من الجهاز، وحذف نسختك المحفوظة في الحساب، من صفحة <a href="#/progress">تقدمي</a>.</li>
+    <li>طلب حذف حسابك أو ما نشرته في المنتدى بمراسلة إدارة المنصة عبر <a href="#/forum">المنتدى</a>.</li></ul></section>
+  <section class="card section"><h2 style="margin-top:0">طبيعة المحتوى</h2><ul>
+    <li>المفردات الأسبوعية منقولة بنصها من وثائق الجامعات المنشورة، مع رابط كل وثيقة، والمرجع النهائي هو الجامعة وأستاذ المقرر.</li>
+    <li>الشروح والأسئلة من إعداد المعيد للتعلم والتدريب، وتظهر عليها حالة مراجعتها. والشروح الطبية والقانونية والشرعية غير المراجعة يُنبَّه عليها صراحة، ولا تُعتمد في تشخيص أو علاج أو فتوى أو رأي قانوني.</li>
+    <li>أسئلة الاختبارات الوطنية التجريبية تحمل علامة أصلها، ولا يوصف سؤال بأنه وزاري إلا بمصدر رسمي.</li></ul></section>
+  <section class="card section"><h2 style="margin-top:0">شروط الاستخدام</h2><ul>
+    <li>المنصة مجانية للتعلم الشخصي. يُسمح بتنزيل المقررات وطباعتها للدراسة، مع ذكر المصدر عند المشاركة.</li>
+    <li>يلتزم المستخدم في المنتدى بالأدب العلمي، ولا ينشر بيانات شخصية لغيره ولا محتوى مسيئًا أو مخالفًا لحقوق النشر، ويحق للإدارة حذف ما يخالف ذلك.</li>
+    <li>الوثائق المرفوعة تُراجع قبل نشرها، ولا يُنشر منها إلا ما ثبت أنه رسمي ومسموح بنشره.</li></ul></section>`, '', 'الخصوصية وشروط الاستخدام');
 }
 function notFound() {
   view(`${pagenav('', '')}<div class="empty"><h2>الصفحة غير موجودة</h2><p>ربما تغير الرابط. ارجع إلى <a href="#/">الرئيسة</a>.</p></div>`, '', 'غير موجودة');
@@ -607,6 +653,7 @@ async function route() {
       case 'national': return await nationalRoute(p.slice(1), params);
       case 'upload': view(`${pagenav(params.get('d') ? `#/dept/${params.get('d')}` : '', 'القسم')}<h1>أرسل مفردات أو ملزمة</h1><div id="up"></div>`, 'colleges', 'رفع المحتوى'); return renderUpload(document.getElementById('up'), params.get('d') || '', await structure());
       case 'about': return about();
+      case 'privacy': return privacyView();
       case 'settings': return settingsView();
       case 'admin': view(`${pagenav('#/forum', 'المنتدى')}<h1>لوحة المشرف</h1><div id="adm"></div><div id="reqadm" class="section"></div>`, 'forum', 'لوحة المشرف'); renderRequestsAdmin(document.getElementById('reqadm')); return renderAdmin(document.getElementById('adm'));
       case 'forum':

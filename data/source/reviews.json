@@ -1,0 +1,5 @@
+{
+ "_": "سجل المراجعة الأكاديمية متعددة المراحل لشروح المعيد. لكل شرح: field، وstage (specialist ثم editor ثم approved)، وreviews: قائمة {stage, reviewer, role, date, decision, note}. لا يُعد الشرح «مراجَعًا» إلا إذا بلغ approved بمراجعة مختص في التخصص ثم مراجعة تحريرية. يبني tools/audit_content.py حالة كل شرح من هذا الملف، وسجل التعديلات هو تاريخ Git للملفين data/courses/<المعرف>.json وهذا الملف.",
+ "_stages": {"specialist": "مراجعة علمية من تدريسي في التخصص", "editor": "مراجعة تحريرية ولغوية", "approved": "معتمد للنشر"},
+ "entries": {}
+}

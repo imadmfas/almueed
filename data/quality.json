@@ -3,9 +3,9 @@
 "totals": {
 "courses": 131,
 "lectures": 991,
-"questions": 2404,
-"words": 72419,
-"brief_lectures": 945,
+"questions": 2409,
+"words": 72703,
+"brief_lectures": 943,
 "detailed_lectures": 0
 },
 "status": {
@@ -32,7 +32,9 @@
 111
 ],
 "brief": 10,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "advanced-control": {
 "status": "auto",
@@ -53,7 +55,9 @@
 79
 ],
 "brief": 10,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "air-pollution": {
 "status": "auto",
@@ -71,7 +75,9 @@
 43
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "algorithms-complexity": {
 "status": "auto",
@@ -89,7 +95,9 @@
 76
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "analog-communications": {
 "status": "auto",
@@ -110,27 +118,31 @@
 72
 ],
 "brief": 10,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "anatomy-physiology": {
 "status": "auto",
 "lectures": 9,
-"questions": 20,
-"words": 559,
+"questions": 25,
+"words": 843,
 "cited": 0,
 "depth": [
 63,
 63,
 63,
-54,
+222,
 62,
 47,
 67,
-87,
+203,
 53
 ],
-"brief": 9,
-"issues": []
+"brief": 7,
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "animal-production": {
 "status": "auto",
@@ -147,7 +159,9 @@
 53
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "arabic-old-criticism": {
 "status": "auto",
@@ -168,7 +182,9 @@
 108
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "arabic": {
 "status": "auto",
@@ -188,7 +204,9 @@
 "محاضرة بلا أسئلة: التاء المربوطة والتاء المبسوطة",
 "محاضرة بلا أسئلة: العدد والمعدود",
 "محاضرة بلا أسئلة: علامات الترقيم"
-]
+],
+"field": "general",
+"sensitive": false
 },
 "auditing": {
 "status": "auto",
@@ -203,7 +221,9 @@
 49
 ],
 "brief": 4,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "biomedical-sensors": {
 "status": "auto",
@@ -220,7 +240,9 @@
 49
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "blood-transfusion": {
 "status": "auto",
@@ -235,7 +257,9 @@
 55
 ],
 "brief": 4,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "building-materials": {
 "status": "auto",
@@ -252,7 +276,9 @@
 52
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "calculus-supplement": {
 "status": "auto",
@@ -273,7 +299,9 @@
 95
 ],
 "brief": 10,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "climate-change": {
 "status": "auto",
@@ -289,7 +317,9 @@
 48
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "clinical-biochemistry": {
 "status": "auto",
@@ -306,7 +336,9 @@
 53
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "clinical-chem-instruments": {
 "status": "auto",
@@ -326,7 +358,9 @@
 66
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "clinical-enzymology": {
 "status": "auto",
@@ -341,7 +375,9 @@
 58
 ],
 "brief": 4,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "communication-fundamentals": {
 "status": "auto",
@@ -361,7 +397,9 @@
 84
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "company-accounting": {
 "status": "auto",
@@ -377,7 +415,9 @@
 71
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "computer-networks": {
 "status": "auto",
@@ -401,7 +441,9 @@
 67
 ],
 "brief": 13,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "computer": {
 "status": "auto",
@@ -423,7 +465,9 @@
 "محاضرة بلا أسئلة: الشبكات والإنترنت",
 "محاضرة بلا أسئلة: أمن المعلومات",
 "محاضرة بلا أسئلة: معالج النصوص والجداول الإلكترونية"
-]
+],
+"field": "general",
+"sensitive": false
 },
 "control-fundamentals": {
 "status": "auto",
@@ -445,7 +489,9 @@
 94
 ],
 "brief": 11,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "cost-accounting": {
 "status": "auto",
@@ -470,7 +516,9 @@
 90
 ],
 "brief": 14,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "crypto-security": {
 "status": "auto",
@@ -488,7 +536,9 @@
 96
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "data-structures": {
 "status": "auto",
@@ -506,7 +556,9 @@
 85
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "diagnostic-instruments": {
 "status": "auto",
@@ -527,7 +579,9 @@
 41
 ],
 "brief": 10,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "diff-equations-series": {
 "status": "auto",
@@ -544,7 +598,9 @@
 41
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "digital-logic": {
 "status": "auto",
@@ -565,7 +621,9 @@
 67
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "digital-systems": {
 "status": "auto",
@@ -587,7 +645,9 @@
 85
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "dip-lab": {
 "status": "auto",
@@ -605,7 +665,9 @@
 67
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "discrete-math": {
 "status": "auto",
@@ -622,7 +684,9 @@
 126
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "economics-public-finance": {
 "status": "auto",
@@ -639,7 +703,9 @@
 48
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "eia-legislation": {
 "status": "auto",
@@ -657,7 +723,9 @@
 69
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "elec-circuits-ac": {
 "status": "auto",
@@ -677,7 +745,9 @@
 107
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "elec-fund-dc": {
 "status": "auto",
@@ -699,7 +769,9 @@
 89
 ],
 "brief": 10,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "electronic-circuits": {
 "status": "auto",
@@ -719,7 +791,9 @@
 70
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "electronics-fundamentals": {
 "status": "auto",
@@ -740,7 +814,9 @@
 126
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "em-fields": {
 "status": "auto",
@@ -760,7 +836,9 @@
 75
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "embedded-fpga": {
 "status": "auto",
@@ -779,7 +857,9 @@
 65
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "eng-analysis-lab": {
 "status": "auto",
@@ -797,7 +877,9 @@
 89
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "eng-math1": {
 "status": "auto",
@@ -819,7 +901,9 @@
 96
 ],
 "brief": 4,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "eng-math2": {
 "status": "auto",
@@ -841,7 +925,9 @@
 110
 ],
 "brief": 11,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "engineering-drawing-autocad": {
 "status": "auto",
@@ -858,7 +944,9 @@
 48
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "engineering-economics": {
 "status": "auto",
@@ -875,7 +963,9 @@
 64
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "engineering-ethics": {
 "status": "auto",
@@ -892,7 +982,9 @@
 60
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "engineering-geology": {
 "status": "auto",
@@ -909,7 +1001,9 @@
 45
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "engineering-mechanics": {
 "status": "auto",
@@ -930,7 +1024,9 @@
 79
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "engineering-physics": {
 "status": "auto",
@@ -948,7 +1044,9 @@
 87
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "engineering-workshops": {
 "status": "auto",
@@ -964,7 +1062,9 @@
 65
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "english": {
 "status": "auto",
@@ -982,7 +1082,9 @@
 "محاضرة بلا أسئلة: أقسام الكلام (Parts of Speech)",
 "محاضرة بلا أسئلة: الأزمنة الأساسية (Basic Tenses)",
 "محاضرة بلا أسئلة: الجملة الأكاديمية"
-]
+],
+"field": "general",
+"sensitive": false
 },
 "env-chemistry": {
 "status": "auto",
@@ -999,7 +1101,9 @@
 40
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "env-microbiology": {
 "status": "auto",
@@ -1016,7 +1120,9 @@
 60
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "eye-diseases-imaging": {
 "status": "auto",
@@ -1031,7 +1137,9 @@
 63
 ],
 "brief": 4,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "field-crops-principles": {
 "status": "auto",
@@ -1047,7 +1155,9 @@
 59
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "financial-accounting": {
 "status": "auto",
@@ -1067,7 +1177,9 @@
 109
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "fluid-mechanics": {
 "status": "auto",
@@ -1086,7 +1198,9 @@
 65
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "general-physics": {
 "status": "auto",
@@ -1106,7 +1220,9 @@
 142
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "gis-remote-sensing": {
 "status": "auto",
@@ -1123,7 +1239,9 @@
 62
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "government-specialized-accounting": {
 "status": "auto",
@@ -1137,7 +1255,9 @@
 54
 ],
 "brief": 3,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "hematology": {
 "status": "auto",
@@ -1155,7 +1275,9 @@
 77
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "histology": {
 "status": "auto",
@@ -1171,7 +1293,9 @@
 58
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "histopathology": {
 "status": "auto",
@@ -1188,7 +1312,9 @@
 55
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "human-rights": {
 "status": "auto",
@@ -1212,7 +1338,9 @@
 "محاضرة بلا أسئلة: المواثيق الدولية لحقوق الإنسان",
 "محاضرة بلا أسئلة: الحقوق والحريات في دستور جمهورية العراق ",
 "محاضرة بلا أسئلة: الديمقراطية: مفهومها وصورها"
-]
+],
+"field": "law",
+"sensitive": true
 },
 "hydrology": {
 "status": "auto",
@@ -1229,7 +1357,9 @@
 77
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "immunology": {
 "status": "auto",
@@ -1246,7 +1376,9 @@
 43
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "industrial-iot": {
 "status": "auto",
@@ -1265,7 +1397,9 @@
 56
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "industrial-pharmacy-1": {
 "status": "auto",
@@ -1282,7 +1416,9 @@
 74
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "industrial-pharmacy-2": {
 "status": "auto",
@@ -1299,7 +1435,9 @@
 76
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "industrial-wastewater": {
 "status": "auto",
@@ -1317,7 +1455,9 @@
 44
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "instrumentation-measurement": {
 "status": "auto",
@@ -1339,7 +1479,9 @@
 76
 ],
 "brief": 11,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "intermediate-accounting": {
 "status": "auto",
@@ -1355,7 +1497,9 @@
 57
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "iot-lab": {
 "status": "auto",
@@ -1375,7 +1519,9 @@
 95
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "iot-networks-protocols": {
 "status": "auto",
@@ -1393,7 +1539,9 @@
 69
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "iot-programming": {
 "status": "auto",
@@ -1412,7 +1560,9 @@
 61
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "iot-sensors-devices": {
 "status": "auto",
@@ -1430,7 +1580,9 @@
 53
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "lab-management-ethics": {
 "status": "auto",
@@ -1444,7 +1596,9 @@
 50
 ],
 "brief": 3,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "matlab-programming": {
 "status": "auto",
@@ -1461,7 +1615,9 @@
 39
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "media-discourse-language": {
 "status": "auto",
@@ -1480,7 +1636,9 @@
 77
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "medical-bacteriology": {
 "status": "auto",
@@ -1502,7 +1660,9 @@
 34
 ],
 "brief": 11,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "medical-biology": {
 "status": "auto",
@@ -1521,7 +1681,9 @@
 96
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "medical-chemistry-lab": {
 "status": "auto",
@@ -1539,7 +1701,9 @@
 73
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "medical-communications": {
 "status": "auto",
@@ -1558,7 +1722,9 @@
 40
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "medical-genetics": {
 "status": "auto",
@@ -1575,7 +1741,9 @@
 60
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "medical-imaging": {
 "status": "auto",
@@ -1594,7 +1762,9 @@
 49
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "medical-lab-instruments": {
 "status": "auto",
@@ -1616,7 +1786,9 @@
 55
 ],
 "brief": 11,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "medical-parasitology": {
 "status": "auto",
@@ -1630,7 +1802,9 @@
 37
 ],
 "brief": 3,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "medical-physics": {
 "status": "auto",
@@ -1654,7 +1828,9 @@
 77
 ],
 "brief": 13,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "microprocessors-8085": {
 "status": "auto",
@@ -1679,7 +1855,9 @@
 66
 ],
 "brief": 14,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "nahw-taysir": {
 "status": "auto",
@@ -1701,7 +1879,9 @@
 126
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "noise-pollution": {
 "status": "auto",
@@ -1719,7 +1899,9 @@
 69
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "ocular-prosthetics": {
 "status": "auto",
@@ -1736,7 +1918,9 @@
 57
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "oop-cpp": {
 "status": "auto",
@@ -1756,7 +1940,9 @@
 91
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "operating-systems": {
 "status": "auto",
@@ -1777,7 +1963,9 @@
 95
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "ophthalmic-dispensing": {
 "status": "auto",
@@ -1793,7 +1981,9 @@
 52
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "parallel-computing": {
 "status": "auto",
@@ -1818,7 +2008,9 @@
 49
 ],
 "brief": 14,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "petroleum-engineering-fundamentals": {
 "status": "auto",
@@ -1838,7 +2030,9 @@
 83
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "petroleum-geology": {
 "status": "auto",
@@ -1857,7 +2051,9 @@
 81
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "pharmacology-1": {
 "status": "auto",
@@ -1875,7 +2071,9 @@
 75
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "pharmacology-2": {
 "status": "auto",
@@ -1893,7 +2091,9 @@
 79
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "pharmacology-3": {
 "status": "auto",
@@ -1909,7 +2109,9 @@
 111
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "pic-microcontrollers": {
 "status": "auto",
@@ -1934,7 +2136,9 @@
 70
 ],
 "brief": 14,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "plant-botany-anatomy": {
 "status": "auto",
@@ -1953,7 +2157,9 @@
 51
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "plant-chemistry": {
 "status": "auto",
@@ -1969,7 +2175,9 @@
 43
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "plc-automation": {
 "status": "auto",
@@ -1990,7 +2198,9 @@
 55
 ],
 "brief": 10,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "power-electronics": {
 "status": "auto",
@@ -2010,7 +2220,9 @@
 90
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "principles-management": {
 "status": "auto",
@@ -2027,7 +2239,9 @@
 45
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "prob-stats-eng": {
 "status": "auto",
@@ -2048,7 +2262,9 @@
 108
 ],
 "brief": 10,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "prog-cpp-essentials": {
 "status": "auto",
@@ -2070,7 +2286,9 @@
 77
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "python-programming": {
 "status": "auto",
@@ -2091,7 +2309,9 @@
 94
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "quran-text-analysis": {
 "status": "auto",
@@ -2112,7 +2332,9 @@
 89
 ],
 "brief": 9,
-"issues": []
+"issues": [],
+"field": "islamic",
+"sensitive": true
 },
 "radioactive-pollution": {
 "status": "auto",
@@ -2127,7 +2349,9 @@
 72
 ],
 "brief": 4,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "realtime-systems": {
 "status": "auto",
@@ -2149,7 +2373,9 @@
 48
 ],
 "brief": 11,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "soil-mechanics": {
 "status": "auto",
@@ -2167,7 +2393,9 @@
 76
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "soil-pollution": {
 "status": "auto",
@@ -2186,7 +2414,9 @@
 75
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "soil-science-principles": {
 "status": "auto",
@@ -2205,7 +2435,9 @@
 122
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "solid-hazardous-waste": {
 "status": "auto",
@@ -2223,7 +2455,9 @@
 97
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "stem-cells-embryology": {
 "status": "auto",
@@ -2238,7 +2472,9 @@
 55
 ],
 "brief": 4,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "strabismus-orthoptics": {
 "status": "auto",
@@ -2254,7 +2490,9 @@
 69
 ],
 "brief": 5,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "strength-of-materials": {
 "status": "auto",
@@ -2272,7 +2510,9 @@
 47
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "structural-analysis": {
 "status": "auto",
@@ -2291,7 +2531,9 @@
 57
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "structural-geology": {
 "status": "auto",
@@ -2309,7 +2551,9 @@
 119
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "surveying": {
 "status": "auto",
@@ -2327,7 +2571,9 @@
 76
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "unified-accounting-system": {
 "status": "auto",
@@ -2342,7 +2588,9 @@
 61
 ],
 "brief": 4,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "virology-mycology": {
 "status": "auto",
@@ -2359,7 +2607,9 @@
 45
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "medicine",
+"sensitive": true
 },
 "visual-basic-intro": {
 "status": "auto",
@@ -2374,7 +2624,9 @@
 66
 ],
 "brief": 4,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "water-quality": {
 "status": "auto",
@@ -2392,7 +2644,9 @@
 70
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "water-treatment-1": {
 "status": "auto",
@@ -2410,7 +2664,9 @@
 74
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "water-treatment-2": {
 "status": "auto",
@@ -2428,7 +2684,9 @@
 62
 ],
 "brief": 7,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "web-php-mysql": {
 "status": "auto",
@@ -2445,7 +2703,9 @@
 86
 ],
 "brief": 6,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 },
 "wireless-sensor-networks": {
 "status": "auto",
@@ -2464,7 +2724,9 @@
 43
 ],
 "brief": 8,
-"issues": []
+"issues": [],
+"field": "general",
+"sensitive": false
 }
 }
 }

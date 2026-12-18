@@ -1,0 +1,44 @@
+{
+ "_": "تصنيف الشروح بحسب الحقل. الحقول في sensitive تُعرض للطالب بتنبيه «لم يراجعه مختص» حتى تُعتمد في data/source/reviews.json.",
+ "sensitive": [
+  "medicine",
+  "law",
+  "islamic"
+ ],
+ "fields": {
+  "medicine": [
+   "anatomy-physiology",
+   "blood-transfusion",
+   "clinical-biochemistry",
+   "clinical-chem-instruments",
+   "clinical-enzymology",
+   "eye-diseases-imaging",
+   "hematology",
+   "histology",
+   "histopathology",
+   "immunology",
+   "industrial-pharmacy-1",
+   "industrial-pharmacy-2",
+   "lab-management-ethics",
+   "medical-bacteriology",
+   "medical-biology",
+   "medical-chemistry-lab",
+   "medical-genetics",
+   "medical-parasitology",
+   "ocular-prosthetics",
+   "ophthalmic-dispensing",
+   "pharmacology-1",
+   "pharmacology-2",
+   "pharmacology-3",
+   "stem-cells-embryology",
+   "strabismus-orthoptics",
+   "virology-mycology"
+  ],
+  "law": [
+   "human-rights"
+  ],
+  "islamic": [
+   "quran-text-analysis"
+  ]
+ }
+}

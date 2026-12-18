@@ -1,7 +1,14 @@
 """فحص آلي لجودة الشروح وبنوك الأسئلة. يكتب data/quality.json.
 الحالة القصوى التي يمنحها هذا الفحص: «فُحص آليًّا». المراجعة الأكاديمية لا يمنحها إلا مراجع بشري (data/source/reviews.json)."""
 import json, pathlib, re, collections, html
-REV = json.loads(pathlib.Path("data/source/reviews.json").read_text(encoding="utf8")) if pathlib.Path("data/source/reviews.json").exists() else {}
+_R = json.loads(pathlib.Path("data/source/reviews.json").read_text(encoding="utf8")) if pathlib.Path("data/source/reviews.json").exists() else {}
+REV = _R.get("entries", {}) if "entries" in _R else _R
+# الحقول الحساسة: لا يُنشر شرحها على أنه معتمد قبل مراجعة مختص، ويظهر للطالب تنبيه صريح
+FIELDS = json.loads(pathlib.Path("data/source/content_fields.json").read_text(encoding="utf8"))
+def field_of(cid):
+    for f, ids in FIELDS["fields"].items():
+        if cid in ids: return f
+    return "general"
 out, totals = {}, collections.Counter()
 allq = collections.defaultdict(list)
 for f in sorted(pathlib.Path("data/courses").glob("*.json")):
@@ -24,8 +31,9 @@ for f in sorted(pathlib.Path("data/courses").glob("*.json")):
     refs = sum(1 for l in lects if "class='refs'" in l.get("html", "") or 'class="refs"' in l.get("html", ""))
     totals["courses"] += 1; totals["lectures"] += len(lects); totals["questions"] += len(qs); totals["words"] += words; totals["brief_lectures"] += sum(1 for n in depth if n < 120); totals["detailed_lectures"] += sum(1 for n in depth if n >= 300)
     hard = [x for x in issues if x.startswith(("مفتاح", "خيارات أقل"))]
-    status = "withdrawn" if hard else ("reviewed" if cid in REV else "auto")
-    out[cid] = {"status": status, "lectures": len(lects), "questions": len(qs), "words": words, "cited": refs, "depth": depth, "brief": sum(1 for n in depth if n < 120), "issues": issues[:30], **({"review": REV[cid]} if cid in REV else {})}
+    st_ = REV.get(cid, {}).get("stage"); status = "withdrawn" if hard else ("reviewed" if st_ == "approved" else "in_review" if st_ else "auto")
+    fld = field_of(cid)
+    out[cid] = {"status": status, "lectures": len(lects), "questions": len(qs), "words": words, "cited": refs, "depth": depth, "brief": sum(1 for n in depth if n < 120), "issues": issues[:30], "field": fld, "sensitive": fld in FIELDS["sensitive"], **({"review": REV[cid]} if cid in REV else {})}
 dups = {q: sorted(set(c)) for q, c in allq.items() if len(c) > 1 and len(q) > 15}
 for q, cs in dups.items():
     for c in cs:
