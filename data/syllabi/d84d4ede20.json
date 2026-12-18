@@ -25,7 +25,11 @@
 "t": "The density of a liquid by means of a loaded test tube.",
 "k": "practical",
 "id": "44ca695514ae",
-"x": "54ec3c0f47d6"
+"x": "54ec3c0f47d6",
+"L": [
+"general-physics",
+0
+]
 },
 {
 "w": "1",
@@ -39,7 +43,11 @@
 "t": "The focal length of a concave mirror.",
 "k": "practical",
 "id": "69a61ea4bb37",
-"x": "a0fc1b0b8c3a"
+"x": "a0fc1b0b8c3a",
+"L": [
+"general-physics",
+7
+]
 },
 {
 "w": "2",
@@ -53,14 +61,22 @@
 "t": "Physics of the skeleton Introduction Bone composition Skeleton design and bone strength Lubrication of bone joints Measurement of bone mineral in the body",
 "k": "theoretical",
 "id": "a049cf7e2707",
-"x": "2ea8d12b6143"
+"x": "2ea8d12b6143",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "3",
 "t": "The falling of a small sphere through a viscous medium",
 "k": "practical",
 "id": "b2f566ee4de0",
-"x": "aaa889ec7637"
+"x": "aaa889ec7637",
+"L": [
+"general-physics",
+5
+]
 },
 {
 "w": "4",
@@ -74,7 +90,11 @@
 "t": "The velocity of sound by means of resonance tube closed at one end.",
 "k": "practical",
 "id": "ff7cfe3b3c73",
-"x": "ab0ae36bac11"
+"x": "ab0ae36bac11",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "5",
@@ -88,28 +108,44 @@
 "t": "To verify ohm’s law and to find unknown resistance by using ohm’s law.",
 "k": "practical",
 "id": "ffc476efa08d",
-"x": "27f2254fd2c2"
+"x": "27f2254fd2c2",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "6",
 "t": "Pressure in the digestive system, Pressure in the skeleton, Pressure in the urinary bladder, Pressure effects while diving Hyperbaric oxygen therapy (HOT(",
 "k": "theoretical",
 "id": "796dcdbdd42c",
-"x": "60e3ddd93307"
+"x": "60e3ddd93307",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "6",
 "t": "Find the refractive index of the prism.",
 "k": "practical",
 "id": "e55a0a9bc297",
-"x": "b75bd4591206"
+"x": "b75bd4591206",
+"L": [
+"general-physics",
+7
+]
 },
 {
 "w": "7",
 "t": "Boyles law",
 "k": "practical",
 "id": "688e471b9a09",
-"x": "d1dd8793c87c"
+"x": "d1dd8793c87c",
+"L": [
+"general-physics",
+4
+]
 },
 {
 "w": "7",
@@ -123,35 +159,55 @@
 "t": "The physics of the cardiovascular System Introduction Major components of the cardiovascular system O2 and CO2 exchange in the capillary system work done by the heart Blood pressure and its measurement Pressure across the blood vessel wall (trans mural pressure)",
 "k": "theoretical",
 "id": "6da96faf523a",
-"x": "09ed485dfd19"
+"x": "09ed485dfd19",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "8",
 "t": "A simple critical angle method for the refractive index of a liquid using a glass block.",
 "k": "practical",
 "id": "e0dcc354369a",
-"x": "cc97dc944265"
+"x": "cc97dc944265",
+"L": [
+"general-physics",
+7
+]
 },
 {
 "w": "9",
 "t": "Bernoulli's principle applied to the cardiovascular system The velocity of blood flow Blood flow (laminar and )turbulent Heart sounds The physics of some cardiovascular diseases Some other functions of the blood",
 "k": "theoretical",
 "id": "16644d81a96b",
-"x": "6c795a8f0ea3"
+"x": "6c795a8f0ea3",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "9",
 "t": "The specific heat capacity of a poor conductor by the method of mixtures.",
 "k": "practical",
 "id": "bdc4493b6a20",
-"x": "878d81673bc8"
+"x": "878d81673bc8",
+"L": [
+"general-physics",
+3
+]
 },
 {
 "w": "10",
 "t": "Electricity within the body Introduction The nervous system and the neuron Electrical potential of nerves Electrical signals from muscle )The electrocardiogram) Electrical signals from the heart (The electrocardiogram) Electrical signal from the brain (The electroencephalogram)",
 "k": "theoretical",
 "id": "f5233d04b6c1",
-"x": "6fcc7c4ba230"
+"x": "6fcc7c4ba230",
+"L": [
+"medical-physics",
+7
+]
 },
 {
 "w": "11",
@@ -165,42 +221,66 @@
 "t": "Physics of the ear and Hearing Introduction The outer ear The middle ear The inner ear Sensitivity of the ear Hearing tests deafness and hearing aids",
 "k": "theoretical",
 "id": "404ff2aacdf3",
-"x": "99c493d487b7"
+"x": "99c493d487b7",
+"L": [
+"medical-physics",
+8
+]
 },
 {
 "w": "13",
 "t": "Physics of eyes and vision Introduction Focusing elements of the eye Some other elements of the eye The retina-the light detector of the eye The sensation of the vision Diffraction effects on the eye Visual acuity and resolution of the eyes Optical illusions and related phenomena Defective vision and its correction Color vision and chromatic aberration Instruments used in ophthalmology",
 "k": "theoretical",
 "id": "0f8ac98e7b3d",
-"x": "6ac1c4d56f47"
+"x": "6ac1c4d56f47",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "13",
 "t": "Blood Pressure",
 "k": "practical",
 "id": "b51ced237169",
-"x": "db2b3d20cc89"
+"x": "db2b3d20cc89",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "14",
 "t": "Simple pendulum",
 "k": "practical",
 "id": "2ea7d4bfee73",
-"x": "94248bec1638"
+"x": "94248bec1638",
+"L": [
+"general-physics",
+2
+]
 },
 {
 "w": "14",
 "t": "Application of physics in medicine Application of heat and cold in medicine Introduction",
 "k": "theoretical",
 "id": "7c0397870508",
-"x": "92969b3f5151"
+"x": "92969b3f5151",
+"L": [
+"medical-physics",
+2
+]
 },
 {
 "w": "15",
 "t": "Cathode ray oscilloscope.",
 "k": "practical",
 "id": "879c53b7d815",
-"x": "744007264005"
+"x": "744007264005",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "15",
@@ -214,21 +294,33 @@
 "t": "cardiovascular instrumentation introduction Biopotentials of the heart Electrodes of ECG Amplifier used with ECG Patient monitoring in ECG Defibrillation Pacemakers",
 "k": "theoretical",
 "id": "2cab6f8b8135",
-"x": "bd4293e22ab1"
+"x": "bd4293e22ab1",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "16",
 "t": "To verify Newton ́s law of cooling a liquid.",
 "k": "practical",
 "id": "dd35ca06f684",
-"x": "510301ba7c97"
+"x": "510301ba7c97",
+"L": [
+"general-physics",
+3
+]
 },
 {
 "w": "17",
 "t": "Determination of the refractive index of the glass prism.",
 "k": "practical",
 "id": "cb6d4c184eb2",
-"x": "d44a4d2dd908"
+"x": "d44a4d2dd908",
+"L": [
+"general-physics",
+7
+]
 },
 {
 "w": "17",
@@ -242,7 +334,11 @@
 "t": "Experiments with a spiral spring",
 "k": "practical",
 "id": "655ce5bc0574",
-"x": "e49e24c21734"
+"x": "e49e24c21734",
+"L": [
+"general-physics",
+6
+]
 },
 {
 "w": "18",
@@ -256,84 +352,132 @@
 "t": "Experiments with cantilever",
 "k": "practical",
 "id": "6aab56e7aa60",
-"x": "40215690f22e"
+"x": "40215690f22e",
+"L": [
+"general-physics",
+6
+]
 },
 {
 "w": "19",
 "t": "Sound in medicine Introduction General properties of sound The body as a drum )percussion in medicine( The stethoscope Ultrasound pictures of the Sound Ultrasound to measure motion Physiological effects of ultrasound in therapy The production of speech phonation(",
 "k": "theoretical",
 "id": "6f5ebc1f8bde",
-"x": "dbf8e30388e3"
+"x": "dbf8e30388e3",
+"L": [
+"medical-physics",
+8
+]
 },
 {
 "w": "20",
 "t": "Light in medicine",
 "k": "theoretical",
 "id": "2486729afca9",
-"x": "513b226ce304"
+"x": "513b226ce304",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "20",
 "t": "Temperature measurement using clinical mercury thermometer and thermocouple",
 "k": "practical",
 "id": "40896a09c745",
-"x": "cba21e4e6cb6"
+"x": "cba21e4e6cb6",
+"L": [
+"general-physics",
+3
+]
 },
 {
 "w": "21",
 "t": "The acceleration of free fall by means of simple pendulum",
 "k": "practical",
 "id": "11b5c8ea3f83",
-"x": "539dcd732a4c"
+"x": "539dcd732a4c",
+"L": [
+"general-physics",
+2
+]
 },
 {
 "w": "21",
 "t": "Application of Radiation in medicine Physics of diagnostic X- ray Introduction Production of X-ray beams Absorption of X-ray by the materials Making an X- ray image Radiation to patient from X-ray Producing lives X-ray images- fluoroscopy X-ray slices of the body Radiation taken without film",
 "k": "theoretical",
 "id": "2f3630752dd3",
-"x": "aeb2c3636c68"
+"x": "aeb2c3636c68",
+"L": [
+"medical-physics",
+10
+]
 },
 {
 "w": "22",
 "t": "Experiments on radioactivity to investigate the characteristics of Geiger-Muller(G-M) tube",
 "k": "practical",
 "id": "5cd79308e0c0",
-"x": "323005e5afbe"
+"x": "323005e5afbe",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "22",
 "t": "Physics of Nuclear medicine and application of Radioisotopes Introduction Basic characteristics and units of radioactivity Sources of radioactivity for Nuclear medicine Statistical aspects of Nuclear medicine Basic instrumentation and its applications Nuclear medicine imaging devices Physical principles of Nuclear medicine imaging procedure Therapy with radioactivity Radiation doses in nuclear",
 "k": "theoretical",
 "id": "c03013e9fcfe",
-"x": "9e2f74126e80"
+"x": "9e2f74126e80",
+"L": [
+"medical-physics",
+11
+]
 },
 {
 "w": "23",
 "t": "Physics of Radiation therapy Introduction The dose units used in Radiotherapy Principles of Radiation therapy A short course in Radiotherapy treatment planning Megavoltage therapy Short-distance in Radiotherapy or branchy thereby Other Radiation sources Closing though on Radiotherapy",
 "k": "theoretical",
 "id": "c8cc682d2842",
-"x": "c03f8ab3bc64"
+"x": "c03f8ab3bc64",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "23",
 "t": "semiconductor \"Junction diode\"",
 "k": "practical",
 "id": "dbf825f99435",
-"x": "8094843ec62f"
+"x": "8094843ec62f",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "24",
 "t": "Radiation protection Introduction Biological effect of ionizing Radiation Radiation protection units and limits Radiation protection instrumentation Radiation protection in diagnostic radiology Radiation protection in Radiation therapy Radiation protection in Nuclear medicine Radiation accidents",
 "k": "theoretical",
 "id": "f98fc2846b11",
-"x": "44f01ef84cc2"
+"x": "44f01ef84cc2",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "24",
 "t": "Measurement of A.C and D.C voltage with the Cathode Ray Oscilloscope (CRO)",
 "k": "practical",
 "id": "fbfc3a0917af",
-"x": "81a166a88436"
+"x": "81a166a88436",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "25",
@@ -341,6 +485,16 @@
 "k": "theoretical",
 "id": "a92861cf02d8",
 "x": "585d09fbd163"
+}
+],
+"lessons": [
+{
+"id": "medical-physics",
+"title": "الفيزياء الطبية"
+},
+{
+"id": "general-physics",
+"title": "الفيزياء العامة وتجاربها المختبرية"
 }
 ]
 }

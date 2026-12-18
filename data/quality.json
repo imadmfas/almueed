@@ -1,15 +1,15 @@
 {
 "generated": "2026-12-18",
 "totals": {
-"courses": 114,
-"lectures": 870,
-"questions": 2026,
-"words": 61254,
-"brief_lectures": 833,
+"courses": 117,
+"lectures": 895,
+"questions": 2100,
+"words": 63577,
+"brief_lectures": 856,
 "detailed_lectures": 0
 },
 "status": {
-"auto": 114
+"auto": 117
 },
 "courses": {
 "adv-eng-math": {
@@ -1017,6 +1017,26 @@
 "brief": 8,
 "issues": []
 },
+"general-physics": {
+"status": "auto",
+"lectures": 9,
+"questions": 26,
+"words": 891,
+"cited": 0,
+"depth": [
+101,
+77,
+73,
+101,
+99,
+105,
+92,
+101,
+142
+],
+"brief": 8,
+"issues": []
+},
 "gis-remote-sensing": {
 "status": "auto",
 "lectures": 6,
@@ -1338,6 +1358,25 @@
 "brief": 6,
 "issues": []
 },
+"media-discourse-language": {
+"status": "auto",
+"lectures": 8,
+"questions": 24,
+"words": 625,
+"cited": 0,
+"depth": [
+86,
+84,
+68,
+90,
+75,
+80,
+65,
+77
+],
+"brief": 8,
+"issues": []
+},
 "medical-bacteriology": {
 "status": "auto",
 "lectures": 11,
@@ -1358,6 +1397,25 @@
 34
 ],
 "brief": 11,
+"issues": []
+},
+"medical-biology": {
+"status": "auto",
+"lectures": 8,
+"questions": 24,
+"words": 807,
+"cited": 0,
+"depth": [
+109,
+81,
+116,
+93,
+103,
+89,
+120,
+96
+],
+"brief": 7,
 "issues": []
 },
 "medical-chemistry-lab": {

@@ -1,5 +1,5 @@
 {
- "last_sync": "2026-12-18T13:42:31+00:00",
+ "last_sync": "2026-12-18T13:50:16+00:00",
  "snapshot_id": "20261218T132227-6074cada",
  "collector_generated_at": "2026-12-18T13:22:27.159635+00:00",
  "institutions": 20,
@@ -29,13 +29,13 @@
    "rows": 1034
   }
  },
- "offerings_with_explanations": 271,
- "rows_with_explanations": 3733,
- "explanation_files": 114,
- "explanation_files_linked": 114,
+ "offerings_with_explanations": 288,
+ "rows_with_explanations": 3873,
+ "explanation_files": 117,
+ "explanation_files_linked": 117,
  "reviewed_explanations": 0,
- "assessed_explanations": 114,
- "questions": 2026,
+ "assessed_explanations": 117,
+ "questions": 2100,
  "missing": {
   "institutions_without_curriculum_evidence": null,
   "known_programmes_without_complete_curriculum": null,

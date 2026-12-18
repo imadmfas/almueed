@@ -102,21 +102,43 @@
 "t": "انواع المصفوفات وطرق التعامل معها",
 "k": "theoretical",
 "id": "5ffe021345e8",
-"x": "d602a53dbda4"
+"x": "d602a53dbda4",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "14",
 "t": "ضرب المصفوفات وحساب المحدد وايجاد المعكوس",
 "k": "theoretical",
 "id": "1f3debade49c",
-"x": "0f6f0d0542fa"
+"x": "0f6f0d0542fa",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "15",
 "t": "تطبيقات المصفوفات في حل المعادال ت",
 "k": "theoretical",
 "id": "db89eff3bc7e",
-"x": "49e3402fb29c"
+"x": "49e3402fb29c",
+"L": [
+"eng-math2",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
 }
 ]
 },
@@ -158,21 +180,33 @@
 "t": "العدد والمعدود",
 "k": "theoretical",
 "id": "f002b4748a83",
-"x": "34e83ee737fe"
+"x": "34e83ee737fe",
+"L": [
+"arabic",
+2
+]
 },
 {
 "w": "5",
 "t": "كتابة الهمزة وانواعها",
 "k": "theoretical",
 "id": "8e5911f04460",
-"x": "8f16567f33be"
+"x": "8f16567f33be",
+"L": [
+"arabic",
+0
+]
 },
 {
 "w": "6",
 "t": "الفرق بين التاء والهاء والتاء المبسوطة والتاء المربوطة في الكتابة",
 "k": "theoretical",
 "id": "59dc3c185a51",
-"x": "598e3f97110c"
+"x": "598e3f97110c",
+"L": [
+"arabic",
+1
+]
 },
 {
 "w": "8",
@@ -193,7 +227,11 @@
 "t": "عالمات الترقيم واثرها في فهم النص",
 "k": "theoretical",
 "id": "e9b11b00e07d",
-"x": "8968c61811c4"
+"x": "8968c61811c4",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "11",
@@ -229,6 +267,12 @@
 "k": "theoretical",
 "id": "85edafb510f2",
 "x": "778ea26ab24c"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -447,6 +491,12 @@
 "id": "b96d224f9d03",
 "x": "e09c7cdcae57"
 }
+],
+"lessons": [
+{
+"id": "engineering-geology",
+"title": "الجيولوجيا الهندسية"
+}
 ]
 },
 {
@@ -664,6 +714,12 @@
 "id": "db420432ee45",
 "x": "c48ed07f6e14"
 }
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
+}
 ]
 },
 {
@@ -683,14 +739,22 @@
 "t": "مفهوم علم الاقتصاد والمشكلة الاقتصادية",
 "k": "theoretical",
 "id": "4f37b5cdc734",
-"x": "6445c1dce67e"
+"x": "6445c1dce67e",
+"L": [
+"economics-public-finance",
+0
+]
 },
 {
 "w": "2",
 "t": "نظرية الطلب",
 "k": "theoretical",
 "id": "ec04746e5592",
-"x": "8ff01c2aa18f"
+"x": "8ff01c2aa18f",
+"L": [
+"economics-public-finance",
+1
+]
 },
 {
 "w": "3",
@@ -704,7 +768,11 @@
 "t": "نظرية العرض",
 "k": "theoretical",
 "id": "ec68b0225a4c",
-"x": "7f3ae40eb06c"
+"x": "7f3ae40eb06c",
+"L": [
+"economics-public-finance",
+1
+]
 },
 {
 "w": "5",
@@ -718,21 +786,33 @@
 "t": "نظرية الانتاج الزراعي",
 "k": "theoretical",
 "id": "d3d24b383b54",
-"x": "505cc1f7d9d3"
+"x": "505cc1f7d9d3",
+"L": [
+"economics-public-finance",
+2
+]
 },
 {
 "w": "8",
 "t": "تكاليف الانتاج الزراعية",
 "k": "theoretical",
 "id": "3ff82bfd8e22",
-"x": "0542f0508eeb"
+"x": "0542f0508eeb",
+"L": [
+"economics-public-finance",
+2
+]
 },
 {
 "w": "9",
 "t": "الايرادات والارباح الزراعية",
 "k": "theoretical",
 "id": "2cfe9d020376",
-"x": "d0779936e48a"
+"x": "d0779936e48a",
+"L": [
+"economics-public-finance",
+2
+]
 },
 {
 "w": "10",
@@ -753,7 +833,11 @@
 "t": "اقتصاديات الانتاج الزراعي",
 "k": "theoretical",
 "id": "7885462f5333",
-"x": "e041ba4bb6bf"
+"x": "e041ba4bb6bf",
+"L": [
+"economics-public-finance",
+2
+]
 },
 {
 "w": "13",
@@ -776,6 +860,12 @@
 "id": "d221993297d4",
 "x": "e68ed2073ac5"
 }
+],
+"lessons": [
+{
+"id": "economics-public-finance",
+"title": "مبادئ الاقتصاد والمالية العامة"
+}
 ]
 },
 {
@@ -795,189 +885,297 @@
 "t": "تجربة الاحتكاك الشروعي",
 "k": "practical",
 "id": "c3e029207405",
-"x": "554fc1aab03c"
+"x": "554fc1aab03c",
+"L": [
+"general-physics",
+1
+]
 },
 {
 "w": "1",
 "t": "قوى ربط مكونات المادة الجزيئية والذرية",
 "k": "theoretical",
 "id": "f6789ae5eaf5",
-"x": "ab9012602f25"
+"x": "ab9012602f25",
+"L": [
+"general-physics",
+0
+]
 },
 {
 "w": "2",
 "t": "تجربة الاحتكاك الشروعي",
 "k": "practical",
 "id": "22bdbcb3eeec",
-"x": "df6f620af90f"
+"x": "df6f620af90f",
+"L": [
+"general-physics",
+1
+]
 },
 {
 "w": "2",
 "t": "نصف قطر الجزيئة والذرة",
 "k": "theoretical",
 "id": "4d57d9e3e297",
-"x": "736678137a67"
+"x": "736678137a67",
+"L": [
+"general-physics",
+0
+]
 },
 {
 "w": "3",
 "t": "البند ول ال بسيط تجربة",
 "k": "practical",
 "id": "4f012c6e7eb1",
-"x": "a6af74a511e8"
+"x": "a6af74a511e8",
+"L": [
+"general-physics",
+2
+]
 },
 {
 "w": "3",
 "t": "الخاصية الميكانيكية للمادة الكثافة والكتلة والوزن",
 "k": "theoretical",
 "id": "a37bada2fb48",
-"x": "69cba02368d7"
+"x": "69cba02368d7",
+"L": [
+"general-physics",
+0
+]
 },
 {
 "w": "4",
 "t": "البندول البسيط تجربة",
 "k": "practical",
 "id": "974861a27615",
-"x": "f5205d41dbaa"
+"x": "f5205d41dbaa",
+"L": [
+"general-physics",
+2
+]
 },
 {
 "w": "4",
 "t": "الحرارة النوعية وانواع التبادالت الحرارية",
 "k": "theoretical",
 "id": "b971859ba323",
-"x": "153f64e3f88a"
+"x": "153f64e3f88a",
+"L": [
+"general-physics",
+3
+]
 },
 {
 "w": "5",
 "t": "حساب كمية الحرارة وا لسعة الحرارية للمواد",
 "k": "theoretical",
 "id": "1e05b1eb7f5e",
-"x": "8e85cc00b8bb"
+"x": "8e85cc00b8bb",
+"L": [
+"general-physics",
+3
+]
 },
 {
 "w": "5",
 "t": "الشد السطحي تجربة",
 "k": "practical",
 "id": "857746ec0bdd",
-"x": "91aee17e580b"
+"x": "91aee17e580b",
+"L": [
+"general-physics",
+5
+]
 },
 {
 "w": "6",
 "t": "خواص وشروط السائل الساكن",
 "k": "theoretical",
 "id": "7592887897af",
-"x": "1571b5e30262"
+"x": "1571b5e30262",
+"L": [
+"general-physics",
+4
+]
 },
 {
 "w": "6",
 "t": "الشد السطحي تجربة",
 "k": "practical",
 "id": "c0120453b06c",
-"x": "1c385a311d49"
+"x": "1c385a311d49",
+"L": [
+"general-physics",
+5
+]
 },
 {
 "w": "7",
 "t": "ضغط السائل",
 "k": "theoretical",
 "id": "adea737c9a50",
-"x": "39157b344d9a"
+"x": "39157b344d9a",
+"L": [
+"general-physics",
+4
+]
 },
 {
 "w": "7",
 "t": "تجربة انحناء عارضة",
 "k": "practical",
 "id": "e5c46211bcb3",
-"x": "61a523595f4b"
+"x": "61a523595f4b",
+"L": [
+"general-physics",
+6
+]
 },
 {
 "w": "8",
 "t": "تجربة انحناء عارضة",
 "k": "practical",
 "id": "674817ca144c",
-"x": "d2bed057941e"
+"x": "d2bed057941e",
+"L": [
+"general-physics",
+6
+]
 },
 {
 "w": "9",
 "t": "تجربة قاعدة ارخميدس",
 "k": "practical",
 "id": "0c392cb29ee0",
-"x": "1bc863638a9e"
+"x": "1bc863638a9e",
+"L": [
+"general-physics",
+4
+]
 },
 {
 "w": "9",
 "t": "القوة الدافعة وقانون ارخميدس",
 "k": "theoretical",
 "id": "9d516d1dfbc6",
-"x": "fa0902e3920b"
+"x": "fa0902e3920b",
+"L": [
+"general-physics",
+4
+]
 },
 {
 "w": "10",
 "t": "اللزوجة والشد السطحي للسوائل والضغط التناضحي",
 "k": "theoretical",
 "id": "c4fbe9f244a1",
-"x": "370e2989d160"
+"x": "370e2989d160",
+"L": [
+"general-physics",
+5
+]
 },
 {
 "w": "10",
 "t": "تجربة قاعدة ارخميدس",
 "k": "practical",
 "id": "f07887684cc4",
-"x": "427732790b1d"
+"x": "427732790b1d",
+"L": [
+"general-physics",
+4
+]
 },
 {
 "w": "11",
 "t": "تجربة قانون هوك",
 "k": "practical",
 "id": "2aceeb89c8ab",
-"x": "7f18ba73b173"
+"x": "7f18ba73b173",
+"L": [
+"general-physics",
+6
+]
 },
 {
 "w": "11",
 "t": "حساب الشد السطحي للماء",
 "k": "theoretical",
 "id": "e0cd732e5b08",
-"x": "7b591158eebc"
+"x": "7b591158eebc",
+"L": [
+"general-physics",
+5
+]
 },
 {
 "w": "12",
 "t": "السرعة والتعجيل وقوانين نيوتن",
 "k": "theoretical",
 "id": "485ecaa3f166",
-"x": "6db2eb2653fa"
+"x": "6db2eb2653fa",
+"L": [
+"general-physics",
+1
+]
 },
 {
 "w": "12",
 "t": "تجربة قان ون هوك",
 "k": "practical",
 "id": "bd2ae6cc43a1",
-"x": "f76a31783add"
+"x": "f76a31783add",
+"L": [
+"general-physics",
+6
+]
 },
 {
 "w": "13",
 "t": "معامل هوك",
 "k": "theoretical",
 "id": "4f6a3139cf1a",
-"x": "55ddfae1db27"
+"x": "55ddfae1db27",
+"L": [
+"general-physics",
+6
+]
 },
 {
 "w": "13",
 "t": "تجربة نظرية ستوكز",
 "k": "practical",
 "id": "861c03f08d4b",
-"x": "0b93712f9ff6"
+"x": "0b93712f9ff6",
+"L": [
+"general-physics",
+5
+]
 },
 {
 "w": "14",
 "t": "مرونة المواد",
 "k": "theoretical",
 "id": "63b56365cc11",
-"x": "d3ea1d3c79ac"
+"x": "d3ea1d3c79ac",
+"L": [
+"general-physics",
+6
+]
 },
 {
 "w": "14",
 "t": "تجربة نظرية ستوكز",
 "k": "practical",
 "id": "a55b725a311b",
-"x": "49fe6b8f650b"
+"x": "49fe6b8f650b",
+"L": [
+"general-physics",
+5
+]
 },
 {
 "w": "15",
@@ -991,7 +1189,17 @@
 "t": "قوة الاحتكاك",
 "k": "theoretical",
 "id": "dc218880707b",
-"x": "25733f1fcc6b"
+"x": "25733f1fcc6b",
+"L": [
+"general-physics",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "general-physics",
+"title": "الفيزياء العامة وتجاربها المختبرية"
 }
 ]
 },
@@ -1209,6 +1417,12 @@
 "k": "theoretical",
 "id": "e71d24707019",
 "x": "ae82bec863e2"
+}
+],
+"lessons": [
+{
+"id": "soil-pollution",
+"title": "تلوث التربة"
 }
 ]
 }

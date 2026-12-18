@@ -55,6 +55,12 @@
 "id": "17e62812ffd6",
 "x": "34b282fa6a76"
 }
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
+}
 ]
 },
 {
@@ -88,7 +94,11 @@
 "t": "ft Minerals and Rocks: Properties and Classification ft Igneous Rocks: Formation and Types",
 "k": "theoretical",
 "id": "d0673cd8dce9",
-"x": "eb458d45bd31"
+"x": "eb458d45bd31",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "2",
@@ -123,7 +133,11 @@
 "t": "ft Weathering and Soils ft Sediments and Sedimentary Structures",
 "k": "theoretical",
 "id": "8e36ace9a805",
-"x": "2bc6809fbd90"
+"x": "2bc6809fbd90",
+"L": [
+"engineering-geology",
+3
+]
 },
 {
 "w": "5",
@@ -179,7 +193,11 @@
 "t": "ft Earthquakes: Causes and Effects ft Volcanoes: Types and Eruptions",
 "k": "theoretical",
 "id": "e92ab6c1b4de",
-"x": "b664993c120c"
+"x": "b664993c120c",
+"L": [
+"engineering-geology",
+2
+]
 },
 {
 "w": "10",
@@ -222,6 +240,12 @@
 "k": "theoretical",
 "id": "e5668e4865ce",
 "x": "c9b590f41ad2"
+}
+],
+"lessons": [
+{
+"id": "engineering-geology",
+"title": "الجيولوجيا الهندسية"
 }
 ]
 },
@@ -291,14 +315,22 @@
 "t": "Lathing: - general lathes - multi-pen lathes - turret lathes - vertical lathes",
 "k": "theoretical",
 "id": "72b6cd8cd2da",
-"x": "523d362c632f"
+"x": "523d362c632f",
+"L": [
+"engineering-workshops",
+1
+]
 },
 {
 "w": "9",
 "t": "Parts of the lathe and lathing pens (brushes - fixed crow - moving crow - carriage and plotter - traction covenants and guide column)",
 "k": "theoretical",
 "id": "0fee79022b6d",
-"x": "1becb4276a09"
+"x": "1becb4276a09",
+"L": [
+"engineering-workshops",
+1
+]
 },
 {
 "w": "10",
@@ -319,21 +351,33 @@
 "t": "Definition of welding and its advantages and disadvantages, along with a brief history of welding.",
 "k": "theoretical",
 "id": "3a31f12f8125",
-"x": "693a1f17f9df"
+"x": "693a1f17f9df",
+"L": [
+"engineering-workshops",
+1
+]
 },
 {
 "w": "13",
 "t": "Joining metals: - the most important methods of joining metals by means of screws - rivets - plumbing and mortar – welding.",
 "k": "theoretical",
 "id": "0aadadc6ab13",
-"x": "5347094a0a19"
+"x": "5347094a0a19",
+"L": [
+"engineering-workshops",
+1
+]
 },
 {
 "w": "14",
 "t": "Types of Welding: - Cross - Cold - Electrical Resistance - Electric Arc - Gas - Forging (Methods).",
 "k": "theoretical",
 "id": "ff45168fdeaf",
-"x": "03e2cef3f1bd"
+"x": "03e2cef3f1bd",
+"L": [
+"engineering-workshops",
+1
+]
 },
 {
 "w": "15",
@@ -341,6 +385,12 @@
 "k": "theoretical",
 "id": "116e66ad037b",
 "x": "035037d7c26c"
+}
+],
+"lessons": [
+{
+"id": "engineering-workshops",
+"title": "الورش الهندسية"
 }
 ]
 },
@@ -368,7 +418,17 @@
 "t": "Module 2: Domain and Range of Functions",
 "k": "theoretical",
 "id": "65afb6719c74",
-"x": "86c4150f7d1b"
+"x": "86c4150f7d1b",
+"L": [
+"eng-math1",
+0
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
 }
 ]
 },
@@ -396,7 +456,11 @@
 "t": "ft Dimensions & lettering. ft Drawing paper layout. ft Lines in engineering drawing +(Definitions of point, line, plane, types of even angles and types of planes Descriptive geometry)",
 "k": "theoretical",
 "id": "e48a56f1dcff",
-"x": "fc721feaf367"
+"x": "fc721feaf367",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "3",
@@ -445,14 +509,22 @@
 "t": "ft Multiple exercises applications for engineering operations.",
 "k": "theoretical",
 "id": "9bdc11cd2932",
-"x": "9a3307d20576"
+"x": "9a3307d20576",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "10",
 "t": "ft Definition of projections. ft Parallel projection.+ Projection and its types (descriptive geometry)",
 "k": "theoretical",
 "id": "8637db57d6d5",
-"x": "e964d743784f"
+"x": "e964d743784f",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "11",
@@ -482,6 +554,12 @@
 "id": "d0ef5cde873f",
 "x": "1eab63668916"
 }
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
+}
 ]
 },
 {
@@ -501,14 +579,28 @@
 "t": "Module 1: Differentiation",
 "k": "theoretical",
 "id": "edeab9227746",
-"x": "91f177fac62b"
+"x": "91f177fac62b",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "2–3",
 "t": "Module 2: Differentiation Rules",
 "k": "theoretical",
 "id": "1a3848137403",
-"x": "31d4a1592666"
+"x": "31d4a1592666",
+"L": [
+"eng-math1",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
 }
 ]
 },
@@ -557,7 +649,11 @@
 "t": ". titration",
 "k": "theoretical",
 "id": "9f74cae65050",
-"x": "df1cfbf2d6e6"
+"x": "df1cfbf2d6e6",
+"L": [
+"env-chemistry",
+3
+]
 },
 {
 "w": "3",
@@ -571,14 +667,22 @@
 "t": "ft organic chemistry ft fuels International strategy of energy ft various batteries and electronic cells",
 "k": "theoretical",
 "id": "2088aa83590b",
-"x": "1d0fcf7f9a66"
+"x": "1d0fcf7f9a66",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "4–7",
 "t": "ft acid base titration",
 "k": "theoretical",
 "id": "24b620fe1df7",
-"x": "5e68893b00eb"
+"x": "5e68893b00eb",
+"L": [
+"env-chemistry",
+3
+]
 },
 {
 "w": "8",
@@ -635,6 +739,12 @@
 "k": "theoretical",
 "id": "86992d43b562",
 "x": "41a2fe31c6ae"
+}
+],
+"lessons": [
+{
+"id": "env-chemistry",
+"title": "الكيمياء (لطلبة الهندسة البيئية)"
 }
 ]
 },

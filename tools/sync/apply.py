@@ -196,7 +196,8 @@ def apply(src_dir, kind="import", preview=False):
         tmp = pathlib.Path(tmp); new_syl = tmp / "syllabi"
         out = run_import(pathlib.Path(src_dir) / "snapshot.json.gz", new_syl)
         before, after = lesson_links(SYL) if SYL.exists() else {}, lesson_links(new_syl)
-        lost = [oid for oid in before if oid in after and after[oid][0] != before[oid][0]]
+        # إضافة شرح جديد لمقرر مربوط مسموحة؛ المرفوض هو سقوط شرح كان مربوطًا
+        lost = [oid for oid in before if oid in after and not set(before[oid][0]) <= set(after[oid][0])]
         lost += [oid for oid in before if oid not in after and oid in {r["offering_id"] for r in rows}]
         if not cur_meta:
             d.update(legacy_diff(new_syl))

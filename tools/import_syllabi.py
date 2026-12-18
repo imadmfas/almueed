@@ -100,12 +100,15 @@ def wkey(x):
     m = re.match(r"\d+", x["w"] or "")
     return int(m.group()) if m else 999
 
-LINKS = {}
+LINKS, SKIP = {}, []
 lp = pathlib.Path("data/source/lesson-links.json")
 if lp.exists():
-    for e in json.loads(lp.read_text(encoding="utf8"))["links"]:
+    _ll = json.loads(lp.read_text(encoding="utf8"))
+    for e in _ll["links"]:
         for m in e["match"]:
             LINKS.setdefault(tuple(m), []).append(e["course"])
+    # استثناءات مراجَعة يدويًّا: [الجامعة، القسم، المقرر، جزء من نص المفردة] تبقى بلا ربط لأن المطابقة الآلية خاطئة فيها
+    SKIP = [tuple(x) for x in _ll.get("skip", [])]
 out_dir = pathlib.Path(ARGS.out); out_dir.mkdir(parents=True, exist_ok=True)
 for f in out_dir.glob("*.json"):
     f.unlink()
@@ -131,6 +134,9 @@ for p in progs.values():
         if lk:
             c["lessons"] = [{"id": i, "title": json.loads(pathlib.Path(f"data/courses/{i}.json").read_text(encoding="utf8"))["title"]} for i in lk]
             match_topics(weeks, lk)
+            for w in weeks:
+                if any(sk[:3] == (p["university"], p["department"], c["name"]) and sk[3] in w["t"] for sk in SKIP):
+                    w.pop("L", None)
         courses.append(c)
     courses.sort(key=lambda c: (int(c["stage"]) if c["stage"].isdigit() else 9, int(c["semester"]) if c["semester"].isdigit() else 9, c["name"]))
     p["alias"] = sorted(p["alias"])
