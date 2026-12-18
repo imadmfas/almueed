@@ -1,0 +1,54 @@
+{
+ "_": "قرارات المراجعة العلمية الأولية لبنك الاختبارات الوطنية (18 كانون الأول 2026). كل سؤال لم يُذكر هنا فُحص مفتاحه وخياراته وتفسيره فلم يظهر فيه خلل. الاعتماد الأكاديمي النهائي يُسجَّل في approvals.json بيد مراجع مختص.",
+ "reviewer": "مراجعة أولية آلية وعلمية في المعيد",
+ "exclude": {
+  "ARABIC-0037": "مكرر في المفهوم والصياغة مع ARABIC-0175 (نفسه توكيد معنوي)، وأُبقي المنشور منهما",
+  "ARABIC-0071": "مكرر مع ARABIC-0070 (رسم مئة/مائة)، وتفسير ذاك يذكر الرسمين معًا",
+  "COMPUTER-0139": "مكرر مع COMPUTER-0129 (الانتقال بين الشرائح Transitions)",
+  "LEG-computer-01": "مكرر مع COMPUTER-0044 (Ctrl + C)",
+  "LEG-computer-02": "مكرر مع COMPUTER-0047 (Ctrl + Z)",
+  "LEG-computer-03": "مكرر مع COMPUTER-0043 (Ctrl + A)",
+  "LEG-computer-04": "مكرر مع COMPUTER-0022 (سلة المحذوفات)",
+  "LEG-computer-05": "مكرر مع COMPUTER-0020 (Alt + F4)",
+  "LEG-computer-06": "مكرر مع COMPUTER-0024 (F2)",
+  "LEG-computer-07": "مكرر مع COMPUTER-0026 (.docx)",
+  "LEG-computer-09": "مكرر مع COMPUTER-0081 (مرجع الخلية)",
+  "LEG-computer-11": "مكرر مع COMPUTER-0125 (F5)",
+  "LEG-computer-14": "مكرر مع COMPUTER-0146 (المتصفح)",
+  "LEG-computer-15": "مكرر مع COMPUTER-0154 (CC)",
+  "LEG-computer-18": "مكرر مع COMPUTER-0015 (Win + E)",
+  "LEG-arabic-08": "مكرر مع ARABIC-0050 (شاطئ)",
+  "LEG-english-04": "مكرر مع ENGLISH-0011 (since)",
+  "LEG-english-05": "مكرر مع ENGLISH-0028 (whose)",
+  "LEG-english-06": "مكرر مع ENGLISH-0046 (an honest)",
+  "LEG-english-07": "مكرر مع ENGLISH-0013 (had left / had started)",
+  "LEG-english-08": "مكرر مع ENGLISH-0038 (more useful)",
+  "LEG-english-03": "مكرر مع ENGLISH-0021 (was submitted / was approved)"
+ },
+ "fix": {
+  "ARABIC-0046": {"options": {"A": "مكافئة"}, "note": "كان نص الخيار يتضمن عبارة تفسيرية تكشف الإجابة"},
+  "ARABIC-0090": {"topic": "الصرف", "note": "الجمع والإفراد من مباحث الصرف"},
+  "ARABIC-0091": {"topic": "الصرف", "note": "الجمع والإفراد من مباحث الصرف"},
+  "ARABIC-0092": {"topic": "الصرف", "note": "أنواع الجموع من مباحث الصرف"},
+  "ARABIC-0093": {"topic": "الصرف", "note": "أنواع الجموع من مباحث الصرف"},
+  "ARABIC-0070": {"why": "«مائة» رسم صحيح شائع، ويجوز أيضًا «مئة» وهو الرسم الذي تختاره المجامع اللغوية الحديثة، والزيادة بالألف رسم قديم للتفريق عن «منه» قبل النقط."}
+ },
+ "families": {
+  "_": "أسئلة من قالب واحد تختلف في المعطيات؛ لا يُختار من العائلة الواحدة في اختبار تجريبي أكثر من سؤالين حتى لا يتكرر المفهوم.",
+  "ar-fa3il": ["ARABIC-0100", "ARABIC-0149"],
+  "ar-jam3": ["ARABIC-0150", "ARABIC-0174"],
+  "en-irregular": ["ENGLISH-0140", "ENGLISH-0179"],
+  "cs-excel-calc": ["COMPUTER-0174", "COMPUTER-0209"],
+  "cs-excel-if": ["COMPUTER-0210", "COMPUTER-0219"]
+ },
+ "subtopics": {
+  "english": [
+   ["ENGLISH-0001", "ENGLISH-0015", "الأزمنة"], ["ENGLISH-0016", "ENGLISH-0019", "الجمل الشرطية"], ["ENGLISH-0020", "ENGLISH-0022", "المبني للمجهول"],
+   ["ENGLISH-0023", "ENGLISH-0024", "الكلام المنقول"], ["ENGLISH-0025", "ENGLISH-0028", "ضمائر الوصل"], ["ENGLISH-0029", "ENGLISH-0035", "الكميات و there is/are"],
+   ["ENGLISH-0036", "ENGLISH-0039", "المقارنة والتفضيل"], ["ENGLISH-0040", "ENGLISH-0045", "حروف الجر"], ["ENGLISH-0046", "ENGLISH-0048", "أدوات التعريف والتنكير"],
+   ["ENGLISH-0049", "ENGLISH-0051", "أنماط الأفعال"], ["ENGLISH-0052", "ENGLISH-0057", "الأفعال الناقصة"], ["ENGLISH-0058", "ENGLISH-0068", "التوافق والضمائر وأدوات الاستفهام"],
+   ["ENGLISH-0069", "ENGLISH-0070", "الظروف والمقارنة"], ["ENGLISH-0071", "ENGLISH-0075", "أدوات الربط"], ["ENGLISH-0076", "ENGLISH-0077", "الأسئلة المذيلة"],
+   ["ENGLISH-0078", "ENGLISH-0079", "أنماط الأفعال"], ["ENGLISH-0140", "ENGLISH-0179", "الأفعال الشاذة"]
+  ]
+ }
+}

@@ -1,0 +1,668 @@
+{
+ "generated": "2026-12-18",
+ "checked": "2026-12-18",
+ "fees_note": "رسم المحاولة الأولى 30,000 دينار وللمحاولات اللاحقة 20,000 دينار، والشهادة نافذة سنتين من تاريخ الاختبار، والحجز عبر بوابة دائرة البحث والتطوير inpt.rdd.edu.iq ويؤكَّد في المركز خلال 72 ساعة.",
+ "weights_note": "التعليمات المنشورة لا تحدد عدد الأسئلة لكل محور، لذلك توزع المحاكاة الأسئلة على المحاور بالتساوي تقريبًا. هذا اجتهاد تدريبي يُعدَّل حين تُنشر الأوزان الرسمية.",
+ "pages": {
+  "U1": {
+   "title": "كلية البوليتكنك كربلاء — الاختبار الوطني العراقي الموحد",
+   "url": "https://ikr.atu.edu.iq/الاختبار-الوطني-العراقي-الموحد/",
+   "seen": "تموز 2026"
+  },
+  "U2": {
+   "title": "جامعة المثنى — ضوابط التقديم",
+   "url": "https://mu.edu.iq/ضوابط-التقديم/",
+   "seen": "آخر تعديل للصفحة 1 كانون الأول 2026"
+  },
+  "U4": {
+   "title": "جامعة ذي قار — مركز الحاسبة الإلكترونية",
+   "url": "https://cc.utq.edu.iq/الاختبار-الوطني-العراقي-لكفاءة-الحاس/",
+   "seen": "روجعت 18 كانون الأول 2026"
+  },
+  "U6": {
+   "title": "الكلية التقنية الحويجة — تعليمات الاختبار الوطني الموحد",
+   "url": "https://htc.ntu.edu.iq/unified-national-examination-instructions/",
+   "seen": "آخر تعديل للصفحة 2 آب 2026"
+  }
+ },
+ "subjects": {
+  "arabic": {
+   "title": "اللغة العربية",
+   "code": "INAPT",
+   "total": 186,
+   "minutes": 60,
+   "questions": [
+    60
+   ],
+   "questions_note": null,
+   "sources": [
+    "U1",
+    "U2",
+    "U6"
+   ],
+   "axes": [
+    {
+     "name": "النحو والصرف",
+     "topics": [
+      "النحو",
+      "الصرف"
+     ],
+     "count": 130
+    },
+    {
+     "name": "الأخطاء اللغوية والإملاء",
+     "topics": [
+      "الإملاء والأخطاء اللغوية"
+     ],
+     "count": 33
+    },
+    {
+     "name": "الثقافة اللغوية",
+     "topics": [
+      "الثقافة اللغوية"
+     ],
+     "count": 23
+    }
+   ],
+   "topics": {
+    "الصرف": 81,
+    "الثقافة اللغوية": 23,
+    "النحو": 49,
+    "الإملاء والأخطاء اللغوية": 33
+   },
+   "origins": {
+    "published": 4,
+    "authored": 182
+   },
+   "pass": [
+    {
+     "label": "ماجستير — كل الاختصاصات عدا اللغة العربية",
+     "mark": 50
+    },
+    {
+     "label": "دكتوراه — كل الاختصاصات عدا اللغة العربية",
+     "mark": 50
+    },
+    {
+     "label": "ماجستير — اختصاص اللغة العربية",
+     "mark": 60
+    },
+    {
+     "label": "دكتوراه — اختصاص اللغة العربية",
+     "mark": 70
+    }
+   ],
+   "pass_sources": [
+    "U1",
+    "U2",
+    "U6"
+   ]
+  },
+  "english": {
+   "title": "اللغة الإنكليزية",
+   "code": "INELT",
+   "total": 186,
+   "minutes": 60,
+   "questions": [
+    40,
+    60
+   ],
+   "questions_note": "صفحة كلية البوليتكنك كربلاء تذكر 40 سؤالًا، وصفحة الكلية التقنية الحويجة تذكر 60 سؤالًا لاختبار الإنكليزية؛ فتُتاح المحاكاة بالعددين حتى يُحسم الأمر بتعليمات الوزارة.",
+   "sources": [
+    "U1",
+    "U6"
+   ],
+   "axes": [
+    {
+     "name": "القواعد والتراكيب",
+     "topics": [
+      "Grammar"
+     ],
+     "count": 122
+    },
+    {
+     "name": "وظائف اللغة والمحادثات المكتوبة",
+     "topics": [
+      "Language functions and dialogue"
+     ],
+     "count": 30
+    },
+    {
+     "name": "فهم المقروء",
+     "topics": [
+      "Reading comprehension"
+     ],
+     "count": 34
+    }
+   ],
+   "topics": {
+    "Grammar": 122,
+    "Language functions and dialogue": 30,
+    "Reading comprehension": 34
+   },
+   "origins": {
+    "published": 2,
+    "authored": 184
+   },
+   "pass": [
+    {
+     "label": "دبلوم عالٍ (علمي أو إنساني) وماجستير إنساني عدا الإنكليزية",
+     "mark": 50
+    },
+    {
+     "label": "دكتوراه — الاختصاصات الإنسانية عدا الإنكليزية",
+     "mark": 55
+    },
+    {
+     "label": "ماجستير — الاختصاصات العلمية",
+     "mark": 60
+    },
+    {
+     "label": "دكتوراه — الاختصاصات العلمية",
+     "mark": 65
+    },
+    {
+     "label": "ماجستير — الاختصاصات الطبية",
+     "mark": 70
+    },
+    {
+     "label": "دكتوراه — الاختصاصات الطبية واختصاص اللغة الإنكليزية",
+     "mark": 75
+    }
+   ],
+   "pass_sources": [
+    "U1"
+   ]
+  },
+  "computer": {
+   "title": "الحاسوب",
+   "code": "INCPT",
+   "total": 226,
+   "minutes": 60,
+   "questions": [
+    40
+   ],
+   "questions_note": null,
+   "sources": [
+    "U1",
+    "U2",
+    "U4",
+    "U6"
+   ],
+   "axes": [
+    {
+     "name": "أساسيات الحاسوب ونظام Windows 10",
+     "topics": [
+      "Computer fundamentals and Windows"
+     ],
+     "count": 40
+    },
+    {
+     "name": "معالج النصوص Word 2016",
+     "topics": [
+      "Word 2016"
+     ],
+     "count": 41
+    },
+    {
+     "name": "العروض التقديمية PowerPoint 2016",
+     "topics": [
+      "PowerPoint 2016"
+     ],
+     "count": 20
+    },
+    {
+     "name": "الجداول الإلكترونية Excel 2016",
+     "topics": [
+      "Excel 2016"
+     ],
+     "count": 94
+    },
+    {
+     "name": "الإنترنت والبريد الإلكتروني ومدخل إلى الذكاء الاصطناعي",
+     "topics": [
+      "Internet email security and AI"
+     ],
+     "count": 31
+    }
+   ],
+   "topics": {
+    "Excel 2016": 94,
+    "Computer fundamentals and Windows": 40,
+    "Word 2016": 41,
+    "PowerPoint 2016": 20,
+    "Internet email security and AI": 31
+   },
+   "origins": {
+    "published": 3,
+    "authored": 223
+   },
+   "pass": [
+    {
+     "label": "ماجستير — الاختصاصات الإنسانية",
+     "mark": 50
+    },
+    {
+     "label": "دكتوراه — الاختصاصات الإنسانية",
+     "mark": 55
+    },
+    {
+     "label": "ماجستير — الاختصاصات العلمية",
+     "mark": 60
+    },
+    {
+     "label": "دكتوراه — الاختصاصات العلمية (عدا الحاسوب)",
+     "mark": 65
+    },
+    {
+     "label": "ماجستير — اختصاص الحاسوب",
+     "mark": 70
+    },
+    {
+     "label": "دكتوراه — اختصاص الحاسوب",
+     "mark": 75
+    }
+   ],
+   "pass_sources": [
+    "U1",
+    "U2"
+   ]
+  }
+ },
+ "review": {
+  "checked": 598,
+  "approved": 0,
+  "excluded": 22,
+  "rejected": 0,
+  "auto_verified": 136,
+  "exclusions": {
+   "ARABIC-0037": "مكرر في المفهوم والصياغة مع ARABIC-0175 (نفسه توكيد معنوي)، وأُبقي المنشور منهما",
+   "ARABIC-0071": "مكرر مع ARABIC-0070 (رسم مئة/مائة)، وتفسير ذاك يذكر الرسمين معًا",
+   "COMPUTER-0139": "مكرر مع COMPUTER-0129 (الانتقال بين الشرائح Transitions)",
+   "LEG-computer-01": "مكرر مع COMPUTER-0044 (Ctrl + C)",
+   "LEG-computer-02": "مكرر مع COMPUTER-0047 (Ctrl + Z)",
+   "LEG-computer-03": "مكرر مع COMPUTER-0043 (Ctrl + A)",
+   "LEG-computer-04": "مكرر مع COMPUTER-0022 (سلة المحذوفات)",
+   "LEG-computer-05": "مكرر مع COMPUTER-0020 (Alt + F4)",
+   "LEG-computer-06": "مكرر مع COMPUTER-0024 (F2)",
+   "LEG-computer-07": "مكرر مع COMPUTER-0026 (.docx)",
+   "LEG-computer-09": "مكرر مع COMPUTER-0081 (مرجع الخلية)",
+   "LEG-computer-11": "مكرر مع COMPUTER-0125 (F5)",
+   "LEG-computer-14": "مكرر مع COMPUTER-0146 (المتصفح)",
+   "LEG-computer-15": "مكرر مع COMPUTER-0154 (CC)",
+   "LEG-computer-18": "مكرر مع COMPUTER-0015 (Win + E)",
+   "LEG-arabic-08": "مكرر مع ARABIC-0050 (شاطئ)",
+   "LEG-english-04": "مكرر مع ENGLISH-0011 (since)",
+   "LEG-english-05": "مكرر مع ENGLISH-0028 (whose)",
+   "LEG-english-06": "مكرر مع ENGLISH-0046 (an honest)",
+   "LEG-english-07": "مكرر مع ENGLISH-0013 (had left / had started)",
+   "LEG-english-08": "مكرر مع ENGLISH-0038 (more useful)",
+   "LEG-english-03": "مكرر مع ENGLISH-0021 (was submitted / was approved)"
+  }
+ },
+ "sources": [
+  {
+   "id": "U1",
+   "type": "official_scope",
+   "title": "كلية البوليتكنك كربلاء – الاختبار الوطني العراقي الموحد",
+   "url": "https://ikr.atu.edu.iq/الاختبار-الوطني-العراقي-الموحد/",
+   "use": "محاور الاختبارات الثلاثة، عدد الأسئلة المنشور",
+   "permission": "scope_only",
+   "note": "صفحة رسمية تُعتمد لنطاق الامتحان وتعليماته، ولا تنشر أسئلة."
+  },
+  {
+   "id": "U2",
+   "type": "official_scope",
+   "title": "جامعة المثنى – ضوابط التقديم",
+   "url": "https://mu.edu.iq/ضوابط-التقديم/",
+   "use": "محاور الاختبار الوطني، Office 2016",
+   "permission": "scope_only",
+   "note": "صفحة رسمية تُعتمد لنطاق الامتحان وتعليماته، ولا تنشر أسئلة."
+  },
+  {
+   "id": "U3",
+   "type": "official_scope",
+   "title": "الجامعة التكنولوجية – الاختبار الوطني للحاسوب",
+   "url": "https://it.uotechnology.edu.iq/_computer-efficiency/",
+   "use": "",
+   "permission": "scope_only",
+   "note": "صفحة رسمية تُعتمد لنطاق الامتحان وتعليماته، ولا تنشر أسئلة."
+  },
+  {
+   "id": "U4",
+   "type": "official_scope",
+   "title": "جامعة ذي قار – مركز الحاسبة الإلكترونية",
+   "url": "https://cc.utq.edu.iq/الاختبار-الوطني-العراقي-لكفاءة-الحاس/",
+   "use": "ضوابط منشورة؛ عدد الأسئلة قد يختلف زمنياً",
+   "permission": "scope_only",
+   "note": "صفحة رسمية تُعتمد لنطاق الامتحان وتعليماته، ولا تنشر أسئلة."
+  },
+  {
+   "id": "U5",
+   "type": "official_scope",
+   "title": "الجامعة العراقية – الاختبار الوطني",
+   "url": "https://dor.aliraqia.edu.iq/",
+   "use": "",
+   "permission": "scope_only",
+   "note": "صفحة رسمية تُعتمد لنطاق الامتحان وتعليماته، ولا تنشر أسئلة."
+  },
+  {
+   "id": "T1",
+   "type": "unofficial_public_examples",
+   "title": "ست زهراء – العربي الوطني",
+   "url": "https://t.me/s/ARABIC133a",
+   "use": "محاور الجمع والإملاء والثقافة؛ تصويت المستخدمين ليس مفتاحاً معتمداً",
+   "permission": "not_granted",
+   "checked": "2026-12-18",
+   "note": "فُحصت الصفحة العامة للقناة في 18 كانون الأول 2026: لا ترخيص ولا إذن بإعادة النشر، والمنشورات الظاهرة إعلانات لدورات وملازم مدفوعة."
+  },
+  {
+   "id": "T2",
+   "type": "unofficial_resource_index",
+   "title": "ضياء العامري – العربي الوطني",
+   "url": "https://t.me/s/diaeabdulzahr/31919",
+   "use": "منشور ملزمة وأسئلة؛ لم تُستخرج الملزمة المرفقة",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T3",
+   "type": "unofficial_public_examples",
+   "title": "حيدر العبودي – INELT",
+   "url": "https://t.me/s/inelt_iq?before=814",
+   "use": "نماذج على الأزمنة والاستفهام والإشارة؛ غير مثبتة المصدر الوزاري",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T4",
+   "type": "unofficial_public_examples",
+   "title": "آسيا – الوطني حاسوب",
+   "url": "https://t.me/s/io2433?before=2280",
+   "use": "حساب Excel وروابط اختبارات؛ لم تُفتح النماذج المرتبطة",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T5",
+   "type": "unofficial_public_examples",
+   "title": "رزاق إبراهيم – الوطني حاسوب",
+   "url": "https://t.me/s/gshsjwqi?before=4635",
+   "use": "اختصارات Office؛ لم تُستخرج الملزمة",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T6",
+   "type": "unofficial_resource_index",
+   "title": "الامتحان الوطني لمادة الحاسوب والانكليزي",
+   "url": "https://t.me/s/flakavfs",
+   "use": "روابط ملفات توصف بأنها أسئلة سنوات سابقة؛ لم يتم تنزيلها أو التحقق من نسبتها",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T7",
+   "type": "unofficial_resource_index",
+   "title": "مركز الحاسبة الإلكترونية – جامعة ذي قار (تيليغرام)",
+   "url": "https://t.me/s/computer2022Center?before=580",
+   "use": "ظهور ملف PDF؛ لم تُستخرج محتوياته",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T8",
+   "type": "unofficial_resource_index",
+   "title": "أسئلة الامتحان الوطني مع الحلول",
+   "url": "https://t.me/s/assessmentstudents",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "W1",
+   "type": "unofficial_resource_index",
+   "title": "التعليم لأجل العراق – نماذج العربي 2022",
+   "url": "https://education4iq.blogspot.com/2022/02/blog-post_17.html",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "W2",
+   "type": "unofficial_resource_index",
+   "title": "INELT practice platform",
+   "url": "https://www.inelt25.online/",
+   "use": "أقسام القواعد والقراءة والوظائف والحوار؛ لا نسخ لبنك الموقع",
+   "permission": "not_granted",
+   "checked": "2026-12-18",
+   "note": "فُحصت المنصة في 18 كانون الأول 2026: لا شروط استخدام ولا إذن بإعادة نشر أسئلتها."
+  },
+  {
+   "id": "T9",
+   "type": "unofficial_resource_index",
+   "title": "الوطني حاسوب – مجموعة نماذج",
+   "url": "https://t.me/io2433/2079",
+   "use": "رابط للاستزادة بإذن الناشر",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T10",
+   "type": "unofficial_resource_index",
+   "title": "الوطني حاسوب – مجموعة نماذج",
+   "url": "https://t.me/io2433/2090",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T11",
+   "type": "unofficial_resource_index",
+   "title": "الوطني حاسوب – مجموعة نماذج",
+   "url": "https://t.me/io2433/2113",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T12",
+   "type": "unofficial_resource_index",
+   "title": "الوطني حاسوب – مجموعة نماذج",
+   "url": "https://t.me/io2433/2141",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T13",
+   "type": "unofficial_resource_index",
+   "title": "الوطني حاسوب – مجموعة نماذج",
+   "url": "https://t.me/io2433/2103",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T14",
+   "type": "unofficial_public_examples",
+   "title": "الامتحان الوطني للحاسوب والانكليزي – اختبارات عامة",
+   "url": "https://t.me/s/flakavfs?before=195",
+   "use": "ظهرت أسئلة Word وExcel وشبكات؛ النسبة المصوتة لا تثبت صحة الجواب",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T15",
+   "type": "unofficial_resource_index",
+   "title": "الامتحان الوطني للعربي – روابط اختبارات",
+   "url": "https://t.me/s/io243?before=2806",
+   "use": "نماذج Forms مرتبطة؛ لم تُقرأ محتوياتها",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T16",
+   "type": "unofficial_resource_index",
+   "title": "ملازم وأسئلة الوطني والتنافسي",
+   "url": "https://t.me/s/testwatani12?before=2498",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T17",
+   "type": "unofficial_resource_index",
+   "title": "كوكب الدراسات العليا – مرفقات تدريب حاسوب",
+   "url": "https://t.me/s/English_Kufa_Library?before=51689",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "W3",
+   "type": "unofficial_resource_index",
+   "title": "منصة جاهز – تدريب مستقل",
+   "url": "https://jahiz.study/",
+   "use": "بنك تجاري/مستقل؛ لا نسخ لأسئلته، يمكن طلب ترخيص من الناشر",
+   "permission": "not_granted",
+   "note": "منصة تجارية مستقلة؛ لا يُنسخ بنكها إلا بترخيص من الناشر."
+  },
+  {
+   "id": "W4",
+   "type": "unofficial_resource_index",
+   "title": "منصة كفاءة – تدريب مستقل",
+   "url": "https://exam.masalladigital.com/",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "U6",
+   "type": "official_scope",
+   "title": "الكلية التقنية الحويجة – تعليمات الاختبارات",
+   "url": "https://htc.ntu.edu.iq/unified-national-examination-instructions/",
+   "use": "",
+   "permission": "scope_only",
+   "note": "صفحة رسمية تُعتمد لنطاق الامتحان وتعليماته، ولا تنشر أسئلة."
+  },
+  {
+   "id": "U7",
+   "type": "official_scope",
+   "title": "بوابة أور الحكومية – خدمة الاختبار الوطني",
+   "url": "https://ur.gov.iq/index/show-eservice/51461/10034/cat",
+   "use": "",
+   "permission": "scope_only",
+   "note": "صفحة رسمية تُعتمد لنطاق الامتحان وتعليماته، ولا تنشر أسئلة."
+  },
+  {
+   "id": "V1",
+   "type": "unofficial_resource_index",
+   "title": "فيديو تطبيق اختبار الكفاءة الوطني",
+   "url": "https://www.youtube.com/watch?v=eNRvjjJfNhs",
+   "use": "لم يُفرغ الفيديو",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T18",
+   "type": "unofficial_resource_index",
+   "title": "قناة حيدر العبودي على يوتيوب",
+   "url": "https://youtube.com/@hidr02en",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T19",
+   "type": "unofficial_resource_index",
+   "title": "قناة أسئلة الدراسات العليا – منشور الحاسوب",
+   "url": "https://t.me/dirasat_eulya/895",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "T20",
+   "type": "unofficial_resource_index",
+   "title": "ست زهراء – قناة الحاسوب",
+   "url": "https://t.me/Eexxaamm",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "F1",
+   "type": "unofficial_resource_index",
+   "title": "اختبار حاسوب تدريبي – جزء 5 تحضير 5",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeFko7erQdFZIu5b8ifM6nBia4jPnpO_epnwVhJzHc250LQVA/viewform",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "F2",
+   "type": "unofficial_resource_index",
+   "title": "اختبار حاسوب تدريبي – جزء 5 تحضير 6",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScTWSXOdHIfbTrJNuFtFdGrvu8_001dH4ZqqpxfGwp1xLeh-w/viewform",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "F3",
+   "type": "unofficial_resource_index",
+   "title": "اختبار حاسوب تدريبي – جزء 5 تحضير 7",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc28BZSZUBIYkmJh1Pg-YczS3hqiaXXS8piI32ct8jKqjfPGA/viewform",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "F4",
+   "type": "unofficial_resource_index",
+   "title": "اختبار حاسوب تدريبي – جزء 5 شامل",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdvh04eYCe6UFy9MFfR9nRJ3aLk3nJrTIgww2B48pL3tg-pSA/viewform",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "F5",
+   "type": "unofficial_resource_index",
+   "title": "اختبار عربي تدريبي 1",
+   "url": "https://forms.gle/7RZEfLQPRuEdnn7P6",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "F6",
+   "type": "unofficial_resource_index",
+   "title": "اختبار عربي تدريبي 2",
+   "url": "https://forms.gle/p2zWg2odVa8hEHgc7",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "F7",
+   "type": "unofficial_resource_index",
+   "title": "اختبار عربي تدريبي 3",
+   "url": "https://forms.gle/2T4xZ7RvGBvthiNw6",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  },
+  {
+   "id": "F8",
+   "type": "unofficial_resource_index",
+   "title": "اختبار عربي تدريبي 4",
+   "url": "https://forms.gle/YGDjH1wKMLNJGnUP9",
+   "use": "",
+   "permission": "not_granted",
+   "note": "لم يُعثر على إذن صريح بإعادة نشر الأسئلة؛ تُعرض رابطًا للاستزادة فقط، ويمكن مراسلة الناشر لطلب الإذن."
+  }
+ ],
+ "permission_note": "حالة إذن إعادة النشر لكل مصدر. لا يُستورد سؤال من مصدر إلا إذا كانت حالته granted مع رابط الإذن أو نصه. الصفحات الرسمية مصادر لنطاق الامتحان وتعليماته، والقنوات والمنصات غير الرسمية تبقى روابط للاستزادة."
+}

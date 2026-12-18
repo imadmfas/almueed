@@ -1,10 +1,11 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797604058';
-import { initShell, settingsView } from './shell.js?v=1797604058';
-import { upgradeIcons, icon, art } from './icons.js?v=1797604058';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797604058';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797604058';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797604058';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797609324';
+import { initShell, settingsView } from './shell.js?v=1797609324';
+import { upgradeIcons, icon, art } from './icons.js?v=1797609324';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797609324';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797609324';
+import { initNational, nationalRoute } from './national.js?v=1797609324';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797609324';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -31,7 +32,6 @@ const structure = () => load('data/structure.json');
 const course = id => load(`data/courses/${id}.json`);
 const glossary = () => load('data/glossary.json');
 const guides = () => load('data/guides.json');
-const national = () => load('data/national.json');
 const directory = () => load('data/directory.json');
 const syllabi = () => load('data/syllabi/index.json');
 const syllabus = async id => { const I = await syllabi(); const r = I.programmes.some(p => p.id === id) ? id : (I.programmes.find(p => (p.alias || []).includes(id))?.id || id); return load(`data/syllabi/${r}.json`); };
@@ -435,19 +435,6 @@ async function competitiveView(id) {
     : `<div class="empty">لم يُضف إعلان لهذا القسم بعد. إن وصلك إعلان رسمي فأرسله من <a href="#/upload?d=${id}">صفحة الرفع</a>.</div>`}`, 'colleges', 'الامتحان التنافسي');
 }
 
-async function nationalView(trackId) {
-  const n = await national();
-  if (!trackId) {
-    view(`${pagenav('', '')}<h1>الامتحان الوطني للكفاءة</h1><p>${esc(n.intro)}</p>
-    <div class="grid">${n.tracks.map(t => `<a class="card" href="#/national/${t.id}"><div class="tile-icon">${t.icon}</div><h3>${esc(t.title)}</h3><p>${t.quiz.length} سؤال تدريبي</p></a>`).join('')}</div>`, 'national', 'الامتحان الوطني للكفاءة');
-    return;
-  }
-  const t = n.tracks.find(x => x.id === trackId); if (!t) return notFound();
-  view(`${pagenav('#/national', 'الامتحان الوطني للكفاءة')}<div class="crumbs"><a href="#/national">الامتحان الوطني للكفاءة</a> / ${esc(t.title)}</div>
-  <h1>${t.icon} ${esc(t.title)}</h1><div class="card">${t.about}</div><h2 class="section">تدريب</h2><div id="nq"></div>`, 'national', t.title);
-  quiz(document.getElementById('nq'), { id: 'national-' + t.id, quiz: t.quiz });
-}
-
 function dirSearch(X, q) {
   const nq = norm(q.trim()); if (!nq) return null;
   const unis = X.D.universities.filter(u => norm(u.name).includes(nq));
@@ -610,7 +597,7 @@ async function route() {
       case 'dept': return await deptView(p[1]);
       case 'search': return await searchView(params);
       case 'competitive': return await competitiveView(p[1]);
-      case 'national': return await nationalView(p[1]);
+      case 'national': return await nationalRoute(p.slice(1), params);
       case 'upload': view(`${pagenav(params.get('d') ? `#/dept/${params.get('d')}` : '', 'القسم')}<h1>أرسل مفردات أو ملزمة</h1><div id="up"></div>`, 'colleges', 'رفع المحتوى'); return renderUpload(document.getElementById('up'), params.get('d') || '', await structure());
       case 'about': return about();
       case 'settings': return settingsView();
@@ -647,5 +634,6 @@ syncThemeBtn();
 initShell({ icon, art, store, applyTheme, view, pagenav });
 initLearn({ view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, art, pendingTasks, upgrade: upgradeIcons, field: knowledgeField, counters, kmap: knowledgeMap, heroArt, viewKeepHero });
 initLife({ view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
+initNational({ view, load, pagenav, notFound, store });
 // نرسم الصفحة فورًا، ثم نزامن الحساب في الخلفية ونعيد الرسم إن وصل سجل أحدث
 finishLogin().finally(() => { route(); pullRemote().then(changed => { if (changed) route(); }).catch(() => {}); });
