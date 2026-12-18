@@ -1,15 +1,15 @@
 {
 "generated": "2026-12-18",
 "totals": {
-"courses": 117,
-"lectures": 895,
-"questions": 2100,
-"words": 63577,
-"brief_lectures": 856,
+"courses": 121,
+"lectures": 927,
+"questions": 2196,
+"words": 66656,
+"brief_lectures": 886,
 "detailed_lectures": 0
 },
 "status": {
-"auto": 117
+"auto": 121
 },
 "courses": {
 "adv-eng-math": {
@@ -1715,6 +1715,45 @@
 "brief": 14,
 "issues": []
 },
+"petroleum-engineering-fundamentals": {
+"status": "auto",
+"lectures": 9,
+"questions": 26,
+"words": 877,
+"cited": 0,
+"depth": [
+117,
+97,
+99,
+81,
+90,
+92,
+99,
+119,
+83
+],
+"brief": 9,
+"issues": []
+},
+"petroleum-geology": {
+"status": "auto",
+"lectures": 8,
+"questions": 24,
+"words": 633,
+"cited": 0,
+"depth": [
+76,
+88,
+88,
+65,
+78,
+87,
+70,
+81
+],
+"brief": 8,
+"issues": []
+},
 "pic-microcontrollers": {
 "status": "auto",
 "lectures": 14,
@@ -1992,6 +2031,25 @@
 "brief": 8,
 "issues": []
 },
+"soil-science-principles": {
+"status": "auto",
+"lectures": 8,
+"questions": 24,
+"words": 830,
+"cited": 0,
+"depth": [
+99,
+93,
+98,
+88,
+131,
+105,
+94,
+122
+],
+"brief": 6,
+"issues": []
+},
 "solid-hazardous-waste": {
 "status": "auto",
 "lectures": 7,
@@ -2076,6 +2134,24 @@
 57
 ],
 "brief": 8,
+"issues": []
+},
+"structural-geology": {
+"status": "auto",
+"lectures": 7,
+"questions": 22,
+"words": 739,
+"cited": 0,
+"depth": [
+114,
+100,
+115,
+83,
+113,
+95,
+119
+],
+"brief": 7,
 "issues": []
 },
 "surveying": {

@@ -1942,8 +1942,8 @@
 "id": "2b55f35cb9e9",
 "x": "c35e0a584eab",
 "L": [
-"soil-pollution",
-2
+"soil-science-principles",
+1
 ]
 },
 {
@@ -1986,8 +1986,8 @@
 "id": "5a4bdb6cabf6",
 "x": "2e1a86cfcc71",
 "L": [
-"soil-pollution",
-3
+"soil-science-principles",
+5
 ]
 },
 {
@@ -2041,8 +2041,8 @@
 "id": "638ff7eef25e",
 "x": "307d9f2444e1",
 "L": [
-"soil-pollution",
-3
+"soil-science-principles",
+4
 ]
 },
 {
@@ -2074,8 +2074,8 @@
 "id": "5f9483380a87",
 "x": "a71810d6133b",
 "L": [
-"soil-pollution",
-3
+"soil-science-principles",
+4
 ]
 },
 {
@@ -2085,8 +2085,8 @@
 "id": "55cd1cd920c6",
 "x": "0066a2fa188a",
 "L": [
-"soil-pollution",
-7
+"soil-science-principles",
+4
 ]
 },
 {
@@ -2096,8 +2096,8 @@
 "id": "70f481862824",
 "x": "319c9308c1c5",
 "L": [
-"soil-pollution",
-3
+"soil-science-principles",
+4
 ]
 },
 {
@@ -2118,8 +2118,8 @@
 "id": "d613cfa20ba3",
 "x": "20a51d61bc9e",
 "L": [
-"soil-pollution",
-3
+"soil-science-principles",
+4
 ]
 },
 {
@@ -2175,6 +2175,10 @@
 {
 "id": "engineering-geology",
 "title": "الجيولوجيا الهندسية"
+},
+{
+"id": "soil-science-principles",
+"title": "مبادئ علم التربة"
 }
 ]
 }

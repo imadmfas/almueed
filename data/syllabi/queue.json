@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-18T13:50:16+00:00",
+"generated": "2026-12-18T13:57:58+00:00",
 "rule": "لا يُنشر شرح طبي أو قانوني أو ديني أو رياضي أو تقني قبل الفحص الآلي، والمواد الحساسة لا تُنشر قبل المراجعة الأكاديمية.",
 "items": [
 {
@@ -99,21 +99,6 @@
 "year": "2025-2026",
 "oid": "ec5615e0-7d0c-5824-b396-d91c6fbfec2c",
 "course": "رسم هندسي",
-"stage": "1",
-"discipline": "agriculture",
-"lang": "ar",
-"topics": 29,
-"has_explanation": true,
-"sensitive": false,
-"status": "queued"
-},
-{
-"prog": "e8c8504597",
-"university": "جامعة سومر",
-"department": "علوم التربة والموارد المائية",
-"year": "2025-2026",
-"oid": "7786bab1-3eb1-54d3-a3b9-45632af6ba84",
-"course": "مبادئ علم التربة",
 "stage": "1",
 "discipline": "agriculture",
 "lang": "ar",
@@ -224,36 +209,6 @@
 "lang": "en",
 "topics": 22,
 "has_explanation": true,
-"sensitive": false,
-"status": "queued"
-},
-{
-"prog": "9fd5c3fa89",
-"university": "كلية الفارابي الجامعة",
-"department": "هندسة النفط",
-"year": "2025-2026",
-"oid": "ec6b453a-76d4-548f-9873-3e9f060fa543",
-"course": "Structural Geology",
-"stage": "2",
-"discipline": "engineering",
-"lang": "en",
-"topics": 22,
-"has_explanation": false,
-"sensitive": false,
-"status": "queued"
-},
-{
-"prog": "9fd5c3fa89",
-"university": "كلية الفارابي الجامعة",
-"department": "هندسة النفط",
-"year": "2025-2026",
-"oid": "43a1b538-0101-561c-be59-f562c98bc82f",
-"course": "Petroleum Geology",
-"stage": "2",
-"discipline": "engineering",
-"lang": "en",
-"topics": 22,
-"has_explanation": false,
 "sensitive": false,
 "status": "queued"
 },
@@ -974,21 +929,6 @@
 "lang": "ar",
 "topics": 15,
 "has_explanation": true,
-"sensitive": false,
-"status": "queued"
-},
-{
-"prog": "9fd5c3fa89",
-"university": "كلية الفارابي الجامعة",
-"department": "هندسة النفط",
-"year": "2025-2026",
-"oid": "f0abf78a-1344-5479-9d33-64bc0ede0bce",
-"course": "Fundamental of Petroleum Engineering",
-"stage": "2",
-"discipline": "engineering",
-"lang": "en",
-"topics": 15,
-"has_explanation": false,
 "sensitive": false,
 "status": "queued"
 },
@@ -1884,6 +1824,21 @@
 "year": "2025-2026",
 "oid": "edc61ec9-5d6c-5136-8c98-6c3050532dc4",
 "course": "مقاومة المواد 2",
+"stage": "2",
+"discipline": "engineering",
+"lang": "en",
+"topics": 8,
+"has_explanation": true,
+"sensitive": false,
+"status": "queued"
+},
+{
+"prog": "9fd5c3fa89",
+"university": "كلية الفارابي الجامعة",
+"department": "هندسة النفط",
+"year": "2025-2026",
+"oid": "ec6b453a-76d4-548f-9873-3e9f060fa543",
+"course": "Structural Geology",
 "stage": "2",
 "discipline": "engineering",
 "lang": "en",
@@ -3018,6 +2973,21 @@
 "status": "queued"
 },
 {
+"prog": "9fd5c3fa89",
+"university": "كلية الفارابي الجامعة",
+"department": "هندسة النفط",
+"year": "2025-2026",
+"oid": "43a1b538-0101-561c-be59-f562c98bc82f",
+"course": "Petroleum Geology",
+"stage": "2",
+"discipline": "engineering",
+"lang": "en",
+"topics": 3,
+"has_explanation": true,
+"sensitive": false,
+"status": "queued"
+},
+{
 "prog": "a06c85f274",
 "university": "كلية بغداد للعلوم الطبية",
 "department": "الصيدلة",
@@ -3918,6 +3888,21 @@
 "status": "queued"
 },
 {
+"prog": "e8c8504597",
+"university": "جامعة سومر",
+"department": "علوم التربة والموارد المائية",
+"year": "2025-2026",
+"oid": "7786bab1-3eb1-54d3-a3b9-45632af6ba84",
+"course": "مبادئ علم التربة",
+"stage": "1",
+"discipline": "agriculture",
+"lang": "ar",
+"topics": 1,
+"has_explanation": true,
+"sensitive": false,
+"status": "queued"
+},
+{
 "prog": "36ee39872b",
 "university": "كلية الرافدين الجامعة",
 "department": "هندسة تقنيات ميكانيك القوى",
@@ -3949,8 +3934,8 @@
 }
 ],
 "totals": {
-"courses": 263,
-"topics": 2444,
+"courses": 262,
+"topics": 2368,
 "sensitive_courses": 108
 }
 }

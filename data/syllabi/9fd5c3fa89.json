@@ -765,105 +765,171 @@
 "t": "Introduction – of petroleum engineering",
 "k": "theoretical",
 "id": "f4d66d80c7da",
-"x": "0da9b1be5266"
+"x": "0da9b1be5266",
+"L": [
+"petroleum-engineering-fundamentals",
+0
+]
 },
 {
 "w": "2",
 "t": "Origin of petroleum",
 "k": "theoretical",
 "id": "dde0d92f25ba",
-"x": "19a9e149fc8d"
+"x": "19a9e149fc8d",
+"L": [
+"petroleum-engineering-fundamentals",
+0
+]
 },
 {
 "w": "3",
 "t": "Learn the students the importance of learning the rock science",
 "k": "theoretical",
 "id": "8b6abb081a4d",
-"x": "f9f392746e2f"
+"x": "f9f392746e2f",
+"L": [
+"petroleum-engineering-fundamentals",
+0
+]
 },
 {
 "w": "4",
 "t": "Understanding the exploration methods including gravity, magnetic, and seismic methods",
 "k": "theoretical",
 "id": "02c14a79619e",
-"x": "cf6933837deb"
+"x": "cf6933837deb",
+"L": [
+"petroleum-engineering-fundamentals",
+1
+]
 },
 {
 "w": "5",
 "t": ". Applications of Porosity . Variation of porosity with depth",
 "k": "theoretical",
 "id": "37b45390a702",
-"x": "c34973d4118c"
+"x": "c34973d4118c",
+"L": [
+"petroleum-engineering-fundamentals",
+2
+]
 },
 {
 "w": "6",
 "t": "Saturation",
 "k": "theoretical",
 "id": "273882250568",
-"x": "91f0751e9c8d"
+"x": "91f0751e9c8d",
+"L": [
+"petroleum-engineering-fundamentals",
+2
+]
 },
 {
 "w": "7",
 "t": "Permeability . Permeability Classification , Darcy’s law",
 "k": "theoretical",
 "id": "a9e3806ab3fd",
-"x": "9130b28df0b9"
+"x": "9130b28df0b9",
+"L": [
+"petroleum-engineering-fundamentals",
+3
+]
 },
 {
 "w": "8",
 "t": "Rock compressibility , Wettability , capillary pressure",
 "k": "theoretical",
 "id": "855744dc2646",
-"x": "b9c227d27ad0"
+"x": "b9c227d27ad0",
+"L": [
+"petroleum-engineering-fundamentals",
+4
+]
 },
 {
 "w": "9",
 "t": "Oil PVT Properties , Gas PVT Properties, Compressibility Factor (Z-Factor)",
 "k": "theoretical",
 "id": "f1272db2f566",
-"x": "b797f5ff4b3b"
+"x": "b797f5ff4b3b",
+"L": [
+"petroleum-engineering-fundamentals",
+5
+]
 },
 {
 "w": "10",
 "t": "Recovery. Reservoir Drive Mechanisms . Secondary Recovery. Tertiary Recovery (EOR)",
 "k": "theoretical",
 "id": "fc68d27068b9",
-"x": "465c218d4b66"
+"x": "465c218d4b66",
+"L": [
+"petroleum-engineering-fundamentals",
+6
+]
 },
 {
 "w": "11",
 "t": "Reservoir type -Binary system",
 "k": "theoretical",
 "id": "af6aacb820be",
-"x": "c3f25f05f78e"
+"x": "c3f25f05f78e",
+"L": [
+"petroleum-engineering-fundamentals",
+6
+]
 },
 {
 "w": "12",
 "t": "Drilling Engineering. Type of rig , type of drilling fluid ,hosting system, rotary system",
 "k": "theoretical",
 "id": "9a8358a18bb3",
-"x": "17861486d8df"
+"x": "17861486d8df",
+"L": [
+"petroleum-engineering-fundamentals",
+7
+]
 },
 {
 "w": "13",
 "t": "Well completion. Completion Design criteria. Well completion equipments",
 "k": "theoretical",
 "id": "732e2d9a1b96",
-"x": "c72026c52ef0"
+"x": "c72026c52ef0",
+"L": [
+"petroleum-engineering-fundamentals",
+7
+]
 },
 {
 "w": "14",
 "t": "Well log . Resistivity and Measurement Concept. Resistivity Application",
 "k": "theoretical",
 "id": "430732a251cb",
-"x": "a449ddf832da"
+"x": "a449ddf832da",
+"L": [
+"petroleum-engineering-fundamentals",
+8
+]
 },
 {
 "w": "15",
 "t": "WELL LOGGING – PART 3 [ SP, GR, CAL]",
 "k": "theoretical",
 "id": "0cc33ecf3f79",
-"x": "63d62c900938"
+"x": "63d62c900938",
+"L": [
+"petroleum-engineering-fundamentals",
+8
+]
+}
+],
+"lessons": [
+{
+"id": "petroleum-engineering-fundamentals",
+"title": "أساسيات هندسة النفط"
 }
 ]
 },
@@ -884,98 +950,154 @@
 "t": "ft Introduction to Structural Geology ft Strike and Dip",
 "k": "theoretical",
 "id": "392a5d6464ff",
-"x": "c90f8bd94f2c"
+"x": "c90f8bd94f2c",
+"L": [
+"structural-geology",
+0
+]
 },
 {
 "w": "1",
 "t": "ft Introduction to Lab Equipment and Safety ft Measurement of Strike and Dip",
 "k": "practical",
 "id": "d31146c8b9fe",
-"x": "00be81258107"
+"x": "00be81258107",
+"L": [
+"structural-geology",
+0
+]
 },
 {
 "w": "2",
 "t": "ft Geological Maps and Cross-Sections ft Forces and Stress",
 "k": "theoretical",
 "id": "4cd3d1b58d3d",
-"x": "1337718bfbc5"
+"x": "1337718bfbc5",
+"L": [
+"structural-geology",
+1
+]
 },
 {
 "w": "2",
 "t": "ft Geological Mapping Techniques ft Interpretation of Geological Maps",
 "k": "practical",
 "id": "bc8743771236",
-"x": "696c4410822c"
+"x": "696c4410822c",
+"L": [
+"structural-geology",
+1
+]
 },
 {
 "w": "3",
 "t": "ft Mohr Circles and Rock Mechanics ft Brittle Deformation: Joints & Veins",
 "k": "theoretical",
 "id": "6de940cd25b9",
-"x": "762448f16231"
+"x": "762448f16231",
+"L": [
+"structural-geology",
+2
+]
 },
 {
 "w": "3",
 "t": "ft Mohr Circle Construction and Analysis ft Measurement of Stress Components",
 "k": "practical",
 "id": "87c714e7c2b0",
-"x": "611dd7f5c69c"
+"x": "611dd7f5c69c",
+"L": [
+"structural-geology",
+2
+]
 },
 {
 "w": "4",
 "t": "ft Faults and Faulting ft Focal Mechanisms and Earthquakes",
 "k": "theoretical",
 "id": "0f4746389893",
-"x": "354de88a1667"
+"x": "354de88a1667",
+"L": [
+"structural-geology",
+4
+]
 },
 {
 "w": "4",
 "t": "ft Analysis of Joints and Veins in Rocks ft Identification of Faults in Rock Samples",
 "k": "practical",
 "id": "b60a58dc57b8",
-"x": "95019f8cfc65"
+"x": "95019f8cfc65",
+"L": [
+"structural-geology",
+4
+]
 },
 {
 "w": "5",
 "t": "ft Hydraulic Fracturing and Marcellus Shale ft Strain and Ductile Deformation",
 "k": "theoretical",
 "id": "0947be4a9ea7",
-"x": "4d98d25bea35"
+"x": "4d98d25bea35",
+"L": [
+"structural-geology",
+5
+]
 },
 {
 "w": "5",
 "t": "ft Measurement and Analysis of Strain ft Interpretation of Ductile Deformation Structures",
 "k": "practical",
 "id": "bd6f067204e9",
-"x": "1a5d30bc7bc2"
+"x": "1a5d30bc7bc2",
+"L": [
+"structural-geology",
+5
+]
 },
 {
 "w": "6",
 "t": "ft Focal Mechanism Analysis using Data",
 "k": "practical",
 "id": "3a680f1464fb",
-"x": "ec7daadc499f"
+"x": "ec7daadc499f",
+"L": [
+"structural-geology",
+4
+]
 },
 {
 "w": "6",
 "t": "ft Folds and Fold Analysis ft Deformation Fabrics and Tectonic Fabrics",
 "k": "theoretical",
 "id": "bf4e55a5e79f",
-"x": "37422744434b"
+"x": "37422744434b",
+"L": [
+"structural-geology",
+6
+]
 },
 {
 "w": "7",
 "t": "ft Appalachian Tectonics ft Müller & Chapin Article Discussion",
 "k": "theoretical",
 "id": "38cd46d24ace",
-"x": "3c0ea544181c"
+"x": "3c0ea544181c",
+"L": [
+"structural-geology",
+6
+]
 },
 {
 "w": "7",
 "t": "ft Analysis of Folds in Rock Samples ft Identification and Interpretation of Deformation Fabrics",
 "k": "practical",
 "id": "ec2645b1f968",
-"x": "e08be5ba554c"
+"x": "e08be5ba554c",
+"L": [
+"structural-geology",
+6
+]
 },
 {
 "w": "8",
@@ -1033,6 +1155,12 @@
 "id": "d7d555f432f3",
 "x": "efb8b5679b3e"
 }
+],
+"lessons": [
+{
+"id": "structural-geology",
+"title": "الجيولوجيا التركيبية"
+}
 ]
 },
 {
@@ -1059,133 +1187,209 @@
 "t": "ft Introduction to Petroleum Geology ft Formation of Petroleum",
 "k": "theoretical",
 "id": "bb2897fa791f",
-"x": "74b14ef5dca2"
+"x": "74b14ef5dca2",
+"L": [
+"petroleum-geology",
+0
+]
 },
 {
 "w": "2",
 "t": "ft Sedimentary Basins: Types and Characteristics",
 "k": "theoretical",
 "id": "1b558c53718d",
-"x": "5939ce6d6a4a"
+"x": "5939ce6d6a4a",
+"L": [
+"petroleum-geology",
+1
+]
 },
 {
 "w": "2",
 "t": "Rock Sample Analysis: Identification of Sedimentary Rocks and their Properties",
 "k": "practical",
 "id": "4b3b2e64e512",
-"x": "52e5430a4efa"
+"x": "52e5430a4efa",
+"L": [
+"petroleum-geology",
+4
+]
 },
 {
 "w": "3",
 "t": "Core Analysis: Porosity and Permeability Measurements",
 "k": "practical",
 "id": "6bcfb30e798a",
-"x": "0ad6ffc19047"
+"x": "0ad6ffc19047",
+"L": [
+"petroleum-geology",
+4
+]
 },
 {
 "w": "3",
 "t": "ft Sedimentary Basins: Tectonic and Sedimentary Processes",
 "k": "theoretical",
 "id": "faf484f62929",
-"x": "9fd1685e73ab"
+"x": "9fd1685e73ab",
+"L": [
+"petroleum-geology",
+1
+]
 },
 {
 "w": "4",
 "t": "ft Source Rocks: Types and Properties",
 "k": "theoretical",
 "id": "427f4489079a",
-"x": "d351508e2268"
+"x": "d351508e2268",
+"L": [
+"petroleum-geology",
+2
+]
 },
 {
 "w": "4",
 "t": "Geochemical Analysis: Source Rock Evaluation and Organic Matter Content",
 "k": "practical",
 "id": "daa3a0525b1b",
-"x": "8e09fd795163"
+"x": "8e09fd795163",
+"L": [
+"petroleum-geology",
+2
+]
 },
 {
 "w": "5",
 "t": "Reservoir Characterization: Petrographic Analysis and Thin Section Examination",
 "k": "practical",
 "id": "7b91deb36bfd",
-"x": "90c0a3b3f583"
+"x": "90c0a3b3f583",
+"L": [
+"petroleum-geology",
+4
+]
 },
 {
 "w": "5",
 "t": "ft Source Rocks: Organic Matter Deposition and Maturation",
 "k": "theoretical",
 "id": "d6a43ee1fbe5",
-"x": "523fc82711cb"
+"x": "523fc82711cb",
+"L": [
+"petroleum-geology",
+2
+]
 },
 {
 "w": "6",
 "t": "Seismic Interpretation: Interpretation of Seismic Data for Reservoir Mapping",
 "k": "practical",
 "id": "1d1a57129967",
-"x": "848b63a3c0e4"
+"x": "848b63a3c0e4",
+"L": [
+"petroleum-geology",
+6
+]
 },
 {
 "w": "6",
 "t": "ft Migration of Petroleum",
 "k": "theoretical",
 "id": "5a4e2b34ebac",
-"x": "03e9f1ddfd6d"
+"x": "03e9f1ddfd6d",
+"L": [
+"petroleum-geology",
+3
+]
 },
 {
 "w": "7",
 "t": "ft Reservoirs: Properties and Classification",
 "k": "theoretical",
 "id": "7f4373ac3660",
-"x": "f6df50c071d1"
+"x": "f6df50c071d1",
+"L": [
+"petroleum-geology",
+4
+]
 },
 {
 "w": "7",
 "t": "Case Study Analysis: Integration of Data for Reservoir Evaluation",
 "k": "practical",
 "id": "9bec581a75c6",
-"x": "d4388bb0d4f2"
+"x": "d4388bb0d4f2",
+"L": [
+"petroleum-geology",
+6
+]
 },
 {
 "w": "8",
 "t": "ft Reservoirs: Reservoir Characterization Techniques",
 "k": "theoretical",
 "id": "20a472b6246c",
-"x": "01334abfee02"
+"x": "01334abfee02",
+"L": [
+"petroleum-geology",
+4
+]
 },
 {
 "w": "9",
 "t": "ft Traps and Trap Analysis",
 "k": "theoretical",
 "id": "adac69c7f74d",
-"x": "542d5a0a8717"
+"x": "542d5a0a8717",
+"L": [
+"petroleum-geology",
+5
+]
 },
 {
 "w": "10",
 "t": "ft Exploration Techniques: Seismic Surveys and Well Logging",
 "k": "theoretical",
 "id": "c89a91a64e48",
-"x": "492b54ca6432"
+"x": "492b54ca6432",
+"L": [
+"petroleum-geology",
+6
+]
 },
 {
 "w": "11",
 "t": "ft Drilling and Completion Techniques",
 "k": "theoretical",
 "id": "0deaf35e11d3",
-"x": "bca34302f3ca"
+"x": "bca34302f3ca",
+"L": [
+"petroleum-geology",
+7
+]
 },
 {
 "w": "12",
 "t": "ft Enhanced Oil Recovery Methods",
 "k": "theoretical",
 "id": "d2344b03ac05",
-"x": "bff5e8f6a20e"
+"x": "bff5e8f6a20e",
+"L": [
+"petroleum-geology",
+7
+]
 },
 {
 "w": "13",
 "t": "ft Environmental Considerations in Petroleum Geology",
 "k": "theoretical",
 "id": "2b8fc3120fc9",
-"x": "6e6e98d7b51b"
+"x": "6e6e98d7b51b",
+"L": [
+"petroleum-geology",
+7
+]
 },
 {
 "w": "14",
@@ -1200,6 +1404,12 @@
 "k": "theoretical",
 "id": "aa261961f603",
 "x": "ba846112b462"
+}
+],
+"lessons": [
+{
+"id": "petroleum-geology",
+"title": "جيولوجيا النفط"
 }
 ]
 }
