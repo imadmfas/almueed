@@ -650,38 +650,21 @@ const STOP = new Set('في من على الى عن ما ماذا هل كيف ل�
 const anorm = s => String(s || '').toLowerCase().replace(/[ًٌٍَُِّْـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
 const stem = w => { w = w.replace(/^(وال|بال|فال|كال|لل|ال)/, ''); if (w.length > 4) w = w.replace(/^[وفبل](?=..)/, ''); if (w.length > 4) w = w.replace(/(ات|ون|ين|ها|هم|ية|يه)$/, ''); return w; };
 const toks = s => anorm(s).split(/[^a-z0-9ء-ي]+/).filter(w => w.length > 1 && !STOP.has(w)).map(stem).filter(w => w.length > 1);
+// المحرك في assets/js/retrieval.js (يُمرَّر من app.js ويُختبر بـ tools/ask_bench.mjs على tests/ask_benchmark.json)
 let PX = null;
 async function passages() {
   if (PX) return PX;
-  const D = await X.load('data/passages.json');
-  const docs = D.p.map(([c, l, t]) => ({ c, l, t, k: new Set(toks(t)) }));
-  const df = new Map(); docs.forEach(d => d.k.forEach(w => df.set(w, (df.get(w) || 0) + 1)));
-  return PX = { D, docs, idf: w => Math.log(1 + docs.length / (1 + (df.get(w) || 0))) };
+  const [D, G] = await Promise.all([X.load('data/passages.json'), X.load('data/glossary.json').catch(() => ({ terms: [] }))]);
+  return PX = X.ret.buildIndex(D, G);
 }
 async function retrieve(q, only, n = 5) {
-  const { D, docs, idf } = await passages();
-  let qt = [...new Set(toks(q))]; if (!qt.length) return { D, hits: [] };
-  try { const G = await X.load('data/glossary.json'); const ql = q.toLowerCase(), qa = anorm(q);
-    G.terms.forEach(t => { const en = t.en.replace(/\s*\(.*\)/, '').toLowerCase(); if ((en.length > 3 && ql.includes(en)) || (anorm(t.ar).length > 3 && qa.includes(anorm(t.ar)))) qt.push(...toks(t.ar), ...toks(en)); });
-    qt = [...new Set(qt)]; } catch {}
-  const qn = anorm(q).replace(/\s+/g, ' ').trim();
-  const max = qt.reduce((a, w) => a + idf(w), 0);
-  const hits = [];
-  for (const d of docs) {
-    if (only && !only.includes(d.c)) continue;
-    let sc = 0, m = 0;
-    for (const w of qt) { if (d.k.has(w)) { sc += idf(w); m++; } else if (w.length >= 4) { for (const k of d.k) if (k.startsWith(w) || w.startsWith(k) && k.length >= 4) { sc += idf(w) * .6; m++; break; } } }
-    if (!m) continue;
-    if (qn.length > 6 && anorm(d.t).includes(qn)) sc += max;
-    hits.push({ d, sc: sc / max, m });
-  }
-  hits.sort((a, b) => b.sc - a.sc);
-  return { D, hits: hits.filter(h => h.sc >= .34).slice(0, n), qt };
+  const I = await passages(); const r = X.ret.search(I, q, { only, n });
+  return { D: I.D, hits: r.hits, qt: r.qt, level: r.level };
 }
 function hl(text, qt) {
   let h = esc(text);
   const words = h.split(/(\s+)/);
-  return words.map(w => { const k = stem(anorm(w.replace(/[^\p{L}\p{N}]/gu, ''))); return k.length > 1 && qt.some(q => k === q || (q.length >= 4 && k.startsWith(q))) ? `<mark>${w}</mark>` : w; }).join('');
+  return words.map(w => { const k = X.ret.stem(X.ret.anorm(w.replace(/[^\p{L}\p{N}]/gu, ''))); return k.length > 1 && qt.some(q => k === q || (q.length >= 4 && k.startsWith(q))) ? `<mark>${w}</mark>` : w; }).join('');
 }
 function askBox(ph = 'اكتب سؤالك: ما الفرق بين…؟ عرّف…؟ اشرح…') {
   return `<form class="askf" id="askf"><input name="q" type="search" required maxlength="300" placeholder="${esc(ph)}" autocomplete="off"><button class="btn small">اسأل</button></form>
@@ -696,13 +679,13 @@ function bindAsk(root, { only = null, hint = '', links = null } = {}) {
     const sv = root.querySelector('#askScope')?.value;
     const scope = only || (sv === 'all' ? null : sv?.startsWith('c:') ? sv.slice(2).split(',').filter(Boolean) : root.querySelector('#askScope')?.dataset.mine?.split(',').filter(Boolean)) || null;
     S.askHist = [q, ...(S.askHist || []).filter(x => x !== q)].slice(0, 8);
-    let { D, hits, qt } = await retrieve(q, scope && scope.length ? scope : null); let widened = false;
-    if (!hits.length && scope && scope.length) { ({ D, hits, qt } = await retrieve(q, null)); widened = hits.length > 0; }
+    let { D, hits, qt, level } = await retrieve(q, scope && scope.length ? scope : null); let widened = false;
+    if (!hits.length && scope && scope.length) { ({ D, hits, qt, level } = await retrieve(q, null)); widened = hits.length > 0; }
     const G = await X.load('data/glossary.json'); const nq = anorm(q);
     const terms = G.terms.filter(t => { const en = t.en.replace(/\s*\(.*\)/, '').toLowerCase(); return (en.length > 2 && nq.includes(en)) || (anorm(t.ar).length > 2 && nq.includes(anorm(t.ar))); }).slice(0, 3);
     S.asks = (S.asks || 0) + 1; save();
     out.innerHTML = (terms.length ? `<h3>في الترجمان</h3><div class="grid">${terms.map(X.termCard).join('')}</div>` : '')
-      + (hits.length ? `<h3>أقرب ما في الشروح إلى سؤالك</h3>${widened ? '<p class="meta">لم نجد جوابًا في شروح مقرراتك، فبحثنا في كل شروح المعيد.</p>' : ''}${labelGen}${hits.map(h => `<div class="hit"><p>${hl(h.d.t, qt)}</p><a class="meta" href="#/course/${h.d.c}/lectures?l=${h.d.l}">${esc(D.courses[h.d.c])} — ${esc(D.lectures[h.d.c][h.d.l])} ←</a></div>`).join('')}
+      + (hits.length ? `<h3>أقرب ما في الشروح إلى سؤالك</h3><p class="meta conf conf-${level}">مطابقة السؤال: ${{ high: 'عالية', mid: 'متوسطة', low: 'منخفضة، فتحقق من المحاضرة كاملة' }[level] || ''}</p>${widened ? '<p class="meta">لم نجد جوابًا في شروح مقرراتك، فبحثنا في كل شروح المعيد.</p>' : ''}${labelGen}${hits.map(h => `<div class="hit"><p>${hl(h.d.t, qt)}</p><a class="meta" href="#/course/${h.d.c}/lectures?l=${h.d.l}">${esc(D.courses[h.d.c])} — ${esc(D.lectures[h.d.c][h.d.l])} ←</a></div>`).join('')}
         <p class="meta">هذه فقرات مسترجعة كما هي من الشروح؛ اقرأ المحاضرة كاملة من الرابط لفهم السياق.</p>`
         : `<div class="panel gap"><p>لم يجد المعيد في الشروح المتاحة${scope ? ' لمقرراتك' : ''} فقرة تجيب عن سؤالك. ${scope && !only ? 'جرّب البحث في كل الشروح، أو ' : ''}أعد صياغة السؤال بمصطلح المقرر، أو اطرحه على الزملاء والأساتذة.</p><a class="btn small" href="#/forum">اسأل في المنتدى</a></div>`);
     if (links && hits.length) { const seen = new Set(); const fl = hits.map(h => links[`${h.d.c}:${h.d.l}`]).filter(x => x && !seen.has(x.href) && seen.add(x.href)).slice(0, 3);
