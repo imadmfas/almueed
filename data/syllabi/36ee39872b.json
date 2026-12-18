@@ -25,14 +25,22 @@
 "t": "Define the Engineering Drawing, tools, types of drawing sheets, and types of lines",
 "k": "practical",
 "id": "75169883754a",
-"x": "26dcc31ac504"
+"x": "26dcc31ac504",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "2",
 "t": "Introduction to AutoCAD and learning how to use the program interface",
 "k": "practical",
 "id": "8faa41aa50ac",
-"x": "8eabca4c542a"
+"x": "8eabca4c542a",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
@@ -53,7 +61,11 @@
 "t": "Learning how to use modify toolbar and its content",
 "k": "practical",
 "id": "545619cfaca8",
-"x": "6e5064aa8fb0"
+"x": "6e5064aa8fb0",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "6",
@@ -71,7 +83,11 @@
 "t": "Theory of projection, Theory of projection 1st angle",
 "k": "practical",
 "id": "dcbe1fd189bf",
-"x": "193badf4daf2"
+"x": "193badf4daf2",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "8",
@@ -85,14 +101,22 @@
 "t": "Theory of projection 3rd angle",
 "k": "practical",
 "id": "aadf1280b2e7",
-"x": "b3d8d5304343"
+"x": "b3d8d5304343",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "10",
 "t": "Drawing the three projection views",
 "k": "practical",
 "id": "c7be8355521f",
-"x": "b384551143b8"
+"x": "b384551143b8",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "11",
@@ -113,14 +137,22 @@
 "t": "Learning 3D interface in AutoCAD",
 "k": "practical",
 "id": "b4bac6fc28ac",
-"x": "9bb2fec8262c"
+"x": "9bb2fec8262c",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "14",
 "t": "3D tools, 3D exercises",
 "k": "practical",
 "id": "a1e3f5489854",
-"x": "fe292e59cf7c"
+"x": "fe292e59cf7c",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 }
 ],
 "lessons": [
@@ -147,14 +179,22 @@
 "t": "Determinants, properties,Grammar’s rule, application of determinant",
 "k": "theoretical",
 "id": "55307a54fd45",
-"x": "7c83f1dd7318"
+"x": "7c83f1dd7318",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "2",
 "t": "Vectors, vectors in space, unit vector,Scalar product, vector product",
 "k": "theoretical",
 "id": "3f72507abf21",
-"x": "edd2da417f59"
+"x": "edd2da417f59",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "3",
@@ -238,6 +278,10 @@
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
 }
 ]
 },
@@ -261,7 +305,7 @@
 "x": "4a1e85fe4d82",
 "L": [
 "english",
-2
+0
 ]
 },
 {
@@ -291,7 +335,11 @@
 "t": "Definite Indefinite articles, pronouns, subject, object,",
 "k": "theoretical",
 "id": "3c00c9e2df1f",
-"x": "6078462c5622"
+"x": "6078462c5622",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "5",
@@ -301,7 +349,7 @@
 "x": "61426e136aa2",
 "L": [
 "english",
-2
+0
 ]
 },
 {
@@ -320,7 +368,11 @@
 "t": "Simple past, modal verbs, auxiliary verbs,",
 "k": "theoretical",
 "id": "f01a83665516",
-"x": "ab1e8e8d0edc"
+"x": "ab1e8e8d0edc",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "8",
@@ -494,6 +546,16 @@
 "k": "theoretical",
 "id": "bf84921e04df",
 "x": "d40882c255eb"
+}
+],
+"lessons": [
+{
+"id": "strength-of-materials",
+"title": "مقاومة المواد"
+},
+{
+"id": "building-materials",
+"title": "مواد البناء"
 }
 ]
 },
@@ -1227,14 +1289,22 @@
 "t": "Introduction to Networking - Setting up a basic network using routers and switches - Identifying different types of networks (LAN, WAN, etc.) - Overview of network components (cables, connectors, etc.)",
 "k": "practical",
 "id": "96257f4f8818",
-"x": "8022d5953ea2"
+"x": "8022d5953ea2",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "2",
 "t": "Network Security Basics - Implementing basic security measures (firewalls, antivirus) - Conducting a risk assessment for a sample network - Exploring network security tools and software",
 "k": "practical",
 "id": "d63e51c7dc77",
-"x": "d4a9a4d303e2"
+"x": "d4a9a4d303e2",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "3",
@@ -1248,7 +1318,11 @@
 "t": "Computer Troubleshooting Techniques - Hands-on troubleshooting of common hardware issues - Software troubleshooting exercises using diagnostic tools - Documenting troubleshooting procedures",
 "k": "practical",
 "id": "c73f06523612",
-"x": "d95ce5fca191"
+"x": "d95ce5fca191",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",

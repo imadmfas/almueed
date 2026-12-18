@@ -733,3 +733,6 @@ body.nat-focus main#app{padding-bottom:0}
   .nx-bottom #nxprev{grid-area:prev}.nx-bottom #nxnxt{grid-area:next}.nx-bottom .nx-flag{grid-area:flag;min-height:40px}
   .nx-actions .btn{flex:1 1 auto;justify-content:center;text-align:center}
 }
+.dlbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.dlbar [data-st]{font-size:var(--fs-label)}
+.dl-prog{margin:14px 0}

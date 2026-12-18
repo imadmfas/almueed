@@ -371,9 +371,10 @@ export async function courseEnv(pid, oid, tab = 'topics') {
   X.view(`${X.pagenav('#/me', 'منهجي')}
   <section class="course-head">${ring(g.pct, 72)}<div><p class="meta">${esc(P.university)} · ${esc(P.department)} · ${stageLabel(c.stage)} · ${periodLabel(c.semester, c.system)}</p>
   <h1>${esc(c.name)}</h1>${c.nameEn ? `<p class="meta"><bdi class="ltr">${esc(c.nameEn)}</bdi>${c.code ? ` · <bdi class="ltr">${esc(c.code)}</bdi>` : ''}</p>` : ''}
-  <p>${g.done} من ${g.total} مفردة · ${c.lessons ? 'له شرح من إعداد المعيد' : 'مفردات رسمية فقط، والشرح لم يُكتب بعد'}</p></div></section>
+  <p>${g.done} من ${g.total} مفردة · ${c.lessons ? 'له شرح من إعداد المعيد' : 'مفردات رسمية فقط، والشرح لم يُكتب بعد'}</p><div class="dlbar" id="cdl"></div></div></section>
   <div class="tabs">${tabs.map(([k, l]) => `<button class="${k === tab ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div><div id="cb"></div>`, 'me', c.name);
   const body = document.getElementById('cb');
+  X.bindDownload(document.getElementById('cdl'), { build: () => X.courseHtml(P, c), name: `${c.name} - ${P.department}`, offline: () => [`data/syllabi/${P.id}.json`, ...(c.lessons || []).map(l => `data/courses/${l.id}.json`), 'data/glossary.json'] });
   const show = async k => {
     app.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === k));
     history.replaceState(null, '', `#/my/c/${pid}/${oid}/${k}`);

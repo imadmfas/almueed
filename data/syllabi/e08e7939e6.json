@@ -39,7 +39,11 @@
 "t": "الموضوعات النحوية الجملة الاسمية ft الجملة الفعلية",
 "k": "theoretical",
 "id": "58b55acd4313",
-"x": "7fed5844fa9f"
+"x": "7fed5844fa9f",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "4",
@@ -97,6 +101,12 @@
 "id": "4610b6c498ba",
 "x": "b4ebe7f04c57"
 }
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
+}
 ]
 },
 {
@@ -116,14 +126,22 @@
 "t": "Introduction about computer /Hardware and Software/computer structure/`Floppy magnetic disks.",
 "k": "practical",
 "id": "09448fd39a4c",
-"x": "d5c7f202f9fe"
+"x": "d5c7f202f9fe",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction about computer /Hardware and Software/computer structure/`Floppy magnetic disks",
 "k": "theoretical",
 "id": "78bcd1ca9c63",
-"x": "a7be8f63ebd4"
+"x": "a7be8f63ebd4",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
@@ -186,28 +204,44 @@
 "t": "Introduction about Windows /A look at Windows 7/Stating Windows 7/Working with a windows Program",
 "k": "practical",
 "id": "0133c85d6f85",
-"x": "577bd013a8b7"
+"x": "577bd013a8b7",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "6",
 "t": "Introduction about Windows /A look at Windows 10/Stating Windows 10/Working with a windows Program",
 "k": "theoretical",
 "id": "bd4b5c5662c7",
-"x": "aa8ff7882220"
+"x": "aa8ff7882220",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "7",
 "t": "Working with files and folders/ Using My computer",
 "k": "theoretical",
 "id": "182de6dc3d11",
-"x": "be2e4e0a957c"
+"x": "be2e4e0a957c",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "7",
 "t": "Working with files and folders/ Using My computer",
 "k": "practical",
 "id": "6da2ad73fa1d",
-"x": "f5fd597b71c1"
+"x": "f5fd597b71c1",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "8",
@@ -228,14 +262,22 @@
 "t": "Using Windows Accessories",
 "k": "theoretical",
 "id": "929217f4e5d9",
-"x": "d9221d4ac71f"
+"x": "d9221d4ac71f",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "9",
 "t": "Using Windows Accessories",
 "k": "practical",
 "id": "ca7db50e6716",
-"x": "959f19204e3d"
+"x": "959f19204e3d",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "10",
@@ -284,42 +326,66 @@
 "t": "Introduction about Microsoft Word2016 A look at Microsoft Word /Editing Document",
 "k": "theoretical",
 "id": "0b7fd329ff87",
-"x": "01fe2a996357"
+"x": "01fe2a996357",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Introduction about Microsoft Word A look at Microsoft Word /Editing Document",
 "k": "practical",
 "id": "8777e1057685",
-"x": "1bfd2e7a1e8c"
+"x": "1bfd2e7a1e8c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "14",
 "t": "Formatting Text/",
 "k": "theoretical",
 "id": "944245e28cde",
-"x": "6007966a9eeb"
+"x": "6007966a9eeb",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "14",
 "t": "Formatting Text/",
 "k": "practical",
 "id": "bfa30af494c0",
-"x": "b52c6468da77"
+"x": "b52c6468da77",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "15",
 "t": "Formatting paragraphs",
 "k": "practical",
 "id": "55511dbecd22",
-"x": "bd5b525878e1"
+"x": "bd5b525878e1",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "15",
 "t": "Formatting paragraphs",
 "k": "theoretical",
 "id": "9d8e81523de1",
-"x": "4b5b701fea39"
+"x": "4b5b701fea39",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "16",
@@ -340,28 +406,44 @@
 "t": "Adding Tables",
 "k": "practical",
 "id": "05986c43067f",
-"x": "b1f844ec3913"
+"x": "b1f844ec3913",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "17",
 "t": "Adding Tables",
 "k": "theoretical",
 "id": "5e52106bd385",
-"x": "a3e945fc4b60"
+"x": "a3e945fc4b60",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "18",
 "t": "Inserting Graphic Elements",
 "k": "theoretical",
 "id": "e782f0e7fde7",
-"x": "bcb519de2217"
+"x": "bcb519de2217",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "18",
 "t": "Inserting Graphic Elements",
 "k": "practical",
 "id": "f06fd8017c0e",
-"x": "d59a4870c347"
+"x": "d59a4870c347",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "19",
@@ -382,14 +464,22 @@
 "t": "Introduction about Excels /A Look at Microsoft Excel",
 "k": "theoretical",
 "id": "80b874e5654c",
-"x": "974957d3a458"
+"x": "974957d3a458",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "20",
 "t": "Introduction about Excels /A Look at Microsoft Excel",
 "k": "practical",
 "id": "ed069943fa13",
-"x": "bf4088e722d1"
+"x": "bf4088e722d1",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "21",
@@ -410,14 +500,22 @@
 "t": "Formatting a worksheet/ Developing a work book",
 "k": "theoretical",
 "id": "b24e31514b5b",
-"x": "d7d16ecd48eb"
+"x": "d7d16ecd48eb",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "22",
 "t": "Formatting a worksheet/ Developing a work book",
 "k": "practical",
 "id": "f5ac5d1af522",
-"x": "1d292cb53140"
+"x": "1d292cb53140",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "23",
@@ -438,70 +536,110 @@
 "t": "Introduction about Microsoft Access/ A look at Microsoft Access",
 "k": "practical",
 "id": "780f6ed403b8",
-"x": "ce11bc76bbe4"
+"x": "ce11bc76bbe4",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "24",
 "t": "Introduction about Microsoft Access/ A look at Microsoft Access",
 "k": "theoretical",
 "id": "fd5419e7614e",
-"x": "09a543c1e0c3"
+"x": "09a543c1e0c3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "25",
 "t": "Creating Data tables /properties of the fields",
 "k": "theoretical",
 "id": "64a1d6216bab",
-"x": "ca9792d308f7"
+"x": "ca9792d308f7",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "25",
 "t": "Creating Data tables /properties of the fields",
 "k": "practical",
 "id": "ae057d493224",
-"x": "44104f9df762"
+"x": "44104f9df762",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "26",
 "t": "Querying the database/Designing Forms/Producing reports",
 "k": "theoretical",
 "id": "2c4343b295eb",
-"x": "8dac3abafa41"
+"x": "8dac3abafa41",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "26",
 "t": "Querying the database/Designing Forms/Producing reports",
 "k": "practical",
 "id": "e3ffeba7601b",
-"x": "c560f8a5a96c"
+"x": "c560f8a5a96c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "27",
 "t": "Introduction about Microsoft Power point/starting power point",
 "k": "practical",
 "id": "3d643174933c",
-"x": "d2a2d9f1cb6b"
+"x": "d2a2d9f1cb6b",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "27",
 "t": "Introduction about Microsoft Power point/starting power point2016",
 "k": "theoretical",
 "id": "7c204d91b95a",
-"x": "9dc97a4bf107"
+"x": "9dc97a4bf107",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "28",
 "t": "Formatting text/Using graphics and Text",
 "k": "practical",
 "id": "3f1f6ae422cc",
-"x": "538200873a9e"
+"x": "538200873a9e",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "28",
 "t": "Formatting text/Using graphics and Text",
 "k": "theoretical",
 "id": "a2fad5913927",
-"x": "9bed61df39f4"
+"x": "9bed61df39f4",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "29",
@@ -522,14 +660,28 @@
 "t": "Power point Management",
 "k": "practical",
 "id": "23adeb797233",
-"x": "580eb4b5e30c"
+"x": "580eb4b5e30c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "30",
 "t": "Power point Management",
 "k": "theoretical",
 "id": "c7fd8ff01e8e",
-"x": "22182d37f9a7"
+"x": "22182d37f9a7",
+"L": [
+"computer",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -830,7 +982,11 @@
 "t": "Parts of microscope",
 "k": "practical",
 "id": "7be1cd9189e1",
-"x": "6340018129a8"
+"x": "6340018129a8",
+"L": [
+"medical-biology",
+0
+]
 },
 {
 "w": "5",
@@ -865,14 +1021,22 @@
 "t": "Simple epithelial tissue ft Stratified epithelia tissue",
 "k": "practical",
 "id": "5e7f166b647d",
-"x": "f541e025fb81"
+"x": "f541e025fb81",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "8",
 "t": "Glandular epithelial tissue",
 "k": "practical",
 "id": "67c40e5519fb",
-"x": "02ed735d74c1"
+"x": "02ed735d74c1",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "8",
@@ -907,14 +1071,22 @@
 "t": "Proper connective tissue, Loose ft Proper connective tissue, dense",
 "k": "practical",
 "id": "fdf0bde43ce7",
-"x": "5fb2c3283aaa"
+"x": "5fb2c3283aaa",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "11",
 "t": "Special connective tissue, type of cells",
 "k": "practical",
 "id": "3914caa60680",
-"x": "de150c074a1e"
+"x": "de150c074a1e",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "11",
@@ -935,7 +1107,11 @@
 "t": "Hazard group classification system ft Biosafety cabinet (BSC) ft Hazards control measures for work with blood and human tissues",
 "k": "theoretical",
 "id": "6432c73fca88",
-"x": "f89e267424fa"
+"x": "f89e267424fa",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "13",
@@ -956,7 +1132,11 @@
 "t": "Muscular tissue: Skeletal, cardiac and smooth muscles",
 "k": "practical",
 "id": "38a4fe896029",
-"x": "63101a8e724f"
+"x": "63101a8e724f",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "14",
@@ -1061,7 +1241,11 @@
 "t": "Hazards Control measures for work with blood and human tissues ft Bio- risk Management System Assess the capability of the laboratory Staff control Relation of risk groups of biosafety level, practices and equipment",
 "k": "practical",
 "id": "f6c02bede6b0",
-"x": "7350e9cbb3cf"
+"x": "7350e9cbb3cf",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "29",
@@ -1076,6 +1260,12 @@
 "k": "practical",
 "id": "ec5268ad567c",
 "x": "15512b72f5a6"
+}
+],
+"lessons": [
+{
+"id": "medical-biology",
+"title": "الأحياء الطبية"
 }
 ]
 },
@@ -1124,189 +1314,307 @@
 "t": "Ohm’s law: - verify ohm’s law - to find the value of different values of resistance",
 "k": "practical",
 "id": "30d149469ec3",
-"x": "014b059bc187"
+"x": "014b059bc187",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "3",
 "t": "Physics of the skeleton: Bones:(Function of bones, Composition of bone, bone remodeling, compact and trabecular bone) Stress-strain curve : ( compressive and tensile stress, young modulus). Bone joints :( ...",
 "k": "theoretical",
 "id": "79e120c42dd2",
-"x": "80b8e7d280b6"
+"x": "80b8e7d280b6",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "4",
 "t": "Semiconductors (junction diode): To determine the characteristics of the semiconductors Comparison between omic and non-omic resistance",
 "k": "practical",
 "id": "cb513a5194f2",
-"x": "4fc00ff3a2e2"
+"x": "4fc00ff3a2e2",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "4",
 "t": "Heat and cold in medicine: Physical basis of heat and temperature, Temperature scales, Converting Temperatures, Temperature in Dentistry, Thermal expansion, (Linear, Area, Volume Thermal Expansion), ...",
 "k": "theoretical",
 "id": "d2c49f6e263a",
-"x": "5934915d4671"
+"x": "5934915d4671",
+"L": [
+"medical-physics",
+2
+]
 },
 {
 "w": "5",
 "t": "Cathode Ray Oscilloscope -Measurement of deflection sensitivity of D. C. voltage. -Measurement of deflection sensitivity of A. C. voltage",
 "k": "practical",
 "id": "45107eabe740",
-"x": "00ebab149420"
+"x": "00ebab149420",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "5",
 "t": "Energy, work and power of the body: First law of thermodynamic. Energy change in the body (Met, Basal metabolic rate (BMR). Work and power. Efficiency heat losses from the body. Anaerobic phase and aerobic ...",
 "k": "theoretical",
 "id": "4da2125f2c2f",
-"x": "ba38bcf5d68e"
+"x": "ba38bcf5d68e",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "6",
 "t": "Pressure: Definition, absolute pressure, gauge pressure, negative pressure, unit of pressure. Measurement of pressure in the body (Manometer).Pressure inside the skull. Eye pressure. Pressure in the skeleton. ...",
 "k": "theoretical",
 "id": "a3600952c1db",
-"x": "14336ea0f241"
+"x": "14336ea0f241",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "6",
 "t": "The focal length of convex lens: -Rough value of focal length of different convex lenses, -A graphical method of measuring of focal length, Comparison between these methods and the given value.",
 "k": "practical",
 "id": "b3fcf034c3dd",
-"x": "316e8610328a"
+"x": "316e8610328a",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "7",
 "t": "Hook's law: -To verify Hook's law and determine the force constant of the spring. -To determine the work done by stretching the spring.",
 "k": "practical",
 "id": "5284fc162057",
-"x": "ebe9595e7313"
+"x": "ebe9595e7313",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "7",
 "t": "Electricity within the body: Electrical potential of nerves (resting potential, action potential in myelinated and unmyelinated nerves) Electromyogram (EMG). Electrical potential in the heart ...",
 "k": "theoretical",
 "id": "f1b3adb812ba",
-"x": "4489b37a45e5"
+"x": "4489b37a45e5",
+"L": [
+"medical-physics",
+7
+]
 },
 {
 "w": "8",
 "t": "Focal length of concave mirror: -Locating the radius of curvature - Determining the focal length",
 "k": "practical",
 "id": "3190bc6daaf6",
-"x": "bf1f20f4e88b"
+"x": "bf1f20f4e88b",
+"L": [
+"general-physics",
+7
+]
 },
 {
 "w": "8",
 "t": "Sound in medicine: Properties of sound. Stethoscope (including heart sound).mechanism of hearing",
 "k": "theoretical",
 "id": "3e58c56eb2c6",
-"x": "b85f3e66265f"
+"x": "b85f3e66265f",
+"L": [
+"medical-physics",
+8
+]
 },
 {
 "w": "9",
 "t": "Ultrasound (A-scan, B-scan, M-scan and Doppler effect). Physiological effect of ultrasound in therapy.",
 "k": "theoretical",
 "id": "2a0a7a18d081",
-"x": "1aa8832a7406"
+"x": "1aa8832a7406",
+"L": [
+"medical-physics",
+8
+]
 },
 {
 "w": "10",
 "t": "Light in medicine: Light nature, Planck Equation, (Reflection, Refraction and",
 "k": "theoretical",
 "id": "47e6809fdab9",
-"x": "66aa7fd75746"
+"x": "66aa7fd75746",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "10",
 "t": "Laser applications: -To measure the width of a single slit by using a laser - To measure the wavelength of laser by using a certain single slit",
 "k": "practical",
 "id": "a5dfa20155f7",
-"x": "7073c87c7a7d"
+"x": "7073c87c7a7d",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "11",
 "t": "Absorption of Light, Properties of light), Diffuse reflection, Specular reflection, Phototherapy, Application of ultraviolet and infrared light in medicine, Tanning and Skin Cancer.",
 "k": "theoretical",
 "id": "c32a842f4537",
-"x": "1f2aa6c50275"
+"x": "1f2aa6c50275",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "11",
 "t": "Boyle’s law: -To verify Boyle's law -To measure the pressure of the atmosphere",
 "k": "practical",
 "id": "c63576115e3c",
-"x": "824a2c2cf5de"
+"x": "824a2c2cf5de",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "12",
 "t": "Inverse Square law: -To verify the inverse square law -Radiation shielding by different thicknesses of of a certain material",
 "k": "practical",
 "id": "27e24010591e",
-"x": "89b7059a3369"
+"x": "89b7059a3369",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "12",
 "t": "Laser in medicine. What is laser? Application of laser in medicine Atomic Transitions, Population inversion, Laser Typical Characteristics, General Applications of Laser, Laser Dental Applications, Reshape gum ...",
 "k": "theoretical",
 "id": "b6905765a399",
-"x": "1cd23216ae0c"
+"x": "1cd23216ae0c",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "13",
 "t": "Physics of eye and vision: Focusing element of the eye (cornea, lens). Element of the eye (pupil, aqueous humor, vitreous humor, sclera).Visual acuity, Snellen chart, optical density.",
 "k": "theoretical",
 "id": "34664f94d7c8",
-"x": "db72a51dd530"
+"x": "db72a51dd530",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "13",
 "t": "Viscosity of a liquid - To determine the viscosity of a medium using a small sphere falls with a constant terminal velocity. - To verify Stokes' law",
 "k": "practical",
 "id": "c12e21022425",
-"x": "b4e399e8dcc8"
+"x": "b4e399e8dcc8",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "14",
 "t": "Velocity of the sound - To measure the velocity of the sound by using a resonance tube, closed at one end, at room temperature. - Calculated the theoretical and practical values of the velocity of sound and ...",
 "k": "practical",
 "id": "5efdd287ab20",
-"x": "22a21c771835"
+"x": "22a21c771835",
+"L": [
+"general-physics",
+8
+]
 },
 {
 "w": "14",
 "t": "Physics of diagnostic X-ray: Properties of X-ray, production of X-ray. Absorption of X-ray, contrast media-ray image (penumbra, grid, and intensifying screens).Radiation to patients from X-ray (filters).",
 "k": "theoretical",
 "id": "969471396c1d",
-"x": "49620231f6a9"
+"x": "49620231f6a9",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "15",
 "t": "Physics of nuclear medicine: Radioactivity decay, half-life, units. Basic instrumentation and its medical application (GM-tube, Photomultiplier tube, scintillation detector, solid state detector).Therapy with ...",
 "k": "theoretical",
 "id": "3954ccd59cc0",
-"x": "d1896fed4e8a"
+"x": "d1896fed4e8a",
+"L": [
+"medical-physics",
+11
+]
 },
 {
 "w": "15",
 "t": "The focal length of a converging lens -To determine the focal length of a converging lens by lens displacement method using conjugate foci. -To calculate curvature value of this converging lens",
 "k": "practical",
 "id": "907ea8bd316e",
-"x": "3a1ed10ecdee"
+"x": "3a1ed10ecdee",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "16",
 "t": "Physics of radiation therapy: The dose units (Rad and Gray).Principles of radiation therapy. Brach therapy, quality factor (QF).",
 "k": "theoretical",
 "id": "21a8b68c3bff",
-"x": "7aacfeecf0aa"
+"x": "7aacfeecf0aa",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "16",
 "t": "Simple Pendulum -To determine the periodic time and its variation with the length of the pendulum -To calculate the acceleration of free fall",
 "k": "practical",
 "id": "57de5ece3f08",
-"x": "307e13ca7f2c"
+"x": "307e13ca7f2c",
+"L": [
+"general-physics",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "medical-physics",
+"title": "الفيزياء الطبية"
+},
+{
+"id": "general-physics",
+"title": "الفيزياء العامة وتجاربها المختبرية"
 }
 ]
 },
@@ -1327,7 +1635,11 @@
 "t": "Introduction to anatomy",
 "k": "practical",
 "id": "1fd4487a3ca8",
-"x": "10be751f3b45"
+"x": "10be751f3b45",
+"L": [
+"anatomy-physiology",
+0
+]
 },
 {
 "w": "1",
@@ -1341,28 +1653,44 @@
 "t": "Basic Structures: Skin, Fasciae, Muscle, Joints, Ligament, Bursae",
 "k": "theoretical",
 "id": "75b3b62082fb",
-"x": "9d02bdfd55e2"
+"x": "9d02bdfd55e2",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "2",
 "t": "Basic structures part 1 (Skin, Fasciae, Muscle, Joints, Ligament, Bursae)",
 "k": "practical",
 "id": "d01175a595ce",
-"x": "867c548fa915"
+"x": "867c548fa915",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "3",
 "t": "Basic structures part 2 (bone,Cartilage, Blood Vessels, Lymphatic System) and classification of human skeleton",
 "k": "practical",
 "id": "13f9e8317d4a",
-"x": "dfae122bdf17"
+"x": "dfae122bdf17",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "3",
 "t": "Basic Structures: Bone, Cartilage, Blood Vessels, Lymphatic System",
 "k": "theoretical",
 "id": "6858c9948f72",
-"x": "517881911e14"
+"x": "517881911e14",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "4",
@@ -1376,35 +1704,55 @@
 "t": "Basic structures part 3(Nervous System, Mucous Membranes, Serous Membranes)",
 "k": "practical",
 "id": "e2b56e11011b",
-"x": "46330d9121da"
+"x": "46330d9121da",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "5",
 "t": "Frontal Bone, Parietal bones",
 "k": "practical",
 "id": "335a0124e1fb",
-"x": "7774172cb878"
+"x": "7774172cb878",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "5",
 "t": "Basic Structures: Nervous System, Mucous Membranes, Serous Membranes",
 "k": "theoretical",
 "id": "812e337bf6e9",
-"x": "54269733c9f0"
+"x": "54269733c9f0",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "6",
 "t": "Skeletal system of the body: Skull :Cranial Bones",
 "k": "theoretical",
 "id": "46dd95fe80f8",
-"x": "0fca6302f253"
+"x": "0fca6302f253",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "6",
 "t": "Occipital bone",
 "k": "practical",
 "id": "5e96ccca5876",
-"x": "f29e0159ce3f"
+"x": "f29e0159ce3f",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "7",
@@ -1418,21 +1766,33 @@
 "t": "Temporal bones",
 "k": "practical",
 "id": "ed61f733a4d8",
-"x": "7cbfe2de83ec"
+"x": "7cbfe2de83ec",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "8",
 "t": "Skeletal system of the body: Skull : Facial Bones",
 "k": "theoretical",
 "id": "1c0bab691894",
-"x": "f5a45dd13059"
+"x": "f5a45dd13059",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "8",
 "t": "Sphenoid bone",
 "k": "practical",
 "id": "60a52d40ed52",
-"x": "20b1690c6e6f"
+"x": "20b1690c6e6f",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "9",
@@ -1446,21 +1806,33 @@
 "t": "Ethmoid bone",
 "k": "practical",
 "id": "dea4265c5512",
-"x": "b52acf785d6a"
+"x": "b52acf785d6a",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "10",
 "t": "External Views of the Skull",
 "k": "theoretical",
 "id": "7c50ab8105a6",
-"x": "6abe69a1e375"
+"x": "6abe69a1e375",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "10",
 "t": "Zygomatic bones,Maxillae",
 "k": "practical",
 "id": "84515d14109f",
-"x": "b32ffb481f78"
+"x": "b32ffb481f78",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "11",
@@ -1474,7 +1846,11 @@
 "t": "Nasal bones ,Lacrimal bones, Vomer,Palatine bones,Inferior conchae",
 "k": "practical",
 "id": "9e8eb3d27210",
-"x": "e9da55fa8bd8"
+"x": "e9da55fa8bd8",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "12",
@@ -1488,14 +1864,22 @@
 "t": "The Cranial Cavity ft Major Foramina and Fissures locations and structures pass through ft Neonatal Skull",
 "k": "theoretical",
 "id": "e860e35161bb",
-"x": "1c56229b96bf"
+"x": "1c56229b96bf",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "13",
 "t": "External Views of the Skull",
 "k": "practical",
 "id": "2314952e3da5",
-"x": "026831f2e2d0"
+"x": "026831f2e2d0",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "13",
@@ -1509,14 +1893,22 @@
 "t": "Skeleton of the Orbital Region, Openings into the Orbital Cavity ft Skeleton of the External Nose, nasal cavity, Paranasal Sinuses ft Auditory ossicles Hyoid bone",
 "k": "theoretical",
 "id": "2414642da1c7",
-"x": "4bbd8fa1c65a"
+"x": "4bbd8fa1c65a",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "14",
 "t": "Cranial cavity",
 "k": "practical",
 "id": "c8ec940e5d79",
-"x": "5800f663b850"
+"x": "5800f663b850",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "15",
@@ -1530,14 +1922,22 @@
 "t": "Major Foramina and Fissures locations and structures pass through the skull",
 "k": "practical",
 "id": "e778ced47aed",
-"x": "91f6dbb39fe5"
+"x": "91f6dbb39fe5",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "16",
 "t": "The Vertebral Column",
 "k": "theoretical",
 "id": "15ef258ec83a",
-"x": "d9069f75a574"
+"x": "d9069f75a574",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "16",
@@ -1565,14 +1965,22 @@
 "t": "Auditory ossicles , Hyoid bone",
 "k": "practical",
 "id": "5ed71767ed8a",
-"x": "417394ae91ea"
+"x": "417394ae91ea",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "18",
 "t": "Structure of the Thoracic Wall ft Joints of the Chest Wall ft Suprapleural Membrane ft Diaphragm ft Surface Anatomy",
 "k": "theoretical",
 "id": "e44d597e901c",
-"x": "f26aabafe583"
+"x": "f26aabafe583",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "19",
@@ -1586,21 +1994,33 @@
 "t": "General Characteristics of a Vertebra",
 "k": "practical",
 "id": "e61261910ee8",
-"x": "800c97c74e77"
+"x": "800c97c74e77",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "20",
 "t": "Thoracic cavity: Mediastinum, Pleurae, Trachea, Bronchi, Lungs",
 "k": "theoretical",
 "id": "059368b40d28",
-"x": "d736bf0c718d"
+"x": "d736bf0c718d",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "20",
 "t": "Vertebral column",
 "k": "practical",
 "id": "e472070bf36a",
-"x": "a1f94feadd40"
+"x": "a1f94feadd40",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "21",
@@ -1614,21 +2034,33 @@
 "t": "Structure of the Thoracic cage (Sternum ,Ribs, Costal Cartilages)",
 "k": "practical",
 "id": "f76a9176ed7d",
-"x": "a676f404f4bd"
+"x": "a676f404f4bd",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "22",
 "t": "Thoracic cavity (Mediastinum, Pleurae, Trachea, Bronchi)",
 "k": "practical",
 "id": "0b735d82a3ec",
-"x": "a6b20ddcd7c8"
+"x": "a6b20ddcd7c8",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "22",
 "t": "Pericardium, Heart, Large arteries, veins and nerves of thorax",
 "k": "theoretical",
 "id": "d258335c3885",
-"x": "44b206b74919"
+"x": "44b206b74919",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "23",
@@ -1642,7 +2074,11 @@
 "t": "lung",
 "k": "practical",
 "id": "60c13fe6aff5",
-"x": "be07a4e2950f"
+"x": "be07a4e2950f",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "24",
@@ -1663,21 +2099,33 @@
 "t": "Bones of the Shoulder (Pectoral girdle) girdles ft Bones of the Upper extremities",
 "k": "theoretical",
 "id": "493ab470731d",
-"x": "cdf76d7c18b1"
+"x": "cdf76d7c18b1",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "25",
 "t": "Major arteries, veins and nerves of thorax",
 "k": "practical",
 "id": "c73c767cd200",
-"x": "e7b2addc3b77"
+"x": "e7b2addc3b77",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "26",
 "t": "Bones of the Shoulder (Pectoral girdle) girdles",
 "k": "practical",
 "id": "031b6a5d619e",
-"x": "ec3da78dcb5b"
+"x": "ec3da78dcb5b",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "26",
@@ -1691,21 +2139,33 @@
 "t": "Bones of the Upper extremities",
 "k": "practical",
 "id": "b3d7b02f8873",
-"x": "6e4309aabc1d"
+"x": "6e4309aabc1d",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "27",
 "t": "Bones of the Pelvic girdle ft Bones of the Lower extremities",
 "k": "theoretical",
 "id": "b578de542565",
-"x": "38b21b07f6b0"
+"x": "38b21b07f6b0",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "28",
 "t": "Bones of the Pelvic girdle",
 "k": "practical",
 "id": "8b1e2fdcb766",
-"x": "52f9f66f8f6b"
+"x": "52f9f66f8f6b",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "28",
@@ -1726,7 +2186,11 @@
 "t": "Bones of the Lower extremities",
 "k": "practical",
 "id": "d1375cfdc9ce",
-"x": "ba438f3fadc2"
+"x": "ba438f3fadc2",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "30",
@@ -1741,6 +2205,16 @@
 "k": "theoretical",
 "id": "91074a9f311d",
 "x": "414bfb304d87"
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
+},
+{
+"id": "histology",
+"title": "علم الأنسجة"
 }
 ]
 },
@@ -1761,14 +2235,22 @@
 "t": "Acid, Base and Salt",
 "k": "theoretical",
 "id": "4b0c4c030b0f",
-"x": "e1f89a4fc059"
+"x": "e1f89a4fc059",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "1",
 "t": "Action of Strong Base and Acids",
 "k": "practical",
 "id": "db5e4976653b",
-"x": "e9e348e7af7f"
+"x": "e9e348e7af7f",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "2",
@@ -1803,7 +2285,11 @@
 "t": "Buffer-pH and Acid-Base Balance",
 "k": "theoretical",
 "id": "68de9a0ff55e",
-"x": "b52f5a5b102d"
+"x": "b52f5a5b102d",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "4",
@@ -1824,7 +2310,11 @@
 "t": "acid-base balance and blood pH",
 "k": "theoretical",
 "id": "8cd9e0655a38",
-"x": "59726b4836d4"
+"x": "59726b4836d4",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "6",
@@ -1859,14 +2349,22 @@
 "t": "Titration",
 "k": "practical",
 "id": "5f37e0183096",
-"x": "de2df28ce6ee"
+"x": "de2df28ce6ee",
+"L": [
+"medical-chemistry-lab",
+3
+]
 },
 {
 "w": "8",
 "t": "concentration, preparation of solutions",
 "k": "theoretical",
 "id": "bcf2a99cb19a",
-"x": "145821be0301"
+"x": "145821be0301",
+"L": [
+"medical-chemistry-lab",
+3
+]
 },
 {
 "w": "9",
@@ -1915,7 +2413,11 @@
 "t": "Aliphatic Hydrocarbons",
 "k": "practical",
 "id": "87d4db76f992",
-"x": "31ef7aca5b6c"
+"x": "31ef7aca5b6c",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "12",
@@ -1929,28 +2431,44 @@
 "t": "Aromatic compounds",
 "k": "theoretical",
 "id": "65eb5eb50476",
-"x": "f501be21eeed"
+"x": "f501be21eeed",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "13",
 "t": "Aromatic hydrocarbons, part 1",
 "k": "practical",
 "id": "c747451d0ce3",
-"x": "41f0a916f4c7"
+"x": "41f0a916f4c7",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "14",
 "t": "Aromatic compounds in Nature",
 "k": "theoretical",
 "id": "8d00d63d2d12",
-"x": "fe7fec3e4eba"
+"x": "fe7fec3e4eba",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "14",
 "t": "Aromatic hydrocarbons, part 2",
 "k": "practical",
 "id": "fce6b63b6e3d",
-"x": "e87f118edd1c"
+"x": "e87f118edd1c",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "15",
@@ -1985,7 +2503,11 @@
 "t": "Alcohols, Phenols, Ethers and Thiols (preparation, reactions)",
 "k": "theoretical",
 "id": "467a3ad93d5e",
-"x": "bce1d43cc078"
+"x": "bce1d43cc078",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "17",
@@ -1999,42 +2521,66 @@
 "t": "Carboxylic Acids reactions part 1",
 "k": "practical",
 "id": "1c967538db0e",
-"x": "e942aa05805c"
+"x": "e942aa05805c",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "18",
 "t": "Carboxylic Acids And Their Derivatives , part 1",
 "k": "theoretical",
 "id": "3157d4026cb6",
-"x": "c971abbd119e"
+"x": "c971abbd119e",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "19",
 "t": "Carboxylic Acids And Their Derivatives , part 2",
 "k": "theoretical",
 "id": "d80083efdbbb",
-"x": "8a5523836de7"
+"x": "8a5523836de7",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "19",
 "t": "Carboxylic Acids reactions part 2",
 "k": "practical",
 "id": "f5148588a15a",
-"x": "a7973cc472fb"
+"x": "a7973cc472fb",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "20",
 "t": "Aldehydes and ketones",
 "k": "theoretical",
 "id": "0dfc3aead78f",
-"x": "50adcb88c616"
+"x": "50adcb88c616",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "20",
 "t": "Aldehydes and ketones",
 "k": "practical",
 "id": "4cbc1d6e1012",
-"x": "cca14cff767f"
+"x": "cca14cff767f",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "21",
@@ -2111,21 +2657,33 @@
 "t": "Proteins ft Amino acids Effects of protein on oral health",
 "k": "theoretical",
 "id": "48a925996923",
-"x": "b4c3a141124b"
+"x": "b4c3a141124b",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "26",
 "t": "Proteins reactions ft Amino acids reactions",
 "k": "practical",
 "id": "4e9e8d19f987",
-"x": "884f299b6dd8"
+"x": "884f299b6dd8",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "27",
 "t": "Nucleic Acids ft Nucleosides, Nucleotides",
 "k": "theoretical",
 "id": "2fe1e3c88aec",
-"x": "3908a1b3babc"
+"x": "3908a1b3babc",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "27",
@@ -2139,7 +2697,11 @@
 "t": "Dioxy and ribo Nucliec acids",
 "k": "theoretical",
 "id": "5a2c236e0363",
-"x": "e259097450c2"
+"x": "e259097450c2",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "28",
@@ -2147,6 +2709,16 @@
 "k": "practical",
 "id": "b6246b190918",
 "x": "56a501bd9094"
+}
+],
+"lessons": [
+{
+"id": "medical-chemistry-lab",
+"title": "الكيمياء الطبية (التحليل النوعي والحجمي)"
+},
+{
+"id": "env-chemistry",
+"title": "الكيمياء (لطلبة الهندسة البيئية)"
 }
 ]
 },
@@ -2559,21 +3131,34 @@
 "t": "المطلب الثالث /دستور جمهورية العراق لسنه2005",
 "k": "theoretical",
 "id": "5874af285687",
-"x": "2d202e5f31ac"
+"x": "2d202e5f31ac",
+"L": [
+"human-rights",
+4
+],
+"m": "auto"
 },
 {
 "w": "8",
 "t": "الفصل الرابع /ضمانات حقوق الإنسان المبحث الأول /ضمانات حقوق الإنسان عىل الصعيد الداخيل المطلب الأول /الضمانات الدستورية",
 "k": "theoretical",
 "id": "fcf3609ea7ba",
-"x": "4b2f6bd46d57"
+"x": "4b2f6bd46d57",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "9",
 "t": "المطلب الثاني /الضمانات القضائية",
 "k": "theoretical",
 "id": "62e0e02bd0b0",
-"x": "e9fcec4a4702"
+"x": "e9fcec4a4702",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "11",
@@ -2587,7 +3172,11 @@
 "t": "المبحث الثالث /ضمانات حقوق الإنسان عىل الصعيد الدويل المطلب الأول /ميثاق الأمم المتحدة المطلب الثاني /الجمعية العامة لألمم المتحدة",
 "k": "theoretical",
 "id": "45c967bac8f4",
-"x": "c226bde90d69"
+"x": "c226bde90d69",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "14",
@@ -2608,35 +3197,55 @@
 "t": "الفصل الأول /مفهوم الديمقراطية, تطوره تعريفه وإبعاده المبحث الأول /جذور مفهوم الديمقراطية و تطورها",
 "k": "theoretical",
 "id": "58b0605842af",
-"x": "1c780ba40aa5"
+"x": "1c780ba40aa5",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "19",
 "t": "المبحث الثاني /تعريف الديمقراطية",
 "k": "theoretical",
 "id": "ee8e5ddf5098",
-"x": "88150b90ece9"
+"x": "88150b90ece9",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "20",
 "t": ".المبحث الثالث /الديمقراطية بني العالمية والخصوصية",
 "k": "theoretical",
 "id": "907087519d5a",
-"x": "9158043c8ba9"
+"x": "9158043c8ba9",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "22",
 "t": "المبحث الثاني /الديمقراطية شبه المبارشة المطلب الأول /مفهوم الديمقراطية شبه المبارشة مطيل الثاني /مظاهر الديمقراطية شبه المبارشة",
 "k": "theoretical",
 "id": "662237a83487",
-"x": "4b330c65b9e4"
+"x": "4b330c65b9e4",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "23",
 "t": "المطلب الثالث /تقدير نظام الديمقراطية شبه المبارشة المبحث الثالث ./الديمقراطية التمثيلية",
 "k": "theoretical",
 "id": "c08f593099d4",
-"x": "fae7eb46027a"
+"x": "fae7eb46027a",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "24",
@@ -2673,6 +3282,12 @@
 "id": "1f005d11392c",
 "x": "2fb30a736e55"
 }
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
+}
 ]
 },
 {
@@ -2692,7 +3307,11 @@
 "t": "Enzymes: Definition ,Terminology , and Classification",
 "k": "theoretical",
 "id": "390244409cce",
-"x": "977bbc8ab84e"
+"x": "977bbc8ab84e",
+"L": [
+"clinical-enzymology",
+0
+]
 },
 {
 "w": "1",
@@ -2706,7 +3325,11 @@
 "t": "Mechanism of enzyme action",
 "k": "theoretical",
 "id": "128cde1118dc",
-"x": "c9028967f49c"
+"x": "c9028967f49c",
+"L": [
+"clinical-enzymology",
+0
+]
 },
 {
 "w": "2",
@@ -2720,7 +3343,11 @@
 "t": "Clinical significance of enzyme assays",
 "k": "theoretical",
 "id": "19148f4f9e18",
-"x": "c5307957d84d"
+"x": "c5307957d84d",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "3",
@@ -2734,7 +3361,11 @@
 "t": "Vitamins, definition, classification",
 "k": "theoretical",
 "id": "70b2f80ba906",
-"x": "5b0659dedb30"
+"x": "5b0659dedb30",
+"L": [
+"clinical-enzymology",
+0
+]
 },
 {
 "w": "4",
@@ -2748,7 +3379,11 @@
 "t": "Digestion and absorption of carbohydrates, lipids ,and proteins",
 "k": "theoretical",
 "id": "36d64d8bb86e",
-"x": "ce967bc086fe"
+"x": "ce967bc086fe",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "5",
@@ -2762,7 +3397,11 @@
 "t": "Chemistry of carbohydrates",
 "k": "theoretical",
 "id": "b63a82f37e35",
-"x": "9331bb94fc7e"
+"x": "9331bb94fc7e",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "6",
@@ -2776,7 +3415,11 @@
 "t": "Metabolism of Carbohydrates: part 1",
 "k": "theoretical",
 "id": "07d7dde6aace",
-"x": "d0409f266ddf"
+"x": "d0409f266ddf",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "7",
@@ -2790,7 +3433,11 @@
 "t": "Metabolism of Carbohydrates :part 2",
 "k": "theoretical",
 "id": "5edd471c38c8",
-"x": "d432604ae688"
+"x": "d432604ae688",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "8",
@@ -2804,7 +3451,11 @@
 "t": "Carbohydrates metabolism regulation",
 "k": "theoretical",
 "id": "9b7a57aac27d",
-"x": "fb52a500c21f"
+"x": "fb52a500c21f",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "9",
@@ -2818,7 +3469,11 @@
 "t": "Chemistry of Proteins and amino acids",
 "k": "theoretical",
 "id": "3608cd0d48f5",
-"x": "a11705269338"
+"x": "a11705269338",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "10",
@@ -2832,7 +3487,11 @@
 "t": "Metabolism of Proteins and amino acids",
 "k": "theoretical",
 "id": "5b6fc2298ba5",
-"x": "8424203f50fb"
+"x": "8424203f50fb",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "11",
@@ -2846,14 +3505,22 @@
 "t": "Lipid in blood (cholesterol & lipoprotein)",
 "k": "practical",
 "id": "9b18fd8f513e",
-"x": "4482961b9af9"
+"x": "4482961b9af9",
+"L": [
+"clinical-biochemistry",
+3
+]
 },
 {
 "w": "12",
 "t": "Metabolism of Protein and amino acid regulation",
 "k": "theoretical",
 "id": "e54ef3a3dafc",
-"x": "2f73067efb43"
+"x": "2f73067efb43",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "13",
@@ -2867,7 +3534,11 @@
 "t": "Metabolism of Protein and amino acid inherited disorder",
 "k": "theoretical",
 "id": "a01f977e4ccb",
-"x": "045b3ee24eac"
+"x": "045b3ee24eac",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "14",
@@ -2881,7 +3552,11 @@
 "t": "Lipid :definition, classification",
 "k": "theoretical",
 "id": "4b4662b24496",
-"x": "82bf25447df8"
+"x": "82bf25447df8",
+"L": [
+"clinical-enzymology",
+0
+]
 },
 {
 "w": "15",
@@ -2902,14 +3577,22 @@
 "t": "Metabolism of Lipid: oxidation of Fatty Acids",
 "k": "theoretical",
 "id": "21608319c062",
-"x": "ba5923f35551"
+"x": "ba5923f35551",
+"L": [
+"clinical-biochemistry",
+3
+]
 },
 {
 "w": "17",
 "t": "Biosynthesis of Fatty Acids",
 "k": "theoretical",
 "id": "1afda793e3ce",
-"x": "2b88f829c07a"
+"x": "2b88f829c07a",
+"L": [
+"clinical-biochemistry",
+3
+]
 },
 {
 "w": "17",
@@ -2930,7 +3613,11 @@
 "t": "Integration of metabolism of carbohydrates, lipid ,and Proteins",
 "k": "theoretical",
 "id": "f4fcd0abcb6b",
-"x": "1c640ea66052"
+"x": "1c640ea66052",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "19",
@@ -2944,7 +3631,11 @@
 "t": "Amylase in serum+ saliva",
 "k": "practical",
 "id": "9b1bfae106e6",
-"x": "66fa27dab9c2"
+"x": "66fa27dab9c2",
+"L": [
+"clinical-enzymology",
+2
+]
 },
 {
 "w": "20",
@@ -2965,7 +3656,11 @@
 "t": "Nucleic Acids Definition and Protein synthesis",
 "k": "theoretical",
 "id": "8ec321086330",
-"x": "5de4580f729b"
+"x": "5de4580f729b",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "21",
@@ -2986,7 +3681,11 @@
 "t": "Hormone definition, classification",
 "k": "theoretical",
 "id": "f64418d51bfe",
-"x": "775396c40e5b"
+"x": "775396c40e5b",
+"L": [
+"clinical-enzymology",
+0
+]
 },
 {
 "w": "23",
@@ -3000,7 +3699,11 @@
 "t": "Hormone disorder",
 "k": "theoretical",
 "id": "f2ff70a5a029",
-"x": "06072a2a0a2b"
+"x": "06072a2a0a2b",
+"L": [
+"clinical-biochemistry",
+4
+]
 },
 {
 "w": "24",
@@ -3049,7 +3752,11 @@
 "t": "Vitamin D",
 "k": "practical",
 "id": "157374a29a25",
-"x": "f033a40811ab"
+"x": "f033a40811ab",
+"L": [
+"clinical-biochemistry",
+5
+]
 },
 {
 "w": "27",
@@ -3063,7 +3770,11 @@
 "t": "Vitamin C",
 "k": "practical",
 "id": "0affcff8134f",
-"x": "a3708dd18f55"
+"x": "a3708dd18f55",
+"L": [
+"clinical-biochemistry",
+5
+]
 },
 {
 "w": "28",
@@ -3085,6 +3796,16 @@
 "k": "theoretical",
 "id": "e88199635183",
 "x": "f6dcd2534189"
+}
+],
+"lessons": [
+{
+"id": "clinical-biochemistry",
+"title": "الكيمياء الحياتية"
+},
+{
+"id": "clinical-enzymology",
+"title": "علم الإنزيمات السريرية"
 }
 ]
 },
@@ -3756,7 +4477,11 @@
 "t": "Cells, Basic Tissue",
 "k": "theoretical",
 "id": "4cc9cbb47841",
-"x": "2abc3294d54d"
+"x": "2abc3294d54d",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "1",
@@ -3770,91 +4495,143 @@
 "t": "Slides of types of epithelial tissue",
 "k": "practical",
 "id": "9114617ac063",
-"x": "3b286094ddef"
+"x": "3b286094ddef",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "2",
 "t": "Epithelial Tissue",
 "k": "theoretical",
 "id": "d582a9bb0918",
-"x": "2fb3f536a8db"
+"x": "2fb3f536a8db",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "3",
 "t": "Connective Tissue",
 "k": "theoretical",
 "id": "06fbd733e1e9",
-"x": "50ac23563d35"
+"x": "50ac23563d35",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "3",
 "t": "Slides of types of blood cells in blood smears",
 "k": "practical",
 "id": "ed13cafbe9a7",
-"x": "c03766a66c9d"
+"x": "c03766a66c9d",
+"L": [
+"histology",
+1
+]
 },
 {
 "w": "4",
 "t": "Slides of larynx, trachea",
 "k": "practical",
 "id": "59fa6d6c1116",
-"x": "033bffe03f8b"
+"x": "033bffe03f8b",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "4",
 "t": "Respiratory System: conducting portion",
 "k": "theoretical",
 "id": "ac282baea781",
-"x": "807947bf4014"
+"x": "807947bf4014",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "5",
 "t": "Slides of lungs including bronchi and bronchioles",
 "k": "practical",
 "id": "0485def503d7",
-"x": "12fd0e93a96b"
+"x": "12fd0e93a96b",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "5",
 "t": "Respiratory System: respiratory portion",
 "k": "theoretical",
 "id": "61c6c2f51df1",
-"x": "99d4cf0f650a"
+"x": "99d4cf0f650a",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "6",
 "t": "Slides of kidney",
 "k": "practical",
 "id": "77a2ef582a14",
-"x": "61a634df6684"
+"x": "61a634df6684",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "6",
 "t": "Urinary System: kidney nephrons, collecting tubules and ducts",
 "k": "theoretical",
 "id": "c10fc36bdd88",
-"x": "0a59b9f8117e"
+"x": "0a59b9f8117e",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "7",
 "t": "Urinary System: ureter, urinary bladder, and male and female urethra",
 "k": "theoretical",
 "id": "5e71e9a0078e",
-"x": "f73d537ab497"
+"x": "f73d537ab497",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "7",
 "t": "Slides of ureter, urinary bladder",
 "k": "practical",
 "id": "a603ade1e56d",
-"x": "82096a5e353e"
+"x": "82096a5e353e",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "8",
 "t": "Integumentary System: Skin: epidermis, dermis",
 "k": "theoretical",
 "id": "009370b41a44",
-"x": "d4a4d7ff0d83"
+"x": "d4a4d7ff0d83",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "8",
@@ -3868,42 +4645,66 @@
 "t": "Integumentary System: skin glands, hair, and nails",
 "k": "theoretical",
 "id": "b77dec3596f0",
-"x": "d2d78e19726d"
+"x": "d2d78e19726d",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "9",
 "t": "Slides of skin glands, hair",
 "k": "practical",
 "id": "f6dcab6d48fd",
-"x": "843229fb598c"
+"x": "843229fb598c",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "10",
 "t": "Slides of bone marrow types",
 "k": "practical",
 "id": "43a430b20649",
-"x": "13f43684f7f0"
+"x": "13f43684f7f0",
+"L": [
+"histology",
+1
+]
 },
 {
 "w": "10",
 "t": "Hemopoiesis: bone marrow",
 "k": "theoretical",
 "id": "e4dbe1fdbab0",
-"x": "75ab138797a1"
+"x": "75ab138797a1",
+"L": [
+"histology",
+1
+]
 },
 {
 "w": "11",
 "t": "Slides of blood cells development",
 "k": "practical",
 "id": "4d523341508b",
-"x": "734e0fb45c4f"
+"x": "734e0fb45c4f",
+"L": [
+"histology",
+1
+]
 },
 {
 "w": "11",
 "t": "Hemopoiesis: blood cells",
 "k": "theoretical",
 "id": "689c394603ae",
-"x": "b03b71cdca9b"
+"x": "b03b71cdca9b",
+"L": [
+"histology",
+1
+]
 },
 {
 "w": "12",
@@ -3917,7 +4718,11 @@
 "t": "Circulatory System",
 "k": "theoretical",
 "id": "6bdbbf62597d",
-"x": "80684f667817"
+"x": "80684f667817",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "13",
@@ -3931,21 +4736,33 @@
 "t": "Circulatory System",
 "k": "theoretical",
 "id": "ccb2fd04ace7",
-"x": "1692ef2f7c4d"
+"x": "1692ef2f7c4d",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "14",
 "t": "Slides of lymph nodes, palatine tonsils",
 "k": "practical",
 "id": "8c459db27ec6",
-"x": "c22a9433d398"
+"x": "c22a9433d398",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "14",
 "t": "Lymphoid System",
 "k": "theoretical",
 "id": "b05113420896",
-"x": "58bea3f53041"
+"x": "58bea3f53041",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "15",
@@ -3959,28 +4776,44 @@
 "t": "Lymphoid System",
 "k": "theoretical",
 "id": "dec6d2076d5b",
-"x": "b63bd319f225"
+"x": "b63bd319f225",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "16",
 "t": "Slides of nerve fibers, spinal cord",
 "k": "practical",
 "id": "2811d49e0aa7",
-"x": "4cfad2d4a96b"
+"x": "4cfad2d4a96b",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "16",
 "t": "Nervous System",
 "k": "theoretical",
 "id": "d012b8b1f2a4",
-"x": "0e78c0c4049e"
+"x": "0e78c0c4049e",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "17",
 "t": "Nervous System",
 "k": "theoretical",
 "id": "9f2d6332fa3a",
-"x": "b3e265911c79"
+"x": "b3e265911c79",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "17",
@@ -3994,7 +4827,11 @@
 "t": "Endocrine System",
 "k": "theoretical",
 "id": "a2943c1cc23f",
-"x": "6c43283edf05"
+"x": "6c43283edf05",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "18",
@@ -4008,7 +4845,11 @@
 "t": "Endocrine System",
 "k": "theoretical",
 "id": "709929dfd4b2",
-"x": "0084662c0bed"
+"x": "0084662c0bed",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "19",
@@ -4022,14 +4863,22 @@
 "t": "Slides of pineal gland, endocrine pancreas",
 "k": "practical",
 "id": "4fb1b8562683",
-"x": "d49edeb6927b"
+"x": "d49edeb6927b",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "20",
 "t": "Endocrine System",
 "k": "theoretical",
 "id": "ee3811696f22",
-"x": "15c1bd0d7a3a"
+"x": "15c1bd0d7a3a",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "21",
@@ -4043,14 +4892,22 @@
 "t": "Digestive System",
 "k": "theoretical",
 "id": "450c7de98dc1",
-"x": "c2c1cce5e407"
+"x": "c2c1cce5e407",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "22",
 "t": "Digestive System",
 "k": "theoretical",
 "id": "b56b227399ee",
-"x": "62d948fd3b2d"
+"x": "62d948fd3b2d",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "22",
@@ -4071,14 +4928,22 @@
 "t": "Digestive System",
 "k": "theoretical",
 "id": "db23447abb81",
-"x": "caee65156256"
+"x": "caee65156256",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "24",
 "t": "Digestive System",
 "k": "theoretical",
 "id": "bcecd2fc35aa",
-"x": "2f5f77425dd1"
+"x": "2f5f77425dd1",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "24",
@@ -4171,6 +5036,12 @@
 "id": "b92f00e8946a",
 "x": "45849cfe6e7f"
 }
+],
+"lessons": [
+{
+"id": "histology",
+"title": "علم الأنسجة"
+}
 ]
 },
 {
@@ -4197,35 +5068,55 @@
 "t": "Introduction (Function organization of the human body, Cell physiology, Cell membrane , Cell components , Cell Junction)",
 "k": "theoretical",
 "id": "b20d92ceda83",
-"x": "43f1fb61e945"
+"x": "43f1fb61e945",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "2",
 "t": "Body fluid (Type of body fluids, Intracellular and extracellular, Daily intake of water, Daily loss of body water, Constituents of extracellular and intracellular fluids, Major factors contribute to the ...",
 "k": "theoretical",
 "id": "9779fb71dccf",
-"x": "c65db8229075"
+"x": "c65db8229075",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "2",
 "t": "Collection of Blood Samples",
 "k": "practical",
 "id": "f992240b5fac",
-"x": "61a284774eed"
+"x": "61a284774eed",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "3",
 "t": "Blood Smears",
 "k": "practical",
 "id": "9e3583ae6faf",
-"x": "bfaa2b27b684"
+"x": "bfaa2b27b684",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "3",
 "t": "Homeostasis and Transport across cell membrane (Diffusion (passive), Carrier-mediated transport (passive or active), Vesicular transport).",
 "k": "theoretical",
 "id": "c49dbec6b13a",
-"x": "0966f28365f5"
+"x": "0966f28365f5",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "4",
@@ -4239,7 +5130,11 @@
 "t": "ORAL CAVITY and Salivary Glands (Functions of Mouth, Salivary Glands (Structure, Development, Major glands, Minor glands, Clinical correlations, Regulation of Salivary Secretion, Factors Influencing Salivary ...",
 "k": "theoretical",
 "id": "e4333d9a6929",
-"x": "67caa9ce9a88"
+"x": "67caa9ce9a88",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "5",
@@ -4260,14 +5155,22 @@
 "t": "Separation of blood samples",
 "k": "practical",
 "id": "03f88ba0f82d",
-"x": "d864a5bacae7"
+"x": "d864a5bacae7",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "6",
 "t": "BLOOD ( Composition of blood , Hematocrit, Plasma , Functions of blood ), Red blood cells (Genesis of R.B.C, polycythemia, Anemia, Destruction of R.B.C.s)",
 "k": "theoretical",
 "id": "10cc3b763454",
-"x": "19b51128fe0f"
+"x": "19b51128fe0f",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "7",
@@ -4281,42 +5184,66 @@
 "t": "White Blood Cells (Types of W.B.C. , Genesis of the leukocytes, Life span of the W.B.C, Phagocytosis, Inflammation, Leukemia's, Leukopenia)",
 "k": "theoretical",
 "id": "96a3e1053506",
-"x": "022530c079f3"
+"x": "022530c079f3",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "8",
 "t": "Hemoglobin (Formation of Hemoglobin , Iron Metabolism , Hb Compounds , Destruction of Hb , The common causes of jaundice)",
 "k": "theoretical",
 "id": "2b16fe618003",
-"x": "ba1f712fa78d"
+"x": "ba1f712fa78d",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "8",
 "t": "Blood groups",
 "k": "practical",
 "id": "c8301429b195",
-"x": "0a1edf3bb009"
+"x": "0a1edf3bb009",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "9",
 "t": "Blood groups (Agglutination, Agglutinins, The Rh Group, Formation of Anti- Rh, agglutinins, Erythrobastosis Fetalis , Effect of the Mother's Antibodies on the Fetus, Transfusion Reactions resulting from ...",
 "k": "theoretical",
 "id": "10243ffac13d",
-"x": "8b613c33ad79"
+"x": "8b613c33ad79",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "9",
 "t": "Estimation of Hemoglobin",
 "k": "practical",
 "id": "cb482eae5625",
-"x": "796d2201c539"
+"x": "796d2201c539",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "10",
 "t": "Hemostasis and blood coagulation (Vascular Spasm , Formation of a Platelet Plug , Mechanism of the Platelet Plug , Mechanism of Blood Coagulation , Prevention of Clotting in the Normal Vascular System , ...",
 "k": "theoretical",
 "id": "6ce1cc4a4e20",
-"x": "3a5607a91088"
+"x": "3a5607a91088",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "10",
@@ -4330,56 +5257,88 @@
 "t": "Self-Monitoring of blood glucose test",
 "k": "practical",
 "id": "ec96d25aff80",
-"x": "6b2471d8d85b"
+"x": "6b2471d8d85b",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "11",
 "t": "Cardiovascular system: Blood vessels (Heart: Layers, Valves, Actions of heart, Blood Vessels, Division of circulation, Properties of Cardiac Muscle, Action Potential and Ionic Basis, Conductive system of Human ...",
 "k": "theoretical",
 "id": "f8b99d5c5045",
-"x": "d593b6b00d1a"
+"x": "d593b6b00d1a",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "12",
 "t": "Cardiovascular system: Blood pressure (Cardiac Cycle, Heart Sounds, Cardiac Output, Heart Rate and Regulation, Arterial Blood Pressure and Regulation of ABP Venous Pressure and Capillary Pressure, Arterial ...",
 "k": "theoretical",
 "id": "9d911482947b",
-"x": "f903e4d4c6a9"
+"x": "f903e4d4c6a9",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "12",
 "t": "Measurement of blood pressure &pulse rate",
 "k": "practical",
 "id": "b3b79e32c228",
-"x": "2b8263dd2a54"
+"x": "2b8263dd2a54",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "13",
 "t": "Cardiovascular system (Electrocardiogram, Hemorrhage, Circulatory Shock and Heart Failure, Cardiovascular Adjustments during Exercise)",
 "k": "theoretical",
 "id": "69ebea67bfa6",
-"x": "9877cd92bff8"
+"x": "9877cd92bff8",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "13",
 "t": "Effect of exercise on blood pressure and respiratory rate",
 "k": "practical",
 "id": "83bffb2b2e5b",
-"x": "3f3f3164ff1c"
+"x": "3f3f3164ff1c",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "14",
 "t": "Respiratory system (Types of Respiration, Stages of Respiration, Respiratory tract, Non respiratory functions of respiratory tract, Mechanics of Pulmonary Ventilation, Types of Respiratory pressures, Factors ...",
 "k": "theoretical",
 "id": "f6a5cf9d8a53",
-"x": "1ec7e419a31f"
+"x": "1ec7e419a31f",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "15",
 "t": "Respiratory system: Lung volumes and capacities (Compliance, Variation in Compliance, The resistance and the work of breathing, Dead space, Lung volume and Lung capacity, Ventilation, Respiratory Protective ...",
 "k": "theoretical",
 "id": "9cea241e5088",
-"x": "6c6229459ced"
+"x": "6c6229459ced",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "15",
@@ -4421,14 +5380,22 @@
 "t": "Temperature of the Body (Normal body Temperatures, Physiological Variations of body temperature, Heat Balance, Heat gain or heat production in the body, Heat loss from the body, Insulator System of the Body, ...",
 "k": "theoretical",
 "id": "49eeda1acaaa",
-"x": "095f74dca6c5"
+"x": "095f74dca6c5",
+"L": [
+"anatomy-physiology",
+0
+]
 },
 {
 "w": "18",
 "t": "Measurement of body temperature",
 "k": "practical",
 "id": "db374c06b4bf",
-"x": "e207d6243488"
+"x": "e207d6243488",
+"L": [
+"anatomy-physiology",
+0
+]
 },
 {
 "w": "19",
@@ -4442,14 +5409,22 @@
 "t": "Urinary system (Parts of Renal system, The Kidney, Functions of kidneys, Components of kidney, Parenchyma of kidney, Nephron and Juxtaglomerular Apparatus, Renal corpuscle, Structure of renal corpuscle, ...",
 "k": "theoretical",
 "id": "dea7ef5b767e",
-"x": "636e2e5bf246"
+"x": "636e2e5bf246",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "20",
 "t": "Urinary system: Urine formation (Mechanism of urine formation, Glomerular Filtration, Pressure determining filtration, Tubular Reabsorption, Tubular secretion ft Micturition, Nerve supply to urinary bladder and ...",
 "k": "theoretical",
 "id": "b37250b06f6e",
-"x": "f14cb8fff4c5"
+"x": "f14cb8fff4c5",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "20",
@@ -4463,7 +5438,11 @@
 "t": "Endocrine System (Introduction, Endocrine glands, Hormones, Nature of Hormones, Classification of hormones, Hormone Secretors, Hormonal action Hormone receptors, Synthesis and storage of hormones, Mechanism of ...",
 "k": "theoretical",
 "id": "a6b0410dac18",
-"x": "481929b757c8"
+"x": "481929b757c8",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "21",
@@ -4477,7 +5456,11 @@
 "t": "Major Endocrine Glands (Oral manifestations of endocrine dysfunction, Control Systems Involving Hypothalamus and Pituitary glands, The pituitary gland, Thyroid gland, Pancreas gland, Adrenal glands)",
 "k": "theoretical",
 "id": "0e42478ebf24",
-"x": "9ad329a25465"
+"x": "9ad329a25465",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "22",
@@ -4491,70 +5474,110 @@
 "t": "Digestive system (The Functions of the digestive, Structural layers of digestive, Stomach, Secretions of the Stomach , Regulation of Stomach Secretion , Mixing of Stomach Contents, Stomach Emptying",
 "k": "theoretical",
 "id": "29f949af2ff6",
-"x": "04fcbe58b97c"
+"x": "04fcbe58b97c",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "23",
 "t": "Physiology of Skeletal muscles",
 "k": "practical",
 "id": "42d5431e1132",
-"x": "aa25fc774d12"
+"x": "aa25fc774d12",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "24",
 "t": "Physiology of Skeletal muscles",
 "k": "practical",
 "id": "051e84e3616e",
-"x": "9945e3e27a5b"
+"x": "9945e3e27a5b",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "24",
 "t": "Digestive system (small intestine , Secretions of the Small Intestine, Movement in the Small Intestine, Liver, Functions of the Liver, Pancreatic Secretions, Regulation of Pancreatic Secretion, Large ...",
 "k": "theoretical",
 "id": "f42a072de6aa",
-"x": "74efe703c7a6"
+"x": "74efe703c7a6",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "25",
 "t": "Muscular system: Muscle structure (Types, Structure, Microscopic Structure, Muscle Physiology, Properties, Contraction and contractile elements, Tone, Electrical and Molecular Changes during Muscular ...",
 "k": "theoretical",
 "id": "43a78da80655",
-"x": "583a1ad65894"
+"x": "583a1ad65894",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "25",
 "t": "Physiology of Skeletal muscles",
 "k": "practical",
 "id": "a578246fc2e4",
-"x": "a9f047aa4855"
+"x": "a9f047aa4855",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "26",
 "t": "Muscular system: Tone , contraction (Molecular Changes During Muscular Contraction, Neuromuscular Junction- Neuromuscular Transmission and Blockers, Nutrition and Metabolism (Energy Requirements))",
 "k": "theoretical",
 "id": "26e56ea0bdad",
-"x": "bbc785e9a64a"
+"x": "bbc785e9a64a",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "27",
 "t": "Nervous System: Nerve impulse, synapses (Nervous System Division, Cranial nerves , Neuron and Neuroglia, Receptors, Nerve impulse, Synapse and Neurotransmitters)",
 "k": "theoretical",
 "id": "7469a49ce16a",
-"x": "88faf94636e5"
+"x": "88faf94636e5",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "28",
 "t": "Nervous System (Reflex Activity, Somatosensory System and Somatomotor System, Physiology of Pain)",
 "k": "theoretical",
 "id": "ddde50929800",
-"x": "85baaae087fe"
+"x": "85baaae087fe",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "29",
 "t": "Reproductive system: Aging & reproductive system (Male Reproductive System Female Reproductive System, Meiosis, Aging and Reproductive system.",
 "k": "theoretical",
 "id": "406e46c3b6a9",
-"x": "7ccc5ab7d925"
+"x": "7ccc5ab7d925",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "30",
@@ -4562,6 +5585,16 @@
 "k": "theoretical",
 "id": "fdf56a8fbe66",
 "x": "2e4992cc1ef4"
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
+},
+{
+"id": "histology",
+"title": "علم الأنسجة"
 }
 ]
 },
@@ -4582,14 +5615,22 @@
 "t": "first week of development ovulation and implantation: data show projector",
 "k": "practical",
 "id": "07ee2a99413a",
-"x": "36bfdd98a36c"
+"x": "36bfdd98a36c",
+"L": [
+"stem-cells-embryology",
+1
+]
 },
 {
 "w": "1",
 "t": "Embryogenesis: first week, ovulation, fertilization and implantation",
 "k": "theoretical",
 "id": "a77ac6508970",
-"x": "591592d62c45"
+"x": "591592d62c45",
+"L": [
+"stem-cells-embryology",
+1
+]
 },
 {
 "w": "2",
@@ -4603,14 +5644,22 @@
 "t": "Second week of development: bilaminar germ layer: data show projector",
 "k": "practical",
 "id": "d9f513164d93",
-"x": "add484350f9a"
+"x": "add484350f9a",
+"L": [
+"stem-cells-embryology",
+1
+]
 },
 {
 "w": "3",
 "t": "Third week of development trilaminar germ layer: Video presentation",
 "k": "practical",
 "id": "c3dfb8116ff1",
-"x": "745556942fc6"
+"x": "745556942fc6",
+"L": [
+"stem-cells-embryology",
+2
+]
 },
 {
 "w": "3",
@@ -4806,7 +5855,11 @@
 "t": "Maxilla, mandible , alveolar bone: Data show projection",
 "k": "practical",
 "id": "1fa8708caf9d",
-"x": "f928a1312606"
+"x": "f928a1312606",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "17",
@@ -4820,21 +5873,33 @@
 "t": "Oral mucosa membrane, Types of mucosa: Data show projection",
 "k": "practical",
 "id": "1f434142947d",
-"x": "dce5aed1bf40"
+"x": "dce5aed1bf40",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "18",
 "t": "Alveolar bone",
 "k": "theoretical",
 "id": "df8da450bc83",
-"x": "67e2a08abfcd"
+"x": "67e2a08abfcd",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "19",
 "t": "Bone formation and resorption",
 "k": "theoretical",
 "id": "6814882192dd",
-"x": "4a756168267e"
+"x": "4a756168267e",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "19",
@@ -4848,7 +5913,11 @@
 "t": "Proteins involve in mineralization of bone and dentin",
 "k": "theoretical",
 "id": "ecf239158ea0",
-"x": "ec309adff242"
+"x": "ec309adff242",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "20",
@@ -4869,7 +5938,11 @@
 "t": "Oral mucosa and their types",
 "k": "theoretical",
 "id": "7f1fa2c61f4b",
-"x": "67a3d1d8f4b9"
+"x": "67a3d1d8f4b9",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "22",
@@ -4904,7 +5977,11 @@
 "t": "Development of Digestive system, Congenital anomalies of Digestive system: Data show figures",
 "k": "practical",
 "id": "3e9b04f95a65",
-"x": "40efc03f756e"
+"x": "40efc03f756e",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "24",
@@ -4925,7 +6002,11 @@
 "t": "Development of nervous system, Congenital anomalies of nervous system: Data show figures",
 "k": "practical",
 "id": "7e2c5c072947",
-"x": "cc7acc6c3407"
+"x": "cc7acc6c3407",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "26",
@@ -4960,7 +6041,11 @@
 "t": "Characterization of proteins involved in Dentin and Bone Mineralization: Data show projection",
 "k": "practical",
 "id": "46959b7dd4c8",
-"x": "9bb33c8b2a74"
+"x": "9bb33c8b2a74",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "28",
@@ -4981,7 +6066,11 @@
 "t": "Bone formation and resorption: Data show projection",
 "k": "practical",
 "id": "d9fad45f8937",
-"x": "39e84622c22b"
+"x": "39e84622c22b",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "30",
@@ -4996,6 +6085,16 @@
 "k": "practical",
 "id": "ab2cc2399833",
 "x": "8bd2fa20804d"
+}
+],
+"lessons": [
+{
+"id": "histology",
+"title": "علم الأنسجة"
+},
+{
+"id": "stem-cells-embryology",
+"title": "علم الخلايا الجذعية وعلم الأجنة"
 }
 ]
 },
@@ -5450,7 +6549,11 @@
 "t": "Scalp ft Layers of the scalp ft Muscles of the scalp ft Sensory Nerve Supply of the Scalp ft Arterial Supply of the Scalp ft Venous Drainage of the Scalp ft Lymph Drainage of the Scalp ft Clinical Notes",
 "k": "theoretical",
 "id": "84fef85b10d5",
-"x": "1eecf6bd2f5a"
+"x": "1eecf6bd2f5a",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "1",
@@ -5478,7 +6581,11 @@
 "t": "The orbital region ft Eyelids ft Movements of the Eyelids ft Lacrimal Apparatus ft Openings into the Orbital Cavity ft Nerves of the Orbit ft Blood and Lymph Vessels of the Orbit ft Structure of the Eye ft Clinical ...",
 "k": "theoretical",
 "id": "45f5bc76f141",
-"x": "95e3027c5900"
+"x": "95e3027c5900",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "3",
@@ -5506,42 +6613,66 @@
 "t": "Temporal, infratemporal fossa",
 "k": "practical",
 "id": "23d038ae88a4",
-"x": "6c7ea4a55696"
+"x": "6c7ea4a55696",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "5",
 "t": "The Nasal region ft The Nose ft External Nose ft Nerve Supply of the External Nose ft Blood Supply and Venous Drainage of the External Nose ft Nasal Cavity ft Mucous Membrane of the Nasal Cavity ft Nerve Supply of ...",
 "k": "theoretical",
 "id": "f3c212163c35",
-"x": "13860f292da3"
+"x": "13860f292da3",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "6",
 "t": "muscles of mastication",
 "k": "practical",
 "id": "513857051bd5",
-"x": "3b50309daf60"
+"x": "3b50309daf60",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "6",
 "t": "Mandibular nerve ft Introduction ft Branches of the Mandibular Nerve ft Otic Ganglion ft Clinical Notes",
 "k": "theoretical",
 "id": "c50f8a4e8d45",
-"x": "b46a1d9788ee"
+"x": "b46a1d9788ee",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "7",
 "t": "Mandibular nerve",
 "k": "practical",
 "id": "044adacacec2",
-"x": "f618b28c13ad"
+"x": "f618b28c13ad",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "7",
 "t": "Face ft Skin of the Face ft Muscles of the Face (Muscles of Facial Expression) ft Sensory Nerves of the Face ft Arterial Supply of the Face ft venous driange of the Face ft venous driange of the Face ft Lymphatic ...",
 "k": "theoretical",
 "id": "a28bf1b6d515",
-"x": "2d8c3297156e"
+"x": "2d8c3297156e",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "8",
@@ -5555,7 +6686,11 @@
 "t": "Maxillary artery",
 "k": "practical",
 "id": "e950ae514760",
-"x": "c304ec2002f7"
+"x": "c304ec2002f7",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "9",
@@ -5569,14 +6704,22 @@
 "t": "Oral cavity The Lips The oral Cavity vestibule and Proper Sensory innervation of the Mouth Hard Palate & Soft palate Muscles of the Soft Palate Palatoglossal Arch & Palatopharyngeal Arch",
 "k": "theoretical",
 "id": "b64eea285f79",
-"x": "e946929730d1"
+"x": "e946929730d1",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "10",
 "t": "Maxillary nerve",
 "k": "practical",
 "id": "087f446788a3",
-"x": "d26f402986e2"
+"x": "d26f402986e2",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "10",
@@ -5590,7 +6733,11 @@
 "t": "Tongue ft Mucous Membrane of the Tongue ft Muscles of the Tongue ft Movements of the Tongue",
 "k": "theoretical",
 "id": "2b07af6e3639",
-"x": "ff0128eecb87"
+"x": "ff0128eecb87",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "11",
@@ -5604,28 +6751,44 @@
 "t": "Tempromandibular joint (TMJ)",
 "k": "practical",
 "id": "89c4c3e9d458",
-"x": "19bedb7f22d1"
+"x": "19bedb7f22d1",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "12",
 "t": "Temporal region ft The temporal fossa anatomy ft The infratemporal fossa ft Communications ft Muscles of mastication",
 "k": "theoretical",
 "id": "8f19fcf32f8a",
-"x": "7e395bc9bc92"
+"x": "7e395bc9bc92",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "13",
 "t": "Orbital region and Muscles of the eye",
 "k": "practical",
 "id": "65ea4247d166",
-"x": "db5d0003f4a2"
+"x": "db5d0003f4a2",
+"L": [
+"anatomy-physiology",
+5
+]
 },
 {
 "w": "13",
 "t": "Parotid gland ft Parotid Region (Boundaries) ft Parotid Gland ft Parotid Duct ft Innervation of Parotid Gland and Related Structures ft Arterial Supply ft Venous Drainage ft Lymph Drainage ft The Buccal Pad of Fat ft ...",
 "k": "theoretical",
 "id": "dd9a4db41dcf",
-"x": "14e178636e1a"
+"x": "14e178636e1a",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "14",
@@ -5639,7 +6802,11 @@
 "t": "Ophthalmic nerve, artery and vein",
 "k": "practical",
 "id": "4a6fcb995f7f",
-"x": "2cd5b08e724c"
+"x": "2cd5b08e724c",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "15",
@@ -5653,21 +6820,33 @@
 "t": "The Pterygopalatine fossa ft Boundaries, Communications and openings ft Maxillary nerve ft Branches from the pterygopalatine ganglion ft THE PTERYGOPALATINE GANGLION ft THE VEINS OF THE PTERYGOPALATINE FOSSA",
 "k": "theoretical",
 "id": "60448947d932",
-"x": "4d559909bc21"
+"x": "4d559909bc21",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "16",
 "t": "Anatomy of mouth(The Lips ,oral Cavity,Tongue)",
 "k": "practical",
 "id": "247ae6be820b",
-"x": "7f364416ea50"
+"x": "7f364416ea50",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "16",
 "t": "Temporomandibular joint ft Introduction ft The Articular Disk ft Retrodiscal Tissue ft Capsule ft Synovial Membrane ft Ligaments ft Nerve Supply ft Vascular Supply ft Movements ft Important Relations of the ...",
 "k": "theoretical",
 "id": "92ef726cb346",
-"x": "cb15745cdc62"
+"x": "cb15745cdc62",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "17",
@@ -5695,7 +6874,11 @@
 "t": "The neck ft Overview ft Skin of the Neck ft Fasciae of the Neck ft Superficial Cervical Fascia ft Deep Cervical Fascia ft Cervical Ligaments ft Muscles of the Neck ft Cervical Plexus ft Bones of Neck ft Blood Supply ft ...",
 "k": "theoretical",
 "id": "c051a7e33040",
-"x": "cef72f5a2acf"
+"x": "cef72f5a2acf",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "19",
@@ -5716,21 +6899,33 @@
 "t": "Arteries of head and neck (internal carotid artery)",
 "k": "practical",
 "id": "7017847e31f2",
-"x": "b6ccd2dba65e"
+"x": "b6ccd2dba65e",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "20",
 "t": "Triangles of the neck ft ANTERIOR TRIANGLE ft SUBMENTAL TRIANGLE ft SUBMANDIBULAR TRIANGLE ft CAROTID TRIANGLE ft MUSCULAR TRIANGLE ft Posterior Triangle ft Thyroid Gland ft blood supply & venous drainage ft nerve ...",
 "k": "theoretical",
 "id": "99fa25859f6a",
-"x": "89772f5b3772"
+"x": "89772f5b3772",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "21",
 "t": "External carotid artery",
 "k": "practical",
 "id": "3bd49323ce38",
-"x": "0f7ef41982e9"
+"x": "0f7ef41982e9",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "21",
@@ -5744,28 +6939,44 @@
 "t": "Submandibular region MUSCLES OF THE SUBMANDIBULAR REGION The submandibular gland Sublingual Gland",
 "k": "theoretical",
 "id": "4595b8848aeb",
-"x": "c65f56cebed1"
+"x": "c65f56cebed1",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "22",
 "t": "Subclavian artery",
 "k": "practical",
 "id": "f70b3c00ae0c",
-"x": "c0897abb0cac"
+"x": "c0897abb0cac",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "23",
 "t": "Veins of the Head and Neck (internal jugular vein, subclavian vein, and venus sinuses)",
 "k": "practical",
 "id": "8d0f42c50398",
-"x": "9ec1c99eaa66"
+"x": "9ec1c99eaa66",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "23",
 "t": "Root of the neck ft Muscles of the Root of the Neck ft The Thoracic Duct ft Main Nerves of the Neck ft Cervical Plexus & Brachial Plexus ft Lymph Drainage of the Head and Neck ft Veins of the Head and Neck",
 "k": "theoretical",
 "id": "b7cb0d902407",
-"x": "3f2c758583ee"
+"x": "3f2c758583ee",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "24",
@@ -5779,7 +6990,11 @@
 "t": "Anatomy of brain",
 "k": "practical",
 "id": "328f2820729c",
-"x": "96c959094eb6"
+"x": "96c959094eb6",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "25",
@@ -5793,7 +7008,11 @@
 "t": "Arteries of the neck ft Common Carotid Artery ft Carotid Sinus ft Carotid Body ft External Carotid Artery ft Internal Carotid Artery ft Subclavian Arteries (3 parts) ft Circle of Willis",
 "k": "theoretical",
 "id": "bfbd566e8911",
-"x": "10743c04d47d"
+"x": "10743c04d47d",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "26",
@@ -5814,35 +7033,55 @@
 "t": "Lymph drainage of head and neck",
 "k": "practical",
 "id": "1b39f67508d0",
-"x": "6240155aa5e7"
+"x": "6240155aa5e7",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "27",
 "t": "Brain ft Nervous System ft Gross Anatomy of the Brain ft Parts of the Brain ft Ventricular System of the Brain ft The Venous Blood Sinuses (Dural Sinuses) ft Blood Supply of the Brain ft Cranial Meninges ft Dural ...",
 "k": "theoretical",
 "id": "530722ceb54f",
-"x": "bf17910b498d"
+"x": "bf17910b498d",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "28",
 "t": "Anatomy of larynx",
 "k": "practical",
 "id": "7c5f9075fd1b",
-"x": "c829b725098e"
+"x": "c829b725098e",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "28",
 "t": "Cranial nerves ft Introduction ft Functional Components ft Summary of cranial nerves",
 "k": "theoretical",
 "id": "d93589f1cb9b",
-"x": "a78ce2fbfb63"
+"x": "a78ce2fbfb63",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "29",
 "t": "Pharynx ft Muscles of the Pharynx ft Pharynx divisions ft Palatine Tonsils ft Waldeyer’s Ring of Lymphoid Tissue",
 "k": "theoretical",
 "id": "0b43fe11fa53",
-"x": "8e48c1e1082b"
+"x": "8e48c1e1082b",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "29",
@@ -5856,14 +7095,32 @@
 "t": "Larynx ft Cartilages of the Larynx ft Membranes and Ligaments of the Larynx ft Inlet of the Larynx ft Laryngeal Folds ft Muscles of the Larynx ft Nerve & blood Supply of the Larynx",
 "k": "theoretical",
 "id": "38ad11225232",
-"x": "b77785975180"
+"x": "b77785975180",
+"L": [
+"histology",
+2
+]
 },
 {
 "w": "30",
 "t": "Cranial nerves",
 "k": "practical",
 "id": "84e77f187b80",
-"x": "f27d797f4683"
+"x": "f27d797f4683",
+"L": [
+"anatomy-physiology",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
+},
+{
+"id": "histology",
+"title": "علم الأنسجة"
 }
 ]
 },
@@ -9020,21 +10277,33 @@
 "t": "Orientation to the Microbiology laboratory",
 "k": "practical",
 "id": "40df8bccc8bd",
-"x": "d2af2bf16010"
+"x": "d2af2bf16010",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "1",
 "t": "Morphology, Ultra structures, physiology and metabolism of microorganisms:- -Eukaryotic & Prokaryotic cells -Cell structure of prokaryotes -Comparison between G+ve & G-ve cell wall",
 "k": "theoretical",
 "id": "c020c586e729",
-"x": "1641cde75c94"
+"x": "1641cde75c94",
+"L": [
+"medical-bacteriology",
+3
+]
 },
 {
 "w": "2",
 "t": "Microbial growth, growth curve -Metabolism of microorganisms Molecular biology & bacterial genetics",
 "k": "theoretical",
 "id": "6f2f7ec8477e",
-"x": "dea8044cfd4a"
+"x": "dea8044cfd4a",
+"L": [
+"medical-bacteriology",
+3
+]
 },
 {
 "w": "2",
@@ -9048,42 +10317,66 @@
 "t": "Sterilization and Disinfection",
 "k": "theoretical",
 "id": "0a5ce4b1650e",
-"x": "caf65631fda5"
+"x": "caf65631fda5",
+"L": [
+"medical-bacteriology",
+1
+]
 },
 {
 "w": "3",
 "t": "Sterilisation and disinfection",
 "k": "practical",
 "id": "36e9bf9aa8fd",
-"x": "bea20285eac2"
+"x": "bea20285eac2",
+"L": [
+"medical-bacteriology",
+1
+]
 },
 {
 "w": "4",
 "t": "Bacterial growth",
 "k": "practical",
 "id": "60ea6daca459",
-"x": "525524215512"
+"x": "525524215512",
+"L": [
+"medical-bacteriology",
+2
+]
 },
 {
 "w": "4",
 "t": "Antibiotic and chemotherapy:- -Antibiotic, sources -Mode of action of antibiotic -Anti-microbial sensitivity tests -Bacterial resistance - Prophylactic use",
 "k": "theoretical",
 "id": "742a075ca23e",
-"x": "eaa50865a91c"
+"x": "eaa50865a91c",
+"L": [
+"medical-bacteriology",
+4
+]
 },
 {
 "w": "5",
 "t": "Introduction to general immunology and oral immunology - Non-specific and specific immunity - Antigen - Immunoglobulin - Humeral and Cellular Immunity",
 "k": "theoretical",
 "id": "5681c5ab7bf3",
-"x": "acac1103050f"
+"x": "acac1103050f",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "5",
 "t": "Types of culture media",
 "k": "practical",
 "id": "fc3a0250aea3",
-"x": "83716b40c46d"
+"x": "83716b40c46d",
+"L": [
+"medical-bacteriology",
+2
+]
 },
 {
 "w": "6",
@@ -9139,7 +10432,11 @@
 "t": "Streptococci -Pyogenic Streptococci -Lancefield group -Pathogenesis of streptococci ft Epidemiology, treatment and prevention -Viridans streptococci -Pneumococci",
 "k": "theoretical",
 "id": "37591c681e70",
-"x": "c8f37cf23073"
+"x": "c8f37cf23073",
+"L": [
+"medical-bacteriology",
+4
+]
 },
 {
 "w": "10",
@@ -9153,7 +10450,11 @@
 "t": "Staphylococci -Virulence factors - and pathogenesis -Epidemiology, treatment and prevention",
 "k": "theoretical",
 "id": "87cd28a10802",
-"x": "59cc00da079d"
+"x": "59cc00da079d",
+"L": [
+"medical-bacteriology",
+4
+]
 },
 {
 "w": "11",
@@ -9167,7 +10468,11 @@
 "t": "G-negative diplococcic , Vellionella and Moraxella Neisseria gonorrhea, N. meningitidis",
 "k": "theoretical",
 "id": "5852799e2692",
-"x": "e9727e4945b1"
+"x": "e9727e4945b1",
+"L": [
+"medical-bacteriology",
+7
+]
 },
 {
 "w": "12",
@@ -9195,35 +10500,55 @@
 "t": "Antibiotic sensitivity test( part 1).",
 "k": "practical",
 "id": "baa5cbbc734f",
-"x": "3a756a7a267a"
+"x": "3a756a7a267a",
+"L": [
+"medical-bacteriology",
+4
+]
 },
 {
 "w": "14",
 "t": "Bacillus: B. subtilis, B. anthracis and B.ceres",
 "k": "theoretical",
 "id": "cb932459e5df",
-"x": "f5833673d74d"
+"x": "f5833673d74d",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "15",
 "t": "Antibiotic sensitivity test( part 2).",
 "k": "practical",
 "id": "129f1302aa8a",
-"x": "2c16690e40d7"
+"x": "2c16690e40d7",
+"L": [
+"medical-bacteriology",
+4
+]
 },
 {
 "w": "15",
 "t": "Clostridium : C. perfringenis , C. tetani, C. botulinum, and difficile",
 "k": "theoretical",
 "id": "2ee5172c9c67",
-"x": "f05f5d166ea7"
+"x": "f05f5d166ea7",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "16",
 "t": "Enterobacteriaceae -E.coli, Salmonella, Shigella,",
 "k": "theoretical",
 "id": "34c63f115561",
-"x": "8274ad6c902d"
+"x": "8274ad6c902d",
+"L": [
+"medical-bacteriology",
+8
+]
 },
 {
 "w": "16",
@@ -9244,14 +10569,22 @@
 "t": "Enterobacter, Klebsiella, proteus, Yersinia",
 "k": "theoretical",
 "id": "5e9cabba95b1",
-"x": "47e7595e4107"
+"x": "47e7595e4107",
+"L": [
+"medical-bacteriology",
+8
+]
 },
 {
 "w": "18",
 "t": "Mycobacteruim -Tuberculosis & Leprae",
 "k": "theoretical",
 "id": "4fa6546e88cc",
-"x": "afc274ad2525"
+"x": "afc274ad2525",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "18",
@@ -9265,21 +10598,33 @@
 "t": "Staphylococci",
 "k": "practical",
 "id": "873c211c957a",
-"x": "941e3ca32d3a"
+"x": "941e3ca32d3a",
+"L": [
+"medical-bacteriology",
+5
+]
 },
 {
 "w": "19",
 "t": "Brucella, Haemophilus, Vibirio",
 "k": "theoretical",
 "id": "d61c4c6b7664",
-"x": "2065988c7bb1"
+"x": "2065988c7bb1",
+"L": [
+"medical-bacteriology",
+7
+]
 },
 {
 "w": "20",
 "t": "Streptococci",
 "k": "practical",
 "id": "6bc18e15364b",
-"x": "d2791392e64c"
+"x": "d2791392e64c",
+"L": [
+"medical-bacteriology",
+5
+]
 },
 {
 "w": "20",
@@ -9307,63 +10652,99 @@
 "t": "Treponema and oral Treponema",
 "k": "theoretical",
 "id": "851ddfb773c5",
-"x": "46aa65674604"
+"x": "46aa65674604",
+"L": [
+"medical-bacteriology",
+10
+]
 },
 {
 "w": "22",
 "t": "Spore-forming Gram-positive bacilli: Bacillus spp.",
 "k": "practical",
 "id": "ebbf29e81c1a",
-"x": "0192c8b96334"
+"x": "0192c8b96334",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "23",
 "t": "Clostridium spp.",
 "k": "practical",
 "id": "471dd6ab3e03",
-"x": "2ea3facdae64"
+"x": "2ea3facdae64",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "23",
 "t": "Mycoplasma, Chlamydia and Rickittsiae",
 "k": "theoretical",
 "id": "5b86d98e727e",
-"x": "34f53bb7bdb2"
+"x": "34f53bb7bdb2",
+"L": [
+"medical-bacteriology",
+10
+]
 },
 {
 "w": "24",
 "t": "Mycobacterium spp.",
 "k": "practical",
 "id": "3d423c01e628",
-"x": "c0352e7c8478"
+"x": "c0352e7c8478",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "24",
 "t": "Ecology of oral flora -Indigenous flora -Supplemental flora -Transient flora -Sources of oral bacteria -Factors modulating growth of bacteria in the oral cavity",
 "k": "theoretical",
 "id": "775760ad2db9",
-"x": "cdfaf7c6fcac"
+"x": "cdfaf7c6fcac",
+"L": [
+"medical-bacteriology",
+2
+]
 },
 {
 "w": "25",
 "t": "Microbiology of dental caries -Dental plaque & plaque metabolism -plaque homeostasis -cariogenic microorganisms -Mutans Streptococci - Lactobacilli and Actinomyces",
 "k": "theoretical",
 "id": "4ade4c40ab58",
-"x": "8c89f6864d72"
+"x": "8c89f6864d72",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "25",
 "t": "Enterobacteriaceae (part1)",
 "k": "practical",
 "id": "7cee3e923af0",
-"x": "d0c347631037"
+"x": "d0c347631037",
+"L": [
+"medical-bacteriology",
+8
+]
 },
 {
 "w": "26",
 "t": "Enterobacteriaceae (part2)",
 "k": "practical",
 "id": "452a1aac218d",
-"x": "fdcee4d57742"
+"x": "fdcee4d57742",
+"L": [
+"medical-bacteriology",
+8
+]
 },
 {
 "w": "26",
@@ -9377,28 +10758,44 @@
 "t": "Enterobacteriaceae( part3)",
 "k": "practical",
 "id": "8d117cbc3c3f",
-"x": "e7149a99ce02"
+"x": "e7149a99ce02",
+"L": [
+"medical-bacteriology",
+8
+]
 },
 {
 "w": "27",
 "t": "Microbiology of periodontal disease and Endodontics -Subgingitial microbial complex -specific , non-specific and Ecological plaque hypothesis -Porphyromonas, prevotella, Aggregatibacter virulence factors of ...",
 "k": "theoretical",
 "id": "bfea5a2af3fe",
-"x": "faa6c968f020"
+"x": "faa6c968f020",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "28",
 "t": "Virology ft general structure of viruses -classification",
 "k": "theoretical",
 "id": "329426a37146",
-"x": "1eafdcd5cfc6"
+"x": "1eafdcd5cfc6",
+"L": [
+"virology-mycology",
+0
+]
 },
 {
 "w": "28",
 "t": "Neisseriae spp.",
 "k": "practical",
 "id": "d7342802f2bb",
-"x": "ef813cc3a509"
+"x": "ef813cc3a509",
+"L": [
+"medical-bacteriology",
+7
+]
 },
 {
 "w": "29",
@@ -9412,14 +10809,22 @@
 "t": "viral replication -Isolation & diagnosis -Oral virology",
 "k": "theoretical",
 "id": "4084cf69758c",
-"x": "9f9a1b600742"
+"x": "9f9a1b600742",
+"L": [
+"virology-mycology",
+0
+]
 },
 {
 "w": "30",
 "t": "Oral mycology and Oral parasitology -Introduction, epidemiology, transmission -E.histolotica, E.gingivalis, T.tenax -Fungal cells - classification -Candida",
 "k": "theoretical",
 "id": "47a192ee979a",
-"x": "15ed549a5c9b"
+"x": "15ed549a5c9b",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "30",
@@ -9427,6 +10832,16 @@
 "k": "practical",
 "id": "6977fa3c335f",
 "x": "fcf32f243050"
+}
+],
+"lessons": [
+{
+"id": "medical-bacteriology",
+"title": "علم البكتريا الطبية والتشخيصية"
+},
+{
+"id": "virology-mycology",
+"title": "علم الفايروسات والفطريات الطبية"
 }
 ]
 },

@@ -82,6 +82,8 @@ def tokens(t):
     en = [w.rstrip("s") for w in re.findall(r"[a-z][a-z\-]{2,}", t) if w not in STOP]
     ar = [re.sub(r"^(وال|بال|فال|كال|لل|ال|و)", "", w) for w in re.findall(r"[\u0621-\u064A]{3,}", t) if w not in STOP_AR]
     return [w for w in en + ar if len(w) >= 3]
+# شروح اللغة العامة تتكرر فيها مصطلحات النحو في كل محاضرة، فلا تصلح للمطابقة الاحتياطية
+NO_FALLBACK = {"arabic", "english", "nahw-taysir"}
 KEYS = json.loads(pathlib.Path("data/source/lecture-keys.json").read_text(encoding="utf8"))
 def match_topics(weeks, lesson_ids):
     """يطابق كل مفردة رسمية بمحاضرة من شرح المعيد عبر كلمات مفتاحية مكتوبة يدويًّا لكل محاضرة."""
@@ -95,6 +97,14 @@ def match_topics(weeks, lesson_ids):
                     best = (sc, [cid, i])
         if best[1]:
             w["L"] = best[1]
+            continue
+        # احتياط محافظ حين لا تطابق الكلمات المفتاحية: ثلاث كلمات مشتركة على الأقل بين المفردة ونص محاضرة واحدة، وتفوق بكلمتين على أقرب محاضرة أخرى
+        wt = set(tokens(w["t"]))
+        if len(wt) < 2:
+            continue
+        sc = sorted(((len(wt & lt), cid, i) for cid in lesson_ids if cid not in NO_FALLBACK for i, lt in enumerate(lecture_tokens(cid))), reverse=True)
+        if sc and sc[0][0] >= 3 and (len(sc) == 1 or sc[0][0] >= sc[1][0] + 2):
+            w["L"] = [sc[0][1], sc[0][2]]; w["m"] = "auto"
 
 def wkey(x):
     m = re.match(r"\d+", x["w"] or "")

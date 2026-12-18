@@ -39,7 +39,11 @@
 "t": "Action of Strong Base and Acids",
 "k": "practical",
 "id": "1dec821c9afd",
-"x": "031d2e5b955a"
+"x": "031d2e5b955a",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "4",
@@ -88,7 +92,11 @@
 "t": "Titration",
 "k": "practical",
 "id": "0a221211681f",
-"x": "b1bc9c842510"
+"x": "b1bc9c842510",
+"L": [
+"medical-chemistry-lab",
+3
+]
 },
 {
 "w": "11",
@@ -102,21 +110,33 @@
 "t": "Aliphatic Hydrocarbons",
 "k": "practical",
 "id": "8954310e2cef",
-"x": "d8a0cc656593"
+"x": "d8a0cc656593",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "13",
 "t": "Aromatic hydrocarbons Part.1",
 "k": "practical",
 "id": "7a52ed8b04d0",
-"x": "440acb908694"
+"x": "440acb908694",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "14",
 "t": "Aromatic hydrocarbons Part.2",
 "k": "practical",
 "id": "78faf82f5109",
-"x": "28ee88305d6a"
+"x": "28ee88305d6a",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "15",
@@ -144,21 +164,33 @@
 "t": "Aldehydes and ketones",
 "k": "practical",
 "id": "b6a41faaea03",
-"x": "10a5a46c7ced"
+"x": "10a5a46c7ced",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "19",
 "t": "Carboxylic Acids reactions part 1",
 "k": "practical",
 "id": "daa73009bed2",
-"x": "31d1d34630c8"
+"x": "31d1d34630c8",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "20",
 "t": "Carboxylic Acids reactions part 2",
 "k": "practical",
 "id": "6ad93dc7b197",
-"x": "34d93dd51f9b"
+"x": "34d93dd51f9b",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "21",
@@ -207,7 +239,11 @@
 "t": "Amino Acids reactions",
 "k": "practical",
 "id": "b70711c2257c",
-"x": "dfcd9fe4db5f"
+"x": "dfcd9fe4db5f",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "28",
@@ -229,6 +265,16 @@
 "k": "practical",
 "id": "40d81cd1e328",
 "x": "96ec6f353439"
+}
+],
+"lessons": [
+{
+"id": "medical-chemistry-lab",
+"title": "الكيمياء الطبية (التحليل النوعي والحجمي)"
+},
+{
+"id": "env-chemistry",
+"title": "الكيمياء (لطلبة الهندسة البيئية)"
 }
 ]
 }

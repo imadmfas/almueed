@@ -144,63 +144,99 @@
 "t": "Unit 1/ Introduction Hello, 2.1 Vocabulary, Everyday English",
 "k": "theoretical",
 "id": "3795dec52f37",
-"x": "24316cae6301"
+"x": "24316cae6301",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "2",
 "t": "Unit 2 /Your World Countries, 2.2 Listening, Questions, Adjectives",
 "k": "theoretical",
 "id": "d2d42d212005",
-"x": "f9b60c53984e"
+"x": "f9b60c53984e",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "3",
 "t": "Reading, Listening, Everyday 2.3 English, Don’t forget",
 "k": "theoretical",
 "id": "130949d68359",
-"x": "b2ae533970ae"
+"x": "b2ae533970ae",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "4",
 "t": "Unit 3/ All about you 2 4 Jobs, Questions and Negatives, Negatives and Questions, Listening Questions, Listening",
 "k": "theoretical",
 "id": "17e4f57b2ad2",
-"x": "ade9c5676836"
+"x": "ade9c5676836",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "6",
 "t": "Unit 4 / Family and Friends 2. 5 Possessives, Vocabulary, has/ have, Listening",
 "k": "theoretical",
 "id": "7ff8a0bf467d",
-"x": "6c7dde9e75a8"
+"x": "6c7dde9e75a8",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "8",
 "t": "Reading, Pronunciation, 2. 6 Everyday English",
 "k": "theoretical",
 "id": "c43085aecc90",
-"x": "90354049409c"
+"x": "90354049409c",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "9",
 "t": "Unit 5 / The way I Live, 2. 8 Sports / food/ drink, Things I like, Present simple",
 "k": "theoretical",
 "id": "d1de55caca28",
-"x": "311dd1c33a95"
+"x": "311dd1c33a95",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "10",
 "t": "Listening, Vocabulary, Everyday 2 9 English, Dont forget",
 "k": "theoretical",
 "id": "c422317df9d9",
-"x": "285f4d317118"
+"x": "285f4d317118",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "12",
 "t": "Unit 6 / Every Day 2 10 The Time, Present Simple- he/ she/ it Do/ does/ am/ is/ are",
 "k": "theoretical",
 "id": "07b6becc2d81",
-"x": "4c4b8b75b911"
+"x": "4c4b8b75b911",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "13",
@@ -214,14 +250,28 @@
 "t": "Present Continuous Tense",
 "k": "theoretical",
 "id": "0e3d7815d20e",
-"x": "aa4790861d64"
+"x": "aa4790861d64",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "15",
 "t": "Week 15 Present Perfect Tense",
 "k": "theoretical",
 "id": "84185a15c690",
-"x": "58fadc63c68c"
+"x": "58fadc63c68c",
+"L": [
+"english",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -341,6 +391,12 @@
 "k": "theoretical",
 "id": "1ce1afdcb511",
 "x": "464722fb607e"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -503,6 +559,12 @@
 "id": "be949fa4d973",
 "x": "91533d3eb783"
 }
+],
+"lessons": [
+{
+"id": "financial-accounting",
+"title": "المحاسبة المالية (المبادئ)"
+}
 ]
 },
 {
@@ -522,42 +584,66 @@
 "t": "'- programming languages - kinds of programming languages - why python",
 "k": "practical",
 "id": "8a3afa3eec9f",
-"x": "ff0c09cb8ab0"
+"x": "ff0c09cb8ab0",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "1",
 "t": "An Overview of Computers, Programming Languages and Compiler & Interpreter",
 "k": "theoretical",
 "id": "e04f9a60728a",
-"x": "4c58b07c9446"
+"x": "4c58b07c9446",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "2",
 "t": "Algorithms and flowchart (I)",
 "k": "theoretical",
 "id": "1e4e578aa00d",
-"x": "34b3642700a5"
+"x": "34b3642700a5",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "2",
 "t": "'- install star-uml to draw the flowchart - execute simple examples",
 "k": "practical",
 "id": "ee9ef1ef61cf",
-"x": "a6a09a8a456a"
+"x": "a6a09a8a456a",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "3",
 "t": "'- using flowchart to implement the algorithms - implement examples",
 "k": "practical",
 "id": "c0d62fe62c17",
-"x": "52b7e762ea71"
+"x": "52b7e762ea71",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "3",
 "t": "Algorithms and flowchart (II)",
 "k": "theoretical",
 "id": "fc53c5772ee0",
-"x": "6edd89620d86"
+"x": "6edd89620d86",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "4",
@@ -571,7 +657,11 @@
 "t": "Algorithms and flowchart (II)",
 "k": "theoretical",
 "id": "d9f690f3be76",
-"x": "0b1162c37380"
+"x": "0b1162c37380",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "5",
@@ -585,28 +675,44 @@
 "t": "'- Using Python Casting, Arithmetic operators, Comparison operators and Assignment operators",
 "k": "practical",
 "id": "e3ff60e21766",
-"x": "c2ef234cf026"
+"x": "c2ef234cf026",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "6",
 "t": "Python Variables and Python Data types",
 "k": "theoretical",
 "id": "2da99a9ee76c",
-"x": "994d7896d286"
+"x": "994d7896d286",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "6",
 "t": "'- Using Python Logical operators, Bitwise operators and Python Special operators - Learning and debugging Syntax Errors, Runtime Errors and Logic Errors",
 "k": "practical",
 "id": "bf1e195055f8",
-"x": "5ef553fac9af"
+"x": "5ef553fac9af",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "7",
 "t": "Python Casting and Python operators (I)",
 "k": "theoretical",
 "id": "3590938ab73a",
-"x": "5a55476e184d"
+"x": "5a55476e184d",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "7",
@@ -627,14 +733,22 @@
 "t": "Python operators (II) and python Errors",
 "k": "theoretical",
 "id": "9c6a252f164c",
-"x": "d1cf422e6630"
+"x": "d1cf422e6630",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "9",
 "t": "'- Python programs for Control Structure I",
 "k": "practical",
 "id": "b90157d5ceb9",
-"x": "e01d5ceadf0e"
+"x": "e01d5ceadf0e",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "10",
@@ -648,14 +762,22 @@
 "t": "'- Python programs for Control Structure II",
 "k": "practical",
 "id": "e0008aa78c9a",
-"x": "1c0060e4d366"
+"x": "1c0060e4d366",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "11",
 "t": "Control Structure (I)",
 "k": "theoretical",
 "id": "0de10985f689",
-"x": "ba30baf76f66"
+"x": "ba30baf76f66",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "11",
@@ -676,14 +798,22 @@
 "t": "Control Structure (II)",
 "k": "theoretical",
 "id": "aed87b0e4ca5",
-"x": "c0cd05666460"
+"x": "c0cd05666460",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "13",
 "t": "'- Python programs for Strings",
 "k": "practical",
 "id": "13ae86bee2b3",
-"x": "d0e96468976f"
+"x": "d0e96468976f",
+"L": [
+"prog-cpp-essentials",
+9
+]
 },
 {
 "w": "13",
@@ -704,7 +834,11 @@
 "t": "'- Python String method - Examples",
 "k": "practical",
 "id": "f653cfa09238",
-"x": "43668bbff356"
+"x": "43668bbff356",
+"L": [
+"prog-cpp-essentials",
+9
+]
 },
 {
 "w": "15",
@@ -719,6 +853,12 @@
 "k": "theoretical",
 "id": "9f2f61bde3c1",
 "x": "8fbe5fd566c0"
+}
+],
+"lessons": [
+{
+"id": "prog-cpp-essentials",
+"title": "أساسيات البرمجة بلغة C++‎"
 }
 ]
 },
@@ -851,56 +991,88 @@
 "t": "Unit 1/ Question words/ parts of speech/ Types of tenses/ Social Expression",
 "k": "theoretical",
 "id": "95772f21a405",
-"x": "bae396c21800"
+"x": "bae396c21800",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "2",
 "t": "Unit 2 / present simple tense/ present continuous tense / Present Simple vs Present Continuous/ Have got and Have- Collocation",
 "k": "theoretical",
 "id": "a7068e4e19b8",
-"x": "a1d5bcdb8eb5"
+"x": "a1d5bcdb8eb5",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "3",
 "t": "Unit3/ Past simple / Past continuous/ Time expressions in English/ A suffix/ make negative/ Irregular verbs .",
 "k": "theoretical",
 "id": "46692d45760e",
-"x": "16e909458258"
+"x": "16e909458258",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "4",
 "t": "Unit 4/ Countable nouns & Uncountable nouns/ Article in English/ Quantifiers",
 "k": "theoretical",
 "id": "b53cacd2f5e5",
-"x": "63d50c87ed84"
+"x": "63d50c87ed84",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "5",
 "t": "Unit 5 / verb patterns /-Future intention/-like doing & Would like to do",
 "k": "theoretical",
 "id": "75531f06993d",
-"x": "98e1ea38643f"
+"x": "98e1ea38643f",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "6",
 "t": "Unit6 / Comparative and superlative adjectives/ Synonyms and antonyms/Dirction",
 "k": "theoretical",
 "id": "8d00ac23c135",
-"x": "ff908dd46e9d"
+"x": "ff908dd46e9d",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "8",
 "t": "Unit 7 / Present perfect and past simple/ For and since/ past participles/adverbs",
 "k": "theoretical",
 "id": "039e468d9482",
-"x": "4a25d1b13328"
+"x": "4a25d1b13328",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "9",
 "t": "Unit8 / should-must/Compound nouns/jobs",
 "k": "theoretical",
 "id": "96a34910c0d4",
-"x": "0d7e7a9094d5"
+"x": "0d7e7a9094d5",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "10",
@@ -914,28 +1086,44 @@
 "t": "Unit 10 / Verb patterns/ Infinitives / Exclamations",
 "k": "theoretical",
 "id": "21c3e56fcd45",
-"x": "859b1dc13369"
+"x": "859b1dc13369",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "12",
 "t": "Unit 11 / passives/ verbs and past participles/verbs and nouns that go together",
 "k": "theoretical",
 "id": "25d527636db2",
-"x": "f11c67b49acd"
+"x": "f11c67b49acd",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "13",
 "t": "Unit12 / Second conational/might / phrasal verbs / social excretions",
 "k": "theoretical",
 "id": "f085e6e9889a",
-"x": "0ab01fdc5094"
+"x": "0ab01fdc5094",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "14",
 "t": "Unit13/ present perfect Continues/ present perfect simple versus continues/ word formation Adverbs",
 "k": "theoretical",
 "id": "56484ce83857",
-"x": "b1440cb5a053"
+"x": "b1440cb5a053",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "15",
@@ -943,6 +1131,12 @@
 "k": "theoretical",
 "id": "1ff71568b4a0",
 "x": "d510f4ed3e7d"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -963,56 +1157,88 @@
 "t": "Introduction To Human Resource Management",
 "k": "theoretical",
 "id": "edbc6deb9b4b",
-"x": "fee3efc04cd4"
+"x": "fee3efc04cd4",
+"L": [
+"principles-management",
+0
+]
 },
 {
 "w": "2",
 "t": "Human Resource Management trends and Approaches",
 "k": "theoretical",
 "id": "ca1bafa23b82",
-"x": "1608422d4404"
+"x": "1608422d4404",
+"L": [
+"principles-management",
+0
+]
 },
 {
 "w": "3",
 "t": "The H. R. Function, role, goals, planning , IS and job analysis .",
 "k": "theoretical",
 "id": "3d395871b8b3",
-"x": "d8882c4e40a6"
+"x": "d8882c4e40a6",
+"L": [
+"principles-management",
+1
+]
 },
 {
 "w": "4",
 "t": "Performance Appraisal",
 "k": "theoretical",
 "id": "a131037cf2f3",
-"x": "5f27afc9429f"
+"x": "5f27afc9429f",
+"L": [
+"principles-management",
+4
+]
 },
 {
 "w": "5",
 "t": "Job evaluation",
 "k": "theoretical",
 "id": "0375a10b98ba",
-"x": "1b1dec443bc9"
+"x": "1b1dec443bc9",
+"L": [
+"principles-management",
+3
+]
 },
 {
 "w": "6",
 "t": "Training and development",
 "k": "theoretical",
 "id": "283a65b513ce",
-"x": "2c3bcee8f7e5"
+"x": "2c3bcee8f7e5",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "7",
 "t": "Succession planning",
 "k": "theoretical",
 "id": "883b531cb5bf",
-"x": "5dcf078ddd2d"
+"x": "5dcf078ddd2d",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "9",
 "t": "Employee health and safety",
 "k": "theoretical",
 "id": "2eb9cca55a8d",
-"x": "a550a0d462fd"
+"x": "a550a0d462fd",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "10",
@@ -1056,6 +1282,12 @@
 "id": "9e18cb884781",
 "x": "9da5560519bf"
 }
+],
+"lessons": [
+{
+"id": "principles-management",
+"title": "مبادئ الإدارة"
+}
 ]
 },
 {
@@ -1075,28 +1307,44 @@
 "t": "Overview of main topics in Statistics &Axioms of Probability",
 "k": "theoretical",
 "id": "b495a0c0020f",
-"x": "7b6fb46a1551"
+"x": "7b6fb46a1551",
+"L": [
+"prob-stats-eng",
+1
+]
 },
 {
 "w": "2",
 "t": "Random variable and Probability Function (Sample space , Events )",
 "k": "theoretical",
 "id": "391622b90784",
-"x": "b751297df9b2"
+"x": "b751297df9b2",
+"L": [
+"prob-stats-eng",
+3
+]
 },
 {
 "w": "3",
 "t": "Probability Theory",
 "k": "theoretical",
 "id": "b54dff394a42",
-"x": "fe58627e7c28"
+"x": "fe58627e7c28",
+"L": [
+"prob-stats-eng",
+1
+]
 },
 {
 "w": "4",
 "t": "Conditional Probability , Independent Events",
 "k": "theoretical",
 "id": "eede5a48ce91",
-"x": "81e09504f9b1"
+"x": "81e09504f9b1",
+"L": [
+"prob-stats-eng",
+2
+]
 },
 {
 "w": "5",
@@ -1117,14 +1365,22 @@
 "t": "Probability distributions( Bernoulli distribution , Binomial distribution )",
 "k": "theoretical",
 "id": "8ef03f829714",
-"x": "8c138f65c727"
+"x": "8c138f65c727",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "9",
 "t": "Binomial distribution ,Poisson distribution , Examples",
 "k": "theoretical",
 "id": "96dfbba9bd9e",
-"x": "4e0cec30fa87"
+"x": "4e0cec30fa87",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "10",
@@ -1138,7 +1394,11 @@
 "t": "Exponential distribution , Normal distribution",
 "k": "theoretical",
 "id": "c6228a8df70c",
-"x": "38156ffee57d"
+"x": "38156ffee57d",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "12",
@@ -1159,7 +1419,11 @@
 "t": "Measures of central tendency (Mean Mode Median Variance ,standard deviation,)",
 "k": "theoretical",
 "id": "5175d1608d80",
-"x": "e74c916a8dbf"
+"x": "e74c916a8dbf",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "15",
@@ -1167,6 +1431,12 @@
 "k": "theoretical",
 "id": "e38e62875bdf",
 "x": "27a14ea2f2f8"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 },
@@ -1230,6 +1500,12 @@
 "k": "practical",
 "id": "a9a7856aad7a",
 "x": "3d916ea24454"
+}
+],
+"lessons": [
+{
+"id": "computer-networks",
+"title": "أساسيات شبكات الحاسوب"
 }
 ]
 },
@@ -1439,7 +1715,11 @@
 "t": "Marketing decisions making .. case study",
 "k": "theoretical",
 "id": "d46be3150070",
-"x": "b8fb5809e1bc"
+"x": "b8fb5809e1bc",
+"L": [
+"principles-management",
+2
+]
 },
 {
 "w": "3",
@@ -1560,6 +1840,12 @@
 "id": "f755e694ebf3",
 "x": "e27e2623810c"
 }
+],
+"lessons": [
+{
+"id": "principles-management",
+"title": "مبادئ الإدارة"
+}
 ]
 },
 {
@@ -1621,7 +1907,11 @@
 "t": "Classes and objects",
 "k": "theoretical",
 "id": "130d6806bf2d",
-"x": "863ff831b56e"
+"x": "863ff831b56e",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "4",
@@ -1684,7 +1974,11 @@
 "t": "Inheritance, Multiple inheritance",
 "k": "theoretical",
 "id": "a6a02a17886c",
-"x": "62fa1336efd2"
+"x": "62fa1336efd2",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "10",
@@ -1698,7 +1992,11 @@
 "t": "Encapsulation",
 "k": "theoretical",
 "id": "4bb661d9db60",
-"x": "6b547a0e12e2"
+"x": "6b547a0e12e2",
+"L": [
+"oop-cpp",
+4
+]
 },
 {
 "w": "12",
@@ -1727,6 +2025,12 @@
 "k": "theoretical",
 "id": "5445522598c7",
 "x": "84b50cdf6c30"
+}
+],
+"lessons": [
+{
+"id": "oop-cpp",
+"title": "البرمجة الكيانية بلغة C++‎"
 }
 ]
 },
@@ -2001,6 +2305,12 @@
 "id": "46a94da463f8",
 "x": "47dc650bf9e7"
 }
+],
+"lessons": [
+{
+"id": "cost-accounting",
+"title": "محاسبة الكلفة"
+}
 ]
 },
 {
@@ -2126,6 +2436,12 @@
 "k": "practical",
 "id": "d37762ccdbfb",
 "x": "0026c3e211c0"
+}
+],
+"lessons": [
+{
+"id": "oop-cpp",
+"title": "البرمجة الكيانية بلغة C++‎"
 }
 ]
 },
@@ -2321,14 +2637,22 @@
 "t": "Sets and Functions",
 "k": "theoretical",
 "id": "f1312941166c",
-"x": "d5f7c8d95231"
+"x": "d5f7c8d95231",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "3",
 "t": "Functions and Relations",
 "k": "theoretical",
 "id": "e2eb9b379a97",
-"x": "2907ac15dd5e"
+"x": "2907ac15dd5e",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "4",
@@ -2413,6 +2737,16 @@
 "k": "theoretical",
 "id": "f535fbd171f3",
 "x": "9c26028025ff"
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
 }
 ]
 },
@@ -2713,21 +3047,33 @@
 "t": "Security and safety",
 "k": "theoretical",
 "id": "b4dba97c4192",
-"x": "3f7941877d83"
+"x": "3f7941877d83",
+"L": [
+"iot-programming",
+7
+]
 },
 {
 "w": "9",
 "t": "Generic application security",
 "k": "theoretical",
 "id": "bb3cfe8fa7ea",
-"x": "c81dc0e6008e"
+"x": "c81dc0e6008e",
+"L": [
+"iot-programming",
+7
+]
 },
 {
 "w": "10",
 "t": "Fuzzy testing for security",
 "k": "theoretical",
 "id": "a1acae852791",
-"x": "54cd4dc774a4"
+"x": "54cd4dc774a4",
+"L": [
+"iot-programming",
+7
+]
 },
 {
 "w": "11",
@@ -2741,7 +3087,11 @@
 "t": "Network Security",
 "k": "theoretical",
 "id": "aeebb3c94262",
-"x": "cb8767d5ca27"
+"x": "cb8767d5ca27",
+"L": [
+"iot-programming",
+7
+]
 },
 {
 "w": "13",
@@ -2756,6 +3106,20 @@
 "k": "theoretical",
 "id": "b7810d51797e",
 "x": "07012245a5ce"
+}
+],
+"lessons": [
+{
+"id": "iot-sensors-devices",
+"title": "متحسسات إنترنت الأشياء وأجهزته"
+},
+{
+"id": "iot-programming",
+"title": "برمجة إنترنت الأشياء"
+},
+{
+"id": "iot-networks-protocols",
+"title": "شبكات إنترنت الأشياء وبروتوكولاتها"
 }
 ]
 },
@@ -2930,7 +3294,11 @@
 "t": "Decision Support Systems and Executive Information Systems",
 "k": "theoretical",
 "id": "354229a0c1fb",
-"x": "2488f49bbfbf"
+"x": "2488f49bbfbf",
+"L": [
+"principles-management",
+2
+]
 },
 {
 "w": "7",
@@ -2994,6 +3362,12 @@
 "k": "theoretical",
 "id": "f45f103ecdd6",
 "x": "a6a34cb49080"
+}
+],
+"lessons": [
+{
+"id": "principles-management",
+"title": "مبادئ الإدارة"
 }
 ]
 },
@@ -3595,14 +3969,22 @@
 "t": "The Foundations of Total Quality Management",
 "k": "theoretical",
 "id": "6e62985760e1",
-"x": "3a21f3713740"
+"x": "3a21f3713740",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "2",
 "t": "Key Aspects of the Quality System",
 "k": "theoretical",
 "id": "b678afdd99fd",
-"x": "2e1b548da0af"
+"x": "2e1b548da0af",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "3",
@@ -3616,21 +3998,33 @@
 "t": "Conformance and Non-conformance to Quality Standards",
 "k": "theoretical",
 "id": "878435ad65bc",
-"x": "7fb216bd6373"
+"x": "7fb216bd6373",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "5",
 "t": "The Quality Organization Within an Organization",
 "k": "theoretical",
 "id": "5aa688da3a6a",
-"x": "df46423ce8d5"
+"x": "df46423ce8d5",
+"L": [
+"principles-management",
+3
+]
 },
 {
 "w": "6",
 "t": "Control of Quality Records",
 "k": "theoretical",
 "id": "6e5ea0b64d1f",
-"x": "6ba6280fb507"
+"x": "6ba6280fb507",
+"L": [
+"principles-management",
+5
+]
 },
 {
 "w": "7",
@@ -3644,7 +4038,17 @@
 "t": "Internal Quality Audits",
 "k": "theoretical",
 "id": "621cb9eefd22",
-"x": "1cf5c0a81d30"
+"x": "1cf5c0a81d30",
+"L": [
+"principles-management",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "principles-management",
+"title": "مبادئ الإدارة"
 }
 ]
 },
@@ -3903,7 +4307,11 @@
 "t": "An introduction to feasibility study – pre identification",
 "k": "theoretical",
 "id": "1f6e39a66b62",
-"x": "6854d2751d94"
+"x": "6854d2751d94",
+"L": [
+"engineering-economics",
+3
+]
 },
 {
 "w": "2",
@@ -3987,7 +4395,11 @@
 "t": "Feasibility Study Decisions",
 "k": "theoretical",
 "id": "0a415e59d750",
-"x": "8c500a300726"
+"x": "8c500a300726",
+"L": [
+"engineering-economics",
+3
+]
 },
 {
 "w": "14",
@@ -3995,6 +4407,12 @@
 "k": "theoretical",
 "id": "6bca0d1603f7",
 "x": "f513a8e0b271"
+}
+],
+"lessons": [
+{
+"id": "engineering-economics",
+"title": "الاقتصاد الهندسي والإدارة"
 }
 ]
 },

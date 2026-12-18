@@ -36,7 +36,11 @@
 "t": "Terminology, modeling and measurement",
 "k": "theoretical",
 "id": "8eee2f142ebc",
-"x": "3f1f87432538"
+"x": "3f1f87432538",
+"L": [
+"medical-physics",
+0
+]
 },
 {
 "w": "2",
@@ -54,7 +58,11 @@
 "t": "Physics of the body",
 "k": "theoretical",
 "id": "98c718d93541",
-"x": "8c701e7ab94b"
+"x": "8c701e7ab94b",
+"L": [
+"medical-physics",
+0
+]
 },
 {
 "w": "3",
@@ -83,7 +91,11 @@
 "t": "Energy, work, and power of the body Introduction Conservation of energy in the body Energy changes in the body Work and power Heat losses from the body",
 "k": "theoretical",
 "id": "b5c978ac9af2",
-"x": "87fee92d6e7a"
+"x": "87fee92d6e7a",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "4",
@@ -101,7 +113,11 @@
 "t": "Pressure Introduction, Measurement of pressure in the body ,Pressure inside the skull, Eye pressure,",
 "k": "theoretical",
 "id": "69b280559f5a",
-"x": "ce85c6577b49"
+"x": "ce85c6577b49",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "5",
@@ -152,7 +168,11 @@
 "t": "The physics of lung and breathing oduction The airways Interaction of blood and lungs . asurement of lung volumes Pressure-airflow-volume",
 "k": "theoretical",
 "id": "c641f8853a31",
-"x": "d670d6512f01"
+"x": "d670d6512f01",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "8",
@@ -214,7 +234,11 @@
 "t": "Electrical signals from the eye (the electrotinogram and the electrooculogram) Magnetic signals from the heart and the brain (the magnetocardiogram and the magnetoencephalogram) Current research involving electricity in the body",
 "k": "theoretical",
 "id": "e336382c1da3",
-"x": "6cac2044df76"
+"x": "6cac2044df76",
+"L": [
+"medical-physics",
+7
+]
 },
 {
 "w": "12",
@@ -287,7 +311,11 @@
 "t": "Thermography - mapping and body temperature Heat therapy Use of cold in medicine Cryosurgery Safety with cryogenics",
 "k": "theoretical",
 "id": "8a0e27434ca6",
-"x": "28d2c702d7c4"
+"x": "28d2c702d7c4",
+"L": [
+"medical-physics",
+2
+]
 },
 {
 "w": "16",
@@ -327,7 +355,11 @@
 "t": "Applications of electricity and magnetism in medicine Introduction Electrical shock High frequency electricity in Medicine",
 "k": "theoretical",
 "id": "e2daf5d3715c",
-"x": "402206ba4bf5"
+"x": "402206ba4bf5",
+"L": [
+"medical-physics",
+7
+]
 },
 {
 "w": "18",
@@ -345,7 +377,11 @@
 "t": "Low frequency electricity and magnetism in medicine Current research involving electricity applied to body",
 "k": "theoretical",
 "id": "d5155606b816",
-"x": "8ea3baaefb41"
+"x": "8ea3baaefb41",
+"L": [
+"medical-physics",
+7
+]
 },
 {
 "w": "19",
@@ -410,7 +446,7 @@
 "x": "aeb2c3636c68",
 "L": [
 "medical-physics",
-10
+12
 ]
 },
 {
@@ -484,7 +520,11 @@
 "t": "Application of Nuclear physics in medicine Nuclear magnetic Resonance NMR Magnetic resonance imaging )MRI(",
 "k": "theoretical",
 "id": "a92861cf02d8",
-"x": "585d09fbd163"
+"x": "585d09fbd163",
+"L": [
+"medical-physics",
+11
+]
 }
 ],
 "lessons": [

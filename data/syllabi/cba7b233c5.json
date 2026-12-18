@@ -340,6 +340,10 @@
 {
 "id": "medical-chemistry-lab",
 "title": "الكيمياء الطبية (التحليل النوعي والحجمي)"
+},
+{
+"id": "env-chemistry",
+"title": "الكيمياء (لطلبة الهندسة البيئية)"
 }
 ]
 },
@@ -363,7 +367,7 @@
 "x": "f415ff990723",
 "L": [
 "english",
-0
+2
 ]
 },
 {
@@ -374,7 +378,7 @@
 "x": "397c56c2820c",
 "L": [
 "english",
-2
+0
 ]
 },
 {
@@ -415,7 +419,11 @@
 "t": "Grammar : - Past continuous (ch3) – Quantity and Articles (Ch4) Reading- The burglar’s friend – The thief, his mother and 2 billion – Sherlock Holmes the three students (Ch3)",
 "k": "theoretical",
 "id": "e3744865efe4",
-"x": "0e074c3c0a27"
+"x": "0e074c3c0a27",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "8",
@@ -433,7 +441,11 @@
 "t": "Reading- Hollywood Kids (Ch5) – A tale of two millionaires (ch6)",
 "k": "theoretical",
 "id": "d07ad19d0e93",
-"x": "9ac22ab140c9"
+"x": "9ac22ab140c9",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "10",
@@ -451,21 +463,33 @@
 "t": "Grammar : have (got)to, should, must (ch8) Every day English: Short Answers (ch7) – At the doctor’s (ch8) Reading- Celebrity interview from Hi (Ch7)",
 "k": "theoretical",
 "id": "7a0d6e2be27a",
-"x": "990b458cbda6"
+"x": "990b458cbda6",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "12",
 "t": "Grammar : Time and conditional clauses (ch9) Every day English: In a hotel (ch9) Reading- Problem page (Ch8) Writing- Formal letter (ch8)",
 "k": "theoretical",
 "id": "aa875de1b9e3",
-"x": "a273cf177fdb"
+"x": "a273cf177fdb",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "13",
 "t": "Every day English: Exclamation (ch11) – saying goodbye (ch14) Reading- The world’s first megalopolis (Ch9) Writing- writing a review of a book or a film (ch11)",
 "k": "theoretical",
 "id": "5bd8ea766564",
-"x": "85a60f0b176f"
+"x": "85a60f0b176f",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "14",
@@ -765,8 +789,8 @@
 "id": "050defb49d3d",
 "x": "2f2f5a3f8266",
 "L": [
-"medical-physics",
-1
+"general-physics",
+2
 ]
 },
 {
@@ -1001,6 +1025,10 @@
 {
 "id": "medical-physics",
 "title": "الفيزياء الطبية"
+},
+{
+"id": "general-physics",
+"title": "الفيزياء العامة وتجاربها المختبرية"
 }
 ]
 },

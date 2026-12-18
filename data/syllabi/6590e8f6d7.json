@@ -25,21 +25,33 @@
 "t": "Introduction to computer",
 "k": "theoretical",
 "id": "333abe82957e",
-"x": "b434083b6ad3"
+"x": "b434083b6ad3",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Information about hardware and software",
 "k": "practical",
 "id": "c9be672c74de",
-"x": "6f9fb6f40f8e"
+"x": "6f9fb6f40f8e",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Essentials information about hardware and software and understand computer security.",
 "k": "theoretical",
 "id": "962d528198da",
-"x": "cd96254d6878"
+"x": "cd96254d6878",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
@@ -101,7 +113,11 @@
 "t": "Lab 5: Applications on Visual basic",
 "k": "practical",
 "id": "c1df54cbef36",
-"x": "ff510526af94"
+"x": "ff510526af94",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "5",
@@ -119,7 +135,11 @@
 "t": "Lab 6: Applications on Visual basic",
 "k": "practical",
 "id": "ed424e6347cc",
-"x": "1f540ff1bf29"
+"x": "1f540ff1bf29",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "6",
@@ -140,14 +160,22 @@
 "t": "Programming with Visual Basic",
 "k": "theoretical",
 "id": "f5c4979a8625",
-"x": "82931ac05345"
+"x": "82931ac05345",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "9",
 "t": "Design the profile of applications in Visual Basic",
 "k": "theoretical",
 "id": "e75cc7d27f8d",
-"x": "9bc19982c078"
+"x": "9bc19982c078",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "10",
@@ -168,14 +196,22 @@
 "t": "Examples on Visual basic",
 "k": "theoretical",
 "id": "56e3c2fbcac3",
-"x": "a43ad8ebfa12"
+"x": "a43ad8ebfa12",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "13",
 "t": "Examples on Visual basic",
 "k": "theoretical",
 "id": "177e8d7a71f7",
-"x": "256bb890ce9f"
+"x": "256bb890ce9f",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "14",
@@ -220,7 +256,11 @@
 "t": "Handwriting exercises",
 "k": "theoretical",
 "id": "9330446023fb",
-"x": "e89f7970093d"
+"x": "e89f7970093d",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "3",
@@ -260,21 +300,33 @@
 "t": "Projection",
 "k": "theoretical",
 "id": "108a8528e0ca",
-"x": "adc08dce5eec"
+"x": "adc08dce5eec",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "7",
 "t": "Projection",
 "k": "theoretical",
 "id": "fd83d1871949",
-"x": "da02abd288b2"
+"x": "da02abd288b2",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "9",
 "t": "Projection",
 "k": "theoretical",
 "id": "156d9746ddf1",
-"x": "fd9c3178b674"
+"x": "fd9c3178b674",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "10",
@@ -325,14 +377,22 @@
 "t": "Sectional view",
 "k": "theoretical",
 "id": "bcbd8c7b11ed",
-"x": "03b70d9adf34"
+"x": "03b70d9adf34",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "15",
 "t": "Sectional view",
 "k": "theoretical",
 "id": "c6f0df414c68",
-"x": "3e19166900e0"
+"x": "3e19166900e0",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 }
 ],
 "lessons": [
@@ -1044,56 +1104,88 @@
 "t": "Introduction to the AutoCAD",
 "k": "theoretical",
 "id": "2b8b49dc0bbb",
-"x": "414aebd86a39"
+"x": "414aebd86a39",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Information about workspace, Quick Access Toolbar, Title Bar, Command Line.",
 "k": "practical",
 "id": "9a0f75c55f1c",
-"x": "275879d08577"
+"x": "275879d08577",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "2",
 "t": "Why AutoCAD? Versions of AutoCAD",
 "k": "theoretical",
 "id": "9dd02233d06e",
-"x": "031ef573d383"
+"x": "031ef573d383",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "2",
 "t": "Lab 2: Exercises on draw command",
 "k": "practical",
 "id": "d43f858c75f9",
-"x": "8577259eb5f1"
+"x": "8577259eb5f1",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
 "t": "Main window of AutoCAD program",
 "k": "theoretical",
 "id": "0193cb851cd2",
-"x": "7a2a8de33e7f"
+"x": "7a2a8de33e7f",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Exercises on draw command",
 "k": "practical",
 "id": "760df85451f3",
-"x": "b48e12e30046"
+"x": "b48e12e30046",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "4",
 "t": "Drawing Tool Bar",
 "k": "theoretical",
 "id": "5ac150ae9eb2",
-"x": "a9b161212954"
+"x": "a9b161212954",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "4",
 "t": "Lab 4: Exercises on modify command",
 "k": "practical",
 "id": "dc82a504b6f3",
-"x": "8a465bf7d137"
+"x": "8a465bf7d137",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "5",
@@ -1230,7 +1322,11 @@
 "t": "Structure of the Earth, types of Structure of the Earth,",
 "k": "theoretical",
 "id": "7d92c69fd528",
-"x": "5f7a4eec7fdb"
+"x": "5f7a4eec7fdb",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "3",
@@ -1248,7 +1344,11 @@
 "t": "Determination of the Historical Geology.",
 "k": "theoretical",
 "id": "77ea5571b7da",
-"x": "517a565e2bd6"
+"x": "517a565e2bd6",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "5",
@@ -1266,21 +1366,33 @@
 "t": "Analysis of Structural Geology.",
 "k": "theoretical",
 "id": "3efe2349f3f1",
-"x": "6e2baed73ef2"
+"x": "6e2baed73ef2",
+"L": [
+"engineering-geology",
+1
+]
 },
 {
 "w": "7",
 "t": "Determinate the geology of the water supply.",
 "k": "theoretical",
 "id": "3e8b27f85168",
-"x": "351cc14e2f77"
+"x": "351cc14e2f77",
+"L": [
+"engineering-geology",
+3
+]
 },
 {
 "w": "9",
 "t": "Basic Principles of Soil Mechanics",
 "k": "theoretical",
 "id": "79529eb8e237",
-"x": "73339aea2b8a"
+"x": "73339aea2b8a",
+"L": [
+"engineering-geology",
+3
+]
 },
 {
 "w": "10",
@@ -1298,7 +1410,11 @@
 "t": "Building Materials",
 "k": "theoretical",
 "id": "1550472b0a33",
-"x": "3f6026c5233b"
+"x": "3f6026c5233b",
+"L": [
+"engineering-geology",
+5
+]
 },
 {
 "w": "12",
@@ -1316,21 +1432,33 @@
 "t": "Folds and Faults.",
 "k": "theoretical",
 "id": "727aaa7398de",
-"x": "0956ecf7930e"
+"x": "0956ecf7930e",
+"L": [
+"engineering-geology",
+1
+]
 },
 {
 "w": "14",
 "t": "Geology of Dams, Reservoirs, and Tunnels.",
 "k": "theoretical",
 "id": "eb57b2d9042e",
-"x": "6c6648fc7bbb"
+"x": "6c6648fc7bbb",
+"L": [
+"engineering-geology",
+4
+]
 },
 {
 "w": "15",
 "t": "Geologic maps and contour lines.",
 "k": "theoretical",
 "id": "7ca9985866ab",
-"x": "c4f832ae897b"
+"x": "c4f832ae897b",
+"L": [
+"engineering-geology",
+5
+]
 },
 {
 "w": "16",
@@ -1497,7 +1625,11 @@
 "t": "Introduction, Writing skills",
 "k": "theoretical",
 "id": "b91b66fe8fc6",
-"x": "99f7b4b8680d"
+"x": "99f7b4b8680d",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "3",
@@ -1511,7 +1643,11 @@
 "t": "Writing, writing essays (part one)",
 "k": "theoretical",
 "id": "cf1b9764e9e9",
-"x": "18fc64b8fa50"
+"x": "18fc64b8fa50",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "5",
@@ -1567,7 +1703,11 @@
 "t": "Writing, writing essays (part two)",
 "k": "theoretical",
 "id": "231b0b1a2a05",
-"x": "e1177deee627"
+"x": "e1177deee627",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "13",
@@ -1588,7 +1728,11 @@
 "t": "Writing, writing essays (part three)",
 "k": "theoretical",
 "id": "0d67367328c5",
-"x": "6b23791d7adb"
+"x": "6b23791d7adb",
+"L": [
+"english",
+2
+]
 }
 ],
 "lessons": [
@@ -2028,7 +2172,11 @@
 "t": "Consistency of cement",
 "k": "practical",
 "id": "577df41f94a4",
-"x": "e7826ad8278c"
+"x": "e7826ad8278c",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "1",
@@ -2042,14 +2190,22 @@
 "t": "Setting time of cement",
 "k": "practical",
 "id": "0f5be2ac0e8a",
-"x": "f2de01dddaa0"
+"x": "f2de01dddaa0",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "2",
 "t": "Portland cement",
 "k": "theoretical",
 "id": "150ea7cc663e",
-"x": "1cf7d8372d91"
+"x": "1cf7d8372d91",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "3",
@@ -2063,14 +2219,22 @@
 "t": "Manufacturing of Portland cement",
 "k": "theoretical",
 "id": "c33d0ad0aa68",
-"x": "37d736653ab4"
+"x": "37d736653ab4",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "4",
 "t": "Chemical compounds of Portland cement",
 "k": "theoretical",
 "id": "43304d6ec49c",
-"x": "72728f998d1b"
+"x": "72728f998d1b",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "4",
@@ -2084,7 +2248,11 @@
 "t": "Hydration of cement",
 "k": "theoretical",
 "id": "0d17f1128e86",
-"x": "e52f302b039f"
+"x": "e52f302b039f",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "5",
@@ -2105,7 +2273,11 @@
 "t": "The heat of hydration of cement",
 "k": "theoretical",
 "id": "dcd923758f27",
-"x": "fd261b9e0fad"
+"x": "fd261b9e0fad",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "7",
@@ -2119,21 +2291,33 @@
 "t": "Setting time of cement",
 "k": "theoretical",
 "id": "f2734cd0517b",
-"x": "4ee0fb414509"
+"x": "4ee0fb414509",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "8",
 "t": "Testing of Portland cement",
 "k": "theoretical",
 "id": "988cb0e46d52",
-"x": "43525a164776"
+"x": "43525a164776",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "9",
 "t": "Types of Portland cement",
 "k": "theoretical",
 "id": "9ae688714e42",
-"x": "f474516c1a9e"
+"x": "f474516c1a9e",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "10",
@@ -2169,6 +2353,12 @@
 "k": "theoretical",
 "id": "0b07b7378257",
 "x": "7b24e07f777f"
+}
+],
+"lessons": [
+{
+"id": "building-materials",
+"title": "مواد البناء"
 }
 ]
 },
@@ -2539,14 +2729,22 @@
 "t": "Security and Networking: What is a network? Types of networks. Basic network components.",
 "k": "theoretical",
 "id": "3844083d960f",
-"x": "747dc984374b"
+"x": "747dc984374b",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "1",
 "t": "Lab 1: Security and Networking: Types of networks. Basic network components.",
 "k": "practical",
 "id": "a118a7d1cb59",
-"x": "9982dd239239"
+"x": "9982dd239239",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "2",
@@ -2560,14 +2758,22 @@
 "t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
 "k": "theoretical",
 "id": "cc7b875f7156",
-"x": "90ee54e09999"
+"x": "90ee54e09999",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "3",
 "t": "Lab 3: Computer Troubleshooting: Identifying and solving common hardware and software.",
 "k": "practical",
 "id": "bf1ea8eac5d5",
-"x": "c7fca165f3c9"
+"x": "c7fca165f3c9",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
@@ -2581,7 +2787,11 @@
 "t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter",
 "k": "theoretical",
 "id": "1f11ffc80e84",
-"x": "944317baa339"
+"x": "944317baa339",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "4",
@@ -2724,7 +2934,11 @@
 "t": "Introduction, Writing skills",
 "k": "theoretical",
 "id": "4df6457c6c79",
-"x": "b5eeb45d9a70"
+"x": "b5eeb45d9a70",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "3",
@@ -2742,7 +2956,11 @@
 "t": "Writing, writing essays (part one)",
 "k": "theoretical",
 "id": "71ea1e365631",
-"x": "5db9d7952753"
+"x": "5db9d7952753",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "5",
@@ -2756,7 +2974,11 @@
 "t": "Chapter 4 Articles and Verb patterns",
 "k": "theoretical",
 "id": "fc5217b42b98",
-"x": "def4a60ca369"
+"x": "def4a60ca369",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "7",
@@ -2806,7 +3028,11 @@
 "t": "Writing, writing essays (part two)",
 "k": "theoretical",
 "id": "3cfd3539d16b",
-"x": "8584f618abec"
+"x": "8584f618abec",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "13",
@@ -2827,7 +3053,11 @@
 "t": "Writing, writing essays (part three)",
 "k": "theoretical",
 "id": "0e09c390e97f",
-"x": "5b2faf3df594"
+"x": "5b2faf3df594",
+"L": [
+"english",
+2
+]
 }
 ],
 "lessons": [
@@ -3120,6 +3350,12 @@
 "k": "theoretical",
 "id": "22be25f754f4",
 "x": "bfeb28bb6138"
+}
+],
+"lessons": [
+{
+"id": "building-materials",
+"title": "مواد البناء"
 }
 ]
 },
@@ -3478,7 +3714,11 @@
 "t": "Introduction to Engineering Management (Construction Project Management)",
 "k": "theoretical",
 "id": "835f12dce0fe",
-"x": "2b1e77030e7f"
+"x": "2b1e77030e7f",
+"L": [
+"engineering-economics",
+0
+]
 },
 {
 "w": "2",
@@ -3548,28 +3788,50 @@
 "t": "Scheduling Techniques: Line of Balance",
 "k": "theoretical",
 "id": "9103a97d6714",
-"x": "f78b5e3e1d45"
+"x": "f78b5e3e1d45",
+"L": [
+"engineering-economics",
+1
+]
 },
 {
 "w": "13",
 "t": "Time-Cost Relationship (Optimization)- Crash Program",
 "k": "theoretical",
 "id": "d8939a780b7e",
-"x": "2613ee5fe904"
+"x": "2613ee5fe904",
+"L": [
+"engineering-economics",
+1
+]
 },
 {
 "w": "14",
 "t": "Resource Allocation and Leveling",
 "k": "theoretical",
 "id": "07960a05f561",
-"x": "c05cef8ecd22"
+"x": "c05cef8ecd22",
+"L": [
+"engineering-economics",
+1
+]
 },
 {
 "w": "15",
 "t": "Linear Programming: Transportation Problems",
 "k": "theoretical",
 "id": "f38829a2b727",
-"x": "4262dbf7f66b"
+"x": "4262dbf7f66b",
+"L": [
+"engineering-economics",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-economics",
+"title": "الاقتصاد الهندسي والإدارة"
 }
 ]
 },
@@ -4273,6 +4535,12 @@
 "k": "theoretical",
 "id": "67f60db36201",
 "x": "57cbf3bb6b80"
+}
+],
+"lessons": [
+{
+"id": "hydrology",
+"title": "الهيدرولوجيا"
 }
 ]
 },

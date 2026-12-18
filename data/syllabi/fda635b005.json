@@ -25,21 +25,33 @@
 "t": "Bones of the Shoulder (Pectoral girdle) girdles Bones of the Upper extremities",
 "k": "theoretical",
 "id": "01f83174a485",
-"x": "2bc87bffa0c4"
+"x": "2bc87bffa0c4",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Structure of the Thoracic cage (Sternum ,Ribs, Costal Cartilages)",
 "k": "practical",
 "id": "02ab5746e310",
-"x": "9a5e436549e0"
+"x": "9a5e436549e0",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "",
 "t": "Frontal Bone, Parietal bones",
 "k": "practical",
 "id": "0713aac3a47f",
-"x": "17f731fc28e8"
+"x": "17f731fc28e8",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
@@ -53,70 +65,110 @@
 "t": "General Characteristics of a Vertebra",
 "k": "practical",
 "id": "1a3a34364776",
-"x": "3852eb2976a6"
+"x": "3852eb2976a6",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Basic Structures: Bone, Cartilage, Blood Vessels, Lymphatic System",
 "k": "theoretical",
 "id": "1ec1fa7d6cdd",
-"x": "68d0558d8240"
+"x": "68d0558d8240",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "",
 "t": "Basic Structures: Nervous System, Mucous Membranes, Serous Membranes",
 "k": "theoretical",
 "id": "214b06858861",
-"x": "496998d31c77"
+"x": "496998d31c77",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "",
 "t": "Major arteries, veins and nerves of thorax",
 "k": "practical",
 "id": "3570a9746c82",
-"x": "3a961917ef3e"
+"x": "3a961917ef3e",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "",
 "t": "Basic Structures: Skin, Fasciae, Muscle, Joints, Ligament, Bursae",
 "k": "theoretical",
 "id": "3cdd377bf245",
-"x": "e4d21213febe"
+"x": "e4d21213febe",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Bones of the Upper extremities",
 "k": "practical",
 "id": "3dae7cddcdad",
-"x": "c57c86efe713"
+"x": "c57c86efe713",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Sphenoid bone",
 "k": "practical",
 "id": "4451ffeb4d36",
-"x": "e60509388e98"
+"x": "e60509388e98",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "",
 "t": "Ethmoid bone",
 "k": "practical",
 "id": "49594996fedf",
-"x": "9280f3d182c2"
+"x": "9280f3d182c2",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "",
 "t": "lung",
 "k": "practical",
 "id": "4ff459b768e5",
-"x": "63803d091de3"
+"x": "63803d091de3",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "",
 "t": "Temporal bones",
 "k": "practical",
 "id": "6355151342a2",
-"x": "4956fbb28674"
+"x": "4956fbb28674",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
@@ -137,35 +189,55 @@
 "t": "Nasal bones ,Lacrimal bones, Vomer,Palatine bones,Inferior conchae",
 "k": "practical",
 "id": "773bd458cf78",
-"x": "27fa83b38d32"
+"x": "27fa83b38d32",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Skeletal system of the body: Skull : Facial Bones",
 "k": "theoretical",
 "id": "783552347fba",
-"x": "f885cbce7f4a"
+"x": "f885cbce7f4a",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Thoracic cavity: Mediastinum, Pleurae, Trachea, Bronchi, Lungs",
 "k": "theoretical",
 "id": "7a556c7a8ac2",
-"x": "1074bef3f215"
+"x": "1074bef3f215",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "",
 "t": "Cranial cavity",
 "k": "practical",
 "id": "7d0b092cbdb6",
-"x": "0f2797f93283"
+"x": "0f2797f93283",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "",
 "t": "Thoracic cavity (Mediastinum, Pleurae, Trachea, Bronchi)",
 "k": "practical",
 "id": "7d987d849373",
-"x": "be12c06091ff"
+"x": "be12c06091ff",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
@@ -179,7 +251,11 @@
 "t": "The Vertebral Column",
 "k": "theoretical",
 "id": "858aad216dfc",
-"x": "6aa085509450"
+"x": "6aa085509450",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
@@ -193,105 +269,165 @@
 "t": "Skeletal system of the body: Skull :Cranial Bones",
 "k": "theoretical",
 "id": "8ab76a3449b4",
-"x": "caffb370736e"
+"x": "caffb370736e",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Structure of the Thoracic Wall Joints of the Chest Wall Suprapleural Membrane Diaphragm Surface Anatomy",
 "k": "theoretical",
 "id": "954eeac5111c",
-"x": "e03d1a67dd8b"
+"x": "e03d1a67dd8b",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Pericardium, Heart, Large arteries, veins and nerves of thorax",
 "k": "theoretical",
 "id": "9730a18fb2ea",
-"x": "5066da970c1e"
+"x": "5066da970c1e",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "",
 "t": "External Views of the Skull",
 "k": "theoretical",
 "id": "a3d123c010dd",
-"x": "19950abe4344"
+"x": "19950abe4344",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Zygomatic bones,Maxillae",
 "k": "practical",
 "id": "a843b2914611",
-"x": "6c605d497aef"
+"x": "6c605d497aef",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Bones of the Pelvic girdle Bones of the Lower extremities",
 "k": "theoretical",
 "id": "aaa7c415924e",
-"x": "c8232cad81fa"
+"x": "c8232cad81fa",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Major Foramina and Fissures locations and structures pass through the skull",
 "k": "practical",
 "id": "b123106135d6",
-"x": "e6f21e6ee3b0"
+"x": "e6f21e6ee3b0",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Bones of the Shoulder (Pectoral girdle) girdles",
 "k": "practical",
 "id": "b705e72fb60e",
-"x": "531cb5e87792"
+"x": "531cb5e87792",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Basic structures part 2 (bone,Cartilage, Blood Vessels, Lymphatic System) and classification of human skeleton",
 "k": "practical",
 "id": "bd03197a03ae",
-"x": "b0743dd0c37f"
+"x": "b0743dd0c37f",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "",
 "t": "Vertebral column",
 "k": "practical",
 "id": "bd52e0b3290d",
-"x": "8952053ce71a"
+"x": "8952053ce71a",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "The Cranial Cavity Major Foramina and Fissures locations and structures pass through Neonatal Skull",
 "k": "theoretical",
 "id": "be68ad3e5b70",
-"x": "02e9734af395"
+"x": "02e9734af395",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "",
 "t": "External Views of the Skull",
 "k": "practical",
 "id": "c09c31dc00fd",
-"x": "c046a57e514e"
+"x": "c046a57e514e",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Bones of the Pelvic girdle",
 "k": "practical",
 "id": "c693eaad9d4b",
-"x": "e76f54c6a87a"
+"x": "e76f54c6a87a",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
 "t": "Skeleton of the Orbital Region, Openings into the Orbital Cavity Skeleton of the External Nose, nasal cavity, Paranasal Sinuses Auditory ossicles Hyoid bone",
 "k": "theoretical",
 "id": "c6b02bf6de28",
-"x": "ba642e2591e9"
+"x": "ba642e2591e9",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "",
 "t": "Bones of the Lower extremities",
 "k": "practical",
 "id": "d3b6e56b0707",
-"x": "a6c99a852658"
+"x": "a6c99a852658",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "",
@@ -305,28 +441,44 @@
 "t": "Introduction to anatomy",
 "k": "practical",
 "id": "df1e4dd3b3d3",
-"x": "751d0da84cb2"
+"x": "751d0da84cb2",
+"L": [
+"anatomy-physiology",
+0
+]
 },
 {
 "w": "",
 "t": "Auditory ossicles , Hyoid bone",
 "k": "practical",
 "id": "e1a294e9e007",
-"x": "6c4c6d6c19f7"
+"x": "6c4c6d6c19f7",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "",
 "t": "Occipital bone",
 "k": "practical",
 "id": "eca0836d945a",
-"x": "1a5913e77b4c"
+"x": "1a5913e77b4c",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "",
 "t": "Basic structures part 3(Nervous System, Mucous Membranes, Serous Membranes)",
 "k": "practical",
 "id": "ed6afc39199d",
-"x": "4e1e75fc4665"
+"x": "4e1e75fc4665",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "",
@@ -340,7 +492,21 @@
 "t": "Basic structures part 1 (Skin, Fasciae, Muscle, Joints, Ligament, Bursae)",
 "k": "practical",
 "id": "fe7172217294",
-"x": "96a024dd8805"
+"x": "96a024dd8805",
+"L": [
+"anatomy-physiology",
+3
+]
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
+},
+{
+"id": "histology",
+"title": "علم الأنسجة"
 }
 ]
 },
@@ -361,14 +527,22 @@
 "t": "Buffer-pH and Acid-Base Balance",
 "k": "theoretical",
 "id": "057927882506",
-"x": "2037b112ab79"
+"x": "2037b112ab79",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
 "t": "Aliphatic Hydrocarbons",
 "k": "practical",
 "id": "077ec88af20e",
-"x": "8cc75b25c301"
+"x": "8cc75b25c301",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "",
@@ -382,7 +556,11 @@
 "t": "Nucleic Acids",
 "k": "theoretical",
 "id": "159838e83866",
-"x": "217483804e21"
+"x": "217483804e21",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
@@ -410,14 +588,22 @@
 "t": "Aromatic hydrocarbons, part 2",
 "k": "practical",
 "id": "2bbc5765bbf1",
-"x": "0cfa55e5ecd7"
+"x": "0cfa55e5ecd7",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "",
 "t": "Carboxylic Acids reactions part 1",
 "k": "practical",
 "id": "2cb89d4d0fd1",
-"x": "ba1d00963991"
+"x": "ba1d00963991",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
@@ -438,7 +624,11 @@
 "t": "Aromatic hydrocarbons, part 1",
 "k": "practical",
 "id": "31daecb32667",
-"x": "b780e24134c1"
+"x": "b780e24134c1",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "",
@@ -459,7 +649,11 @@
 "t": "concentration, preparation of solutions",
 "k": "theoretical",
 "id": "4883a3ac8970",
-"x": "30d1cb54d55c"
+"x": "30d1cb54d55c",
+"L": [
+"medical-chemistry-lab",
+3
+]
 },
 {
 "w": "",
@@ -473,21 +667,33 @@
 "t": "Aromatic compounds in Nature",
 "k": "theoretical",
 "id": "4c7370aad834",
-"x": "a11521d3ad03"
+"x": "a11521d3ad03",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "",
 "t": "Aldehydes and ketones",
 "k": "theoretical",
 "id": "51b00329ca42",
-"x": "5be4c03b9152"
+"x": "5be4c03b9152",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "",
 "t": "Carboxylic Acids And Their Derivatives , part 1",
 "k": "theoretical",
 "id": "56d9a3306263",
-"x": "75bcffc648b4"
+"x": "75bcffc648b4",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
@@ -501,7 +707,11 @@
 "t": "Dioxy and ribo Nucliec acids",
 "k": "theoretical",
 "id": "61c828dc8383",
-"x": "1cdc0817931c"
+"x": "1cdc0817931c",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
@@ -529,7 +739,11 @@
 "t": "Carboxylic Acids And Their Derivatives , part 2",
 "k": "theoretical",
 "id": "6f2c28efa78d",
-"x": "991c82e4d2d0"
+"x": "991c82e4d2d0",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
@@ -571,7 +785,11 @@
 "t": "Carboxylic Acids reactions part 2",
 "k": "practical",
 "id": "8e4229695d68",
-"x": "230e41cf4349"
+"x": "230e41cf4349",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
@@ -634,28 +852,44 @@
 "t": "Aromatic compounds",
 "k": "theoretical",
 "id": "acbc552ee900",
-"x": "df260113520d"
+"x": "df260113520d",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "",
 "t": "Action of Strong Base and Acids",
 "k": "practical",
 "id": "b6d49e8de5d7",
-"x": "70079e91405b"
+"x": "70079e91405b",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
 "t": "Titration",
 "k": "practical",
 "id": "b76fb41ba10c",
-"x": "c7e0e3062664"
+"x": "c7e0e3062664",
+"L": [
+"medical-chemistry-lab",
+3
+]
 },
 {
 "w": "",
 "t": "Alcohols, Phenols, Ethers and Thiols (preparation, reactions)",
 "k": "theoretical",
 "id": "b77e018c5f0c",
-"x": "efcbb118be35"
+"x": "efcbb118be35",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "",
@@ -732,14 +966,22 @@
 "t": "acid-base balance and blood pH",
 "k": "theoretical",
 "id": "ec0f937eefa8",
-"x": "607027faf491"
+"x": "607027faf491",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
 "t": "Amino acids reactions",
 "k": "practical",
 "id": "edf0bd6d6320",
-"x": "c858ad15bee0"
+"x": "c858ad15bee0",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
@@ -753,7 +995,11 @@
 "t": "Aldehydes and ketones",
 "k": "practical",
 "id": "f7fe0b5de505",
-"x": "3e119af56aba"
+"x": "3e119af56aba",
+"L": [
+"env-chemistry",
+5
+]
 },
 {
 "w": "",
@@ -767,14 +1013,32 @@
 "t": "Amino acids Effects of protein on oral health",
 "k": "theoretical",
 "id": "fe4a497f2cee",
-"x": "ceeb8285715b"
+"x": "ceeb8285715b",
+"L": [
+"medical-chemistry-lab",
+5
+]
 },
 {
 "w": "",
 "t": "Acid, Base and Salt",
 "k": "theoretical",
 "id": "fffe247575d4",
-"x": "966bf376685b"
+"x": "966bf376685b",
+"L": [
+"medical-chemistry-lab",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "medical-chemistry-lab",
+"title": "الكيمياء الطبية (التحليل النوعي والحجمي)"
+},
+{
+"id": "env-chemistry",
+"title": "الكيمياء (لطلبة الهندسة البيئية)"
 }
 ]
 },

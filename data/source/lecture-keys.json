@@ -1778,57 +1778,112 @@
   [
    "forces on and in the body",
    "laboratory tools",
-   "friction"
+   "friction",
+   "مفاهيم العامة",
+   "terminology, modeling and measurement",
+   "physics of the body",
+   "القوى"
   ],
   [
    "skeleton",
    "pendulum",
-   "hook"
+   "hook",
+   "الهيكل",
+   "bone"
   ],
   [
    "heat & cold",
-   "heat and cold"
+   "heat and cold",
+   "الحرارة",
+   "thermography",
+   "heat therapy",
+   "cryo"
   ],
   [
    "energy, work and power",
    "pressure in body",
-   "blood pressure"
+   "blood pressure",
+   "الضغط",
+   "الشغل",
+   "energy, work",
+   "pressure"
   ],
   [
-   "lungs and breathing"
+   "lungs and breathing",
+   "التنفس",
+   "الرئتين",
+   "lung"
   ],
   [
    "cardiovascular",
-   "viscosity"
+   "viscosity",
+   "القلب",
+   "الدوران",
+   "الانتشار والريولوجيا",
+   "الريولوجيا",
+   "blood flow",
+   "bernoulli"
   ],
   [
-   "urinary"
+   "urinary",
+   "البولي"
   ],
   [
-   "electricity within the body"
+   "electricity within the body",
+   "الكهربائي",
+   "تخطيط القلب",
+   "تخطيط الدماغ",
+   "أجهزة تنظيم ضربات القلب",
+   "electrical signals",
+   "electricity",
+   "magnetism"
   ],
   [
    "sound in medicine",
    "hearing",
-   "speed of sound"
+   "speed of sound",
+   "الصوت",
+   "السمع",
+   "الأمواج فوق الصوتية",
+   "ultrasound",
+   "sound in"
   ],
   [
    "light in medicine",
    "vision",
    "lens",
-   "laser"
+   "laser",
+   "الضوء",
+   "العين",
+   "الليزر",
+   "light",
+   "the eye"
   ],
   [
    "diagnostic x-rays",
-   "x-ray"
+   "x-ray",
+   "الأشعة السينية",
+   "التصوير المقطعي",
+   "ct scan"
   ],
   [
    "nuclear medicine",
-   "radioisotopes"
+   "radioisotopes",
+   "الطب النووي",
+   "اليود المشع",
+   "النظائر",
+   "الرنين المغناطيسي",
+   "mri",
+   "nuclear magnetic",
+   "nuclear physics"
   ],
   [
    "radiation therapy",
-   "radiation protection"
+   "radiation protection",
+   "العالج الإشعاعي",
+   "العلاج الإشعاعي",
+   "الوقاية من الإشعاع",
+   "radiation"
   ]
  ],
  "anatomy-physiology": [
@@ -1841,20 +1896,31 @@
    "الاتجاهات التشريحية",
    "حجرات",
    "التقسيم المناطقي",
-   "الفسلجة البشرية"
+   "الفسلجة البشرية",
+   "المصطلحات التشريحية",
+   "مستويات الجسم",
+   "تجاويفه",
+   "anatomical terminology",
+   "body planes"
   ],
   [
    "chemical level",
    "cell level",
    "membrane transport",
    "كيمياء الخلية",
-   "عضيات الخلية"
+   "عضيات الخلية",
+   "الخلية",
+   "cell"
   ],
   [
    "tissue level",
    "integumentary",
    "الانسجة",
-   "الاغشية"
+   "الاغشية",
+   "الأنواع الأربعة",
+   "الأنسجة",
+   "الجلد",
+   "tissue"
   ],
   [
    "muscular system",
@@ -1863,26 +1929,57 @@
    "الهيكلي",
    "العظمي",
    "الطرف العلوي",
-   "الطرف السفلي"
+   "الطرف السفلي",
+   "المفاصل",
+   "العضالت",
+   "العضلات",
+   "العظام",
+   "اللفافات",
+   "bones",
+   "skull",
+   "thoracic",
+   "vertebra",
+   "pectoral",
+   "upper limb",
+   "lower limb",
+   "joint",
+   "muscle",
+   "pelvi"
   ],
   [
    "central nervous",
    "peripheral nervous",
    "autonomic",
    "الراس و الرقبة",
-   "الرأس والرقبة"
+   "الرأس والرقبة",
+   "الجهاز العصبي",
+   "الدماغ",
+   "الحبل الشوكي",
+   "nervous",
+   "brain",
+   "spinal",
+   "cranial"
   ],
   [
-   "sense and sensory"
+   "sense and sensory",
+   "الحواس",
+   "العين",
+   "الأذن",
+   "the eye",
+   "the ear"
   ],
   [
    "endocrine",
    "blood sugar",
-   "الغدد الصم"
+   "الغدد الصم",
+   "الغدد",
+   "الهرمونات",
+   "تنظيم الأيض",
+   "hormone"
   ],
   [
    "cardiovascular",
-   "heart",
+   "the heart",
    "blood",
    "coagulation",
    "hemoglobin",
@@ -1895,7 +1992,13 @@
    "red blood cell",
    "الدوران",
    "القلب",
-   "الدم"
+   "الدم",
+   "الأوعية",
+   "الجهاز المناعي",
+   "المناعي",
+   "lymph",
+   "artery",
+   "vein"
   ],
   [
    "respiratory",
@@ -1911,7 +2014,17 @@
    "الحوض",
    "الصدر",
    "التناسلي",
-   "المناعة"
+   "المناعة",
+   "أعضاء التنفس",
+   "التنفس",
+   "الهظم",
+   "الكلية",
+   "digest",
+   "kidney",
+   "reproductive",
+   "larynx",
+   "stomach",
+   "liver"
   ]
  ],
  "em-fields": [
@@ -2242,28 +2355,57 @@
  "medical-chemistry-lab": [
   [
    "principals of qualitative",
-   "principles of qualitative"
+   "principles of qualitative",
+   "التحليل النوعي",
+   "الكاتيونات",
+   "qualitative"
   ],
   [
-   "1st and 2nd groups"
+   "1st and 2nd groups",
+   "المجموعة الأولى",
+   "المجموعة الثانية"
   ],
   [
-   "3rd and fifth"
+   "3rd and fifth",
+   "المجموعة الثالثة",
+   "المجموعة الخامسة"
   ],
   [
    "quantitative (volumetric)",
-   "standard substance in titration"
+   "standard substance in titration",
+   "التحليل الحجمي",
+   "التسحيح",
+   "المحاليل",
+   "التركيز",
+   "volumetric",
+   "titration",
+   "solution"
   ],
   [
    "primary standard",
-   "standardize secondary standard substance of hcl"
+   "standardize secondary standard substance of hcl",
+   "المحاليل القياسية",
+   "التخفيف",
+   "الحسابات الكيميائية",
+   "standard solution",
+   "dilution"
   ],
   [
    "naoh",
-   "vinegar"
+   "vinegar",
+   "الأحماض والقواعد",
+   "الحامض",
+   "القاعدة",
+   "المحاليل المنظمة",
+   "acid",
+   "base",
+   "buffer"
   ],
   [
-   "chloride"
+   "chloride",
+   "الترسيب",
+   "الكلوريد",
+   "precipitation"
   ]
  ],
  "engineering-physics": [
@@ -3486,29 +3628,59 @@
    "engineering geology",
    "minerals",
    "rocks and rock",
-   "rocks and minerals"
+   "rocks and minerals",
+   "فروع علم الجيولوجيا",
+   "علاقة الجيولوجيا",
+   "المعادن",
+   "الصخور",
+   "structure of the earth",
+   "mineral",
+   "rock",
+   "historical geology"
   ],
   [
    "plate tectonics",
-   "rock mechanics"
+   "rock mechanics",
+   "structural geology",
+   "folds and faults",
+   "الطيات",
+   "الفوالق",
+   "التكتونية"
   ],
   [
    "earthquakes",
    "volcan",
-   "magma"
+   "magma",
+   "زلازل",
+   "براكين",
+   "earthquake",
+   "volcano"
   ],
   [
    "weathering",
    "soils, and erosion",
-   "water resources"
+   "water resources",
+   "التجوية",
+   "التربة",
+   "soil mechanics",
+   "water supply",
+   "المياه الجوفية"
   ],
   [
    "hydrologic hazards",
-   "flood"
+   "flood",
+   "الفيضان",
+   "dams",
+   "reservoirs",
+   "tunnels"
   ],
   [
    "energy and the environment",
-   "waste management and geology"
+   "waste management and geology",
+   "الخرائط",
+   "contour",
+   "building materials",
+   "maps"
   ]
  ],
  "building-materials": [
@@ -3706,7 +3878,11 @@
    "desktop components",
    "keyboard",
    "windows",
-   "control panal"
+   "control panal",
+   "introduction to computer",
+   "hardware",
+   "مكونات الحاسوب",
+   "مقدمة في الحاسوب"
   ],
   [
    "software types",
@@ -3715,15 +3891,29 @@
    "central process unit",
    "storage",
    "ssps",
-   "spss"
+   "spss",
+   "software",
+   "نظام التشغيل",
+   "windows",
+   "visual basic",
+   "البرمجيات"
   ],
   [
    "computer networks",
    "الانترنت",
-   "البريد الالكتروني"
+   "البريد الالكتروني",
+   "network",
+   "الشبكات",
+   "الإنترنت",
+   "internet",
+   "email"
   ],
   [
-   "اخالقيات الحاسوب"
+   "اخالقيات الحاسوب",
+   "أمن المعلومات",
+   "security",
+   "virus",
+   "الفيروسات"
   ],
   [
    "microsoft office",
@@ -3747,7 +3937,18 @@
    "microsoft word",
    "access",
    "power point",
-   "اكسل"
+   "اكسل",
+   "word",
+   "powerpoint",
+   "الإدراج",
+   "insert",
+   "الدوال",
+   "review and view",
+   "المراجعة والعرض",
+   "تخطيط الصفحة",
+   "developer",
+   "المطور",
+   "office"
   ]
  ],
  "english": [
@@ -3757,7 +3958,13 @@
    "there is",
    "some and any",
    "count and un count",
-   "can/can"
+   "can/can",
+   "parts of speech",
+   "noun",
+   "pronoun",
+   "adjective",
+   "preposition",
+   "article"
   ],
   [
    "present simple",
@@ -3765,7 +3972,12 @@
    "present continuous",
    "future plan",
    "present perfect",
-   "was/were"
+   "was/were",
+   "tense",
+   "verb",
+   "modal",
+   "passive",
+   "conditional"
   ],
   [
    "reading texts",
@@ -3786,7 +3998,12 @@
    "تعريف المحاسبة",
    "المحاسبة كمهنة",
    "مفهوم المحاسبة",
-   "الفروض والمبادئ"
+   "الفروض والمبادئ",
+   "writing",
+   "essay",
+   "paragraph",
+   "reading",
+   "listening"
   ]
  ],
  "medical-bacteriology": [
@@ -3797,13 +4014,21 @@
    "فسفة الاحياء",
    "microbiology",
    "introduction",
-   "البكتريا"
+   "البكتريا",
+   "تصنيف الأحياء المجهرية",
+   "بنية البكتيريا",
+   "صبغة غرام",
+   "bacteria structure",
+   "gram stain"
   ],
   [
    "sterilization",
    "desinfection",
    "مبادئ السالمة",
-   "السلامة العامة"
+   "السلامة العامة",
+   "التعقيم",
+   "التطهير",
+   "disinfect"
   ],
   [
    "culturing",
@@ -3815,7 +4040,11 @@
    "culturing",
    "collection",
    "examination",
-   "التحضير"
+   "التحضير",
+   "الأوساط الزرعية",
+   "النمو",
+   "culture media",
+   "growth"
   ],
   [
    "physiology",
@@ -3826,30 +4055,50 @@
    "biochemistry",
    "separation techniques",
    "cell homogenisation",
-   "monitoring"
+   "monitoring",
+   "فسلجة البكتيريا",
+   "وراثة البكتيريا",
+   "bacterial genetics"
   ],
   [
    "virulence",
    "pathogenesis",
    "chemotherapy",
    "antibiotic",
-   "الحساسية للمضادات"
+   "الحساسية للمضادات",
+   "المضادات الحيوية",
+   "الضراوة",
+   "الإمراضية"
   ],
   [
    "gram positive cocci",
    "staphylococcus",
-   "streptococcus"
+   "streptococcus",
+   "البكتيريا موجبة غرام",
+   "المكورات",
+   "staphylococ",
+   "streptococ",
+   "gram positive"
   ],
   [
    "spore forming",
    "mycobacteriu",
-   "mycobacterium"
+   "mycobacterium",
+   "العصيات",
+   "المتفطرات",
+   "السل",
+   "bacillus",
+   "clostridium",
+   "mycobacter"
   ],
   [
    "neisseria",
    "haemophilus",
    "bordetella",
-   "brucella"
+   "brucella",
+   "البكتيريا سالبة غرام",
+   "النيسرية",
+   "gram negative"
   ],
   [
    "escherichia",
@@ -3869,20 +4118,31 @@
    "الطرق المختبرية",
    "الدم",
    "تشخيص الامراض المعدية",
-   "المسبب"
+   "المسبب",
+   "المعويات",
+   "السالمونيلا",
+   "الإشريكية",
+   "enterobacter",
+   "e. coli"
   ],
   [
    "pseudomonads",
    "acinetobacter",
    "vibrio",
    "campylobacter",
-   "helicobacter"
+   "helicobacter",
+   "الزائفة",
+   "الضمات",
+   "pseudomonas"
   ],
   [
    "chlamydia",
    "spirochetes",
    "mycoplasma",
-   "rickettsia"
+   "rickettsia",
+   "المتدثرات",
+   "اللولبيات",
+   "treponema"
   ]
  ],
  "immunology": [
@@ -3928,29 +4188,50 @@
    "تصنيف الفايروسات",
    "تكاثر الفايروسات",
    "الإمراضية",
-   "الفايروسات"
+   "الفايروسات",
+   "الفيروسات",
+   "الفيروسي",
+   "التضاعف الفيروسي",
+   "virus",
+   "viral replication"
   ],
   [
    "الكلب",
    "الكورونا",
-   "الأنفلونزا"
+   "الأنفلونزا",
+   "الإنفلونزا",
+   "influenza",
+   "corona",
+   "rabies"
   ],
   [
    "الهيبربس",
    "الكبد الفايروسي",
    "اليدز",
-   "المعوية"
+   "المعوية",
+   "الحمض النووي dna",
+   "التهاب الكبد",
+   "الهربس",
+   "hepatitis",
+   "herpes",
+   "hiv"
   ],
   [
    "المسرطنة",
    "التشخيص السريع",
    "اللقاحات",
-   "المضادات الفايروسية"
+   "المضادات الفايروسية",
+   "الأدوية المضادة للفيروسات",
+   "antiviral",
+   "vaccine"
   ],
   [
    "علم الفطريات",
    "الخمائر",
-   "تكاثر الفطريات"
+   "تكاثر الفطريات",
+   "الفطريات",
+   "fung",
+   "yeast"
   ],
   [
    "الانتهازية",
@@ -3959,7 +4240,11 @@
    "السطحية",
    "الجلدية",
    "تحت الجلدية",
-   "الخيطية"
+   "الخيطية",
+   "الفطريات الجلدية",
+   "الفطريات الجهازية",
+   "mycos",
+   "candida"
   ]
  ],
  "hematology": [
@@ -4033,17 +4318,35 @@
    "بنية الخلية",
    "مفهوم وتصنيفات",
    "الظهارية",
-   "الغدية"
+   "الغدية",
+   "الخلية",
+   "الأنسجة الأساسية",
+   "الظهاري",
+   "الضام",
+   "الرابط",
+   "الغضروف",
+   "العظام",
+   "cells, basic tissue",
+   "basic tissue",
+   "epithelial",
+   "connective",
+   "cartilage",
+   "bone"
   ],
   [
    "الدم",
    "المكون للدم",
-   "نخاع العظام"
+   "نخاع العظام",
+   "خلايا الدم",
+   "blood",
+   "bone marrow"
   ],
   [
    "العضلي",
    "العصبية",
-   "العصبي"
+   "العصبي",
+   "muscle",
+   "nerv"
   ],
   [
    "الدوران",
@@ -4052,14 +4355,27 @@
    "الحس",
    "الجلد",
    "اللمفاوي",
-   "الليمفاوية"
+   "الليمفاوية",
+   "الغدد",
+   "circulatory",
+   "endocrine",
+   "skin",
+   "lymph"
   ],
   [
    "التنفسي",
    "الهضمي",
    "البولي",
    "تجويف الفم",
-   "الغدد الملحقة"
+   "الغدد الملحقة",
+   "respiratory",
+   "larynx",
+   "trachea",
+   "lung",
+   "digestive",
+   "urinary",
+   "kidney",
+   "oral"
   ]
  ],
  "histopathology": [
@@ -4133,7 +4449,12 @@
    "فحوصات",
    "الترسيب",
    "الايونات",
-   "تقنيات عزل"
+   "تقنيات عزل",
+   "الكيمياء الحياتية",
+   "الماء والأس الهيدروجيني",
+   "ما تدرسه",
+   "biochemistry",
+   "water and ph"
   ],
   [
    "الكربوهيدرات",
@@ -4142,7 +4463,15 @@
    "تحليل",
    "تصنيف",
    "تكسير",
-   "تشخيص"
+   "تشخيص",
+   "التحلل السكري",
+   "دورة حمض الستريك",
+   "الفسفرة التأكسدية",
+   "السكريات",
+   "carbohydrate",
+   "glycolysis",
+   "citric acid",
+   "krebs"
   ],
   [
    "البروتينات",
@@ -4150,26 +4479,47 @@
    "برادفورد",
    "عازلة للكهر",
    "الميوجلوبين",
-   "بروتينات"
+   "بروتينات",
+   "الأحماض الأمينية",
+   "البروتين",
+   "الببتيدية",
+   "النهايتين",
+   "الإنزيمات",
+   "amino acid",
+   "protein",
+   "peptide",
+   "enzyme"
   ],
   [
    "الدهون",
    "مستحلب",
    "اليود",
    "الحموضة",
-   "تفاعالت"
+   "تفاعالت",
+   "الأحماض الدهنية",
+   "lipid",
+   "fatty acid",
+   "cholesterol"
   ],
   [
    "النيوكليوتيدات",
    "البيورين",
    "المعادن",
    "الهرمونات",
-   "المستقبالت"
+   "المستقبالت",
+   "الغدد الصماء",
+   "الأحماض النووية",
+   "hormone",
+   "nucleotide",
+   "nucleic"
   ],
   [
    "الفيتامينات",
    "الغذائية",
-   "الطب الوقائي"
+   "الطب الوقائي",
+   "التغذية",
+   "vitamin",
+   "nutrition"
   ]
  ],
  "clinical-enzymology": [
@@ -4474,34 +4824,62 @@
    "التتور",
    "المفا يم",
    "مقدمة في الإدارة",
-   "تطور الفكر"
+   "تطور الفكر",
+   "introduction to human resource",
+   "management trends"
   ],
   [
    "الوظائف الادارية",
    "وظائف المنشاة",
    "التختيت",
-   "التخطيط"
+   "التخطيط",
+   "planning",
+   "h. r. function"
   ],
   [
-   "اتخاذ القرار"
+   "اتخاذ القرار",
+   "القرار",
+   "decision"
   ],
   [
    "التنظيم",
    "الهيكل",
-   "المستويات الادارية"
+   "المستويات الادارية",
+   "الصلاحية",
+   "الصالحية",
+   "المسؤولية",
+   "المركزية",
+   "job analysis",
+   "job evaluation",
+   "organiz"
   ],
   [
    "القيادة",
    "التحكم",
    "الرقابة",
    "البيئة",
-   "العوامل الاقتصادية"
+   "العوامل الاقتصادية",
+   "الاتصالات",
+   "الحاجات",
+   "الحوافز",
+   "الدوافع",
+   "leadership",
+   "motivation",
+   "performance appraisal",
+   "communication"
   ],
   [
    "إدارة الوقت",
    "إدارة الجودة",
    "ثقافة المنظمة",
-   "إدارة التغيير"
+   "إدارة التغيير",
+   "الجودة",
+   "التغيير",
+   "quality",
+   "change",
+   "training and development",
+   "succession",
+   "health and safety"
   ]
  ],
  "arabic": [
@@ -4804,7 +5182,13 @@
    "geometric applications",
    "engineering operations",
    "engineering process",
-   "introducing of engineering drawing"
+   "introducing of engineering drawing",
+   "handwriting",
+   "lettering",
+   "lines",
+   "geometric",
+   "تناسق الخطوط",
+   "الخط الهندسي"
   ],
   [
    "three downfalls",
@@ -4816,7 +5200,12 @@
    "cut projections",
    "isometric",
    "lost site",
-   "geometric dimensions"
+   "geometric dimensions",
+   "projection",
+   "sectional view",
+   "المساقط",
+   "المنظور",
+   "القطاعات"
   ],
   [
    "introduction to autodesk",
@@ -4826,7 +5215,12 @@
    "basic drawing",
    "rectangle",
    "circle, arc",
-   "creating a simple"
+   "creating a simple",
+   "introduction to the autocad",
+   "autocad",
+   "workspace",
+   "draw command",
+   "drawing tool"
   ],
   [
    "drawing precision",
@@ -4835,19 +5229,26 @@
    "modify tools",
    "advanced editing",
    "advanced object",
-   "trimming"
+   "trimming",
+   "modify command",
+   "modify"
   ],
   [
    "dimension",
    "annotation",
-   "hatching"
+   "hatching",
+   "text style",
+   "hatch"
   ],
   [
    "3d modeling",
    "convert 2d",
    "solid editing",
    "printing",
-   "exercises drawing"
+   "exercises drawing",
+   "3d",
+   "print",
+   "plot"
   ]
  ],
  "engineering-workshops": [
@@ -5002,30 +5403,55 @@
  "medical-biology": [
   [
    "medical biology",
-   "microscope"
+   "microscope",
+   "المجهر",
+   "نظرية الخلية"
   ],
   [
    "origin of life",
-   "chemistry of the cell"
+   "chemistry of the cell",
+   "الجزيئات الحيوية",
+   "كيمياء الخلية",
+   "biomolecule"
   ],
   [
    "cell structures",
    "plasma membrane",
-   "transport mechanism"
+   "transport mechanism",
+   "بدائيات النوى",
+   "حقيقيات النوى",
+   "الأغشية الخلوية",
+   "الغشاء",
+   "prokaryot",
+   "eukaryot",
+   "membrane"
   ],
   [
-   "organelle"
+   "organelle",
+   "العضيات"
   ],
   [
    "cell division",
    "aging",
-   "apoptosis"
+   "apoptosis",
+   "دورة الخلية",
+   "الانقسام",
+   "الموت الخلوي",
+   "الأيض الخلوي",
+   "cell cycle",
+   "mitosis",
+   "meiosis"
   ],
   [
    "genetic information",
    "rna",
    "central dogma",
-   "gene expression"
+   "gene expression",
+   "الوراثة",
+   "الإشارات الخلوية",
+   "genetics",
+   "dna",
+   "heredity"
   ],
   [
    "gene transfer",
@@ -5033,13 +5459,16 @@
    "pcr",
    "electrophoresis",
    "gene therapy",
-   "mutation"
+   "mutation",
+   "الوراثة الجزيئية"
   ],
   [
    "histolog",
    "epithelial tissue",
    "connective tissue",
-   "muscle tissue"
+   "muscle tissue",
+   "الأنسجة",
+   "tissue"
   ]
  ],
  "media-discourse-language": [

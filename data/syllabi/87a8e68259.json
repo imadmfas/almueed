@@ -83,7 +83,7 @@
 "x": "a23dc84a0091",
 "L": [
 "computer",
-1
+2
 ]
 },
 {
@@ -824,7 +824,7 @@
 "x": "335f0171d672",
 "L": [
 "english",
-1
+2
 ]
 },
 {
@@ -890,7 +890,7 @@
 "x": "424da8770776",
 "L": [
 "english",
-1
+2
 ]
 },
 {
@@ -1164,7 +1164,7 @@
 "id": "cfa0e7beb59b",
 "x": "ef19e3dc1667",
 "L": [
-"env-microbiology",
+"medical-bacteriology",
 1
 ]
 },
@@ -1259,8 +1259,8 @@
 "id": "837fa4688097",
 "x": "d693ab93bea6",
 "L": [
-"env-microbiology",
-3
+"medical-bacteriology",
+0
 ]
 },
 {
@@ -1358,8 +1358,8 @@
 "id": "a13c685a8276",
 "x": "6b9abd2233d3",
 "L": [
-"env-microbiology",
-5
+"virology-mycology",
+4
 ]
 },
 {
@@ -1378,6 +1378,14 @@
 {
 "id": "env-microbiology",
 "title": "الأحياء المجهرية البيئية"
+},
+{
+"id": "medical-bacteriology",
+"title": "علم البكتريا الطبية والتشخيصية"
+},
+{
+"id": "virology-mycology",
+"title": "علم الفايروسات والفطريات الطبية"
 }
 ]
 },

@@ -25,7 +25,11 @@
 "t": "Composition Writing",
 "k": "theoretical",
 "id": "e513a2e5e8f1",
-"x": "8532463f7064"
+"x": "8532463f7064",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "12",
@@ -105,21 +109,33 @@
 "t": "Mineral Identification: Physical and Optical Properties",
 "k": "practical",
 "id": "ea629292e008",
-"x": "d87b439944f3"
+"x": "d87b439944f3",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "3",
 "t": "ft Sedimentary Rocks: Formation and Classification ft Metamorphic Rocks: Processes and Types",
 "k": "theoretical",
 "id": "01a28bc88213",
-"x": "6e7f54fcda03"
+"x": "6e7f54fcda03",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "3",
 "t": "Rock Identification: Igneous Rocks",
 "k": "practical",
 "id": "c4e8cc755964",
-"x": "c45d6acebc25"
+"x": "c45d6acebc25",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "4",
@@ -144,7 +160,11 @@
 "t": "Rock Identification: Sedimentary Rocks",
 "k": "practical",
 "id": "787e1548b1ab",
-"x": "6156b57d9a06"
+"x": "6156b57d9a06",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "5",
@@ -172,7 +192,11 @@
 "t": "Rock Identification: Metamorphic Rocks Hand Specimen and Thin Section Analysis",
 "k": "practical",
 "id": "414c1e831185",
-"x": "ac3d530f3a88"
+"x": "ac3d530f3a88",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "7",
@@ -186,7 +210,11 @@
 "t": "ft Geological Maps and Interpretation ft Structural Geology: Folds, Faults, and Unconformities",
 "k": "theoretical",
 "id": "3e897bbe575e",
-"x": "ef084489266f"
+"x": "ef084489266f",
+"L": [
+"engineering-geology",
+1
+]
 },
 {
 "w": "9",
@@ -459,7 +487,7 @@
 "x": "fc721feaf367",
 "L": [
 "engineering-drawing-autocad",
-4
+0
 ]
 },
 {
@@ -467,7 +495,11 @@
 "t": "ft Various exercises for training in drawing types of lines. ft Orthographic Drawing & sketching. ft Bisect a rectangular line. ft Divide the line into several equal lines.+ (Point representation in the binary and triple plane Descriptive geometry)",
 "k": "theoretical",
 "id": "f3bc21dcc80d",
-"x": "5e350fb713af"
+"x": "5e350fb713af",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "4",
@@ -481,7 +513,11 @@
 "t": "ft Draw an arc tangent to two straight lines. ft Draw an arc tangent to an arc and a straight line.+( Representation of the rectilinear case and the special representation of the rectilinear descriptive geometry)",
 "k": "theoretical",
 "id": "728f33496419",
-"x": "a65669da7dbf"
+"x": "a65669da7dbf",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "6",
@@ -531,28 +567,44 @@
 "t": "ft Orthogonal projection.+ Representation of solids in planes (descriptive geometry)",
 "k": "theoretical",
 "id": "700da66846fa",
-"x": "87537fe919d6"
+"x": "87537fe919d6",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "12",
 "t": "ft Projection in the first corner.+ AutoCAD program (basics) descriptive engineering",
 "k": "theoretical",
 "id": "01acbe8b114a",
-"x": "5ff191eb3fd0"
+"x": "5ff191eb3fd0",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "13",
 "t": "ft Projection into the third corner. AutoCAD program (its role in facilitating the representation of shapes) descriptive engineering",
 "k": "theoretical",
 "id": "bea7e90016b0",
-"x": "18eb6456611e"
+"x": "18eb6456611e",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "14",
 "t": "AutoCAD program (the most important commands used in the program theoretically) descriptive geometry",
 "k": "theoretical",
 "id": "d0ef5cde873f",
-"x": "1eab63668916"
+"x": "1eab63668916",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 }
 ],
 "lessons": [

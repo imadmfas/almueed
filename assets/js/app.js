@@ -1,11 +1,12 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797609324';
-import { initShell, settingsView } from './shell.js?v=1797609324';
-import { upgradeIcons, icon, art } from './icons.js?v=1797609324';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797609324';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797609324';
-import { initNational, nationalRoute } from './national.js?v=1797609324';
-import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797609324';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797611033';
+import { initShell, settingsView } from './shell.js?v=1797611033';
+import { upgradeIcons, icon, art } from './icons.js?v=1797611033';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797611033';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797611033';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1797611033';
+import { initNational, nationalRoute } from './national.js?v=1797611033';
+import { initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797611033';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -53,14 +54,19 @@ async function sylView(id) {
   view(`${pagenav(spHref(key), p.department)}<div class="crumbs"><a href="#/universities">الجامعات</a> / ${u ? `<a href="#/u/${u.id}">${esc(p.university)}</a>` : esc(p.university)} / <a href="${spHref(key)}">${esc(p.department)}</a></div>
   <h1>${esc(p.department)}</h1>
   <p>${esc(p.university)} — ${esc(p.college)} · العام الدراسي <bdi class="ltr">${esc(p.year)}</bdi> · ${cnt(p.courses.length, ['مقرر واحد', 'مقرران', 'مقررات', 'مقررًا'])}</p>
+  <section class="panel dl-prog"><h2 style="margin-top:0">منهج القسم كاملًا</h2><p class="meta">ملف واحد يضم مفردات كل المقررات الرسمية، وشروح المعيد المرتبطة بها، وبنك الأسئلة مع مفتاح الإجابات. يُفتح دون اتصال ويُطبع أو يُحفظ PDF.</p><div class="dlbar" id="pdl"></div></section>
   <input type="text" id="cfil" placeholder="ابحث عن مقرر أو موضوع…">
   <div id="clist">${[...groups.entries()].map(([g, cs]) => `<section class="section" data-g><h2>${gTitle(g)}</h2>${cs.map(([c, i]) => `<details class="lecture" data-c="${esc(norm(c.name + ' ' + c.nameEn + ' ' + c.weeks.map(w => w.t).join(' ')))}"><summary><span class="num">${c.weeks.length}</span><bdi>${esc(c.name)}</bdi>${c.lessons ? ' <span class="pill">مشروح</span>' : ''}${c.code ? ` <span class="pill ltr">${esc(c.code)}</span>` : ''}</summary><div class="body">
     ${c.nameEn ? `<p class="meta ltr">${esc(c.nameEn)}</p>` : ''}
     <ol class="weeks">${c.weeks.map(w => `<li><b>الأسبوع ${esc(w.w)}</b>${TRACK[w.k] ? ` <span class="pill">${TRACK[w.k]}</span>` : ''}<div dir="auto">${esc(w.t)}</div></li>`).join('')}</ol>
     ${c.source ? `<p class="meta"><a href="${esc(c.source)}" target="_blank" rel="noopener">الوثيقة الرسمية${c.page ? ` (ص ${esc(c.page)})` : ''}</a></p>` : ''}
-    ${c.lessons ? `<p>${c.lessons.map(l => `<a class="btn small" href="#/course/${l.id}/lectures">${c.lessons.length > 1 ? 'شرح: ' + esc(l.title) : 'الشرح وبنك الأسئلة والاختبار'} ←</a>`).join(' ')}</p>` : ''}
+    <p class="nx-actions"><a class="btn small" href="#/my/c/${p.id}/${c.oid}">${c.lessons ? 'ادرس المقرر وامتحن نفسك' : 'افتح المقرر'} ←</a>${c.lessons ? c.lessons.map(l => `<a class="btn small ghost" href="#/course/${l.id}/lectures">${c.lessons.length > 1 ? 'شرح: ' + esc(l.title) : 'الشرح كاملًا'}</a>`).join('') : ''}</p>
+    <div class="dlbar" data-ci="${i}"></div>
     <p><a href="#/forum">اسأل عن هذا المقرر في المنتدى ←</a></p></div></details>`).join('')}</section>`).join('')}</div>`, 'universities', p.department);
   store.set('lastSyl', { id: p.id, name: `${p.department} — ${p.university}` });
+  // تحميل كل مقرر، وتحميل منهج القسم كاملًا بشروحه وأسئلته
+  document.querySelectorAll('.dlbar[data-ci]').forEach(el => { const c = p.courses[+el.dataset.ci]; bindDownload(el, { build: () => courseHtml(p, c), name: `${c.name} - ${p.department}`, offline: () => [`data/syllabi/${p.id}.json`, ...(c.lessons || []).map(l => `data/courses/${l.id}.json`)] }); });
+  const pdl = document.getElementById('pdl'); if (pdl) bindDownload(pdl, { build: step => programmeHtml(p, (k, n) => step(`${k} من ${n}`)), name: `${p.department} - ${p.university}`, offline: () => [`data/syllabi/${p.id}.json`, ...new Set(p.courses.flatMap(c => (c.lessons || []).map(l => `data/courses/${l.id}.json`)))] });
   const f = document.getElementById('cfil');
   f.oninput = () => { const n = norm(f.value.trim()); document.querySelectorAll('[data-c]').forEach(d => { d.hidden = n && !d.dataset.c.includes(n); if (n && !d.hidden) d.open = true; }); };
 }
@@ -632,8 +638,9 @@ document.getElementById('themeBtn').onclick = () => { const t = document.documen
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', e => { if (store.get('theme', null) == null) applyTheme(e.matches ? 'dark' : 'light'); });
 syncThemeBtn();
 initShell({ icon, art, store, applyTheme, view, pagenav });
-initLearn({ view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, art, pendingTasks, upgrade: upgradeIcons, field: knowledgeField, counters, kmap: knowledgeMap, heroArt, viewKeepHero });
+initLearn({ bindDownload, courseHtml, view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, art, pendingTasks, upgrade: upgradeIcons, field: knowledgeField, counters, kmap: knowledgeMap, heroArt, viewKeepHero });
 initLife({ view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
 initNational({ view, load, pagenav, notFound, store });
+initExport({ load });
 // نرسم الصفحة فورًا، ثم نزامن الحساب في الخلفية ونعيد الرسم إن وصل سجل أحدث
 finishLogin().finally(() => { route(); pullRemote().then(changed => { if (changed) route(); }).catch(() => {}); });
