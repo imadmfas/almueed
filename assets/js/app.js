@@ -1,13 +1,13 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797613605';
-import { initShell, settingsView } from './shell.js?v=1797613605';
-import { upgradeIcons, icon, art } from './icons.js?v=1797613605';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797613605';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797613605';
-import * as ret from './retrieval.js?v=1797613605';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1797613605';
-import { initNational, nationalRoute } from './national.js?v=1797613605';
-import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797613605';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1797615034';
+import { initShell, settingsView } from './shell.js?v=1797615034';
+import { upgradeIcons, icon, art } from './icons.js?v=1797615034';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1797615034';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1797615034';
+import * as ret from './retrieval.js?v=1797615034';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1797615034';
+import { initNational, nationalRoute } from './national.js?v=1797615034';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1797615034';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -594,6 +594,7 @@ function privacyView() {
     <li>«اسأل المعيد» يبحث داخل الشروح في متصفحك، ولا يرسل سؤالك إلى أي خدمة خارجية.</li></ul></section>
   <section class="card section"><h2 style="margin-top:0">حقوقك</h2><ul>
     <li>تصدير سجلك ملفًّا، ومسحه من الجهاز، وحذف نسختك المحفوظة في الحساب، من صفحة <a href="#/progress">تقدمي</a>.</li>
+    <li>للإبلاغ عن مشاركة مسيئة أو خاطئة في المنتدى اضغط «إبلاغ» تحتها، فيصل البلاغ إلى المشرف وحده ولا يظهر اسمك لصاحب المشاركة.</li>
     <li>طلب حذف حسابك أو ما نشرته في المنتدى بمراسلة إدارة المنصة عبر <a href="#/forum">المنتدى</a>.</li></ul></section>
   <section class="card section"><h2 style="margin-top:0">طبيعة المحتوى</h2><ul>
     <li>المفردات الأسبوعية منقولة بنصها من وثائق الجامعات المنشورة، مع رابط كل وثيقة، والمرجع النهائي هو الجامعة وأستاذ المقرر.</li>

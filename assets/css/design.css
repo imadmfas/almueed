@@ -743,3 +743,7 @@ body.nat-focus main#app{padding-bottom:0}
 .covl .cov span{color:var(--fg-muted);font-size:var(--fs-label)}
 .sens-warn{border:1.5px solid var(--c-warn);background:color-mix(in srgb,var(--c-warn) 9%,var(--bg-elev));border-radius:var(--radius-s);padding:10px 14px;margin:10px 0;font-size:var(--fs-label);line-height:1.7}
 .sens-warn b{color:var(--c-warn)}
+/* بلاغات المنتدى */
+.repform{margin-top:10px;gap:6px}
+.repform .choice{display:flex;align-items:center;gap:8px;min-height:40px;cursor:pointer}
+.repform .actions,#reps .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}

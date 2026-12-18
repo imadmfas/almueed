@@ -127,11 +127,11 @@ export async function renderQuestion(el, id) {
   const voteBtns = (type, row) => `<div class="votes"><button data-vote="${type}:${row.id}:1" aria-label="تصويت إيجابي">▲</button><b>${row.score}</b><button data-vote="${type}:${row.id}:-1" aria-label="تصويت سلبي">▼</button></div>`;
   el.innerHTML = `<div class="crumbs"><a href="#/forum">المنتدى</a> / <a href="#/forum?c=${esc(q.course)}">${esc(courseName(q.course))}</a></div>
     <div class="post">${voteBtns('q', q)}<div><h1 style="font-size:1.8rem">${esc(q.title)}</h1><div>${fmt(q.body)}</div>
-    <div class="meta" style="margin-top:8px">${esc(q.author_name)}${badge(q)} · ${when(q.created_at)}${admin || (user && user.id === q.author) ? ` · <a href="#" data-del="questions:${q.id}">حذف السؤال</a>` : ''}</div></div></div>
+    <div class="meta" style="margin-top:8px">${esc(q.author_name)}${badge(q)} · ${when(q.created_at)}${admin || (user && user.id === q.author) ? ` · <a href="#" data-del="questions:${q.id}">حذف السؤال</a>` : ''}${user && user.id !== q.author ? ` · <a href="#" data-rep="q:${q.id}">إبلاغ</a>` : ''}</div><div class="repbox" data-repbox="q:${q.id}"></div></div></div>
     <h2 class="section">${sorted.length} إجابة</h2>
     ${sorted.map(a => `<div class="post ${a.id === q.accepted_answer ? 'accepted' : ''}">${voteBtns('a', a)}<div>${a.id === q.accepted_answer ? '<b style="color:var(--ok)">✔ الإجابة المعتمدة</b><br>' : ''}${fmt(a.body)}
       <div class="meta" style="margin-top:8px">${esc(a.author_name)}${badge(a)} · ${when(a.created_at)}
-      ${user && user.id === q.author && a.id !== q.accepted_answer ? ` · <a href="#" data-accept="${a.id}">اعتمدها إجابة</a>` : ''}${admin || (user && user.id === a.author) ? ` · <a href="#" data-del="answers:${a.id}">حذف</a>` : ''}</div></div></div>`).join('')}
+      ${user && user.id === q.author && a.id !== q.accepted_answer ? ` · <a href="#" data-accept="${a.id}">اعتمدها إجابة</a>` : ''}${admin || (user && user.id === a.author) ? ` · <a href="#" data-del="answers:${a.id}">حذف</a>` : ''}${user && user.id !== a.author ? ` · <a href="#" data-rep="a:${a.id}">إبلاغ</a>` : ''}</div><div class="repbox" data-repbox="a:${a.id}"></div></div></div>`).join('')}
     <div id="auth" class="section"></div><div id="ansWrap"></div>`;
 
   await authBox(el.querySelector('#auth'), user);
@@ -159,6 +159,24 @@ export async function renderQuestion(el, id) {
     if (error) { alert('تعذّر الحذف: ' + error.message); return; }
     if (table === 'questions') location.hash = '#/forum'; else renderQuestion(el, id);
   });
+  el.querySelectorAll('[data-rep]').forEach(a => a.onclick = e => {
+    e.preventDefault();
+    const key = a.dataset.rep, box = el.querySelector(`[data-repbox="${key}"]`);
+    if (box.innerHTML) { box.innerHTML = ''; return; }
+    box.innerHTML = `<form class="form repform"><b>سبب الإبلاغ</b>
+      ${Object.entries(REASONS).map(([k, v], i) => `<label class="choice"><input type="radio" name="reason" value="${k}" ${i ? '' : 'checked'}> ${v}</label>`).join('')}
+      <textarea name="note" rows="2" maxlength="500" placeholder="توضيح اختياري للمشرف" aria-label="توضيح للمشرف"></textarea>
+      <div class="actions"><button class="btn small">أرسل البلاغ</button> <button type="button" class="btn small ghost" data-cancel>إلغاء</button></div><div class="meta" role="status"></div></form>`;
+    box.querySelector('[data-cancel]').onclick = () => { box.innerHTML = ''; };
+    box.querySelector('form').onsubmit = async ev => {
+      ev.preventDefault();
+      const f = ev.target, msg = f.querySelector('[role=status]'), [t, tid] = key.split(':');
+      f.querySelector('button').disabled = true;
+      const { error } = await c.from('reports').insert({ target_type: t, target_id: +tid, question_id: id, reason: f.reason.value, note: f.note.value.trim() || null });
+      if (error && error.code !== '23505') { msg.textContent = 'تعذّر الإرسال: ' + error.message; f.querySelector('button').disabled = false; return; }
+      box.innerHTML = `<p class="meta">${error ? 'أبلغت عن هذا من قبل، وبلاغك عند المشرف.' : 'وصل بلاغك إلى المشرف. شكرًا لك.'}</p>`;
+    };
+  });
   el.querySelectorAll('[data-accept]').forEach(a => a.onclick = async e => {
     e.preventDefault();
     await c.from('questions').update({ accepted_answer: +a.dataset.accept }).eq('id', id);
@@ -174,7 +192,7 @@ export async function renderAdmin(el) {
   const { data, error } = await c.rpc('admin_list_users');
   if (error) { el.innerHTML = `<div class="empty">تعذّر التحميل: ${esc(error.message)}</div>`; return; }
   const roleName = r => r.role === 'admin' ? 'مشرف' : r.role === 'lecturer' ? 'أستاذ موثّق' : 'طالب';
-  el.innerHTML = `<div id="subs"></div><h2 class="section">المستخدمون</h2><p>${data.length} مستخدم. وثّق الأستاذ بعد التأكد من بريده، فتظهر إجاباته بشارة «أستاذ موثّق» وتتقدم على غيرها.</p>` +
+  el.innerHTML = `<div id="reps"></div><div id="subs"></div><h2 class="section">المستخدمون</h2><p>${data.length} مستخدم. وثّق الأستاذ بعد التأكد من بريده، فتظهر إجاباته بشارة «أستاذ موثّق» وتتقدم على غيرها.</p>` +
     data.map(u => `<div class="card" style="margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
       <div><b>${esc(u.display_name)}</b> <span class="pill">${roleName(u)}</span><div class="meta ltr">${esc(u.email)}</div></div>
       ${u.role === 'admin' ? '' : `<button class="btn small ${u.role === 'lecturer' ? 'ghost' : ''}" data-lec="${u.id}:${u.role !== 'lecturer'}">${u.role === 'lecturer' ? 'إلغاء التوثيق' : 'توثيق أستاذ'}</button>`}</div>`).join('');
@@ -184,7 +202,48 @@ export async function renderAdmin(el) {
     if (error) { alert('تعذّر: ' + error.message); return; }
     renderAdmin(el);
   });
+  renderReports(el.querySelector('#reps'));
   renderSubmissionsReview(el.querySelector('#subs'));
+}
+
+/* ---------- بلاغات المنتدى ---------- */
+const REASONS = { abuse: 'إساءة أو كلام غير لائق', spam: 'إعلان أو محتوى مكرر', wrong: 'معلومة علمية خاطئة', privacy: 'نشر بيانات شخصية', other: 'سبب آخر' };
+const REP_STATUS = { open: 'مفتوح', removed: 'حُذف المحتوى', dismissed: 'رُدّ البلاغ' };
+async function renderReports(el) {
+  const c = await sb();
+  const { data, error } = await c.from('reports').select('*').order('status').order('created_at', { ascending: false }).limit(200);
+  if (error) { el.innerHTML = `<div class="empty">تعذّر تحميل البلاغات: ${esc(error.message)}</div>`; return; }
+  const open = data.filter(r => r.status === 'open');
+  // تجميع البلاغات حسب المحتوى المبلّغ عنه
+  const groups = new Map();
+  open.forEach(r => { const k = r.target_type + ':' + r.target_id; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(r); });
+  const texts = {};
+  const qids = [...groups.keys()].filter(k => k[0] === 'q').map(k => +k.slice(2));
+  const aids = [...groups.keys()].filter(k => k[0] === 'a').map(k => +k.slice(2));
+  if (qids.length) (await c.from('questions_view').select('id,title,body,author_name').in('id', qids)).data?.forEach(r => texts['q:' + r.id] = r);
+  if (aids.length) (await c.from('answers_view').select('id,body,author_name').in('id', aids)).data?.forEach(r => texts['a:' + r.id] = r);
+  el.innerHTML = `<h2 class="section">بلاغات المنتدى</h2><p>${open.length ? `${open.length} بلاغ مفتوح على ${groups.size} مشاركة.` : 'لا بلاغات مفتوحة.'}</p>` +
+    [...groups].map(([k, rs]) => { const t = texts[k]; const r0 = rs[0];
+      return `<div class="card" style="margin-bottom:10px"><div class="meta">${k[0] === 'q' ? 'سؤال' : 'إجابة'} · ${rs.length} بلاغ · ${[...new Set(rs.map(r => REASONS[r.reason]))].join('، ')}</div>
+      ${t ? `<p><b>${esc(t.author_name)}:</b> ${esc((t.title ? t.title + ' — ' : '') + t.body).slice(0, 300)}</p>` : '<p class="meta">المحتوى حُذف من قبل.</p>'}
+      ${rs.filter(r => r.note).map(r => `<p class="meta">ملاحظة المبلّغ: ${esc(r.note)}</p>`).join('')}
+      <div class="actions"><a class="btn small ghost" href="#/forum/q/${r0.question_id}">افتح المشاركة</a>
+      ${t ? `<button class="btn small" data-rm="${k}">احذف المحتوى</button>` : ''}<button class="btn small ghost" data-dis="${k}">ردّ البلاغ</button></div></div>`; }).join('') +
+    (data.length > open.length ? `<details><summary>البلاغات المعالجة (${data.length - open.length})</summary>${data.filter(r => r.status !== 'open').map(r => `<div class="meta">${when(r.created_at)} · ${REASONS[r.reason]} · ${REP_STATUS[r.status]}</div>`).join('')}</details>` : '');
+  const close = async (k, status) => {
+    const [t, tid] = k.split(':');
+    const { error } = await c.from('reports').update({ status, handled_at: new Date().toISOString() }).eq('target_type', t).eq('target_id', +tid).eq('status', 'open');
+    if (error) { alert('تعذّر: ' + error.message); return false; } return true;
+  };
+  el.querySelectorAll('[data-rm]').forEach(b => b.onclick = async () => {
+    if (!confirm('حذف المحتوى المبلّغ عنه نهائيًّا؟')) return;
+    const k = b.dataset.rm, [t, tid] = k.split(':');
+    if (!(await close(k, 'removed'))) return;
+    const { error } = await c.from(t === 'q' ? 'questions' : 'answers').delete().eq('id', +tid);
+    if (error) alert('تعذّر الحذف: ' + error.message);
+    renderReports(el);
+  });
+  el.querySelectorAll('[data-dis]').forEach(b => b.onclick = async () => { if (await close(b.dataset.dis, 'dismissed')) renderReports(el); });
 }
 
 /* ---------- رفع المحتوى ---------- */
