@@ -5946,5 +5946,231 @@
    "security enterprise",
    "security application"
   ]
+ ],
+ "pharmacology-1": [
+  [
+   "الحرائك الدوائية",
+   "pharmacokinetic",
+   "routes of drug",
+   "absorption",
+   "distribution",
+   "metabolism",
+   "excretion",
+   "general con"
+  ],
+  [
+   "المستقبل",
+   "الديناميكا الدوائية",
+   "pharmacodynamic",
+   "receptor",
+   "dose-response",
+   "drug interaction"
+  ],
+  [
+   "الجهاز العصبي",
+   "الكوليني",
+   "الأدريناليني",
+   "ans",
+   "autonomic",
+   "cholinergic",
+   "adrenergic"
+  ],
+  [
+   "العالج المضاد",
+   "المضاد للميكروبات",
+   "العلاج المضاد",
+   "antimicrobial",
+   "chemotherapy of infection"
+  ],
+  [
+   "بيتا الكتام",
+   "بيتا لاكتام",
+   "المضادات الحيوية",
+   "تخليق البروتين",
+   "antibiotic",
+   "penicillin",
+   "beta-lactam",
+   "protein synthesis"
+  ],
+  [
+   "الكينولونات",
+   "الفوليك",
+   "المسالك البولية",
+   "المضادة للجراثيم",
+   "quinolone",
+   "sulfonamide"
+  ],
+  [
+   "للفطريات",
+   "لألوالي",
+   "للأوالي",
+   "للديدان",
+   "antifungal",
+   "antiviral",
+   "anthelmintic",
+   "antiprotozoal",
+   "tuberculosis"
+  ]
+ ],
+ "pharmacology-2": [
+  [
+   "الجهاز العصبي .المركزي",
+   "الجهاز العصبي المركزي",
+   "منبهات",
+   "central nervous",
+   "cns"
+  ],
+  [
+   "القلق",
+   "المنومات",
+   "المخدرات العامة",
+   "anxiolytic",
+   "hypnotic",
+   "sedative",
+   "anesthe"
+  ],
+  [
+   "لالكتئاب",
+   "للاكتئاب",
+   "المسكنات",
+   "الأفيونية",
+   "antidepress",
+   "analgesic",
+   "opioid"
+  ],
+  [
+   "التنكسية",
+   "للصرع",
+   "parkinson",
+   "epilep",
+   "antiseizure"
+  ],
+  [
+   "قصور",
+   "نظم القلب",
+   "للذبحة",
+   "heart failure",
+   "arrhythm",
+   "angina"
+  ],
+  [
+   "لضغط الدم",
+   "في الدم",
+   "للدهون",
+   "antihypertens",
+   "hypertension",
+   "anticoagul",
+   "antiplatelet",
+   "lipid"
+  ],
+  [
+   "الجهاز الهضمي",
+   "القيء",
+   "التنفسي",
+   "gastrointestinal",
+   "antiemetic",
+   "peptic",
+   "asthma",
+   "respiratory"
+  ]
+ ],
+ "pharmacology-3": [
+  [
+   "الوطاء",
+   "النخامية",
+   "الدرقية",
+   "pituitary",
+   "hypothalam",
+   "thyroid"
+  ],
+  [
+   "موانع الحمل",
+   "الكظرية",
+   "العظام",
+   "contracept",
+   "corticosteroid",
+   "adrenal",
+   "bone"
+  ],
+  [
+   "السكري",
+   "الإنسولين",
+   "خافضات سكر",
+   "diabetes",
+   "insulin",
+   "hypoglycemic"
+  ],
+  [
+   "للالتهاب",
+   "المفاصل",
+   "النقرس",
+   "nsaid",
+   "anti-inflammatory",
+   "arthritis",
+   "gout"
+  ],
+  [
+   "الكيميائي للسرطان",
+   "السرطان",
+   "cancer",
+   "antineoplastic",
+   "anticancer"
+  ]
+ ],
+ "industrial-pharmacy-1": [
+  [
+   "المعالجة الصيدالنية",
+   "المعالجة الصيدلانية",
+   "المزج"
+  ],
+  [
+   "الطحن",
+   "المطاحن"
+  ],
+  [
+   "التجفيف",
+   "المجففات",
+   "السيكرومترية"
+  ],
+  [
+   "الترويق",
+   "الترشيح",
+   "المرش"
+  ],
+  [
+   "التعقيم"
+  ],
+  [
+   "المنتجات المعقمة",
+   "التطوير",
+   "ضبط الجودة"
+  ]
+ ],
+ "industrial-pharmacy-2": [
+  [
+   "المساحيق",
+   "الحبيبات",
+   "التحبيب"
+  ],
+  [
+   "الكبسول"
+  ],
+  [
+   "الأقراص",
+   "سواغات",
+   "الكبس"
+  ],
+  [
+   "فحص الأقراص",
+   "تغليف",
+   "التصنيع المستمر"
+  ],
+  [
+   "محور التحرر",
+   "محورة التحرر"
+  ],
+  [
+   "ثباتية"
+  ]
  ]
 }

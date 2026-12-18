@@ -1,15 +1,15 @@
 {
 "generated": "2026-12-18",
 "totals": {
-"courses": 126,
-"lectures": 960,
-"questions": 2302,
-"words": 69710,
-"brief_lectures": 915,
+"courses": 131,
+"lectures": 991,
+"questions": 2404,
+"words": 72419,
+"brief_lectures": 945,
 "detailed_lectures": 0
 },
 "status": {
-"auto": 126
+"auto": 131
 },
 "courses": {
 "adv-eng-math": {
@@ -1267,6 +1267,40 @@
 "brief": 8,
 "issues": []
 },
+"industrial-pharmacy-1": {
+"status": "auto",
+"lectures": 6,
+"questions": 20,
+"words": 497,
+"cited": 0,
+"depth": [
+94,
+79,
+89,
+61,
+100,
+74
+],
+"brief": 6,
+"issues": []
+},
+"industrial-pharmacy-2": {
+"status": "auto",
+"lectures": 6,
+"questions": 20,
+"words": 511,
+"cited": 0,
+"depth": [
+83,
+68,
+109,
+83,
+92,
+76
+],
+"brief": 6,
+"issues": []
+},
 "industrial-wastewater": {
 "status": "auto",
 "lectures": 7,
@@ -1823,6 +1857,58 @@
 81
 ],
 "brief": 8,
+"issues": []
+},
+"pharmacology-1": {
+"status": "auto",
+"lectures": 7,
+"questions": 22,
+"words": 667,
+"cited": 0,
+"depth": [
+155,
+107,
+100,
+95,
+75,
+60,
+75
+],
+"brief": 6,
+"issues": []
+},
+"pharmacology-2": {
+"status": "auto",
+"lectures": 7,
+"questions": 22,
+"words": 559,
+"cited": 0,
+"depth": [
+67,
+85,
+86,
+79,
+78,
+85,
+79
+],
+"brief": 7,
+"issues": []
+},
+"pharmacology-3": {
+"status": "auto",
+"lectures": 5,
+"questions": 18,
+"words": 475,
+"cited": 0,
+"depth": [
+80,
+85,
+99,
+100,
+111
+],
+"brief": 5,
 "issues": []
 },
 "pic-microcontrollers": {

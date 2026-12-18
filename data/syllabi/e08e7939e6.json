@@ -8737,7 +8737,11 @@
 "t": "Pharmacology: General concepts",
 "k": "theoretical",
 "id": "34c370755a8d",
-"x": "5f47d134ab38"
+"x": "5f47d134ab38",
+"L": [
+"pharmacology-1",
+0
+]
 },
 {
 "w": "1",
@@ -8751,56 +8755,88 @@
 "t": "Routes of drug administration (Part 1)",
 "k": "practical",
 "id": "eb9a8cfc4f1f",
-"x": "59955a803551"
+"x": "59955a803551",
+"L": [
+"pharmacology-1",
+0
+]
 },
 {
 "w": "2",
 "t": "Pharmacokinetics and pharmacodynamics",
 "k": "theoretical",
 "id": "f96207154994",
-"x": "ccf3b7edea9a"
+"x": "ccf3b7edea9a",
+"L": [
+"pharmacology-1",
+0
+]
 },
 {
 "w": "3",
 "t": "Routes of drug administration (Part 2)",
 "k": "practical",
 "id": "50b950814d78",
-"x": "b48047de12e9"
+"x": "b48047de12e9",
+"L": [
+"pharmacology-1",
+0
+]
 },
 {
 "w": "3",
 "t": "Autonomic nervous system from a pharmacological perspective (including cholinergic agonist and antagonist)",
 "k": "theoretical",
 "id": "9bff02ed0c14",
-"x": "99538a94089b"
+"x": "99538a94089b",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "4",
 "t": "Adrenergic agonists",
 "k": "theoretical",
 "id": "8b8f0a46424a",
-"x": "326ac84cdc1a"
+"x": "326ac84cdc1a",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "4",
 "t": "Clinical parameters in drug pharmacokinetics (Part 1)",
 "k": "practical",
 "id": "e2b1a1a6dbb9",
-"x": "20856df239aa"
+"x": "20856df239aa",
+"L": [
+"pharmacology-1",
+0
+]
 },
 {
 "w": "5",
 "t": "Adrenergic antagonists ft Antihypertensive drugs",
 "k": "theoretical",
 "id": "af0ded8e0dc5",
-"x": "03ca949bf9bd"
+"x": "03ca949bf9bd",
+"L": [
+"pharmacology-2",
+5
+]
 },
 {
 "w": "5",
 "t": "Clinical parameters in drug pharmacokinetics (Part 2)",
 "k": "practical",
 "id": "e870ea6c675e",
-"x": "1f9b2d2d80df"
+"x": "1f9b2d2d80df",
+"L": [
+"pharmacology-1",
+0
+]
 },
 {
 "w": "6",
@@ -8814,14 +8850,22 @@
 "t": "(cont.) ft Management of angina and heart failure",
 "k": "theoretical",
 "id": "a563169f9733",
-"x": "4c810e52b32f"
+"x": "4c810e52b32f",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "7",
 "t": "(cont.) ft Management of arrhythmia",
 "k": "theoretical",
 "id": "80639339e998",
-"x": "341ba784db10"
+"x": "341ba784db10",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "7",
@@ -8835,14 +8879,22 @@
 "t": "Cholinergic agonists and antagonists (Physostigmine Vs Curare)",
 "k": "practical",
 "id": "3218b5e8aa37",
-"x": "ffbde0750e1d"
+"x": "ffbde0750e1d",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "8",
 "t": "(cont.) ft Anticoagulants, antiplatelet and anti-hyperlipidemic drugs",
 "k": "theoretical",
 "id": "465515bd1181",
-"x": "2d5e0ee7a77d"
+"x": "2d5e0ee7a77d",
+"L": [
+"pharmacology-2",
+5
+]
 },
 {
 "w": "9",
@@ -8870,14 +8922,22 @@
 "t": "Introduction the pharmacology of CNS drugs, sedative, hypnotics and antiseizures drugs",
 "k": "theoretical",
 "id": "85b462671938",
-"x": "a0df43c9ab59"
+"x": "a0df43c9ab59",
+"L": [
+"pharmacology-2",
+1
+]
 },
 {
 "w": "11",
 "t": "Antipsychotic and antidepressant drugs",
 "k": "theoretical",
 "id": "b4d99c2746ce",
-"x": "b44724f346e9"
+"x": "b44724f346e9",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "11",
@@ -8912,14 +8972,22 @@
 "t": "Drug of abuse and opioid analgesics",
 "k": "theoretical",
 "id": "9057dd88c7e5",
-"x": "f581905be2a7"
+"x": "f581905be2a7",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "14",
 "t": "Managements of diabetes mellitus",
 "k": "theoretical",
 "id": "61bc5d724216",
-"x": "df833d87fce3"
+"x": "df833d87fce3",
+"L": [
+"pharmacology-3",
+2
+]
 },
 {
 "w": "14",
@@ -8940,70 +9008,110 @@
 "t": "The response of human skin to histamine and adrenaline",
 "k": "practical",
 "id": "daf064596f3f",
-"x": "d746fa9222e9"
+"x": "d746fa9222e9",
+"L": [
+"pharmacology-3",
+1
+]
 },
 {
 "w": "16",
 "t": "The response of human skin to histamine and adrenaline",
 "k": "practical",
 "id": "106549066019",
-"x": "0eee942745ab"
+"x": "0eee942745ab",
+"L": [
+"pharmacology-3",
+1
+]
 },
 {
 "w": "16",
 "t": "(Drugs acting on respiratory system (antihistamines and corticosteroids",
 "k": "theoretical",
 "id": "4689056b9c37",
-"x": "cf821cb508fc"
+"x": "cf821cb508fc",
+"L": [
+"pharmacology-3",
+1
+]
 },
 {
 "w": "17",
 "t": "Evaluation of Analgesics",
 "k": "practical",
 "id": "4ae740018342",
-"x": "bc8fdcc3f1f7"
+"x": "bc8fdcc3f1f7",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "17",
 "t": "(cont.) ft Non-steroidal anti-inflammatory drugs (NSAIDs) part 1",
 "k": "theoretical",
 "id": "560cee61c677",
-"x": "ee0e951b41e1"
+"x": "ee0e951b41e1",
+"L": [
+"pharmacology-3",
+3
+]
 },
 {
 "w": "18",
 "t": "Evaluation of analgesics (Opioids)",
 "k": "practical",
 "id": "7015636551ea",
-"x": "9a02d45dfdfc"
+"x": "9a02d45dfdfc",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "18",
 "t": "(cont.) ft Non-steroidal anti-inflammatory drugs (NSAIDs) part2 and Steriods in Den: istry 2",
 "k": "theoretical",
 "id": "f230dd88da8e",
-"x": "004e8eabfaa4"
+"x": "004e8eabfaa4",
+"L": [
+"pharmacology-3",
+3
+]
 },
 {
 "w": "19",
 "t": "(cont.) ft (Chemotherapeutic drugs (Principles of antimicrobial therapy",
 "k": "theoretical",
 "id": "39845e6ec76a",
-"x": "33ca80e013f3"
+"x": "33ca80e013f3",
+"L": [
+"pharmacology-1",
+3
+]
 },
 {
 "w": "19",
 "t": "Evaluation of Anti-inflammatory Drugs",
 "k": "practical",
 "id": "c35feb07259c",
-"x": "48afbd7e7301"
+"x": "48afbd7e7301",
+"L": [
+"pharmacology-3",
+3
+]
 },
 {
 "w": "20",
 "t": "Evaluation of Anti-inflammatory Drugs",
 "k": "practical",
 "id": "390ff618e573",
-"x": "748ac593164c"
+"x": "748ac593164c",
+"L": [
+"pharmacology-3",
+3
+]
 },
 {
 "w": "20",
@@ -9031,7 +9139,11 @@
 "t": "(cont.) ft Protein synthesis inhibitors",
 "k": "theoretical",
 "id": "307a67e2f803",
-"x": "9db9232c6866"
+"x": "9db9232c6866",
+"L": [
+"pharmacology-1",
+4
+]
 },
 {
 "w": "22",
@@ -9045,7 +9157,11 @@
 "t": "(cont.) ft Quinolones, Folic acid antagonists and antimycobacterial",
 "k": "theoretical",
 "id": "811b0c305ce3",
-"x": "3f89dba0f7ea"
+"x": "3f89dba0f7ea",
+"L": [
+"pharmacology-1",
+5
+]
 },
 {
 "w": "23",
@@ -9080,14 +9196,22 @@
 "t": "Antifungal, antiviral and antiprotozoal drugs",
 "k": "theoretical",
 "id": "c434a7f78c6e",
-"x": "61b324ee20c1"
+"x": "61b324ee20c1",
+"L": [
+"pharmacology-1",
+6
+]
 },
 {
 "w": "26",
 "t": "Sex hormone and contraceptive",
 "k": "theoretical",
 "id": "17fa9d417494",
-"x": "11d8212ac016"
+"x": "11d8212ac016",
+"L": [
+"pharmacology-3",
+1
+]
 },
 {
 "w": "26",
@@ -9108,14 +9232,22 @@
 "t": "Thyroid hormones and anti-thyroid drugs",
 "k": "theoretical",
 "id": "ece9183f519d",
-"x": "a2dc8c46bd07"
+"x": "a2dc8c46bd07",
+"L": [
+"pharmacology-3",
+0
+]
 },
 {
 "w": "28",
 "t": "Anticancer drugs Dental Pharmacology: drugs and chemicals used in dental clini",
 "k": "theoretical",
 "id": "972f5815f7ae",
-"x": "bbe49264af40"
+"x": "bbe49264af40",
+"L": [
+"pharmacology-3",
+4
+]
 },
 {
 "w": "28",
@@ -9151,6 +9283,20 @@
 "k": "practical",
 "id": "fc443a49f702",
 "x": "3533d85daa22"
+}
+],
+"lessons": [
+{
+"id": "pharmacology-1",
+"title": "علم الأدوية 1: المبادئ ومضادات الميكروبات"
+},
+{
+"id": "pharmacology-2",
+"title": "علم الأدوية 2: الجهاز العصبي والقلب والدم والهضم والتنفس"
+},
+{
+"id": "pharmacology-3",
+"title": "علم الأدوية 3: الهرمونات والالتهاب والسرطان"
 }
 ]
 },

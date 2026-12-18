@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-18T16:28:20+00:00",
+"generated": "2026-12-18T16:32:53+00:00",
 "rule": "لا يُنشر شرح طبي أو قانوني أو ديني أو رياضي أو تقني قبل الفحص الآلي، والمواد الحساسة لا تُنشر قبل المراجعة الأكاديمية.",
 "items": [
 {
@@ -39,21 +39,6 @@
 "year": "2026-2027",
 "oid": "1bcb304f-902e-5921-abf0-fa8e72dd5033",
 "course": "General Pathology",
-"stage": "3",
-"discipline": "medical",
-"lang": "en",
-"topics": 60,
-"has_explanation": false,
-"sensitive": true,
-"status": "queued"
-},
-{
-"prog": "e08e7939e6",
-"university": "جامعة سهل نينوى",
-"department": "كلية طب الأسنان",
-"year": "2026-2027",
-"oid": "c5cea89b-fb95-549b-af6b-03f75710d0a2",
-"course": "Pharmacology",
 "stage": "3",
 "discipline": "medical",
 "lang": "en",
@@ -547,6 +532,21 @@
 "university": "جامعة سهل نينوى",
 "department": "كلية طب الأسنان",
 "year": "2026-2027",
+"oid": "c5cea89b-fb95-549b-af6b-03f75710d0a2",
+"course": "Pharmacology",
+"stage": "3",
+"discipline": "medical",
+"lang": "en",
+"topics": 27,
+"has_explanation": true,
+"sensitive": true,
+"status": "queued"
+},
+{
+"prog": "e08e7939e6",
+"university": "جامعة سهل نينوى",
+"department": "كلية طب الأسنان",
+"year": "2026-2027",
 "oid": "4a49516f-69dc-598e-a65a-00656f33e05a",
 "course": "Oral Surgery",
 "stage": "5",
@@ -825,21 +825,6 @@
 "topics": 16,
 "has_explanation": false,
 "sensitive": false,
-"status": "queued"
-},
-{
-"prog": "a06c85f274",
-"university": "كلية بغداد للعلوم الطبية",
-"department": "الصيدلة",
-"year": "2026-2027",
-"oid": "f8d2ac4f-8102-522c-bbf9-ae6c9cd812fb",
-"course": "علم األدويةII",
-"stage": "4",
-"discipline": "medical",
-"lang": "ar",
-"topics": 16,
-"has_explanation": false,
-"sensitive": true,
 "status": "queued"
 },
 {
@@ -1248,36 +1233,6 @@
 "status": "queued"
 },
 {
-"prog": "a06c85f274",
-"university": "كلية بغداد للعلوم الطبية",
-"department": "الصيدلة",
-"year": "2026-2027",
-"oid": "63d702e2-380d-5364-8d5f-f5b14e8e4598",
-"course": "الصيدلة الصناعيةI",
-"stage": "4",
-"discipline": "medical",
-"lang": "ar",
-"topics": 15,
-"has_explanation": false,
-"sensitive": true,
-"status": "queued"
-},
-{
-"prog": "a06c85f274",
-"university": "كلية بغداد للعلوم الطبية",
-"department": "الصيدلة",
-"year": "2026-2027",
-"oid": "9e0246ca-e928-5fe3-8211-b38136671b5d",
-"course": "الصيدلة الصناعيةII",
-"stage": "5",
-"discipline": "medical",
-"lang": "ar",
-"topics": 15,
-"has_explanation": false,
-"sensitive": true,
-"status": "queued"
-},
-{
 "prog": "347466b659",
 "university": "جامعة العلوم العراقية",
 "department": "تقنيات العقم والإنجاب",
@@ -1578,21 +1533,6 @@
 "status": "queued"
 },
 {
-"prog": "a06c85f274",
-"university": "كلية بغداد للعلوم الطبية",
-"department": "الصيدلة",
-"year": "2026-2027",
-"oid": "d047a2f9-f4ed-5187-88a2-240ae0e193c4",
-"course": "علم األدويةIII",
-"stage": "4",
-"discipline": "medical",
-"lang": "ar",
-"topics": 13,
-"has_explanation": false,
-"sensitive": true,
-"status": "queued"
-},
-{
 "prog": "0e339802ed",
 "university": "جامعة تكنولوجيا المعلومات والأتصالات",
 "department": "تكنولوجيا معلومات الأعمال",
@@ -1755,21 +1695,6 @@
 "topics": 11,
 "has_explanation": true,
 "sensitive": false,
-"status": "queued"
-},
-{
-"prog": "a06c85f274",
-"university": "كلية بغداد للعلوم الطبية",
-"department": "الصيدلة",
-"year": "2026-2027",
-"oid": "3a9a98e3-0f5c-54a1-88dd-eb177ddc9f54",
-"course": "علم األدويةI",
-"stage": "3",
-"discipline": "medical",
-"lang": "ar",
-"topics": 11,
-"has_explanation": false,
-"sensitive": true,
 "status": "queued"
 },
 {
@@ -3768,6 +3693,21 @@
 "status": "queued"
 },
 {
+"prog": "a06c85f274",
+"university": "كلية بغداد للعلوم الطبية",
+"department": "الصيدلة",
+"year": "2026-2027",
+"oid": "63d702e2-380d-5364-8d5f-f5b14e8e4598",
+"course": "الصيدلة الصناعيةI",
+"stage": "4",
+"discipline": "medical",
+"lang": "ar",
+"topics": 2,
+"has_explanation": true,
+"sensitive": true,
+"status": "queued"
+},
+{
 "prog": "3913520eab",
 "university": "الجامعة التقنية الشمالية",
 "department": "هندسة تقنيات الحوسبة السحابية وإنترنت الأشياء",
@@ -4459,8 +4399,8 @@
 }
 ],
 "totals": {
-"courses": 297,
-"topics": 3587,
-"sensitive_courses": 144
+"courses": 293,
+"topics": 3486,
+"sensitive_courses": 140
 }
 }
