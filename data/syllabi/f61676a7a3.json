@@ -1,0 +1,236 @@
+{
+"id": "f61676a7a3",
+"alias": [
+"fec5654b81"
+],
+"university": "كلية الصفوة الجامعة",
+"college": "كلية طب الأسنان",
+"department": "فرع العلوم الأساسية",
+"year": "2026-2027",
+"courses": [
+{
+"name": "الكيمياء الطبية",
+"nameEn": "",
+"code": "106CH",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "6120a472-6f42-5855-94a6-928d59c94dc3",
+"period": "",
+"source": "https://dentistry.dep.alsafwa.edu.iq/wp-content/uploads/2026/11/%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%B1-%D9%88%D8%B5%D9%81-%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D8%AF%D9%85%D8%AC.pdf",
+"page": "21",
+"weeks": [
+{
+"w": "1",
+"t": "Safety of chemicals part 1",
+"k": "practical",
+"id": "97b6ccdbe35f",
+"x": "60dfc15caecd"
+},
+{
+"w": "2",
+"t": "Safety of chemicals part2",
+"k": "practical",
+"id": "dcd9f149e11e",
+"x": "95e096d0e3b6"
+},
+{
+"w": "3",
+"t": "Action of Strong Base and Acids",
+"k": "practical",
+"id": "1dec821c9afd",
+"x": "031d2e5b955a"
+},
+{
+"w": "4",
+"t": "Solubility rules and Applications (Solubility rules of salts).",
+"k": "practical",
+"id": "f63de4567e4a",
+"x": "989d43274df1"
+},
+{
+"w": "5",
+"t": "Test for negative ions (Anions).part 1",
+"k": "practical",
+"id": "16abad1f5a5b",
+"x": "ace90a5591b7"
+},
+{
+"w": "6",
+"t": "Test for negative ions (Anions). part 2",
+"k": "practical",
+"id": "75db20512484",
+"x": "d3cd91b3cb4e"
+},
+{
+"w": "7",
+"t": "PH meter",
+"k": "practical",
+"id": "55d57d7060c7",
+"x": "13808c49fb6e"
+},
+{
+"w": "8",
+"t": "Test for positive ions (Cations). part 1",
+"k": "practical",
+"id": "f4e4a826f360",
+"x": "a9ad0cf54500"
+},
+{
+"w": "9",
+"t": "Test for positive ions (Cations). part 2",
+"k": "practical",
+"id": "3e7652004b82",
+"x": "de9c77916ee2"
+},
+{
+"w": "10",
+"t": "Titration",
+"k": "practical",
+"id": "0a221211681f",
+"x": "b1bc9c842510"
+},
+{
+"w": "11",
+"t": "Hydrocarbon",
+"k": "practical",
+"id": "f172ab884b7d",
+"x": "496fc11ef995"
+},
+{
+"w": "12",
+"t": "Aliphatic Hydrocarbons",
+"k": "practical",
+"id": "8954310e2cef",
+"x": "d8a0cc656593"
+},
+{
+"w": "13",
+"t": "Aromatic hydrocarbons Part.1",
+"k": "practical",
+"id": "7a52ed8b04d0",
+"x": "440acb908694"
+},
+{
+"w": "14",
+"t": "Aromatic hydrocarbons Part.2",
+"k": "practical",
+"id": "78faf82f5109",
+"x": "28ee88305d6a"
+},
+{
+"w": "15",
+"t": "Preparation of aspirin",
+"k": "practical",
+"id": "4cbdfdc9fef2",
+"x": "ae166b64ace8"
+},
+{
+"w": "16",
+"t": "alcohol",
+"k": "practical",
+"id": "053de59e5ad4",
+"x": "64b4f6bdd1b0"
+},
+{
+"w": "17",
+"t": "Phenols reactions",
+"k": "practical",
+"id": "4d5d98de3ef5",
+"x": "cb8ce6fa3fe3"
+},
+{
+"w": "18",
+"t": "Aldehydes and ketones",
+"k": "practical",
+"id": "b6a41faaea03",
+"x": "10a5a46c7ced"
+},
+{
+"w": "19",
+"t": "Carboxylic Acids reactions part 1",
+"k": "practical",
+"id": "daa73009bed2",
+"x": "31d1d34630c8"
+},
+{
+"w": "20",
+"t": "Carboxylic Acids reactions part 2",
+"k": "practical",
+"id": "6ad93dc7b197",
+"x": "34d93dd51f9b"
+},
+{
+"w": "21",
+"t": "Carbohydrates reactions",
+"k": "practical",
+"id": "af34d734a73e",
+"x": "f6a0d8811122"
+},
+{
+"w": "22",
+"t": "Monosaccharide’s reactions",
+"k": "practical",
+"id": "c0a669ef43b6",
+"x": "21e0f6166278"
+},
+{
+"w": "23",
+"t": "Disaccharides reactions",
+"k": "practical",
+"id": "49fd22d9f844",
+"x": "a1b01cd2fb28"
+},
+{
+"w": "24",
+"t": "Lipids reactions part 1",
+"k": "practical",
+"id": "fca67ce3d6f2",
+"x": "90d936cf2ba0"
+},
+{
+"w": "25",
+"t": "Lipids reactions part 2",
+"k": "practical",
+"id": "7fabb664fbf6",
+"x": "9d8eb255df44"
+},
+{
+"w": "26",
+"t": "Proteins reactions",
+"k": "practical",
+"id": "e2d56ad1fa63",
+"x": "dec3229ecfb3"
+},
+{
+"w": "27",
+"t": "Amino Acids reactions",
+"k": "practical",
+"id": "b70711c2257c",
+"x": "dfcd9fe4db5f"
+},
+{
+"w": "28",
+"t": "Paper chromatography part 1",
+"k": "practical",
+"id": "70fca9fe8bc4",
+"x": "2e8ac3c8d4cf"
+},
+{
+"w": "29",
+"t": "Paper chromatography part 2",
+"k": "practical",
+"id": "fa22f2dd194e",
+"x": "08d3356e2779"
+},
+{
+"w": "30",
+"t": "osmosis",
+"k": "practical",
+"id": "40d81cd1e328",
+"x": "96ec6f353439"
+}
+]
+}
+]
+}

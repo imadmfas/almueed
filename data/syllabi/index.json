@@ -150,6 +150,31 @@
    ]
   },
   {
+   "id": "e830e0f3dd",
+   "alias": [
+    "343eb96e01"
+   ],
+   "university": "كلية التراث الجامعة",
+   "college": "كلية الإعلام",
+   "department": "العلاقات العامة",
+   "year": "2026-2027",
+   "courses": 3,
+   "weeks": 41,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 41,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 3
+    }
+   ]
+  },
+  {
    "id": "d84d4ede20",
    "alias": [
     "9cee3d2303"
@@ -616,6 +641,76 @@
      "stage": "5",
      "semester": "",
      "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "f61676a7a3",
+   "alias": [
+    "fec5654b81"
+   ],
+   "university": "كلية الصفوة الجامعة",
+   "college": "كلية طب الأسنان",
+   "department": "فرع العلوم الأساسية",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 30,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 30,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "e08e7939e6",
+   "alias": [
+    "08a41ec4a2"
+   ],
+   "university": "جامعة سهل نينوى",
+   "college": "كلية طب الأسنان",
+   "department": "كلية طب الأسنان",
+   "year": "2026-2027",
+   "courses": 45,
+   "weeks": 1968,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 1256,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 9
+    },
+    {
+     "stage": "2",
+     "semester": "",
+     "courses": 8
+    },
+    {
+     "stage": "3",
+     "semester": "",
+     "courses": 10
+    },
+    {
+     "stage": "4",
+     "semester": "",
+     "courses": 9
+    },
+    {
+     "stage": "5",
+     "semester": "",
+     "courses": 9
     }
    ]
   },
