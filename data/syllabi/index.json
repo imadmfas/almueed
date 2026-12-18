@@ -37,6 +37,56 @@
    ]
   },
   {
+   "id": "d579d6bd36",
+   "alias": [
+    "cb9444501b"
+   ],
+   "university": "جامعة الأنبار",
+   "college": "كلية الطب",
+   "department": "التشريح البشري",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 24,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 24,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "55a8bcf784",
+   "alias": [
+    "7b537a7248"
+   ],
+   "university": "جامعة بغداد",
+   "college": "كلية الإعلام",
+   "department": "الصحافة الرقمية",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 21,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 21,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "3",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
    "id": "a06c85f274",
    "alias": [
     "24bcf22b5b"
@@ -96,6 +146,56 @@
      "stage": "5",
      "semester": "2",
      "courses": 3
+    }
+   ]
+  },
+  {
+   "id": "d84d4ede20",
+   "alias": [
+    "9cee3d2303"
+   ],
+   "university": "جامعة الأنبار",
+   "college": "كلية الطب",
+   "department": "الفسلجة",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 46,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 25,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "f574af0882",
+   "alias": [
+    "788d929b2c"
+   ],
+   "university": "جامعة اوروك الاهلية",
+   "college": "كلية التربية",
+   "department": "اللغة الإنجليزية",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 15,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 15,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "2",
+     "semester": "",
+     "courses": 1
     }
    ]
   },
@@ -444,6 +544,34 @@
    ]
   },
   {
+   "id": "e8c8504597",
+   "alias": [
+    "b2a81a3747"
+   ],
+   "university": "جامعة سومر",
+   "college": "كلية الزراعة",
+   "department": "علوم التربة والموارد المائية",
+   "year": "2025-2026",
+   "courses": 7,
+   "weeks": 158,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 102,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 3
+    }
+   ]
+  },
+  {
    "id": "1146d2e532",
    "alias": [
     "141464f0ea"
@@ -462,6 +590,31 @@
     {
      "stage": "",
      "semester": "الأول",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "9c62bb6bbd",
+   "alias": [
+    "48dc00bdcc"
+   ],
+   "university": "جامعة وارث الانبياء",
+   "college": "كلية الطب",
+   "department": "فرع الأطفال",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 30,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 1,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "5",
+     "semester": "",
      "courses": 1
     }
    ]
@@ -523,6 +676,46 @@
      "stage": "4",
      "semester": "8",
      "courses": 3
+    }
+   ]
+  },
+  {
+   "id": "9fd5c3fa89",
+   "alias": [
+    "fb8ef3ae97"
+   ],
+   "university": "كلية الفارابي الجامعة",
+   "college": "كلية الهندسة",
+   "department": "هندسة النفط",
+   "year": "2025-2026",
+   "courses": 10,
+   "weeks": 135,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 106,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 3
+    },
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 2
+    },
+    {
+     "stage": "2",
+     "semester": "2",
+     "courses": 1
     }
    ]
   },

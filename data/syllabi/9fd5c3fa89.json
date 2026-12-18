@@ -1,0 +1,1097 @@
+{
+"id": "9fd5c3fa89",
+"alias": [
+"fb8ef3ae97"
+],
+"university": "كلية الفارابي الجامعة",
+"college": "كلية الهندسة",
+"department": "هندسة النفط",
+"year": "2025-2026",
+"courses": [
+{
+"name": "English I",
+"nameEn": "English I",
+"code": "GE111",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "9b381f76-9405-5a34-a091-a10edf1b1a6d",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "20",
+"weeks": [
+{
+"w": "11",
+"t": "Composition Writing",
+"k": "theoretical",
+"id": "e513a2e5e8f1",
+"x": "8532463f7064"
+},
+{
+"w": "12",
+"t": "English for Specific Purposes",
+"k": "theoretical",
+"id": "e9ddee68ff8c",
+"x": "22ef724c0fd5"
+},
+{
+"w": "13",
+"t": "English for Specific Purposes",
+"k": "theoretical",
+"id": "af893d9bb34f",
+"x": "f196633b7c13"
+},
+{
+"w": "14",
+"t": "English for Specific Purposes",
+"k": "theoretical",
+"id": "d548541c440a",
+"x": "ff034dcb7966"
+},
+{
+"w": "15",
+"t": "English for Specific Purposes",
+"k": "theoretical",
+"id": "17e62812ffd6",
+"x": "34b282fa6a76"
+}
+]
+},
+{
+"name": "General Geology",
+"nameEn": "General Geology",
+"code": "PENG116",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "3a68229c-bf75-59ac-9f26-1b2dd17ea814",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "44",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Laboratory Safety and Procedures",
+"k": "practical",
+"id": "db85f9914030",
+"x": "d9565c76a909"
+},
+{
+"w": "1",
+"t": "ft Introduction to Geology and Earth Sciences ft Earth in Space and Shape",
+"k": "theoretical",
+"id": "e20c64a063e4",
+"x": "f6f5afaac5c8"
+},
+{
+"w": "2",
+"t": "ft Minerals and Rocks: Properties and Classification ft Igneous Rocks: Formation and Types",
+"k": "theoretical",
+"id": "d0673cd8dce9",
+"x": "eb458d45bd31"
+},
+{
+"w": "2",
+"t": "Mineral Identification: Physical and Optical Properties",
+"k": "practical",
+"id": "ea629292e008",
+"x": "d87b439944f3"
+},
+{
+"w": "3",
+"t": "ft Sedimentary Rocks: Formation and Classification ft Metamorphic Rocks: Processes and Types",
+"k": "theoretical",
+"id": "01a28bc88213",
+"x": "6e7f54fcda03"
+},
+{
+"w": "3",
+"t": "Rock Identification: Igneous Rocks",
+"k": "practical",
+"id": "c4e8cc755964",
+"x": "c45d6acebc25"
+},
+{
+"w": "4",
+"t": "Thin Section Analysis: Petrographic Microscopy",
+"k": "practical",
+"id": "51d9f7296e2f",
+"x": "5747cce3a7e8"
+},
+{
+"w": "4",
+"t": "ft Weathering and Soils ft Sediments and Sedimentary Structures",
+"k": "theoretical",
+"id": "8e36ace9a805",
+"x": "2bc6809fbd90"
+},
+{
+"w": "5",
+"t": "Rock Identification: Sedimentary Rocks",
+"k": "practical",
+"id": "787e1548b1ab",
+"x": "6156b57d9a06"
+},
+{
+"w": "5",
+"t": "ft Earth's Surface Processes: Erosion, Transportation, and Deposition ft Fluvial Processes and Landform",
+"k": "theoretical",
+"id": "9f98a411d6b0",
+"x": "fa83305c270d"
+},
+{
+"w": "6",
+"t": "Sediment Analysis: Grain Size Distribution and Sedimentary Structures",
+"k": "practical",
+"id": "10c6fde8a743",
+"x": "9ceaedb910cb"
+},
+{
+"w": "6",
+"t": "ft Glacial Processes and Landforms ft Aeolian Processes and Landforms",
+"k": "theoretical",
+"id": "5789fe343484",
+"x": "63e0099ac5bb"
+},
+{
+"w": "7",
+"t": "Rock Identification: Metamorphic Rocks Hand Specimen and Thin Section Analysis",
+"k": "practical",
+"id": "414c1e831185",
+"x": "ac3d530f3a88"
+},
+{
+"w": "7",
+"t": "ft Coastal Processes and Landforms ft Geological Time and Dating Methods",
+"k": "theoretical",
+"id": "b0c2b4bcfefe",
+"x": "46ef315e376e"
+},
+{
+"w": "8",
+"t": "ft Geological Maps and Interpretation ft Structural Geology: Folds, Faults, and Unconformities",
+"k": "theoretical",
+"id": "3e897bbe575e",
+"x": "ef084489266f"
+},
+{
+"w": "9",
+"t": "ft Earthquakes: Causes and Effects ft Volcanoes: Types and Eruptions",
+"k": "theoretical",
+"id": "e92ab6c1b4de",
+"x": "b664993c120c"
+},
+{
+"w": "10",
+"t": "ft Geological Hazards: Landslides and Subsidence ft Geological Hazards: Coastal Hazards and Climate Change",
+"k": "theoretical",
+"id": "8bd5a378d3a5",
+"x": "1776fce09099"
+},
+{
+"w": "11",
+"t": "ft Geology and Natural Resources ft Geology and Engineering Projects",
+"k": "theoretical",
+"id": "9c7ab8fdcbdf",
+"x": "fbf6610045fe"
+},
+{
+"w": "12",
+"t": "ft Field Excursion: Geological Site Visit and Observation ft Case Studies and Applications in Geology",
+"k": "theoretical",
+"id": "91600f674007",
+"x": "7d2d37f38a55"
+},
+{
+"w": "13",
+"t": "ft Environmental Geology: Land Use Planning and Sustainability ft Geology and Human Civilization",
+"k": "theoretical",
+"id": "48560b527760",
+"x": "dc678c85210c"
+},
+{
+"w": "14",
+"t": "ft Review of Key Concepts and Topics (Tutorial) ft Practice Problem-Solving Exercises (Tutorial)",
+"k": "theoretical",
+"id": "309e0e316c87",
+"x": "80f4c569c92b"
+},
+{
+"w": "15",
+"t": "ft Final Assessment, including Problem-Solving Questions and Application-Based Scenarios",
+"k": "theoretical",
+"id": "e5668e4865ce",
+"x": "c9b590f41ad2"
+}
+]
+},
+{
+"name": "Workshop Technology",
+"nameEn": "Workshop Technology",
+"code": "CENG113",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "36a88e39-fc94-55a4-8495-44bcb18f589f",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "25",
+"weeks": [
+{
+"w": "1",
+"t": "Definition of carpentry and types of wood - natural wood and industrial wood",
+"k": "theoretical",
+"id": "de122cf78d0b",
+"x": "4262cc9a927b"
+},
+{
+"w": "2",
+"t": "Wood defects",
+"k": "theoretical",
+"id": "42f20d903a84",
+"x": "0c447625dc63"
+},
+{
+"w": "3",
+"t": "The tools and tools used in the carpentry process and the cutting of wood.",
+"k": "theoretical",
+"id": "71f9d9407fba",
+"x": "87de3bf13d58"
+},
+{
+"w": "4",
+"t": "Electrical devices used in the carpentry process",
+"k": "theoretical",
+"id": "802e4ce1ce4c",
+"x": "986400503988"
+},
+{
+"w": "5",
+"t": "A general definition of filings, their importance, method of work, and how to use the tools.",
+"k": "theoretical",
+"id": "b5383d3e54be",
+"x": "0519371557c4"
+},
+{
+"w": "6",
+"t": "Classification of the files tools",
+"k": "theoretical",
+"id": "234860a99e69",
+"x": "68b430a85d6b"
+},
+{
+"w": "7",
+"t": "Manual planer and its types (flat - triangular - bent edge). Sawing process and types of saws.",
+"k": "theoretical",
+"id": "d36a64654c63",
+"x": "baa1a4e536d4"
+},
+{
+"w": "8",
+"t": "Lathing: - general lathes - multi-pen lathes - turret lathes - vertical lathes",
+"k": "theoretical",
+"id": "72b6cd8cd2da",
+"x": "523d362c632f"
+},
+{
+"w": "9",
+"t": "Parts of the lathe and lathing pens (brushes - fixed crow - moving crow - carriage and plotter - traction covenants and guide column)",
+"k": "theoretical",
+"id": "0fee79022b6d",
+"x": "1becb4276a09"
+},
+{
+"w": "10",
+"t": "The angles of the pens (prism angle - fragment angle",
+"k": "theoretical",
+"id": "5d9df2c98137",
+"x": "ad74ac0df29d"
+},
+{
+"w": "11",
+"t": "Types of lathing operations - (longitudinal lathing - transverse lathing - cutting lathing - conical surfaces) and the metals used in the production of cutting tools (pens) - maintenance of carbide pens - methods of attaching artifacts to the machine - safety and security precautions)",
+"k": "theoretical",
+"id": "b93c2bc94405",
+"x": "b921266cc5ea"
+},
+{
+"w": "12",
+"t": "Definition of welding and its advantages and disadvantages, along with a brief history of welding.",
+"k": "theoretical",
+"id": "3a31f12f8125",
+"x": "693a1f17f9df"
+},
+{
+"w": "13",
+"t": "Joining metals: - the most important methods of joining metals by means of screws - rivets - plumbing and mortar – welding.",
+"k": "theoretical",
+"id": "0aadadc6ab13",
+"x": "5347094a0a19"
+},
+{
+"w": "14",
+"t": "Types of Welding: - Cross - Cold - Electrical Resistance - Electric Arc - Gas - Forging (Methods).",
+"k": "theoretical",
+"id": "ff45168fdeaf",
+"x": "03e2cef3f1bd"
+},
+{
+"w": "15",
+"t": "Methods of preparing acetylene gas - (in the workshop - in the laboratory).",
+"k": "theoretical",
+"id": "116e66ad037b",
+"x": "035037d7c26c"
+}
+]
+},
+{
+"name": "الرياضيات 1",
+"nameEn": "Mathematics I",
+"code": "CENG114",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "56cc152a-754c-5e24-815c-9b53bcabe0af",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "48",
+"weeks": [
+{
+"w": "1",
+"t": "Module 1: An Introduction of Mathematics",
+"k": "theoretical",
+"id": "c8b382e71081",
+"x": "a8f893ef6956"
+},
+{
+"w": "2–3",
+"t": "Module 2: Domain and Range of Functions",
+"k": "theoretical",
+"id": "65afb6719c74",
+"x": "86c4150f7d1b"
+}
+]
+},
+{
+"name": "Engineering Drawing and Descriptive geometry",
+"nameEn": "Engineering Drawing and Descriptive geometry",
+"code": "CENG122",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "043896c3-2e5d-5249-be3a-9941be675b53",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "59",
+"weeks": [
+{
+"w": "1",
+"t": "ft Understand the reason behind studying engineering Drawing and its main applications. Introduction, instructions and their use + (general concepts of Descriptive geometry)",
+"k": "theoretical",
+"id": "ee8d33c71d1b",
+"x": "988d5901dbb2"
+},
+{
+"w": "2",
+"t": "ft Dimensions & lettering. ft Drawing paper layout. ft Lines in engineering drawing +(Definitions of point, line, plane, types of even angles and types of planes Descriptive geometry)",
+"k": "theoretical",
+"id": "e48a56f1dcff",
+"x": "fc721feaf367"
+},
+{
+"w": "3",
+"t": "ft Various exercises for training in drawing types of lines. ft Orthographic Drawing & sketching. ft Bisect a rectangular line. ft Divide the line into several equal lines.+ (Point representation in the binary and triple plane Descriptive geometry)",
+"k": "theoretical",
+"id": "f3bc21dcc80d",
+"x": "5e350fb713af"
+},
+{
+"w": "4",
+"t": "ft Draw a line parallel to another straight line. ft Bisecting an angle into two equal halves. ft Divide an angle into a number of equal parts.+ (Special cases of a point representation of descriptive geometry)",
+"k": "theoretical",
+"id": "3317b330e636",
+"x": "5a0a0e891684"
+},
+{
+"w": "5",
+"t": "ft Draw an arc tangent to two straight lines. ft Draw an arc tangent to an arc and a straight line.+( Representation of the rectilinear case and the special representation of the rectilinear descriptive geometry)",
+"k": "theoretical",
+"id": "728f33496419",
+"x": "a65669da7dbf"
+},
+{
+"w": "6",
+"t": "ft Draw an arc that touches two other arcs. ft Steps to draw an otial from knowing the lengths of two perpendicular sides + Plane representation (descriptive geometry)",
+"k": "theoretical",
+"id": "dcf681ff6756",
+"x": "5adf2e74f80c"
+},
+{
+"w": "7",
+"t": "ft Draw an ellipse using the four-center method. +Special cases of level representation (descriptive geometry)",
+"k": "theoretical",
+"id": "ca0ba4770efd",
+"x": "599b708a5bfb"
+},
+{
+"w": "8",
+"t": "ft Sketching auxiliary view + The difference between the two-dimensional and the three- dimensional polyhedron with Euclid's theories (descriptive geometry)",
+"k": "theoretical",
+"id": "16597158a753",
+"x": "d4d432a4a1b3"
+},
+{
+"w": "9",
+"t": "ft Multiple exercises applications for engineering operations.",
+"k": "theoretical",
+"id": "9bdc11cd2932",
+"x": "9a3307d20576"
+},
+{
+"w": "10",
+"t": "ft Definition of projections. ft Parallel projection.+ Projection and its types (descriptive geometry)",
+"k": "theoretical",
+"id": "8637db57d6d5",
+"x": "e964d743784f"
+},
+{
+"w": "11",
+"t": "ft Orthogonal projection.+ Representation of solids in planes (descriptive geometry)",
+"k": "theoretical",
+"id": "700da66846fa",
+"x": "87537fe919d6"
+},
+{
+"w": "12",
+"t": "ft Projection in the first corner.+ AutoCAD program (basics) descriptive engineering",
+"k": "theoretical",
+"id": "01acbe8b114a",
+"x": "5ff191eb3fd0"
+},
+{
+"w": "13",
+"t": "ft Projection into the third corner. AutoCAD program (its role in facilitating the representation of shapes) descriptive engineering",
+"k": "theoretical",
+"id": "bea7e90016b0",
+"x": "18eb6456611e"
+},
+{
+"w": "14",
+"t": "AutoCAD program (the most important commands used in the program theoretically) descriptive geometry",
+"k": "theoretical",
+"id": "d0ef5cde873f",
+"x": "1eab63668916"
+}
+]
+},
+{
+"name": "الرياضيات 2",
+"nameEn": "Mathematics II",
+"code": "CENG123",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "a5a76b86-ff04-5fb2-bcfa-000efd51db93",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "74",
+"weeks": [
+{
+"w": "1",
+"t": "Module 1: Differentiation",
+"k": "theoretical",
+"id": "edeab9227746",
+"x": "91f177fac62b"
+},
+{
+"w": "2–3",
+"t": "Module 2: Differentiation Rules",
+"k": "theoretical",
+"id": "1a3848137403",
+"x": "31d4a1592666"
+}
+]
+},
+{
+"name": "الكيمياء",
+"nameEn": "Chemistry",
+"code": "PENG124",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "b1972aa8-acfc-532c-8ccc-d6ee1983190a",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "70",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "b52448547559",
+"x": "690de2d5c992"
+},
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "bad64127d971",
+"x": "690de2d5c992"
+},
+{
+"w": "2",
+"t": "Review of concepts chemistry",
+"k": "theoretical",
+"id": "45d385d9e84f",
+"x": "b3b5d8e0d957"
+},
+{
+"w": "2",
+"t": "Review of concepts chemistry",
+"k": "theoretical",
+"id": "f2b38121f8f6",
+"x": "b3b5d8e0d957"
+},
+{
+"w": "3",
+"t": ". titration",
+"k": "theoretical",
+"id": "9f74cae65050",
+"x": "df1cfbf2d6e6"
+},
+{
+"w": "3",
+"t": ". Stoichiometry . chemical reaction and heat",
+"k": "theoretical",
+"id": "c18eab8ef7ce",
+"x": "b162a1f08bd4"
+},
+{
+"w": "4–7",
+"t": "ft organic chemistry ft fuels International strategy of energy ft various batteries and electronic cells",
+"k": "theoretical",
+"id": "2088aa83590b",
+"x": "1d0fcf7f9a66"
+},
+{
+"w": "4–7",
+"t": "ft acid base titration",
+"k": "theoretical",
+"id": "24b620fe1df7",
+"x": "5e68893b00eb"
+},
+{
+"w": "8",
+"t": "ft indicators",
+"k": "theoretical",
+"id": "866615e4a3e5",
+"x": "57cffc9ac620"
+},
+{
+"w": "8",
+"t": "ft principles of corrosion",
+"k": "theoretical",
+"id": "b655fadeef56",
+"x": "3f54cdd9c0ee"
+},
+{
+"w": "9–11",
+"t": "ft preparation in chemical",
+"k": "theoretical",
+"id": "c833a749f5ca",
+"x": "0449e0be326a"
+},
+{
+"w": "9–11",
+"t": "ft water for domestic uses",
+"k": "theoretical",
+"id": "fe80f1c86bde",
+"x": "4e1955bf9af8"
+},
+{
+"w": "12–14",
+"t": "ft petroleum chemistry",
+"k": "theoretical",
+"id": "8ad397815f35",
+"x": "fee129b10f5f"
+},
+{
+"w": "12–14",
+"t": "ft industrial water",
+"k": "theoretical",
+"id": "c47b3f0e3015",
+"x": "8fd746188bb2"
+},
+{
+"w": "15",
+"t": "ft electric chemical",
+"k": "theoretical",
+"id": "0d0098ee3882",
+"x": "6debcbcda35b"
+},
+{
+"w": "15",
+"t": "ft atmospheric pollution",
+"k": "theoretical",
+"id": "86992d43b562",
+"x": "41a2fe31c6ae"
+}
+]
+},
+{
+"name": "Fundamental of Petroleum Engineering",
+"nameEn": "Fundamental of Petroleum Engineering",
+"code": "PENG215",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "f0abf78a-1344-5479-9d33-64bc0ede0bce",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "101",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction – of petroleum engineering",
+"k": "theoretical",
+"id": "f4d66d80c7da",
+"x": "0da9b1be5266"
+},
+{
+"w": "2",
+"t": "Origin of petroleum",
+"k": "theoretical",
+"id": "dde0d92f25ba",
+"x": "19a9e149fc8d"
+},
+{
+"w": "3",
+"t": "Learn the students the importance of learning the rock science",
+"k": "theoretical",
+"id": "8b6abb081a4d",
+"x": "f9f392746e2f"
+},
+{
+"w": "4",
+"t": "Understanding the exploration methods including gravity, magnetic, and seismic methods",
+"k": "theoretical",
+"id": "02c14a79619e",
+"x": "cf6933837deb"
+},
+{
+"w": "5",
+"t": ". Applications of Porosity . Variation of porosity with depth",
+"k": "theoretical",
+"id": "37b45390a702",
+"x": "c34973d4118c"
+},
+{
+"w": "6",
+"t": "Saturation",
+"k": "theoretical",
+"id": "273882250568",
+"x": "91f0751e9c8d"
+},
+{
+"w": "7",
+"t": "Permeability . Permeability Classification , Darcy’s law",
+"k": "theoretical",
+"id": "a9e3806ab3fd",
+"x": "9130b28df0b9"
+},
+{
+"w": "8",
+"t": "Rock compressibility , Wettability , capillary pressure",
+"k": "theoretical",
+"id": "855744dc2646",
+"x": "b9c227d27ad0"
+},
+{
+"w": "9",
+"t": "Oil PVT Properties , Gas PVT Properties, Compressibility Factor (Z-Factor)",
+"k": "theoretical",
+"id": "f1272db2f566",
+"x": "b797f5ff4b3b"
+},
+{
+"w": "10",
+"t": "Recovery. Reservoir Drive Mechanisms . Secondary Recovery. Tertiary Recovery (EOR)",
+"k": "theoretical",
+"id": "fc68d27068b9",
+"x": "465c218d4b66"
+},
+{
+"w": "11",
+"t": "Reservoir type -Binary system",
+"k": "theoretical",
+"id": "af6aacb820be",
+"x": "c3f25f05f78e"
+},
+{
+"w": "12",
+"t": "Drilling Engineering. Type of rig , type of drilling fluid ,hosting system, rotary system",
+"k": "theoretical",
+"id": "9a8358a18bb3",
+"x": "17861486d8df"
+},
+{
+"w": "13",
+"t": "Well completion. Completion Design criteria. Well completion equipments",
+"k": "theoretical",
+"id": "732e2d9a1b96",
+"x": "c72026c52ef0"
+},
+{
+"w": "14",
+"t": "Well log . Resistivity and Measurement Concept. Resistivity Application",
+"k": "theoretical",
+"id": "430732a251cb",
+"x": "a449ddf832da"
+},
+{
+"w": "15",
+"t": "WELL LOGGING – PART 3 [ SP, GR, CAL]",
+"k": "theoretical",
+"id": "0cc33ecf3f79",
+"x": "63d62c900938"
+}
+]
+},
+{
+"name": "Structural Geology",
+"nameEn": "Structural Geology",
+"code": "PENG216",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "ec6b453a-76d4-548f-9873-3e9f060fa543",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "114",
+"weeks": [
+{
+"w": "1",
+"t": "ft Introduction to Structural Geology ft Strike and Dip",
+"k": "theoretical",
+"id": "392a5d6464ff",
+"x": "c90f8bd94f2c"
+},
+{
+"w": "1",
+"t": "ft Introduction to Lab Equipment and Safety ft Measurement of Strike and Dip",
+"k": "practical",
+"id": "d31146c8b9fe",
+"x": "00be81258107"
+},
+{
+"w": "2",
+"t": "ft Geological Maps and Cross-Sections ft Forces and Stress",
+"k": "theoretical",
+"id": "4cd3d1b58d3d",
+"x": "1337718bfbc5"
+},
+{
+"w": "2",
+"t": "ft Geological Mapping Techniques ft Interpretation of Geological Maps",
+"k": "practical",
+"id": "bc8743771236",
+"x": "696c4410822c"
+},
+{
+"w": "3",
+"t": "ft Mohr Circles and Rock Mechanics ft Brittle Deformation: Joints & Veins",
+"k": "theoretical",
+"id": "6de940cd25b9",
+"x": "762448f16231"
+},
+{
+"w": "3",
+"t": "ft Mohr Circle Construction and Analysis ft Measurement of Stress Components",
+"k": "practical",
+"id": "87c714e7c2b0",
+"x": "611dd7f5c69c"
+},
+{
+"w": "4",
+"t": "ft Faults and Faulting ft Focal Mechanisms and Earthquakes",
+"k": "theoretical",
+"id": "0f4746389893",
+"x": "354de88a1667"
+},
+{
+"w": "4",
+"t": "ft Analysis of Joints and Veins in Rocks ft Identification of Faults in Rock Samples",
+"k": "practical",
+"id": "b60a58dc57b8",
+"x": "95019f8cfc65"
+},
+{
+"w": "5",
+"t": "ft Hydraulic Fracturing and Marcellus Shale ft Strain and Ductile Deformation",
+"k": "theoretical",
+"id": "0947be4a9ea7",
+"x": "4d98d25bea35"
+},
+{
+"w": "5",
+"t": "ft Measurement and Analysis of Strain ft Interpretation of Ductile Deformation Structures",
+"k": "practical",
+"id": "bd6f067204e9",
+"x": "1a5d30bc7bc2"
+},
+{
+"w": "6",
+"t": "ft Focal Mechanism Analysis using Data",
+"k": "practical",
+"id": "3a680f1464fb",
+"x": "ec7daadc499f"
+},
+{
+"w": "6",
+"t": "ft Folds and Fold Analysis ft Deformation Fabrics and Tectonic Fabrics",
+"k": "theoretical",
+"id": "bf4e55a5e79f",
+"x": "37422744434b"
+},
+{
+"w": "7",
+"t": "ft Appalachian Tectonics ft Müller & Chapin Article Discussion",
+"k": "theoretical",
+"id": "38cd46d24ace",
+"x": "3c0ea544181c"
+},
+{
+"w": "7",
+"t": "ft Analysis of Folds in Rock Samples ft Identification and Interpretation of Deformation Fabrics",
+"k": "practical",
+"id": "ec2645b1f968",
+"x": "e08be5ba554c"
+},
+{
+"w": "8",
+"t": "ft Review and Integration",
+"k": "theoretical",
+"id": "37eee40dff0e",
+"x": "7223e6e08c8c"
+},
+{
+"w": "9",
+"t": "ft Case Studies in Structural Geology",
+"k": "theoretical",
+"id": "df2fff8f7d4c",
+"x": "77f709e1928a"
+},
+{
+"w": "10",
+"t": "ft Field Trip or Virtual Field Experience",
+"k": "theoretical",
+"id": "843e170d0d5d",
+"x": "9d9cad485841"
+},
+{
+"w": "11",
+"t": "ft Guest Speaker Session on Current Research in Structural Geology",
+"k": "theoretical",
+"id": "42b09c0239aa",
+"x": "60d8ae44d8ba"
+},
+{
+"w": "12",
+"t": "ft Practical Exercises and Data Analysis",
+"k": "theoretical",
+"id": "ee3195483e6d",
+"x": "46eb4ee249bd"
+},
+{
+"w": "13",
+"t": "ft Student Presentations on Research Projects",
+"k": "theoretical",
+"id": "9d0e8df59ff8",
+"x": "1ebc0832a2d3"
+},
+{
+"w": "14",
+"t": "ft Exam Preparation and Revision",
+"k": "theoretical",
+"id": "6f02addf9548",
+"x": "5b912d53147f"
+},
+{
+"w": "15",
+"t": "ft Final Exam or Assessment",
+"k": "theoretical",
+"id": "d7d555f432f3",
+"x": "efb8b5679b3e"
+}
+]
+},
+{
+"name": "Petroleum Geology",
+"nameEn": "Petroleum Geology",
+"code": "PENG226",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "43a1b538-0101-561c-be59-f562c98bc82f",
+"period": "",
+"source": "https://coe.alfarabiuc.edu.iq/wp-content/uploads/sites/2/2026/08/PetroProgramEN.pdf",
+"page": "151",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Laboratory Equipment and Safety Procedures",
+"k": "practical",
+"id": "14b2199f0345",
+"x": "0f92ed925d58"
+},
+{
+"w": "1",
+"t": "ft Introduction to Petroleum Geology ft Formation of Petroleum",
+"k": "theoretical",
+"id": "bb2897fa791f",
+"x": "74b14ef5dca2"
+},
+{
+"w": "2",
+"t": "ft Sedimentary Basins: Types and Characteristics",
+"k": "theoretical",
+"id": "1b558c53718d",
+"x": "5939ce6d6a4a"
+},
+{
+"w": "2",
+"t": "Rock Sample Analysis: Identification of Sedimentary Rocks and their Properties",
+"k": "practical",
+"id": "4b3b2e64e512",
+"x": "52e5430a4efa"
+},
+{
+"w": "3",
+"t": "Core Analysis: Porosity and Permeability Measurements",
+"k": "practical",
+"id": "6bcfb30e798a",
+"x": "0ad6ffc19047"
+},
+{
+"w": "3",
+"t": "ft Sedimentary Basins: Tectonic and Sedimentary Processes",
+"k": "theoretical",
+"id": "faf484f62929",
+"x": "9fd1685e73ab"
+},
+{
+"w": "4",
+"t": "ft Source Rocks: Types and Properties",
+"k": "theoretical",
+"id": "427f4489079a",
+"x": "d351508e2268"
+},
+{
+"w": "4",
+"t": "Geochemical Analysis: Source Rock Evaluation and Organic Matter Content",
+"k": "practical",
+"id": "daa3a0525b1b",
+"x": "8e09fd795163"
+},
+{
+"w": "5",
+"t": "Reservoir Characterization: Petrographic Analysis and Thin Section Examination",
+"k": "practical",
+"id": "7b91deb36bfd",
+"x": "90c0a3b3f583"
+},
+{
+"w": "5",
+"t": "ft Source Rocks: Organic Matter Deposition and Maturation",
+"k": "theoretical",
+"id": "d6a43ee1fbe5",
+"x": "523fc82711cb"
+},
+{
+"w": "6",
+"t": "Seismic Interpretation: Interpretation of Seismic Data for Reservoir Mapping",
+"k": "practical",
+"id": "1d1a57129967",
+"x": "848b63a3c0e4"
+},
+{
+"w": "6",
+"t": "ft Migration of Petroleum",
+"k": "theoretical",
+"id": "5a4e2b34ebac",
+"x": "03e9f1ddfd6d"
+},
+{
+"w": "7",
+"t": "ft Reservoirs: Properties and Classification",
+"k": "theoretical",
+"id": "7f4373ac3660",
+"x": "f6df50c071d1"
+},
+{
+"w": "7",
+"t": "Case Study Analysis: Integration of Data for Reservoir Evaluation",
+"k": "practical",
+"id": "9bec581a75c6",
+"x": "d4388bb0d4f2"
+},
+{
+"w": "8",
+"t": "ft Reservoirs: Reservoir Characterization Techniques",
+"k": "theoretical",
+"id": "20a472b6246c",
+"x": "01334abfee02"
+},
+{
+"w": "9",
+"t": "ft Traps and Trap Analysis",
+"k": "theoretical",
+"id": "adac69c7f74d",
+"x": "542d5a0a8717"
+},
+{
+"w": "10",
+"t": "ft Exploration Techniques: Seismic Surveys and Well Logging",
+"k": "theoretical",
+"id": "c89a91a64e48",
+"x": "492b54ca6432"
+},
+{
+"w": "11",
+"t": "ft Drilling and Completion Techniques",
+"k": "theoretical",
+"id": "0deaf35e11d3",
+"x": "bca34302f3ca"
+},
+{
+"w": "12",
+"t": "ft Enhanced Oil Recovery Methods",
+"k": "theoretical",
+"id": "d2344b03ac05",
+"x": "bff5e8f6a20e"
+},
+{
+"w": "13",
+"t": "ft Environmental Considerations in Petroleum Geology",
+"k": "theoretical",
+"id": "2b8fc3120fc9",
+"x": "6e6e98d7b51b"
+},
+{
+"w": "14",
+"t": "ft Case Studies and Field Trips",
+"k": "theoretical",
+"id": "d4d6741355a4",
+"x": "42db9267c4b0"
+},
+{
+"w": "15",
+"t": "ft Review and Assessment",
+"k": "theoretical",
+"id": "aa261961f603",
+"x": "ba846112b462"
+}
+]
+}
+]
+}

@@ -1,0 +1,236 @@
+{
+"id": "9c62bb6bbd",
+"alias": [
+"48dc00bdcc"
+],
+"university": "جامعة وارث الانبياء",
+"college": "كلية الطب",
+"department": "فرع الأطفال",
+"year": "2026-2027",
+"courses": [
+{
+"name": "طب الأطفال",
+"nameEn": "",
+"code": "Med506",
+"stage": "5",
+"semester": "",
+"system": "annual",
+"oid": "8cb0a0a9-1fe2-58a0-a262-07bf263e4c3f",
+"period": "",
+"source": "https://uowa.edu.iq/store/filestorage/1794032088.pdf",
+"page": "5",
+"weeks": [
+{
+"w": "",
+"t": "Neonatology: normal newborn( examination of newborn baby, Body parameters, body proportions, growth abnormalities)",
+"k": "unit",
+"id": "0dc477cd5f29",
+"x": "33ea91e442f8"
+},
+{
+"w": "",
+"t": "Cardiology: Introduction, congenital heart disease classification; A cyanotic heart disease, ASD, VSD",
+"k": "unit",
+"id": "16aed4264a38",
+"x": "84ac8ceebb82"
+},
+{
+"w": "",
+"t": "Neonatology: Prematurity, small for date, large for date babies",
+"k": "unit",
+"id": "2a543ba11353",
+"x": "83374dd2cdaf"
+},
+{
+"w": "",
+"t": "Urinary tract system: glomerular diseases: post streptococcal Glomerulonephritis(pathology presentation, complications and treatment",
+"k": "unit",
+"id": "31a4171deccd",
+"x": "e2498d4ae3e7"
+},
+{
+"w": "",
+"t": "Urinary tract system: Urinary tract infections, upper and lower UTI etiology, presentation diagnosis and treatment",
+"k": "unit",
+"id": "556f7bb4c288",
+"x": "a5ad74e4bcb5"
+},
+{
+"w": "",
+"t": "Urinary tract system: Hematuria, causes",
+"k": "unit",
+"id": "5cc6259a3d43",
+"x": "de00b3163e84"
+},
+{
+"w": "",
+"t": "Endocrine System: Hypothyroidism (etiology, clinical presentation, diagnosis, & treatment)",
+"k": "unit",
+"id": "5db007597547",
+"x": "e1a31e3704e9"
+},
+{
+"w": "",
+"t": "Cardiology: Cyanotic heart disease, TGA, Tricuspid atresia, Epstein anomaly",
+"k": "unit",
+"id": "66b6be151c0f",
+"x": "ecee05ca79d3"
+},
+{
+"w": "",
+"t": "Urinary tract system: Nephrotic syndrome( Etiology, pathophysiology, classification, presentation, Diagnosis, Treatment)",
+"k": "unit",
+"id": "67407cd80a03",
+"x": "91dce8833c42"
+},
+{
+"w": "",
+"t": "Neurology: Guillain-Barre Syndrome",
+"k": "unit",
+"id": "6bf877735b6f",
+"x": "2e656bc5f5f6"
+},
+{
+"w": "",
+"t": "Urinary tract system: Acute kidney injury",
+"k": "unit",
+"id": "7711149a8292",
+"x": "0cf6e3520420"
+},
+{
+"w": "",
+"t": "Cardiology: Heart failure",
+"k": "unit",
+"id": "7b9a7ac436ec",
+"x": "10ac0eaf56fc"
+},
+{
+"w": "",
+"t": "Neonatology: Hypothermia, hypocalcemia and hypoglycemia",
+"k": "unit",
+"id": "88168004e21c",
+"x": "ef892e15f025"
+},
+{
+"w": "",
+"t": "Endocrine System: Diabetes mellitus( etiology, clinical presentation, diagnosis, Treatment)",
+"k": "unit",
+"id": "8b6fce3d5e6e",
+"x": "4037fecddfe8"
+},
+{
+"w": "",
+"t": "Neurology: Neuromuscular disorders; Myasthenia gravis; Duchene muscular dystrophy",
+"k": "unit",
+"id": "95f46a1c7a11",
+"x": "555aed002cd5"
+},
+{
+"w": "",
+"t": "Cardiology: Rheumatic fever",
+"k": "unit",
+"id": "9a45f408f4de",
+"x": "f148f48d0367"
+},
+{
+"w": "",
+"t": "Cardiology: Cardiac tumor; Arrhythmia",
+"k": "unit",
+"id": "9bc77446bbca",
+"x": "1f9b04173abb"
+},
+{
+"w": "",
+"t": "Cardiology: Cardiomyopathy(types, complications)",
+"k": "unit",
+"id": "9bcd8023b89e",
+"x": "814f74d81bf1"
+},
+{
+"w": "",
+"t": "Neonatology: Birth asphyxia",
+"k": "unit",
+"id": "a046fcfd1a49",
+"x": "1abb32e01f7b"
+},
+{
+"w": "",
+"t": "Gastroenterology: Chronic diarhoea",
+"k": "unit",
+"id": "a724994e0578",
+"x": "406ca0979b5c"
+},
+{
+"w": "",
+"t": "Neonatology: Hyaline membrane disease",
+"k": "unit",
+"id": "a88b4a5c3827",
+"x": "5c2fb692ed19"
+},
+{
+"w": "",
+"t": "Neonatology: Transient tachypnea of newborn, meconium aspiration",
+"k": "unit",
+"id": "b6a1adda1f79",
+"x": "fb517f336301"
+},
+{
+"w": "",
+"t": "Cardiology: A cyanotic heart disease, PDA, Coarctation of aorta",
+"k": "unit",
+"id": "bd01ebdf1f33",
+"x": "cdd54431b0a9"
+},
+{
+"w": "",
+"t": "Gastroenterology: liver failure and other liver diseases in pediatrics",
+"k": "unit",
+"id": "c455b63a006c",
+"x": "d9c598a42a70"
+},
+{
+"w": "",
+"t": "Hematology: Anaemia, Classification, Iron deficiency anemia",
+"k": "unit",
+"id": "cbfd906d6484",
+"x": "bde3ad125b56"
+},
+{
+"w": "",
+"t": "Endocrine System: Diabetic ketoacidosis",
+"k": "unit",
+"id": "cc543e1cd6bf",
+"x": "ab11b9abb21e"
+},
+{
+"w": "",
+"t": "Neurology: Seizure in childhood(classification, clinical feature, diagnosis, treatment)",
+"k": "unit",
+"id": "d5144b908f18",
+"x": "e29124dfafe9"
+},
+{
+"w": "",
+"t": "Neurology: Febrile convulsions; Status epilepticus",
+"k": "unit",
+"id": "d6a792fff3ce",
+"x": "8b59f069c8b0"
+},
+{
+"w": "",
+"t": "Endocrine System: Ambiguous genitalia-1 (etiology, investigations, clinical presentation, & treatment)",
+"k": "unit",
+"id": "d8c99df794dc",
+"x": "16b7856c0e76"
+},
+{
+"w": "",
+"t": "Cerebral palsy (Definition, types, presentation, Treatment)",
+"k": "unit",
+"id": "da7cb5af4bb1",
+"x": "7f069fb76fde"
+}
+]
+}
+]
+}
