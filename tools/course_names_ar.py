@@ -179,6 +179,19 @@ AR = {
  "Medical Chemistry": "الكيمياء الطبية",
 }
 import re
+AR.update({
+ "English Language": "اللغة الإنكليزية",
+ "Grammar (1)": "النحو (1)",
+ "Grammar": "النحو",
+ "Recitation and memorization": "التلاوة والحفظ",
+ "The Eloquence of the Qur'an": "بلاغة القرآن",
+ "Library and Research Methodology": "المكتبة ومنهج البحث",
+ "Principles of Islamic Jurisprudence": "أصول الفقه",
+ "The miraculous nature of the Quran": "إعجاز القرآن",
+ "Interpretation of the verses of rulings": "تفسير آيات الأحكام",
+ "Teaching Methods": "طرائق التدريس",
+ "Quranic Stories": "القصص القرآني",
+})
 def ar_name(n):
     if n in AR: return AR[n]
     return re.sub(r"([^\d\s])(\d)$", r"\1 \2", n)

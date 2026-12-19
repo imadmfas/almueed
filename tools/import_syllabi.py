@@ -40,6 +40,11 @@ else:
 H = {k: 1 for r in ROWS[:1] for k in r}
 g = lambda r, k: r.get(k)
 clean = lambda s: " ".join(str(s).split()) if s not in (None, "") else ""
+# اسم المقرر: التعريب أولًا، ثم إصلاح ما أفسده استخراج PDF (الاسم ليس معرّفًا؛ المعرّف oid)
+def course_name(n):
+    a = ar_name(n)
+    if a != n: return a
+    return ar_name(fix_text(re.sub(r"([\u0600-\u06ff])(I{1,3}|IV|V)$", r"\1 \2", n)))
 dept_name = lambda s: re.sub(r"^قسم\s+", "", MAP.get(clean(s), clean(s)))
 
 progs = collections.OrderedDict()
@@ -54,7 +59,7 @@ for r in ROWS:
     if legacy_pid != pid: p["alias"].add(legacy_pid)
     oid = g(r, "offering_id")
     c = p["courses"].setdefault(oid, {
-        "name": ar_name(clean(g(r, "course_name_ar")) or clean(g(r, "course_name_en"))),
+        "name": course_name(clean(g(r, "course_name_ar")) or clean(g(r, "course_name_en"))),
         "nameEn": "" if clean(g(r, "course_name_ar")) else clean(g(r, "course_name_en")),
         "code": clean(g(r, "course_code")), "stage": clean(g(r, "academic_stage")), "semester": clean(g(r, "semester")),
         "system": clean(g(r, "academic_system")), "oid": str(oid), "period": clean(g(r, "period_label")) if "period_label" in H else "", "source": clean(g(r, "source_url")), "page": clean(g(r, "source_page")),
@@ -110,15 +115,17 @@ def wkey(x):
     m = re.match(r"\d+", x["w"] or "")
     return int(m.group()) if m else 999
 
+# مفتاح المطابقة: الاسم بعد الإصلاح ودون مسافات، فلا يفك تصحيحُ العرض ربطًا قائمًا
+NK = lambda s: "".join(fix_text(s).split())
 LINKS, SKIP = {}, []
 lp = pathlib.Path("data/source/lesson-links.json")
 if lp.exists():
     _ll = json.loads(lp.read_text(encoding="utf8"))
     for e in _ll["links"]:
         for m in e["match"]:
-            LINKS.setdefault(tuple(m), []).append(e["course"])
+            LINKS.setdefault((m[0], m[1], NK(m[2])), []).append(e["course"])
     # استثناءات مراجَعة يدويًّا: [الجامعة، القسم، المقرر، جزء من نص المفردة] تبقى بلا ربط لأن المطابقة الآلية خاطئة فيها
-    SKIP = [tuple(x) for x in _ll.get("skip", [])]
+    SKIP = [(x[0], x[1], NK(x[2]), x[3]) for x in _ll.get("skip", [])]
 out_dir = pathlib.Path(ARGS.out); out_dir.mkdir(parents=True, exist_ok=True)
 for f in out_dir.glob("*.json"):
     f.unlink()
@@ -140,12 +147,12 @@ for p in progs.values():
             if w["id"] != legacy: w["x"] = legacy
             # تنظيف عرض فقط (بعد حساب المعرّف القديم): رموز الاستعمال الخاص التي يخلّفها استخراج PDF
             w["t"] = " ".join(re.sub("[\ue000-\uf8ff]", " ", w["t"]).split())
-        lk = LINKS.get((p["university"], p["department"], c["name"]))
+        lk = LINKS.get((p["university"], p["department"], NK(c["name"])))
         if lk:
             c["lessons"] = [{"id": i, "title": json.loads(pathlib.Path(f"data/courses/{i}.json").read_text(encoding="utf8"))["title"]} for i in lk]
             match_topics(weeks, lk)
             for w in weeks:
-                if any(sk[:3] == (p["university"], p["department"], c["name"]) and sk[3] in w["t"] for sk in SKIP):
+                if any(sk[:3] == (p["university"], p["department"], NK(c["name"])) and sk[3] in w["t"] for sk in SKIP):
                     w.pop("L", None)
         courses.append(c)
     courses.sort(key=lambda c: (int(c["stage"]) if c["stage"].isdigit() else 9, int(c["semester"]) if c["semester"].isdigit() else 9, c["name"]))

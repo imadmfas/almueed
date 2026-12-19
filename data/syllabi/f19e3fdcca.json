@@ -9,7 +9,98 @@
 "year": "2025-2026",
 "courses": [
 {
-"name": "English Language",
+"name": "التلاوة والحفظ",
+"nameEn": "Recitation and memorization",
+"code": "",
+"stage": "1",
+"semester": "1",
+"system": "",
+"oid": "4a2d2445-6f9d-5243-b35b-253896f04494",
+"period": "",
+"source": "https://islamic.aliraqia.edu.iq/wp-content/uploads/2026/09/%D9%88%D8%B5%D9%81-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-2025-2026-%D9%85%D8%AF%D9%82%D9%82.pdf",
+"page": "27",
+"weeks": [
+{
+"w": "1",
+"t": "Memorizing the thirtieth part of the Holy Quran",
+"k": "weekly",
+"id": "f3c15bd9c1e5",
+"x": "e06ab6f41b1a"
+},
+{
+"w": "2",
+"t": "General lecture on the rules of recitation",
+"k": "weekly",
+"id": "f19a28aa0bf9",
+"x": "028aab514fa4"
+},
+{
+"w": "3",
+"t": "The concept of the Holy Quran",
+"k": "weekly",
+"id": "1cf4d6b803cf",
+"x": "2bd227ede01e"
+},
+{
+"w": "4",
+"t": "Encouragement to recite and the virtue of reciting and learning the Holy Quran",
+"k": "weekly",
+"id": "60dd18ce6f11",
+"x": "2e40f3c862b3"
+},
+{
+"w": "5",
+"t": "The Islamic legal ruling on learning it",
+"k": "weekly",
+"id": "ebec05aff4e7",
+"x": "52668512abde"
+},
+{
+"w": "6",
+"t": "Etiquette and recommended practices for reciting the Quran",
+"k": "weekly",
+"id": "ae2d41913e5b",
+"x": "e13a9742f683"
+},
+{
+"w": "7",
+"t": "Prostration of recitation",
+"k": "weekly",
+"id": "8029caf70aee",
+"x": "cff18d2486fc"
+},
+{
+"w": "9",
+"t": "The concept of recitation, intonation, and chanting",
+"k": "weekly",
+"id": "20b43c071545",
+"x": "9c7206911310"
+},
+{
+"w": "11",
+"t": "The Origins and Development of the Science of Tajweed",
+"k": "weekly",
+"id": "2cd6aa1f49a0",
+"x": "b0ebbb10cc38"
+},
+{
+"w": "12",
+"t": "The most important works on the science of Tajweed",
+"k": "weekly",
+"id": "ba4318d893a2",
+"x": "fa855c9459d6"
+},
+{
+"w": "13",
+"t": "Rules of seeking refuge and saying \"Bismillah\"",
+"k": "weekly",
+"id": "0aad3b0c25c7",
+"x": "45bdd98e1678"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية",
 "nameEn": "English Language",
 "code": "",
 "stage": "1",
@@ -67,42 +158,66 @@
 "t": "Unit seven My favorites Question words/ me, him, us, them/ adjectives",
 "k": "weekly",
 "id": "a496ab85fe2f",
-"x": "ddc06da41db4"
+"x": "ddc06da41db4",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "9",
 "t": "This and that/ Vocabulary adjectives/ Every day English",
 "k": "weekly",
 "id": "0c8cceb8af5c",
-"x": "49a33a99b57d"
+"x": "49a33a99b57d",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "10",
 "t": "Unit eight Where I live Rooms and furniture/ There is , are/ Prepositions, Directions",
 "k": "weekly",
 "id": "697dac4b353d",
-"x": "010bd6173ec8"
+"x": "010bd6173ec8",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "11",
 "t": "Reading and vocabulary/ Vancouver, Canada, best city in the world/ My home town",
 "k": "weekly",
 "id": "f136a157fbc9",
-"x": "1b4d64d7701a"
+"x": "1b4d64d7701a",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "12",
 "t": "Unit nine Times past Saying years/ past simple/ irregular verbs",
 "k": "weekly",
 "id": "8717ca7e1871",
-"x": "2711c992f359"
+"x": "2711c992f359",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "14",
 "t": "Unit eleven I can do that! Can, can't / adverbs / noun",
 "k": "weekly",
 "id": "f4f8a2426399",
-"x": "7dea6e0ceb7e"
+"x": "7dea6e0ceb7e",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "15",
@@ -111,10 +226,16 @@
 "id": "046cb4fac727",
 "x": "048ea164109a"
 }
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
+}
 ]
 },
 {
-"name": "Grammar (1)",
+"name": "النحو (1)",
 "nameEn": "Grammar (1)",
 "code": "",
 "stage": "1",
@@ -219,98 +340,7 @@
 ]
 },
 {
-"name": "Recitation and memorization",
-"nameEn": "Recitation and memorization",
-"code": "",
-"stage": "1",
-"semester": "1",
-"system": "",
-"oid": "4a2d2445-6f9d-5243-b35b-253896f04494",
-"period": "",
-"source": "https://islamic.aliraqia.edu.iq/wp-content/uploads/2026/09/%D9%88%D8%B5%D9%81-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-2025-2026-%D9%85%D8%AF%D9%82%D9%82.pdf",
-"page": "27",
-"weeks": [
-{
-"w": "1",
-"t": "Memorizing the thirtieth part of the Holy Quran",
-"k": "weekly",
-"id": "f3c15bd9c1e5",
-"x": "e06ab6f41b1a"
-},
-{
-"w": "2",
-"t": "General lecture on the rules of recitation",
-"k": "weekly",
-"id": "f19a28aa0bf9",
-"x": "028aab514fa4"
-},
-{
-"w": "3",
-"t": "The concept of the Holy Quran",
-"k": "weekly",
-"id": "1cf4d6b803cf",
-"x": "2bd227ede01e"
-},
-{
-"w": "4",
-"t": "Encouragement to recite and the virtue of reciting and learning the Holy Quran",
-"k": "weekly",
-"id": "60dd18ce6f11",
-"x": "2e40f3c862b3"
-},
-{
-"w": "5",
-"t": "The Islamic legal ruling on learning it",
-"k": "weekly",
-"id": "ebec05aff4e7",
-"x": "52668512abde"
-},
-{
-"w": "6",
-"t": "Etiquette and recommended practices for reciting the Quran",
-"k": "weekly",
-"id": "ae2d41913e5b",
-"x": "e13a9742f683"
-},
-{
-"w": "7",
-"t": "Prostration of recitation",
-"k": "weekly",
-"id": "8029caf70aee",
-"x": "cff18d2486fc"
-},
-{
-"w": "9",
-"t": "The concept of recitation, intonation, and chanting",
-"k": "weekly",
-"id": "20b43c071545",
-"x": "9c7206911310"
-},
-{
-"w": "11",
-"t": "The Origins and Development of the Science of Tajweed",
-"k": "weekly",
-"id": "2cd6aa1f49a0",
-"x": "b0ebbb10cc38"
-},
-{
-"w": "12",
-"t": "The most important works on the science of Tajweed",
-"k": "weekly",
-"id": "ba4318d893a2",
-"x": "fa855c9459d6"
-},
-{
-"w": "13",
-"t": "Rules of seeking refuge and saying \"Bismillah\"",
-"k": "weekly",
-"id": "0aad3b0c25c7",
-"x": "45bdd98e1678"
-}
-]
-},
-{
-"name": "Recitation and memorization",
+"name": "التلاوة والحفظ",
 "nameEn": "Recitation and memorization",
 "code": "",
 "stage": "1",
@@ -373,7 +403,7 @@
 ]
 },
 {
-"name": "The Eloquence of the Qur'an",
+"name": "بلاغة القرآن",
 "nameEn": "The Eloquence of the Qur'an",
 "code": "",
 "stage": "2",
@@ -471,77 +501,182 @@
 ]
 },
 {
-"name": "Grammar",
-"nameEn": "Grammar",
+"name": "أصول الفقه",
+"nameEn": "Principles of Islamic Jurisprudence",
 "code": "",
 "stage": "3",
 "semester": "1",
 "system": "",
-"oid": "80a70fb5-d77d-5312-9a08-8d2c745f3dc0",
+"oid": "6e962a42-f937-5ffb-bbcc-907522680c89",
 "period": "",
 "source": "https://islamic.aliraqia.edu.iq/wp-content/uploads/2026/09/%D9%88%D8%B5%D9%81-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-2025-2026-%D9%85%D8%AF%D9%82%D9%82.pdf",
-"page": "180",
+"page": "160",
 "weeks": [
 {
-"w": "2",
-"t": "The active participle and its function",
+"w": "1",
+"t": "Definition of the science of principles linguistically and technically, and its definition as a compound (a scientific title).",
 "k": "weekly",
-"id": "b68fc3488f93",
-"x": "040b2a63922d"
+"id": "d47189a70359",
+"x": "01c13adc001d"
+},
+{
+"w": "2",
+"t": "Subject and objectives of the science of Islamic jurisprudence (Usul al-Fiqh)",
+"k": "weekly",
+"id": "54b248253319",
+"x": "cf42dd174403"
 },
 {
 "w": "3",
-"t": "Exaggerated forms of the active participle",
+"t": "The importance and origins of the science of Islamic jurisprudence (Usul al-Fiqh) and the stages of its codification.",
 "k": "weekly",
-"id": "5f83e02e05d7",
-"x": "7a16e21cc5e9"
+"id": "23bca3203c97",
+"x": "5252c5c0a83a"
 },
 {
 "w": "4",
-"t": "The passive participle and its function",
+"t": "Imam Al-Shafi'i was the first to write on the principles of jurisprudence, and his first writings on this subject...",
 "k": "weekly",
-"id": "139593446714",
-"x": "14ce594a72dd"
+"id": "07b88b053ce1",
+"x": "ba4c3839b37c"
 },
 {
 "w": "5",
-"t": "The adjective resembling the active participle",
+"t": "agreed evidence",
 "k": "weekly",
-"id": "2ce174c48552",
-"x": "74c52bbd940c"
+"id": "34fae434a3ef",
+"x": "79d5dc180282"
 },
 {
 "w": "6",
-"t": "The adjective or description",
+"t": "The meaning of the Book and the Qur'an",
 "k": "weekly",
-"id": "3de6282f8a5a",
-"x": "b76f86f6c4d5"
+"id": "0d356aae683c",
+"x": "6855b0969fc4"
 },
 {
-"w": "9",
-"t": "Emphasis",
+"w": "7",
+"t": "The compilation of the Quran and its gradual revelation",
 "k": "weekly",
-"id": "ed34f05fa759",
-"x": "5c026734c17b"
+"id": "a17b3775711f",
+"x": "67a36583f8b4"
 },
 {
-"w": "11",
-"t": "The appositive",
+"w": "8",
+"t": "Characteristics of Islamic legislation",
 "k": "weekly",
-"id": "56a5fe025b39",
-"x": "a77e91d2dce8"
+"id": "30f7bc9582da",
+"x": "5e40f2cc14ab"
 },
 {
 "w": "12",
-"t": "Coordination",
+"t": "The Hanafi school and the majority school",
 "k": "weekly",
-"id": "27f45cbc163e",
-"x": "aa4617d33034"
+"id": "69cd247cb1af",
+"x": "4ac518c83524"
+},
+{
+"w": "13",
+"t": "Rulings that conform to what is stated in the book",
+"k": "weekly",
+"id": "a09a4175d7ce",
+"x": "ea109c0ffd58"
 }
 ]
 },
 {
-"name": "Library and Research Methodology",
+"name": "إعجاز القرآن",
+"nameEn": "The miraculous nature of the Quran",
+"code": "",
+"stage": "3",
+"semester": "1",
+"system": "",
+"oid": "2befd000-7982-50c6-bcef-0006bbfd2219",
+"period": "",
+"source": "https://islamic.aliraqia.edu.iq/wp-content/uploads/2026/09/%D9%88%D8%B5%D9%81-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-2025-2026-%D9%85%D8%AF%D9%82%D9%82.pdf",
+"page": "172",
+"weeks": [
+{
+"w": "1",
+"t": "Defining the miraculous nature of the Quran and defining the miracle linguistically and technically",
+"k": "weekly",
+"id": "c447a026b602",
+"x": "24f1cc1e0456"
+},
+{
+"w": "2",
+"t": "Conditions for a miracle and whether a challenge is a condition for a miracle",
+"k": "weekly",
+"id": "cd784502ee0f",
+"x": "5ab046801f96"
+},
+{
+"w": "3",
+"t": "Words that convey the meaning of miracle in the Holy Quran",
+"k": "weekly",
+"id": "0f9a475c6eca",
+"x": "8565f4417ecc"
+},
+{
+"w": "5",
+"t": "God confirmed the prophets' claims with miracles. What are the miracles of the nine prophets mentioned in the Holy Quran?",
+"k": "weekly",
+"id": "93c155297e53",
+"x": "cbe8c715d321"
+},
+{
+"w": "6",
+"t": "The most important features and characteristics of the miracles of the previous prophets and the first sign of the Messenger are intellectual and illustrative.",
+"k": "weekly",
+"id": "7846c1ac2612",
+"x": "3089caafcc23"
+},
+{
+"w": "7",
+"t": "The physical signs of the Prophet and the difference between them and the Holy Quran",
+"k": "weekly",
+"id": "318da8b37bf4",
+"x": "5bae56c038a8"
+},
+{
+"w": "8",
+"t": "Some hadiths regarding the Quran being a rational verse and what the ruling is on that.",
+"k": "weekly",
+"id": "0156b33afdf8",
+"x": "5c00f895f27f"
+},
+{
+"w": "11",
+"t": "The stages of the challenge, whether it is structured, and whether it is directed at non-believers.",
+"k": "weekly",
+"id": "a29ab9027f1f",
+"x": "e5129fac4f15"
+},
+{
+"w": "12",
+"t": "The challenge is for the masters of eloquence and rhetoric among the ancients, and the inability to do so includes both humans and jinn.",
+"k": "weekly",
+"id": "30dacc16eb29",
+"x": "573228ad2c2c"
+},
+{
+"w": "13",
+"t": "Facts about the miraculous nature of the Quran and the historical journey of this miracle.",
+"k": "weekly",
+"id": "53da0ff1c91b",
+"x": "aee48c408eae"
+},
+{
+"w": "14",
+"t": "Some examples of scholars who discussed the miraculous nature of the Quran in their books",
+"k": "weekly",
+"id": "02420b1d06a5",
+"x": "9b29461e44b2"
+}
+]
+},
+{
+"name": "المكتبة ومنهج البحث",
 "nameEn": "Library and Research Methodology",
 "code": "",
 "stage": "3",
@@ -660,182 +795,77 @@
 ]
 },
 {
-"name": "Principles of Islamic Jurisprudence",
-"nameEn": "Principles of Islamic Jurisprudence",
+"name": "النحو",
+"nameEn": "Grammar",
 "code": "",
 "stage": "3",
 "semester": "1",
 "system": "",
-"oid": "6e962a42-f937-5ffb-bbcc-907522680c89",
+"oid": "80a70fb5-d77d-5312-9a08-8d2c745f3dc0",
 "period": "",
 "source": "https://islamic.aliraqia.edu.iq/wp-content/uploads/2026/09/%D9%88%D8%B5%D9%81-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-2025-2026-%D9%85%D8%AF%D9%82%D9%82.pdf",
-"page": "160",
+"page": "180",
 "weeks": [
 {
-"w": "1",
-"t": "Definition of the science of principles linguistically and technically, and its definition as a compound (a scientific title).",
-"k": "weekly",
-"id": "d47189a70359",
-"x": "01c13adc001d"
-},
-{
 "w": "2",
-"t": "Subject and objectives of the science of Islamic jurisprudence (Usul al-Fiqh)",
+"t": "The active participle and its function",
 "k": "weekly",
-"id": "54b248253319",
-"x": "cf42dd174403"
+"id": "b68fc3488f93",
+"x": "040b2a63922d"
 },
 {
 "w": "3",
-"t": "The importance and origins of the science of Islamic jurisprudence (Usul al-Fiqh) and the stages of its codification.",
+"t": "Exaggerated forms of the active participle",
 "k": "weekly",
-"id": "23bca3203c97",
-"x": "5252c5c0a83a"
+"id": "5f83e02e05d7",
+"x": "7a16e21cc5e9"
 },
 {
 "w": "4",
-"t": "Imam Al-Shafi'i was the first to write on the principles of jurisprudence, and his first writings on this subject...",
+"t": "The passive participle and its function",
 "k": "weekly",
-"id": "07b88b053ce1",
-"x": "ba4c3839b37c"
+"id": "139593446714",
+"x": "14ce594a72dd"
 },
 {
 "w": "5",
-"t": "agreed evidence",
+"t": "The adjective resembling the active participle",
 "k": "weekly",
-"id": "34fae434a3ef",
-"x": "79d5dc180282"
+"id": "2ce174c48552",
+"x": "74c52bbd940c"
 },
 {
 "w": "6",
-"t": "The meaning of the Book and the Qur'an",
+"t": "The adjective or description",
 "k": "weekly",
-"id": "0d356aae683c",
-"x": "6855b0969fc4"
+"id": "3de6282f8a5a",
+"x": "b76f86f6c4d5"
 },
 {
-"w": "7",
-"t": "The compilation of the Quran and its gradual revelation",
+"w": "9",
+"t": "Emphasis",
 "k": "weekly",
-"id": "a17b3775711f",
-"x": "67a36583f8b4"
-},
-{
-"w": "8",
-"t": "Characteristics of Islamic legislation",
-"k": "weekly",
-"id": "30f7bc9582da",
-"x": "5e40f2cc14ab"
-},
-{
-"w": "12",
-"t": "The Hanafi school and the majority school",
-"k": "weekly",
-"id": "69cd247cb1af",
-"x": "4ac518c83524"
-},
-{
-"w": "13",
-"t": "Rulings that conform to what is stated in the book",
-"k": "weekly",
-"id": "a09a4175d7ce",
-"x": "ea109c0ffd58"
-}
-]
-},
-{
-"name": "The miraculous nature of the Quran",
-"nameEn": "The miraculous nature of the Quran",
-"code": "",
-"stage": "3",
-"semester": "1",
-"system": "",
-"oid": "2befd000-7982-50c6-bcef-0006bbfd2219",
-"period": "",
-"source": "https://islamic.aliraqia.edu.iq/wp-content/uploads/2026/09/%D9%88%D8%B5%D9%81-%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-2025-2026-%D9%85%D8%AF%D9%82%D9%82.pdf",
-"page": "172",
-"weeks": [
-{
-"w": "1",
-"t": "Defining the miraculous nature of the Quran and defining the miracle linguistically and technically",
-"k": "weekly",
-"id": "c447a026b602",
-"x": "24f1cc1e0456"
-},
-{
-"w": "2",
-"t": "Conditions for a miracle and whether a challenge is a condition for a miracle",
-"k": "weekly",
-"id": "cd784502ee0f",
-"x": "5ab046801f96"
-},
-{
-"w": "3",
-"t": "Words that convey the meaning of miracle in the Holy Quran",
-"k": "weekly",
-"id": "0f9a475c6eca",
-"x": "8565f4417ecc"
-},
-{
-"w": "5",
-"t": "God confirmed the prophets' claims with miracles. What are the miracles of the nine prophets mentioned in the Holy Quran?",
-"k": "weekly",
-"id": "93c155297e53",
-"x": "cbe8c715d321"
-},
-{
-"w": "6",
-"t": "The most important features and characteristics of the miracles of the previous prophets and the first sign of the Messenger are intellectual and illustrative.",
-"k": "weekly",
-"id": "7846c1ac2612",
-"x": "3089caafcc23"
-},
-{
-"w": "7",
-"t": "The physical signs of the Prophet and the difference between them and the Holy Quran",
-"k": "weekly",
-"id": "318da8b37bf4",
-"x": "5bae56c038a8"
-},
-{
-"w": "8",
-"t": "Some hadiths regarding the Quran being a rational verse and what the ruling is on that.",
-"k": "weekly",
-"id": "0156b33afdf8",
-"x": "5c00f895f27f"
+"id": "ed34f05fa759",
+"x": "5c026734c17b"
 },
 {
 "w": "11",
-"t": "The stages of the challenge, whether it is structured, and whether it is directed at non-believers.",
+"t": "The appositive",
 "k": "weekly",
-"id": "a29ab9027f1f",
-"x": "e5129fac4f15"
+"id": "56a5fe025b39",
+"x": "a77e91d2dce8"
 },
 {
 "w": "12",
-"t": "The challenge is for the masters of eloquence and rhetoric among the ancients, and the inability to do so includes both humans and jinn.",
+"t": "Coordination",
 "k": "weekly",
-"id": "30dacc16eb29",
-"x": "573228ad2c2c"
-},
-{
-"w": "13",
-"t": "Facts about the miraculous nature of the Quran and the historical journey of this miracle.",
-"k": "weekly",
-"id": "53da0ff1c91b",
-"x": "aee48c408eae"
-},
-{
-"w": "14",
-"t": "Some examples of scholars who discussed the miraculous nature of the Quran in their books",
-"k": "weekly",
-"id": "02420b1d06a5",
-"x": "9b29461e44b2"
+"id": "27f45cbc163e",
+"x": "aa4617d33034"
 }
 ]
 },
 {
-"name": "Grammar",
+"name": "النحو",
 "nameEn": "Grammar",
 "code": "",
 "stage": "3",
@@ -898,7 +928,7 @@
 ]
 },
 {
-"name": "Interpretation of the verses of rulings",
+"name": "تفسير آيات الأحكام",
 "nameEn": "Interpretation of the verses of rulings",
 "code": "",
 "stage": "3",
@@ -989,7 +1019,7 @@
 ]
 },
 {
-"name": "Teaching Methods",
+"name": "طرائق التدريس",
 "nameEn": "Teaching Methods",
 "code": "",
 "stage": "3",
@@ -1045,7 +1075,7 @@
 ]
 },
 {
-"name": "Quranic Stories",
+"name": "القصص القرآني",
 "nameEn": "Quranic Stories",
 "code": "",
 "stage": "4",

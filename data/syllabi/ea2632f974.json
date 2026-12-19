@@ -88,7 +88,11 @@
 "t": "Binomial distribution of data",
 "k": "weekly",
 "id": "0b5ebe7875a7",
-"x": "d650c8e0a974"
+"x": "d650c8e0a974",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "11",
@@ -123,12 +127,22 @@
 "t": "Correlation and regression",
 "k": "weekly",
 "id": "ff016e2d650f",
-"x": "56ee4ca99b22"
+"x": "56ee4ca99b22",
+"L": [
+"prob-stats-eng",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 },
 {
-"name": "الديمقراطية وحقوق اإلنسان",
+"name": "الديمقراطية وحقوق الإنسان",
 "nameEn": "",
 "code": "DEM 15",
 "stage": "1",
@@ -144,105 +158,171 @@
 "t": "Definition of democracy: meaning, basic terminology and introductory concepts",
 "k": "weekly",
 "id": "4497ce148b69",
-"x": "b2444bc2fa42"
+"x": "b2444bc2fa42",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "2",
 "t": "Origins and different concepts of democracy",
 "k": "weekly",
 "id": "13446e7d8a4d",
-"x": "cee61c26df39"
+"x": "cee61c26df39",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "3",
 "t": "Characteristics of the democratic system",
 "k": "weekly",
 "id": "75dfa6bb3c68",
-"x": "48dff265ca7f"
+"x": "48dff265ca7f",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "4",
 "t": "Conditions, foundations and pillars of democracy",
 "k": "weekly",
 "id": "7e375a74c5b7",
-"x": "f43bda77ffe8"
+"x": "f43bda77ffe8",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "5",
 "t": "Types of democracy and democracy in Islam",
 "k": "weekly",
 "id": "6270849478e5",
-"x": "d4a00a80aade"
+"x": "d4a00a80aade",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "6",
 "t": "Majority-rule systems: political decision- making and representation",
 "k": "weekly",
 "id": "8713129bd665",
-"x": "cf309e797ba7"
+"x": "cf309e797ba7",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "7",
 "t": "Advantages and disadvantages of democracy",
 "k": "weekly",
 "id": "cedaa396022b",
-"x": "92883bb3af8b"
+"x": "92883bb3af8b",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "8",
 "t": "Common principles and systems of democracy",
 "k": "weekly",
 "id": "afc43f7d2dd5",
-"x": "611a226b78f3"
+"x": "611a226b78f3",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "9",
 "t": "Civil and political rights",
 "k": "weekly",
 "id": "9e1356794e35",
-"x": "178c5eb99418"
+"x": "178c5eb99418",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "10",
 "t": "Types of human rights in international law I",
 "k": "weekly",
 "id": "8f0fa4730382",
-"x": "2dd9cbfa072a"
+"x": "2dd9cbfa072a",
+"L": [
+"human-rights",
+1
+]
 },
 {
 "w": "11",
 "t": "Types of human rights in international law II",
 "k": "weekly",
 "id": "7daa82aa4336",
-"x": "f64d1fb261b5"
+"x": "f64d1fb261b5",
+"L": [
+"human-rights",
+1
+]
 },
 {
 "w": "12",
 "t": "Universal Declaration of Human Rights",
 "k": "weekly",
 "id": "e5dab58d15dd",
-"x": "2718f38ed903"
+"x": "2718f38ed903",
+"L": [
+"human-rights",
+3
+]
 },
 {
 "w": "13",
 "t": "Differences in rights across religions",
 "k": "weekly",
 "id": "25e8b9b7ee3f",
-"x": "7899a8223dfa"
+"x": "7899a8223dfa",
+"L": [
+"human-rights",
+2
+]
 },
 {
 "w": "14",
 "t": "Women's and children's rights",
 "k": "weekly",
 "id": "5495a93fe6d0",
-"x": "1afd5d7870c5"
+"x": "1afd5d7870c5",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "15",
 "t": "Women's rights between Sharia and law",
 "k": "weekly",
 "id": "0776f077be43",
-"x": "fb427bcbecf1"
+"x": "fb427bcbecf1",
+"L": [
+"human-rights",
+2
+]
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -270,7 +350,11 @@
 "t": "Slide preparation techniques and microscopic structure of blood vessels",
 "k": "practical",
 "id": "fed3b9acae6f",
-"x": "4cd78eef2d3b"
+"x": "4cd78eef2d3b",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "2",
@@ -284,91 +368,143 @@
 "t": "Microscopic structure of lymphatic capillaries and vessels",
 "k": "practical",
 "id": "9c2a56b1d345",
-"x": "9c5ae1ca586a"
+"x": "9c5ae1ca586a",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "3",
 "t": "Skeleton: bones and joints",
 "k": "weekly",
 "id": "c0f2e60e970e",
-"x": "64e93babe42f"
+"x": "64e93babe42f",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "3",
 "t": "Histological features of the thymus, spleen and lymph nodes",
 "k": "practical",
 "id": "ce5db012fb60",
-"x": "de2333e00e41"
+"x": "de2333e00e41",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "4",
 "t": "Mucosa-associated lymphoid tissue and tonsils",
 "k": "practical",
 "id": "409378b61fb3",
-"x": "dc0d484d7491"
+"x": "dc0d484d7491",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "4",
 "t": "Circulatory system",
 "k": "weekly",
 "id": "dd768bfdd220",
-"x": "b7ee13740580"
+"x": "b7ee13740580",
+"L": [
+"histology",
+3
+]
 },
 {
 "w": "5",
 "t": "Glandular epithelium and the endocrine system",
 "k": "weekly",
 "id": "377dc1ceff7b",
-"x": "b8fa3044b843"
+"x": "b8fa3044b843",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "5",
 "t": "Histology of central and peripheral nervous tissue",
 "k": "practical",
 "id": "78fcebd3af0a",
-"x": "200c516379a8"
+"x": "200c516379a8",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "6",
 "t": "Respiratory conducting zone and alveolar lung tissue",
 "k": "practical",
 "id": "8c70bc7a2708",
-"x": "0a15188072de"
+"x": "0a15188072de",
+"L": [
+"histology",
+4
+]
 },
 {
 "w": "6",
 "t": "Digestive system I (upper GIT): oral cavity, pharynx, oesophagus and stomach",
 "k": "weekly",
 "id": "dba16e61215a",
-"x": "8289bf92b6a3"
+"x": "8289bf92b6a3",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "7",
 "t": "Histological layers of the oesophagus, stomach and intestinal wall",
 "k": "practical",
 "id": "58cec96b1d1e",
-"x": "2347f986c437"
+"x": "2347f986c437",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "7",
 "t": "Digestive system II (lower GIT and accessory organs): small and large intestine, rectum, anus, salivary glands, pancreas, liver and gallbladder",
 "k": "weekly",
 "id": "dc793eb3b498",
-"x": "f5fdfc508f57"
+"x": "f5fdfc508f57",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "8",
 "t": "Respiratory system",
 "k": "weekly",
 "id": "8eb8946833d8",
-"x": "a287e660a606"
+"x": "a287e660a606",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "8",
 "t": "Salivary glands, liver, pancreas and gallbladder",
 "k": "practical",
 "id": "e72db1a09f5d",
-"x": "45d8e3060887"
+"x": "45d8e3060887",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "9",
@@ -382,14 +518,22 @@
 "t": "Nervous system",
 "k": "weekly",
 "id": "8327a8ca758c",
-"x": "e12b121dabe9"
+"x": "e12b121dabe9",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "10",
 "t": "Urinary system",
 "k": "weekly",
 "id": "4b593759f88f",
-"x": "8fb836e9b261"
+"x": "8fb836e9b261",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "10",
@@ -403,7 +547,11 @@
 "t": "Lymphoid tissue",
 "k": "weekly",
 "id": "2d48b87b08e8",
-"x": "069b5c127839"
+"x": "069b5c127839",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "11",
@@ -417,7 +565,11 @@
 "t": "Lymphoid nodules (MALT) and tonsils",
 "k": "weekly",
 "id": "9de9c1fb1393",
-"x": "40de03eb0bca"
+"x": "40de03eb0bca",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "12",
@@ -438,35 +590,65 @@
 "t": "Male reproductive system",
 "k": "weekly",
 "id": "da0d39cb3882",
-"x": "638ec622885e"
+"x": "638ec622885e",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "14",
 "t": "Renal nephrons and urinary tract epithelium",
 "k": "practical",
 "id": "08b508e9fbf6",
-"x": "2b016bc4a9f4"
+"x": "2b016bc4a9f4",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "14",
 "t": "Female reproductive system",
 "k": "weekly",
 "id": "1b04fd494ea7",
-"x": "b4d2077129ab"
+"x": "b4d2077129ab",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "15",
 "t": "Integumentary system (the skin)",
 "k": "weekly",
 "id": "6523c0aeb538",
-"x": "0a7681f9b24a"
+"x": "0a7681f9b24a",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "15",
 "t": "Thick and thin skin: comparative epidermal layers",
 "k": "practical",
 "id": "787a48ac6e1d",
-"x": "bf7c632ce90f"
+"x": "bf7c632ce90f",
+"L": [
+"histology",
+3
+]
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
+},
+{
+"id": "histology",
+"title": "علم الأنسجة"
 }
 ]
 },
@@ -501,28 +683,44 @@
 "t": "Pressure, temperature and gas laws: Celsius, Fahrenheit and Kelvin scales; equation of state; ideal and real gases أ",
 "k": "weekly",
 "id": "b09b63063828",
-"x": "be954a8cae71"
+"x": "be954a8cae71",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "2",
 "t": "Pressure, temperature and gas laws",
 "k": "practical",
 "id": "b8771a41cbaf",
-"x": "ba3256d87a0a"
+"x": "ba3256d87a0a",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "3",
 "t": "Heat, energy, work and power; Boyle's and Charles's laws",
 "k": "practical",
 "id": "224479057580",
-"x": "35fa299d4f9a"
+"x": "35fa299d4f9a",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "3",
 "t": "Heat, energy, work and power: first law of thermodynamics; Boyle's and Charles's laws أ",
 "k": "weekly",
 "id": "58b457603832",
-"x": "1fb27a336bdc"
+"x": "1fb27a336bdc",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "4",
@@ -599,42 +797,66 @@
 "t": "Thermal radiation and heat transfer",
 "k": "practical",
 "id": "7e568ad9271b",
-"x": "45616d6c74f6"
+"x": "45616d6c74f6",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "9",
 "t": "Thermal radiation and heat transfer: Kirchhoff's, Planck's, Stefan–Boltzmann and Wien's laws; conduction, convection and radiation أ",
 "k": "weekly",
 "id": "fa4d8d86b4c6",
-"x": "cb40e49fc15c"
+"x": "cb40e49fc15c",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "10",
 "t": "X-rays and X-ray spectra",
 "k": "practical",
 "id": "55edb9b19ec8",
-"x": "b0a7e178bdba"
+"x": "b0a7e178bdba",
+"L": [
+"medical-physics",
+10
+]
 },
 {
 "w": "10",
 "t": "X-rays: production, spectra, absorption and medical imaging أ",
 "k": "weekly",
 "id": "71923e500119",
-"x": "f6909a0289a4"
+"x": "f6909a0289a4",
+"L": [
+"medical-physics",
+10
+]
 },
 {
 "w": "11",
 "t": "UV and IR radiation and the biological effects of radiation; radiation safety أ",
 "k": "weekly",
 "id": "7d8a830c4729",
-"x": "d31703eab687"
+"x": "d31703eab687",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "11",
 "t": "UV, IR and biological effects of radiation",
 "k": "practical",
 "id": "9d361f49b02e",
-"x": "607ef97ad86b"
+"x": "607ef97ad86b",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "12",
@@ -655,42 +877,76 @@
 "t": "Magnetic resonance imaging (MRI): principles, image formation and safety أ",
 "k": "weekly",
 "id": "f0b9400d1d5d",
-"x": "c7a2f782d521"
+"x": "c7a2f782d521",
+"L": [
+"medical-physics",
+11
+]
 },
 {
 "w": "13",
 "t": "Magnetic resonance imaging (MRI)",
 "k": "practical",
 "id": "f3fa817a4121",
-"x": "a3efeff82afc"
+"x": "a3efeff82afc",
+"L": [
+"medical-physics",
+11
+]
 },
 {
 "w": "14",
 "t": "Computed tomography (CT): X-ray attenuation, image reconstruction and applications أ",
 "k": "weekly",
 "id": "253094954890",
-"x": "5bb4a3e99780"
+"x": "5bb4a3e99780",
+"L": [
+"medical-physics",
+10
+]
 },
 {
 "w": "14",
 "t": "Computed tomography (CT scan)",
 "k": "practical",
 "id": "be619d3a1b0d",
-"x": "786b07b97903"
+"x": "786b07b97903",
+"L": [
+"medical-physics",
+10
+]
 },
 {
 "w": "15",
 "t": "Diffusion and rheology: diffusion in biological systems; viscosity and flow behaviour أ",
 "k": "weekly",
 "id": "a47fb303e853",
-"x": "1e5168f6bbea"
+"x": "1e5168f6bbea",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "15",
 "t": "Diffusion and rheology (viscosity measurement)",
 "k": "practical",
 "id": "caa0c38d0a07",
-"x": "9114271ebaa4"
+"x": "9114271ebaa4",
+"L": [
+"medical-physics",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "medical-physics",
+"title": "الفيزياء الطبية"
+},
+{
+"id": "general-physics",
+"title": "الفيزياء العامة وتجاربها المختبرية"
 }
 ]
 },
@@ -928,35 +1184,55 @@
 "t": "Introduction to computers and operating systems",
 "k": "weekly",
 "id": "6efe63f685cb",
-"x": "765a093d79d9"
+"x": "765a093d79d9",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Introduction to Microsoft Office 2010",
 "k": "weekly",
 "id": "67a977952eb9",
-"x": "099d1a713000"
+"x": "099d1a713000",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "3",
 "t": "Creating and saving documents in Microsoft Word",
 "k": "weekly",
 "id": "24408c781ea4",
-"x": "3bdca04662f0"
+"x": "3bdca04662f0",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Formatting text, fonts and paragraphs",
 "k": "weekly",
 "id": "844987f92a99",
-"x": "c77361202321"
+"x": "c77361202321",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Inserting tables, pictures and shapes",
 "k": "weekly",
 "id": "2c08842cd9cf",
-"x": "7eee8d76e47e"
+"x": "7eee8d76e47e",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
@@ -977,21 +1253,33 @@
 "t": "Spell check, templates and cover pages",
 "k": "weekly",
 "id": "2f9439cd34cc",
-"x": "24261fb476c1"
+"x": "24261fb476c1",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Introduction to Microsoft Excel",
 "k": "weekly",
 "id": "58584ed21c58",
-"x": "c9d33a7635aa"
+"x": "c9d33a7635aa",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Data entry and working with cells",
 "k": "weekly",
 "id": "f35204b93f3e",
-"x": "1de4ab9623e3"
+"x": "1de4ab9623e3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
@@ -1005,33 +1293,55 @@
 "t": "Formatting and creating charts",
 "k": "weekly",
 "id": "02c51718ac40",
-"x": "6753356785cb"
+"x": "6753356785cb",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Introduction to PowerPoint",
 "k": "weekly",
 "id": "0159a79b62e0",
-"x": "047a1c04bf99"
+"x": "047a1c04bf99",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "14",
 "t": "Creating slides and designing presentations",
 "k": "weekly",
 "id": "f3f6f3c636aa",
-"x": "7d40386a1514"
+"x": "7d40386a1514",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "15",
 "t": "Inserting pictures, effects and animations",
 "k": "weekly",
 "id": "5f94d60d8790",
-"x": "f2934d29d5d9"
+"x": "f2934d29d5d9",
+"L": [
+"computer",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
 {
-"name": "حسابات صيدالنية",
+"name": "حسابات صيدلانية",
 "nameEn": "",
 "code": "PPCT 12",
 "stage": "1",
@@ -1150,7 +1460,7 @@
 ]
 },
 {
-"name": "علم وظائف األعضاءI",
+"name": "علم وظائف الأعضاء I",
 "nameEn": "",
 "code": "PCLS 12",
 "stage": "1",
@@ -1180,35 +1490,55 @@
 "t": "The cell: structure, properties, classification and organelles",
 "k": "practical",
 "id": "b8bc015d63f1",
-"x": "ce131d0b27d7"
+"x": "ce131d0b27d7",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "2",
 "t": "The cell: structure, properties and classification; cell organelles",
 "k": "weekly",
 "id": "c12eb0cbb55c",
-"x": "9487cd33b050"
+"x": "9487cd33b050",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "3",
 "t": "Cell division (mitosis)",
 "k": "practical",
 "id": "b34284e94164",
-"x": "3612c81c9b32"
+"x": "3612c81c9b32",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "3",
 "t": "Tissues: connective, epithelial, muscular and nervous tissues",
 "k": "weekly",
 "id": "f0b08906c336",
-"x": "625a31038f32"
+"x": "625a31038f32",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "4",
 "t": "Cell division (meiosis)",
 "k": "practical",
 "id": "0f08c111ebe8",
-"x": "0fdeb367f84c"
+"x": "0fdeb367f84c",
+"L": [
+"anatomy-physiology",
+1
+]
 },
 {
 "w": "4",
@@ -1222,14 +1552,22 @@
 "t": "Tissues: simple epithelial tissue",
 "k": "practical",
 "id": "1a5de7732f7e",
-"x": "4dbee8694974"
+"x": "4dbee8694974",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "5",
 "t": "Digestive system I: mouth, oesophagus and stomach",
 "k": "weekly",
 "id": "3ecfccc8b184",
-"x": "4ac0e4d73e0a"
+"x": "4ac0e4d73e0a",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "6",
@@ -1243,21 +1581,33 @@
 "t": "Digestive system II: the intestine",
 "k": "weekly",
 "id": "baf8b88e97a2",
-"x": "aa604a12b248"
+"x": "aa604a12b248",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "7",
 "t": "Connective tissue",
 "k": "practical",
 "id": "216865066068",
-"x": "867df8588744"
+"x": "867df8588744",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "7",
 "t": "Circulatory system and blood: systemic and pulmonary circulation; plasma, red blood cells, white blood cells and platelets",
 "k": "weekly",
 "id": "393d2a76563a",
-"x": "8f0e79977951"
+"x": "8f0e79977951",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "8",
@@ -1271,21 +1621,33 @@
 "t": "Muscular tissue",
 "k": "practical",
 "id": "858ee738eb7c",
-"x": "62d3ed5ed497"
+"x": "62d3ed5ed497",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "9",
 "t": "Nervous tissue",
 "k": "practical",
 "id": "063b85c92593",
-"x": "2612ecdc22ea"
+"x": "2612ecdc22ea",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "9",
 "t": "Immunity and the blood: human immunity and cellular immunity",
 "k": "weekly",
 "id": "705af25f9aee",
-"x": "f731b0771ab6"
+"x": "f731b0771ab6",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "10",
@@ -1306,21 +1668,33 @@
 "t": "Digestive system (digestion)",
 "k": "practical",
 "id": "e69c70caea28",
-"x": "50fc89d2ccbe"
+"x": "50fc89d2ccbe",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "12",
 "t": "Digestive system (small and large intestine)",
 "k": "practical",
 "id": "109f587cdd36",
-"x": "08246e697bfb"
+"x": "08246e697bfb",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "13",
 "t": "Blood",
 "k": "practical",
 "id": "0a49dedb32ef",
-"x": "90ec3e8da1cb"
+"x": "90ec3e8da1cb",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "14",
@@ -1336,10 +1710,16 @@
 "id": "f221f962e6e9",
 "x": "f4a8c33d7728"
 }
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
+}
 ]
 },
 {
-"name": "كيمياء عضويةI",
+"name": "كيمياء عضوية I",
 "nameEn": "",
 "code": "PPCS 12",
 "stage": "1",
@@ -1535,7 +1915,7 @@
 ]
 },
 {
-"name": "صيدلة فيزياويةI",
+"name": "صيدلة فيزياوية I",
 "nameEn": "",
 "code": "PPCT 23",
 "stage": "2",
@@ -1654,7 +2034,7 @@
 ]
 },
 {
-"name": "علم األحياء المجهريةI",
+"name": "علم الأحياء المجهرية I",
 "nameEn": "",
 "code": "PCLS 24",
 "stage": "2",
@@ -1670,7 +2050,11 @@
 "t": "Importance and history of microbiology",
 "k": "weekly",
 "id": "c611af33089a",
-"x": "4da194f35f5c"
+"x": "4da194f35f5c",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "2",
@@ -1684,14 +2068,22 @@
 "t": "Bacterial physiology: physical and chemical growth determinants, growth curves and bacterial reproduction",
 "k": "weekly",
 "id": "8fc5b8e6519e",
-"x": "dde609098ca2"
+"x": "dde609098ca2",
+"L": [
+"medical-bacteriology",
+3
+]
 },
 {
 "w": "4",
 "t": "Bacterial genetics: genetic elements, mutation, transformation, conjugation and transduction",
 "k": "weekly",
 "id": "f94ff6f8f681",
-"x": "6001e26d88a3"
+"x": "6001e26d88a3",
+"L": [
+"medical-bacteriology",
+3
+]
 },
 {
 "w": "5",
@@ -1712,14 +2104,22 @@
 "t": "Sterilization: chemical and physical methods",
 "k": "weekly",
 "id": "f1f7388ddc0d",
-"x": "404888bcc3be"
+"x": "404888bcc3be",
+"L": [
+"medical-bacteriology",
+1
+]
 },
 {
 "w": "8",
 "t": "Chemotherapy",
 "k": "weekly",
 "id": "dae7d063ba95",
-"x": "baa0c93f9ff7"
+"x": "baa0c93f9ff7",
+"L": [
+"medical-bacteriology",
+4
+]
 },
 {
 "w": "9",
@@ -1733,21 +2133,33 @@
 "t": "Staphylococci; Streptococcus pyogenes; Streptococcus pneumoniae",
 "k": "weekly",
 "id": "9c8507ae9d45",
-"x": "f20a4adb176d"
+"x": "f20a4adb176d",
+"L": [
+"medical-bacteriology",
+5
+]
 },
 {
 "w": "11",
 "t": "Aerobic spore-forming bacteria: Bacillus species (B. anthracis, B. subtilis, B. cereus)",
 "k": "weekly",
 "id": "fc90ad14c895",
-"x": "7c42b0d72012"
+"x": "7c42b0d72012",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "12",
 "t": "Clostridium perfringens, C. tetani and C. botulinum",
 "k": "weekly",
 "id": "b25a0dca6fb7",
-"x": "a6fcc12c6575"
+"x": "a6fcc12c6575",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "13",
@@ -1768,19 +2180,33 @@
 "t": "Mycobacterium tuberculosis; M. leprae",
 "k": "weekly",
 "id": "e01fa9af151e",
-"x": "8414c46ae60e"
+"x": "8414c46ae60e",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "16",
 "t": "Chlamydiae; Actinomycetes",
 "k": "weekly",
 "id": "28c56b0e6b36",
-"x": "14a24e7674e9"
+"x": "14a24e7674e9",
+"L": [
+"medical-bacteriology",
+10
+]
+}
+],
+"lessons": [
+{
+"id": "medical-bacteriology",
+"title": "علم البكتريا الطبية والتشخيصية"
 }
 ]
 },
 {
-"name": "علم وظائف األعضاءII",
+"name": "علم وظائف الأعضاء II",
 "nameEn": "",
 "code": "PPCL 21",
 "stage": "2",
@@ -1796,21 +2222,33 @@
 "t": "Total white blood cell count",
 "k": "practical",
 "id": "c58459c08454",
-"x": "e9874357a4cf"
+"x": "e9874357a4cf",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "3–4",
 "t": "Differential white blood cell count",
 "k": "practical",
 "id": "5aa91bdefc93",
-"x": "2c0ad96b218d"
+"x": "2c0ad96b218d",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "5–6",
 "t": "Red blood cell count",
 "k": "practical",
 "id": "023f15974b40",
-"x": "4c722cf2e4a0"
+"x": "4c722cf2e4a0",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "7–8",
@@ -1824,14 +2262,22 @@
 "t": "Erythrocyte sedimentation rate (ESR)",
 "k": "practical",
 "id": "d7fa6409d7fd",
-"x": "3cb1ae41e7a4"
+"x": "3cb1ae41e7a4",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "11",
 "t": "Blood glucose monitoring",
 "k": "practical",
 "id": "ce0e721d3b5f",
-"x": "c125658e5eee"
+"x": "c125658e5eee",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "12–13",
@@ -1847,10 +2293,20 @@
 "id": "83bdfa40a478",
 "x": "b108d5d4ac03"
 }
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
+},
+{
+"id": "histology",
+"title": "علم الأنسجة"
+}
 ]
 },
 {
-"name": "كيمياء عضويةII",
+"name": "كيمياء عضوية II",
 "nameEn": "",
 "code": "PPCS 23",
 "stage": "2",
@@ -1941,7 +2397,7 @@
 ]
 },
 {
-"name": "عقاقير ونباتات طبيةI",
+"name": "عقاقير ونباتات طبية I",
 "nameEn": "",
 "code": "PPCG 21",
 "stage": "2",
@@ -2060,7 +2516,7 @@
 ]
 },
 {
-"name": "علم األحياء المجهريةII",
+"name": "علم الأحياء المجهرية II",
 "nameEn": "",
 "code": "PCLS 25",
 "stage": "2",
@@ -2125,21 +2581,33 @@
 "t": "Introduction to virology",
 "k": "weekly",
 "id": "8623f005cb89",
-"x": "ae8dfe1d52b9"
+"x": "ae8dfe1d52b9",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "9",
 "t": "Reproduction of viruses",
 "k": "weekly",
 "id": "82a9bbca54e5",
-"x": "eed0ea9fdcb4"
+"x": "eed0ea9fdcb4",
+"L": [
+"virology-mycology",
+0
+]
 },
 {
 "w": "10",
 "t": "Antiviral therapy",
 "k": "weekly",
 "id": "84e791cc7a27",
-"x": "24c5b887c40d"
+"x": "24c5b887c40d",
+"L": [
+"virology-mycology",
+3
+]
 },
 {
 "w": "11",
@@ -2183,10 +2651,20 @@
 "id": "3de2eeef4516",
 "x": "b102dbb6d0f1"
 }
+],
+"lessons": [
+{
+"id": "medical-bacteriology",
+"title": "علم البكتريا الطبية والتشخيصية"
+},
+{
+"id": "virology-mycology",
+"title": "علم الفايروسات والفطريات الطبية"
+}
 ]
 },
 {
-"name": "تقانة صيدالنية",
+"name": "تقانة صيدلانية",
 "nameEn": "",
 "code": "PPCT 35",
 "stage": "3",
@@ -2305,7 +2783,7 @@
 ]
 },
 {
-"name": "عقاقير ونباتات طبيةII",
+"name": "عقاقير ونباتات طبية II",
 "nameEn": "",
 "code": "PPCG 32",
 "stage": "3",
@@ -2529,7 +3007,7 @@
 ]
 },
 {
-"name": "علم فسلجة األمراض",
+"name": "علم فسلجة الأمراض",
 "nameEn": "",
 "code": "PCLS 37",
 "stage": "3",
@@ -2753,7 +3231,7 @@
 ]
 },
 {
-"name": "كيمياء صيدالنية ال عضوية",
+"name": "كيمياء صيدلانية ال عضوية",
 "nameEn": "",
 "code": "PPCS 35",
 "stage": "3",
@@ -2858,7 +3336,7 @@
 ]
 },
 {
-"name": "علم األدويةI",
+"name": "علم الأدوية I",
 "nameEn": "",
 "code": "PPCL 33",
 "stage": "3",
@@ -2874,56 +3352,88 @@
 "t": "Introduction to pharmacology – pharmacokinetics",
 "k": "weekly",
 "id": "ae701606cab5",
-"x": "7ba1ac7b8e59"
+"x": "7ba1ac7b8e59",
+"L": [
+"pharmacology-1",
+0
+]
 },
 {
 "w": "2",
 "t": "Pharmacodynamics",
 "k": "weekly",
 "id": "f8849887049d",
-"x": "5c697484928d"
+"x": "5c697484928d",
+"L": [
+"pharmacology-1",
+1
+]
 },
 {
 "w": "3",
 "t": "Introduction to the autonomic nervous system",
 "k": "weekly",
 "id": "216907626c38",
-"x": "9fa28a8857d6"
+"x": "9fa28a8857d6",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "4",
 "t": "Cholinergic agonists",
 "k": "weekly",
 "id": "0e9bb3bec594",
-"x": "12a0b71b15b8"
+"x": "12a0b71b15b8",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "5",
 "t": "Cholinergic antagonists",
 "k": "weekly",
 "id": "ab6ad2bdcce4",
-"x": "1b6e24fee1e0"
+"x": "1b6e24fee1e0",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "6",
 "t": "Adrenergic agonists",
 "k": "weekly",
 "id": "3f6fbf4991fd",
-"x": "d2dda712b17e"
+"x": "d2dda712b17e",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "7",
 "t": "Adrenergic antagonists",
 "k": "weekly",
 "id": "b41de92e4868",
-"x": "d8e1d86b440b"
+"x": "d8e1d86b440b",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "8",
 "t": "Principles of antimicrobial therapy",
 "k": "weekly",
 "id": "718f6def26b5",
-"x": "f2d1f7f1559e"
+"x": "f2d1f7f1559e",
+"L": [
+"pharmacology-1",
+3
+]
 },
 {
 "w": "9",
@@ -2937,14 +3447,22 @@
 "t": "Protein synthesis inhibitors",
 "k": "weekly",
 "id": "33e491bc5d12",
-"x": "ad8b020c8f5e"
+"x": "ad8b020c8f5e",
+"L": [
+"pharmacology-1",
+4
+]
 },
 {
 "w": "11",
 "t": "Quinolones, folic acid antagonists and urinary tract antiseptics",
 "k": "weekly",
 "id": "4a18c58375b9",
-"x": "dca32779e3f3"
+"x": "dca32779e3f3",
+"L": [
+"pharmacology-1",
+5
+]
 },
 {
 "w": "12",
@@ -2958,26 +3476,44 @@
 "t": "Antiprotozoal drugs and anthelmintics",
 "k": "weekly",
 "id": "52242500841e",
-"x": "831e675cc5cd"
+"x": "831e675cc5cd",
+"L": [
+"pharmacology-1",
+6
+]
 },
 {
 "w": "14",
 "t": "Antifungal drugs",
 "k": "weekly",
 "id": "2ea4742c6d35",
-"x": "60f530e91131"
+"x": "60f530e91131",
+"L": [
+"pharmacology-1",
+6
+]
 },
 {
 "w": "15",
 "t": "Antiviral drugs",
 "k": "weekly",
 "id": "d56499423ed5",
-"x": "0cb734209cbf"
+"x": "0cb734209cbf",
+"L": [
+"pharmacology-1",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "pharmacology-1",
+"title": "علم الأدوية 1: المبادئ ومضادات الميكروبات"
 }
 ]
 },
 {
-"name": "كيمياء عضوية صيدالنيةI",
+"name": "كيمياء عضوية صيدلانية I",
 "nameEn": "",
 "code": "PPCS 36",
 "stage": "3",
@@ -3425,7 +3961,7 @@
 ]
 },
 {
-"name": "صيدلة سريريةI",
+"name": "صيدلة سريرية I",
 "nameEn": "",
 "code": "PCPC 42",
 "stage": "4",
@@ -3677,7 +4213,7 @@
 ]
 },
 {
-"name": "علم األدويةII",
+"name": "علم الأدوية II",
 "nameEn": "",
 "code": "PPCL 44",
 "stage": "4",
@@ -3693,7 +4229,11 @@
 "t": "Gastrointestinal drugs",
 "k": "weekly",
 "id": "b3954dba2103",
-"x": "bb00f6e679a8"
+"x": "bb00f6e679a8",
+"L": [
+"pharmacology-2",
+6
+]
 },
 {
 "w": "2",
@@ -3728,28 +4268,44 @@
 "t": "Antidepressants",
 "k": "weekly",
 "id": "8d5154efe51d",
-"x": "a891d2d7c3c0"
+"x": "a891d2d7c3c0",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "7",
 "t": "Opioids",
 "k": "weekly",
 "id": "4322ba23b56b",
-"x": "da49ce498ee2"
+"x": "da49ce498ee2",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "8",
 "t": "Anxiolytic and hypnotic drugs",
 "k": "weekly",
 "id": "79d0cc6ab5d8",
-"x": "0a717ae2ae34"
+"x": "0a717ae2ae34",
+"L": [
+"pharmacology-2",
+1
+]
 },
 {
 "w": "9",
 "t": "Antiepileptic drugs",
 "k": "weekly",
 "id": "9fbf9cb90f8d",
-"x": "b4502a3bb022"
+"x": "b4502a3bb022",
+"L": [
+"pharmacology-2",
+3
+]
 },
 {
 "w": "10",
@@ -3763,40 +4319,66 @@
 "t": "CNS stimulants",
 "k": "weekly",
 "id": "d4d496df1ff6",
-"x": "cb8891ad26ad"
+"x": "cb8891ad26ad",
+"L": [
+"pharmacology-2",
+0
+]
 },
 {
 "w": "12",
 "t": "Antihypertensive drugs",
 "k": "weekly",
 "id": "a79ad780121e",
-"x": "21480087aab6"
+"x": "21480087aab6",
+"L": [
+"pharmacology-2",
+5
+]
 },
 {
 "w": "13",
 "t": "Antianginal drugs",
 "k": "weekly",
 "id": "68e0dd5e4bfc",
-"x": "626f3738ee1f"
+"x": "626f3738ee1f",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "14",
 "t": "Treatment of heart failure",
 "k": "weekly",
 "id": "286cb04a9972",
-"x": "c2789e60c13b"
+"x": "c2789e60c13b",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "15",
 "t": "Antiarrhythmic drugs",
 "k": "weekly",
 "id": "20b2a306c80e",
-"x": "a43145631cf0"
+"x": "a43145631cf0",
+"L": [
+"pharmacology-2",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "pharmacology-2",
+"title": "علم الأدوية 2: الجهاز العصبي والقلب والدم والهضم والتنفس"
 }
 ]
 },
 {
-"name": "كيمياء عضوية صيدالنيةII",
+"name": "كيمياء عضوية صيدلانية II",
 "nameEn": "",
 "code": "PPCS 47",
 "stage": "4",
@@ -3866,7 +4448,7 @@
 ]
 },
 {
-"name": "الصيدلة الصناعيةI",
+"name": "الصيدلة الصناعية I",
 "nameEn": "",
 "code": "PPCT 48",
 "stage": "4",
@@ -3882,7 +4464,11 @@
 "t": "Mixing of pharmaceutical materials: solid–solid, liquid–liquid and solid– liquid mixing",
 "k": "practical",
 "id": "ae146d87f49e",
-"x": "a392edcbdec2"
+"x": "a392edcbdec2",
+"L": [
+"industrial-pharmacy-1",
+0
+]
 },
 {
 "w": "3–4",
@@ -3924,19 +4510,33 @@
 "t": "Drying: preparation of wet granules and moisture content (MC%) calculation",
 "k": "practical",
 "id": "32d5a438e65a",
-"x": "a81787c1c9b0"
+"x": "a81787c1c9b0",
+"L": [
+"industrial-pharmacy-1",
+2
+]
 },
 {
 "w": "14–15",
 "t": "Filtration and clarification (dialysis membrane and Büchner funnel)",
 "k": "practical",
 "id": "9c7c098b3bc2",
-"x": "62090ca5327c"
+"x": "62090ca5327c",
+"L": [
+"industrial-pharmacy-1",
+3
+]
+}
+],
+"lessons": [
+{
+"id": "industrial-pharmacy-1",
+"title": "الصيدلة الصناعية 1: العمليات الوحدوية والتعقيم"
 }
 ]
 },
 {
-"name": "علم األدويةIII",
+"name": "علم الأدوية III",
 "nameEn": "",
 "code": "PPCL 45",
 "stage": "4",
@@ -3952,14 +4552,22 @@
 "t": "Pituitary and hypothalamic hormones",
 "k": "weekly",
 "id": "e5495a714b8a",
-"x": "ed2c8bebb51f"
+"x": "ed2c8bebb51f",
+"L": [
+"pharmacology-3",
+0
+]
 },
 {
 "w": "2",
 "t": "Thyroid hormones",
 "k": "weekly",
 "id": "6cd63c6990ce",
-"x": "2a52ea65a32d"
+"x": "2a52ea65a32d",
+"L": [
+"pharmacology-3",
+0
+]
 },
 {
 "w": "3",
@@ -3973,28 +4581,44 @@
 "t": "Progestogens and contraceptives",
 "k": "weekly",
 "id": "c19658ee09d5",
-"x": "a1aceb69ec17"
+"x": "a1aceb69ec17",
+"L": [
+"pharmacology-3",
+1
+]
 },
 {
 "w": "5",
 "t": "Adrenal hormones",
 "k": "weekly",
 "id": "7b59b70d04c1",
-"x": "03709873978c"
+"x": "03709873978c",
+"L": [
+"pharmacology-3",
+1
+]
 },
 {
 "w": "6",
 "t": "Drugs used in the treatment of gout",
 "k": "weekly",
 "id": "c12dc2313850",
-"x": "6c3cb5802332"
+"x": "6c3cb5802332",
+"L": [
+"pharmacology-3",
+3
+]
 },
 {
 "w": "7",
 "t": "Non-steroidal anti- inflammatory drugs (NSAIDs)",
 "k": "weekly",
 "id": "db739f026612",
-"x": "2bc75e4a4bf7"
+"x": "2bc75e4a4bf7",
+"L": [
+"pharmacology-3",
+3
+]
 },
 {
 "w": "8",
@@ -4008,28 +4632,44 @@
 "t": "Antirheumatic drugs: traditional DMARDs and biological therapies in rheumatoid arthritis",
 "k": "weekly",
 "id": "a7c375050bae",
-"x": "5923b441d3b7"
+"x": "5923b441d3b7",
+"L": [
+"pharmacology-3",
+3
+]
 },
 {
 "w": "10",
 "t": "Insulin and oral hypoglycaemic drugs",
 "k": "weekly",
 "id": "ec0be42b4876",
-"x": "f3239f36759a"
+"x": "f3239f36759a",
+"L": [
+"pharmacology-3",
+2
+]
 },
 {
 "w": "11",
 "t": "Principles of cancer chemotherapy",
 "k": "weekly",
 "id": "b33968296d12",
-"x": "ea6857e8841a"
+"x": "ea6857e8841a",
+"L": [
+"pharmacology-3",
+4
+]
 },
 {
 "w": "12",
 "t": "Anticancer drugs",
 "k": "weekly",
 "id": "46ec03ce6857",
-"x": "00de88df2f3a"
+"x": "00de88df2f3a",
+"L": [
+"pharmacology-3",
+4
+]
 },
 {
 "w": "13",
@@ -4051,6 +4691,12 @@
 "k": "weekly",
 "id": "546fb82fb454",
 "x": "6fff1fbdbcbe"
+}
+],
+"lessons": [
+{
+"id": "pharmacology-3",
+"title": "علم الأدوية 3: الهرمونات والالتهاب والسرطان"
 }
 ]
 },
@@ -4174,7 +4820,7 @@
 ]
 },
 {
-"name": "كيمياء عضوية صيدالنيةIII",
+"name": "كيمياء عضوية صيدلانية III",
 "nameEn": "",
 "code": "PPCS 48",
 "stage": "4",
@@ -4237,7 +4883,7 @@
 ]
 },
 {
-"name": "الصيدلة الصناعيةII",
+"name": "الصيدلة الصناعية II",
 "nameEn": "",
 "code": "PPCT 59",
 "stage": "5",
@@ -4253,112 +4899,176 @@
 "t": "Direct compression method for the preparation of tablets",
 "k": "practical",
 "id": "55221e630ccb",
-"x": "6c0e6e6a8c0d"
+"x": "6c0e6e6a8c0d",
+"L": [
+"industrial-pharmacy-2",
+2
+]
 },
 {
 "w": "1",
 "t": "Solid dosage forms: tablets أ",
 "k": "weekly",
 "id": "fe16857323b2",
-"x": "788eb3f4102f"
+"x": "788eb3f4102f",
+"L": [
+"industrial-pharmacy-2",
+2
+]
 },
 {
 "w": "2",
 "t": "Tablet evaluation أ",
 "k": "weekly",
 "id": "ebc7e3c9828e",
-"x": "4a36669ed9b5"
+"x": "4a36669ed9b5",
+"L": [
+"industrial-pharmacy-2",
+3
+]
 },
 {
 "w": "3",
 "t": "Tablet coating أ",
 "k": "weekly",
 "id": "1f2b4785bee3",
-"x": "88e57cd54c0f"
+"x": "88e57cd54c0f",
+"L": [
+"industrial-pharmacy-2",
+3
+]
 },
 {
 "w": "3–4",
 "t": "Wet granulation method for the preparation of tablets",
 "k": "practical",
 "id": "afcbd3a56665",
-"x": "c00f6a3c2b76"
+"x": "c00f6a3c2b76",
+"L": [
+"industrial-pharmacy-2",
+2
+]
 },
 {
 "w": "4",
 "t": "Tablet-coating techniques أ",
 "k": "weekly",
 "id": "7b71cf43a6d0",
-"x": "ff0a4b63d91c"
+"x": "ff0a4b63d91c",
+"L": [
+"industrial-pharmacy-2",
+3
+]
 },
 {
 "w": "5",
 "t": "Capsules: introduction أ",
 "k": "weekly",
 "id": "51cdbe334613",
-"x": "95c225374701"
+"x": "95c225374701",
+"L": [
+"industrial-pharmacy-2",
+1
+]
 },
 {
 "w": "5",
 "t": "Evaluation of tablets (part 1)",
 "k": "practical",
 "id": "abb8ebbd9234",
-"x": "093be669622c"
+"x": "093be669622c",
+"L": [
+"industrial-pharmacy-2",
+3
+]
 },
 {
 "w": "6",
 "t": "Industrial capsule technologies أ",
 "k": "weekly",
 "id": "9e745aa5cf44",
-"x": "01b39c5c8fa4"
+"x": "01b39c5c8fa4",
+"L": [
+"industrial-pharmacy-2",
+1
+]
 },
 {
 "w": "6",
 "t": "Evaluation of tablets (part 2)",
 "k": "practical",
 "id": "b025399be9ed",
-"x": "27732d0783ca"
+"x": "27732d0783ca",
+"L": [
+"industrial-pharmacy-2",
+3
+]
 },
 {
 "w": "7",
 "t": "Preparation of capsules",
 "k": "practical",
 "id": "43ba80629d33",
-"x": "86102a820047"
+"x": "86102a820047",
+"L": [
+"industrial-pharmacy-2",
+1
+]
 },
 {
 "w": "7",
 "t": "Hard and soft capsules أ",
 "k": "weekly",
 "id": "5d3578db39c2",
-"x": "c1e894ff9426"
+"x": "c1e894ff9426",
+"L": [
+"industrial-pharmacy-2",
+1
+]
 },
 {
 "w": "8",
 "t": "Soft-capsule manufacturing techniques أ",
 "k": "weekly",
 "id": "0e80dd18d89a",
-"x": "6f71fd0479fb"
+"x": "6f71fd0479fb",
+"L": [
+"industrial-pharmacy-2",
+1
+]
 },
 {
 "w": "8",
 "t": "Evaluation of capsules",
 "k": "practical",
 "id": "6fecb91049c1",
-"x": "0d8e821a111d"
+"x": "0d8e821a111d",
+"L": [
+"industrial-pharmacy-2",
+1
+]
 },
 {
 "w": "9",
 "t": "Sustained-release dosage forms: preparation and characterization",
 "k": "practical",
 "id": "07ff0954e43c",
-"x": "dba34b2f3f9d"
+"x": "dba34b2f3f9d",
+"L": [
+"industrial-pharmacy-2",
+4
+]
 },
 {
 "w": "9",
 "t": "Microcapsules and microencapsulation",
 "k": "weekly",
 "id": "5e59af002c76",
-"x": "3acd687ef1f6"
+"x": "3acd687ef1f6",
+"L": [
+"industrial-pharmacy-2",
+1
+]
 },
 {
 "w": "10",
@@ -4372,7 +5082,11 @@
 "t": "Capsule dosage form: preparation and evaluation",
 "k": "practical",
 "id": "97952d4b6beb",
-"x": "396548420692"
+"x": "396548420692",
+"L": [
+"industrial-pharmacy-2",
+1
+]
 },
 {
 "w": "11",
@@ -4386,7 +5100,11 @@
 "t": "Tablet evaluation: reinforcement and applications أ",
 "k": "weekly",
 "id": "e01c57e96c18",
-"x": "b2f19ce36a6c"
+"x": "b2f19ce36a6c",
+"L": [
+"industrial-pharmacy-2",
+3
+]
 },
 {
 "w": "12",
@@ -4400,7 +5118,11 @@
 "t": "Tablet coating and coating techniques: reinforcement and review أ",
 "k": "weekly",
 "id": "9d4b9a85c1a6",
-"x": "43d3c54c5ccf"
+"x": "43d3c54c5ccf",
+"L": [
+"industrial-pharmacy-2",
+3
+]
 },
 {
 "w": "13",
@@ -4421,14 +5143,28 @@
 "t": "Capsule technologies: reinforcement of hard- and soft-capsule manufacturing أ",
 "k": "weekly",
 "id": "61bf2c8c2178",
-"x": "560466234a0c"
+"x": "560466234a0c",
+"L": [
+"industrial-pharmacy-2",
+1
+]
 },
 {
 "w": "15",
 "t": "Integrated review: tablets, capsules, microcapsules, liquid and semisolid dosage forms أ",
 "k": "weekly",
 "id": "36766e8da387",
-"x": "39e6ec57c151"
+"x": "39e6ec57c151",
+"L": [
+"industrial-pharmacy-2",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "industrial-pharmacy-2",
+"title": "الصيدلة الصناعية 2: الأشكال الصلبة والتحرر والثباتية"
 }
 ]
 },
@@ -4645,14 +5381,22 @@
 "t": "Disorders of carbohydrate metabolism: hyperglycaemia, diabetes, hypoglycaemia; oral glucose tolerance test",
 "k": "practical",
 "id": "8448a29b4463",
-"x": "0ca1d05cd451"
+"x": "0ca1d05cd451",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "2",
 "t": "Lipid metabolism disorders: triglycerides, total cholesterol and HDL-c",
 "k": "practical",
 "id": "8989f4a47e88",
-"x": "656606dff790"
+"x": "656606dff790",
+"L": [
+"clinical-biochemistry",
+3
+]
 },
 {
 "w": "3",
@@ -4673,7 +5417,11 @@
 "t": "Diagnostic enzymes: alkaline phosphatase and CK",
 "k": "practical",
 "id": "6bb9d2a8663a",
-"x": "b0262ec015a9"
+"x": "b0262ec015a9",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "6–7",
@@ -4682,10 +5430,16 @@
 "id": "7e419bb9acce",
 "x": "8da8d8b7ecb7"
 }
+],
+"lessons": [
+{
+"id": "clinical-biochemistry",
+"title": "الكيمياء الحياتية"
+}
 ]
 },
 {
-"name": "كيمياء عضوية صيدالنيةIV",
+"name": "كيمياء عضوية صيدلانية IV",
 "nameEn": "",
 "code": "PPCS 59",
 "stage": "5",
@@ -5007,7 +5761,7 @@
 ]
 },
 {
-"name": "تقانة حيوية صيدالنية",
+"name": "تقانة حيوية صيدلانية",
 "nameEn": "",
 "code": "PCLS 512",
 "stage": "5",
@@ -5091,7 +5845,7 @@
 ]
 },
 {
-"name": "عالجات تطبيقيةII",
+"name": "علاجات تطبيقية II",
 "nameEn": "",
 "code": "PCPC 57",
 "stage": "5",
