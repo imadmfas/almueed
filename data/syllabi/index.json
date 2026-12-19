@@ -92,6 +92,54 @@
    ]
   },
   {
+   "id": "f19e3fdcca",
+   "alias": [
+    "d32e3d06d4"
+   ],
+   "university": "الجامعة العراقية",
+   "college": "كلية العلوم الإسلامية",
+   "department": "التفسير",
+   "year": "2025-2026",
+   "courses": 13,
+   "weeks": 136,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 136,
+   "systems": [],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 3
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 1
+    },
+    {
+     "stage": "2",
+     "semester": "2",
+     "courses": 1
+    },
+    {
+     "stage": "3",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "3",
+     "semester": "2",
+     "courses": 3
+    },
+    {
+     "stage": "4",
+     "semester": "1",
+     "courses": 1
+    }
+   ]
+  },
+  {
    "id": "55a8bcf784",
    "alias": [
     "7b537a7248"
@@ -113,6 +161,76 @@
      "stage": "3",
      "semester": "",
      "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "ea2632f974",
+   "alias": [
+    "d1688e7fa0"
+   ],
+   "university": "كلية الزهراوي",
+   "college": "كلية الصيدلة",
+   "department": "الصيدلة",
+   "year": "2025-2026",
+   "courses": 39,
+   "weeks": 666,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 536,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 6
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "2",
+     "courses": 2
+    },
+    {
+     "stage": "3",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "3",
+     "semester": "2",
+     "courses": 2
+    },
+    {
+     "stage": "4",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "4",
+     "semester": "2",
+     "courses": 4
+    },
+    {
+     "stage": "5",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "5",
+     "semester": "2",
+     "courses": 4
     }
    ]
   },

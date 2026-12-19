@@ -1,0 +1,5220 @@
+{
+"id": "ea2632f974",
+"alias": [
+"d1688e7fa0"
+],
+"university": "كلية الزهراوي",
+"college": "كلية الصيدلة",
+"department": "الصيدلة",
+"year": "2025-2026",
+"courses": [
+{
+"name": "إحصاء حيوي",
+"nameEn": "",
+"code": "MAT 12",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "99436d44-c3b3-50b8-9ec2-40e3e783b443",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "40",
+"weeks": [
+{
+"w": "1",
+"t": "Mathematical functions",
+"k": "weekly",
+"id": "cdd3092a8dfb",
+"x": "29a5d8c6ea3f"
+},
+{
+"w": "2",
+"t": "Fractions and their applications",
+"k": "weekly",
+"id": "bce701a7a33b",
+"x": "b74b081a8f66"
+},
+{
+"w": "3",
+"t": "Percentage and its applications in pharmaceutical calculations",
+"k": "weekly",
+"id": "9a2e843dc8be",
+"x": "09d6564e6170"
+},
+{
+"w": "4",
+"t": "Data plotting in pharmaceutical calculations",
+"k": "weekly",
+"id": "b1f65dba7889",
+"x": "263edbafb15f"
+},
+{
+"w": "5",
+"t": "Differentiation and integration formulas",
+"k": "weekly",
+"id": "7a199bf937e9",
+"x": "ede7a2b0a591"
+},
+{
+"w": "6",
+"t": "Introduction to biostatistics",
+"k": "weekly",
+"id": "633a5194b526",
+"x": "8845053ddb81"
+},
+{
+"w": "7",
+"t": "Data description (numerical data)",
+"k": "weekly",
+"id": "bd20ed224331",
+"x": "3a513063881f"
+},
+{
+"w": "8",
+"t": "Data description (categorical data)",
+"k": "weekly",
+"id": "2c6fc489bd48",
+"x": "8167e08592a2"
+},
+{
+"w": "9",
+"t": "Types of clinical trials",
+"k": "weekly",
+"id": "ebe380c7def0",
+"x": "b3115dd0f793"
+},
+{
+"w": "10",
+"t": "Binomial distribution of data",
+"k": "weekly",
+"id": "0b5ebe7875a7",
+"x": "d650c8e0a974"
+},
+{
+"w": "11",
+"t": "Principles of data analysis",
+"k": "weekly",
+"id": "cb54719d5322",
+"x": "c397422477b1"
+},
+{
+"w": "12",
+"t": "Parametric tests for data analysis",
+"k": "weekly",
+"id": "8b39086f6227",
+"x": "7c43a984606c"
+},
+{
+"w": "13",
+"t": "Non-parametric tests for data analysis",
+"k": "weekly",
+"id": "403837db13af",
+"x": "09d263445ab6"
+},
+{
+"w": "14",
+"t": "Chi-square test and Fisher's exact test",
+"k": "weekly",
+"id": "61b27ddaf67b",
+"x": "2b42258814e4"
+},
+{
+"w": "15",
+"t": "Correlation and regression",
+"k": "weekly",
+"id": "ff016e2d650f",
+"x": "56ee4ca99b22"
+}
+]
+},
+{
+"name": "الديمقراطية وحقوق اإلنسان",
+"nameEn": "",
+"code": "DEM 15",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "b86daef7-afaf-549f-8b83-3cc4658cffe5",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "44",
+"weeks": [
+{
+"w": "1",
+"t": "Definition of democracy: meaning, basic terminology and introductory concepts",
+"k": "weekly",
+"id": "4497ce148b69",
+"x": "b2444bc2fa42"
+},
+{
+"w": "2",
+"t": "Origins and different concepts of democracy",
+"k": "weekly",
+"id": "13446e7d8a4d",
+"x": "cee61c26df39"
+},
+{
+"w": "3",
+"t": "Characteristics of the democratic system",
+"k": "weekly",
+"id": "75dfa6bb3c68",
+"x": "48dff265ca7f"
+},
+{
+"w": "4",
+"t": "Conditions, foundations and pillars of democracy",
+"k": "weekly",
+"id": "7e375a74c5b7",
+"x": "f43bda77ffe8"
+},
+{
+"w": "5",
+"t": "Types of democracy and democracy in Islam",
+"k": "weekly",
+"id": "6270849478e5",
+"x": "d4a00a80aade"
+},
+{
+"w": "6",
+"t": "Majority-rule systems: political decision- making and representation",
+"k": "weekly",
+"id": "8713129bd665",
+"x": "cf309e797ba7"
+},
+{
+"w": "7",
+"t": "Advantages and disadvantages of democracy",
+"k": "weekly",
+"id": "cedaa396022b",
+"x": "92883bb3af8b"
+},
+{
+"w": "8",
+"t": "Common principles and systems of democracy",
+"k": "weekly",
+"id": "afc43f7d2dd5",
+"x": "611a226b78f3"
+},
+{
+"w": "9",
+"t": "Civil and political rights",
+"k": "weekly",
+"id": "9e1356794e35",
+"x": "178c5eb99418"
+},
+{
+"w": "10",
+"t": "Types of human rights in international law I",
+"k": "weekly",
+"id": "8f0fa4730382",
+"x": "2dd9cbfa072a"
+},
+{
+"w": "11",
+"t": "Types of human rights in international law II",
+"k": "weekly",
+"id": "7daa82aa4336",
+"x": "f64d1fb261b5"
+},
+{
+"w": "12",
+"t": "Universal Declaration of Human Rights",
+"k": "weekly",
+"id": "e5dab58d15dd",
+"x": "2718f38ed903"
+},
+{
+"w": "13",
+"t": "Differences in rights across religions",
+"k": "weekly",
+"id": "25e8b9b7ee3f",
+"x": "7899a8223dfa"
+},
+{
+"w": "14",
+"t": "Women's and children's rights",
+"k": "weekly",
+"id": "5495a93fe6d0",
+"x": "1afd5d7870c5"
+},
+{
+"w": "15",
+"t": "Women's rights between Sharia and law",
+"k": "weekly",
+"id": "0776f077be43",
+"x": "fb427bcbecf1"
+}
+]
+},
+{
+"name": "علم التشريح البشري والنسيجي",
+"nameEn": "",
+"code": "PCLS 11",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "b12bfd92-bc89-59ae-b2e1-39abc53b522a",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "24",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to general anatomy",
+"k": "weekly",
+"id": "7ba6e1787d72",
+"x": "c045c577c395"
+},
+{
+"w": "1",
+"t": "Slide preparation techniques and microscopic structure of blood vessels",
+"k": "practical",
+"id": "fed3b9acae6f",
+"x": "4cd78eef2d3b"
+},
+{
+"w": "2",
+"t": "Anatomical terms and models",
+"k": "weekly",
+"id": "19998a98d3da",
+"x": "e54b580d5d5a"
+},
+{
+"w": "2",
+"t": "Microscopic structure of lymphatic capillaries and vessels",
+"k": "practical",
+"id": "9c2a56b1d345",
+"x": "9c5ae1ca586a"
+},
+{
+"w": "3",
+"t": "Skeleton: bones and joints",
+"k": "weekly",
+"id": "c0f2e60e970e",
+"x": "64e93babe42f"
+},
+{
+"w": "3",
+"t": "Histological features of the thymus, spleen and lymph nodes",
+"k": "practical",
+"id": "ce5db012fb60",
+"x": "de2333e00e41"
+},
+{
+"w": "4",
+"t": "Mucosa-associated lymphoid tissue and tonsils",
+"k": "practical",
+"id": "409378b61fb3",
+"x": "dc0d484d7491"
+},
+{
+"w": "4",
+"t": "Circulatory system",
+"k": "weekly",
+"id": "dd768bfdd220",
+"x": "b7ee13740580"
+},
+{
+"w": "5",
+"t": "Glandular epithelium and the endocrine system",
+"k": "weekly",
+"id": "377dc1ceff7b",
+"x": "b8fa3044b843"
+},
+{
+"w": "5",
+"t": "Histology of central and peripheral nervous tissue",
+"k": "practical",
+"id": "78fcebd3af0a",
+"x": "200c516379a8"
+},
+{
+"w": "6",
+"t": "Respiratory conducting zone and alveolar lung tissue",
+"k": "practical",
+"id": "8c70bc7a2708",
+"x": "0a15188072de"
+},
+{
+"w": "6",
+"t": "Digestive system I (upper GIT): oral cavity, pharynx, oesophagus and stomach",
+"k": "weekly",
+"id": "dba16e61215a",
+"x": "8289bf92b6a3"
+},
+{
+"w": "7",
+"t": "Histological layers of the oesophagus, stomach and intestinal wall",
+"k": "practical",
+"id": "58cec96b1d1e",
+"x": "2347f986c437"
+},
+{
+"w": "7",
+"t": "Digestive system II (lower GIT and accessory organs): small and large intestine, rectum, anus, salivary glands, pancreas, liver and gallbladder",
+"k": "weekly",
+"id": "dc793eb3b498",
+"x": "f5fdfc508f57"
+},
+{
+"w": "8",
+"t": "Respiratory system",
+"k": "weekly",
+"id": "8eb8946833d8",
+"x": "a287e660a606"
+},
+{
+"w": "8",
+"t": "Salivary glands, liver, pancreas and gallbladder",
+"k": "practical",
+"id": "e72db1a09f5d",
+"x": "45d8e3060887"
+},
+{
+"w": "9",
+"t": "Adenohypophysis and neurohypophysis",
+"k": "practical",
+"id": "5a674458d4d5",
+"x": "9d331a8fd182"
+},
+{
+"w": "9",
+"t": "Nervous system",
+"k": "weekly",
+"id": "8327a8ca758c",
+"x": "e12b121dabe9"
+},
+{
+"w": "10",
+"t": "Urinary system",
+"k": "weekly",
+"id": "4b593759f88f",
+"x": "8fb836e9b261"
+},
+{
+"w": "10",
+"t": "Adrenal, thyroid, parathyroid and pineal glands",
+"k": "practical",
+"id": "6fcd0d059d39",
+"x": "5b451f2db39d"
+},
+{
+"w": "11",
+"t": "Lymphoid tissue",
+"k": "weekly",
+"id": "2d48b87b08e8",
+"x": "069b5c127839"
+},
+{
+"w": "11",
+"t": "Seminiferous tubules and stages of sperm development",
+"k": "practical",
+"id": "751c7e5d35ee",
+"x": "5bf1cc4dadac"
+},
+{
+"w": "12",
+"t": "Lymphoid nodules (MALT) and tonsils",
+"k": "weekly",
+"id": "9de9c1fb1393",
+"x": "40de03eb0bca"
+},
+{
+"w": "12",
+"t": "Epididymis, vas deferens and prostate",
+"k": "practical",
+"id": "ba85c7130c5b",
+"x": "3a0a4514dfac"
+},
+{
+"w": "13",
+"t": "Ovarian follicles, uterine tubes and endometrium",
+"k": "practical",
+"id": "133e5631ab14",
+"x": "e8e1cdcf00ce"
+},
+{
+"w": "13",
+"t": "Male reproductive system",
+"k": "weekly",
+"id": "da0d39cb3882",
+"x": "638ec622885e"
+},
+{
+"w": "14",
+"t": "Renal nephrons and urinary tract epithelium",
+"k": "practical",
+"id": "08b508e9fbf6",
+"x": "2b016bc4a9f4"
+},
+{
+"w": "14",
+"t": "Female reproductive system",
+"k": "weekly",
+"id": "1b04fd494ea7",
+"x": "b4d2077129ab"
+},
+{
+"w": "15",
+"t": "Integumentary system (the skin)",
+"k": "weekly",
+"id": "6523c0aeb538",
+"x": "0a7681f9b24a"
+},
+{
+"w": "15",
+"t": "Thick and thin skin: comparative epidermal layers",
+"k": "practical",
+"id": "787a48ac6e1d",
+"x": "bf7c632ce90f"
+}
+]
+},
+{
+"name": "فيزياء طبية",
+"nameEn": "",
+"code": "PPCT 11",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "49dc6d81-1e73-59be-8f53-21dd078135af",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "27",
+"weeks": [
+{
+"w": "1",
+"t": "General concepts and thermodynamics: methods of physics and standards; thermodynamic systems and their properties; conservation of energy أ",
+"k": "weekly",
+"id": "9094198c5d0c",
+"x": "bdd59abdc206"
+},
+{
+"w": "1",
+"t": "General concepts and thermodynamics: measurement standards, units and laboratory instruments",
+"k": "practical",
+"id": "fe0d36a4a31c",
+"x": "17701c6810c0"
+},
+{
+"w": "2",
+"t": "Pressure, temperature and gas laws: Celsius, Fahrenheit and Kelvin scales; equation of state; ideal and real gases أ",
+"k": "weekly",
+"id": "b09b63063828",
+"x": "be954a8cae71"
+},
+{
+"w": "2",
+"t": "Pressure, temperature and gas laws",
+"k": "practical",
+"id": "b8771a41cbaf",
+"x": "ba3256d87a0a"
+},
+{
+"w": "3",
+"t": "Heat, energy, work and power; Boyle's and Charles's laws",
+"k": "practical",
+"id": "224479057580",
+"x": "35fa299d4f9a"
+},
+{
+"w": "3",
+"t": "Heat, energy, work and power: first law of thermodynamics; Boyle's and Charles's laws أ",
+"k": "weekly",
+"id": "58b457603832",
+"x": "1fb27a336bdc"
+},
+{
+"w": "4",
+"t": "Blood glucose monitoring devices (glucometers)",
+"k": "practical",
+"id": "bd6eef0d5cae",
+"x": "413fad4c1d54"
+},
+{
+"w": "4",
+"t": "Blood glucose monitoring devices: physical principles, components and clinical applications أ",
+"k": "weekly",
+"id": "e626ced73e10",
+"x": "9c5467714afc"
+},
+{
+"w": "5",
+"t": "Parenteral infusion devices and cardiac output measurement أ",
+"k": "weekly",
+"id": "4edd33648b7a",
+"x": "fa5818306b50"
+},
+{
+"w": "5",
+"t": "Parenteral infusion devices and cardiac output measurement",
+"k": "practical",
+"id": "7c8bc060e689",
+"x": "b5db175cf115"
+},
+{
+"w": "6",
+"t": "Implantable cardiac pacemakers",
+"k": "practical",
+"id": "b8f1d345c902",
+"x": "bff8642f9d9e"
+},
+{
+"w": "6",
+"t": "Implantable cardiac pacemakers: electrical principles, components and function",
+"k": "weekly",
+"id": "e38d8171996b",
+"x": "da7252e894b2"
+},
+{
+"w": "7",
+"t": "Electrocardiogram (ECG): electrical activity of the heart, leads, recording and waveforms أ",
+"k": "weekly",
+"id": "2182e48b2f22",
+"x": "cdbf10e47ed1"
+},
+{
+"w": "7",
+"t": "Electrocardiogram (ECG): electrodes, leads and waveform",
+"k": "practical",
+"id": "b134556229b0",
+"x": "a7450f02d52c"
+},
+{
+"w": "8",
+"t": "Electroencephalography (EEG): electrical activity of the brain, electrodes and recording أ",
+"k": "weekly",
+"id": "ac425f26bc0a",
+"x": "585a82c50135"
+},
+{
+"w": "8",
+"t": "Electroencephalography (EEG): signal acquisition and brain-wave patterns",
+"k": "practical",
+"id": "bcb1ab54b668",
+"x": "ca5f99780120"
+},
+{
+"w": "9",
+"t": "Thermal radiation and heat transfer",
+"k": "practical",
+"id": "7e568ad9271b",
+"x": "45616d6c74f6"
+},
+{
+"w": "9",
+"t": "Thermal radiation and heat transfer: Kirchhoff's, Planck's, Stefan–Boltzmann and Wien's laws; conduction, convection and radiation أ",
+"k": "weekly",
+"id": "fa4d8d86b4c6",
+"x": "cb40e49fc15c"
+},
+{
+"w": "10",
+"t": "X-rays and X-ray spectra",
+"k": "practical",
+"id": "55edb9b19ec8",
+"x": "b0a7e178bdba"
+},
+{
+"w": "10",
+"t": "X-rays: production, spectra, absorption and medical imaging أ",
+"k": "weekly",
+"id": "71923e500119",
+"x": "f6909a0289a4"
+},
+{
+"w": "11",
+"t": "UV and IR radiation and the biological effects of radiation; radiation safety أ",
+"k": "weekly",
+"id": "7d8a830c4729",
+"x": "d31703eab687"
+},
+{
+"w": "11",
+"t": "UV, IR and biological effects of radiation",
+"k": "practical",
+"id": "9d361f49b02e",
+"x": "607ef97ad86b"
+},
+{
+"w": "12",
+"t": "Radiotherapy and radioactive iodine",
+"k": "practical",
+"id": "90b76309bae3",
+"x": "a80ec6915cdf"
+},
+{
+"w": "12",
+"t": "Radiotherapy and radioactive iodine أ",
+"k": "weekly",
+"id": "b1092350a8cb",
+"x": "f4e33f6fc8fc"
+},
+{
+"w": "13",
+"t": "Magnetic resonance imaging (MRI): principles, image formation and safety أ",
+"k": "weekly",
+"id": "f0b9400d1d5d",
+"x": "c7a2f782d521"
+},
+{
+"w": "13",
+"t": "Magnetic resonance imaging (MRI)",
+"k": "practical",
+"id": "f3fa817a4121",
+"x": "a3efeff82afc"
+},
+{
+"w": "14",
+"t": "Computed tomography (CT): X-ray attenuation, image reconstruction and applications أ",
+"k": "weekly",
+"id": "253094954890",
+"x": "5bb4a3e99780"
+},
+{
+"w": "14",
+"t": "Computed tomography (CT scan)",
+"k": "practical",
+"id": "be619d3a1b0d",
+"x": "786b07b97903"
+},
+{
+"w": "15",
+"t": "Diffusion and rheology: diffusion in biological systems; viscosity and flow behaviour أ",
+"k": "weekly",
+"id": "a47fb303e853",
+"x": "1e5168f6bbea"
+},
+{
+"w": "15",
+"t": "Diffusion and rheology (viscosity measurement)",
+"k": "practical",
+"id": "caa0c38d0a07",
+"x": "9114271ebaa4"
+}
+]
+},
+{
+"name": "كيمياء تحليلية",
+"nameEn": "",
+"code": "PPCS 11",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "a7172db3-385c-56a7-b769-0b5451113812",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "33",
+"weeks": [
+{
+"w": "1",
+"t": "Review of elementary concepts",
+"k": "practical",
+"id": "271607914a02",
+"x": "656d719dfc6a"
+},
+{
+"w": "2",
+"t": "Laboratory equipment",
+"k": "practical",
+"id": "719f182adb71",
+"x": "44fb8c94f56f"
+},
+{
+"w": "3",
+"t": "Quantitative methods of analysis",
+"k": "practical",
+"id": "4c8e55f33ac3",
+"x": "f7d78326911d"
+},
+{
+"w": "4",
+"t": "Volumetric methods of analysis",
+"k": "practical",
+"id": "305b21c56493",
+"x": "e95b9feba233"
+},
+{
+"w": "5",
+"t": "Calculations in volumetric analysis I",
+"k": "practical",
+"id": "4672042d2ebc",
+"x": "b27044135a17"
+},
+{
+"w": "6",
+"t": "Calculations in volumetric analysis II",
+"k": "practical",
+"id": "028b419e0eb7",
+"x": "60e7f74f3c28"
+},
+{
+"w": "7",
+"t": "Preparation of 1 N HCl solution",
+"k": "practical",
+"id": "c42ae75bd3a8",
+"x": "51cb8e466756"
+},
+{
+"w": "8",
+"t": "Standardization of 1 N HCl solution",
+"k": "practical",
+"id": "2391a7f93ec9",
+"x": "8031de4a7227"
+},
+{
+"w": "9",
+"t": "Standardization of 1 N NaOH solution",
+"k": "practical",
+"id": "b9b2aeb9cb2d",
+"x": "5270e534829f"
+},
+{
+"w": "10",
+"t": "Acid–base indicators",
+"k": "practical",
+"id": "0d44c08c9e24",
+"x": "3f9f0676783b"
+},
+{
+"w": "11",
+"t": "Acid–base titration calculations",
+"k": "practical",
+"id": "fe7fdcef7bde",
+"x": "f4e1ea52e9d5"
+},
+{
+"w": "12",
+"t": "Determination of acetic acid in vinegar I",
+"k": "practical",
+"id": "c102c2bcafb6",
+"x": "abb301126e88"
+},
+{
+"w": "13",
+"t": "Determination of acetic acid in vinegar II",
+"k": "practical",
+"id": "81a146e4ffbf",
+"x": "fc365c42147f"
+},
+{
+"w": "14",
+"t": "Calculation of % acetic acid in vinegar",
+"k": "practical",
+"id": "2ef560b46fa9",
+"x": "415a81851541"
+},
+{
+"w": "15",
+"t": "Comprehensive practical review",
+"k": "practical",
+"id": "de7aa7c4730a",
+"x": "51b39edbc6c7"
+}
+]
+},
+{
+"name": "مصطلحات طبية",
+"nameEn": "",
+"code": "TER 11",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "a8094964-4df4-528f-833b-451f9bbb4896",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "37",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction and body organization",
+"k": "weekly",
+"id": "5c01977af48e",
+"x": "211d5b967454"
+},
+{
+"w": "2",
+"t": "Respiratory system",
+"k": "weekly",
+"id": "43c74f89d23a",
+"x": "99e5fdececbb"
+},
+{
+"w": "3",
+"t": "Urinary system",
+"k": "weekly",
+"id": "6affe34fb10b",
+"x": "1fafe204b278"
+},
+{
+"w": "4",
+"t": "Integumentary system",
+"k": "weekly",
+"id": "19dac632480d",
+"x": "ca0189272e90"
+},
+{
+"w": "5",
+"t": "Reproductive system",
+"k": "weekly",
+"id": "6bf1e9aca138",
+"x": "cc7a59c33f08"
+},
+{
+"w": "6",
+"t": "Gastrointestinal tract",
+"k": "weekly",
+"id": "5063724e7108",
+"x": "9d01c7cd8cb3"
+},
+{
+"w": "7",
+"t": "Heart and cardiovascular system",
+"k": "weekly",
+"id": "686f34073936",
+"x": "91913590f59b"
+},
+{
+"w": "8",
+"t": "Gynaecology, pregnancy and childbirth",
+"k": "weekly",
+"id": "2818f652da5a",
+"x": "523bf8256414"
+},
+{
+"w": "9",
+"t": "The eye",
+"k": "weekly",
+"id": "4049713a858e",
+"x": "a46da0ebb648"
+},
+{
+"w": "10",
+"t": "Nervous system and behavioural disorders",
+"k": "weekly",
+"id": "a823ce9bc392",
+"x": "db26da9f4d9b"
+},
+{
+"w": "11",
+"t": "Musculoskeletal system",
+"k": "weekly",
+"id": "7973a8005334",
+"x": "64c65f7f114d"
+},
+{
+"w": "12",
+"t": "Lymphatic and immune systems",
+"k": "weekly",
+"id": "55ebbd23fc7b",
+"x": "15169a7ad1e5"
+}
+]
+},
+{
+"name": "حاسبات",
+"nameEn": "",
+"code": "CSC 17",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "2152759f-1c0b-5e61-bac1-39e29342a76f",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "64",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to computers and operating systems",
+"k": "weekly",
+"id": "6efe63f685cb",
+"x": "765a093d79d9"
+},
+{
+"w": "2",
+"t": "Introduction to Microsoft Office 2010",
+"k": "weekly",
+"id": "67a977952eb9",
+"x": "099d1a713000"
+},
+{
+"w": "3",
+"t": "Creating and saving documents in Microsoft Word",
+"k": "weekly",
+"id": "24408c781ea4",
+"x": "3bdca04662f0"
+},
+{
+"w": "4",
+"t": "Formatting text, fonts and paragraphs",
+"k": "weekly",
+"id": "844987f92a99",
+"x": "c77361202321"
+},
+{
+"w": "5",
+"t": "Inserting tables, pictures and shapes",
+"k": "weekly",
+"id": "2c08842cd9cf",
+"x": "7eee8d76e47e"
+},
+{
+"w": "6",
+"t": "Page setup and printing",
+"k": "weekly",
+"id": "d1ab7a79e752",
+"x": "8a22dafcb65e"
+},
+{
+"w": "7",
+"t": "Headers, footers and page numbers",
+"k": "weekly",
+"id": "6f3da42f0b16",
+"x": "776bb697631d"
+},
+{
+"w": "8",
+"t": "Spell check, templates and cover pages",
+"k": "weekly",
+"id": "2f9439cd34cc",
+"x": "24261fb476c1"
+},
+{
+"w": "9",
+"t": "Introduction to Microsoft Excel",
+"k": "weekly",
+"id": "58584ed21c58",
+"x": "c9d33a7635aa"
+},
+{
+"w": "10",
+"t": "Data entry and working with cells",
+"k": "weekly",
+"id": "f35204b93f3e",
+"x": "1de4ab9623e3"
+},
+{
+"w": "11",
+"t": "Basic calculations and functions",
+"k": "weekly",
+"id": "894db5616bbd",
+"x": "5788e8964424"
+},
+{
+"w": "12",
+"t": "Formatting and creating charts",
+"k": "weekly",
+"id": "02c51718ac40",
+"x": "6753356785cb"
+},
+{
+"w": "13",
+"t": "Introduction to PowerPoint",
+"k": "weekly",
+"id": "0159a79b62e0",
+"x": "047a1c04bf99"
+},
+{
+"w": "14",
+"t": "Creating slides and designing presentations",
+"k": "weekly",
+"id": "f3f6f3c636aa",
+"x": "7d40386a1514"
+},
+{
+"w": "15",
+"t": "Inserting pictures, effects and animations",
+"k": "weekly",
+"id": "5f94d60d8790",
+"x": "f2934d29d5d9"
+}
+]
+},
+{
+"name": "حسابات صيدالنية",
+"nameEn": "",
+"code": "PPCT 12",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "8a84aa74-fb9f-5be8-8443-1081dd5e6ce1",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "53",
+"weeks": [
+{
+"w": "1",
+"t": "Changing product concentrations; using concentrated solutions",
+"k": "weekly",
+"id": "a41574e3867e",
+"x": "1341b888b320"
+},
+{
+"w": "2",
+"t": "Changing product concentrations; using concentrated solutions",
+"k": "weekly",
+"id": "61a93a63456e",
+"x": "3a5fdf8a38d6"
+},
+{
+"w": "3",
+"t": "Changing product concentrations; using concentrated solutions",
+"k": "weekly",
+"id": "206bc5d56bb8",
+"x": "5899c57314a8"
+},
+{
+"w": "4",
+"t": "Isotonic and buffered (ionically and acidically balanced) solutions",
+"k": "weekly",
+"id": "eb8dd2ebae93",
+"x": "7c7376cbd8e6"
+},
+{
+"w": "5",
+"t": "Isotonic and buffered solutions",
+"k": "weekly",
+"id": "58efb1c1fbf8",
+"x": "c7dc03e557ab"
+},
+{
+"w": "6",
+"t": "Isotonic and buffered solutions",
+"k": "weekly",
+"id": "80c70db27184",
+"x": "3e1f62564518"
+},
+{
+"w": "7",
+"t": "Milligrams, milliequivalents, millimoles and milliosmoles",
+"k": "weekly",
+"id": "a74b99994ee8",
+"x": "8ba4a924cc5e"
+},
+{
+"w": "8",
+"t": "Milligrams, milliequivalents, millimoles and milliosmoles",
+"k": "weekly",
+"id": "b5dfec92a7cf",
+"x": "4c2a79919b6b"
+},
+{
+"w": "9",
+"t": "Milligrams, milliequivalents, millimoles and milliosmoles",
+"k": "weekly",
+"id": "20caacf75847",
+"x": "9afd2654bfd1"
+},
+{
+"w": "10",
+"t": "Milligrams, milliequivalents, millimoles and milliosmoles",
+"k": "weekly",
+"id": "23d7bfaaee84",
+"x": "f6b00026cc5c"
+},
+{
+"w": "11",
+"t": "Changing product concentrations",
+"k": "weekly",
+"id": "6e80731f2006",
+"x": "aa06922f9a8f"
+},
+{
+"w": "12",
+"t": "Intravenous solutions, injections and flow-rate calculations",
+"k": "weekly",
+"id": "858356a583da",
+"x": "fc05668c2d19"
+},
+{
+"w": "13",
+"t": "Intravenous solutions, injections and flow-rate calculations",
+"k": "weekly",
+"id": "8b16f39110f7",
+"x": "34f67ce99b3a"
+},
+{
+"w": "14",
+"t": "Intravenous solutions, injections and flow-rate calculations",
+"k": "weekly",
+"id": "5a3e8c211fc7",
+"x": "46d742825f58"
+},
+{
+"w": "15",
+"t": "Intravenous solutions, injections and flow-rate calculations",
+"k": "weekly",
+"id": "9be3eb3dc6e9",
+"x": "7823f6d77ad7"
+}
+]
+},
+{
+"name": "علم وظائف األعضاءI",
+"nameEn": "",
+"code": "PCLS 12",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "2825e51b-5181-58ba-834a-f6b9db636529",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "50",
+"weeks": [
+{
+"w": "1",
+"t": "The microscope",
+"k": "practical",
+"id": "1929c53c9414",
+"x": "169778568949"
+},
+{
+"w": "1",
+"t": "Introduction and basic principles of human biology; branches of biology",
+"k": "weekly",
+"id": "79c33b8e06db",
+"x": "4491545efa20"
+},
+{
+"w": "2",
+"t": "The cell: structure, properties, classification and organelles",
+"k": "practical",
+"id": "b8bc015d63f1",
+"x": "ce131d0b27d7"
+},
+{
+"w": "2",
+"t": "The cell: structure, properties and classification; cell organelles",
+"k": "weekly",
+"id": "c12eb0cbb55c",
+"x": "9487cd33b050"
+},
+{
+"w": "3",
+"t": "Cell division (mitosis)",
+"k": "practical",
+"id": "b34284e94164",
+"x": "3612c81c9b32"
+},
+{
+"w": "3",
+"t": "Tissues: connective, epithelial, muscular and nervous tissues",
+"k": "weekly",
+"id": "f0b08906c336",
+"x": "625a31038f32"
+},
+{
+"w": "4",
+"t": "Cell division (meiosis)",
+"k": "practical",
+"id": "0f08c111ebe8",
+"x": "0fdeb367f84c"
+},
+{
+"w": "4",
+"t": "Nutrition: fats, proteins, carbohydrates, vitamins and minerals",
+"k": "weekly",
+"id": "d0928d1ea0c3",
+"x": "1cde9920491d"
+},
+{
+"w": "5",
+"t": "Tissues: simple epithelial tissue",
+"k": "practical",
+"id": "1a5de7732f7e",
+"x": "4dbee8694974"
+},
+{
+"w": "5",
+"t": "Digestive system I: mouth, oesophagus and stomach",
+"k": "weekly",
+"id": "3ecfccc8b184",
+"x": "4ac0e4d73e0a"
+},
+{
+"w": "6",
+"t": "Skin",
+"k": "practical",
+"id": "2d0fd0f402bd",
+"x": "5eb7625faf51"
+},
+{
+"w": "6",
+"t": "Digestive system II: the intestine",
+"k": "weekly",
+"id": "baf8b88e97a2",
+"x": "aa604a12b248"
+},
+{
+"w": "7",
+"t": "Connective tissue",
+"k": "practical",
+"id": "216865066068",
+"x": "867df8588744"
+},
+{
+"w": "7",
+"t": "Circulatory system and blood: systemic and pulmonary circulation; plasma, red blood cells, white blood cells and platelets",
+"k": "weekly",
+"id": "393d2a76563a",
+"x": "8f0e79977951"
+},
+{
+"w": "8",
+"t": "Inflammation: types of inflammation and inflammatory mediators",
+"k": "weekly",
+"id": "0aff1a5dcb2b",
+"x": "3805a69d6946"
+},
+{
+"w": "8",
+"t": "Muscular tissue",
+"k": "practical",
+"id": "858ee738eb7c",
+"x": "62d3ed5ed497"
+},
+{
+"w": "9",
+"t": "Nervous tissue",
+"k": "practical",
+"id": "063b85c92593",
+"x": "2612ecdc22ea"
+},
+{
+"w": "9",
+"t": "Immunity and the blood: human immunity and cellular immunity",
+"k": "weekly",
+"id": "705af25f9aee",
+"x": "f731b0771ab6"
+},
+{
+"w": "10",
+"t": "Bone and cartilage",
+"k": "practical",
+"id": "0abca00bdfa9",
+"x": "d63b7ec661a5"
+},
+{
+"w": "10",
+"t": "Immunity to disease: active and passive immunization",
+"k": "weekly",
+"id": "5cfae66d0685",
+"x": "87b5b2086fe6"
+},
+{
+"w": "11",
+"t": "Digestive system (digestion)",
+"k": "practical",
+"id": "e69c70caea28",
+"x": "50fc89d2ccbe"
+},
+{
+"w": "12",
+"t": "Digestive system (small and large intestine)",
+"k": "practical",
+"id": "109f587cdd36",
+"x": "08246e697bfb"
+},
+{
+"w": "13",
+"t": "Blood",
+"k": "practical",
+"id": "0a49dedb32ef",
+"x": "90ec3e8da1cb"
+},
+{
+"w": "14",
+"t": "The chromosome",
+"k": "practical",
+"id": "7d285c6b0f6b",
+"x": "70983eac7a77"
+},
+{
+"w": "15",
+"t": "Excretory system",
+"k": "practical",
+"id": "f221f962e6e9",
+"x": "f4a8c33d7728"
+}
+]
+},
+{
+"name": "كيمياء عضويةI",
+"nameEn": "",
+"code": "PPCS 12",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "c467aaa0-bd64-5306-9591-8fd41559e4cc",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "59",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory safety and determination of melting point (theory)",
+"k": "practical",
+"id": "6bab43052f98",
+"x": "e56366929c21"
+},
+{
+"w": "1",
+"t": "Introduction: importance of organic chemistry, atomic structure, covalent bonding, hybrid orbitals",
+"k": "weekly",
+"id": "f8c4db589eea",
+"x": "4fa444f1bf32"
+},
+{
+"w": "2",
+"t": "Introduction: molecular geometry, polarity, intermolecular forces, physical properties",
+"k": "weekly",
+"id": "2cb0d84e66fb",
+"x": "ec771aba5789"
+},
+{
+"w": "2",
+"t": "Determination of melting point (known sample)",
+"k": "practical",
+"id": "f335db04abfb",
+"x": "bb2d4c25df17"
+},
+{
+"w": "3",
+"t": "Alkanes: classification, IUPAC nomenclature, physical properties",
+"k": "weekly",
+"id": "a6c14bb35c0c",
+"x": "cfc7e5689da9"
+},
+{
+"w": "4",
+"t": "Alkanes: conformations of ethane and cyclohexane; chemical reactions",
+"k": "weekly",
+"id": "550276105b0d",
+"x": "1d6489e1290c"
+},
+{
+"w": "4",
+"t": "Determination of boiling point (theory and known sample)",
+"k": "practical",
+"id": "9e90cd2a6d41",
+"x": "10834d18fdcc"
+},
+{
+"w": "5",
+"t": "Alkenes and dienes: structure, nomenclature, isomerism, stability",
+"k": "weekly",
+"id": "566388db1792",
+"x": "60cc5e82432f"
+},
+{
+"w": "6",
+"t": "Alkenes and dienes: electrophilic addition reactions, oxidation, polymerization",
+"k": "weekly",
+"id": "f86690109b98",
+"x": "0447c7a77ed6"
+},
+{
+"w": "6",
+"t": "Elemental analysis (theory)",
+"k": "practical",
+"id": "fec1a6d74987",
+"x": "42b2bb64aa82"
+},
+{
+"w": "7",
+"t": "Alkynes: structure, nomenclature, acidity, preparation and reactions",
+"k": "weekly",
+"id": "1c5be59595bd",
+"x": "4596a48c47ef"
+},
+{
+"w": "7",
+"t": "Elemental analysis (known sample)",
+"k": "practical",
+"id": "af850017e589",
+"x": "7f3d48cade9c"
+},
+{
+"w": "8",
+"t": "Elemental analysis (unknown sample and discussion)",
+"k": "practical",
+"id": "037bbe907261",
+"x": "5d91fe307f66"
+},
+{
+"w": "8",
+"t": "Cycloalkanes",
+"k": "weekly",
+"id": "c4a860dd6a87",
+"x": "5d7b71a616ff"
+},
+{
+"w": "9",
+"t": "Stereochemistry I: chirality, enantiomers, optical activity",
+"k": "weekly",
+"id": "0ce3e6f6a2f2",
+"x": "ec2d785c1e47"
+},
+{
+"w": "9",
+"t": "Solution and filtration techniques",
+"k": "practical",
+"id": "ad7b5bef859a",
+"x": "b02e4bed9740"
+},
+{
+"w": "10",
+"t": "Recrystallization (theory and known sample)",
+"k": "practical",
+"id": "aa21efcd46e5",
+"x": "a49c37d281cb"
+},
+{
+"w": "10",
+"t": "Stereochemistry II: R/S configuration, Fischer projection, meso compounds",
+"k": "weekly",
+"id": "f8b75f4ee2cd",
+"x": "2d65760d9323"
+},
+{
+"w": "11",
+"t": "Stereochemistry III: Newman projection, conformations, diastereomers",
+"k": "weekly",
+"id": "3a4f85d21e99",
+"x": "4dfa3c431516"
+},
+{
+"w": "11",
+"t": "Recrystallization (known sample)",
+"k": "practical",
+"id": "e0c55b34b5a4",
+"x": "92bfaa1e145a"
+},
+{
+"w": "12",
+"t": "Alkyl halides: classification, preparation, physical properties",
+"k": "weekly",
+"id": "51533a3ceeed",
+"x": "a1e7cafd79ac"
+},
+{
+"w": "13",
+"t": "Review of practical techniques",
+"k": "practical",
+"id": "600ee30fa509",
+"x": "1a7ad7a89070"
+},
+{
+"w": "13",
+"t": "Alkyl halides: SN1 and SN2 mechanisms and the factors affecting them",
+"k": "weekly",
+"id": "8de75e47d781",
+"x": "37567b1c6fc1"
+},
+{
+"w": "14",
+"t": "Alcohols and ethers: structure, nomenclature, physical properties, preparation",
+"k": "weekly",
+"id": "287d59d8a87b",
+"x": "c31940428ce3"
+},
+{
+"w": "14",
+"t": "Practical assessment",
+"k": "practical",
+"id": "6acdd90c0b6e",
+"x": "0fd4a89b390c"
+},
+{
+"w": "15",
+"t": "Alcohols and ethers: chemical reactions, epoxides, pharmaceutical applications",
+"k": "weekly",
+"id": "3e4411a5aa99",
+"x": "4697fd388b14"
+}
+]
+},
+{
+"name": "صيدلة فيزياويةI",
+"nameEn": "",
+"code": "PPCT 23",
+"stage": "2",
+"semester": "1",
+"system": "semester",
+"oid": "9739c858-fdcd-5084-a919-168ab133508e",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "75",
+"weeks": [
+{
+"w": "1",
+"t": "States of matter: binding forces between molecules; the gaseous state",
+"k": "weekly",
+"id": "e1f9b09c1b5b",
+"x": "8967a91cc192"
+},
+{
+"w": "2",
+"t": "States of matter: solids and the crystalline state; liquid crystals; supercritical fluids",
+"k": "weekly",
+"id": "f6015fca5dea",
+"x": "69fb6a113b69"
+},
+{
+"w": "3",
+"t": "States of matter: phase equilibria and the phase rule; thermal analysis; solid dispersions",
+"k": "weekly",
+"id": "71711e3aa391",
+"x": "d72e4c047921"
+},
+{
+"w": "4",
+"t": "Solutions of non- electrolytes: physical properties, types of solutions, concentration expressions",
+"k": "weekly",
+"id": "eb49f924a9ff",
+"x": "60d533b25822"
+},
+{
+"w": "5",
+"t": "Solutions of non- electrolytes: ideal and real solutions; colligative properties",
+"k": "weekly",
+"id": "4bb7c55ebf38",
+"x": "f0b1e01b138b"
+},
+{
+"w": "6",
+"t": "Solutions of electrolytes: properties; theory of dissociation; strong electrolytes",
+"k": "weekly",
+"id": "57d4baa444a7",
+"x": "737bfdfd9804"
+},
+{
+"w": "7",
+"t": "Solutions of electrolytes: ionic strength; Debye–Hückel theory; colligative coefficients",
+"k": "weekly",
+"id": "0b3a02ad3565",
+"x": "700a1b44c3e8"
+},
+{
+"w": "8",
+"t": "Solubility and distribution: solvent– solute interactions; solubility of liquids in liquids",
+"k": "weekly",
+"id": "e5ba020ee15c",
+"x": "185a109a1b80"
+},
+{
+"w": "9",
+"t": "Solubility and distribution: solubility of solids in liquids",
+"k": "weekly",
+"id": "c4cc2815aba8",
+"x": "06d5591c81b0"
+},
+{
+"w": "10",
+"t": "Solubility and distribution: thermodynamic and kinetic solubility; poor aqueous solubility",
+"k": "weekly",
+"id": "91d503445729",
+"x": "54c8bec3496a"
+},
+{
+"w": "11",
+"t": "Solubility and distribution: measuring solubility; partition between immiscible solvents",
+"k": "weekly",
+"id": "19122067f863",
+"x": "e7b4227ba7a6"
+},
+{
+"w": "12",
+"t": "Ionic equilibria: Brønsted–Lowry and Lewis theories; ionization; classification of solvents",
+"k": "weekly",
+"id": "ac87c00cd2c5",
+"x": "e15684d3490a"
+},
+{
+"w": "13",
+"t": "Ionic equilibria: acid– base equilibria; calculation of pH and acidity constants",
+"k": "weekly",
+"id": "b04af9eebe97",
+"x": "992b86c5a8ee"
+},
+{
+"w": "14",
+"t": "Buffered and isotonic solutions: the buffer equation; buffer capacity",
+"k": "weekly",
+"id": "68a2f2cd400c",
+"x": "2b7af89bed03"
+},
+{
+"w": "15",
+"t": "Buffered and isotonic solutions: buffers in pharmaceutical and biological systems",
+"k": "weekly",
+"id": "86f8bf1baeaa",
+"x": "f5c4af1262e1"
+}
+]
+},
+{
+"name": "علم األحياء المجهريةI",
+"nameEn": "",
+"code": "PCLS 24",
+"stage": "2",
+"semester": "1",
+"system": "semester",
+"oid": "5928a272-f249-5320-9fe3-fd4d29c13745",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "73",
+"weeks": [
+{
+"w": "1",
+"t": "Importance and history of microbiology",
+"k": "weekly",
+"id": "c611af33089a",
+"x": "4da194f35f5c"
+},
+{
+"w": "2",
+"t": "Anatomy of bacteria: surface appendages, capsule, cell wall of Gram-positive and Gram-negative bacteria, cytoplasmic membrane",
+"k": "weekly",
+"id": "f520286a77b3",
+"x": "913a99be70df"
+},
+{
+"w": "3",
+"t": "Bacterial physiology: physical and chemical growth determinants, growth curves and bacterial reproduction",
+"k": "weekly",
+"id": "8fc5b8e6519e",
+"x": "dde609098ca2"
+},
+{
+"w": "4",
+"t": "Bacterial genetics: genetic elements, mutation, transformation, conjugation and transduction",
+"k": "weekly",
+"id": "f94ff6f8f681",
+"x": "6001e26d88a3"
+},
+{
+"w": "5",
+"t": "Recombinant DNA biotechnology",
+"k": "weekly",
+"id": "3d6406411b4c",
+"x": "b63ea7d78e87"
+},
+{
+"w": "6",
+"t": "Sporulation and germination",
+"k": "weekly",
+"id": "3ead5702e407",
+"x": "c009d0b800f4"
+},
+{
+"w": "7",
+"t": "Sterilization: chemical and physical methods",
+"k": "weekly",
+"id": "f1f7388ddc0d",
+"x": "404888bcc3be"
+},
+{
+"w": "8",
+"t": "Chemotherapy",
+"k": "weekly",
+"id": "dae7d063ba95",
+"x": "baa0c93f9ff7"
+},
+{
+"w": "9",
+"t": "Morphology, staining and classification of bacteria",
+"k": "weekly",
+"id": "36950778154a",
+"x": "bdd29ae4577e"
+},
+{
+"w": "10",
+"t": "Staphylococci; Streptococcus pyogenes; Streptococcus pneumoniae",
+"k": "weekly",
+"id": "9c8507ae9d45",
+"x": "f20a4adb176d"
+},
+{
+"w": "11",
+"t": "Aerobic spore-forming bacteria: Bacillus species (B. anthracis, B. subtilis, B. cereus)",
+"k": "weekly",
+"id": "fc90ad14c895",
+"x": "7c42b0d72012"
+},
+{
+"w": "12",
+"t": "Clostridium perfringens, C. tetani and C. botulinum",
+"k": "weekly",
+"id": "b25a0dca6fb7",
+"x": "a6fcc12c6575"
+},
+{
+"w": "13",
+"t": "Corynebacterium diphtheriae",
+"k": "weekly",
+"id": "ad89e3deeec2",
+"x": "112cc57e2e14"
+},
+{
+"w": "14",
+"t": "Propionibacterium acnes; Listeria",
+"k": "weekly",
+"id": "e87eed79a585",
+"x": "26c0585923f9"
+},
+{
+"w": "15",
+"t": "Mycobacterium tuberculosis; M. leprae",
+"k": "weekly",
+"id": "e01fa9af151e",
+"x": "8414c46ae60e"
+},
+{
+"w": "16",
+"t": "Chlamydiae; Actinomycetes",
+"k": "weekly",
+"id": "28c56b0e6b36",
+"x": "14a24e7674e9"
+}
+]
+},
+{
+"name": "علم وظائف األعضاءII",
+"nameEn": "",
+"code": "PPCL 21",
+"stage": "2",
+"semester": "1",
+"system": "semester",
+"oid": "59991b15-6c91-59cd-bbb7-3bbf1d4236f3",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "81",
+"weeks": [
+{
+"w": "1–2",
+"t": "Total white blood cell count",
+"k": "practical",
+"id": "c58459c08454",
+"x": "e9874357a4cf"
+},
+{
+"w": "3–4",
+"t": "Differential white blood cell count",
+"k": "practical",
+"id": "5aa91bdefc93",
+"x": "2c0ad96b218d"
+},
+{
+"w": "5–6",
+"t": "Red blood cell count",
+"k": "practical",
+"id": "023f15974b40",
+"x": "4c722cf2e4a0"
+},
+{
+"w": "7–8",
+"t": "Platelet count",
+"k": "practical",
+"id": "835d04e68470",
+"x": "07812a6635f0"
+},
+{
+"w": "9–10",
+"t": "Erythrocyte sedimentation rate (ESR)",
+"k": "practical",
+"id": "d7fa6409d7fd",
+"x": "3cb1ae41e7a4"
+},
+{
+"w": "11",
+"t": "Blood glucose monitoring",
+"k": "practical",
+"id": "ce0e721d3b5f",
+"x": "c125658e5eee"
+},
+{
+"w": "12–13",
+"t": "Renal physiology",
+"k": "practical",
+"id": "ccaf891ed8cb",
+"x": "7ee9cd48db78"
+},
+{
+"w": "14–15",
+"t": "Experiments on vision",
+"k": "practical",
+"id": "83bdfa40a478",
+"x": "b108d5d4ac03"
+}
+]
+},
+{
+"name": "كيمياء عضويةII",
+"nameEn": "",
+"code": "PPCS 23",
+"stage": "2",
+"semester": "1",
+"system": "semester",
+"oid": "9ac7ea91-248c-5228-ab91-39e03d2688f9",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "67",
+"weeks": [
+{
+"w": "1",
+"t": "Aromatic hydrocarbons",
+"k": "weekly",
+"id": "ffc361fb9eb3",
+"x": "256655ef96bb"
+},
+{
+"w": "2–3",
+"t": "Carboxylic acids",
+"k": "weekly",
+"id": "27cc05385a36",
+"x": "2ec33ccd2572"
+},
+{
+"w": "4",
+"t": "Carboxylic acid derivatives I",
+"k": "weekly",
+"id": "4b49d34e5735",
+"x": "61233f412c5f"
+},
+{
+"w": "5",
+"t": "Carboxylic acid derivatives II",
+"k": "weekly",
+"id": "b43b49748257",
+"x": "825b23ce20c0"
+},
+{
+"w": "6",
+"t": "Functional derivatives of carboxylic acids",
+"k": "weekly",
+"id": "3a68ab3402fa",
+"x": "fb9771bd7282"
+},
+{
+"w": "7–8",
+"t": "Amines I",
+"k": "weekly",
+"id": "3e41737e2593",
+"x": "e92f73215aae"
+},
+{
+"w": "9",
+"t": "Amines II",
+"k": "weekly",
+"id": "6feeb89bae84",
+"x": "f2a4d29dcdbb"
+},
+{
+"w": "10–11",
+"t": "Aldehydes",
+"k": "weekly",
+"id": "31a4d304a238",
+"x": "ff334be702a2"
+},
+{
+"w": "12",
+"t": "Ketones",
+"k": "weekly",
+"id": "b1325134488c",
+"x": "f7aa665195ee"
+},
+{
+"w": "13",
+"t": "Phenols I",
+"k": "weekly",
+"id": "97bebdfae00b",
+"x": "f5fe95eda3c8"
+},
+{
+"w": "14–15",
+"t": "Phenols II",
+"k": "weekly",
+"id": "06300a700a9a",
+"x": "e5a7433f1d54"
+}
+]
+},
+{
+"name": "عقاقير ونباتات طبيةI",
+"nameEn": "",
+"code": "PPCG 21",
+"stage": "2",
+"semester": "2",
+"system": "semester",
+"oid": "5f1103a5-1244-5edc-b42f-4023d4074375",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "100",
+"weeks": [
+{
+"w": "1",
+"t": "General introduction and plant nomenclature",
+"k": "practical",
+"id": "f153670d5aaa",
+"x": "f3ca749138f5"
+},
+{
+"w": "2",
+"t": "Micro-measurement and magnification",
+"k": "practical",
+"id": "aa1ef4f078ca",
+"x": "0dff5253f740"
+},
+{
+"w": "3",
+"t": "Microscopical identification of crude drugs and cell contents",
+"k": "practical",
+"id": "29024e920d1e",
+"x": "a00cbfb8ded6"
+},
+{
+"w": "4",
+"t": "Extraction techniques (conventional techniques)",
+"k": "practical",
+"id": "9ac9f25fe17c",
+"x": "f28c25bf1b65"
+},
+{
+"w": "5",
+"t": "Experiments on extraction of alkaloids",
+"k": "practical",
+"id": "b22dc50d6180",
+"x": "65f0537f2801"
+},
+{
+"w": "6",
+"t": "Experiments on extraction of flavonoids",
+"k": "practical",
+"id": "b54106446383",
+"x": "77e8e54b5a1f"
+},
+{
+"w": "7",
+"t": "Separation techniques",
+"k": "practical",
+"id": "80dc4d7109e4",
+"x": "92f12696fd1d"
+},
+{
+"w": "8",
+"t": "Chromatography",
+"k": "practical",
+"id": "2465cc22e94a",
+"x": "fc7822256df2"
+},
+{
+"w": "9",
+"t": "Paper chromatography (circular and horizontal)",
+"k": "practical",
+"id": "b668f3c1c1e3",
+"x": "8111e7cd271c"
+},
+{
+"w": "10",
+"t": "Paper chromatography (ascending)",
+"k": "practical",
+"id": "a26b33cc81bc",
+"x": "41eb76680fa7"
+},
+{
+"w": "11",
+"t": "Introduction to thin- layer chromatography",
+"k": "practical",
+"id": "ffc4bcf36e73",
+"x": "82dfc9242619"
+},
+{
+"w": "12",
+"t": "TLC on microscope slides",
+"k": "practical",
+"id": "c111b29c8c46",
+"x": "1f2cdf53b988"
+},
+{
+"w": "13",
+"t": "Partition chromatography for the separation of volatile oils",
+"k": "practical",
+"id": "987ebe37848a",
+"x": "500fb0be3b1a"
+},
+{
+"w": "14",
+"t": "Effect of the activity of adsorbents on Rf values",
+"k": "practical",
+"id": "040bdb88e850",
+"x": "a63bdb96a7a2"
+},
+{
+"w": "15",
+"t": "Column chromatography and other types of chromatography (HPLC)",
+"k": "practical",
+"id": "6cb08c493857",
+"x": "234d87241b98"
+}
+]
+},
+{
+"name": "علم األحياء المجهريةII",
+"nameEn": "",
+"code": "PCLS 25",
+"stage": "2",
+"semester": "2",
+"system": "semester",
+"oid": "956febd0-f805-5bf4-a1b6-ccffeb18db95",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "90",
+"weeks": [
+{
+"w": "1",
+"t": "Amoebae",
+"k": "weekly",
+"id": "42ca6e2e42bd",
+"x": "dfea840482ba"
+},
+{
+"w": "2",
+"t": "Flagellates",
+"k": "weekly",
+"id": "f6c71802ed45",
+"x": "280d325a759c"
+},
+{
+"w": "3",
+"t": "Ciliates",
+"k": "weekly",
+"id": "60fce51def15",
+"x": "af2abf81007c"
+},
+{
+"w": "4",
+"t": "Sporozoa",
+"k": "weekly",
+"id": "ce0bc01414c4",
+"x": "b8f4ddb26ccb"
+},
+{
+"w": "5",
+"t": "Cestodes",
+"k": "weekly",
+"id": "2d2d2439e4ce",
+"x": "99b79e274878"
+},
+{
+"w": "6",
+"t": "Trematodes",
+"k": "weekly",
+"id": "eedaa4425dd7",
+"x": "630a10e121f8"
+},
+{
+"w": "7",
+"t": "Nematodes",
+"k": "weekly",
+"id": "c09ab71460ed",
+"x": "c80f36e60ef9"
+},
+{
+"w": "8",
+"t": "Introduction to virology",
+"k": "weekly",
+"id": "8623f005cb89",
+"x": "ae8dfe1d52b9"
+},
+{
+"w": "9",
+"t": "Reproduction of viruses",
+"k": "weekly",
+"id": "82a9bbca54e5",
+"x": "eed0ea9fdcb4"
+},
+{
+"w": "10",
+"t": "Antiviral therapy",
+"k": "weekly",
+"id": "84e791cc7a27",
+"x": "24c5b887c40d"
+},
+{
+"w": "11",
+"t": "Innate immune response",
+"k": "weekly",
+"id": "6d2b1de888bb",
+"x": "4cb3bed8f346"
+},
+{
+"w": "12",
+"t": "Cytokines",
+"k": "weekly",
+"id": "5d6de689bc95",
+"x": "68b55cce657e"
+},
+{
+"w": "13",
+"t": "Adaptive immune response",
+"k": "weekly",
+"id": "d30622e015a8",
+"x": "d43e3135dfbc"
+},
+{
+"w": "14",
+"t": "Antibodies and antigens: characteristic features",
+"k": "weekly",
+"id": "648bc34fa61f",
+"x": "65d11438618e"
+},
+{
+"w": "15",
+"t": "Complement system",
+"k": "weekly",
+"id": "f16155f496e8",
+"x": "50e4641ea007"
+},
+{
+"w": "16",
+"t": "Hypersensitivity reactions",
+"k": "weekly",
+"id": "3de2eeef4516",
+"x": "b102dbb6d0f1"
+}
+]
+},
+{
+"name": "تقانة صيدالنية",
+"nameEn": "",
+"code": "PPCT 35",
+"stage": "3",
+"semester": "1",
+"system": "semester",
+"oid": "06b39407-23d7-5a94-a6b8-13265fcceb90",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "115",
+"weeks": [
+{
+"w": "1",
+"t": "Preformulation: concept, solubility, molecular dissociation",
+"k": "weekly",
+"id": "551db8706a7f",
+"x": "c6f0dc096157"
+},
+{
+"w": "2",
+"t": "Preformulation: partitioning, dissolution rate, hygroscopicity",
+"k": "weekly",
+"id": "823fafb7ce4f",
+"x": "976c3dfc06ca"
+},
+{
+"w": "3",
+"t": "Preformulation: physical form, powder properties, compaction properties",
+"k": "weekly",
+"id": "97ac98374a72",
+"x": "af6c97468409"
+},
+{
+"w": "4",
+"t": "Solutions: solvents, preparation of solutions, oral solutions",
+"k": "weekly",
+"id": "6fa07077abc1",
+"x": "272b0b046064"
+},
+{
+"w": "5",
+"t": "Solutions: syrups, elixirs, tinctures, topical solutions",
+"k": "weekly",
+"id": "9ca309901a08",
+"x": "7156287c3e3d"
+},
+{
+"w": "6",
+"t": "Solutions: vaginal, rectal and dental solutions; non-aqueous solutions; extraction methods",
+"k": "weekly",
+"id": "e3a8857540a4",
+"x": "c10f87fe5b1f"
+},
+{
+"w": "7",
+"t": "Suspensions: rationale, desired features, sedimentation rate",
+"k": "weekly",
+"id": "0a1b54b4bcd9",
+"x": "cf337c068540"
+},
+{
+"w": "8",
+"t": "Suspensions: dispersed phase, dispersion medium, rheology, preparation",
+"k": "weekly",
+"id": "de5b6b1e6110",
+"x": "db43ab53e014"
+},
+{
+"w": "9",
+"t": "Suspensions: sustained release, extemporaneous compounding, packaging and storage, dry powders",
+"k": "weekly",
+"id": "a2469c32911b",
+"x": "fb37851bdba5"
+},
+{
+"w": "10",
+"t": "Aerosols: types, advantages, principle, systems, container and valve, MDIs, filling",
+"k": "weekly",
+"id": "03fde430d14e",
+"x": "3cd0257954fe"
+},
+{
+"w": "11",
+"t": "Aerosols and foams: packaging, labelling, administration, topical aerosols, foams",
+"k": "weekly",
+"id": "f22090b953dc",
+"x": "e99ec395324c"
+},
+{
+"w": "12",
+"t": "Parenterals: injections, routes, official types, solvents and vehicles",
+"k": "weekly",
+"id": "c1eaadaa1556",
+"x": "18dcae8baa5a"
+},
+{
+"w": "13",
+"t": "Parenterals: colligative properties, sterilization, validation of sterility",
+"k": "weekly",
+"id": "a1ac55d1a246",
+"x": "19296ed580f9"
+},
+{
+"w": "14",
+"t": "Parenterals: industrial preparation, packaging, labelling, storage",
+"k": "weekly",
+"id": "0acf5d3932dc",
+"x": "3643c6673ab0"
+},
+{
+"w": "15",
+"t": "Parenterals: SVPs and LVPs, special considerations, irrigation and dialysis solutions",
+"k": "weekly",
+"id": "3c4032899776",
+"x": "cd1a6677b291"
+}
+]
+},
+{
+"name": "عقاقير ونباتات طبيةII",
+"nameEn": "",
+"code": "PPCG 32",
+"stage": "3",
+"semester": "1",
+"system": "semester",
+"oid": "3e3fe57d-977f-538f-8034-98e9c3ec1bba",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "113",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to glycosides",
+"k": "practical",
+"id": "2fe2eef3a448",
+"x": "0bd7b75c75a8"
+},
+{
+"w": "1",
+"t": "Introduction: general biosynthetic pathways of secondary metabolites (acetate and shikimic acid pathways)",
+"k": "weekly",
+"id": "a25040bb6e9b",
+"x": "be5ed7aeed2a"
+},
+{
+"w": "2",
+"t": "Extraction of cardioactive glycosides",
+"k": "practical",
+"id": "7245b4f43c52",
+"x": "617c65b8304f"
+},
+{
+"w": "2",
+"t": "Glycosides: chemistry and classification, physical and chemical properties, pharmacological effects",
+"k": "weekly",
+"id": "abed7fe0e644",
+"x": "5719c7ee2887"
+},
+{
+"w": "3",
+"t": "Cardioactive glycosides",
+"k": "weekly",
+"id": "6c917273e9e3",
+"x": "1059b8939888"
+},
+{
+"w": "3",
+"t": "Identification of cardioactive glycosides",
+"k": "practical",
+"id": "bbb2328485e3",
+"x": "0e2f124a9308"
+},
+{
+"w": "4",
+"t": "Extraction of anthraquinone glycosides",
+"k": "practical",
+"id": "1d29866f93ae",
+"x": "1d92d33c8cfe"
+},
+{
+"w": "4",
+"t": "Anthracene glycosides",
+"k": "weekly",
+"id": "47cbc22165e7",
+"x": "c12df664e6a6"
+},
+{
+"w": "5",
+"t": "Saponin glycosides",
+"k": "weekly",
+"id": "0d0d900b0bd9",
+"x": "655db25386dc"
+},
+{
+"w": "5",
+"t": "Identification of anthraquinone glycosides",
+"k": "practical",
+"id": "5b59bb5a1046",
+"x": "06141f1b1ab0"
+},
+{
+"w": "6",
+"t": "Extraction of saponin glycosides",
+"k": "practical",
+"id": "19f430d4a981",
+"x": "49e8e39a96a7"
+},
+{
+"w": "6",
+"t": "Phenolic glycosides",
+"k": "weekly",
+"id": "522e24b428ad",
+"x": "5d2f086469b0"
+},
+{
+"w": "7",
+"t": "Identification of saponin glycosides",
+"k": "practical",
+"id": "313d64c93045",
+"x": "d3470800b783"
+},
+{
+"w": "7",
+"t": "Flavonoid glycosides",
+"k": "weekly",
+"id": "6dc7c1238a48",
+"x": "98333f0c1939"
+},
+{
+"w": "8",
+"t": "Aldehyde and alcohol glycosides",
+"k": "weekly",
+"id": "36512a8703f2",
+"x": "58edc909f013"
+},
+{
+"w": "8",
+"t": "Extraction of flavonoid glycosides",
+"k": "practical",
+"id": "4c33bc797e1c",
+"x": "7b7300daf7f8"
+},
+{
+"w": "9",
+"t": "Identification of flavonoid glycosides",
+"k": "practical",
+"id": "0e1eccb8db86",
+"x": "a1f167ac5df5"
+},
+{
+"w": "9",
+"t": "Lactone glycosides: coumarins and chromones",
+"k": "weekly",
+"id": "11a282ef2107",
+"x": "293f2119f887"
+},
+{
+"w": "10",
+"t": "Extraction of tannins",
+"k": "practical",
+"id": "03f17693f3db",
+"x": "a8ecd18d8c72"
+},
+{
+"w": "10",
+"t": "Isothiocyanate and cyanophore (cyanogenic) glycosides",
+"k": "weekly",
+"id": "708f0ecb875c",
+"x": "f840a4d0b81a"
+},
+{
+"w": "11",
+"t": "Identification of tannins",
+"k": "practical",
+"id": "5281fd420dfc",
+"x": "851143224961"
+},
+{
+"w": "11",
+"t": "Tannins",
+"k": "weekly",
+"id": "fe618173de62",
+"x": "0e7635dbbc92"
+},
+{
+"w": "12",
+"t": "Lignans and flavonolignans",
+"k": "weekly",
+"id": "763be2fc9120",
+"x": "953689533e3a"
+},
+{
+"w": "12",
+"t": "Extraction of volatile oils",
+"k": "practical",
+"id": "7edf6cb1365a",
+"x": "6e03f4464d66"
+},
+{
+"w": "13",
+"t": "Identification of volatile oils",
+"k": "practical",
+"id": "2e207a355b36",
+"x": "c3ce9ecdc7a4"
+},
+{
+"w": "13",
+"t": "Resins and resin combinations",
+"k": "weekly",
+"id": "6691afa52b4e",
+"x": "0111d00711ad"
+},
+{
+"w": "14",
+"t": "Toxic plants",
+"k": "weekly",
+"id": "2d4867a16221",
+"x": "337e4e0259c9"
+},
+{
+"w": "14",
+"t": "Identification of known compounds by chemical tests",
+"k": "practical",
+"id": "d366cc39e5d3",
+"x": "ac5ced7fe7ff"
+},
+{
+"w": "15",
+"t": "Identification of known compounds by TLC",
+"k": "practical",
+"id": "62ebf357e73c",
+"x": "afa31800e851"
+},
+{
+"w": "15",
+"t": "Applications of plant tissue culture in pharmacognosy and medicinal products",
+"k": "weekly",
+"id": "ea279e178cd2",
+"x": "ab799b7c702c"
+}
+]
+},
+{
+"name": "علم فسلجة األمراض",
+"nameEn": "",
+"code": "PCLS 37",
+"stage": "3",
+"semester": "1",
+"system": "semester",
+"oid": "91c16196-e15f-5168-bcac-c2c942344809",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "121",
+"weeks": [
+{
+"w": "1",
+"t": "General introduction to pathophysiology",
+"k": "weekly",
+"id": "9e8d72fb4cac",
+"x": "d67b06f974fe"
+},
+{
+"w": "1",
+"t": "General introduction to pathophysiology",
+"k": "practical",
+"id": "ff88a1d01549",
+"x": "b1754badfdd6"
+},
+{
+"w": "2",
+"t": "Water and electrolytes",
+"k": "weekly",
+"id": "7c9a9efca632",
+"x": "a9950e5d2d75"
+},
+{
+"w": "2",
+"t": "Water and electrolytes",
+"k": "practical",
+"id": "d674d62b3e08",
+"x": "616da9a2869c"
+},
+{
+"w": "3",
+"t": "Cell injury and degeneration",
+"k": "weekly",
+"id": "54472d5ae0fd",
+"x": "b102340faa9f"
+},
+{
+"w": "3",
+"t": "Cell injury and degenerations",
+"k": "practical",
+"id": "7ba44cd7bb6c",
+"x": "63dcb76b0648"
+},
+{
+"w": "4",
+"t": "Disorders of the respiratory system",
+"k": "weekly",
+"id": "0f8febc96849",
+"x": "fc914a83f64a"
+},
+{
+"w": "4",
+"t": "Disorders of the respiratory system",
+"k": "practical",
+"id": "3955cf87e51e",
+"x": "8904b3f9346c"
+},
+{
+"w": "5",
+"t": "Disorders of the cardiovascular system – part 1",
+"k": "practical",
+"id": "0d2063a5b0c7",
+"x": "62c0c56a432a"
+},
+{
+"w": "5",
+"t": "Disorders of the cardiovascular system I",
+"k": "weekly",
+"id": "89223f825f79",
+"x": "96ad7bff8fcc"
+},
+{
+"w": "6",
+"t": "Disorders of the cardiovascular system II",
+"k": "weekly",
+"id": "b38a5a4d7f7e",
+"x": "5cc629e42117"
+},
+{
+"w": "6",
+"t": "Disorders of the cardiovascular system – part 2",
+"k": "practical",
+"id": "df4e3e005f93",
+"x": "7ed3784bd95c"
+},
+{
+"w": "7",
+"t": "Disorders of the renal system and liver disorders",
+"k": "practical",
+"id": "72ee63c2a535",
+"x": "6f6b1a1a3f62"
+},
+{
+"w": "7",
+"t": "Disorders of the renal system and liver",
+"k": "weekly",
+"id": "78d50dd06a7b",
+"x": "1a640a336968"
+},
+{
+"w": "8",
+"t": "Disorders of the gastrointestinal tract",
+"k": "weekly",
+"id": "2a04f7ec94ca",
+"x": "ba0348ae5f3c"
+},
+{
+"w": "8",
+"t": "Disorders of the gastrointestinal tract",
+"k": "practical",
+"id": "9bf9527b1286",
+"x": "1cc0bfc83af8"
+},
+{
+"w": "9",
+"t": "Disorders of the central nervous system I",
+"k": "weekly",
+"id": "b268f45fbcff",
+"x": "d9524e40655b"
+},
+{
+"w": "9",
+"t": "Disorders of the central nervous system – part 1",
+"k": "practical",
+"id": "f9fabb88c2b9",
+"x": "428b4e37f7fa"
+},
+{
+"w": "10",
+"t": "Disorders of the central nervous system II",
+"k": "weekly",
+"id": "0bc1dc6469bc",
+"x": "ea90f494f22b"
+},
+{
+"w": "10",
+"t": "Disorders of the central nervous system – part 2",
+"k": "practical",
+"id": "250f5737b298",
+"x": "7f3875f85ff8"
+},
+{
+"w": "11",
+"t": "Disorders of the reproductive system",
+"k": "weekly",
+"id": "1d59c3714e11",
+"x": "214a10cd9807"
+},
+{
+"w": "11",
+"t": "Disorders of the reproductive system",
+"k": "practical",
+"id": "d7a7f84a1935",
+"x": "045b7ec3b3fb"
+},
+{
+"w": "12",
+"t": "Disorders of the musculoskeletal system",
+"k": "practical",
+"id": "0a3a5078cb10",
+"x": "ed82344f2164"
+},
+{
+"w": "12",
+"t": "Disorders of the musculoskeletal system",
+"k": "weekly",
+"id": "2cf446c5701f",
+"x": "84ccd17dc351"
+},
+{
+"w": "13",
+"t": "Disorders of the endocrine system",
+"k": "practical",
+"id": "04b4a5d89075",
+"x": "1d7b4b34db19"
+},
+{
+"w": "13",
+"t": "Disorders of the endocrine system",
+"k": "weekly",
+"id": "71dc7277142c",
+"x": "707f6f57a266"
+},
+{
+"w": "14",
+"t": "Growth disturbances",
+"k": "weekly",
+"id": "46e050e4a1db",
+"x": "abb2c7dc12f2"
+},
+{
+"w": "14",
+"t": "Growth disturbances",
+"k": "practical",
+"id": "fe7095c94d1a",
+"x": "f4c57d90b578"
+},
+{
+"w": "15",
+"t": "Inflammation, thrombosis and neoplasia",
+"k": "weekly",
+"id": "dffff35ce6a9",
+"x": "f5b5ee1875a7"
+},
+{
+"w": "15",
+"t": "Inflammation, thrombosis and neoplasia",
+"k": "practical",
+"id": "f564db933b7c",
+"x": "e1e139672c98"
+}
+]
+},
+{
+"name": "كيمياء صيدالنية ال عضوية",
+"nameEn": "",
+"code": "PPCS 35",
+"stage": "3",
+"semester": "1",
+"system": "semester",
+"oid": "fb66d204-ffbf-5250-ab34-29c1d89939fb",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "103",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the course",
+"k": "weekly",
+"id": "fd6fd8c1d244",
+"x": "5baae15e5b1c"
+},
+{
+"w": "2",
+"t": "Atomic and molecular structure; complexation",
+"k": "weekly",
+"id": "e3d31a63df92",
+"x": "2351b51c45e9"
+},
+{
+"w": "3",
+"t": "Atomic and molecular structure; complexation (continued)",
+"k": "weekly",
+"id": "6a1faacc6e9f",
+"x": "1b8ca11da35e"
+},
+{
+"w": "4",
+"t": "Essential and trace ions",
+"k": "weekly",
+"id": "ff1393e6b4cc",
+"x": "820368a6e516"
+},
+{
+"w": "5",
+"t": "Non-essential ions",
+"k": "weekly",
+"id": "7ca008275d78",
+"x": "c86d02290132"
+},
+{
+"w": "6",
+"t": "Gastrointestinal agents: acidifying agents",
+"k": "weekly",
+"id": "28014702044f",
+"x": "e3cc11dc8b86"
+},
+{
+"w": "7",
+"t": "Antacids",
+"k": "weekly",
+"id": "9fada3666030",
+"x": "13d6f46f0154"
+},
+{
+"w": "8",
+"t": "Protective adsorbents; topical agents",
+"k": "weekly",
+"id": "a47d98a4c9da",
+"x": "90a76151763b"
+},
+{
+"w": "10",
+"t": "Dental agents; radiopharmaceutical preparations",
+"k": "weekly",
+"id": "ed0207525f36",
+"x": "0e4d59ef68fe"
+},
+{
+"w": "11",
+"t": "Radiopharmaceuticals (continued)",
+"k": "weekly",
+"id": "6d996a45840f",
+"x": "8e17f60280ea"
+},
+{
+"w": "12",
+"t": "Radio-opaque and contrast media",
+"k": "weekly",
+"id": "38ebeb2344e2",
+"x": "480fbd066ab2"
+},
+{
+"w": "13",
+"t": "Review",
+"k": "weekly",
+"id": "7437cd0dcb43",
+"x": "2f3d5f719bee"
+},
+{
+"w": "14",
+"t": "Final preparation",
+"k": "weekly",
+"id": "d02e51e691a4",
+"x": "2d9a08a950f9"
+}
+]
+},
+{
+"name": "علم األدويةI",
+"nameEn": "",
+"code": "PPCL 33",
+"stage": "3",
+"semester": "2",
+"system": "semester",
+"oid": "d30b0c93-0f2a-50ac-9c4e-7b4e85015879",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "130",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to pharmacology – pharmacokinetics",
+"k": "weekly",
+"id": "ae701606cab5",
+"x": "7ba1ac7b8e59"
+},
+{
+"w": "2",
+"t": "Pharmacodynamics",
+"k": "weekly",
+"id": "f8849887049d",
+"x": "5c697484928d"
+},
+{
+"w": "3",
+"t": "Introduction to the autonomic nervous system",
+"k": "weekly",
+"id": "216907626c38",
+"x": "9fa28a8857d6"
+},
+{
+"w": "4",
+"t": "Cholinergic agonists",
+"k": "weekly",
+"id": "0e9bb3bec594",
+"x": "12a0b71b15b8"
+},
+{
+"w": "5",
+"t": "Cholinergic antagonists",
+"k": "weekly",
+"id": "ab6ad2bdcce4",
+"x": "1b6e24fee1e0"
+},
+{
+"w": "6",
+"t": "Adrenergic agonists",
+"k": "weekly",
+"id": "3f6fbf4991fd",
+"x": "d2dda712b17e"
+},
+{
+"w": "7",
+"t": "Adrenergic antagonists",
+"k": "weekly",
+"id": "b41de92e4868",
+"x": "d8e1d86b440b"
+},
+{
+"w": "8",
+"t": "Principles of antimicrobial therapy",
+"k": "weekly",
+"id": "718f6def26b5",
+"x": "f2d1f7f1559e"
+},
+{
+"w": "9",
+"t": "Cell wall inhibitors",
+"k": "weekly",
+"id": "5c0705560488",
+"x": "2ae3efc951d4"
+},
+{
+"w": "10",
+"t": "Protein synthesis inhibitors",
+"k": "weekly",
+"id": "33e491bc5d12",
+"x": "ad8b020c8f5e"
+},
+{
+"w": "11",
+"t": "Quinolones, folic acid antagonists and urinary tract antiseptics",
+"k": "weekly",
+"id": "4a18c58375b9",
+"x": "dca32779e3f3"
+},
+{
+"w": "12",
+"t": "Antimycobacterial drugs",
+"k": "weekly",
+"id": "208ab33fa54d",
+"x": "6638edc10aae"
+},
+{
+"w": "13",
+"t": "Antiprotozoal drugs and anthelmintics",
+"k": "weekly",
+"id": "52242500841e",
+"x": "831e675cc5cd"
+},
+{
+"w": "14",
+"t": "Antifungal drugs",
+"k": "weekly",
+"id": "2ea4742c6d35",
+"x": "60f530e91131"
+},
+{
+"w": "15",
+"t": "Antiviral drugs",
+"k": "weekly",
+"id": "d56499423ed5",
+"x": "0cb734209cbf"
+}
+]
+},
+{
+"name": "كيمياء عضوية صيدالنيةI",
+"nameEn": "",
+"code": "PPCS 36",
+"stage": "3",
+"semester": "2",
+"system": "semester",
+"oid": "da7a942c-5dba-58f7-8294-9711a3362041",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "124",
+"weeks": [
+{
+"w": "1",
+"t": "Drug distribution",
+"k": "weekly",
+"id": "9b84bd5690b7",
+"x": "267117500968"
+},
+{
+"w": "2",
+"t": "Acid–base properties",
+"k": "weekly",
+"id": "2e16820c71a4",
+"x": "74d696bb33a4"
+},
+{
+"w": "3",
+"t": "Statistical prediction of pharmacological activity",
+"k": "weekly",
+"id": "43cd7e0628c1",
+"x": "b8fdb7d1f40f"
+},
+{
+"w": "4",
+"t": "QSAR models",
+"k": "weekly",
+"id": "01d829233462",
+"x": "9378d8a89042"
+},
+{
+"w": "5",
+"t": "Molecular modelling (computer-aided drug design)",
+"k": "weekly",
+"id": "0891de4cb3ae",
+"x": "7c093a5dfdfc"
+},
+{
+"w": "6",
+"t": "Drug–receptor interaction: forces involved",
+"k": "weekly",
+"id": "6953b83706d4",
+"x": "015daef73933"
+},
+{
+"w": "7",
+"t": "Steric features of drugs",
+"k": "weekly",
+"id": "0c50523838e5",
+"x": "deb7b23a1e9c"
+},
+{
+"w": "8",
+"t": "Optical isomerism and biological activity",
+"k": "weekly",
+"id": "f91cee3528fc",
+"x": "a484722e0ab0"
+},
+{
+"w": "9",
+"t": "Calculated conformation",
+"k": "weekly",
+"id": "57fa83791ab9",
+"x": "d8ecfeef5b2d"
+},
+{
+"w": "10",
+"t": "Three-dimensional QSAR and databases",
+"k": "weekly",
+"id": "87b6d89a935b",
+"x": "48e8a07934ca"
+},
+{
+"w": "11",
+"t": "Isosterism",
+"k": "weekly",
+"id": "fadf5db5f24b",
+"x": "dbbf3bce47e8"
+},
+{
+"w": "12",
+"t": "Drug–receptor interaction and subsequent events",
+"k": "weekly",
+"id": "28c4b2df9de5",
+"x": "d67c1a306d87"
+},
+{
+"w": "13–14",
+"t": "General pathways of drug metabolism: sites of biotransformation; cytochrome P450 mono-oxygenases; oxidative, reductive and hydrolytic reactions; phase II reactions",
+"k": "weekly",
+"id": "17436871e74f",
+"x": "f15fdb3000c1"
+}
+]
+},
+{
+"name": "صحة عامة",
+"nameEn": "",
+"code": "PCLS 49",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "2a09b45c-fc62-5aa2-b965-d31c478e3f26",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "162",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to public health",
+"k": "weekly",
+"id": "e6361e1d76ca",
+"x": "a885659b8035"
+},
+{
+"w": "2",
+"t": "General topics in public health",
+"k": "weekly",
+"id": "7fabc4cc94c8",
+"x": "ef9826f3412e"
+},
+{
+"w": "3",
+"t": "International Classification of Diseases (ICD-10)",
+"k": "weekly",
+"id": "a0a6084f0044",
+"x": "d0c7c44ccd0e"
+},
+{
+"w": "4",
+"t": "Predisposing factors for infectious diseases",
+"k": "weekly",
+"id": "c958100b7ab4",
+"x": "1d23612d245a"
+},
+{
+"w": "5",
+"t": "Goals of studying public health",
+"k": "weekly",
+"id": "e585ddaf1604",
+"x": "8b7667dfe231"
+},
+{
+"w": "6",
+"t": "Gastrointestinal diseases",
+"k": "weekly",
+"id": "041d8988aff8",
+"x": "606cc63325cd"
+},
+{
+"w": "7",
+"t": "Skin diseases",
+"k": "weekly",
+"id": "286f512ceaf9",
+"x": "58ab0c5bc15f"
+},
+{
+"w": "8",
+"t": "Respiratory diseases",
+"k": "weekly",
+"id": "85568f8bb392",
+"x": "4fc68065c13f"
+},
+{
+"w": "9",
+"t": "Cardiovascular diseases",
+"k": "weekly",
+"id": "f012f2ee7930",
+"x": "508a6b221e8f"
+},
+{
+"w": "10",
+"t": "Prevention and control of infectious diseases",
+"k": "weekly",
+"id": "99ed670225af",
+"x": "5b6f74b7da65"
+},
+{
+"w": "11",
+"t": "Immunity",
+"k": "weekly",
+"id": "1461082a710d",
+"x": "5a14edd67a5a"
+},
+{
+"w": "12",
+"t": "Innate and adaptive immunity",
+"k": "weekly",
+"id": "a38824a5b477",
+"x": "741e5813f4e3"
+},
+{
+"w": "13",
+"t": "T and B cells and the complement system",
+"k": "weekly",
+"id": "f16d9ed55615",
+"x": "dd0c6ebc31e4"
+},
+{
+"w": "14",
+"t": "Autoimmune diseases",
+"k": "weekly",
+"id": "b21d5f853793",
+"x": "05f82215c713"
+},
+{
+"w": "15",
+"t": "Immune deficiency diseases",
+"k": "weekly",
+"id": "76288aac1ffb",
+"x": "51faf4ba3529"
+}
+]
+},
+{
+"name": "صيدلة حياتية",
+"nameEn": "",
+"code": "PPCT 47",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "58aac37c-c93e-5150-a261-fe55ca21a907",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "159",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the pharmaceutical sciences and biopharmaceutics",
+"k": "weekly",
+"id": "0b84260d9708",
+"x": "e6a83c283c2d"
+},
+{
+"w": "1",
+"t": "Introduction to biopharmaceutics",
+"k": "practical",
+"id": "1124c8eb3484",
+"x": "f5e4005689e6"
+},
+{
+"w": "2",
+"t": "Introduction to Microsoft Excel for pharmacokinetic applications",
+"k": "practical",
+"id": "01f7aba17d20",
+"x": "819fb1129592"
+},
+{
+"w": "2",
+"t": "Mathematical review and pharmacokinetic terminology",
+"k": "weekly",
+"id": "ffac33de43c1",
+"x": "c2ba62710312"
+},
+{
+"w": "3",
+"t": "Zero-order kinetics",
+"k": "practical",
+"id": "2051c09ee587",
+"x": "4578eccdccbc"
+},
+{
+"w": "3",
+"t": "Physiological factors related to drug absorption",
+"k": "weekly",
+"id": "5789083ab948",
+"x": "85ae517ac414"
+},
+{
+"w": "4",
+"t": "Factors affecting oral drug absorption",
+"k": "weekly",
+"id": "78143af0fa35",
+"x": "36b3bd3521e5"
+},
+{
+"w": "4",
+"t": "First-order kinetics",
+"k": "practical",
+"id": "c281185d1248",
+"x": "47159b1387ef"
+},
+{
+"w": "5",
+"t": "Intravenous bolus: one- compartment model",
+"k": "weekly",
+"id": "d6fe32d2c07f",
+"x": "69f9929291e5"
+},
+{
+"w": "5",
+"t": "Area under the curve",
+"k": "practical",
+"id": "fd15033bded7",
+"x": "64fb692174d3"
+},
+{
+"w": "6",
+"t": "Intravenous bolus: multicompartment models",
+"k": "weekly",
+"id": "21eb36215007",
+"x": "89e4ba2b7719"
+},
+{
+"w": "6",
+"t": "Drug clearance",
+"k": "practical",
+"id": "b5e532b7d9e6",
+"x": "7dcfbbf2de75"
+},
+{
+"w": "7",
+"t": "IV bolus kinetics",
+"k": "practical",
+"id": "7d9f15062ff7",
+"x": "ed14fbb7acdc"
+},
+{
+"w": "7",
+"t": "Pharmacokinetics of drug absorption",
+"k": "weekly",
+"id": "db17c2dcdd7c",
+"x": "140fa7dd70b9"
+},
+{
+"w": "8",
+"t": "Pharmacokinetics of drug distribution and protein binding",
+"k": "weekly",
+"id": "59f96a142f20",
+"x": "4a362da8a4e2"
+},
+{
+"w": "8",
+"t": "Calculation of pharmacokinetic parameters by the residual method",
+"k": "practical",
+"id": "82210ee8255f",
+"x": "a5a92973aab6"
+},
+{
+"w": "9",
+"t": "Drug elimination and clearance I",
+"k": "weekly",
+"id": "40554493436d",
+"x": "91a5345780e6"
+},
+{
+"w": "9",
+"t": "Oral absorption kinetics",
+"k": "practical",
+"id": "8cf1a9b7c4bd",
+"x": "c4f0b2d5eafa"
+},
+{
+"w": "10",
+"t": "Drug elimination and clearance II",
+"k": "weekly",
+"id": "4703548b1735",
+"x": "c4819458e048"
+},
+{
+"w": "10",
+"t": "UV–Vis spectrophotometry",
+"k": "practical",
+"id": "d8fa73a4e2a3",
+"x": "62e886bc2043"
+},
+{
+"w": "11",
+"t": "Pharmacokinetics of intravenous infusion",
+"k": "weekly",
+"id": "1aebfedcd2ff",
+"x": "0ae63f0381c5"
+},
+{
+"w": "11",
+"t": "Bioavailability calculations",
+"k": "practical",
+"id": "9270bf320017",
+"x": "6a1f3caa7508"
+},
+{
+"w": "12",
+"t": "Bioavailability and bioequivalence",
+"k": "weekly",
+"id": "266157559b0a",
+"x": "08c54044dbe5"
+},
+{
+"w": "12",
+"t": "Volume of distribution calculations",
+"k": "practical",
+"id": "aa15b0753423",
+"x": "6c105cd3269a"
+},
+{
+"w": "13",
+"t": "Methods for constructing standard curves",
+"k": "practical",
+"id": "9f91c6d9165d",
+"x": "15bed9200d90"
+},
+{
+"w": "13",
+"t": "Non-linear pharmacokinetics",
+"k": "weekly",
+"id": "e242f1e3055b",
+"x": "7faaf0133eed"
+},
+{
+"w": "14",
+"t": "Multiple-dose regimens",
+"k": "weekly",
+"id": "bba4fc895e40",
+"x": "719e10370ca5"
+},
+{
+"w": "14",
+"t": "Multiple IV doses",
+"k": "practical",
+"id": "d0c2631173e5",
+"x": "3fe0253db50f"
+},
+{
+"w": "15",
+"t": "Dosage adjustment in renal disease",
+"k": "weekly",
+"id": "065dfd51f4d4",
+"x": "3115cda35adf"
+},
+{
+"w": "15",
+"t": "Dissolution of oral tablets",
+"k": "practical",
+"id": "576a6a0fe5da",
+"x": "bd7df21eb0bb"
+}
+]
+},
+{
+"name": "صيدلة سريريةI",
+"nameEn": "",
+"code": "PCPC 42",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "d8fcf0fc-faf9-50ad-899f-14be09dc35a9",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "153",
+"weeks": [
+{
+"w": "1",
+"t": "Communication with patients",
+"k": "practical",
+"id": "80a962f9df2f",
+"x": "acf3f83cf5cf"
+},
+{
+"w": "1",
+"t": "Introduction to community pharmacy",
+"k": "weekly",
+"id": "8e3cc3f9a73b",
+"x": "54b4ef5237b7"
+},
+{
+"w": "2",
+"t": "Respiratory problems: cough and the common cold",
+"k": "weekly",
+"id": "3dc6233213af",
+"x": "d337873836f7"
+},
+{
+"w": "2",
+"t": "Respiratory system in practice (part I): cough",
+"k": "practical",
+"id": "aaaf4a633b5a",
+"x": "fe304e52510c"
+},
+{
+"w": "3",
+"t": "Respiratory problems: allergic rhinitis, otitis media, laryngitis and pharyngitis",
+"k": "weekly",
+"id": "8aa7708221c3",
+"x": "ca3f941c8198"
+},
+{
+"w": "3",
+"t": "Respiratory system in practice (part II): common cold",
+"k": "practical",
+"id": "d7d2a9e76e8c",
+"x": "d7e21259330d"
+},
+{
+"w": "4",
+"t": "Gastrointestinal problems: diarrhoea, constipation and heartburn",
+"k": "weekly",
+"id": "3329bbc98e55",
+"x": "2b794ac55cff"
+},
+{
+"w": "4",
+"t": "GIT in practice (part I): constipation",
+"k": "practical",
+"id": "62a706db6ea5",
+"x": "261ef150efd6"
+},
+{
+"w": "5",
+"t": "GIT problems: indigestion, IBS and haemorrhoids",
+"k": "practical",
+"id": "303ee2ba28f8",
+"x": "27b810931850"
+},
+{
+"w": "5",
+"t": "Gastrointestinal problems: indigestion, irritable bowel syndrome and haemorrhoids",
+"k": "weekly",
+"id": "9524ef851089",
+"x": "56466718864e"
+},
+{
+"w": "6",
+"t": "Paediatric care: oral thrush, pinworms and head lice",
+"k": "weekly",
+"id": "6a92e14b8abd",
+"x": "d6d45c7de0bf"
+},
+{
+"w": "6",
+"t": "GIT in practice (part II): diarrhoea and IBS",
+"k": "practical",
+"id": "ff2f0ef42e7d",
+"x": "3f3665fe6f52"
+},
+{
+"w": "7",
+"t": "Skin conditions: acne, scabies, psoriasis and hair loss",
+"k": "weekly",
+"id": "2ebf46617acc",
+"x": "2361019b913a"
+},
+{
+"w": "7",
+"t": "GIT in practice (part III): GERD and indigestion",
+"k": "practical",
+"id": "aab72a6671db",
+"x": "4e06271a25b4"
+},
+{
+"w": "8",
+"t": "Skin conditions in practice (part I): hair loss, cold sore and athlete's foot",
+"k": "practical",
+"id": "59609bbd55b5",
+"x": "fd472574a562"
+},
+{
+"w": "8",
+"t": "Skin conditions: fungal infections, eczema and dermatitis, dandruff, cold sores, corns and calluses",
+"k": "weekly",
+"id": "9c6989602f07",
+"x": "920568aca5a6"
+},
+{
+"w": "9",
+"t": "Skin conditions in practice (part II): dandruff, eczema and mouth ulcer",
+"k": "practical",
+"id": "5ab79b4ecc52",
+"x": "b64f54e98738"
+},
+{
+"w": "9",
+"t": "Women's health: cystitis, vaginal thrush, primary dysmenorrhoea and premenstrual syndrome",
+"k": "weekly",
+"id": "af3d8fb4cbeb",
+"x": "4b84ec21a75f"
+},
+{
+"w": "10",
+"t": "Skin conditions in practice (part III): warts and scabies",
+"k": "practical",
+"id": "d99f6aa45e0f",
+"x": "272cb95d2cbe"
+},
+{
+"w": "10",
+"t": "CNS-related problems: headache, insomnia, motion sickness, nausea and vomiting",
+"k": "weekly",
+"id": "e79e14da5ed8",
+"x": "12e62a5d671c"
+},
+{
+"w": "11",
+"t": "Eye and ENT problems",
+"k": "weekly",
+"id": "836780d21e38",
+"x": "f99f0d685778"
+},
+{
+"w": "11",
+"t": "Paediatrics in practice: oral thrush, colic, pinworm and napkin rash",
+"k": "practical",
+"id": "ede534878bcc",
+"x": "ee4447d44dab"
+},
+{
+"w": "12",
+"t": "Minor eye disorders in practice",
+"k": "practical",
+"id": "8feadff136ee",
+"x": "f500f1cc8cf4"
+},
+{
+"w": "12",
+"t": "Oral hygiene and mouth ulcers",
+"k": "weekly",
+"id": "f669fb858897",
+"x": "8c48860d841d"
+},
+{
+"w": "13",
+"t": "CNS: insomnia, motion sickness, obesity and nicotine replacement therapy (NRT)",
+"k": "practical",
+"id": "01e9c58efde0",
+"x": "ea261e86fcf9"
+},
+{
+"w": "13",
+"t": "Obesity and body- weight control",
+"k": "weekly",
+"id": "b33def3b5b72",
+"x": "804f41209385"
+},
+{
+"w": "14",
+"t": "Drug information sources for the pharmacist",
+"k": "practical",
+"id": "0f88f87ff2d3",
+"x": "e48c88ffb018"
+},
+{
+"w": "14",
+"t": "Pain and musculoskeletal disorders",
+"k": "weekly",
+"id": "6a3bb197c636",
+"x": "3bf72b853b39"
+},
+{
+"w": "15",
+"t": "Nicotine replacement therapy (NRT)",
+"k": "weekly",
+"id": "2cb0ed94b90c",
+"x": "fc1354117cce"
+},
+{
+"w": "15",
+"t": "Update on the reclassification of OTC drugs",
+"k": "practical",
+"id": "6431c0a3aefc",
+"x": "4ded054cd6bd"
+},
+{
+"w": "16",
+"t": "Dietary supplements",
+"k": "weekly",
+"id": "6c776a2ceb85",
+"x": "9a0f909090cc"
+},
+{
+"w": "16",
+"t": "Collective practice",
+"k": "practical",
+"id": "6f66f0664acd",
+"x": "a4afd8f808e0"
+},
+{
+"w": "17",
+"t": "Update on the reclassification of OTC drugs (simvastatin, tamsulosin and azithromycin)",
+"k": "weekly",
+"id": "8cde686c5676",
+"x": "b26be0a2f302"
+},
+{
+"w": "18",
+"t": "Medication adherence and medication errors",
+"k": "weekly",
+"id": "bea78be35746",
+"x": "7357b83e8595"
+}
+]
+},
+{
+"name": "علم األدويةII",
+"nameEn": "",
+"code": "PPCL 44",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "99e4e263-cc5d-57f8-828b-8703d25bcf93",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "143",
+"weeks": [
+{
+"w": "1",
+"t": "Gastrointestinal drugs",
+"k": "weekly",
+"id": "b3954dba2103",
+"x": "bb00f6e679a8"
+},
+{
+"w": "2",
+"t": "Drugs for gastro- oesophageal reflux disease (GERD) and vomiting",
+"k": "weekly",
+"id": "92996be801c5",
+"x": "17a68afc5ea9"
+},
+{
+"w": "3",
+"t": "Laxatives and therapy for constipation",
+"k": "weekly",
+"id": "adc969b3da54",
+"x": "05485f32e8c1"
+},
+{
+"w": "4",
+"t": "Antipsychotic drugs",
+"k": "weekly",
+"id": "ba301030f4bc",
+"x": "46a3aab33464"
+},
+{
+"w": "5",
+"t": "Drugs for neurodegenerative diseases",
+"k": "weekly",
+"id": "741f6cef7c19",
+"x": "ef952578ec03"
+},
+{
+"w": "6",
+"t": "Antidepressants",
+"k": "weekly",
+"id": "8d5154efe51d",
+"x": "a891d2d7c3c0"
+},
+{
+"w": "7",
+"t": "Opioids",
+"k": "weekly",
+"id": "4322ba23b56b",
+"x": "da49ce498ee2"
+},
+{
+"w": "8",
+"t": "Anxiolytic and hypnotic drugs",
+"k": "weekly",
+"id": "79d0cc6ab5d8",
+"x": "0a717ae2ae34"
+},
+{
+"w": "9",
+"t": "Antiepileptic drugs",
+"k": "weekly",
+"id": "9fbf9cb90f8d",
+"x": "b4502a3bb022"
+},
+{
+"w": "10",
+"t": "General and local anaesthetics",
+"k": "weekly",
+"id": "b6b924bd474e",
+"x": "23da3797cde2"
+},
+{
+"w": "11",
+"t": "CNS stimulants",
+"k": "weekly",
+"id": "d4d496df1ff6",
+"x": "cb8891ad26ad"
+},
+{
+"w": "12",
+"t": "Antihypertensive drugs",
+"k": "weekly",
+"id": "a79ad780121e",
+"x": "21480087aab6"
+},
+{
+"w": "13",
+"t": "Antianginal drugs",
+"k": "weekly",
+"id": "68e0dd5e4bfc",
+"x": "626f3738ee1f"
+},
+{
+"w": "14",
+"t": "Treatment of heart failure",
+"k": "weekly",
+"id": "286cb04a9972",
+"x": "c2789e60c13b"
+},
+{
+"w": "15",
+"t": "Antiarrhythmic drugs",
+"k": "weekly",
+"id": "20b2a306c80e",
+"x": "a43145631cf0"
+}
+]
+},
+{
+"name": "كيمياء عضوية صيدالنيةII",
+"nameEn": "",
+"code": "PPCS 47",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "46a719f8-f324-5565-941f-8503f1d81221",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "145",
+"weeks": [
+{
+"w": "1",
+"t": "Cholinergic agents; cholinergic receptors and their subtypes",
+"k": "weekly",
+"id": "47afd12d317a",
+"x": "5f9de29f39b6"
+},
+{
+"w": "2–3",
+"t": "Cholinergic agonists: stereochemistry and SAR; products; cholinesterase inhibitors",
+"k": "weekly",
+"id": "0a40bd1c2a51",
+"x": "1b2dfde6b202"
+},
+{
+"w": "4",
+"t": "Cholinergic blocking agents: SAR; solanaceous alkaloids and analogues; synthetic cholinergic blockers; ganglionic and neuromuscular blocking agents",
+"k": "weekly",
+"id": "3f5907258c33",
+"x": "49cab220be06"
+},
+{
+"w": "5–7",
+"t": "Adrenergic agents: neurotransmitters and receptors; drugs affecting adrenergic neurotransmission; sympathomimetic agents; adrenergic receptor antagonists",
+"k": "weekly",
+"id": "fce9d72c6b24",
+"x": "cf5c012547c7"
+},
+{
+"w": "8–9",
+"t": "CNS depressants: benzodiazepines and related compounds, barbiturates, centrally acting muscle relaxants, antipsychotics, anticonvulsants; CNS stimulants",
+"k": "weekly",
+"id": "faa14c8297cf",
+"x": "044744a1db7a"
+},
+{
+"w": "10–11",
+"t": "Drugs affecting the renin–angiotensin pathway; calcium channel blockers; vasodilators",
+"k": "weekly",
+"id": "71fe96fe3b5c",
+"x": "03aff67be744"
+},
+{
+"w": "12–13",
+"t": "Antihistamines: SAR at H1 receptors, first- and second-generation and dual-acting antihistamines; H2 antagonists",
+"k": "weekly",
+"id": "ef12017c3437",
+"x": "42ff65e7be46"
+},
+{
+"w": "14–15",
+"t": "Cyclooxygenases and NSAIDs: therapeutic classification and SAR",
+"k": "weekly",
+"id": "2321402719fd",
+"x": "ebdb42722b55"
+}
+]
+},
+{
+"name": "الصيدلة الصناعيةI",
+"nameEn": "",
+"code": "PPCT 48",
+"stage": "4",
+"semester": "2",
+"system": "semester",
+"oid": "732ca0b8-fe72-5425-886c-93d357c84837",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "180",
+"weeks": [
+{
+"w": "1–2",
+"t": "Mixing of pharmaceutical materials: solid–solid, liquid–liquid and solid– liquid mixing",
+"k": "practical",
+"id": "ae146d87f49e",
+"x": "a392edcbdec2"
+},
+{
+"w": "3–4",
+"t": "Powder flow: angle of repose, Carr's index and Hausner ratio",
+"k": "practical",
+"id": "6090b8232a07",
+"x": "8cb1e23c52be"
+},
+{
+"w": "5",
+"t": "Powder density: tapped density",
+"k": "practical",
+"id": "f96c22665de9",
+"x": "ceb1aa14c962"
+},
+{
+"w": "6–7",
+"t": "Particle size analysis: sieving method",
+"k": "practical",
+"id": "68f86f65fe86",
+"x": "4cf371d97e2a"
+},
+{
+"w": "8–9",
+"t": "Effervescent granules: fusion method",
+"k": "practical",
+"id": "d0b4ff510152",
+"x": "80d63551632e"
+},
+{
+"w": "10–11",
+"t": "Effervescent granules: wet method",
+"k": "practical",
+"id": "db81f92d082e",
+"x": "9374fc3350f0"
+},
+{
+"w": "12–13",
+"t": "Drying: preparation of wet granules and moisture content (MC%) calculation",
+"k": "practical",
+"id": "32d5a438e65a",
+"x": "a81787c1c9b0"
+},
+{
+"w": "14–15",
+"t": "Filtration and clarification (dialysis membrane and Büchner funnel)",
+"k": "practical",
+"id": "9c7c098b3bc2",
+"x": "62090ca5327c"
+}
+]
+},
+{
+"name": "علم األدويةIII",
+"nameEn": "",
+"code": "PPCL 45",
+"stage": "4",
+"semester": "2",
+"system": "semester",
+"oid": "28f7eb39-ca6e-5f1e-b17d-3338a99e4d03",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "166",
+"weeks": [
+{
+"w": "1",
+"t": "Pituitary and hypothalamic hormones",
+"k": "weekly",
+"id": "e5495a714b8a",
+"x": "ed2c8bebb51f"
+},
+{
+"w": "2",
+"t": "Thyroid hormones",
+"k": "weekly",
+"id": "6cd63c6990ce",
+"x": "2a52ea65a32d"
+},
+{
+"w": "3",
+"t": "Oestrogens and androgens",
+"k": "weekly",
+"id": "c8b99afebdad",
+"x": "b1bf74c0dfc7"
+},
+{
+"w": "4",
+"t": "Progestogens and contraceptives",
+"k": "weekly",
+"id": "c19658ee09d5",
+"x": "a1aceb69ec17"
+},
+{
+"w": "5",
+"t": "Adrenal hormones",
+"k": "weekly",
+"id": "7b59b70d04c1",
+"x": "03709873978c"
+},
+{
+"w": "6",
+"t": "Drugs used in the treatment of gout",
+"k": "weekly",
+"id": "c12dc2313850",
+"x": "6c3cb5802332"
+},
+{
+"w": "7",
+"t": "Non-steroidal anti- inflammatory drugs (NSAIDs)",
+"k": "weekly",
+"id": "db739f026612",
+"x": "2bc75e4a4bf7"
+},
+{
+"w": "8",
+"t": "Drugs used in the treatment of osteoporosis",
+"k": "weekly",
+"id": "81babaa1a5f9",
+"x": "732931108090"
+},
+{
+"w": "9",
+"t": "Antirheumatic drugs: traditional DMARDs and biological therapies in rheumatoid arthritis",
+"k": "weekly",
+"id": "a7c375050bae",
+"x": "5923b441d3b7"
+},
+{
+"w": "10",
+"t": "Insulin and oral hypoglycaemic drugs",
+"k": "weekly",
+"id": "ec0be42b4876",
+"x": "f3239f36759a"
+},
+{
+"w": "11",
+"t": "Principles of cancer chemotherapy",
+"k": "weekly",
+"id": "b33968296d12",
+"x": "ea6857e8841a"
+},
+{
+"w": "12",
+"t": "Anticancer drugs",
+"k": "weekly",
+"id": "46ec03ce6857",
+"x": "00de88df2f3a"
+},
+{
+"w": "13",
+"t": "Drugs for disorders of the respiratory system",
+"k": "weekly",
+"id": "3c539588fbee",
+"x": "cf01a40a85b4"
+},
+{
+"w": "14",
+"t": "Drugs affecting the blood",
+"k": "weekly",
+"id": "5ca23e52f878",
+"x": "e645e608d808"
+},
+{
+"w": "15",
+"t": "Antihyperlipidaemic drugs",
+"k": "weekly",
+"id": "546fb82fb454",
+"x": "6fff1fbdbcbe"
+}
+]
+},
+{
+"name": "علم السموم العام",
+"nameEn": "",
+"code": "PPCL 46",
+"stage": "4",
+"semester": "2",
+"system": "semester",
+"oid": "ae3f64a4-83c1-556c-8e45-ccca81da5750",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "171",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction: general considerations; host and environmental factors affecting toxicity",
+"k": "weekly",
+"id": "bfe2ca4cd133",
+"x": "f24d1bc5a495"
+},
+{
+"w": "2",
+"t": "Mechanisms of toxicity",
+"k": "weekly",
+"id": "7e686b7b8db7",
+"x": "b7102ec241cf"
+},
+{
+"w": "3",
+"t": "Carcinogenesis and mutagenesis I",
+"k": "weekly",
+"id": "45089b44f17d",
+"x": "e31060873945"
+},
+{
+"w": "4",
+"t": "Carcinogenesis and mutagenesis II",
+"k": "weekly",
+"id": "367c0befe378",
+"x": "b2d3165b6c28"
+},
+{
+"w": "5",
+"t": "Toxic responses of the liver I",
+"k": "weekly",
+"id": "d266b1e2fe6a",
+"x": "5af5e9e21147"
+},
+{
+"w": "6",
+"t": "Toxic responses of the liver II",
+"k": "weekly",
+"id": "61dac27a0e4c",
+"x": "f76aa5a4ffe9"
+},
+{
+"w": "7",
+"t": "Toxic responses of the kidney I",
+"k": "weekly",
+"id": "5948819af268",
+"x": "eba3a590d985"
+},
+{
+"w": "8",
+"t": "Toxic responses of the kidney II",
+"k": "weekly",
+"id": "4fc8f5229627",
+"x": "9dc0586a7b11"
+},
+{
+"w": "9",
+"t": "Toxic responses of the respiratory system",
+"k": "weekly",
+"id": "7acdecb18aa6",
+"x": "de3aa92c4a9d"
+},
+{
+"w": "10",
+"t": "Toxic responses of the heart and vascular system I",
+"k": "weekly",
+"id": "1142b51b538e",
+"x": "d852a27db854"
+},
+{
+"w": "11",
+"t": "Toxic responses of the heart and vascular system II",
+"k": "weekly",
+"id": "9c2f804a89ff",
+"x": "dc42f304ec74"
+},
+{
+"w": "12",
+"t": "Toxic effects of metals I",
+"k": "weekly",
+"id": "0ec3b422321a",
+"x": "fdc2efb46495"
+},
+{
+"w": "13",
+"t": "Toxic effects of metals II",
+"k": "weekly",
+"id": "b9ecdf43290b",
+"x": "31b496e3aa18"
+},
+{
+"w": "14",
+"t": "Toxic effects of pesticides I",
+"k": "weekly",
+"id": "3f766243860f",
+"x": "839d1260884d"
+},
+{
+"w": "15",
+"t": "Toxic effects of pesticides II",
+"k": "weekly",
+"id": "1fb76df03e9a",
+"x": "958cbe0fbb57"
+}
+]
+},
+{
+"name": "كيمياء عضوية صيدالنيةIII",
+"nameEn": "",
+"code": "PPCS 48",
+"stage": "4",
+"semester": "2",
+"system": "semester",
+"oid": "69f158a5-72a9-51e2-9f36-e0908899979e",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "168",
+"weeks": [
+{
+"w": "1–4",
+"t": "Antineoplastic agents: alkylating agents, antimetabolites, antibiotics, plant products and miscellaneous compounds",
+"k": "weekly",
+"id": "e082deedfd38",
+"x": "95a03cb99c7b"
+},
+{
+"w": "5–7",
+"t": "Hormones and related compounds; future antineoplastic agents; monoclonal antibodies; gene therapy of cancer",
+"k": "weekly",
+"id": "d8dfa046af81",
+"x": "cc487c3cf3c6"
+},
+{
+"w": "8–10",
+"t": "β-Lactam antibiotics: penicillins, β-lactamase inhibitors, cephalosporins and monobactams",
+"k": "weekly",
+"id": "9e01e55fab0b",
+"x": "98b1b64d4236"
+},
+{
+"w": "11–12",
+"t": "Aminoglycosides and chloramphenicol; tetracyclines; macrolides; lincomycins and polypeptides",
+"k": "weekly",
+"id": "eab498774a04",
+"x": "cc00cef7ab22"
+},
+{
+"w": "13",
+"t": "Sulfonamides: chemistry, nomenclature, mechanism of action, resistance, toxicity, metabolism, protein binding, distribution and SAR; sulfones",
+"k": "weekly",
+"id": "272689fd0ed4",
+"x": "9d4826f7ef84"
+},
+{
+"w": "14–15",
+"t": "Antiviral agents: inhibitors of viral attachment and penetration, nucleic- acid replication inhibitors, HIV protease, reverse transcriptase and integrase inhibitors",
+"k": "weekly",
+"id": "8b7db1cffd5a",
+"x": "bb7b188701cb"
+},
+{
+"w": "16–18",
+"t": "Antifungal agents: biochemical targets, polyene membrane disruptors, ergosterol biosynthesis inhibitors, echinocandins and miscellaneous drugs",
+"k": "weekly",
+"id": "0182bb7e78b3",
+"x": "ca116e440cb3"
+}
+]
+},
+{
+"name": "الصيدلة الصناعيةII",
+"nameEn": "",
+"code": "PPCT 59",
+"stage": "5",
+"semester": "1",
+"system": "semester",
+"oid": "c02dc2d1-c33e-5bbd-b6d4-bd0435b3bdd2",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "189",
+"weeks": [
+{
+"w": "1–2",
+"t": "Direct compression method for the preparation of tablets",
+"k": "practical",
+"id": "55221e630ccb",
+"x": "6c0e6e6a8c0d"
+},
+{
+"w": "1",
+"t": "Solid dosage forms: tablets أ",
+"k": "weekly",
+"id": "fe16857323b2",
+"x": "788eb3f4102f"
+},
+{
+"w": "2",
+"t": "Tablet evaluation أ",
+"k": "weekly",
+"id": "ebc7e3c9828e",
+"x": "4a36669ed9b5"
+},
+{
+"w": "3",
+"t": "Tablet coating أ",
+"k": "weekly",
+"id": "1f2b4785bee3",
+"x": "88e57cd54c0f"
+},
+{
+"w": "3–4",
+"t": "Wet granulation method for the preparation of tablets",
+"k": "practical",
+"id": "afcbd3a56665",
+"x": "c00f6a3c2b76"
+},
+{
+"w": "4",
+"t": "Tablet-coating techniques أ",
+"k": "weekly",
+"id": "7b71cf43a6d0",
+"x": "ff0a4b63d91c"
+},
+{
+"w": "5",
+"t": "Capsules: introduction أ",
+"k": "weekly",
+"id": "51cdbe334613",
+"x": "95c225374701"
+},
+{
+"w": "5",
+"t": "Evaluation of tablets (part 1)",
+"k": "practical",
+"id": "abb8ebbd9234",
+"x": "093be669622c"
+},
+{
+"w": "6",
+"t": "Industrial capsule technologies أ",
+"k": "weekly",
+"id": "9e745aa5cf44",
+"x": "01b39c5c8fa4"
+},
+{
+"w": "6",
+"t": "Evaluation of tablets (part 2)",
+"k": "practical",
+"id": "b025399be9ed",
+"x": "27732d0783ca"
+},
+{
+"w": "7",
+"t": "Preparation of capsules",
+"k": "practical",
+"id": "43ba80629d33",
+"x": "86102a820047"
+},
+{
+"w": "7",
+"t": "Hard and soft capsules أ",
+"k": "weekly",
+"id": "5d3578db39c2",
+"x": "c1e894ff9426"
+},
+{
+"w": "8",
+"t": "Soft-capsule manufacturing techniques أ",
+"k": "weekly",
+"id": "0e80dd18d89a",
+"x": "6f71fd0479fb"
+},
+{
+"w": "8",
+"t": "Evaluation of capsules",
+"k": "practical",
+"id": "6fecb91049c1",
+"x": "0d8e821a111d"
+},
+{
+"w": "9",
+"t": "Sustained-release dosage forms: preparation and characterization",
+"k": "practical",
+"id": "07ff0954e43c",
+"x": "dba34b2f3f9d"
+},
+{
+"w": "9",
+"t": "Microcapsules and microencapsulation",
+"k": "weekly",
+"id": "5e59af002c76",
+"x": "3acd687ef1f6"
+},
+{
+"w": "10",
+"t": "Liquid dosage forms أ",
+"k": "weekly",
+"id": "0dabe89ee66f",
+"x": "a5b056f490c2"
+},
+{
+"w": "10–11",
+"t": "Capsule dosage form: preparation and evaluation",
+"k": "practical",
+"id": "97952d4b6beb",
+"x": "396548420692"
+},
+{
+"w": "11",
+"t": "Semisolid dosage forms أ",
+"k": "weekly",
+"id": "6216ac155f8b",
+"x": "f5f166ec8ac8"
+},
+{
+"w": "12",
+"t": "Tablet evaluation: reinforcement and applications أ",
+"k": "weekly",
+"id": "e01c57e96c18",
+"x": "b2f19ce36a6c"
+},
+{
+"w": "12",
+"t": "Accelerated stability testing: effect of temperature and moisture on formulation stability",
+"k": "practical",
+"id": "e66025289591",
+"x": "6eab22efa527"
+},
+{
+"w": "13",
+"t": "Tablet coating and coating techniques: reinforcement and review أ",
+"k": "weekly",
+"id": "9d4b9a85c1a6",
+"x": "43d3c54c5ccf"
+},
+{
+"w": "13",
+"t": "Calibration curve of salicylic acid",
+"k": "practical",
+"id": "9fa0c0a0c59e",
+"x": "d2e00d1e0a51"
+},
+{
+"w": "14–15",
+"t": "Hydrolysis of acetylsalicylic acid solution in phosphate buffer",
+"k": "practical",
+"id": "39097ce68521",
+"x": "745b9644a3ec"
+},
+{
+"w": "14",
+"t": "Capsule technologies: reinforcement of hard- and soft-capsule manufacturing أ",
+"k": "weekly",
+"id": "61bf2c8c2178",
+"x": "560466234a0c"
+},
+{
+"w": "15",
+"t": "Integrated review: tablets, capsules, microcapsules, liquid and semisolid dosage forms أ",
+"k": "weekly",
+"id": "36766e8da387",
+"x": "39e6ec57c151"
+}
+]
+},
+{
+"name": "علم السموم السريري",
+"nameEn": "",
+"code": "PPCL 57",
+"stage": "5",
+"semester": "1",
+"system": "semester",
+"oid": "8a759868-06e2-5244-a15d-ae50d646b7f6",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "198",
+"weeks": [
+{
+"w": "1",
+"t": "Initial evaluation and management of the poisoned patient, including paediatric poisoning and special considerations in geriatric patients",
+"k": "weekly",
+"id": "810ab455b04f",
+"x": "640d5674cce7"
+},
+{
+"w": "1",
+"t": "Laboratory principles of toxicological screening",
+"k": "practical",
+"id": "a933eb45cc67",
+"x": "e8d39c19d185"
+},
+{
+"w": "2",
+"t": "Over-the-counter drugs: cases of acetaminophen and salicylate poisoning",
+"k": "practical",
+"id": "7f364be430c9",
+"x": "047b591357e0"
+},
+{
+"w": "2",
+"t": "Drug toxicity: over-the- counter drugs; caffeine",
+"k": "weekly",
+"id": "a5b6d1f92b72",
+"x": "7a72923dc00f"
+},
+{
+"w": "3",
+"t": "Theophylline; antihistamines and decongestants; NSAIDs; vitamins",
+"k": "weekly",
+"id": "19fb2410169c",
+"x": "7b67bf822c7b"
+},
+{
+"w": "3",
+"t": "Evaluation of urine salicylates",
+"k": "practical",
+"id": "acb7576c40b4",
+"x": "de36fc1d64ee"
+},
+{
+"w": "4",
+"t": "Urine analysis of toxins and chemicals",
+"k": "practical",
+"id": "6c898d93d0a4",
+"x": "62aa83dfd3cc"
+},
+{
+"w": "4",
+"t": "Prescription medications: cardiovascular drugs (beta-blockers, ACE inhibitors, digoxin, calcium channel blockers, antiarrhythmics); hypoglycaemic drugs",
+"k": "weekly",
+"id": "d9390c5edf77",
+"x": "295f6ea9f633"
+},
+{
+"w": "5",
+"t": "Opioids; CNS depressants; tricyclic antidepressants; anticholinergics; phenothiazines; CNS stimulants",
+"k": "weekly",
+"id": "3329a9fe76c3",
+"x": "185698d5cb8d"
+},
+{
+"w": "5",
+"t": "Cardiac glycoside toxicity: digitalis",
+"k": "practical",
+"id": "a766be5bdb26",
+"x": "98ac222afc94"
+},
+{
+"w": "6",
+"t": "Drugs of abuse: opioids and cocaine",
+"k": "weekly",
+"id": "700b45b4aff3",
+"x": "34f804a6b4d3"
+},
+{
+"w": "6",
+"t": "Cases of toxicity with foods",
+"k": "practical",
+"id": "84249ec6a7e1",
+"x": "b88af5b00005"
+},
+{
+"w": "7",
+"t": "Cases of toxicity with dietary supplements",
+"k": "practical",
+"id": "080164ac0108",
+"x": "5d927f39803d"
+},
+{
+"w": "7",
+"t": "Drugs of abuse: phencyclidine, marijuana and lysergic acid diethylamide",
+"k": "weekly",
+"id": "359bbf03c4fc",
+"x": "f4a6e948aea6"
+},
+{
+"w": "8",
+"t": "Chemical and environmental toxins: hydrocarbons and household toxins",
+"k": "weekly",
+"id": "a3e3fa56377b",
+"x": "7b4b8264cd86"
+},
+{
+"w": "8",
+"t": "Identification of common poisons in biological samples: arsenic",
+"k": "practical",
+"id": "f33ff99c7d8d",
+"x": "43bdbd1368c5"
+},
+{
+"w": "9",
+"t": "Antiseptics, disinfectants, camphor and moth repellents",
+"k": "weekly",
+"id": "39fd7d6ac66c",
+"x": "409f6409caac"
+},
+{
+"w": "9",
+"t": "Identification of common poisons in biological samples: strychnine",
+"k": "practical",
+"id": "e59997aad694",
+"x": "7e12b1b9da28"
+},
+{
+"w": "10",
+"t": "Identification of common poisons in biological samples: cyanide",
+"k": "practical",
+"id": "0cf70f1c8c5c",
+"x": "f1c8f6282cf9"
+},
+{
+"w": "10",
+"t": "Botanical and plant- derived toxins: herbal preparations",
+"k": "weekly",
+"id": "9e4c39d07417",
+"x": "c6a4daf7d646"
+},
+{
+"w": "11",
+"t": "Toxic plants and poisonous mushrooms",
+"k": "weekly",
+"id": "7f37095057aa",
+"x": "056a75601b8e"
+},
+{
+"w": "11",
+"t": "Identification of common poisons in biological samples: phenothiazine derivatives and barbiturates",
+"k": "practical",
+"id": "de82e3481e9f",
+"x": "ccc381061df0"
+},
+{
+"w": "12",
+"t": "Evaluation of toxicity cases with antiparkinsonian drugs – part 1",
+"k": "practical",
+"id": "ae5fc644453d",
+"x": "1c1d4a28a4fe"
+},
+{
+"w": "13",
+"t": "Evaluation of toxicity cases with antiparkinsonian drugs – part 2",
+"k": "practical",
+"id": "8a7e16a544bb",
+"x": "d826df52251c"
+},
+{
+"w": "14",
+"t": "Evaluation of drug toxicity in humans – part 1",
+"k": "practical",
+"id": "2b3397368d4d",
+"x": "fa7bc1a5c43d"
+},
+{
+"w": "15",
+"t": "Evaluation of drug toxicity in humans – part 2",
+"k": "practical",
+"id": "192d270fe357",
+"x": "89decbfc636c"
+}
+]
+},
+{
+"name": "كيمياء سريرية",
+"nameEn": "",
+"code": "PCLS 510",
+"stage": "5",
+"semester": "1",
+"system": "semester",
+"oid": "56dff447-e3d7-52d3-996d-9830501ac50b",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "192",
+"weeks": [
+{
+"w": "1",
+"t": "Disorders of carbohydrate metabolism: hyperglycaemia, diabetes, hypoglycaemia; oral glucose tolerance test",
+"k": "practical",
+"id": "8448a29b4463",
+"x": "0ca1d05cd451"
+},
+{
+"w": "2",
+"t": "Lipid metabolism disorders: triglycerides, total cholesterol and HDL-c",
+"k": "practical",
+"id": "8989f4a47e88",
+"x": "656606dff790"
+},
+{
+"w": "3",
+"t": "Kidney function tests: blood urea and creatinine",
+"k": "practical",
+"id": "57a137cd9ec1",
+"x": "6a708e5fa055"
+},
+{
+"w": "4",
+"t": "Liver function tests: bilirubin, ALT and AST",
+"k": "practical",
+"id": "a6f042e55580",
+"x": "0efa7c44556a"
+},
+{
+"w": "5",
+"t": "Diagnostic enzymes: alkaline phosphatase and CK",
+"k": "practical",
+"id": "6bb9d2a8663a",
+"x": "b0262ec015a9"
+},
+{
+"w": "6–7",
+"t": "Endocrine glands: hypothalamic, pituitary and adrenal disorders; hypopituitarism",
+"k": "practical",
+"id": "7e419bb9acce",
+"x": "8da8d8b7ecb7"
+}
+]
+},
+{
+"name": "كيمياء عضوية صيدالنيةIV",
+"nameEn": "",
+"code": "PPCS 59",
+"stage": "5",
+"semester": "1",
+"system": "semester",
+"oid": "d3db8c36-560d-5793-8d7c-3ebf5a1a30e2",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "182",
+"weeks": [
+{
+"w": "1",
+"t": "Prodrug concepts",
+"k": "weekly",
+"id": "8a423dd9a2a5",
+"x": "2e9bf51bb4fb"
+},
+{
+"w": "2",
+"t": "Covalent bonds and types of prodrugs",
+"k": "weekly",
+"id": "cd9229b9d1af",
+"x": "7a4ef0be3921"
+},
+{
+"w": "3",
+"t": "Chemical delivery systems",
+"k": "weekly",
+"id": "02745ccbaec8",
+"x": "a7f78415826e"
+},
+{
+"w": "4",
+"t": "Polymeric drugs",
+"k": "weekly",
+"id": "7277e8d4b71c",
+"x": "7c75a132db20"
+},
+{
+"w": "5",
+"t": "Drug targeting I",
+"k": "weekly",
+"id": "633424e31fa2",
+"x": "581013ecfc3f"
+},
+{
+"w": "6–7",
+"t": "Drug targeting II: active groups",
+"k": "weekly",
+"id": "f70d2d140705",
+"x": "da1db32ff503"
+},
+{
+"w": "8–9",
+"t": "Combinatorial chemistry I",
+"k": "weekly",
+"id": "1d9513034aa1",
+"x": "b21ebb1d5c91"
+},
+{
+"w": "10",
+"t": "Combinatorial chemistry II: the SAR concept",
+"k": "weekly",
+"id": "cdf2f55facc4",
+"x": "4bf4484d9039"
+},
+{
+"w": "11–13",
+"t": "Isolation, purification and detection of combinatorial products",
+"k": "weekly",
+"id": "d70f057f7569",
+"x": "da31faecfd16"
+},
+{
+"w": "14–15",
+"t": "Encoding combinatorial libraries",
+"k": "weekly",
+"id": "8beecb67155e",
+"x": "b24b97849062"
+}
+]
+},
+{
+"name": "( مناطرة الدواءTDM )",
+"nameEn": "",
+"code": "PCPC 58",
+"stage": "5",
+"semester": "2",
+"system": "semester",
+"oid": "aaebe61e-bb62-5ff2-8237-ca132dd7743d",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "208",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to therapeutic drug monitoring",
+"k": "weekly",
+"id": "6412f9e9970c",
+"x": "d648225436ae"
+},
+{
+"w": "2",
+"t": "Basic pharmacokinetic principles in TDM",
+"k": "weekly",
+"id": "ddaa1f806237",
+"x": "4ad03e62a8c6"
+},
+{
+"w": "3",
+"t": "Therapeutic range, toxicity and the concentration–effect relationship",
+"k": "weekly",
+"id": "cd2a622554e1",
+"x": "2af107d68b11"
+},
+{
+"w": "4",
+"t": "Loading dose, maintenance dose and dosing intertial",
+"k": "weekly",
+"id": "2b0b3e11d463",
+"x": "64925a089322"
+},
+{
+"w": "5",
+"t": "Steady state, half-life, clearance and volume of distribution",
+"k": "weekly",
+"id": "e446ac081689",
+"x": "5b469e136f1b"
+},
+{
+"w": "6",
+"t": "Drug sampling and interpretation of peak and trough concentrations",
+"k": "weekly",
+"id": "0f16198c4f6d",
+"x": "f32fd69f9879"
+},
+{
+"w": "7",
+"t": "TDM in renal disease and renal impairment",
+"k": "weekly",
+"id": "37d8d4ae9199",
+"x": "f813356fc7f9"
+},
+{
+"w": "8",
+"t": "TDM in hepatic disease and heart failure",
+"k": "weekly",
+"id": "d378c5ce8427",
+"x": "1cac9dbdaf3c"
+},
+{
+"w": "9",
+"t": "TDM in obesity, paediatrics and other special populations",
+"k": "weekly",
+"id": "b663d6f0f78f",
+"x": "637e77c700a5"
+},
+{
+"w": "10",
+"t": "Drug interactions and their effects on TDM",
+"k": "weekly",
+"id": "7233315f3f1c",
+"x": "dc88c6b64704"
+},
+{
+"w": "11",
+"t": "TDM of aminoglycosides I",
+"k": "weekly",
+"id": "7d391dd761b2",
+"x": "bca0f3b322dc"
+},
+{
+"w": "12",
+"t": "TDM of aminoglycosides II",
+"k": "weekly",
+"id": "44333885a852",
+"x": "4dd1942c74d7"
+},
+{
+"w": "13",
+"t": "TDM of vancomycin I",
+"k": "weekly",
+"id": "c9eeb2df0659",
+"x": "668fbb984a5c"
+},
+{
+"w": "14",
+"t": "TDM of vancomycin II",
+"k": "weekly",
+"id": "d80a071776d7",
+"x": "a968d3591309"
+},
+{
+"w": "15",
+"t": "TDM of ciclosporin",
+"k": "weekly",
+"id": "0e6e92d2d6a4",
+"x": "2826c7173ae0"
+}
+]
+},
+{
+"name": "تدريب مستشفيات",
+"nameEn": "",
+"code": "PCPC 59",
+"stage": "5",
+"semester": "2",
+"system": "semester",
+"oid": "89a86322-f6a5-5b7f-8da0-8016c52a8d8b",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "214",
+"weeks": [
+{
+"w": "1",
+"t": "Hypertension; nephrology; hypertension in pregnancy",
+"k": "weekly",
+"id": "caf29a18edfb",
+"x": "6926a25e6ba6"
+},
+{
+"w": "2",
+"t": "Introduction to cardiovascular disorders; neonatal sepsis and meningitis",
+"k": "weekly",
+"id": "1488597e82b8",
+"x": "bc63ecaf571d"
+},
+{
+"w": "3",
+"t": "Heart failure; endocrinology",
+"k": "weekly",
+"id": "708967ca8e06",
+"x": "aa2877114be2"
+},
+{
+"w": "4",
+"t": "Acute coronary syndrome; respiratory disorders",
+"k": "weekly",
+"id": "e1db05e6328f",
+"x": "6015b5910291"
+},
+{
+"w": "5",
+"t": "Atrial fibrillation; gastroenterology",
+"k": "weekly",
+"id": "545c416a05d9",
+"x": "be9ce08f0a72"
+},
+{
+"w": "6",
+"t": "Fluid, electrolyte and nutritional support",
+"k": "weekly",
+"id": "ac43f5e03159",
+"x": "97d1d394d06a"
+},
+{
+"w": "7",
+"t": "Deep-vein thrombosis and venous thromboembolism prophylaxis",
+"k": "weekly",
+"id": "9d368cb507f3",
+"x": "4f03b4075063"
+},
+{
+"w": "8",
+"t": "Neurology; chronic stable angina",
+"k": "weekly",
+"id": "e708dc12f797",
+"x": "3eeaa34fb5f3"
+},
+{
+"w": "9",
+"t": "Stroke; surgical antibiotic prophylaxis",
+"k": "weekly",
+"id": "9f440a63e556",
+"x": "c3393d77fea3"
+},
+{
+"w": "10",
+"t": "Rheumatic diseases of childhood",
+"k": "weekly",
+"id": "15388676265e",
+"x": "0c79a639b7bf"
+},
+{
+"w": "11",
+"t": "Endocrinology: diabetes mellitus and diabetes in pregnancy",
+"k": "weekly",
+"id": "92dc814a5013",
+"x": "f7c05daa0a93"
+},
+{
+"w": "12",
+"t": "Perioperative medication management",
+"k": "weekly",
+"id": "9c180f7ff49e",
+"x": "72bf9f2866a3"
+},
+{
+"w": "13",
+"t": "Neonatal hyperbilirubinaemia",
+"k": "weekly",
+"id": "23a360e9f93d",
+"x": "a564d61965b9"
+},
+{
+"w": "14",
+"t": "Obstetrics and abortion",
+"k": "weekly",
+"id": "ceea132821a6",
+"x": "50117f280a7e"
+},
+{
+"w": "15",
+"t": "Post-operative pain and nausea management",
+"k": "weekly",
+"id": "219e5a1a2c0c",
+"x": "fa2a9197ca5c"
+}
+]
+},
+{
+"name": "تقانة حيوية صيدالنية",
+"nameEn": "",
+"code": "PCLS 512",
+"stage": "5",
+"semester": "2",
+"system": "semester",
+"oid": "a587cfed-34e0-55ed-b6d9-504e209a0bb7",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "217",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to biotechnology",
+"k": "weekly",
+"id": "e2b5fae43741",
+"x": "a64ff30980b4"
+},
+{
+"w": "2",
+"t": "Production of biopharmaceuticals and bacterial contamination",
+"k": "weekly",
+"id": "765ea7da6aba",
+"x": "d9e613aededa"
+},
+{
+"w": "3",
+"t": "Sterilization and disinfection",
+"k": "weekly",
+"id": "398b066f6263",
+"x": "13c563dcfa40"
+},
+{
+"w": "4",
+"t": "Additives and excipients",
+"k": "weekly",
+"id": "89eadbc15424",
+"x": "d0f60899d59f"
+},
+{
+"w": "5",
+"t": "Solubility enhancers",
+"k": "weekly",
+"id": "f745d45827f8",
+"x": "90dc4be3ba2d"
+},
+{
+"w": "6",
+"t": "Oral biopharmaceutical products",
+"k": "weekly",
+"id": "e6cbbf480dd1",
+"x": "4a4a862abcf0"
+},
+{
+"w": "7",
+"t": "Other routes of administration: nasal, pulmonary, rectal and buccal",
+"k": "weekly",
+"id": "44fb936236c2",
+"x": "1cf07574fcea"
+},
+{
+"w": "8",
+"t": "Pharmacokinetics of biopharmaceuticals",
+"k": "weekly",
+"id": "ce2a58d62e8d",
+"x": "ab1df7ac17d5"
+},
+{
+"w": "9",
+"t": "Excretion of biopharmaceuticals",
+"k": "weekly",
+"id": "baa4df0f5780",
+"x": "3f91966b4360"
+},
+{
+"w": "10",
+"t": "Protein degradation; examples of peptides as drugs",
+"k": "weekly",
+"id": "05f15b700454",
+"x": "493adc763d6b"
+}
+]
+},
+{
+"name": "عالجات تطبيقيةII",
+"nameEn": "",
+"code": "PCPC 57",
+"stage": "5",
+"semester": "2",
+"system": "semester",
+"oid": "e46b3818-a442-53fb-bdec-eecf7c92ee12",
+"period": "",
+"source": "https://alzahu.edu.iq/storage/5tpavP6oKgS8rZey_1793597134.pdf",
+"page": "204",
+"weeks": [
+{
+"w": "1",
+"t": "Adrenal gland disorders",
+"k": "weekly",
+"id": "5dea64d5602d",
+"x": "a914026c79a0"
+},
+{
+"w": "2",
+"t": "Thyroid disorders",
+"k": "weekly",
+"id": "c27d38383b09",
+"x": "5a3c2c23fdd5"
+},
+{
+"w": "3",
+"t": "Alzheimer's disease",
+"k": "weekly",
+"id": "f64bdfe10d6e",
+"x": "bbd51ebe8086"
+},
+{
+"w": "4",
+"t": "Anxiety disorders",
+"k": "weekly",
+"id": "3c2eefb9a16a",
+"x": "c0df9f8dbcce"
+},
+{
+"w": "5",
+"t": "Depressive disorders",
+"k": "weekly",
+"id": "b240a36305b1",
+"x": "a4b186d5c9a9"
+},
+{
+"w": "6",
+"t": "Schizophrenia",
+"k": "weekly",
+"id": "7afbce827649",
+"x": "a90cf6f2d4b4"
+},
+{
+"w": "7",
+"t": "Sleep disorders",
+"k": "weekly",
+"id": "109e7dbaddd6",
+"x": "9129a095fe9b"
+},
+{
+"w": "8",
+"t": "Contraception",
+"k": "weekly",
+"id": "3fdde16f68f0",
+"x": "15976b0510c5"
+},
+{
+"w": "9",
+"t": "Hormone replacement therapy (HRT)",
+"k": "weekly",
+"id": "ce4cc09dec8e",
+"x": "c5370c6e5693"
+},
+{
+"w": "10",
+"t": "Menstruation-related disorders",
+"k": "weekly",
+"id": "d267d27d2244",
+"x": "84d803dfbf5c"
+},
+{
+"w": "11",
+"t": "Cancer treatment and chemotherapy",
+"k": "weekly",
+"id": "cd558959b9dd",
+"x": "8a350aa016a9"
+},
+{
+"w": "12",
+"t": "Leukaemias",
+"k": "weekly",
+"id": "a2a850bc21d8",
+"x": "dec5a73e766f"
+},
+{
+"w": "13",
+"t": "Lymphomas",
+"k": "weekly",
+"id": "c9db027ecfc4",
+"x": "3f560099eb58"
+},
+{
+"w": "14",
+"t": "Breast cancer",
+"k": "weekly",
+"id": "ecf1cf358348",
+"x": "5a2c979a859a"
+},
+{
+"w": "15",
+"t": "Prostate cancer",
+"k": "weekly",
+"id": "51f68c96003d",
+"x": "b69ad625e48c"
+},
+{
+"w": "16",
+"t": "Adverse effects of chemotherapy",
+"k": "weekly",
+"id": "2b777677f2e7",
+"x": "e4621642582e"
+}
+]
+}
+]
+}
