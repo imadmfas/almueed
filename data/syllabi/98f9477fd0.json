@@ -1,0 +1,390 @@
+{
+"id": "98f9477fd0",
+"alias": [
+"32d7697911"
+],
+"university": "كلية الحدباء الجامعة",
+"college": "College of Health and Medical Techniques",
+"department": "Department Cosmetic Techniques and Laser",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Computers and Artificial Intelligence I",
+"nameEn": "Computers and Artificial Intelligence I",
+"code": "MHE00005",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "da7cf7ae-983b-555d-8908-8b2ec2462def",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzu7ka9g3fo&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
+"k": "practical",
+"id": "3f53f6f19e1c",
+"x": "1dc9d5130963"
+},
+{
+"w": "1",
+"t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU.",
+"k": "theoretical",
+"id": "86b453a21267",
+"x": "d2babfec43e7"
+},
+{
+"w": "2",
+"t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
+"k": "practical",
+"id": "310e7824e01c",
+"x": "453e48410c72"
+},
+{
+"w": "2",
+"t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
+"k": "theoretical",
+"id": "eb0305b8d047",
+"x": "79aea3372209"
+},
+{
+"w": "3",
+"t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
+"k": "practical",
+"id": "4cfc1c7451cb",
+"x": "68fa5470af98"
+},
+{
+"w": "3",
+"t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
+"k": "theoretical",
+"id": "fcc3f707509d",
+"x": "f0dcaa2f465f"
+},
+{
+"w": "4",
+"t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
+"k": "practical",
+"id": "59456383d2b0",
+"x": "590081f769c1"
+},
+{
+"w": "4",
+"t": "Operating System and Graphical User Interface GUI: Operating System; Basics of Common Operating Systems; The User Interface; Using Mouse Techniques.",
+"k": "theoretical",
+"id": "8d51306238b6",
+"x": "8a507a10a926"
+},
+{
+"w": "5",
+"t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
+"k": "theoretical",
+"id": "1e04a2523d74",
+"x": "af8439119a8e"
+},
+{
+"w": "5",
+"t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
+"k": "practical",
+"id": "3660a225d25e",
+"x": "5f464307e752"
+},
+{
+"w": "6",
+"t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
+"k": "theoretical",
+"id": "12aa1ba7c83b",
+"x": "9f7f631159f9"
+},
+{
+"w": "6",
+"t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
+"k": "practical",
+"id": "caaaa765037e",
+"x": "59dab39015dd"
+},
+{
+"w": "7",
+"t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
+"k": "practical",
+"id": "22e3ea528842",
+"x": "c887265e5109"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "79d1abf4a3cd",
+"x": "4ba25c3c0e50"
+},
+{
+"w": "8",
+"t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
+"k": "theoretical",
+"id": "5147f144afce",
+"x": "2df343775705"
+},
+{
+"w": "8",
+"t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
+"k": "practical",
+"id": "eca752842de0",
+"x": "33904ba7e096"
+},
+{
+"w": "9",
+"t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
+"k": "practical",
+"id": "783355932240",
+"x": "a0b331f13fde"
+},
+{
+"w": "9",
+"t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
+"k": "theoretical",
+"id": "c7012b6738fb",
+"x": "067b2484e03d"
+},
+{
+"w": "10",
+"t": "Google Forms: Creating online surveys and quizzes and collecting responses.",
+"k": "practical",
+"id": "20b1b2c540e5",
+"x": "6f38aca76d10"
+},
+{
+"w": "10",
+"t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
+"k": "theoretical",
+"id": "340a0e19edae",
+"x": "67c0e86466c1"
+},
+{
+"w": "11",
+"t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
+"k": "theoretical",
+"id": "a906a0f400f6",
+"x": "2b3734871a63"
+},
+{
+"w": "12",
+"t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
+"k": "theoretical",
+"id": "30859325edf6",
+"x": "36354bdef345"
+},
+{
+"w": "13",
+"t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
+"k": "theoretical",
+"id": "700d156bc9f0",
+"x": "7059bc703097"
+},
+{
+"w": "14",
+"t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
+"k": "theoretical",
+"id": "0580db91c741",
+"x": "1f1959ccb7d0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a21076ecd99b",
+"x": "8be9014df203"
+}
+]
+},
+{
+"name": "Organic Chemistry",
+"nameEn": "Organic Chemistry",
+"code": "AHU15311",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "65b91542-edca-5db1-9467-8ab31f96ca12",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwpix458y7h4&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Purification of Organic Compound",
+"k": "practical",
+"id": "3e687d6713ed",
+"x": "fd7a8e329528"
+},
+{
+"w": "1",
+"t": "Introduction to Organic Chemistry (Hydrocarbons)",
+"k": "theoretical",
+"id": "a2738c00cb33",
+"x": "431df007d0f2"
+},
+{
+"w": "2",
+"t": "Alkanes, Alkenes, Alkynes",
+"k": "theoretical",
+"id": "71a9675687c5",
+"x": "57e91c02a0e2"
+},
+{
+"w": "2",
+"t": "Separation of Organic Compounds",
+"k": "practical",
+"id": "8148105770ad",
+"x": "104646ec4611"
+},
+{
+"w": "3",
+"t": "Equipment's Use in Laboratory, IR, UV, etc.",
+"k": "practical",
+"id": "a870294b1d46",
+"x": "e311f787e3fc"
+},
+{
+"w": "3",
+"t": "Alcohols, Classification, Properties and Their Reactions",
+"k": "theoretical",
+"id": "c474598d3497",
+"x": "0132c159ce74"
+},
+{
+"w": "4",
+"t": "Aldehydes and Ketones, Properties and Their Reactions",
+"k": "theoretical",
+"id": "129c2a23b906",
+"x": "ec8d8c3ebe60"
+},
+{
+"w": "4",
+"t": "Hydrolysis of Polysaccharides by Saliva",
+"k": "practical",
+"id": "6c6566515074",
+"x": "b9975bf72a0b"
+},
+{
+"w": "5",
+"t": "Carboxylic Acids, Properties and Their Reactions",
+"k": "theoretical",
+"id": "7cf2ccf71b27",
+"x": "d97c0f437196"
+},
+{
+"w": "5",
+"t": "Flame Photometry",
+"k": "practical",
+"id": "b1c336660fc9",
+"x": "3fccf3712613"
+},
+{
+"w": "6",
+"t": "Amines, Aromatic Hydrocarbons and Polynuclear Aromatic Compounds",
+"k": "theoretical",
+"id": "ce91b8be5912",
+"x": "b238c78760de"
+},
+{
+"w": "6",
+"t": "Fractional Distillation",
+"k": "practical",
+"id": "d57e229ff138",
+"x": "5ecde9cff239"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "201a6ad0a40f",
+"x": "d6481d86e4df"
+},
+{
+"w": "7",
+"t": "Chromatography and Thin Layer Chromatography Technique",
+"k": "practical",
+"id": "6b4ed8fadde9",
+"x": "23958432d84b"
+},
+{
+"w": "8",
+"t": "Introduction to Biochemistry (Carbohydrates)",
+"k": "theoretical",
+"id": "69f97c653b87",
+"x": "cfde1f6ca1b1"
+},
+{
+"w": "8",
+"t": "Estimation of Alcohol and Phenol",
+"k": "practical",
+"id": "e187cf9f9c74",
+"x": "0c9d7948c96f"
+},
+{
+"w": "9",
+"t": "Amino Acids and Proteins",
+"k": "theoretical",
+"id": "9a637c9a40b7",
+"x": "beac56184673"
+},
+{
+"w": "9",
+"t": "Stimulation of Aldehydes and Ketones",
+"k": "practical",
+"id": "c3bc37c7f18a",
+"x": "aaf74981debe"
+},
+{
+"w": "10",
+"t": "Introduction to Polymer Chemistry, Polymers, Classification and Their Properties",
+"k": "theoretical",
+"id": "a0972dcea4c4",
+"x": "1935e909a8f5"
+},
+{
+"w": "10",
+"t": "Preparation of Nylon",
+"k": "practical",
+"id": "c6e75c796670",
+"x": "c98b780e9a27"
+},
+{
+"w": "11",
+"t": "Reactions of Polymer",
+"k": "theoretical",
+"id": "4bce96fdc22c",
+"x": "71c87044e65c"
+},
+{
+"w": "12",
+"t": "Natural Polymers and Their Uses",
+"k": "theoretical",
+"id": "561003fa1613",
+"x": "7cc14be21b0e"
+},
+{
+"w": "13",
+"t": "The Mechanics of Elastic Solids and Stress–Strain Curve",
+"k": "theoretical",
+"id": "cca5f0e5e742",
+"x": "3c2db0ed1819"
+},
+{
+"w": "14",
+"t": "Green Chemistry",
+"k": "theoretical",
+"id": "2b39f0d27c4d",
+"x": "d9785f765167"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "8fbec11d5cb6",
+"x": "cd2027b9e4bb"
+}
+]
+}
+]
+}

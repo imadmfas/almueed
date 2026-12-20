@@ -2,6 +2,161 @@
  "source": "السجل الوطني للمناهج الجامعية العراقية (INCR) — الصفوف المعتمدة فقط",
  "programmes": [
   {
+   "id": "98f9477fd0",
+   "alias": [
+    "32d7697911"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "College of Health and Medical Techniques",
+   "department": "Department Cosmetic Techniques and Laser",
+   "year": "2026-2027",
+   "courses": 2,
+   "weeks": 50,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 30,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 1
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "fe9fe66b86",
+   "alias": [
+    "bfd8a1353e"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "College of Health and Medical Techniques",
+   "department": "Department of Artificial Kidney Techniques",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 25,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 15,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "f9690dc95f",
+   "alias": [
+    "d35ae032fc"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "College of Technical Engineering",
+   "department": "Department of Computer Technology Engineering - Networks",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 25,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 15,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "9076f158cf",
+   "alias": [
+    "1ffa46f549"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "College of Dentistry",
+   "department": "Department of Dentistry",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 50,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 30,
+   "systems": [
+    "annual"
+   ],
+   "periods": [
+    {
+     "stage": "3",
+     "semester": "",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "bdc6b347b6",
+   "alias": [
+    "31e921db64"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "College of Health and Medical Techniques",
+   "department": "Department of Medical Laboratory Techniques",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 25,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 15,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 1
+    }
+   ]
+  },
+  {
+   "id": "9e6e3f7e98",
+   "alias": [
+    "2024a78692"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "College of Pharmacy",
+   "department": "Department of Pharmacy",
+   "year": "2026-2027",
+   "courses": 1,
+   "weeks": 25,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 15,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 1
+    }
+   ]
+  },
+  {
    "id": "90b8834d6c",
    "alias": [
     "76793ce39d"
@@ -499,6 +654,41 @@
    ]
   },
   {
+   "id": "b07da6e7d5",
+   "alias": [
+    "ab709bb877"
+   ],
+   "university": "جامعة العلوم العراقية",
+   "college": "كلية الهندسة",
+   "department": "الهندسة المدنية",
+   "year": "2026-2027",
+   "courses": 16,
+   "weeks": 281,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 236,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 6
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 5
+    }
+   ]
+  },
+  {
    "id": "6590e8f6d7",
    "alias": [
     "4c2ec0064d"
@@ -577,6 +767,36 @@
    ]
   },
   {
+   "id": "43af548f4b",
+   "alias": [
+    "8905b83877"
+   ],
+   "university": "جامعة البيان",
+   "college": "كلية التقنيات الصحية والطبية",
+   "department": "تقنيات التجميل و الليزر",
+   "year": "2026-2027",
+   "courses": 5,
+   "weeks": 56,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 56,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 3
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 2
+    }
+   ]
+  },
+  {
    "id": "268faa6ffd",
    "alias": [
     "b0ab0294a0"
@@ -638,6 +858,41 @@
      "stage": "2",
      "semester": "2",
      "courses": 7
+    }
+   ]
+  },
+  {
+   "id": "7223194053",
+   "alias": [
+    "2974619c81"
+   ],
+   "university": "جامعة البيان",
+   "college": "كلية التقنيات الصحية والطبية",
+   "department": "تقنيات الكلية الصناعية",
+   "year": "2026-2027",
+   "courses": 13,
+   "weeks": 182,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 182,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 8
+    },
+    {
+     "stage": "2",
+     "semester": "2",
+     "courses": 1
     }
    ]
   },

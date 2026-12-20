@@ -1,0 +1,2203 @@
+{
+"id": "b07da6e7d5",
+"alias": [
+"ab709bb877"
+],
+"university": "جامعة العلوم العراقية",
+"college": "كلية الهندسة",
+"department": "الهندسة المدنية",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Fundamental of Computer Programming",
+"nameEn": "Fundamental of Computer Programming",
+"code": "UNV.115",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "c87ccffa-3ade-5670-84f4-bac5997a7a01",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "39",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Microsoft Word (Document creation and editing, and Text formatting)",
+"k": "theoretical",
+"id": "0808bdf412f2",
+"x": "801a50465fbc"
+},
+{
+"w": "2",
+"t": "Page layout, Headers and footers, and Tables",
+"k": "theoretical",
+"id": "a60ad3bc1eec",
+"x": "ca30912c1136"
+},
+{
+"w": "3",
+"t": "Introduction to Microsoft Excel (Spreadsheet creation and formatting)",
+"k": "theoretical",
+"id": "249275fa8b26",
+"x": "3e5edfe80578"
+},
+{
+"w": "4",
+"t": "Input, sorting and filtering data in Microsoft Excel, and Formulas and functions",
+"k": "theoretical",
+"id": "8634f26fb37d",
+"x": "4f8f4c65e239"
+},
+{
+"w": "5",
+"t": "Creating charts and graphs",
+"k": "theoretical",
+"id": "9a1e2007bae5",
+"x": "cf541f4a1f49"
+},
+{
+"w": "6",
+"t": "Introduction to Microsoft PowerPoint (Slide creation)",
+"k": "theoretical",
+"id": "fc4b90f6df80",
+"x": "ca7b7c6523b5"
+},
+{
+"w": "7",
+"t": "Adding text, images, and multimedia elements",
+"k": "theoretical",
+"id": "ec1c4f1fa895",
+"x": "897060a399d7"
+},
+{
+"w": "8",
+"t": "Introduction to Quick Basic and the Fundamental data types in Quick Basic",
+"k": "theoretical",
+"id": "2b510c433b21",
+"x": "2004e96e229d"
+},
+{
+"w": "9",
+"t": "Functions and Procedures (Defining and calling functions)",
+"k": "theoretical",
+"id": "bd89bff4635a",
+"x": "7036199d0f87"
+},
+{
+"w": "10",
+"t": "Input data (input, Let and read-data statements)",
+"k": "theoretical",
+"id": "a851ad91c814",
+"x": "e0fafa11fffd"
+},
+{
+"w": "11",
+"t": "Output data (Formatting output using print statements)",
+"k": "theoretical",
+"id": "551a23312e7d",
+"x": "4cbd91926e72"
+},
+{
+"w": "12",
+"t": "Introduction to conditional statements",
+"k": "theoretical",
+"id": "85793ebf0628",
+"x": "9d616c14e72b"
+},
+{
+"w": "13",
+"t": "statements for decision-making (if-then, if-goto, if-else)",
+"k": "theoretical",
+"id": "96591e2400cf",
+"x": "b28ace8ee270"
+},
+{
+"w": "14",
+"t": "Looping Structures (loops for iterating a specific number of times)",
+"k": "theoretical",
+"id": "eef8310ad0d2",
+"x": "d7fcb11fdb63"
+},
+{
+"w": "15",
+"t": "Loop control statements for repetitive tasks",
+"k": "theoretical",
+"id": "05c281b8f5d9",
+"x": "3eb91d3e25c6"
+}
+]
+},
+{
+"name": "Mathematics (I)",
+"nameEn": "Mathematics (I)",
+"code": "ENG.111",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "4a855717-1b9c-5e73-b762-1a4b4b3079fa",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "35",
+"weeks": [
+{
+"w": "1",
+"t": "Coordinates, inclination of the straight line, types of equations, distances between points",
+"k": "theoretical",
+"id": "e1175161dd00",
+"x": "9b990d59d5d6"
+},
+{
+"w": "2",
+"t": "Drawing different functions.",
+"k": "theoretical",
+"id": "b04b16d10713",
+"x": "29886423e50a"
+},
+{
+"w": "3",
+"t": "Drawing different functions.",
+"k": "theoretical",
+"id": "9df215a9494c",
+"x": "342c472a712f"
+},
+{
+"w": "4",
+"t": "Limits, their types and solutions.",
+"k": "theoretical",
+"id": "344939913c4d",
+"x": "f927984c187d"
+},
+{
+"w": "5",
+"t": "Limits, their types and solutions and the continuity test.",
+"k": "theoretical",
+"id": "2bdae9e03ce5",
+"x": "86eb79a27217"
+},
+{
+"w": "6",
+"t": "Hospitals rule",
+"k": "theoretical",
+"id": "2e20fed31c7b",
+"x": "ce809a98dffd"
+},
+{
+"w": "7",
+"t": "Trigonometric and inverse trigonometric functions",
+"k": "theoretical",
+"id": "b258617c421d",
+"x": "1bb851d2be8d"
+},
+{
+"w": "8",
+"t": "logarithmic and exponential functions",
+"k": "theoretical",
+"id": "ffe2170ad477",
+"x": "60cd9b42c292"
+},
+{
+"w": "9",
+"t": "Hyperbolic and inverse hyperbolic functions, their graphics, properties and laws.",
+"k": "theoretical",
+"id": "0e2a9bfddbcf",
+"x": "dfac9e56ba7a"
+},
+{
+"w": "10",
+"t": "Derivatives and their laws",
+"k": "theoretical",
+"id": "4ef85e37f72d",
+"x": "2ae1f37f40af"
+},
+{
+"w": "11",
+"t": "The derivative of complex functions, the chain rule, and the implicit derivation.",
+"k": "theoretical",
+"id": "1e4c98057840",
+"x": "8ad6534a2a57"
+},
+{
+"w": "12",
+"t": "Derivative laws for exponential and logarithmic functions.",
+"k": "theoretical",
+"id": "1bdc7cda8be1",
+"x": "965c0cb31a1f"
+},
+{
+"w": "13",
+"t": "The derivative of trigonometric and inverse trigonometric functions.",
+"k": "theoretical",
+"id": "521c01784bf9",
+"x": "b6d096aedaa7"
+},
+{
+"w": "14",
+"t": "Vectors and mathematical operations of matrices",
+"k": "theoretical",
+"id": "05c8ae331774",
+"x": "47d1203f903d"
+},
+{
+"w": "15",
+"t": "Vectors and mathematical operations of matrices",
+"k": "theoretical",
+"id": "639993763066",
+"x": "e18c0e926255"
+}
+]
+},
+{
+"name": "Physics",
+"nameEn": "Physics",
+"code": "CE.112",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "2111d560-9f75-51db-a0eb-da3bf7dfc0c2",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "58",
+"weeks": [
+{
+"w": "1",
+"t": "Units, Physical Quantities",
+"k": "theoretical",
+"id": "4896397e5cb9",
+"x": "ceece1fd5198"
+},
+{
+"w": "2",
+"t": "Vectors",
+"k": "theoretical",
+"id": "100a0dbb9c2b",
+"x": "0ef14777958f"
+},
+{
+"w": "3",
+"t": "Study the motion in one Dimensions",
+"k": "theoretical",
+"id": "82b39c40857e",
+"x": "25676aeda2a5"
+},
+{
+"w": "4",
+"t": "Study the motion in two Dimensions",
+"k": "theoretical",
+"id": "f80da3d9ec75",
+"x": "740e6e145528"
+},
+{
+"w": "5",
+"t": "Newton’s Laws discussions -1",
+"k": "theoretical",
+"id": "ad245bbbc7ef",
+"x": "93571a03681e"
+},
+{
+"w": "6",
+"t": "Newton’s Laws discussions -1",
+"k": "theoretical",
+"id": "0da151a72ad6",
+"x": "978345e4b982"
+},
+{
+"w": "7",
+"t": "Work and Energy of System",
+"k": "theoretical",
+"id": "d508f178b04d",
+"x": "840971cb68d3"
+},
+{
+"w": "8",
+"t": "Momentum",
+"k": "theoretical",
+"id": "9c4c6aaf841c",
+"x": "d043020b29ef"
+},
+{
+"w": "9",
+"t": "Static Equilibrium and Elasticity -1",
+"k": "theoretical",
+"id": "c86b15433c9c",
+"x": "46cc0044712e"
+},
+{
+"w": "10",
+"t": "Static Equilibrium and Elasticity -2",
+"k": "theoretical",
+"id": "d3502971c8e7",
+"x": "59559a3a923a"
+},
+{
+"w": "11",
+"t": "Static Equilibrium and Elasticity -3",
+"k": "theoretical",
+"id": "dce854e4f7a6",
+"x": "c714d26c54e0"
+},
+{
+"w": "12",
+"t": "Application of Newton’s Law (Friction)",
+"k": "theoretical",
+"id": "0564da677bf2",
+"x": "6d95bc4a41a0"
+},
+{
+"w": "13",
+"t": "Application of Newton’s Law (Friction) – more examples -1",
+"k": "theoretical",
+"id": "8080f6694b30",
+"x": "6ef08b52d4e0"
+},
+{
+"w": "14",
+"t": "Application of Newton’s Law (Friction) – more examples -2",
+"k": "theoretical",
+"id": "4847ee348c5f",
+"x": "218625804d93"
+}
+]
+},
+{
+"name": "الرسم الهندسي",
+"nameEn": "Engineering Drawing",
+"code": "CE.113",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "025b108e-54c2-5b27-9561-5fc561845815",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "53",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to engineering drawing fundamentals",
+"k": "theoretical",
+"id": "bc9209d56784",
+"x": "3e7a741a7a46"
+},
+{
+"w": "2",
+"t": "Basic Geometrical Drawing Operations and drawing scale",
+"k": "theoretical",
+"id": "e1098febb902",
+"x": "aab8d06d499c"
+},
+{
+"w": "3",
+"t": "Applications on Basic geometrical drawing operations and the fundamentals",
+"k": "theoretical",
+"id": "11b2b3bdc837",
+"x": "5bd3a19d0555"
+},
+{
+"w": "4",
+"t": "Engineering operations: straight line bisection - Draw a straight line parallel to another line - angle division - Draw a triangle given the sides - Applications to engineering processes.",
+"k": "theoretical",
+"id": "63b822aeea04",
+"x": "32f0ae2c3f91"
+},
+{
+"w": "5",
+"t": "Engineering operations: Draw a hexagon inside a circle - Draw a pentagon inside a circle - Applications to engineering processes.",
+"k": "theoretical",
+"id": "867f07bdb70e",
+"x": "4154cee67d33"
+},
+{
+"w": "6",
+"t": "Engineering operations: Draw an arc tangent to two straight lines - Draw an arc tangent to another arc and a straight line - Draw an arc that touches a parenthesis - Applications to engineering processes.",
+"k": "theoretical",
+"id": "6b9927f1a597",
+"x": "444d9492fabf"
+},
+{
+"w": "7",
+"t": "Engineering operations: Draw an ellipse using the four-center method - Applications to engineering processes.",
+"k": "theoretical",
+"id": "dd04946dc067",
+"x": "35312bb4502a"
+},
+{
+"w": "8",
+"t": "Multiple projection drawing – projection – First angle projection - Applications on projection drawing.",
+"k": "theoretical",
+"id": "b8ec5f69914d",
+"x": "ceb47e0f23bb"
+},
+{
+"w": "9",
+"t": "Projection – To deduce and draw three projections necessary to illustrate the model from an existing isometric shape - Applications on projection drawing.",
+"k": "theoretical",
+"id": "da6ba87ff987",
+"x": "d9570238c5d9"
+},
+{
+"w": "10",
+"t": "Applications to learn to draw projections for advanced exercises",
+"k": "theoretical",
+"id": "09eacef13e26",
+"x": "1664bbad5a4f"
+},
+{
+"w": "11",
+"t": "Conclusion of the third site - Learn how to deduce the third projection based on the other two projections",
+"k": "theoretical",
+"id": "496521512f13",
+"x": "54ec5c39d012"
+},
+{
+"w": "12",
+"t": "Applications on Conclusion of the third site.",
+"k": "theoretical",
+"id": "16729ce7bd7b",
+"x": "19c39c1109d9"
+},
+{
+"w": "13",
+"t": "Conclusion of the isometric shape after deducing the third projection from a given two projections of the model - Learn how to deduce the third projection based on the other two projections and then draw the isometric shape of the model.",
+"k": "theoretical",
+"id": "a5e8a29b01e4",
+"x": "6badca092961"
+},
+{
+"w": "14",
+"t": "Drawing details and defining model features through an isometric representations of the model.",
+"k": "theoretical",
+"id": "7f758a9de421",
+"x": "cfd7ce464f2a"
+},
+{
+"w": "15",
+"t": "Applications on drawing advanced isometric shapes and details.",
+"k": "theoretical",
+"id": "e780ceadd531",
+"x": "8d51adb2f47e"
+}
+]
+},
+{
+"name": "مواد البناء",
+"nameEn": "Construction Materials",
+"code": "CE.114",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "8d870999-d729-5152-9eed-9e91af74194c",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "48",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to engineering materials and its general properties",
+"k": "theoretical",
+"id": "6f048047ad58",
+"x": "0feacb06b446"
+},
+{
+"w": "1",
+"t": "Lab 1: tensile stress – strain test for steel",
+"k": "practical",
+"id": "ca0598b371d8",
+"x": "d461ea18bbe3"
+},
+{
+"w": "2",
+"t": "Lab 2: tensile stress – strain test for concrete",
+"k": "practical",
+"id": "3229d6a75529",
+"x": "2718937964e1"
+},
+{
+"w": "2",
+"t": "The behavior of engineering materials in static tension.",
+"k": "theoretical",
+"id": "d220556eba9d",
+"x": "d994465dd446"
+},
+{
+"w": "3",
+"t": "Lab 3: Compressive strength test for concrete",
+"k": "practical",
+"id": "1c08369f0491",
+"x": "bf96345e25c0"
+},
+{
+"w": "3",
+"t": "The behavior of engineering materials in static compression.",
+"k": "theoretical",
+"id": "e2067eb3edc6",
+"x": "ce60c79aa9a1"
+},
+{
+"w": "4",
+"t": "The behavior of engineering materials under bending and shear.",
+"k": "theoretical",
+"id": "1061faa23558",
+"x": "3b4be0378001"
+},
+{
+"w": "4",
+"t": "Lab 4: Compressive strength test for brickis",
+"k": "practical",
+"id": "a99424000f9b",
+"x": "da73a9c63218"
+},
+{
+"w": "5",
+"t": "Lab 5: Bending test for concrete",
+"k": "practical",
+"id": "44afbd98721a",
+"x": "45e53ced09e2"
+},
+{
+"w": "5",
+"t": "Corrosion of steel",
+"k": "theoretical",
+"id": "7b455742396a",
+"x": "20ae5f276fe1"
+},
+{
+"w": "6",
+"t": "Lab 6: Bending test for metal",
+"k": "practical",
+"id": "47d91a673f58",
+"x": "8d8ce8e29e00"
+},
+{
+"w": "6",
+"t": "Heat transfer",
+"k": "theoretical",
+"id": "600e1114e8f4",
+"x": "dfc07dd2c31b"
+},
+{
+"w": "7",
+"t": "Lab 7: Dimension evaluation of brick",
+"k": "practical",
+"id": "21e412090c56",
+"x": "b71cd88485a4"
+},
+{
+"w": "7",
+"t": "Thermal insulation materials",
+"k": "theoretical",
+"id": "4432e9d4c5dc",
+"x": "011339a37597"
+},
+{
+"w": "8",
+"t": "Stone, classifications and properties",
+"k": "theoretical",
+"id": "2c67621ca1b6",
+"x": "aaa026195ae9"
+},
+{
+"w": "8",
+"t": "Lab 8: Efflorescence test for brick",
+"k": "practical",
+"id": "7ab0490904b0",
+"x": "02ab698e48a7"
+},
+{
+"w": "9",
+"t": "Lab 9: compressive strength test for brick",
+"k": "practical",
+"id": "06480efd402e",
+"x": "25cef35af255"
+},
+{
+"w": "9",
+"t": "Brick, types and its properties",
+"k": "theoretical",
+"id": "a53a4c34ecb3",
+"x": "70e5f091b672"
+},
+{
+"w": "10",
+"t": "Lab 10: Compressive strength for different types of mortar",
+"k": "practical",
+"id": "1c2cc29096b8",
+"x": "5b428ea1f020"
+},
+{
+"w": "10",
+"t": "Brick, types and its properties",
+"k": "theoretical",
+"id": "8fb84ac52015",
+"x": "cd2a0989677b"
+},
+{
+"w": "11",
+"t": "Lab 11: Flexural test for different types of mortar",
+"k": "practical",
+"id": "7c248b1d43dc",
+"x": "a2149733579d"
+},
+{
+"w": "11",
+"t": "Binder and mortar types and properties.",
+"k": "theoretical",
+"id": "b54a6487eb04",
+"x": "7a461ec440e8"
+},
+{
+"w": "12",
+"t": "Binder and mortar types and properties.",
+"k": "theoretical",
+"id": "30ab80d0c1c4",
+"x": "794866a1e901"
+},
+{
+"w": "12",
+"t": "Lab 12: Flexural test for flooring tiles",
+"k": "practical",
+"id": "486cbf1d9131",
+"x": "2c5453ff7c55"
+},
+{
+"w": "13",
+"t": "Tiles, types and properties",
+"k": "theoretical",
+"id": "669efcf00f15",
+"x": "46771a5813df"
+},
+{
+"w": "13",
+"t": "Lab 13: Flexural test for roofing tiles",
+"k": "practical",
+"id": "dce157d87955",
+"x": "278afc55539f"
+},
+{
+"w": "14",
+"t": "Lab 14: Compressive strength test for wood",
+"k": "practical",
+"id": "29852bf8598c",
+"x": "7c09c562e756"
+},
+{
+"w": "14",
+"t": "Timber, types and properties",
+"k": "theoretical",
+"id": "3107ebbedac7",
+"x": "10cff90d00f2"
+},
+{
+"w": "15",
+"t": "Glass, types and properties",
+"k": "theoretical",
+"id": "14f11a3c5e8c",
+"x": "e819498bf86a"
+},
+{
+"w": "15",
+"t": "Lab 15: flexural test for wood",
+"k": "practical",
+"id": "f104b47dfb22",
+"x": "551a92d312e5"
+}
+]
+},
+{
+"name": "Computer Programming",
+"nameEn": "Computer Programming",
+"code": "CE.123",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "632c085d-8b51-5643-aedd-d03217cd890c",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "75",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to MATLAB",
+"k": "practical",
+"id": "716ca253b156",
+"x": "ba2ced1f967d"
+},
+{
+"w": "1",
+"t": "Introduction to MATLAB",
+"k": "theoretical",
+"id": "c88df7bbe13a",
+"x": "c7b2c5ed0e0e"
+},
+{
+"w": "2",
+"t": "MATLAB Scripts and Functions",
+"k": "theoretical",
+"id": "1e9d13e6722b",
+"x": "b6e343decd33"
+},
+{
+"w": "2",
+"t": "MATLAB Scripts and Functions",
+"k": "practical",
+"id": "454b68e4e05f",
+"x": "c26f6822c640"
+},
+{
+"w": "3",
+"t": "Input and Output Statements",
+"k": "theoretical",
+"id": "06fa93e7d2c4",
+"x": "188f888f3fb3"
+},
+{
+"w": "3",
+"t": "Input and Output Statements",
+"k": "practical",
+"id": "c736fea500d2",
+"x": "a681bc1517f1"
+},
+{
+"w": "4",
+"t": "Selection Statements",
+"k": "theoretical",
+"id": "6c0007d548b1",
+"x": "87f29d793939"
+},
+{
+"w": "4",
+"t": "Selection Statements",
+"k": "practical",
+"id": "9a22e93235be",
+"x": "9bd0f9edf1f7"
+},
+{
+"w": "5",
+"t": "Loop Statements",
+"k": "theoretical",
+"id": "01925902bf14",
+"x": "35f61bd36ee8"
+},
+{
+"w": "5",
+"t": "Loop Statements",
+"k": "practical",
+"id": "8411847ede61",
+"x": "cb1d3794b175"
+},
+{
+"w": "6",
+"t": "Vectors and Matrices",
+"k": "practical",
+"id": "19b5a18fbda4",
+"x": "a67860b388bc"
+},
+{
+"w": "6",
+"t": "Vectors and Matrices",
+"k": "theoretical",
+"id": "8c8358af8ed9",
+"x": "b82be1aac2a3"
+},
+{
+"w": "7",
+"t": "Graphs",
+"k": "theoretical",
+"id": "53663b5d81af",
+"x": "e869d522c371"
+},
+{
+"w": "7",
+"t": "Graphs",
+"k": "practical",
+"id": "b6ce9ec9fe94",
+"x": "80322e760b22"
+},
+{
+"w": "8",
+"t": "Solving Equations in MATLAB",
+"k": "theoretical",
+"id": "a3d4adaf85b0",
+"x": "4061152df9d5"
+},
+{
+"w": "8",
+"t": "Solving Equations in MATLAB",
+"k": "practical",
+"id": "faf4600a8131",
+"x": "65ef220b14b0"
+},
+{
+"w": "9",
+"t": "Conditional Statements",
+"k": "practical",
+"id": "6486b1c4ac73",
+"x": "2c96a1266f88"
+},
+{
+"w": "9",
+"t": "Conditional Statements",
+"k": "theoretical",
+"id": "c1a3530a7893",
+"x": "c71fb1fa9804"
+},
+{
+"w": "10",
+"t": "Conditional Statements",
+"k": "theoretical",
+"id": "6f373230a7c3",
+"x": "e994c5eef71b"
+},
+{
+"w": "10",
+"t": "Conditional Statements",
+"k": "practical",
+"id": "fb5468db0668",
+"x": "7a871f1f8fd9"
+},
+{
+"w": "11",
+"t": "Solution of system of linear equations",
+"k": "theoretical",
+"id": "5742ced27aab",
+"x": "5f5fbac4cda8"
+},
+{
+"w": "11",
+"t": "Solution of system of linear equations",
+"k": "practical",
+"id": "b84b47cbb958",
+"x": "34c3bdd2600a"
+},
+{
+"w": "12",
+"t": "Solution of system of linear equations",
+"k": "practical",
+"id": "5831d801acee",
+"x": "b226599c29eb"
+},
+{
+"w": "12",
+"t": "Solution of system of linear equations",
+"k": "theoretical",
+"id": "6ca5cf8b3a3c",
+"x": "b2b3ce6bfce6"
+},
+{
+"w": "13",
+"t": "Solve problems in civil engineering using MATLAB",
+"k": "theoretical",
+"id": "010946157273",
+"x": "87adca5d01d2"
+},
+{
+"w": "13",
+"t": "Solve problems in civil engineering using MATLAB",
+"k": "practical",
+"id": "8374a033561f",
+"x": "08061b7acf94"
+},
+{
+"w": "14",
+"t": "Solve problems in civil engineering using MATLAB",
+"k": "practical",
+"id": "28b0bd10c0c0",
+"x": "7463707eea40"
+},
+{
+"w": "14",
+"t": "Solve problems in civil engineering using MATLAB",
+"k": "theoretical",
+"id": "dab59cafba17",
+"x": "a7ebaa174f1c"
+},
+{
+"w": "15",
+"t": "Solve problems in civil engineering using MATLAB",
+"k": "practical",
+"id": "0cc4119d06ff",
+"x": "7a01107a9f6b"
+},
+{
+"w": "15",
+"t": "Solve problems in civil engineering using MATLAB",
+"k": "theoretical",
+"id": "322876330877",
+"x": "6b9454382ff2"
+}
+]
+},
+{
+"name": "English Language (I)",
+"nameEn": "English Language (I)",
+"code": "UNV.126",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "847a9244-38dc-555d-a6c9-540dcfcb7715",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "80",
+"weeks": [
+{
+"w": "1",
+"t": "An introduction to the principles of the English language and its most important components.",
+"k": "theoretical",
+"id": "2a21d482b372",
+"x": "b62bca941d0b"
+},
+{
+"w": "2",
+"t": "Types of greetings, the use of singular, plural and numbers + 1st assignment.",
+"k": "theoretical",
+"id": "c6f6f731a208",
+"x": "837a49cc1c2b"
+},
+{
+"w": "3",
+"t": "Learning about countries, nationalities, as well adjectives, and listening to audio conversations.",
+"k": "theoretical",
+"id": "22486586a838",
+"x": "792842dc4c70"
+},
+{
+"w": "4",
+"t": "Reading and vocabulary",
+"k": "theoretical",
+"id": "5bb2418dc5f0",
+"x": "b3893047369b"
+},
+{
+"w": "5",
+"t": "Identifying the types of occupations (jobs), questions and negatives, personal information and social expressions used in English society + 1st quiz.",
+"k": "theoretical",
+"id": "f8b67599dcd5",
+"x": "aa2429772ad5"
+},
+{
+"w": "6",
+"t": "Possession tools and family members, giving reading texts and learning correct pronunciation.",
+"k": "theoretical",
+"id": "9292bd9c1157",
+"x": "c6fe255bb323"
+},
+{
+"w": "8",
+"t": "Identifying English tenses and irregular verbs - the present simple and the languages used with giving different various texts and listening..",
+"k": "theoretical",
+"id": "8f1ab47972ab",
+"x": "03960a7f6fc5"
+},
+{
+"w": "9",
+"t": "Recognizing prepositions, directions, and home furniture.",
+"k": "theoretical",
+"id": "fab04ce21cf4",
+"x": "6f62be9c8919"
+},
+{
+"w": "10",
+"t": "Learning about the types of sports and sightseeing + 2nd quiz.",
+"k": "theoretical",
+"id": "12f4748d8ef9",
+"x": "94337e39873c"
+},
+{
+"w": "11",
+"t": "Recognizing the different signs and how to communicate in the restaurant, How to use the present continuous verb.",
+"k": "theoretical",
+"id": "59c3562b1053",
+"x": "20526f20e41e"
+},
+{
+"w": "12",
+"t": "Reading essays of the textbook + 2nd assignment.",
+"k": "theoretical",
+"id": "996162390398",
+"x": "8700982622fa"
+},
+{
+"w": "13",
+"t": "class activities and listening exercises",
+"k": "theoretical",
+"id": "fecd7d94dd96",
+"x": "9af66f2ef917"
+},
+{
+"w": "14",
+"t": "How to express future plans and vocabulary and review the grammar that were previously taken",
+"k": "theoretical",
+"id": "310da3205641",
+"x": "2f8d639ad124"
+}
+]
+},
+{
+"name": "Mathematics (II)",
+"nameEn": "Mathematics (II)",
+"code": "ENG.121",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "d6d2f820-c38a-53ba-a48b-43792967c017",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "98",
+"weeks": [
+{
+"w": "1",
+"t": "Indefinite integrals and integral equations",
+"k": "theoretical",
+"id": "5c39b8941031",
+"x": "f6b49256f7e1"
+},
+{
+"w": "2",
+"t": "Methods of integration",
+"k": "theoretical",
+"id": "b8c4f5411988",
+"x": "922579d5286b"
+},
+{
+"w": "3",
+"t": "Methods of integration",
+"k": "theoretical",
+"id": "dd46b82386d3",
+"x": "dc71d857eb12"
+},
+{
+"w": "4",
+"t": "Methods of integration",
+"k": "theoretical",
+"id": "147100e2b030",
+"x": "1c60e6f2415b"
+},
+{
+"w": "5",
+"t": "Logarithmic integrals and exponential integrals",
+"k": "theoretical",
+"id": "aab8d9482f59",
+"x": "aaaf9798859c"
+},
+{
+"w": "6",
+"t": "Integrals of trigonometric and inverse functions",
+"k": "theoretical",
+"id": "6545d43b3445",
+"x": "3b0222963241"
+},
+{
+"w": "7",
+"t": "Integration of hyperbolic and inverse hyperbolic functions",
+"k": "theoretical",
+"id": "308366f67e16",
+"x": "6d47f5185169"
+},
+{
+"w": "8",
+"t": "Integration of partial fractions",
+"k": "theoretical",
+"id": "52d697d15058",
+"x": "7ad3897fa891"
+},
+{
+"w": "9",
+"t": "Applications of integration: average value and mean value of function.",
+"k": "theoretical",
+"id": "6a6dd59f4932",
+"x": "88a8585acee6"
+},
+{
+"w": "10",
+"t": "Applications of integration: area between two curves",
+"k": "theoretical",
+"id": "d55a86663ae4",
+"x": "712db1c2cd92"
+},
+{
+"w": "11",
+"t": "Applications of integration: length of the curve",
+"k": "theoretical",
+"id": "ddf86c05d43d",
+"x": "a937a56c9f28"
+},
+{
+"w": "12",
+"t": "Double Integration",
+"k": "theoretical",
+"id": "e9418044b2e0",
+"x": "212f3f56af09"
+},
+{
+"w": "13",
+"t": "Double Integration",
+"k": "theoretical",
+"id": "648c4f2a7997",
+"x": "c874a9c88aa2"
+},
+{
+"w": "14",
+"t": "Triple integrals",
+"k": "theoretical",
+"id": "e00fe816c011",
+"x": "d43418430b9c"
+},
+{
+"w": "15",
+"t": "Triple integrals",
+"k": "theoretical",
+"id": "223d5a8c14ce",
+"x": "6e74ffcbd3f9"
+},
+{
+"w": "16",
+"t": "Translocations and inverses of matrices, and solving a group of equations by Cramer's method.",
+"k": "theoretical",
+"id": "b39868094850",
+"x": "d8887fa77f85"
+}
+]
+},
+{
+"name": "Statics",
+"nameEn": "Statics",
+"code": "CE.122",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "33512695-d04e-53d6-8312-d3928424c95f",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "43",
+"weeks": [
+{
+"w": "1",
+"t": "Analysis of trusses using joint method",
+"k": "theoretical",
+"id": "7be47a880f1e",
+"x": "609cc4d338d0"
+},
+{
+"w": "2",
+"t": "Analysis of trusses using section method",
+"k": "theoretical",
+"id": "73b0b9d0efc5",
+"x": "b1c9f72e8ad2"
+},
+{
+"w": "3",
+"t": "Merge the two methods in solving the truss",
+"k": "theoretical",
+"id": "7101217ab149",
+"x": "7057fa674dcd"
+},
+{
+"w": "4",
+"t": "Analysis of frames",
+"k": "theoretical",
+"id": "3dcb9d9c22ed",
+"x": "2948d4c7cef4"
+},
+{
+"w": "5",
+"t": "Centroid of curved shapes",
+"k": "theoretical",
+"id": "09d1b4ece8e6",
+"x": "e7bd4d60f9c5"
+},
+{
+"w": "6",
+"t": "Centroid of composite regular shapes",
+"k": "theoretical",
+"id": "a570dc8274df",
+"x": "59182c0c82c2"
+},
+{
+"w": "7",
+"t": "More examples",
+"k": "theoretical",
+"id": "4fa82dfae12b",
+"x": "4859c6a51c13"
+},
+{
+"w": "8",
+"t": "Moment of inertia of curved shapes",
+"k": "theoretical",
+"id": "3a1147ab5e22",
+"x": "aeaee9e3c1fc"
+},
+{
+"w": "9",
+"t": "Moment of inertia of regular shapes",
+"k": "theoretical",
+"id": "229d00228a71",
+"x": "bf88915515dc"
+},
+{
+"w": "10",
+"t": "Extra exercises about moment of inertia",
+"k": "theoretical",
+"id": "40fb9a4a7581",
+"x": "53cd36914945"
+},
+{
+"w": "11",
+"t": "Principle moment on inertia",
+"k": "theoretical",
+"id": "9c22b2c095e3",
+"x": "e09fa3cc4d90"
+},
+{
+"w": "12",
+"t": "Discuss the inclined axes case.",
+"k": "theoretical",
+"id": "644b15471a22",
+"x": "acb54eabc41d"
+},
+{
+"w": "13",
+"t": "Mohr’s circle",
+"k": "theoretical",
+"id": "b6d32ed38b66",
+"x": "63d2cd05106d"
+}
+]
+},
+{
+"name": "Statistics and Probability",
+"nameEn": "Statistics and Probability",
+"code": "CE.124",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "f52ece6c-c6e5-50d6-9e7c-217d4a1e0c83",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "67",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Engineering Statistics, Statistics Descriptive and Data Analysis",
+"k": "theoretical",
+"id": "174d7575e206",
+"x": "1f342eb26223"
+},
+{
+"w": "2",
+"t": "Distribution",
+"k": "theoretical",
+"id": "8859c2489571",
+"x": "5c58142f90a1"
+},
+{
+"w": "3",
+"t": "Measures of central location",
+"k": "theoretical",
+"id": "0cae4fa6781a",
+"x": "e68bccd899fe"
+},
+{
+"w": "4",
+"t": "Measures of central location",
+"k": "theoretical",
+"id": "7f6a8bb93406",
+"x": "b036479886cf"
+},
+{
+"w": "5",
+"t": "Measures of variation or dispersion",
+"k": "theoretical",
+"id": "084f4c55d389",
+"x": "c7c822f8f96c"
+},
+{
+"w": "6",
+"t": "Measures of variation or dispersion",
+"k": "theoretical",
+"id": "bca7edb9040a",
+"x": "78e8ee300a76"
+},
+{
+"w": "7",
+"t": "Elementary probability theory",
+"k": "theoretical",
+"id": "152763c1a730",
+"x": "d4a121a1766e"
+},
+{
+"w": "8",
+"t": "Elementary probability theory",
+"k": "theoretical",
+"id": "c859830071b5",
+"x": "921f29f6f93f"
+},
+{
+"w": "9",
+"t": "Random Variables and Discrete Probability Distributions",
+"k": "theoretical",
+"id": "49dad9023707",
+"x": "77f749413773"
+},
+{
+"w": "10",
+"t": "Random Variables and Discrete Probability Distributions",
+"k": "theoretical",
+"id": "b5cbbe5361c2",
+"x": "6d63c1fb4e76"
+},
+{
+"w": "11",
+"t": "Continuous Probability Distributions",
+"k": "theoretical",
+"id": "2c52aac164ea",
+"x": "6bb6c92005d5"
+},
+{
+"w": "12",
+"t": "Continuous Probability Distributions",
+"k": "theoretical",
+"id": "d839b7d48919",
+"x": "9442939f9fd1"
+},
+{
+"w": "13",
+"t": "Simple Linear Regression and Correlation",
+"k": "theoretical",
+"id": "fb49a7ca0006",
+"x": "850f3f2d3a03"
+},
+{
+"w": "14",
+"t": "Fundamental Sampling Distributions and Data Descriptions",
+"k": "theoretical",
+"id": "3f8cfc450d42",
+"x": "61fc0e6bfbd1"
+},
+{
+"w": "15",
+"t": "Hypothesis Testing",
+"k": "theoretical",
+"id": "b49528fedb89",
+"x": "c0c92bae2efb"
+}
+]
+},
+{
+"name": "الجيولوجيا",
+"nameEn": "Geology",
+"code": "CE.125",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "c8bf3666-725e-593c-ae74-1cb6303c0998",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "71",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to earth science and the most important minerals and their physical properties",
+"k": "theoretical",
+"id": "56412feaee79",
+"x": "99728b61ce84"
+},
+{
+"w": "2",
+"t": "Origin and nature of the rock material",
+"k": "theoretical",
+"id": "5f272548451f",
+"x": "bc8044b662ac"
+},
+{
+"w": "3",
+"t": "Physical and mechanical properties of the rocks",
+"k": "theoretical",
+"id": "e9578b79fd65",
+"x": "ec392edb1961"
+},
+{
+"w": "4",
+"t": "Physical and mechanical properties of the rocks",
+"k": "theoretical",
+"id": "ab1b40f2fa32",
+"x": "7d46552f7f29"
+},
+{
+"w": "5",
+"t": "Land for the original geological and engineering properties",
+"k": "theoretical",
+"id": "b4dbdaf0ad8d",
+"x": "1937f7943de9"
+},
+{
+"w": "6",
+"t": "Land for the original geological and engineering properties",
+"k": "theoretical",
+"id": "9b8102283a41",
+"x": "9e4a946a745f"
+},
+{
+"w": "7",
+"t": "Geological sites of dams and reservoirs",
+"k": "theoretical",
+"id": "bab3c1d11767",
+"x": "d19f63d528de"
+},
+{
+"w": "8",
+"t": "Geological sites of dams and reservoirs",
+"k": "theoretical",
+"id": "0a53c2627c3c",
+"x": "8ecc752f497a"
+},
+{
+"w": "9",
+"t": "Geological sites of dams and reservoirs",
+"k": "theoretical",
+"id": "31ad9b9c80a0",
+"x": "956e28dd5961"
+},
+{
+"w": "10",
+"t": "Geological sites spending",
+"k": "theoretical",
+"id": "3a2fc3220f1b",
+"x": "e3714314e3c7"
+},
+{
+"w": "11",
+"t": "Geological sites spending",
+"k": "theoretical",
+"id": "9ebaa52576b6",
+"x": "76d841d3396f"
+},
+{
+"w": "12",
+"t": "Structural geology and understanding of geological maps",
+"k": "theoretical",
+"id": "cf1122891b42",
+"x": "166346212bc2"
+},
+{
+"w": "13",
+"t": "Structural geology and understanding of geological maps",
+"k": "theoretical",
+"id": "0bbdba802eb6",
+"x": "d3b26bf8b289"
+},
+{
+"w": "14",
+"t": "Structural geology and understanding of geological maps",
+"k": "theoretical",
+"id": "1841f962302b",
+"x": "583cb6ea0673"
+},
+{
+"w": "15",
+"t": "Geophysical survey methods used in Civil Engineering",
+"k": "theoretical",
+"id": "706db8047801",
+"x": "82c838017c90"
+}
+]
+},
+{
+"name": "Concrete Technology I",
+"nameEn": "Concrete Technology I",
+"code": "CE.215",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "ef2b5555-a459-564e-8070-fbf1b97e2021",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "92",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to concrete",
+"k": "theoretical",
+"id": "204a209b53d1",
+"x": "60defbb25acd"
+},
+{
+"w": "1",
+"t": "Fineness of cement",
+"k": "practical",
+"id": "700430ba6db3",
+"x": "1f16b73435ac"
+},
+{
+"w": "2",
+"t": "consistency for cement",
+"k": "practical",
+"id": "2954e553c7f5",
+"x": "3c6e9fe6c06e"
+},
+{
+"w": "2",
+"t": "Portland cement, Manufacturing of Portland Cement",
+"k": "theoretical",
+"id": "353d10842f83",
+"x": "6706543e364a"
+},
+{
+"w": "3",
+"t": "Chemical composition of Portland cement and its compound composition",
+"k": "theoretical",
+"id": "70e7d4674a78",
+"x": "d4e40d19ebdd"
+},
+{
+"w": "3",
+"t": "setting time for cement paste",
+"k": "practical",
+"id": "93aee1fe1c43",
+"x": "16b65448c465"
+},
+{
+"w": "4",
+"t": "Fresh properties of cement mortar",
+"k": "practical",
+"id": "74f6b1acc8b0",
+"x": "0bfee8b098f5"
+},
+{
+"w": "4",
+"t": "Methods of determining compound composition of cement",
+"k": "theoretical",
+"id": "a33d75901713",
+"x": "e8cbdc732ca5"
+},
+{
+"w": "5",
+"t": "Preparing the cement mortar mixes",
+"k": "practical",
+"id": "1d3ede79c2d8",
+"x": "1c23dc9129e3"
+},
+{
+"w": "5",
+"t": "Hydration of cement, Heat of hydration",
+"k": "theoretical",
+"id": "60d260b0f6c8",
+"x": "01262231162c"
+},
+{
+"w": "6",
+"t": "Compressive strength of cement mortar",
+"k": "practical",
+"id": "627fa1e36186",
+"x": "49274ecae379"
+},
+{
+"w": "6",
+"t": "Volume of Hydration of cement",
+"k": "theoretical",
+"id": "ffb7d01548e4",
+"x": "8b2603ee4089"
+},
+{
+"w": "7",
+"t": "Properties of cement, Fineness of cement",
+"k": "theoretical",
+"id": "27825c82acd4",
+"x": "31a73ab2fd58"
+},
+{
+"w": "7",
+"t": "Tensile strength of cement mortar",
+"k": "practical",
+"id": "dd988efe9a83",
+"x": "d3b3a3f34ee6"
+},
+{
+"w": "8",
+"t": "Aggregate sampling",
+"k": "practical",
+"id": "550b6b521629",
+"x": "f17c08c2ab61"
+},
+{
+"w": "8",
+"t": "Setting and strength of cement",
+"k": "theoretical",
+"id": "6b557f29505e",
+"x": "19a3d01986c6"
+},
+{
+"w": "9",
+"t": "Types of cement.",
+"k": "theoretical",
+"id": "699df9085f64",
+"x": "d52dd596556d"
+},
+{
+"w": "9",
+"t": "Dividing the aggregate sample",
+"k": "practical",
+"id": "8b11fa4300f2",
+"x": "3c3a5d5ba261"
+},
+{
+"w": "10",
+"t": "Introduction to aggregates",
+"k": "theoretical",
+"id": "652cd73ab9f3",
+"x": "c97df993c325"
+},
+{
+"w": "10",
+"t": "Percentage clay in the aggregates",
+"k": "practical",
+"id": "697095bd9d26",
+"x": "8b9b07dea06b"
+},
+{
+"w": "11",
+"t": "Classification of aggregates",
+"k": "theoretical",
+"id": "066cf616b314",
+"x": "ac4993393b26"
+},
+{
+"w": "11",
+"t": "Testing the density of aggregates",
+"k": "practical",
+"id": "76f4d425ff28",
+"x": "b134a91aab42"
+},
+{
+"w": "12",
+"t": "Physical and mechanical properties of aggregates",
+"k": "theoretical",
+"id": "3783d90039fd",
+"x": "5a51e5465b76"
+},
+{
+"w": "12",
+"t": "Specific gravity of aggregates",
+"k": "practical",
+"id": "391a3c9ffc86",
+"x": "3301b8c560f0"
+},
+{
+"w": "13",
+"t": "Testing the absorption of aggregates",
+"k": "practical",
+"id": "90ca605516d1",
+"x": "7b5252b67413"
+},
+{
+"w": "13",
+"t": "Specific gravity, Density, Porosity and Absorption of aggregates",
+"k": "theoretical",
+"id": "914f4fae986a",
+"x": "7121074b1041"
+},
+{
+"w": "14",
+"t": "Impurities in aggregate",
+"k": "theoretical",
+"id": "6b02dda08b2b",
+"x": "a2376f1bd456"
+},
+{
+"w": "14",
+"t": "Impurities in Aggregate",
+"k": "practical",
+"id": "a2ce7803e639",
+"x": "b616affcfc03"
+},
+{
+"w": "15",
+"t": "Sieves analysis of aggregates",
+"k": "practical",
+"id": "61cad28a0148",
+"x": "62a8f5257008"
+},
+{
+"w": "15",
+"t": "Sieve analysis of aggregate",
+"k": "theoretical",
+"id": "6c3d91eb1f59",
+"x": "f10285e2b8a2"
+}
+]
+},
+{
+"name": "Engineering Surveying (I)",
+"nameEn": "Engineering Surveying (I)",
+"code": "CE.213",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "44ccd416-5733-5dc9-b7ef-e07feb4d39cf",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "112",
+"weeks": [
+{
+"w": "1",
+"t": "General concepts and principles of surveying",
+"k": "theoretical",
+"id": "da5eb17a3eab",
+"x": "a259c20cfac2"
+},
+{
+"w": "2",
+"t": "General concepts and principles of surveying",
+"k": "theoretical",
+"id": "e24ec931099e",
+"x": "9aac8bab4ff3"
+},
+{
+"w": "3",
+"t": "Errors and mistakes",
+"k": "theoretical",
+"id": "da707e512746",
+"x": "5be315f39019"
+},
+{
+"w": "4",
+"t": "Linear measurements: Taping methods; systematic error in taping, measuring obstructed distances, other uses of tape.",
+"k": "theoretical",
+"id": "2fcab9d541f1",
+"x": "87cb7065f189"
+},
+{
+"w": "5",
+"t": "Linear measurements: Taping methods; measuring obstructed distances, other uses of tape.",
+"k": "theoretical",
+"id": "c4bca701ed4d",
+"x": "773bfa2fbed0"
+},
+{
+"w": "6",
+"t": "Levelling:",
+"k": "theoretical",
+"id": "9617b3504432",
+"x": "687c95b12699"
+},
+{
+"w": "7",
+"t": "Direct levelling; level, basic parts and principles.",
+"k": "theoretical",
+"id": "0da1c13998c4",
+"x": "ef40bd01f874"
+},
+{
+"w": "8",
+"t": "Differential levelling; systematic errors, field procedure, types of differential levelling",
+"k": "theoretical",
+"id": "e9a9e8e1d14e",
+"x": "c291d08ef7ca"
+},
+{
+"w": "9",
+"t": "Differential levelling; systematic errors, field procedure, types of differential levelling.",
+"k": "theoretical",
+"id": "34e72ae18c08",
+"x": "7b779ad23740"
+},
+{
+"w": "10",
+"t": "Adjustment of differential levelling by the least squares method",
+"k": "theoretical",
+"id": "8c970c07a050",
+"x": "fe7b3b3ee0d6"
+},
+{
+"w": "11",
+"t": "Profile levelling; field procedure, adjustment of profile levelling, computation of cut and fill.",
+"k": "theoretical",
+"id": "f08fdea4823d",
+"x": "88398239e004"
+},
+{
+"w": "12",
+"t": "Profile levelling; field procedure, adjustment of profile leveling, computation of cut and fill.",
+"k": "theoretical",
+"id": "4abfefcf420b",
+"x": "2477e8d6d1f2"
+},
+{
+"w": "13",
+"t": "Angles and directions",
+"k": "theoretical",
+"id": "03c339aa4065",
+"x": "d778ff23c059"
+},
+{
+"w": "14",
+"t": "Angles; types of angles, types of horizontal angles.",
+"k": "theoretical",
+"id": "1e586d34a33a",
+"x": "554668b3a9e8"
+},
+{
+"w": "15",
+"t": "Directions; direction of a line, meridian, azimuth, bearing.",
+"k": "theoretical",
+"id": "369b20dc6ee7",
+"x": "4620036390fa"
+}
+]
+},
+{
+"name": "Strength of Materials (I)",
+"nameEn": "Strength of Materials (I)",
+"code": "CE.212",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "19cf741a-4f85-5780-bae8-50d512e95219",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "116",
+"weeks": [
+{
+"w": "1",
+"t": "1. Type of forces",
+"k": "theoretical",
+"id": "2ba7b3e2a399",
+"x": "afb1f0d23f52"
+},
+{
+"w": "2",
+"t": "2. Simple stresses",
+"k": "theoretical",
+"id": "5b74fb50c291",
+"x": "cabecaae0a3d"
+},
+{
+"w": "3",
+"t": "3. Simple stresses",
+"k": "theoretical",
+"id": "273dbe63c710",
+"x": "421fd164521a"
+},
+{
+"w": "4",
+"t": "4. Simple strains",
+"k": "theoretical",
+"id": "1d57b68a104e",
+"x": "98e7716babde"
+},
+{
+"w": "5",
+"t": "5. Axial deformations",
+"k": "theoretical",
+"id": "be2c5f47fffb",
+"x": "78aa7d04f839"
+},
+{
+"w": "6",
+"t": "6. Axial deformation",
+"k": "theoretical",
+"id": "287f1f83e26e",
+"x": "f69178548592"
+},
+{
+"w": "7",
+"t": "7. Thermal stress and strain",
+"k": "theoretical",
+"id": "b6847e0fddc7",
+"x": "c3fbd0af5791"
+},
+{
+"w": "8",
+"t": "8. Torsion of circular sections",
+"k": "theoretical",
+"id": "e085b5702740",
+"x": "8740da8fabd8"
+},
+{
+"w": "9",
+"t": "9. Torsion of circular sections",
+"k": "theoretical",
+"id": "51e7e5c151ff",
+"x": "dca9ff2ba98c"
+},
+{
+"w": "10",
+"t": "10. Torsion of solid non-circular sections",
+"k": "theoretical",
+"id": "924b45e26d90",
+"x": "5771b4f72198"
+},
+{
+"w": "11",
+"t": "11. Torsion of thin-walled sections",
+"k": "theoretical",
+"id": "bfa0e116bf06",
+"x": "b377f25fd16b"
+},
+{
+"w": "12",
+"t": "12. Shear forces and bending moments diagrams in beams",
+"k": "theoretical",
+"id": "1b776f60bb5d",
+"x": "b76d1c071966"
+},
+{
+"w": "13",
+"t": "13. Shear forces and bending moments diagrams in beams",
+"k": "theoretical",
+"id": "4ab4d913a2c8",
+"x": "447fc132f5af"
+},
+{
+"w": "14",
+"t": "14. Shear forces and bending moments diagrams in frames",
+"k": "theoretical",
+"id": "018d7141f26d",
+"x": "c8f26eedad42"
+},
+{
+"w": "15",
+"t": "15. Shear forces and bending moments diagrams in frames",
+"k": "theoretical",
+"id": "180aaf8e408b",
+"x": "4d458a41bb5f"
+}
+]
+},
+{
+"name": "الرياضيات 3",
+"nameEn": "Mathematics III",
+"code": "ENG.211",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "02a63d75-d718-5514-bd17-696fe3ce0b89",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "103",
+"weeks": [
+{
+"w": "1",
+"t": "Matrices algebra.",
+"k": "theoretical",
+"id": "4c17b182706e",
+"x": "68a067e42b0e"
+},
+{
+"w": "2",
+"t": "Transpose, determinate and inversion of matrix",
+"k": "theoretical",
+"id": "b39f0380bfec",
+"x": "166967995cd5"
+},
+{
+"w": "3",
+"t": "Solution of system of linear equations",
+"k": "theoretical",
+"id": "e98e4ad83bac",
+"x": "dc07aaa0eb16"
+},
+{
+"w": "4",
+"t": "Vector algebra",
+"k": "theoretical",
+"id": "9ada23d636c2",
+"x": "42ee2ffc9f8d"
+},
+{
+"w": "5",
+"t": "Dot and cross product",
+"k": "theoretical",
+"id": "9fa9fc25fce0",
+"x": "3e80201bf21b"
+},
+{
+"w": "6",
+"t": "Polar coordinates",
+"k": "theoretical",
+"id": "f35eaf7517d5",
+"x": "b3bc779fe6b4"
+},
+{
+"w": "7",
+"t": "Equation relating polar and Cartesian coordinates",
+"k": "theoretical",
+"id": "ee4cf44fe3a1",
+"x": "bae3f5072411"
+},
+{
+"w": "8",
+"t": "Function of several variables",
+"k": "theoretical",
+"id": "69c9190713b3",
+"x": "7a09e266d919"
+},
+{
+"w": "9",
+"t": "Partial derivatives",
+"k": "theoretical",
+"id": "0f09f1528cf4",
+"x": "256fa90c90e5"
+},
+{
+"w": "10",
+"t": "and chain rule",
+"k": "theoretical",
+"id": "cbf86940d138",
+"x": "8017421c1424"
+},
+{
+"w": "11",
+"t": "Application of partial derivatives",
+"k": "theoretical",
+"id": "9b2f5745e946",
+"x": "533e77ecf59b"
+},
+{
+"w": "12",
+"t": "Introduction to differential equations",
+"k": "theoretical",
+"id": "030b39877e01",
+"x": "be9c78815bda"
+},
+{
+"w": "13",
+"t": "First order differential equation",
+"k": "theoretical",
+"id": "3e9999382e38",
+"x": "0817530c2c8f"
+},
+{
+"w": "14",
+"t": "Solution of first order differential equations separate variable method",
+"k": "theoretical",
+"id": "1f0bae18127f",
+"x": "64a4f75a80ef"
+},
+{
+"w": "15",
+"t": "Solution of first order differential equations exact method",
+"k": "theoretical",
+"id": "711ef87988bc",
+"x": "21c27d1bbc02"
+}
+]
+},
+{
+"name": "ميكانيك الموائع 1",
+"nameEn": "Fluid Mechanics I",
+"code": "CE.214",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "45c4773e-566e-592f-bd99-eb17359ee191",
+"period": "",
+"source": "https://aisu.edu.iq/uploads/media/%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%202027.pdf",
+"page": "107",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction: Distinction between solids, liquids & gases",
+"k": "theoretical",
+"id": "31b553dd7359",
+"x": "d8aa116f7334"
+},
+{
+"w": "2",
+"t": "Dimensions & Units",
+"k": "theoretical",
+"id": "ef551e3ca835",
+"x": "1816c83b54ed"
+},
+{
+"w": "3",
+"t": "Fluid Properties, Density, specific weight",
+"k": "theoretical",
+"id": "bf15ab1e6fb0",
+"x": "619480013cf7"
+},
+{
+"w": "4",
+"t": "Viscosity",
+"k": "theoretical",
+"id": "8610bb294691",
+"x": "489c1d0d3fc4"
+},
+{
+"w": "5",
+"t": "Compressibility; surface Tension",
+"k": "theoretical",
+"id": "e620d16db146",
+"x": "2dc78aa00b2f"
+},
+{
+"w": "6",
+"t": "Fluid Statics: Pressure",
+"k": "theoretical",
+"id": "1f5d0d0abb62",
+"x": "c780ed3a4568"
+},
+{
+"w": "7",
+"t": "Atmospheric properties; hydrostatic equation",
+"k": "theoretical",
+"id": "fd9a908cf887",
+"x": "ea52498ef756"
+},
+{
+"w": "8",
+"t": "Pressure measurement devices",
+"k": "theoretical",
+"id": "abeb481e707b",
+"x": "10c0933c35ea"
+},
+{
+"w": "9",
+"t": "Forces on immersed surfaces",
+"k": "theoretical",
+"id": "53f35d97e0a1",
+"x": "25768950f6ec"
+},
+{
+"w": "10",
+"t": "Buoyancy and Archimedes’ principle",
+"k": "theoretical",
+"id": "c6938e68ccb4",
+"x": "3c721e980fae"
+},
+{
+"w": "11",
+"t": "Accelerated fluid masses",
+"k": "theoretical",
+"id": "ca0c333cde14",
+"x": "ce4fd26839db"
+},
+{
+"w": "12",
+"t": "Fluid Dynamics :Definitions of flow types",
+"k": "theoretical",
+"id": "e5d4ec9f2b77",
+"x": "943164fcfa10"
+},
+{
+"w": "13",
+"t": "Continuity equation",
+"k": "theoretical",
+"id": "85d4824c5255",
+"x": "05372a95eb63"
+},
+{
+"w": "14",
+"t": "Euler’s and Bernoulli’s equations",
+"k": "theoretical",
+"id": "649795aa6dfd",
+"x": "b8027a333079"
+},
+{
+"w": "15",
+"t": "Applications on Bernoulli’s equation",
+"k": "theoretical",
+"id": "fd2f306b6bae",
+"x": "d988f678b906"
+}
+]
+}
+]
+}

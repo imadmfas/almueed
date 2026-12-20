@@ -1,0 +1,201 @@
+{
+"id": "bdc6b347b6",
+"alias": [
+"31e921db64"
+],
+"university": "كلية الحدباء الجامعة",
+"college": "College of Health and Medical Techniques",
+"department": "Department of Medical Laboratory Techniques",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Human Physiology I",
+"nameEn": "Human Physiology I",
+"code": "AHU15123",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "5b6a54fc-7085-5f07-b01a-8b7bafba3450",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv27ujuxwv83&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction: Characteristics of good technician. How To avoid contamination of Specimen and Technician.Specimen: Type, Collection, and Preparation. Specimen identification Lab Reports: Types and righting",
+"k": "practical",
+"id": "4f9b1673fa7e",
+"x": "908b5c2b5dfd"
+},
+{
+"w": "1",
+"t": "General Introduction to Physiology Cell Physiology: General Functions, Cell Membrane Transport",
+"k": "theoretical",
+"id": "57337f2b501a",
+"x": "fc20290e4610"
+},
+{
+"w": "2",
+"t": "General Idea about Body fluids: Types, Composition, and Functions. Unit of Measurement, Conversion and Conversion factor.",
+"k": "theoretical",
+"id": "aa6c066ac946",
+"x": "67de7cd643e3"
+},
+{
+"w": "2",
+"t": "Basic steps for drawing a blood specimen by venipuncture. Complications of venipuncture. Blood collection by skin punctures (Capillary Blood). Types of Syringes used in blood collection. Patient care after blood collection.",
+"k": "practical",
+"id": "abb30f268b32",
+"x": "503b629d2939"
+},
+{
+"w": "3",
+"t": "Blood sample Hemolysis: Reasons and how to avoid. Blood Coagulants: Types and Uses (EDTA, Citrate, Oxalate, Heparin, sodium fluoride).",
+"k": "practical",
+"id": "2f627729699c",
+"x": "ee5e177ea3f7"
+},
+{
+"w": "3",
+"t": "Blood: Composition, Specific Functions of each Compartment. Plasma and Serum Differences and Separation.RBCs: Definition, Structure, and Normal Value; Hb Definition, Structure, and Normal Value; Blood Groups",
+"k": "theoretical",
+"id": "ef36c806465b",
+"x": "a58d9b6d08c7"
+},
+{
+"w": "4",
+"t": "Specimen rejection: Reason and How to avoid. Type of anticoagulant used and their effect on Blood Cell Morphology.",
+"k": "practical",
+"id": "09e57afbc523",
+"x": "05bee960cdd2"
+},
+{
+"w": "4",
+"t": "Erythropoiesis, Homeostasis, Death and Disposal",
+"k": "theoretical",
+"id": "e8fd05fef01b",
+"x": "dbbdddfcd619"
+},
+{
+"w": "5",
+"t": "White Blood Cells: Classification, Specific Function, Normal Value.",
+"k": "theoretical",
+"id": "bb6d981d864a",
+"x": "9c1b038443a2"
+},
+{
+"w": "5",
+"t": "Blood separation to Cells, plasma, and serum. Transport, and storage blood sample",
+"k": "practical",
+"id": "d5424ae53853",
+"x": "a8d24412a895"
+},
+{
+"w": "6",
+"t": "Blood Smear: Preparation and Importance",
+"k": "practical",
+"id": "37d17847755b",
+"x": "f62a29383e3b"
+},
+{
+"w": "6",
+"t": "Platelet: Definition, Function, Normal Value, Thrombopoiesis and Hemostasis.",
+"k": "theoretical",
+"id": "e4ab7fdbb697",
+"x": "254f69c8e87b"
+},
+{
+"w": "7",
+"t": "PCV",
+"k": "practical",
+"id": "99925a151b41",
+"x": "6b8e84734b90"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "a9c190668051",
+"x": "fa2e20d71eea"
+},
+{
+"w": "8",
+"t": "Heart Physiology: Conductive System, Cardiac Output (Mechanics and Control), and Factor Affecting.",
+"k": "theoretical",
+"id": "d09d9ead7977",
+"x": "6da0609d293e"
+},
+{
+"w": "8",
+"t": "Complete Blood Counts: RBCs. Manual and Electronic Method",
+"k": "practical",
+"id": "e2013c4c1417",
+"x": "4f92c836f739"
+},
+{
+"w": "9",
+"t": "Complete Blood Counts: WBCs. Manual and Electronic Method",
+"k": "practical",
+"id": "3c2c19a4b948",
+"x": "9fb2554a9b23"
+},
+{
+"w": "9",
+"t": "Vascular (Blood Vessels) Physiology: Mechanics and Control; Blood Pressure; and Factor Affecting.",
+"k": "theoretical",
+"id": "7837ce49a203",
+"x": "2dc663530e0e"
+},
+{
+"w": "10",
+"t": "Lymphatic Physiology: Organs: Composition, Function of Each part. Lymph: Structure, Hemodynamic and Factor Affecting their Movement",
+"k": "theoretical",
+"id": "5dafdcdf44ef",
+"x": "ba85bcdfdb94"
+},
+{
+"w": "10",
+"t": "Determination of Hemoglobin",
+"k": "practical",
+"id": "f9c59bc2dcfb",
+"x": "c268f216ad44"
+},
+{
+"w": "11",
+"t": "Respiratory Physiology: Parts and Specific Functions; Ventilation: Mechanics and Control",
+"k": "theoretical",
+"id": "d74d6a6d57e5",
+"x": "c456f8df42bf"
+},
+{
+"w": "12",
+"t": "External Respiration, Gas Blood Transport, Internal Respiration: Mechanics, Control and Factor affecting.",
+"k": "theoretical",
+"id": "05f21f88770a",
+"x": "86f343835b8a"
+},
+{
+"w": "13",
+"t": "Lung Volumes: Normal Values and Factor Affecting; Conscious and Un-Conscious Control of Respiration. Role of Pons and Medulla in Respiratory Transient",
+"k": "theoretical",
+"id": "d9d537f81e78",
+"x": "97f3ae601cb2"
+},
+{
+"w": "14",
+"t": "Acid-Base Balance: Definition, Buffer Systems, and Role of Body Systems In the Regulation",
+"k": "theoretical",
+"id": "e44472f43d52",
+"x": "63eeb23615c3"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "e4d06ef141d2",
+"x": "5e43749310de"
+}
+]
+}
+]
+}
