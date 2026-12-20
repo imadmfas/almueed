@@ -1,0 +1,236 @@
+{
+"id": "268faa6ffd",
+"alias": [
+"b0ab0294a0"
+],
+"university": "كلية الامل للعلوم الطبية التخصصية",
+"college": "كلية التقنيات الصحية والطبية",
+"department": "تقنيات التخدير",
+"year": "2025-2026",
+"courses": [
+{
+"name": "التشريح",
+"nameEn": "",
+"code": "ATU13ANT122C",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "a3f4d016-558b-5589-988f-f81b87258e26",
+"period": "",
+"source": "https://firebasestorage.googleapis.com/v0/b/alamal-fees.firebasestorage.app/o/media%2F4c0b9e95-55f2-47ac-ba22-f12fbddcb29f.pdf?alt=media",
+"page": "13",
+"weeks": [
+{
+"w": "1",
+"t": "CNS structures and functions",
+"k": "theoretical",
+"id": "c5f41ef1841b",
+"x": "1e291ed61367"
+},
+{
+"w": "2",
+"t": "PNS spinal nerves",
+"k": "theoretical",
+"id": "e7ab1b3aafd8",
+"x": "a188c629ffe1"
+},
+{
+"w": "3",
+"t": "Sensory and motor nerve system",
+"k": "theoretical",
+"id": "572e7f2150ea",
+"x": "e90b40c15108"
+},
+{
+"w": "4",
+"t": "GIT system",
+"k": "theoretical",
+"id": "15fe12058b48",
+"x": "f97e9b1e53eb"
+},
+{
+"w": "5",
+"t": "Salivary glands structures",
+"k": "theoretical",
+"id": "eefd4f974992",
+"x": "05284b22604a"
+},
+{
+"w": "6",
+"t": "Liver anatomy structures and functions",
+"k": "theoretical",
+"id": "8e975dd10cba",
+"x": "8f74f13c5999"
+},
+{
+"w": "8",
+"t": "Urinary system",
+"k": "theoretical",
+"id": "44c6235cebaa",
+"x": "1b748bb5f662"
+},
+{
+"w": "9",
+"t": "Muscular system",
+"k": "theoretical",
+"id": "26329086a119",
+"x": "8605594c8a01"
+},
+{
+"w": "10",
+"t": "Endocrine glands",
+"k": "theoretical",
+"id": "76e2837c179a",
+"x": "e0c324b25f03"
+},
+{
+"w": "11",
+"t": "Skeletal anatomy",
+"k": "theoretical",
+"id": "27034e929906",
+"x": "c71e64ec1ea6"
+},
+{
+"w": "12",
+"t": "Male reproductive system",
+"k": "theoretical",
+"id": "274fa607c634",
+"x": "c74bd6ac2c52"
+},
+{
+"w": "13",
+"t": "Female reproductive system",
+"k": "theoretical",
+"id": "8d9067f7560e",
+"x": "3fa2a5ac29d4"
+},
+{
+"w": "14",
+"t": "Development and inheritance",
+"k": "theoretical",
+"id": "7d15c12b697e",
+"x": "6beebb825848"
+},
+{
+"w": "15",
+"t": "Special sense anatomy",
+"k": "theoretical",
+"id": "14854a7aaed7",
+"x": "703d97d4180b"
+}
+]
+},
+{
+"name": "الكيمياء الحيوية",
+"nameEn": "",
+"code": "ATU13AMT124C",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "322fdc5f-1305-5638-823c-c85ce975d039",
+"period": "",
+"source": "https://firebasestorage.googleapis.com/v0/b/alamal-fees.firebasestorage.app/o/media%2F4c0b9e95-55f2-47ac-ba22-f12fbddcb29f.pdf?alt=media",
+"page": "22",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة عن الكيمياء الحيوية",
+"k": "theoretical",
+"id": "e82a3579ab52",
+"x": "918c69d64e2d"
+},
+{
+"w": "2",
+"t": "مكونات الجسم الحيوية",
+"k": "theoretical",
+"id": "23bc34492b7c",
+"x": "264fc35a7350"
+},
+{
+"w": "3",
+"t": "مكونات الخلية الحية",
+"k": "theoretical",
+"id": "8aac415b0c02",
+"x": "43c3de681009"
+},
+{
+"w": "4",
+"t": "تصنيف الفيتامينات واهميتها",
+"k": "theoretical",
+"id": "c286289ed572",
+"x": "0ac5f3e4f577"
+},
+{
+"w": "5",
+"t": "الميتابوليزم للكربوهيدرات",
+"k": "theoretical",
+"id": "bd6131d2e690",
+"x": "a30facd62cf8"
+},
+{
+"w": "6",
+"t": "البروتين",
+"k": "theoretical",
+"id": "5631bc862744",
+"x": "171721d3bef0"
+},
+{
+"w": "7",
+"t": "الاحماض الدهنية",
+"k": "theoretical",
+"id": "144af8ea81cc",
+"x": "f73f3a8b08e3"
+},
+{
+"w": "8",
+"t": "الكوليسترول",
+"k": "theoretical",
+"id": "c72b6031ea21",
+"x": "dbe78127c034"
+},
+{
+"w": "9",
+"t": "الانزيمات",
+"k": "theoretical",
+"id": "b649bf701cb3",
+"x": "34e57383c79a"
+},
+{
+"w": "10",
+"t": "كيفية عمل الانزيمات",
+"k": "theoretical",
+"id": "6828b0459811",
+"x": "346c02a3d450"
+},
+{
+"w": "11",
+"t": "وظائف الانزيمات",
+"k": "theoretical",
+"id": "a80295151d2c",
+"x": "f6dfa12dde7f"
+},
+{
+"w": "12",
+"t": "الفيتامينات الذائبة في الماء",
+"k": "theoretical",
+"id": "4939ffa069db",
+"x": "11cb6a4b58ae"
+},
+{
+"w": "13",
+"t": "الفيتامينات الغير ذائبة في الماء",
+"k": "theoretical",
+"id": "6f369ac01e2c",
+"x": "5ae3934354ac"
+},
+{
+"w": "14",
+"t": "التخليق الحيوي للدهون",
+"k": "theoretical",
+"id": "3a012c8ae3f4",
+"x": "3c4e40084b4b"
+}
+]
+}
+]
+}

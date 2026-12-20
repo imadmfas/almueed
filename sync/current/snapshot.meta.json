@@ -1,12 +1,44 @@
 {
- "snapshot_id": "20261219T074347-e215b934",
- "content_sha256": "e215b9345a2d6123f21e8e1d6419ce1b31b6a5a06edf5b953c62a92f92a1f2fa",
- "collector_generated_at": "2026-12-19T07:43:47.626380+00:00",
+ "snapshot_id": "20261220T081247-04a3ac23",
+ "content_sha256": "04a3ac2354ab3b522906e68272f9e3b8a3b9c081ece67a29883b50bd4fbe83b8",
+ "collector_generated_at": "2026-12-20T08:12:47.441433+00:00",
  "source_file": "iraq_weekly_topics.xlsx",
- "source_sha256": "6abede2e8b2d1ddeec9f9e8b85d0eba800196fa2854067ad18f9db99bfeeff2d",
- "rows": 10128,
- "offerings": 531,
- "institutions": 29,
- "built_at": "2026-12-19T07:47:05+00:00",
- "collector_progress": {}
+ "source_sha256": "7c3d010e33b8525d064d222f2a8dd233e1490a76569963632d7d866c2a919e90",
+ "rows": 10315,
+ "offerings": 544,
+ "institutions": 31,
+ "built_at": "2026-12-20T08:27:10+00:00",
+ "collector_progress": {
+  "approved_coverage": {
+   "institutions": 31,
+   "colleges": 34,
+   "departments": 43,
+   "distinct_course_identities": 501,
+   "institutional_course_offerings": 544,
+   "approved_teaching_rows": 10315,
+   "unique_offering_weeks": 7256,
+   "academic_years": {
+    "2023-2024": {
+     "course_offerings": 37,
+     "teaching_rows": 619
+    },
+    "2024-2025": {
+     "course_offerings": 101,
+     "teaching_rows": 1643
+    },
+    "2025-2026": {
+     "course_offerings": 243,
+     "teaching_rows": 4010
+    },
+    "2026-2027": {
+     "course_offerings": 163,
+     "teaching_rows": 4043
+    }
+   }
+  },
+  "institutions_without_curriculum_evidence": 131,
+  "known_programmes_without_complete_curriculum": 46,
+  "fully_verified_curricula": 0,
+  "partially_verified_curricula": 54
+ }
 }

@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-19T07:51:38+00:00",
+"generated": "2026-12-20T08:27:40+00:00",
 "rule": "لا يُنشر شرح طبي أو قانوني أو ديني أو رياضي أو تقني قبل الفحص الآلي، والمواد الحساسة لا تُنشر قبل المراجعة الأكاديمية.",
 "items": [
 {
@@ -528,6 +528,36 @@
 "status": "queued"
 },
 {
+"prog": "6d336f1ba5",
+"university": "الجامعة التقنية الجنوبية",
+"department": "هندسة تقنيات المنظومات الكهروميكانيكية",
+"year": "2025-2026",
+"oid": "b67ec093-d9ea-5c7b-87d4-58487e0a09e2",
+"course": "Synchronous and special Machines",
+"stage": "3",
+"discipline": "engineering",
+"lang": "en",
+"topics": 30,
+"has_explanation": false,
+"sensitive": false,
+"status": "queued"
+},
+{
+"prog": "6c2934ce63",
+"university": "جامعة العين",
+"department": "فرع الجراحة",
+"year": "2026-2027",
+"oid": "c6363fbe-f8b7-5ffc-9996-d34bc640c283",
+"course": "General Medicine",
+"stage": "4",
+"discipline": "medical",
+"lang": "en",
+"topics": 30,
+"has_explanation": false,
+"sensitive": true,
+"status": "queued"
+},
+{
 "prog": "267abcfeb8",
 "university": "جامعة العين",
 "department": "فرع صناعة الأسنان",
@@ -550,21 +580,6 @@
 "oid": "fff605a5-6ed5-582f-81a5-28f55d04dffd",
 "course": "Prosthodontics",
 "stage": "3",
-"discipline": "medical",
-"lang": "en",
-"topics": 30,
-"has_explanation": false,
-"sensitive": true,
-"status": "queued"
-},
-{
-"prog": "6c2934ce63",
-"university": "جامعة العين",
-"department": "فرع الجراحة",
-"year": "2026-2027",
-"oid": "c6363fbe-f8b7-5ffc-9996-d34bc640c283",
-"course": "General Medicine",
-"stage": "4",
 "discipline": "medical",
 "lang": "en",
 "topics": 30,
@@ -948,6 +963,21 @@
 "status": "queued"
 },
 {
+"prog": "6d336f1ba5",
+"university": "الجامعة التقنية الجنوبية",
+"department": "هندسة تقنيات المنظومات الكهروميكانيكية",
+"year": "2025-2026",
+"oid": "de2befb8-6dc3-5605-a024-63f9fcbea237",
+"course": "Electric Power Systems",
+"stage": "3",
+"discipline": "engineering",
+"lang": "en",
+"topics": 23,
+"has_explanation": false,
+"sensitive": false,
+"status": "queued"
+},
+{
 "prog": "e08e7939e6",
 "university": "جامعة سهل نينوى",
 "department": "كلية طب الأسنان",
@@ -1203,6 +1233,21 @@
 "status": "queued"
 },
 {
+"prog": "6d336f1ba5",
+"university": "الجامعة التقنية الجنوبية",
+"department": "هندسة تقنيات المنظومات الكهروميكانيكية",
+"year": "2025-2026",
+"oid": "14b028ec-c1c6-5700-a62f-4be03cdc85d7",
+"course": "Automation and Control",
+"stage": "4",
+"discipline": "engineering",
+"lang": "en",
+"topics": 16,
+"has_explanation": false,
+"sensitive": false,
+"status": "queued"
+},
+{
 "prog": "e08e7939e6",
 "university": "جامعة سهل نينوى",
 "department": "كلية طب الأسنان",
@@ -1260,6 +1305,21 @@
 "topics": 16,
 "has_explanation": false,
 "sensitive": true,
+"status": "queued"
+},
+{
+"prog": "6d336f1ba5",
+"university": "الجامعة التقنية الجنوبية",
+"department": "هندسة تقنيات المنظومات الكهروميكانيكية",
+"year": "2025-2026",
+"oid": "149a28ba-8c32-52b4-836b-015eaa7dde24",
+"course": "Engineering and electrical Drawing",
+"stage": "1",
+"discipline": "engineering",
+"lang": "en",
+"topics": 15,
+"has_explanation": false,
+"sensitive": false,
 "status": "queued"
 },
 {
@@ -1668,6 +1728,21 @@
 "status": "queued"
 },
 {
+"prog": "b3fcb0443b",
+"university": "كلية الامل للعلوم الطبية التخصصية",
+"department": "تقنيات المختبرات الطبية",
+"year": "2024-2025",
+"oid": "be94fb10-4d8e-537a-bbac-65c36a6397be",
+"course": "الاجهزة المختبرية 1",
+"stage": "1",
+"discipline": "medical",
+"lang": "ar",
+"topics": 15,
+"has_explanation": false,
+"sensitive": true,
+"status": "queued"
+},
+{
 "prog": "36ee39872b",
 "university": "كلية الرافدين الجامعة",
 "department": "هندسة تقنيات ميكانيك القوى",
@@ -1998,6 +2073,51 @@
 "status": "queued"
 },
 {
+"prog": "268faa6ffd",
+"university": "كلية الامل للعلوم الطبية التخصصية",
+"department": "تقنيات التخدير",
+"year": "2025-2026",
+"oid": "a3f4d016-558b-5589-988f-f81b87258e26",
+"course": "التشريح",
+"stage": "1",
+"discipline": "medical",
+"lang": "en",
+"topics": 14,
+"has_explanation": false,
+"sensitive": true,
+"status": "queued"
+},
+{
+"prog": "268faa6ffd",
+"university": "كلية الامل للعلوم الطبية التخصصية",
+"department": "تقنيات التخدير",
+"year": "2025-2026",
+"oid": "322fdc5f-1305-5638-823c-c85ce975d039",
+"course": "الكيمياء الحيوية",
+"stage": "1",
+"discipline": "medical",
+"lang": "ar",
+"topics": 14,
+"has_explanation": false,
+"sensitive": true,
+"status": "queued"
+},
+{
+"prog": "b3fcb0443b",
+"university": "كلية الامل للعلوم الطبية التخصصية",
+"department": "تقنيات المختبرات الطبية",
+"year": "2024-2025",
+"oid": "4e44311a-80c2-5395-b9ab-f4e5e5a44a8e",
+"course": "المصطلحات الطبية",
+"stage": "1",
+"discipline": "medical",
+"lang": "ar",
+"topics": 14,
+"has_explanation": false,
+"sensitive": true,
+"status": "queued"
+},
+{
 "prog": "e830e0f3dd",
 "university": "كلية التراث الجامعة",
 "department": "العلاقات العامة",
@@ -2145,6 +2265,36 @@
 "topics": 13,
 "has_explanation": true,
 "sensitive": false,
+"status": "queued"
+},
+{
+"prog": "b3fcb0443b",
+"university": "كلية الامل للعلوم الطبية التخصصية",
+"department": "تقنيات المختبرات الطبية",
+"year": "2024-2025",
+"oid": "5c7c3ce2-70a7-5382-ba54-ee242f2c060b",
+"course": "اللغة الإنكليزية",
+"stage": "1",
+"discipline": "medical",
+"lang": "en",
+"topics": 13,
+"has_explanation": false,
+"sensitive": true,
+"status": "queued"
+},
+{
+"prog": "e17d3ea0f4",
+"university": "كلية الامل للعلوم الطبية التخصصية",
+"department": "تقنيات صحة المجتمع",
+"year": "2025-2026",
+"oid": "063ea856-0043-5075-8098-bd95b25eee3f",
+"course": "مبادئ صحة المجتمع",
+"stage": "1",
+"discipline": "medical",
+"lang": "ar",
+"topics": 13,
+"has_explanation": false,
+"sensitive": true,
 "status": "queued"
 },
 {
@@ -2868,6 +3018,21 @@
 "status": "queued"
 },
 {
+"prog": "6d336f1ba5",
+"university": "الجامعة التقنية الجنوبية",
+"department": "هندسة تقنيات المنظومات الكهروميكانيكية",
+"year": "2025-2026",
+"oid": "1ce4ad53-e6c4-5af3-a925-9085d04d7806",
+"course": "Electromechanical Devices",
+"stage": "4",
+"discipline": "engineering",
+"lang": "en",
+"topics": 9,
+"has_explanation": false,
+"sensitive": false,
+"status": "queued"
+},
+{
 "prog": "347466b659",
 "university": "جامعة العلوم العراقية",
 "department": "تقنيات العقم والإنجاب",
@@ -3015,6 +3180,21 @@
 "topics": 9,
 "has_explanation": false,
 "sensitive": true,
+"status": "queued"
+},
+{
+"prog": "6d336f1ba5",
+"university": "الجامعة التقنية الجنوبية",
+"department": "هندسة تقنيات المنظومات الكهروميكانيكية",
+"year": "2025-2026",
+"oid": "9fef2756-69c4-5229-a6c1-55ed26b1309e",
+"course": "Power Electronics and Drive",
+"stage": "4",
+"discipline": "engineering",
+"lang": "en",
+"topics": 8,
+"has_explanation": false,
+"sensitive": false,
 "status": "queued"
 },
 {
@@ -4173,13 +4353,13 @@
 "status": "queued"
 },
 {
-"prog": "6d674824a4",
+"prog": "6c2934ce63",
 "university": "جامعة العين",
-"department": "فرع العلوم الطبية الأساسية",
+"department": "فرع الجراحة",
 "year": "2026-2027",
-"oid": "9c58734c-2c06-5b3c-821a-9f92d6f9221c",
-"course": "Medical Physics",
-"stage": "1",
+"oid": "0e76bb28-9261-565f-b253-d70749b20a57",
+"course": "Oral Surgery",
+"stage": "3",
 "discipline": "medical",
 "lang": "en",
 "topics": 4,
@@ -4188,13 +4368,13 @@
 "status": "queued"
 },
 {
-"prog": "6c2934ce63",
+"prog": "6d674824a4",
 "university": "جامعة العين",
-"department": "فرع الجراحة",
+"department": "فرع العلوم الطبية الأساسية",
 "year": "2026-2027",
-"oid": "0e76bb28-9261-565f-b253-d70749b20a57",
-"course": "Oral Surgery",
-"stage": "3",
+"oid": "9c58734c-2c06-5b3c-821a-9f92d6f9221c",
+"course": "Medical Physics",
+"stage": "1",
 "discipline": "medical",
 "lang": "en",
 "topics": 4,
@@ -4338,6 +4518,21 @@
 "status": "queued"
 },
 {
+"prog": "6d336f1ba5",
+"university": "الجامعة التقنية الجنوبية",
+"department": "هندسة تقنيات المنظومات الكهروميكانيكية",
+"year": "2025-2026",
+"oid": "a79115bf-47d2-51aa-aeaf-89fbf92427a4",
+"course": "Heat transfer and Hydraulic systems",
+"stage": "3",
+"discipline": "engineering",
+"lang": "en",
+"topics": 3,
+"has_explanation": false,
+"sensitive": false,
+"status": "queued"
+},
+{
 "prog": "3913520eab",
 "university": "الجامعة التقنية الشمالية",
 "department": "هندسة تقنيات الحوسبة السحابية وإنترنت الأشياء",
@@ -4443,21 +4638,6 @@
 "status": "queued"
 },
 {
-"prog": "9fc5ae8d79",
-"university": "جامعة البيان",
-"department": "هندسة تقنيات الحاسوب",
-"year": "2024-2025",
-"oid": "50b57b60-b374-53db-961c-eb8683068fb6",
-"course": "البرمجة الكيانية",
-"stage": "2",
-"discipline": "computing",
-"lang": "en",
-"topics": 3,
-"has_explanation": true,
-"sensitive": false,
-"status": "queued"
-},
-{
 "prog": "f10d09e980",
 "university": "جامعة البيان",
 "department": "تقنيات المختبرات الطبية",
@@ -4515,6 +4695,21 @@
 "topics": 3,
 "has_explanation": true,
 "sensitive": true,
+"status": "queued"
+},
+{
+"prog": "9fc5ae8d79",
+"university": "جامعة البيان",
+"department": "هندسة تقنيات الحاسوب",
+"year": "2024-2025",
+"oid": "50b57b60-b374-53db-961c-eb8683068fb6",
+"course": "البرمجة الكيانية",
+"stage": "2",
+"discipline": "computing",
+"lang": "en",
+"topics": 3,
+"has_explanation": true,
+"sensitive": false,
 "status": "queued"
 },
 {
@@ -4773,21 +4968,6 @@
 "status": "queued"
 },
 {
-"prog": "9fc5ae8d79",
-"university": "جامعة البيان",
-"department": "هندسة تقنيات الحاسوب",
-"year": "2024-2025",
-"oid": "48168503-2b33-55c5-a44a-df043c4c7a18",
-"course": "أساسيات الإلكترونيات",
-"stage": "2",
-"discipline": "computing",
-"lang": "en",
-"topics": 2,
-"has_explanation": true,
-"sensitive": false,
-"status": "queued"
-},
-{
 "prog": "f10d09e980",
 "university": "جامعة البيان",
 "department": "تقنيات المختبرات الطبية",
@@ -4930,6 +5110,21 @@
 "oid": "3ef805b9-c0a0-5f4e-9dd3-eeb7cb38ff4b",
 "course": "أساسيات شبكات الحاسوب",
 "stage": "3",
+"discipline": "computing",
+"lang": "en",
+"topics": 2,
+"has_explanation": true,
+"sensitive": false,
+"status": "queued"
+},
+{
+"prog": "9fc5ae8d79",
+"university": "جامعة البيان",
+"department": "هندسة تقنيات الحاسوب",
+"year": "2024-2025",
+"oid": "48168503-2b33-55c5-a44a-df043c4c7a18",
+"course": "أساسيات الإلكترونيات",
+"stage": "2",
 "discipline": "computing",
 "lang": "en",
 "topics": 2,
@@ -5268,51 +5463,6 @@
 "status": "queued"
 },
 {
-"prog": "9fc5ae8d79",
-"university": "جامعة البيان",
-"department": "هندسة تقنيات الحاسوب",
-"year": "2024-2025",
-"oid": "e1681aa0-c6c4-54d5-ae0f-4c798423d9f5",
-"course": "الدوائر الكهربائية",
-"stage": "1",
-"discipline": "computing",
-"lang": "en",
-"topics": 1,
-"has_explanation": true,
-"sensitive": false,
-"status": "queued"
-},
-{
-"prog": "9fc5ae8d79",
-"university": "جامعة البيان",
-"department": "هندسة تقنيات الحاسوب",
-"year": "2024-2025",
-"oid": "602e8fd1-8405-5da1-84bd-848d0d8b2256",
-"course": "أساسيات الاتصالات",
-"stage": "2",
-"discipline": "computing",
-"lang": "en",
-"topics": 1,
-"has_explanation": true,
-"sensitive": false,
-"status": "queued"
-},
-{
-"prog": "9fc5ae8d79",
-"university": "جامعة البيان",
-"department": "هندسة تقنيات الحاسوب",
-"year": "2024-2025",
-"oid": "473affda-06ec-5697-906f-6da20c4e70b8",
-"course": "الأجهزة والقياسات",
-"stage": "2",
-"discipline": "computing",
-"lang": "en",
-"topics": 1,
-"has_explanation": true,
-"sensitive": false,
-"status": "queued"
-},
-{
 "prog": "f10d09e980",
 "university": "جامعة البيان",
 "department": "تقنيات المختبرات الطبية",
@@ -5583,6 +5733,51 @@
 "status": "queued"
 },
 {
+"prog": "9fc5ae8d79",
+"university": "جامعة البيان",
+"department": "هندسة تقنيات الحاسوب",
+"year": "2024-2025",
+"oid": "e1681aa0-c6c4-54d5-ae0f-4c798423d9f5",
+"course": "الدوائر الكهربائية",
+"stage": "1",
+"discipline": "computing",
+"lang": "en",
+"topics": 1,
+"has_explanation": true,
+"sensitive": false,
+"status": "queued"
+},
+{
+"prog": "9fc5ae8d79",
+"university": "جامعة البيان",
+"department": "هندسة تقنيات الحاسوب",
+"year": "2024-2025",
+"oid": "602e8fd1-8405-5da1-84bd-848d0d8b2256",
+"course": "أساسيات الاتصالات",
+"stage": "2",
+"discipline": "computing",
+"lang": "en",
+"topics": 1,
+"has_explanation": true,
+"sensitive": false,
+"status": "queued"
+},
+{
+"prog": "9fc5ae8d79",
+"university": "جامعة البيان",
+"department": "هندسة تقنيات الحاسوب",
+"year": "2024-2025",
+"oid": "473affda-06ec-5697-906f-6da20c4e70b8",
+"course": "الأجهزة والقياسات",
+"stage": "2",
+"discipline": "computing",
+"lang": "en",
+"topics": 1,
+"has_explanation": true,
+"sensitive": false,
+"status": "queued"
+},
+{
 "prog": "347466b659",
 "university": "جامعة العلوم العراقية",
 "department": "تقنيات العقم والإنجاب",
@@ -5794,8 +5989,8 @@
 }
 ],
 "totals": {
-"courses": 386,
-"topics": 5090,
-"sensitive_courses": 227
+"courses": 399,
+"topics": 5277,
+"sensitive_courses": 233
 }
 }

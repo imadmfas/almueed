@@ -1,0 +1,838 @@
+{
+"id": "6d336f1ba5",
+"alias": [
+"bb0597720d"
+],
+"university": "الجامعة التقنية الجنوبية",
+"college": "الكلية التقنية الهندسية ميسان",
+"department": "هندسة تقنيات المنظومات الكهروميكانيكية",
+"year": "2025-2026",
+"courses": [
+{
+"name": "Engineering and electrical Drawing",
+"nameEn": "Engineering and electrical Drawing",
+"code": "STUMETC 123",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "149a28ba-8c32-52b4-836b-015eaa7dde24",
+"period": "",
+"source": "https://metc.stu.edu.iq/wp-content/uploads/2026/10/Academic-Program-Description-Guide-MODULE-DESCRIPTION-%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7-.pdf",
+"page": "29",
+"weeks": [
+{
+"w": "1",
+"t": "Drawing Paper Specification",
+"k": "theoretical",
+"id": "7932eb18c07d",
+"x": "629dd4828cfa"
+},
+{
+"w": "2",
+"t": "Kinds of Lines",
+"k": "theoretical",
+"id": "8bef02731c6c",
+"x": "4c07c344d0dd"
+},
+{
+"w": "3",
+"t": "First Angle Projection",
+"k": "theoretical",
+"id": "5fe1bb990480",
+"x": "596b7ba128ec"
+},
+{
+"w": "4",
+"t": "Third Angle Projection",
+"k": "theoretical",
+"id": "d1def63f4d59",
+"x": "9d170baf108b"
+},
+{
+"w": "5",
+"t": "Multi View Projection",
+"k": "theoretical",
+"id": "076174459235",
+"x": "c1667f835320"
+},
+{
+"w": "6",
+"t": "Views Distributions",
+"k": "theoretical",
+"id": "cfa0e45feb90",
+"x": "ed60c5e59e88"
+},
+{
+"w": "7",
+"t": "Drawing of Side View, Drawing of Top View",
+"k": "theoretical",
+"id": "ea9f9751ee67",
+"x": "37eabc7312dc"
+},
+{
+"w": "8",
+"t": "Dimensioning of Drawing, Full Section",
+"k": "theoretical",
+"id": "e9f306445774",
+"x": "3f04016ca277"
+},
+{
+"w": "9",
+"t": "Half Section, Offset Section",
+"k": "theoretical",
+"id": "01bdf5b18628",
+"x": "d406a9b5cac6"
+},
+{
+"w": "10",
+"t": "Partial Section",
+"k": "theoretical",
+"id": "e0d251e199c2",
+"x": "1cd993b74289"
+},
+{
+"w": "11",
+"t": "Pictorial Drawing",
+"k": "theoretical",
+"id": "cef53e1af20e",
+"x": "dac6edc4846c"
+},
+{
+"w": "12",
+"t": "Isometric Drawing",
+"k": "theoretical",
+"id": "e1aae114cd8d",
+"x": "37dab282349d"
+},
+{
+"w": "13",
+"t": "Electrical Drawing",
+"k": "theoretical",
+"id": "5de228c155e7",
+"x": "cb974323302a"
+},
+{
+"w": "14",
+"t": "Electrical Symbols",
+"k": "theoretical",
+"id": "5341e99cd468",
+"x": "668626bb05bd"
+},
+{
+"w": "15",
+"t": "Electronic Symbols",
+"k": "theoretical",
+"id": "8ec11e0067c8",
+"x": "eca82cc3fb65"
+}
+]
+},
+{
+"name": "Electric Power Systems",
+"nameEn": "Electric Power Systems",
+"code": "STUMETC 351",
+"stage": "3",
+"semester": "1",
+"system": "bologna",
+"oid": "de2befb8-6dc3-5605-a024-63f9fcbea237",
+"period": "",
+"source": "https://metc.stu.edu.iq/wp-content/uploads/2026/10/Academic-Program-Description-Guide-MODULE-DESCRIPTION-%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7-.pdf",
+"page": "167",
+"weeks": [
+{
+"w": "1",
+"t": "GENERATION OF ELECTRICAL ENERGY SOURCES OF ENERGY",
+"k": "theoretical",
+"id": "6177e6964bdf",
+"x": "708afacee657"
+},
+{
+"w": "1",
+"t": "Three phase Transformer Turns Ratio Test set TTR",
+"k": "practical",
+"id": "9c4060d14fc2",
+"x": "cb0fc2a38865"
+},
+{
+"w": "2",
+"t": "MIT ( 10KV Diagnostic insulation resistance tester )",
+"k": "practical",
+"id": "b4930e74280a",
+"x": "03caa72428bd"
+},
+{
+"w": "2",
+"t": "GENERATING STATIONS, TYPES OF GENERATING STATIONS",
+"k": "theoretical",
+"id": "c65a0b3cdc75",
+"x": "ec7f20eedded"
+},
+{
+"w": "3",
+"t": "OiL insulation test",
+"k": "practical",
+"id": "16746487b1db",
+"x": "83086241643f"
+},
+{
+"w": "3",
+"t": "ECONOMICAL CONSIDERATION OFGENERATING STATIONS - RECENT DEVELOPMENT IN METHODS OF ELECTRICAL POWER GENERATION",
+"k": "theoretical",
+"id": "5d402bb32498",
+"x": "ea9a6b2aad6b"
+},
+{
+"w": "4",
+"t": "Protection Relay",
+"k": "practical",
+"id": "430a1d8ffb03",
+"x": "2d6364bb433e"
+},
+{
+"w": "4",
+"t": "LOAD CURVES AND LOAD FACTORS BASE LOAD AND PEAK LOAD ON POWER STATION",
+"k": "theoretical",
+"id": "abb33595e96c",
+"x": "1b44eae048b6"
+},
+{
+"w": "5",
+"t": "Grounding system",
+"k": "practical",
+"id": "3cd08aa105bc",
+"x": "333c389bcf48"
+},
+{
+"w": "5",
+"t": "PERFORMANCE OF TRANSMISSION LINES OVERHEAD TRANSMISSION LINES",
+"k": "theoretical",
+"id": "803a67b17f12",
+"x": "b5a90767e21e"
+},
+{
+"w": "6",
+"t": "TRANSMISSION LINE REPRESENTATION (SHORT LENGTH TL, MEDIUM LENGH TL, LONG LENGTH TL) TRANSMISSION LINE REPRESENTATION (SHORT LENGTH TL, MEDIUM LENGH TL, LONG LENGTH TL)",
+"k": "theoretical",
+"id": "5d9e50f446e6",
+"x": "12c75c796eab"
+},
+{
+"w": "6",
+"t": "NGR ( the neutral grounding resistance )",
+"k": "practical",
+"id": "5e9b8b4ae8e4",
+"x": "6d856fec658e"
+},
+{
+"w": "7",
+"t": "GENERALIZED CONSTANTS OF OTHER ELEMENTS CONNECTED TO TRANSMISSION LINE MECHANICAL DESIGN OF TRANSMISSION LINE TRANSIENTS IN TRANSMISSION LINE",
+"k": "theoretical",
+"id": "0a1871ed8aea",
+"x": "b154486b75a0"
+},
+{
+"w": "7",
+"t": "Power Transmission line Model Study",
+"k": "practical",
+"id": "e22201269334",
+"x": "c5e65b49dba2"
+},
+{
+"w": "8",
+"t": "TRANSMISSION LINE POWERFLOW AND POWER CIRCLE INSULATORS (PIN INSULATOR, STRAIN TYPE, SUSPENSION) –SUPPORTS",
+"k": "theoretical",
+"id": "6608fec23e5a",
+"x": "759780aeba02"
+},
+{
+"w": "8",
+"t": "Voltage Distribution and String Efficiency of Model Suspension Insulator",
+"k": "practical",
+"id": "8edff8edb05c",
+"x": "6d07e8fd980a"
+},
+{
+"w": "9",
+"t": "DISTRIBUTION SYSTEM GENERAL DISTRIBUTION SYSTEM CONFIGURATION",
+"k": "theoretical",
+"id": "6ec61502d2e9",
+"x": "a4647f5ec0ec"
+},
+{
+"w": "10",
+"t": "VARIOUS DISTRIBUTION SYSTEM CIRCUIT COMPONENTS DISTRIBUTION SYSTEM REPRESENTTATION AND PARAMETERS",
+"k": "theoretical",
+"id": "1f748018cda3",
+"x": "7b58aeb9340b"
+},
+{
+"w": "11",
+"t": "DISTRIBUTION PARAMETRS ((RADIAL,RING) DISTRIBUTION PARAMETRS SPIKE, SPINDLE AND INTERCONNECTED SYSTEMS",
+"k": "theoretical",
+"id": "16117ad10ee4",
+"x": "9117e20df787"
+},
+{
+"w": "12",
+"t": "CALCULATION OF VOLTAGE DROPACROSS DISTRIBUTORS CALCULATION OF CROSS SECTIONAL AREA OF CONDUCTORS",
+"k": "theoretical",
+"id": "fdb39be875dc",
+"x": "4755ae6743ac"
+},
+{
+"w": "13",
+"t": "COSTRUCTION OF CABLES INSULATING MATERERIALS FOR CABLES",
+"k": "theoretical",
+"id": "567f7ca41a29",
+"x": "e5e35c0c43cb"
+},
+{
+"w": "14",
+"t": "UNDER GROUND CABLES, TYPE OF CABLES UNDER GROUND CABLES, TYPE OF CABLES",
+"k": "theoretical",
+"id": "eda2151402da",
+"x": "fa01291af55f"
+},
+{
+"w": "15",
+"t": "ELECTRICAL SUBSTATION",
+"k": "theoretical",
+"id": "2023446ec0b1",
+"x": "e62bb672a007"
+}
+]
+},
+{
+"name": "Heat transfer and Hydraulic systems",
+"nameEn": "Heat transfer and Hydraulic systems",
+"code": "STUMETC 352",
+"stage": "3",
+"semester": "1",
+"system": "bologna",
+"oid": "a79115bf-47d2-51aa-aeaf-89fbf92427a4",
+"period": "",
+"source": "https://metc.stu.edu.iq/wp-content/uploads/2026/10/Academic-Program-Description-Guide-MODULE-DESCRIPTION-%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7-.pdf",
+"page": "199",
+"weeks": [
+{
+"w": "9",
+"t": "calibration of Thermocouple",
+"k": "practical",
+"id": "a84a5f510fbe",
+"x": "92420a887b53"
+},
+{
+"w": "10",
+"t": "Cross-Flow Heat Exchanger",
+"k": "practical",
+"id": "d968ee14241b",
+"x": "125a69a01e21"
+},
+{
+"w": "11",
+"t": "Gear Trains Radiation Heat Transfer",
+"k": "practical",
+"id": "a8b500b3b5aa",
+"x": "0e268d26d34d"
+}
+]
+},
+{
+"name": "Synchronous and special Machines",
+"nameEn": "Synchronous and special Machines",
+"code": "STUMETC 361",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "b67ec093-d9ea-5c7b-87d4-58487e0a09e2",
+"period": "",
+"source": "https://metc.stu.edu.iq/wp-content/uploads/2026/10/Academic-Program-Description-Guide-MODULE-DESCRIPTION-%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7-.pdf",
+"page": "213",
+"weeks": [
+{
+"w": "1",
+"t": "Alternator Regulation",
+"k": "practical",
+"id": "2907f3479c62",
+"x": "3659d97b5db4"
+},
+{
+"w": "1",
+"t": "Synchronous generators Composition and working principle- ways to stir coils- Equivalent circuit and phase diagram-Armature reaction-Voltage regulation.",
+"k": "theoretical",
+"id": "b3fd82c86cad",
+"x": "e0adadeb8001"
+},
+{
+"w": "2",
+"t": "E.M.F- Open and short circuit characteristics- generators work in parallel -Load angle control.",
+"k": "theoretical",
+"id": "20895d2aef43",
+"x": "9e2ec8982b92"
+},
+{
+"w": "2",
+"t": "Alternator Characteristics",
+"k": "practical",
+"id": "4346542ab33a",
+"x": "87fcd68efca7"
+},
+{
+"w": "3",
+"t": "Load Test on a Three Phase Induction Motor",
+"k": "practical",
+"id": "63fa04bb746b",
+"x": "b942ceba7be1"
+},
+{
+"w": "3",
+"t": "Characteristics of the power angle of the machines with prominent cylindrical rotor- Voltage ratings, speed, frequency, power, and power factor Direct-orthogonal axes theory, conditions for generators to work in parallel- Transient stability of synchronousgenerators work with infinite bars.",
+"k": "theoretical",
+"id": "977b5f80633e",
+"x": "da47327fc20f"
+},
+{
+"w": "4",
+"t": "Open Circuit and Short Circuit Test on a Three Induction Motor",
+"k": "practical",
+"id": "139ddc927963",
+"x": "811309bae4a4"
+},
+{
+"w": "4",
+"t": "Synchronous motor’s Composition and working principle-Equivalent circuit and phase diagram- principle of a DC motor. The Special machines- single phase induction motors’- composition and working principle- Equivalent circuit and phase diagram, positive and negative sequence analysis.",
+"k": "theoretical",
+"id": "b95e53a98301",
+"x": "4a0ea40841ec"
+},
+{
+"w": "5",
+"t": "Steady-state properties, synchronous motor ratings.",
+"k": "theoretical",
+"id": "3e3338c96d05",
+"x": "491e9c724b16"
+},
+{
+"w": "5",
+"t": "Synchronous Motor Operation",
+"k": "practical",
+"id": "75e6fb9920da",
+"x": "3f799d142779"
+},
+{
+"w": "6",
+"t": "Load Test on Synchronous Motor and Measurement of Power Angle",
+"k": "practical",
+"id": "318ebea1bc4b",
+"x": "12ced9bd8a67"
+},
+{
+"w": "6",
+"t": "Power angle curve. Velocity-torque curve",
+"k": "theoretical",
+"id": "e5f4a7d297e7",
+"x": "0e04f48db5ff"
+},
+{
+"w": "7",
+"t": "The Effect of field current change on the properties of synchronous motors,and synchronous capacitors.",
+"k": "theoretical",
+"id": "451ee787bac0",
+"x": "06a0c0105ba5"
+},
+{
+"w": "7",
+"t": "Determination of Parameters of Synchronous Machine",
+"k": "practical",
+"id": "f79c6e029503",
+"x": "67d7d66bc468"
+},
+{
+"w": "8",
+"t": "Special machines- single phase induction motors’- composition and working principle- equivalent circuit and phase diagram, positive and negative sequence analysis.",
+"k": "theoretical",
+"id": "2ef47af21daf",
+"x": "21ea6ce03492"
+},
+{
+"w": "8",
+"t": ": NO load operation of 3 phasesynchronous machine as generator",
+"k": "practical",
+"id": "9e89022c84f4",
+"x": "7603f104e9f7"
+},
+{
+"w": "9",
+"t": "Short circuit test of the three-phasesynchronous generator",
+"k": "practical",
+"id": "360e1d48c7b1",
+"x": "117d14381d20"
+},
+{
+"w": "9",
+"t": "Split phase motor permanent expansion motor starting capacitor motor shaded pole motor ,speed control methods.",
+"k": "theoretical",
+"id": "3e17591806f5",
+"x": "6521a8e30317"
+},
+{
+"w": "10",
+"t": "Connecting the three-phase synchronous alternator in parallel with network",
+"k": "practical",
+"id": "507895b1b359",
+"x": "edd693468423"
+},
+{
+"w": "10",
+"t": "the universal motors’ Composition and working principle Equivalent circuit and phase diagram Properties Speed control methods , Repulsion motor’s Composition and working principle Equivalent circuit and phase diagramProperties.",
+"k": "theoretical",
+"id": "73280d4031ad",
+"x": "27c2afdc55d6"
+},
+{
+"w": "11",
+"t": "Obtaining the V curve of the synchronous motor operating it at load",
+"k": "practical",
+"id": "0e7bdbb468a5",
+"x": "51e3c932d336"
+},
+{
+"w": "11",
+"t": "Step motors’ Composition and working principle Equivalent circuit and phase diagram. Variable impedance motors permanent magnet motors hybrid engines Different stirring methods Momentum prediction theory.",
+"k": "theoretical",
+"id": "79e59a68ca32",
+"x": "5945bcf2b537"
+},
+{
+"w": "12",
+"t": "Short circuit test for the 3-phasesynchronous generator",
+"k": "practical",
+"id": "0d97f177b05d",
+"x": "6137cbb53d0b"
+},
+{
+"w": "12",
+"t": "Linear and nonlinear analysis of Market circles -characteristics Speed control methods Impedance motors Composition and working principle Torque prediction ability controllers motors characteristics. Types of impedance motors variable impedance keyedimpedance Speed control methods.",
+"k": "theoretical",
+"id": "763da9cb9a47",
+"x": "b415256e553a"
+},
+{
+"w": "13",
+"t": "Permanent magnet synchronous motors Composition and working principle Equivalent circuit and phase diagram Magnetic circuit analysis. DC motors with permanent magnets composition and working principle Equivalent circuit and phase diagram Magnetic circuit analysis.",
+"k": "theoretical",
+"id": "2418b2245502",
+"x": "f531a2285cf1"
+},
+{
+"w": "13",
+"t": "Power factor correction in three-phase circuit",
+"k": "practical",
+"id": "8df0c65a7525",
+"x": "87f1ec1ff469"
+},
+{
+"w": "14",
+"t": "Able to recognize the Brushless DC motors Composition and working principle Equivalent circuit and phase diagram Magnetic circuit analysis.Servo 'motors Composition and working principles Equivalent circuit and phase diagram AC and DC servo motors Speed control methods.",
+"k": "theoretical",
+"id": "e68789e5bada",
+"x": "2b7af7965811"
+},
+{
+"w": "14",
+"t": "Power factor correction using 3 phase synchronous motor",
+"k": "practical",
+"id": "f5261083eed6",
+"x": "a2b5c05dc8c8"
+},
+{
+"w": "15",
+"t": "Synchronizers Composition and working principle Equivalent circuit and phase diagram Speed control methods. Modern technologies to control the speed of electric motors digital signal processor technology Programmable field gate array technology Hybrid technology",
+"k": "theoretical",
+"id": "3ae98a1d399b",
+"x": "4c0a04c70170"
+},
+{
+"w": "15",
+"t": "discussion",
+"k": "practical",
+"id": "97a55dbc084d",
+"x": "4e6504df9a0c"
+}
+]
+},
+{
+"name": "Automation and Control",
+"nameEn": "Automation and Control",
+"code": "STUMETC 473",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "14b028ec-c1c6-5700-a62f-4be03cdc85d7",
+"period": "",
+"source": "https://metc.stu.edu.iq/wp-content/uploads/2026/10/Academic-Program-Description-MODULE-DESCRIPTION-Guide-%D9%81%D8%B5%D9%84%D9%8A.pdf",
+"page": "222",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to control and automation technology",
+"k": "theoretical",
+"id": "b77caeb8f1f5",
+"x": "d6f9a979acbd"
+},
+{
+"w": "2",
+"t": "Basic elements of automation and production control system",
+"k": "theoretical",
+"id": "8c2572042a5d",
+"x": "aed202e21ff7"
+},
+{
+"w": "3",
+"t": "Advanced automation function and industry levels",
+"k": "theoretical",
+"id": "51770f4185aa",
+"x": "649505152482"
+},
+{
+"w": "4",
+"t": "Hardware components to control the automation process",
+"k": "theoretical",
+"id": "67af2b7bb425",
+"x": "5fc475364eca"
+},
+{
+"w": "5",
+"t": "DC sensors, actuators and servo motors",
+"k": "theoretical",
+"id": "8be5addbe501",
+"x": "f108045f21c4"
+},
+{
+"w": "6",
+"t": "z transform for control systems",
+"k": "theoretical",
+"id": "f5554f9a329f",
+"x": "78207db6bc7d"
+},
+{
+"w": "7",
+"t": "Intelligent control systems (artificial neural network).",
+"k": "theoretical",
+"id": "562473572868",
+"x": "3202783e4451"
+},
+{
+"w": "8",
+"t": "Effective functions used in artificial networks",
+"k": "theoretical",
+"id": "8bd777ba7da1",
+"x": "1f8f0b381fc9"
+},
+{
+"w": "9",
+"t": "Topology of neural networks, Types of neural networks ,Neural network controller models",
+"k": "theoretical",
+"id": "0e187918d28a",
+"x": "7eb53373e0b3"
+},
+{
+"w": "10",
+"t": "Implementation of fuzzy groups",
+"k": "theoretical",
+"id": "37bb5210285c",
+"x": "7b7732095207"
+},
+{
+"w": "11",
+"t": "Fuzzy inference systems , The control infrastructure is fuzzy",
+"k": "theoretical",
+"id": "d4054078cbf4",
+"x": "95803d81d8bc"
+},
+{
+"w": "12",
+"t": "Genetic algorithm (introduction and biological background)",
+"k": "theoretical",
+"id": "d835a76ce911",
+"x": "6f2922c6cdb0"
+},
+{
+"w": "13",
+"t": "Genetic algorithm steps, Genetic algorithm operator",
+"k": "theoretical",
+"id": "a2638f4aebca",
+"x": "4b2f33965a34"
+},
+{
+"w": "14",
+"t": "Microprocessor (brief description and definition), Characteristics, uses, and programming of the microprocessor",
+"k": "theoretical",
+"id": "d9ae27456845",
+"x": "e51cad786921"
+},
+{
+"w": "15",
+"t": "Microcontroller , Differences between microprocessor and microcontroller, Microcontroller chip",
+"k": "theoretical",
+"id": "e06682887b77",
+"x": "e5b0fe2205b6"
+},
+{
+"w": "16",
+"t": "Introduction to PLC Definitions Functions and features of PLC Basics of plc block diagram",
+"k": "theoretical",
+"id": "24c5d849ab6d",
+"x": "64fe02d8abe5"
+}
+]
+},
+{
+"name": "Electromechanical Devices",
+"nameEn": "Electromechanical Devices",
+"code": "STUMETC 472",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "1ce4ad53-e6c4-5af3-a925-9085d04d7806",
+"period": "",
+"source": "https://metc.stu.edu.iq/wp-content/uploads/2026/10/Academic-Program-Description-MODULE-DESCRIPTION-Guide-%D9%81%D8%B5%D9%84%D9%8A.pdf",
+"page": "233",
+"weeks": [
+{
+"w": "1",
+"t": "Characteristics of a Signal Conditioning Circuits",
+"k": "practical",
+"id": "a685433f4c97",
+"x": "b15d591cc79c"
+},
+{
+"w": "2",
+"t": "Characteristics of a Signal Converter Circuits",
+"k": "practical",
+"id": "6a81c6f276f2",
+"x": "57a447007043"
+},
+{
+"w": "3",
+"t": "Temperature Characteristics of the LM 35 Integrated Circuit",
+"k": "practical",
+"id": "a3e1f9232106",
+"x": "1ca11d1a3659"
+},
+{
+"w": "4",
+"t": "Pneumatic system control",
+"k": "practical",
+"id": "a637fcfa0ca7",
+"x": "803212aff9d6"
+},
+{
+"w": "5",
+"t": "SELF – HOLDING CIRCUIT",
+"k": "practical",
+"id": "7e988f46ce65",
+"x": "8a3f29ab7b87"
+},
+{
+"w": "6",
+"t": "CLOSED LOOP ON-OFF CONTROL OFTHE LEVELWITH PRESSURE SENSOR",
+"k": "practical",
+"id": "077dba4fea60",
+"x": "08c63766977c"
+},
+{
+"w": "7",
+"t": "Open loop and Closed loop control for D.C motor",
+"k": "practical",
+"id": "75aaab962573",
+"x": "0c90fc5df1ce"
+},
+{
+"w": "8",
+"t": "Speed and Position Control by using Thyristor",
+"k": "practical",
+"id": "080af5468159",
+"x": "7019d2a776d7"
+},
+{
+"w": "9",
+"t": "Stepper Motor Operation and Control Mode",
+"k": "practical",
+"id": "df71a69b2555",
+"x": "2767482c26eb"
+}
+]
+},
+{
+"name": "Power Electronics and Drive",
+"nameEn": "Power Electronics and Drive",
+"code": "STUMETC 471",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "9fef2756-69c4-5229-a6c1-55ed26b1309e",
+"period": "",
+"source": "https://metc.stu.edu.iq/wp-content/uploads/2026/10/Academic-Program-Description-MODULE-DESCRIPTION-Guide-%D9%81%D8%B5%D9%84%D9%8A.pdf",
+"page": "253",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to power semiconductor devices and their applications",
+"k": "theoretical",
+"id": "73fd05032180",
+"x": "0d3a4dc5fe81"
+},
+{
+"w": "1",
+"t": "Single phase half wave uncontrolled rectifier R-load & RL-load",
+"k": "practical",
+"id": "8a05fe765925",
+"x": "812af17dbe7d"
+},
+{
+"w": "2",
+"t": "Single phase full wave (mid-point) or center tap uncontrolled rectifier R-load",
+"k": "practical",
+"id": "ad45dada10b3",
+"x": "06dbe492b3df"
+},
+{
+"w": "3",
+"t": "Single phase full wave uncontrolled rectifier (bridge) R-load &RL-load",
+"k": "practical",
+"id": "13a9337d3946",
+"x": "4d412ba729fa"
+},
+{
+"w": "4",
+"t": "Three phases half wave uncontrolled rectifier R-load & RL-load",
+"k": "practical",
+"id": "b111419b9a87",
+"x": "d37abee0af02"
+},
+{
+"w": "5",
+"t": "DC-AC converter (Inverter)",
+"k": "theoretical",
+"id": "1cbb75a3dd04",
+"x": "2c7cebffdda8"
+},
+{
+"w": "6",
+"t": "DC-DC converter (DC chopper)",
+"k": "theoretical",
+"id": "7d099fca2b47",
+"x": "847e082381b1"
+},
+{
+"w": "12",
+"t": "Speed control of AC motors (Induction and Synchronous motors)",
+"k": "theoretical",
+"id": "6566e15ea6c8",
+"x": "b49ed3cb97b7"
+}
+]
+}
+]
+}

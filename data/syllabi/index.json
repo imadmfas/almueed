@@ -577,6 +577,31 @@
    ]
   },
   {
+   "id": "268faa6ffd",
+   "alias": [
+    "b0ab0294a0"
+   ],
+   "university": "كلية الامل للعلوم الطبية التخصصية",
+   "college": "كلية التقنيات الصحية والطبية",
+   "department": "تقنيات التخدير",
+   "year": "2025-2026",
+   "courses": 2,
+   "weeks": 28,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 28,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 2
+    }
+   ]
+  },
+  {
    "id": "347466b659",
    "alias": [
     "db619654bc"
@@ -701,6 +726,56 @@
      "stage": "4",
      "semester": "2",
      "courses": 4
+    }
+   ]
+  },
+  {
+   "id": "b3fcb0443b",
+   "alias": [
+    "ba258de7f3"
+   ],
+   "university": "كلية الامل للعلوم الطبية التخصصية",
+   "college": "كلية التقنيات الصحية والطبية",
+   "department": "تقنيات المختبرات الطبية",
+   "year": "2024-2025",
+   "courses": 3,
+   "weeks": 42,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 42,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 3
+    }
+   ]
+  },
+  {
+   "id": "e17d3ea0f4",
+   "alias": [
+    "cda305d69c"
+   ],
+   "university": "كلية الامل للعلوم الطبية التخصصية",
+   "college": "كلية الامل للعلوم الطبية التخصصية",
+   "department": "تقنيات صحة المجتمع",
+   "year": "2025-2026",
+   "courses": 1,
+   "weeks": 13,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 13,
+   "systems": [
+    "other"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 1
     }
    ]
   },
@@ -1468,6 +1543,47 @@
     {
      "stage": "4",
      "semester": "8",
+     "courses": 3
+    }
+   ]
+  },
+  {
+   "id": "6d336f1ba5",
+   "alias": [
+    "bb0597720d"
+   ],
+   "university": "الجامعة التقنية الجنوبية",
+   "college": "الكلية التقنية الهندسية ميسان",
+   "department": "هندسة تقنيات المنظومات الكهروميكانيكية",
+   "year": "2025-2026",
+   "courses": 7,
+   "weeks": 104,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 80,
+   "systems": [
+    "bologna",
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 1
+    },
+    {
+     "stage": "3",
+     "semester": "1",
+     "courses": 2
+    },
+    {
+     "stage": "3",
+     "semester": "2",
+     "courses": 1
+    },
+    {
+     "stage": "4",
+     "semester": "1",
      "courses": 3
     }
    ]
