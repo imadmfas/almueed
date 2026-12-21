@@ -758,6 +758,447 @@
 ]
 },
 {
+"name": "Medical Terminology",
+"nameEn": "Medical Terminology",
+"code": "MHE00003",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "c2b86f93-89e8-51a4-9549-c190033673c1",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvhknb9m494i&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction, defining medical terminology, techniques of medical word building, elements of medical words, word root, suffixes, prefixes",
+"k": "theoretical",
+"id": "3ff8b1fd0b90",
+"x": "431c738c06a0"
+},
+{
+"w": "2",
+"t": "Common prefixes, common suffixes, body structure key terms, level of organization: cell, tissue, organ, system",
+"k": "theoretical",
+"id": "3e05d0ee137d",
+"x": "e8448deddb1b"
+},
+{
+"w": "3",
+"t": "Pathology and abnormal condition: tumors, infection and inflammation, symptoms, disease, and diagnosis",
+"k": "theoretical",
+"id": "8387113e700b",
+"x": "6020d81f67d6"
+},
+{
+"w": "4",
+"t": "Integumentary (skin) system",
+"k": "theoretical",
+"id": "65112a236f2d",
+"x": "daf27732f08f"
+},
+{
+"w": "5",
+"t": "Musculoskeletal system",
+"k": "theoretical",
+"id": "0599f1663fe5",
+"x": "8a5062ec1fa7"
+},
+{
+"w": "6",
+"t": "Digestive system and Cardiovascular system",
+"k": "theoretical",
+"id": "c7018156fee9",
+"x": "04e8eb8a3789"
+},
+{
+"w": "8",
+"t": "Blood, lymph and immune system",
+"k": "theoretical",
+"id": "332e820b45ef",
+"x": "56e6a2b865ce"
+},
+{
+"w": "9",
+"t": "Respiratory system",
+"k": "theoretical",
+"id": "5db28d838498",
+"x": "aed95ce8bece"
+},
+{
+"w": "10",
+"t": "Nervous system and Special senses",
+"k": "theoretical",
+"id": "b5018d17ea0e",
+"x": "55222428537e"
+},
+{
+"w": "11",
+"t": "Endocrine system",
+"k": "theoretical",
+"id": "b421efe85dac",
+"x": "00f8bfde4cf3"
+},
+{
+"w": "12",
+"t": "Urinary system and Reproductive system",
+"k": "theoretical",
+"id": "c41618c6ec45",
+"x": "89afc66cb3a2"
+},
+{
+"w": "13",
+"t": "Gynecology, pregnancy, embryology and childbirth",
+"k": "theoretical",
+"id": "9bbb9a820519",
+"x": "22df49256b46"
+},
+{
+"w": "14",
+"t": "Childhood, growth and development",
+"k": "theoretical",
+"id": "21ef85b3f79f",
+"x": "2085b5856e03"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "df4b65a597e9",
+"x": "7d401b85b8ac"
+}
+]
+},
+{
+"name": "Medical terminology I",
+"nameEn": "Medical terminology I",
+"code": "AHU15 1 00",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "dcbcb3e6-dfd2-588b-92c6-8575acd6b885",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqfcitmjo6z&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to General Pathology",
+"k": "theoretical",
+"id": "fc2951639bd4",
+"x": "12b1de5dd34c"
+},
+{
+"w": "2",
+"t": "Cellular Adaptation and Cell Growth",
+"k": "theoretical",
+"id": "7ffdff9ae418",
+"x": "9e6e62621a8d"
+},
+{
+"w": "3",
+"t": "Cell Injury and Cellular Death",
+"k": "theoretical",
+"id": "8d1112726b1d",
+"x": "8bd312aa0760"
+},
+{
+"w": "4",
+"t": "Necrosis and Apoptosis",
+"k": "theoretical",
+"id": "76b6c554a340",
+"x": "d1297d1aa517"
+},
+{
+"w": "5",
+"t": "Acute Inflammation",
+"k": "theoretical",
+"id": "44d55a8aa20f",
+"x": "3ba3fe452d4c"
+},
+{
+"w": "6",
+"t": "Chronic Inflammation",
+"k": "theoretical",
+"id": "3a913a297d50",
+"x": "7443b6be995e"
+},
+{
+"w": "8",
+"t": "Tissue Repair and Wound Healing",
+"k": "theoretical",
+"id": "a87b3ca6ec07",
+"x": "0d23915d8ed0"
+},
+{
+"w": "9",
+"t": "Hemodynamic Disorders",
+"k": "theoretical",
+"id": "2ca88ea6cdd2",
+"x": "53aa3af795fe"
+},
+{
+"w": "10",
+"t": "Thrombosis and Embolism",
+"k": "theoretical",
+"id": "9e31f2851947",
+"x": "e2a92530a5d4"
+},
+{
+"w": "11",
+"t": "Infarction and Shock",
+"k": "theoretical",
+"id": "ca0f9a6b4a65",
+"x": "88615f3caa7f"
+},
+{
+"w": "12",
+"t": "Disorders of the Immune System",
+"k": "theoretical",
+"id": "a4ae0656923b",
+"x": "fa32d0b9e7f7"
+},
+{
+"w": "13",
+"t": "Neoplasia and Tumor Classification",
+"k": "theoretical",
+"id": "2ad1823688b2",
+"x": "c6cb4273aec7"
+},
+{
+"w": "14",
+"t": "Benign and Malignant Tumors",
+"k": "theoretical",
+"id": "3cc1f9dda66d",
+"x": "5c5e1aad743a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "4a362da1357b",
+"x": "a1187aafbf68"
+}
+]
+},
+{
+"name": "السلوك المهني",
+"nameEn": "",
+"code": "AHU15104",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "a1c29f50-9ac4-551c-9855-c091ecb0b751",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvseatgt09li&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "مبادئ اخلاق المهنة في مراحل التطورات الحضارية",
+"k": "theoretical",
+"id": "caac15d7ee1b",
+"x": "1b1e05952f65"
+},
+{
+"w": "2",
+"t": "السلوك المهني تعريفيه- مفهومه تطبيقات العملية -العلاقة بين العاملين ورؤسائهم",
+"k": "theoretical",
+"id": "c2008a011cce",
+"x": "5fe2e2703f17"
+},
+{
+"w": "3",
+"t": "خصائص وصفات العاملين في الحقل الصحي -المظهر والسلوك والالتزام الحقوق الادبية والقانونية للمريض التعامل وفق سلوكية المريض ومرافقيه",
+"k": "theoretical",
+"id": "140c54607c4b",
+"x": "af78f27f04aa"
+},
+{
+"w": "4",
+"t": "الانماط السلوكية / الانسانية -التفاعلية-الجمعية تعريفها ,طبيعتها , دوافعها , تفسيراتها",
+"k": "theoretical",
+"id": "a27350ddd624",
+"x": "9a9a2924deb4"
+},
+{
+"w": "5",
+"t": "أساليب الاتصال / اللغوية وغير اللغوية تعريفها انواعها تاثيراتها تصميم اساليب الاتصال. كيف يوجد اساليب الاتصال على السلوك فن الاصغاء والاستماع وكيف يتدرب عليه مع ذكر امثلة تطبيقية",
+"k": "theoretical",
+"id": "36b71b135ea4",
+"x": "0d4349a9f317"
+},
+{
+"w": "6",
+"t": "التجاهات والميول السلوكية , تعريفها , تصنيفها , العوامل المؤثرة فيها , طرق قيامها",
+"k": "theoretical",
+"id": "f5e0514d571c",
+"x": "85240e208a41"
+},
+{
+"w": "8",
+"t": "القيم والعادات والتقاليد , تعرفيها , تصنيفها , طرق قيامها",
+"k": "theoretical",
+"id": "7b8849c6fe27",
+"x": "432764613556"
+},
+{
+"w": "9",
+"t": "انماط الشخصية , كيفية التعامل معاها , تعريف الشخصية , انواعها علاقتها",
+"k": "theoretical",
+"id": "3ba4d0592120",
+"x": "658b56693034"
+},
+{
+"w": "10",
+"t": "الامان في المختبرات , تعليماتها واداوته",
+"k": "theoretical",
+"id": "36953fc3e36f",
+"x": "3dbb9bd14cbd"
+},
+{
+"w": "11",
+"t": "انواع المختبرات ,اجهزة المختبر . ادوات جمع النماذج",
+"k": "theoretical",
+"id": "e3cae17b0cbd",
+"x": "42bc176d8422"
+},
+{
+"w": "12",
+"t": "الاجهزة التي لها علاقة بالتلوث , وطريقة الوقاية من العدوى",
+"k": "theoretical",
+"id": "eb0b2447cfd3",
+"x": "14c3ffbb0a87"
+},
+{
+"w": "13",
+"t": "التعقيم , التعقيم الفيزياوي والكيمياوي",
+"k": "theoretical",
+"id": "1c219597480e",
+"x": "3210e9168c08"
+},
+{
+"w": "14",
+"t": "السلامة المهنية : الوقاية من مخاطر العمل والحوادث , الوقاية من مخاطر التلوث الجرثومي والسيني والاشعاعي , والوقاية من مخاطر العدوى للامراض المعدية والسارية",
+"k": "theoretical",
+"id": "4f408ed1df23",
+"x": "28eea35d35d9"
+}
+]
+},
+{
+"name": "حقوق الانسان و الديمقراطية",
+"nameEn": "",
+"code": "MHE00002",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "f9ed6a1d-2410-59ee-b5bc-1c865b2cb968",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvnh6dbjvwhi&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Recognizing human rights and the national and procedural mechanisms for their implementation",
+"k": "theoretical",
+"id": "459837dd45ca",
+"x": "471a6d550b62"
+},
+{
+"w": "2",
+"t": "The concept of international legitimacy for human rights, and the rights of women, minorities, and persons with disabilities in international conventions",
+"k": "theoretical",
+"id": "f6904b72f7dd",
+"x": "b1e1990c5276"
+},
+{
+"w": "3",
+"t": "National mechanisms and procedures for implementing specific or group rights and combating gross human rights violations",
+"k": "theoretical",
+"id": "dcd8433dfd0b",
+"x": "8e4a0433901c"
+},
+{
+"w": "4",
+"t": "Combating gross human rights violations and protecting human rights in conflicts",
+"k": "theoretical",
+"id": "6e0d523107da",
+"x": "af24664dba37"
+},
+{
+"w": "5",
+"t": "Developing students' understanding of human rights involves exploring the essence of human dignity and its legal and ethical dimensions. The journey begins with the universal principles established by international human rights law, then delves into the deep-rooted foundations of these rights within our great Islamic heritage, examining how they are enshrined in Islamic tradition.",
+"k": "theoretical",
+"id": "d0424f6ccba7",
+"x": "0b8a5701809d"
+},
+{
+"w": "6",
+"t": "International and regional mechanisms for the protection of human rights, means of accountability, and challenges facing human rights.",
+"k": "theoretical",
+"id": "14c4eae3084c",
+"x": "f83d60cae35e"
+},
+{
+"w": "8",
+"t": "Historical concepts of the emergence and foundations of democracy, and the development of democracy in the modern era and its interrelationships.",
+"k": "theoretical",
+"id": "3c91a5e1e3d1",
+"x": "3f883754b202"
+},
+{
+"w": "9",
+"t": "Democracy in the 20th Century: Between Inclusiveness and Global Expansion Patterns of Democracy and Their Evolution in Contemporary Contexts",
+"k": "theoretical",
+"id": "fbb532148979",
+"x": "f9ff94dd96ad"
+},
+{
+"w": "10",
+"t": "Peace and democracy. Separation of powers and principles of democratic governance.",
+"k": "theoretical",
+"id": "e991fbe162ff",
+"x": "aa1beb2821ed"
+},
+{
+"w": "11",
+"t": "The relationship between democracy and public freedoms: Guarantees and regulation of rights and freedoms in a democratic system.",
+"k": "theoretical",
+"id": "fb1e062e6eff",
+"x": "85e6964d3588"
+},
+{
+"w": "12",
+"t": "Media and Democracy: Comparative Democratic Systems",
+"k": "theoretical",
+"id": "53312bf7b073",
+"x": "908a93d68824"
+},
+{
+"w": "13",
+"t": "Democracy in the developing world: challenges and practical models",
+"k": "theoretical",
+"id": "515950ccdaa8",
+"x": "5b38a38d1c8a"
+},
+{
+"w": "14",
+"t": "Digital transformation in democratic practice (digital democracy): The democratic experience in Iraq after 2003.",
+"k": "theoretical",
+"id": "0754e533d384",
+"x": "4fa16c1687b9"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "e71f71b13f88",
+"x": "19b5ea70588a"
+}
+]
+},
+{
 "name": "Anatomy",
 "nameEn": "Anatomy",
 "code": "AHU15112",
@@ -1668,6 +2109,118 @@
 ]
 },
 {
+"name": "اللغة العربية I",
+"nameEn": "",
+"code": "MHE00004",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "7986ce1e-0090-5524-a18a-ced9a98a75e0",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwt8skuthr7w&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "سورة الحج من 1 5",
+"k": "theoretical",
+"id": "91c9bfe8c5c5",
+"x": "b9f3fda226df"
+},
+{
+"w": "2",
+"t": "الحديث النبوي الشريف خيركم من تعلم القرآن وعلمه",
+"k": "theoretical",
+"id": "d0fb42655e82",
+"x": "7b9551d6c6ff"
+},
+{
+"w": "3",
+"t": "المعلقات الشعرية",
+"k": "theoretical",
+"id": "3bc340882f1c",
+"x": "51832b4b2058"
+},
+{
+"w": "4",
+"t": "أقسام الكلام",
+"k": "theoretical",
+"id": "915907623bfa",
+"x": "1f6347611686"
+},
+{
+"w": "5",
+"t": "القيم الإنسانية في الشعر الجاهلي الإسلام والشعر",
+"k": "theoretical",
+"id": "e1ac3fbfed15",
+"x": "f52bf6ca85ea"
+},
+{
+"w": "6",
+"t": "المبتدأ والخبر",
+"k": "theoretical",
+"id": "dc2412a9cd11",
+"x": "d17c22f91464"
+},
+{
+"w": "8",
+"t": "مهارات لغوية علامات الترقيم",
+"k": "theoretical",
+"id": "1c03fa83c403",
+"x": "523334755db3"
+},
+{
+"w": "9",
+"t": "أحكام كتابة الهمزة",
+"k": "theoretical",
+"id": "bac33420dfd2",
+"x": "407a30039b7e"
+},
+{
+"w": "10",
+"t": "البلاغة العربية تعريفها وعلاقتها باللغة العربية التشبيه تعريفه وأنواعه",
+"k": "theoretical",
+"id": "53c82c346084",
+"x": "ff09ab467543"
+},
+{
+"w": "11",
+"t": "الأخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "46a26a4e1cdd",
+"x": "21644e7ed329"
+},
+{
+"w": "12",
+"t": "عينة من قصيدة ابن الرومي عدوك من صدقك مستفاد",
+"k": "theoretical",
+"id": "782c3ee2d4e2",
+"x": "17f9eae9e148"
+},
+{
+"w": "13",
+"t": "إن وأخواتها",
+"k": "theoretical",
+"id": "96ff3ef07dec",
+"x": "fad033d67321"
+},
+{
+"w": "14",
+"t": "كان وأخواتها",
+"k": "theoretical",
+"id": "583887ebdf45",
+"x": "b6e59ee1fde6"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "0dcf2e4592c3",
+"x": "d5e19282f265"
+}
+]
+},
+{
 "name": "Biochemistry I",
 "nameEn": "Biochemistry I",
 "code": "AHU15122",
@@ -1846,6 +2399,118 @@
 "k": "theoretical",
 "id": "42e42fbc6b62",
 "x": "072fa7a2b5c7"
+}
+]
+},
+{
+"name": "Descriptive Biostatics",
+"nameEn": "Descriptive Biostatics",
+"code": "AHU15125",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "8feb0aa6-c852-5a43-b23c-3377ca2777b0",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmveyreznpic9&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Medical Laboratory Datasets and Statistical Data Collection",
+"k": "theoretical",
+"id": "506af09f83d9",
+"x": "89827631c17e"
+},
+{
+"w": "2",
+"t": "Identifying Qualitative and Quantitative Variables in Laboratory Results",
+"k": "theoretical",
+"id": "f785dd7c4502",
+"x": "b70f2d567764"
+},
+{
+"w": "3",
+"t": "Organizing Raw Data and Constructing Statistical Tables",
+"k": "theoretical",
+"id": "3ec9ed1f5d70",
+"x": "abec7e8681a0"
+},
+{
+"w": "4",
+"t": "Calculating Class Limits, Boundaries, Widths, and Midpoints",
+"k": "theoretical",
+"id": "bbd8eb9c41c9",
+"x": "add4d0bdfca5"
+},
+{
+"w": "5",
+"t": "Constructing Histograms, Bar Charts, Pie Charts, and Frequency Polygons",
+"k": "theoretical",
+"id": "c18eca50b45d",
+"x": "14046e05f4be"
+},
+{
+"w": "6",
+"t": "Calculating Mean, Median, and Mode for Ungrouped Laboratory Data",
+"k": "theoretical",
+"id": "027836fc2625",
+"x": "6e513228e56a"
+},
+{
+"w": "8",
+"t": "Calculating Mean, Median, and Mode for Grouped Laboratory Data",
+"k": "theoretical",
+"id": "214f085607c4",
+"x": "fd71c7263850"
+},
+{
+"w": "9",
+"t": "Calculating Range, Variance, and Standard Deviation",
+"k": "theoretical",
+"id": "c20f3ed9d844",
+"x": "62a98e36ec7c"
+},
+{
+"w": "10",
+"t": "Calculating the Coefficient of Variation and Comparing Laboratory Measurements",
+"k": "theoretical",
+"id": "d9590a125215",
+"x": "2444290061b3"
+},
+{
+"w": "11",
+"t": "Solving Probability Problems Using Medical Laboratory Examples",
+"k": "theoretical",
+"id": "c63ede60ec05",
+"x": "331140b85e5e"
+},
+{
+"w": "12",
+"t": "Applying Normal Distribution to Laboratory Test Measurements",
+"k": "theoretical",
+"id": "bf1d5bc9fa4a",
+"x": "c66fbb50559c"
+},
+{
+"w": "13",
+"t": "Operator overloading fundamentals.",
+"k": "theoretical",
+"id": "4da057232de4",
+"x": "76aec26c76e7"
+},
+{
+"w": "14",
+"t": "One-dimensional arrays.",
+"k": "theoretical",
+"id": "6bfc760c9256",
+"x": "8af6e65771f7"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "80dadcdec348",
+"x": "1c1dcaf2f062"
 }
 ]
 },
@@ -3684,6 +4349,118 @@
 ]
 },
 {
+"name": "اللغة العربية II",
+"nameEn": "",
+"code": "MHE00014",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "0bedf795-294b-59e4-a613-7807c6dfd925",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwthyrur0sbo&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "سورة يوسف",
+"k": "theoretical",
+"id": "10246ae60b71",
+"x": "e792b469a6da"
+},
+{
+"w": "2",
+"t": "الحديث النبوي الشريف إن الله يحب إذا عمل أحدكم عملاً أن يتقنه",
+"k": "theoretical",
+"id": "b5ed7efdd2b6",
+"x": "43f92d6f1e1c"
+},
+{
+"w": "3",
+"t": "أنشودة المطر لبدر شاكر السياب",
+"k": "theoretical",
+"id": "8d248fcf8c7e",
+"x": "a2a7ea60b022"
+},
+{
+"w": "4",
+"t": "قصيدة الشاعر محمد مهدي الجواهري",
+"k": "theoretical",
+"id": "31dd6d4769bd",
+"x": "09c21fedcd30"
+},
+{
+"w": "5",
+"t": "فنون النثر",
+"k": "theoretical",
+"id": "2025487aa3b3",
+"x": "9af94da0bda7"
+},
+{
+"w": "6",
+"t": "كتابة التاء",
+"k": "theoretical",
+"id": "58fe22110e3a",
+"x": "45ca176c500c"
+},
+{
+"w": "8",
+"t": "الفعل المضارع نصبه وجره",
+"k": "theoretical",
+"id": "3c936b293b8a",
+"x": "d66b6d7ae3d6"
+},
+{
+"w": "9",
+"t": "المنصوبات المفعول به والحال",
+"k": "theoretical",
+"id": "7d8822b90864",
+"x": "2e1c2635d993"
+},
+{
+"w": "10",
+"t": "العدد",
+"k": "theoretical",
+"id": "dd0aca0f3cc9",
+"x": "5f7eb50b1dbd"
+},
+{
+"w": "11",
+"t": "أحكام كتابة الضاد والظاء",
+"k": "theoretical",
+"id": "68f22259a882",
+"x": "ffab0706cdd0"
+},
+{
+"w": "12",
+"t": "البلاغة علم البديع والمحسنات اللفظية",
+"k": "theoretical",
+"id": "811ff81222b1",
+"x": "1dd027d6a48d"
+},
+{
+"w": "13",
+"t": "الألف المقصورة والممدودة",
+"k": "theoretical",
+"id": "b08080ce12bf",
+"x": "a7909af6983d"
+},
+{
+"w": "14",
+"t": "الأخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "a7004bc36921",
+"x": "a5bde92fc79d"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "97467e2efa47",
+"x": "b75b3e250853"
+}
+]
+},
+{
 "name": "Advanced Laboratory Techniques",
 "nameEn": "Advanced Laboratory Techniques",
 "code": "AHU15147",
@@ -4968,6 +5745,118 @@
 "k": "theoretical",
 "id": "6397d39ee5f9",
 "x": "2d790847bacd"
+}
+]
+},
+{
+"name": "Analytical Biostatistics",
+"nameEn": "Analytical Biostatistics",
+"code": "AHU15157",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "82de1e63-3818-5719-83e2-d5b4dbbef38c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwyovbrhd1t1&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Identifying Qualitative and Quantitative Variables in Laboratory Results",
+"k": "theoretical",
+"id": "c985a4f05b56",
+"x": "ee2843c3ef30"
+},
+{
+"w": "2",
+"t": "Organizing Raw Data and Constructing Statistical Tables",
+"k": "theoretical",
+"id": "6fdaccba8736",
+"x": "ccff7114a283"
+},
+{
+"w": "3",
+"t": "Calculating Class Limits, Boundaries, Widths, and Midpoints",
+"k": "theoretical",
+"id": "c7fe4868c06e",
+"x": "861ed957329f"
+},
+{
+"w": "4",
+"t": "Constructing Histograms, Bar Charts, Pie Charts, and Frequency Polygons",
+"k": "theoretical",
+"id": "f36dbcc95cf0",
+"x": "446a7fe65a97"
+},
+{
+"w": "5",
+"t": "Calculating Mean, Median, and Mode for Ungrouped Laboratory Data",
+"k": "theoretical",
+"id": "f1ececc2a003",
+"x": "51571a252aea"
+},
+{
+"w": "6",
+"t": "Calculating Mean, Median, and Mode for Grouped Laboratory Data",
+"k": "theoretical",
+"id": "3edfa2742456",
+"x": "06076127ea26"
+},
+{
+"w": "8",
+"t": "Calculating Range, Variance, and Standard Deviation",
+"k": "theoretical",
+"id": "b0b91e325064",
+"x": "69e0261ea7bb"
+},
+{
+"w": "9",
+"t": "Calculating the Coefficient of Variation and Comparing Laboratory Measurements",
+"k": "theoretical",
+"id": "af8f018ea1f5",
+"x": "9b93f59e57ee"
+},
+{
+"w": "10",
+"t": "Solving Probability Problems Using Medical Laboratory Examples",
+"k": "theoretical",
+"id": "c5b8f94ea0c7",
+"x": "6a9b82b1fee2"
+},
+{
+"w": "11",
+"t": "Applying Normal Distribution to Laboratory Test Measurements",
+"k": "theoretical",
+"id": "aa0f0c3afde0",
+"x": "50dda93e4fd9"
+},
+{
+"w": "12",
+"t": "Calculating Standard Errors and Confidence Intervals",
+"k": "theoretical",
+"id": "36ebfffbe49a",
+"x": "0bf9b09220be"
+},
+{
+"w": "13",
+"t": "Performing Basic Hypothesis Tests Using Laboratory Data",
+"k": "theoretical",
+"id": "7cc67849a7bb",
+"x": "b3de8a4e56e4"
+},
+{
+"w": "14",
+"t": "Correlation and Regression Analysis Using Microsoft Excel",
+"k": "theoretical",
+"id": "6ea6367390af",
+"x": "1ed7ca1d7c7a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "6b8f6e6a7e21",
+"x": "81e7ef7c783c"
 }
 ]
 },
@@ -7177,6 +8066,111 @@
 ]
 },
 {
+"name": "Research Methods",
+"nameEn": "Research Methods",
+"code": "AHU15168",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "0fe81916-37af-5394-b6f3-c2565316f446",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmw3x8rkvyp3z&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Principles of Research",
+"k": "theoretical",
+"id": "48c441841b85",
+"x": "df508aaf512e"
+},
+{
+"w": "2",
+"t": "Scientific Method",
+"k": "theoretical",
+"id": "48ace7471d90",
+"x": "ff4a345dffaa"
+},
+{
+"w": "3",
+"t": "Designing the Research Plan",
+"k": "theoretical",
+"id": "2a9c5a14d488",
+"x": "72a320ecdb14"
+},
+{
+"w": "4",
+"t": "The Research Process",
+"k": "theoretical",
+"id": "2cc6d83777cb",
+"x": "cabd46e6ca04"
+},
+{
+"w": "5",
+"t": "Classification of Research",
+"k": "theoretical",
+"id": "7973b9832739",
+"x": "545377e0cf46"
+},
+{
+"w": "6",
+"t": "Fundamental Research",
+"k": "theoretical",
+"id": "464ae6ea51a9",
+"x": "11f20a6660ce"
+},
+{
+"w": "8",
+"t": "Applied Research and Pilot Study",
+"k": "theoretical",
+"id": "5f8d39ffa0b4",
+"x": "46ae0fda329c"
+},
+{
+"w": "9",
+"t": "Clinical Trial Research",
+"k": "theoretical",
+"id": "c9305f71e2ff",
+"x": "95419e3820c3"
+},
+{
+"w": "10",
+"t": "Research Problem Formation",
+"k": "theoretical",
+"id": "105a72bbc226",
+"x": "ea664074ea3b"
+},
+{
+"w": "11",
+"t": "Proposal Writing (Protocol)",
+"k": "theoretical",
+"id": "bfb041f0b64f",
+"x": "fdb27f9824dc"
+},
+{
+"w": "12",
+"t": "Introduction and Aim of the Study",
+"k": "theoretical",
+"id": "31510ddf7b99",
+"x": "d7bfbea508dd"
+},
+{
+"w": "14",
+"t": "Results & Discussion & Conclusion and Recommendations",
+"k": "theoretical",
+"id": "171c7b20810f",
+"x": "53b6d17c2ddb"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "0dfc8cc7acc8",
+"x": "809d55839793"
+}
+]
+},
+{
 "name": "Antibiotic Resistance & Infection Control",
 "nameEn": "Antibiotic Resistance & Infection Control",
 "code": "AHU15176",
@@ -8076,6 +9070,118 @@
 "k": "theoretical",
 "id": "2c4375f6e378",
 "x": "a8c7721527bb"
+}
+]
+},
+{
+"name": "Stem Cell & Embryology",
+"nameEn": "Stem Cell & Embryology",
+"code": "AHU15173",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "65a9a295-784e-5edb-8275-55409b3cee66",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwnsvge1ajc2&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to stem cells, properties, potency, embryonic and adult stem cells",
+"k": "theoretical",
+"id": "5921fd18c4b2",
+"x": "929d89c93ce8"
+},
+{
+"w": "2",
+"t": "Cell division, aging, telomerase, differentiation, and epigenetics",
+"k": "theoretical",
+"id": "e81830053d33",
+"x": "20082c93b730"
+},
+{
+"w": "3",
+"t": "Epigenetics in stem cells and regulation of stem cell differentiation",
+"k": "theoretical",
+"id": "bc5b58d4200b",
+"x": "b9b7518870d5"
+},
+{
+"w": "4",
+"t": "Characterization, origins and types of stem cells, pluripotent and multipotent stem cells, genetic modification and lineage tracing",
+"k": "theoretical",
+"id": "af30c703aab0",
+"x": "c83ef4f1e424"
+},
+{
+"w": "5",
+"t": "Characterization, origins and types of stem cells, pluripotent and multipotent stem cells, genetic modification and lineage tracing",
+"k": "theoretical",
+"id": "4e78798a29b2",
+"x": "52ce5f475076"
+},
+{
+"w": "6",
+"t": "Cell differentiation and growth; stem cells in the body",
+"k": "theoretical",
+"id": "e1795b03e8bf",
+"x": "d496e9026dab"
+},
+{
+"w": "8",
+"t": "Gametogenesis: conversion of germ cells into male and female gametes",
+"k": "theoretical",
+"id": "79813e866c7f",
+"x": "590f198a2264"
+},
+{
+"w": "9",
+"t": "First week of development: ovulation to implantation",
+"k": "theoretical",
+"id": "a7d40707ca7a",
+"x": "832430596399"
+},
+{
+"w": "10",
+"t": "Second week of development: bilaminar germ disc",
+"k": "theoretical",
+"id": "211f5df299cd",
+"x": "562218cd4e80"
+},
+{
+"w": "11",
+"t": "Third week of development: trilaminar germ disc",
+"k": "theoretical",
+"id": "fa8d99d4066d",
+"x": "2c687e6aeaae"
+},
+{
+"w": "12",
+"t": "Third to eighth week: embryonic period",
+"k": "theoretical",
+"id": "b04aa218c4fc",
+"x": "8b78fbbb9715"
+},
+{
+"w": "13",
+"t": "Third month to birth: fetal development and placenta",
+"k": "theoretical",
+"id": "43cfdc30503a",
+"x": "edcb57a55594"
+},
+{
+"w": "14",
+"t": "Birth defects and prenatal diagnosis",
+"k": "theoretical",
+"id": "ebefe8494ebc",
+"x": "a31a56bdb7c4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "e44b70e50b33",
+"x": "1b0b567f6b8a"
 }
 ]
 }

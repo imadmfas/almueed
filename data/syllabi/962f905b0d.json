@@ -264,6 +264,237 @@
 ]
 },
 {
+"name": "Engineering Mechanics I",
+"nameEn": "Engineering Mechanics I",
+"code": "AHU21202",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "a3ead90d-3a94-5c8f-ad80-adad2b41edcd",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmux3b7yvznxa&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to engineering mechanics; scope and fundamental concepts; Newton’s laws; SI units and unit conversions; scalar and vector quantities.",
+"k": "theoretical",
+"id": "7c31575b0267",
+"x": "842e613b4067"
+},
+{
+"w": "2",
+"t": "Force vectors; parallelogram law; resolution of forces into rectangular components; composition of forces.",
+"k": "theoretical",
+"id": "acc89d84535d",
+"x": "7e51ff53aa46"
+},
+{
+"w": "3",
+"t": "Moment of a force about a point; sign convention; principle of moments; couples and moment of a couple.",
+"k": "theoretical",
+"id": "05d94e708d97",
+"x": "053f20d32891"
+},
+{
+"w": "4",
+"t": "Resultants of coplanar concurrent and parallel force systems; determination of magnitude and direction.",
+"k": "theoretical",
+"id": "ecf8e283d8cb",
+"x": "ed972db1853a"
+},
+{
+"w": "5",
+"t": "Resultants of general coplanar force systems; equivalent force-couple systems; determination of the line of action/location of the resultant.",
+"k": "theoretical",
+"id": "033fe8ab2004",
+"x": "c7d5118a08f6"
+},
+{
+"w": "6",
+"t": "Conditions of static equilibrium; introduction to free-body diagrams; identification of loads and support reactions.",
+"k": "theoretical",
+"id": "a735cbdcec0a",
+"x": "4c3f23cd6b25"
+},
+{
+"w": "7",
+"t": "Midterm examination",
+"k": "theoretical",
+"id": "0685ba6d1b0c",
+"x": "52a095cbf842"
+},
+{
+"w": "8",
+"t": "Equilibrium of coplanar concurrent force systems; application of the two-dimensional equations of equilibrium.",
+"k": "theoretical",
+"id": "65cb9255c215",
+"x": "0df1e3ab451b"
+},
+{
+"w": "9",
+"t": "Equilibrium of two-force and three-force members; support reactions and problem formulation using free-body diagrams.",
+"k": "theoretical",
+"id": "1cb39c9bf3be",
+"x": "03d8861f8b52"
+},
+{
+"w": "10",
+"t": "Equilibrium of rigid bodies subjected to non-concurrent coplanar forces; determination of unknown support reactions.",
+"k": "theoretical",
+"id": "0e45bed3b7dd",
+"x": "b02211fd69b9"
+},
+{
+"w": "11",
+"t": "Introduction to trusses; idealized assumptions; identification of zero-force members; analysis by the method of joints.",
+"k": "theoretical",
+"id": "3e8e41803be5",
+"x": "506a58af38c7"
+},
+{
+"w": "12",
+"t": "Analysis of statically determinate trusses using the method of joints; interpretation and checking of member-force results.",
+"k": "theoretical",
+"id": "cc93c477e391",
+"x": "845b5bccfb60"
+},
+{
+"w": "13",
+"t": "Analysis of trusses using the method of sections; introduction to frames and their idealization.",
+"k": "theoretical",
+"id": "b08660923e65",
+"x": "311ac9961adb"
+},
+{
+"w": "14",
+"t": "Analysis of basic frames using equilibrium principles; determination of forces in members and interpretation of results.",
+"k": "theoretical",
+"id": "0272b0d5564d",
+"x": "28487cb9c59a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "8cde3c8b55f6",
+"x": "bb52a4d85bf7"
+}
+]
+},
+{
+"name": "Statistics I",
+"nameEn": "Statistics I",
+"code": "AHU21205",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "d7a8b8a8-b9c2-54ee-a4d6-fc97076766d0",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvs8s3bo2yuw&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General introduction in engineering statistics",
+"k": "theoretical",
+"id": "a2816c82910e",
+"x": "8b8892548810"
+},
+{
+"w": "2",
+"t": "Data presentation, presentation",
+"k": "theoretical",
+"id": "fee8910d5cf7",
+"x": "97b58e14dafe"
+},
+{
+"w": "3",
+"t": "Measurements of centralization, measurement of dispersion and disparity, absolute dispersion (for disaggregated and unspecified data)",
+"k": "theoretical",
+"id": "9cc412265102",
+"x": "5caf0f5e58fb"
+},
+{
+"w": "4",
+"t": "Potential: basic concepts of the theory of probabilities",
+"k": "theoretical",
+"id": "6bac9b295222",
+"x": "c8f463b99a3d"
+},
+{
+"w": "5",
+"t": "Rule of probabilities: additional rule",
+"k": "theoretical",
+"id": "0bdffcec21b9",
+"x": "459ed93aa0af"
+},
+{
+"w": "6",
+"t": "Strike base, two events (independent events and subversive events)",
+"k": "theoretical",
+"id": "bf186cca1bc2",
+"x": "8b73ad27131c"
+},
+{
+"w": "8",
+"t": "Police probability and characteristics.",
+"k": "theoretical",
+"id": "41a93ca7dbdd",
+"x": "e147a9d260f4"
+},
+{
+"w": "9",
+"t": "Separate distributions of probabilities (modern distribution, Boisson distribution).",
+"k": "theoretical",
+"id": "6b908e85b1e5",
+"x": "7ce83ac5a7e8"
+},
+{
+"w": "10",
+"t": "Testing hypotheses: types of errors in the test of hypotheses.",
+"k": "theoretical",
+"id": "76d5f055121c",
+"x": "485e554a429b"
+},
+{
+"w": "11",
+"t": "Testing the hypothesis for two averages with different knowledge society",
+"k": "theoretical",
+"id": "2a8f07ee23b5",
+"x": "6947e6d7e68e"
+},
+{
+"w": "12",
+"t": "test t, test the average with the disparity of an unknown society using telecommunication statistics and the period of trust",
+"k": "theoretical",
+"id": "88030777e4a3",
+"x": "c9a2f515932a"
+},
+{
+"w": "13",
+"t": "F TEST, APPLICATIONS",
+"k": "theoretical",
+"id": "701827d953d4",
+"x": "238446abd77d"
+},
+{
+"w": "14",
+"t": "K2 test, applications",
+"k": "theoretical",
+"id": "fea63485b693",
+"x": "7fe0f263d2a0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "5f90d30160f3",
+"x": "900856ede195"
+}
+]
+},
+{
 "name": "الجيولوجيا",
 "nameEn": "Geology",
 "code": "AHU21204",
@@ -519,6 +750,230 @@
 {
 "id": "engineering-geology",
 "title": "الجيولوجيا الهندسية"
+}
+]
+},
+{
+"name": "الديمقراطية وحقوق الانسان",
+"nameEn": "",
+"code": "MHE00002",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "05cb467c-7387-5f8f-8d71-01df97c7f6f7",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvtkas2s2sk2&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "الاعتراف بحقوق الإنسان والآليات الوطنية والإجرائية لتنفيذها",
+"k": "theoretical",
+"id": "51f8e17abc79",
+"x": "92730fc8b3f6"
+},
+{
+"w": "2",
+"t": "مفهوم الشرعية الدولية لحقوق الإنسان وحقوق المرأة والأقليات والأشخاص ذوي الإعاقة في الاتفاقيات الدولية",
+"k": "theoretical",
+"id": "5febd13f72a0",
+"x": "c2638997b1ff"
+},
+{
+"w": "3",
+"t": "الآليات والإجراءات الوطنية لإعمال حقوق محددة أو جماعية ومكافحة الانتهاكات الجسيمة لحقوق الإنسان",
+"k": "theoretical",
+"id": "761c977acbbd",
+"x": "89f34d040935"
+},
+{
+"w": "4",
+"t": "مكافحة الانتهاكات الجسيمة لحقوق الإنسان وحماية حقوق الإنسان في النزاعات",
+"k": "theoretical",
+"id": "56e398cf828d",
+"x": "afd2612ee45a"
+},
+{
+"w": "5",
+"t": "تطوير الطلاب فهم حقوق الإنسان يتطلب استكشاف جوهر الكرامة الإنسانية وأبعادها القانونية والأخلاقية. وتبدأ الرحلة بالمبادئ العالمية التي أرساها القانون الدولي لحقوق الإنسان، ثم تنحو إلى جذور عميقة لهذه الحقوق في إطار تراثنا الإسلامي العظيم، وتدرس كيف تكرسها التقاليد الإسلامية.",
+"k": "theoretical",
+"id": "df015b8ce43a",
+"x": "94187bbb604d"
+},
+{
+"w": "6",
+"t": "الآليات الدولية والإقليمية لحماية حقوق الإنسان، ووسائل المساءلة، والتحديات التي تواجه حقوق الإنسان.",
+"k": "theoretical",
+"id": "19be14ae1ac8",
+"x": "09b48ea05f5e"
+},
+{
+"w": "8",
+"t": "المفاهيم التاريخية لظهور الديمقراطية وأساسها، وتنمية الديمقراطية وترابطها في العصر الحديث.",
+"k": "theoretical",
+"id": "e3a423dd4dcc",
+"x": "c9b69c5fd65b"
+},
+{
+"w": "9",
+"t": "الديمقراطية في القرن العشرين: بين الشمول ونباتات التوسع العالمي في الديمقراطية وتطورها في السياقات المعاصرة",
+"k": "theoretical",
+"id": "cd11b509cf95",
+"x": "546354b94fc1"
+},
+{
+"w": "10",
+"t": "السلام والديمقراطية، والفصل بين السلطات ومبادئ الحكم الديمقراطي.",
+"k": "theoretical",
+"id": "cd37a3b0eae2",
+"x": "ec4511427313"
+},
+{
+"w": "11",
+"t": "العلاقة بين الديمقراطية والحريات العامة: ضمانات وتنظيم الحقوق والحريات في نظام ديمقراطي.",
+"k": "theoretical",
+"id": "5318714d32e5",
+"x": "886d0745959f"
+},
+{
+"w": "12",
+"t": "النظم الديمقراطية المقارنة",
+"k": "theoretical",
+"id": "2da5d29a1a57",
+"x": "6c74c391fb04"
+},
+{
+"w": "13",
+"t": "الديمقراطية في العالم النامي: التحديات والنماذج العملية",
+"k": "theoretical",
+"id": "2bd78fa938a3",
+"x": "f92888b651b5"
+},
+{
+"w": "14",
+"t": "التحول الرقمي في الممارسة الديمقراطية (الديمقراطية الرقمية): التجربة الديمقراطية في العراق بعد عام 2003.",
+"k": "theoretical",
+"id": "9965d35f0d4a",
+"x": "ccf75f06cd82"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "e2c2a25c12c6",
+"x": "0b1c941867a9"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English Language I",
+"code": "MHE00003",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "6ae4e887-b66a-5e5d-a0f1-68ab9e71175c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvewvbwu0ufr&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to English Language Learning; greetings, introductions, and classroom language",
+"k": "theoretical",
+"id": "f56f55a9106a",
+"x": "22ca6a509946"
+},
+{
+"w": "2",
+"t": "Basic vocabulary, parts of speech, and word formation",
+"k": "theoretical",
+"id": "6dca7094843d",
+"x": "89a9e7233f6c"
+},
+{
+"w": "3",
+"t": "Everyday English Vocabulary and Communication",
+"k": "theoretical",
+"id": "40546a403618",
+"x": "969c1d29a731"
+},
+{
+"w": "4",
+"t": "Numbers, Measurements, and Units in Engineering",
+"k": "theoretical",
+"id": "b6b1d4a25974",
+"x": "6f3510eb9e03"
+},
+{
+"w": "5",
+"t": "Geometric Shapes, Lines, Angles, and Dimensions",
+"k": "theoretical",
+"id": "662627250805",
+"x": "70a5ccf5d325"
+},
+{
+"w": "6",
+"t": "Basic Mathematical and Engineering Terminology",
+"k": "theoretical",
+"id": "4470a3caf8b9",
+"x": "d98c5b643e71"
+},
+{
+"w": "8",
+"t": "Describing Objects, Structures, and Materials",
+"k": "theoretical",
+"id": "4a5e37b4b3e1",
+"x": "76e8fad14bf9"
+},
+{
+"w": "9",
+"t": "Introduction to Civil Engineering and Its Main Branches",
+"k": "theoretical",
+"id": "9e509ab5692b",
+"x": "1f790f2d91dc"
+},
+{
+"w": "10",
+"t": "Basic Construction Materials: Concrete, Steel, Bricks, and Timber",
+"k": "theoretical",
+"id": "5d52a6b165f4",
+"x": "8295f79716cf"
+},
+{
+"w": "11",
+"t": "Common Construction Tools, Equipment, and Safety Vocabulary",
+"k": "theoretical",
+"id": "84b97d20fe3a",
+"x": "59ae5a3f5698"
+},
+{
+"w": "12",
+"t": "Reading Comprehension: Simple Texts about Civil Engineering",
+"k": "theoretical",
+"id": "3729aa38ff1d",
+"x": "54117ea7fbe9"
+},
+{
+"w": "13",
+"t": "Writing Descriptive Paragraphs about Structures and Materials",
+"k": "theoretical",
+"id": "f55618323775",
+"x": "857cdda3c533"
+},
+{
+"w": "14",
+"t": "Giving Instructions and Delivering Short Engineering Presentations",
+"k": "theoretical",
+"id": "987f4b74943c",
+"x": "4736840bb557"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "ea94b6901504",
+"x": "38ee97ccb2d4"
 }
 ]
 },
@@ -795,6 +1250,118 @@
 ]
 },
 {
+"name": "Electrical Engineering",
+"nameEn": "Electrical Engineering",
+"code": "AHU21214",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "9a0f4670-c6a6-5b13-ad23-e2ce4514a7bb",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwnvir65yzu7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Basic Concept & Units: Electricity & atomic structure of substance, current and current density, current flow, electric circuit, E.M. F& potential difference",
+"k": "theoretical",
+"id": "aa69e2188a54",
+"x": "90d6d8fb0c47"
+},
+{
+"w": "2",
+"t": "International System of Units, abbreviation for multiples & sub-multiples, quantities derived from SI units, units of force-energy-torque and power, relation between energy and heat, electric units, efficiency & percentage efficiency, electromechanical equivalent of element",
+"k": "theoretical",
+"id": "d071e4c244d6",
+"x": "fbd6e9e55e19"
+},
+{
+"w": "3",
+"t": "Ohm’s law, resistivity & conductivity",
+"k": "theoretical",
+"id": "345468558399",
+"x": "67d330c5f6cf"
+},
+{
+"w": "4",
+"t": "temperature effect, internal resistance of a source, open circuit & short circuit",
+"k": "theoretical",
+"id": "1922a4ae72e3",
+"x": "e4c8044e376d"
+},
+{
+"w": "5",
+"t": "equivalent resistance: Series-parallel-circulating current method-floating source method & grouping of E.M.F. sources, double subscript",
+"k": "theoretical",
+"id": "d1229fd39ef8",
+"x": "f8439e762b7a"
+},
+{
+"w": "6",
+"t": "Power calculation in a D.C. circuit",
+"k": "theoretical",
+"id": "0870f28f5335",
+"x": "96d64785408a"
+},
+{
+"w": "8",
+"t": "Energy calculation in a D.C. circuit",
+"k": "theoretical",
+"id": "d279915625a1",
+"x": "5738769bebad"
+},
+{
+"w": "9",
+"t": "General rules for the prevention of electric shock",
+"k": "theoretical",
+"id": "b1d82cc4b86e",
+"x": "1fb2c92172eb"
+},
+{
+"w": "10",
+"t": "Grounding resistor calculation",
+"k": "theoretical",
+"id": "3d29361b9e81",
+"x": "2a213f69c9ec"
+},
+{
+"w": "11",
+"t": "Grounding installation for houses and buildings",
+"k": "theoretical",
+"id": "61e422aa7ffa",
+"x": "0e11eb4a5641"
+},
+{
+"w": "12",
+"t": "Protection and prevention from electric lightning",
+"k": "theoretical",
+"id": "9c7ed083c73f",
+"x": "75c5fb6ef10c"
+},
+{
+"w": "13",
+"t": "Distribution of electrical appliances and equipment within residential buildings",
+"k": "theoretical",
+"id": "b48378349a73",
+"x": "550b3bdbffed"
+},
+{
+"w": "14",
+"t": "Conducting inspections of electrical devices",
+"k": "theoretical",
+"id": "bbe9aefabe49",
+"x": "d0babfb4b716"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "bba9338bb8a7",
+"x": "f7553eb4496a"
+}
+]
+},
+{
 "name": "Engineering Drawing II",
 "nameEn": "Engineering Drawing II",
 "code": "AHU21213",
@@ -1045,6 +1612,230 @@
 {
 "id": "engineering-drawing-autocad",
 "title": "الرسم الهندسي والأوتوكاد"
+}
+]
+},
+{
+"name": "Engineering Mechanics II",
+"nameEn": "Engineering Mechanics II",
+"code": "AHU21212",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "9eabba68-5a15-56cc-a281-42fbc3b37a01",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuxzt67pkb69&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction, Basic concepts, Reviewing for Engineering Mechanics-I with application examples",
+"k": "theoretical",
+"id": "7ce3a92124fd",
+"x": "7bd7b615010b"
+},
+{
+"w": "2",
+"t": "Concepts of friction (definitions and application examples)",
+"k": "theoretical",
+"id": "11e179b61650",
+"x": "b727a157e8ec"
+},
+{
+"w": "3",
+"t": "Problems",
+"k": "theoretical",
+"id": "9af414c97bda",
+"x": "14caccefaeb5"
+},
+{
+"w": "4",
+"t": "Concept of centroids and center of gravities",
+"k": "theoretical",
+"id": "2fcc882b6803",
+"x": "bcd5ba5e608f"
+},
+{
+"w": "5",
+"t": "Centroid by integration",
+"k": "theoretical",
+"id": "6b78e5d87904",
+"x": "c934dab89064"
+},
+{
+"w": "6",
+"t": "Centroids for combined areas and Problems",
+"k": "theoretical",
+"id": "7cb0e298fece",
+"x": "eaac4777b683"
+},
+{
+"w": "8",
+"t": "Concept of Moment of Inertia",
+"k": "theoretical",
+"id": "d615451bb829",
+"x": "af97f8b17f01"
+},
+{
+"w": "9",
+"t": "Moment of inertia for combined areas",
+"k": "theoretical",
+"id": "d6d13e6f49cc",
+"x": "4344902fafab"
+},
+{
+"w": "10",
+"t": "Product of inertia of an area",
+"k": "theoretical",
+"id": "ca1fa5961fb1",
+"x": "e7ce454740bb"
+},
+{
+"w": "11",
+"t": "Problems",
+"k": "theoretical",
+"id": "a0adeba2ee3d",
+"x": "8de5cc192340"
+},
+{
+"w": "12",
+"t": "Moment of inertia for an area about inclined axes",
+"k": "theoretical",
+"id": "219d9f70683e",
+"x": "1d2a37b5492f"
+},
+{
+"w": "13",
+"t": "Problems",
+"k": "theoretical",
+"id": "7b3c40065120",
+"x": "93e3cffa5fbe"
+},
+{
+"w": "14",
+"t": "Introduction to dynamic (basics, definitions, and concepts of projectiles)",
+"k": "theoretical",
+"id": "257f53f1f306",
+"x": "92ede8852a55"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "85b86a470474",
+"x": "244f9f916287"
+}
+]
+},
+{
+"name": "Statistics II",
+"nameEn": "Statistics II",
+"code": "AHU21215",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "db00b8c2-c611-5100-834f-7cb5dd219223",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwomspssxhxh&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Continuous Probability Distributions (normal distribution),",
+"k": "theoretical",
+"id": "26fdc8e034d6",
+"x": "8a6593b1a2cb"
+},
+{
+"w": "2",
+"t": "Rules to obtain the probabllity under the Normal distribution",
+"k": "theoretical",
+"id": "86cbdeb28795",
+"x": "ddfc849237ef"
+},
+{
+"w": "3",
+"t": "normally distributed population with known and unknown mean and variance",
+"k": "theoretical",
+"id": "4fa1d760befb",
+"x": "8aa1b4c37bde"
+},
+{
+"w": "4",
+"t": "Test of hypothesis: Types of errors in hypothesis testing",
+"k": "theoretical",
+"id": "536f15ec888c",
+"x": "94a5e049eb9e"
+},
+{
+"w": "5",
+"t": "Hypothesis Test of Two Means with Known population Variance",
+"k": "theoretical",
+"id": "1c33439b61c9",
+"x": "97376cf36a34"
+},
+{
+"w": "6",
+"t": "Hypothesis Test of Two Means with unknown popu ation Variance",
+"k": "theoretical",
+"id": "cefa2b10a008",
+"x": "16af0abbc765"
+},
+{
+"w": "8",
+"t": "t- test",
+"k": "theoretical",
+"id": "bdef63a52592",
+"x": "d66dbfd58e92"
+},
+{
+"w": "9",
+"t": "Test of the Mean with known Population Variance using t test",
+"k": "theoretical",
+"id": "1d8647c67147",
+"x": "d96b0ddb56ae"
+},
+{
+"w": "10",
+"t": "Test of the mean with unknown popul ations variance using t test,applications",
+"k": "theoretical",
+"id": "ba2c2140ce33",
+"x": "2869ccad8ba0"
+},
+{
+"w": "11",
+"t": "Test of hypothesis: Types of errors in hypothesis testing. The steps of the hypothesis test",
+"k": "theoretical",
+"id": "9251180bb484",
+"x": "7f4d337f2a4f"
+},
+{
+"w": "12",
+"t": "F--test",
+"k": "theoretical",
+"id": "82a6b8c76485",
+"x": "0cd26a990abd"
+},
+{
+"w": "13",
+"t": "F-test. applications",
+"k": "theoretical",
+"id": "311591a703a8",
+"x": "84e982c96453"
+},
+{
+"w": "14",
+"t": "x*-test. applications",
+"k": "theoretical",
+"id": "0f380046b943",
+"x": "2efb9f10daa7"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "9cc5266b74af",
+"x": "fb52c7fc37e6"
 }
 ]
 },
@@ -1517,6 +2308,118 @@
 ]
 },
 {
+"name": "Engineering Mathematics I",
+"nameEn": "Engineering Mathematics I",
+"code": "AHU21221",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "31f253ca-6e51-5507-af57-dd655a1e4ca5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuy71jg5jh0c&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Partial Derivative.",
+"k": "theoretical",
+"id": "a58c02b3b7bc",
+"x": "8f5ef5afe6a8"
+},
+{
+"w": "2",
+"t": "Second Order Partial Derivative, Higher Order Partial Derivative",
+"k": "theoretical",
+"id": "afa3cd5d9ce8",
+"x": "c25385e5caeb"
+},
+{
+"w": "3",
+"t": "Chain Rule,",
+"k": "theoretical",
+"id": "4d1f67258009",
+"x": "8b7dfcaeb37f"
+},
+{
+"w": "4",
+"t": "Maximum and Minimum & Saddle Point",
+"k": "theoretical",
+"id": "cfa23dbd3427",
+"x": "a53fa3edcbfe"
+},
+{
+"w": "5",
+"t": "Lagrange Multipliers",
+"k": "theoretical",
+"id": "47ea85a19e33",
+"x": "de8d5c519308"
+},
+{
+"w": "6",
+"t": "Introduction to Multiple Integration",
+"k": "theoretical",
+"id": "8562e3b9148f",
+"x": "102018f6064d"
+},
+{
+"w": "8",
+"t": "Multiple Integrals, Double and Iterated Integrals over Rectangles",
+"k": "theoretical",
+"id": "b9b506be4b63",
+"x": "7bed10cc138c"
+},
+{
+"w": "9",
+"t": "Double Integrals over General Regions, Area by Double Integration",
+"k": "theoretical",
+"id": "232da2ae3f86",
+"x": "dd26e3ff5881"
+},
+{
+"w": "10",
+"t": "Double Integrals in Polar Form",
+"k": "theoretical",
+"id": "9d98556369e1",
+"x": "33349887b7bb"
+},
+{
+"w": "11",
+"t": "Introduction to Hyperbolic Functions. Identities of Hyperbolic Functions. Graphs of Hyperbolic Functions",
+"k": "theoretical",
+"id": "91104e717a15",
+"x": "16044c40ec32"
+},
+{
+"w": "12",
+"t": "Derivative and Integral of hyperbolic Functions Graphs of Inverse Hyperbolic Functions. Identities of Inverse Hyperbolic Functions",
+"k": "theoretical",
+"id": "7a9918b4746d",
+"x": "4524a5f64a5b"
+},
+{
+"w": "13",
+"t": "Derivative of Inverse Hyperbolic Functions. The integral of Inverse Hyperbolic Functions. Relationship between Inverse Hyperbolic Functions and Logarithm Formula",
+"k": "theoretical",
+"id": "9eb08fc4e5a6",
+"x": "e64b9808b13e"
+},
+{
+"w": "14",
+"t": "Application of Hyperbolic Functions: Catenary",
+"k": "theoretical",
+"id": "9078d74b672c",
+"x": "ee627dc19953"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f7a5d8b1c175",
+"x": "5ce7b62dda43"
+}
+]
+},
+{
 "name": "Engineering Surveying I",
 "nameEn": "Engineering Surveying I",
 "code": "AHU21225",
@@ -1709,6 +2612,230 @@
 ]
 },
 {
+"name": "جرائم حزب البعث",
+"nameEn": "",
+"code": "MHE00001",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "c5505067-9e27-5728-b9ef-4d364f19246a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgbkln42x85&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "مفهوم الجرائم",
+"k": "theoretical",
+"id": "b114cce6d0c8",
+"x": "66c61a4b45a4"
+},
+{
+"w": "2",
+"t": "المقررات الصادرة عن المحكمة الجنائية",
+"k": "theoretical",
+"id": "960f48bf8634",
+"x": "5bd5bc874864"
+},
+{
+"w": "3",
+"t": "الجرائم النفسية أبرز انتهاكات النظام السابقة",
+"k": "theoretical",
+"id": "d08c42eba419",
+"x": "e2ef717034c6"
+},
+{
+"w": "4",
+"t": "الجرائم الاجتماعية",
+"k": "theoretical",
+"id": "b2979ce92e6a",
+"x": "25be451c80ad"
+},
+{
+"w": "5",
+"t": "موقف نظام باث من الدين",
+"k": "theoretical",
+"id": "32ff59ae6279",
+"x": "dca8cb0cb30b"
+},
+{
+"w": "6",
+"t": "انتهاكات القوانين",
+"k": "theoretical",
+"id": "7a91faaf2906",
+"x": "43d2c7e51bfe"
+},
+{
+"w": "8",
+"t": "الانتهاكات السياسية والجيش",
+"k": "theoretical",
+"id": "e77d8f74448d",
+"x": "238dd67cb38f"
+},
+{
+"w": "9",
+"t": "التلوث العسكري",
+"k": "theoretical",
+"id": "1fe4cb29e097",
+"x": "a28e75ab1561"
+},
+{
+"w": "10",
+"t": "تجفيف المرشات",
+"k": "theoretical",
+"id": "a0d5faca2d8f",
+"x": "956e629bde89"
+},
+{
+"w": "11",
+"t": "بذور الحفر",
+"k": "theoretical",
+"id": "91ea27439d64",
+"x": "50ffdfdc2a5d"
+},
+{
+"w": "12",
+"t": "قبور جماعية.",
+"k": "theoretical",
+"id": "d63b136b9a47",
+"x": "76d4289e2612"
+},
+{
+"w": "13",
+"t": "إنتفاضة شعبية",
+"k": "theoretical",
+"id": "fdef52079962",
+"x": "24cd09c77f35"
+},
+{
+"w": "14",
+"t": "التصنيف المزمن للثديين",
+"k": "theoretical",
+"id": "65d89545bcf2",
+"x": "2e383f6e4aac"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "756265859237",
+"x": "0a9cc1b056d5"
+}
+]
+},
+{
+"name": "Building Construction and Damages Assessment",
+"nameEn": "Building Construction and Damages Assessment",
+"code": "AHU21236",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "2dd6df54-c51a-5ee4-8e57-b10d22b6111c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwt5jryfsecz&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Identification of building components using construction drawings",
+"k": "theoretical",
+"id": "6ab29fed8269",
+"x": "c8903c9f6a11"
+},
+{
+"w": "2",
+"t": "Reading and interpreting basic building plans and sections",
+"k": "theoretical",
+"id": "b638b77cf728",
+"x": "a78191cbd662"
+},
+{
+"w": "3",
+"t": "Identification of different foundation types",
+"k": "theoretical",
+"id": "55e105556fd7",
+"x": "c58ab4a90a19"
+},
+{
+"w": "4",
+"t": "Drawing and labelling foundation sections",
+"k": "theoretical",
+"id": "22270e89269d",
+"x": "aba79d5b2963"
+},
+{
+"w": "5",
+"t": "Drawing the plan and section of an isolated footing",
+"k": "theoretical",
+"id": "acd14dcd624c",
+"x": "fa1a2ddbdf31"
+},
+{
+"w": "6",
+"t": "Preparation of a basic construction sequence for isolated footings",
+"k": "theoretical",
+"id": "856f34a42f14",
+"x": "79e33c7dca8e"
+},
+{
+"w": "8",
+"t": "Observation of earth filling and compaction procedures",
+"k": "theoretical",
+"id": "4a7c72129b44",
+"x": "1a6355c6071d"
+},
+{
+"w": "9",
+"t": "Identification of concrete placement equipment and procedures",
+"k": "theoretical",
+"id": "922573fa51a2",
+"x": "cea87a2500b6"
+},
+{
+"w": "10",
+"t": "Analysis of precautions for concrete pouring in hot weather",
+"k": "theoretical",
+"id": "e237a5d31f4a",
+"x": "5ea3b29c5e8e"
+},
+{
+"w": "11",
+"t": "Analysis of precautions for concrete pouring in cold weather",
+"k": "theoretical",
+"id": "765c1d177c63",
+"x": "7a766b54ddb0"
+},
+{
+"w": "12",
+"t": "Identification of common building defects from photographs",
+"k": "theoretical",
+"id": "77c3d990200e",
+"x": "ee6c1ea6a8bc"
+},
+{
+"w": "13",
+"t": "Classification of cracks and other visible building defects",
+"k": "theoretical",
+"id": "ee49a2356e1f",
+"x": "d37f6f8daa68"
+},
+{
+"w": "14",
+"t": "Preparation of a preliminary building damage inspection sheet",
+"k": "theoretical",
+"id": "b7b019db2fe2",
+"x": "4588253fe581"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c96892f144dd",
+"x": "28a76e479ced"
+}
+]
+},
+{
 "name": "Concrete Technology II",
 "nameEn": "Concrete Technology II",
 "code": "AHU21234",
@@ -1880,6 +3007,118 @@
 "k": "theoretical",
 "id": "afeaa4babe96",
 "x": "9a3ab024ac2b"
+}
+]
+},
+{
+"name": "Engineering Mathmatics II",
+"nameEn": "Engineering Mathmatics II",
+"code": "AHU21231",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "9f48921f-5b6e-5eea-acb3-8c8aa6ad18c0",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwpin8s54mkd&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Three-Dimensional Coordinate Systems, The Distance Between two points Vectors, Component Form, Vector Algebra Operations, Properties of Vector Operations, Midpoint of a Line Segment",
+"k": "theoretical",
+"id": "abcf27fa265d",
+"x": "9857260179b3"
+},
+{
+"w": "2",
+"t": "The Dot Product, Angle Between Vectors. The Angle Between Two Nonzero Vectors u and v, Orthogonal Vectors, Dot Product Properties and Vector Projections.",
+"k": "theoretical",
+"id": "c5320524860b",
+"x": "6737c2919f51"
+},
+{
+"w": "3",
+"t": "The Cross Product, The Cross Product of Two Vectors in Space, Parallel Vectors Properties of the Cross Product, Area of a Parallelogram, Calculating the Cross Product as a Determinant",
+"k": "theoretical",
+"id": "c3880b437465",
+"x": "ac5da972ac33"
+},
+{
+"w": "4",
+"t": "Lines and levels in space.",
+"k": "theoretical",
+"id": "4382a6abedbb",
+"x": "232bf8633de0"
+},
+{
+"w": "5",
+"t": "Line equation.",
+"k": "theoretical",
+"id": "97e799e61d14",
+"x": "e70a3690384c"
+},
+{
+"w": "6",
+"t": "Barometer equations, distance from point to line in space.",
+"k": "theoretical",
+"id": "6aca7bffd12e",
+"x": "113a78b9d81d"
+},
+{
+"w": "8",
+"t": "Space level equivalence, level equivalence, intersectional lines, distance from point to level, corners between levels.",
+"k": "theoretical",
+"id": "80974cc6247f",
+"x": "fc4eec7680bc"
+},
+{
+"w": "9",
+"t": "Differential equations: definition, classification, grade and degree.",
+"k": "theoretical",
+"id": "b287f06dd603",
+"x": "75ea4c649f1b"
+},
+{
+"w": "10",
+"t": "Transforming differential equilibrium and its plan, generating differential equations.",
+"k": "theoretical",
+"id": "c9c1c49face8",
+"x": "a0f7429f51e9"
+},
+{
+"w": "11",
+"t": "First and first-class differential equations using the separation method.",
+"k": "theoretical",
+"id": "20a28a4c3810",
+"x": "84dfb3550971"
+},
+{
+"w": "12",
+"t": "First and first-class differential equations using the written and non-written differential formula method.",
+"k": "theoretical",
+"id": "48a0bba1bc8f",
+"x": "b0b3d642995a"
+},
+{
+"w": "13",
+"t": "First- and first-class differential equations using the full and incomplete differential formula method.",
+"k": "theoretical",
+"id": "3c89bbc445a0",
+"x": "5042621360de"
+},
+{
+"w": "14",
+"t": "second degree differential equations for x missing, y missing.",
+"k": "theoretical",
+"id": "46a81aa7df32",
+"x": "439574fe3675"
+},
+{
+"w": "15",
+"t": "Preparatory week before final exam",
+"k": "theoretical",
+"id": "ae86554dc5a4",
+"x": "714ba41e00b7"
 }
 ]
 },
@@ -2080,6 +3319,230 @@
 {
 "id": "surveying",
 "title": "المساحة"
+}
+]
+},
+{
+"name": "Mechanics of Materials II",
+"nameEn": "Mechanics of Materials II",
+"code": "AHU21232",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "0c5c21ed-f746-5d0e-b66b-ffcbbb4f7326",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuwuv5u4vg6c&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction; Shear on the Horizontal Face of a Beam Element; Example 6.01 & Determination of the Shearing Stress in a Beam; Shearing Stresses xy in Common Types of Beams; Sample Problems 6.1, 6.2",
+"k": "theoretical",
+"id": "bb228b32a68c",
+"x": "f577f00172f5"
+},
+{
+"w": "2",
+"t": "Longitudinal Shear on a Beam Element of Arbitrary Shape; Example 6.04; Shearing Stresses in Thin-Walled Members; Sample Problems 6.3, 6.4, 6.5 & Introduction; Transformation of Plane Stress; Principal Stresses: Maximum Shearing Stress; Example 7.01; Sample Problem 7.1",
+"k": "theoretical",
+"id": "4cb736064291",
+"x": "7f6db39e3e93"
+},
+{
+"w": "3",
+"t": "Mohr’s Circle for Plane Stress; Example 7.02; Sample Problem 7.2 & General State of Stress; Yield Criteria for Ductile Materials Under Plane Stress; Fracture Criteria for Brittle Materials Under Plane Stress; Sample Problem 7.4",
+"k": "theoretical",
+"id": "6ff9afd323d8",
+"x": "01acdd139fd0"
+},
+{
+"w": "4",
+"t": "Stresses in Thin-Walled Pressure Vessels; Sample Problem 7.5; Transformation of Plane Strain & Mohr’s Circle for Plane Strain; Example 7.04; Sample Problem 7.6",
+"k": "theoretical",
+"id": "a27e99120ec9",
+"x": "e71844d9cb2d"
+},
+{
+"w": "5",
+"t": "Introduction; Principle Stresses in a Beam; Sample Problem 8.1; Sample Problem 8.2 & Design of Transmission Shafts; Sample Problem 8.3",
+"k": "theoretical",
+"id": "adf8c2c82d0d",
+"x": "788c11183c43"
+},
+{
+"w": "6",
+"t": "Stresses Under Combined Loadings; Sample Problem 8.5 & Introduction; Deformation of a Beam Under Transverse Loading; Double - Integration Method; Differential Equation of the Elastic Curve; Examples 9.01, 9.02, 9.03",
+"k": "theoretical",
+"id": "099b304153c0",
+"x": "dd7ca40a3861"
+},
+{
+"w": "8",
+"t": "Direct Determination of the Elastic Curve From the Load Distribution; Example 9.04 & Statically Indeterminate Beams; Example 9.05; Sample Problem 9.1; Sample Problem 9.3",
+"k": "theoretical",
+"id": "3a176124ed45",
+"x": "4cfa11cd030b"
+},
+{
+"w": "9",
+"t": "Method of Superposition; Example 9.07; Sample Problem 9.7 & Application of Superposition to Statically Indeterminate Beams; Sample Problem 9.8",
+"k": "theoretical",
+"id": "fe3a570e4a75",
+"x": "78cdce973492"
+},
+{
+"w": "10",
+"t": "Moment-Area Theorems; Application to Cantilever Beams and Beams With Symmetric Loadings; Example 9.09",
+"k": "theoretical",
+"id": "02e4a2a01bf9",
+"x": "cc209c36ce7b"
+},
+{
+"w": "11",
+"t": "Bending Moment Diagrams by Parts; Example 9.10; Sample Problem 9.11 & Application of Moment-Area Theorems to Beams With Unsymmetric Loadings; Example 9.12; Maximum Deflection; Example 9.13",
+"k": "theoretical",
+"id": "2490f401fa31",
+"x": "b9f5bf65326a"
+},
+{
+"w": "12",
+"t": "Use of Moment-Area Theorems With Statically Indeterminate Beams; Example 9.14; Sample Problem 9.13 & Introduction; Stability of Structures; Euler’s Formula for Pin-Ended Columns; Example 10.01",
+"k": "theoretical",
+"id": "82041a76b7ff",
+"x": "bbda64df1759"
+},
+{
+"w": "13",
+"t": "Extension of Euler’s Formula to Columns with Other End Conditions; Sample Problem 10.1 & Eccentric Loading; The Secant Formula; Sample Problem 10.2",
+"k": "theoretical",
+"id": "135d4cf108c7",
+"x": "a557223e1404"
+},
+{
+"w": "14",
+"t": "Design of Columns under Centric Load; Example 10.02; Sample Problems 10.3, 10.4 & Design of Columns under an Eccentric Load; Example 10.04/10.05; Sample Problems 10.5, 10.6, 10.7",
+"k": "theoretical",
+"id": "4108a3419871",
+"x": "ec911b8231b4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "1de8697dd028",
+"x": "35fd8010216e"
+}
+]
+},
+{
+"name": "Occupational Safety",
+"nameEn": "Occupational Safety",
+"code": "AHU21237",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "24744260-bd56-5dc8-891e-ce119a600416",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwn72p9andog&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Construction Safety",
+"k": "theoretical",
+"id": "43ba91fac725",
+"x": "a03eb5757b49"
+},
+{
+"w": "2",
+"t": "Construction Hazards and Risks",
+"k": "theoretical",
+"id": "025dbce00db6",
+"x": "82122905bf07"
+},
+{
+"w": "3",
+"t": "Occupational Health and Safety Regulations and Standards",
+"k": "theoretical",
+"id": "ab2678c3b000",
+"x": "df3de75a45b8"
+},
+{
+"w": "4",
+"t": "Hazard Identification and Risk Assessment",
+"k": "theoretical",
+"id": "9a416a12e166",
+"x": "effa888900f2"
+},
+{
+"w": "5",
+"t": "Personal Protective Equipment (PPE)",
+"k": "theoretical",
+"id": "bb4a118f7451",
+"x": "0232843b4899"
+},
+{
+"w": "6",
+"t": "Excavation and Foundation Safety",
+"k": "theoretical",
+"id": "515a98f3b8d2",
+"x": "acda3dd9af21"
+},
+{
+"w": "8",
+"t": "Concrete Works and Formwork Safety",
+"k": "theoretical",
+"id": "67115e360077",
+"x": "fc6fa97a3ee6"
+},
+{
+"w": "9",
+"t": "Scaffolding and Working at Heights",
+"k": "theoretical",
+"id": "1bdb2930ae03",
+"x": "2e9656df4593"
+},
+{
+"w": "10",
+"t": "Construction Machinery and Equipment Safety",
+"k": "theoretical",
+"id": "aef0a5665981",
+"x": "0fd497d505e3"
+},
+{
+"w": "11",
+"t": "Electrical Safety and Fire Prevention",
+"k": "theoretical",
+"id": "ce246ae57766",
+"x": "845e54b5f0f1"
+},
+{
+"w": "12",
+"t": "Occupational Health and Environmental Hazards",
+"k": "theoretical",
+"id": "99aeedfccbcf",
+"x": "2e98d811df53"
+},
+{
+"w": "13",
+"t": "Construction Site Organization and Safety Signs",
+"k": "theoretical",
+"id": "32c8e1efb94d",
+"x": "6cc8fce11ad2"
+},
+{
+"w": "14",
+"t": "Emergency Preparedness and First Aid",
+"k": "theoretical",
+"id": "a55dbe4185d6",
+"x": "dd01d333075d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "5c4fb0aada65",
+"x": "373f42a1ca09"
 }
 ]
 },

@@ -1416,6 +1416,125 @@
 ]
 },
 {
+"name": "Medical Terminology",
+"nameEn": "Medical Terminology",
+"code": "AHU18113",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "90ed9fea-9014-5041-91d7-438c9873f8f6",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwz45w5kk4jx&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Basic elements of a medical word",
+"k": "theoretical",
+"id": "5004edcd232e",
+"x": "bc30df2f5a16"
+},
+{
+"w": "2",
+"t": "Suffixes",
+"k": "theoretical",
+"id": "9541c145ee92",
+"x": "5462b4b10747"
+},
+{
+"w": "3",
+"t": "Prefixes",
+"k": "theoretical",
+"id": "a494516404a6",
+"x": "0faf162feb1f"
+},
+{
+"w": "4",
+"t": "Body structure",
+"k": "theoretical",
+"id": "27b591ce5d31",
+"x": "c86f34e92bf6"
+},
+{
+"w": "5",
+"t": "Body structure",
+"k": "theoretical",
+"id": "d2f0dba47cd8",
+"x": "b3e03ed7be23"
+},
+{
+"w": "6",
+"t": "The digestive system",
+"k": "theoretical",
+"id": "ec8921a8436f",
+"x": "a9244ce0b170"
+},
+{
+"w": "7",
+"t": "First Midterm Exam",
+"k": "theoretical",
+"id": "80774ca1bc8f",
+"x": "492e5462c04c"
+},
+{
+"w": "8",
+"t": "Respiratory System",
+"k": "theoretical",
+"id": "8eee82b7205d",
+"x": "3c64377d6b4b"
+},
+{
+"w": "9",
+"t": "The cardiovascular system (CVS)",
+"k": "theoretical",
+"id": "087a76042207",
+"x": "f990c8db1f78"
+},
+{
+"w": "10",
+"t": "Musculoskeletal System",
+"k": "theoretical",
+"id": "fbc1a43de71f",
+"x": "33ca24aa4a4d"
+},
+{
+"w": "11",
+"t": "Musculoskeletal System",
+"k": "theoretical",
+"id": "d6d3e7c749c1",
+"x": "c68ab6c92279"
+},
+{
+"w": "12",
+"t": "Second Midterm Exam",
+"k": "theoretical",
+"id": "c5122fbff921",
+"x": "df5b8d94f866"
+},
+{
+"w": "13",
+"t": "The integumentary system",
+"k": "theoretical",
+"id": "5b6efe486aa3",
+"x": "51a73366b612"
+},
+{
+"w": "14",
+"t": "The nervous system",
+"k": "theoretical",
+"id": "4f63428cce46",
+"x": "84b6111f2c3a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final ExamF",
+"k": "theoretical",
+"id": "2a49516a44b7",
+"x": "32f5767d2751"
+}
+]
+},
+{
 "name": "Adult Nursing I",
 "nameEn": "Adult Nursing I",
 "code": "AHU18121",
@@ -1920,6 +2039,118 @@
 ]
 },
 {
+"name": "Pharmacology for Nurses I",
+"nameEn": "Pharmacology for Nurses I",
+"code": "AHU18124",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "7c776374-d221-546a-9f62-d64a10378f21",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh7tyf95q3l&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Pharmacology, Definitions, Drug Nomenclature, Drug Sources",
+"k": "theoretical",
+"id": "65f2e863fc59",
+"x": "d70cb4c54e4e"
+},
+{
+"w": "2",
+"t": "Pharmacokinetics (ADME) & Pharmacodynamics (Drug-Receptor interaction)",
+"k": "theoretical",
+"id": "01550db00524",
+"x": "1c260e07680c"
+},
+{
+"w": "3",
+"t": "Autonomic Nervous System - Cholinergic & Anticholinergic drugs",
+"k": "theoretical",
+"id": "45c05b9959eb",
+"x": "04171bd855a0"
+},
+{
+"w": "4",
+"t": "Adrenergic & Anti-adrenergic drugs",
+"k": "theoretical",
+"id": "968caccf525e",
+"x": "507be7c89b14"
+},
+{
+"w": "5",
+"t": "Cardiovascular drugs - Antihypertensive, Antianginal, Heart Failure drugs",
+"k": "theoretical",
+"id": "94da36ef89b2",
+"x": "fa38bc108dbc"
+},
+{
+"w": "6",
+"t": "Cardiovascular drugs - Antihypertensive, Antianginal, Heart Failure drugs",
+"k": "theoretical",
+"id": "8896b320dfc3",
+"x": "4f7ebc7c26a4"
+},
+{
+"w": "8",
+"t": "Diuretics, Hematologic drugs - Anticoagulants, Antianemia",
+"k": "theoretical",
+"id": "4ea17c992024",
+"x": "6fdd7b41c359"
+},
+{
+"w": "9",
+"t": "Analgesics - NSAIDs, Opioids & Anti-inflammatory drugs",
+"k": "theoretical",
+"id": "97b0eeb9cbeb",
+"x": "e2fb6cca26b7"
+},
+{
+"w": "10",
+"t": "Analgesics - NSAIDs, Opioids & Anti-inflammatory drugs",
+"k": "theoretical",
+"id": "d6d09d086e26",
+"x": "fef2a4670e8e"
+},
+{
+"w": "11",
+"t": "Respiratory & Gastrointestinal System Drugs",
+"k": "theoretical",
+"id": "5354b31546d0",
+"x": "9544039e3353"
+},
+{
+"w": "12",
+"t": "Antimicrobial Agents - Antibiotics, Antiviral, Antifungal",
+"k": "theoretical",
+"id": "3b3cd4135061",
+"x": "c9c524852791"
+},
+{
+"w": "13",
+"t": "Psychotropic Drugs - Antipsychotic, Antidepressant, Anxiolytics",
+"k": "theoretical",
+"id": "c298dadab59b",
+"x": "ede76beeb7eb"
+},
+{
+"w": "14",
+"t": "CNS Drugs - Sedative-hypnotics, Antiepileptic, Antiparkinsonian",
+"k": "theoretical",
+"id": "accf9a7755d8",
+"x": "6e5df4135096"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "507f38bca732",
+"x": "aaf4cf412d75"
+}
+]
+},
+{
 "name": "Computer Science II",
 "nameEn": "Computer Science II",
 "code": "MHE00015",
@@ -2355,6 +2586,118 @@
 {
 "id": "medical-bacteriology",
 "title": "علم البكتريا الطبية والتشخيصية"
+}
+]
+},
+{
+"name": "الإحصاء الحياتي",
+"nameEn": "",
+"code": "AHU18145",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "315fb0d7-234f-504f-8b56-11e458fdfbe6",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvfdw2f864jm&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "تحديد الفروق النوعية والكمية في النتائج المختبرية",
+"k": "theoretical",
+"id": "e266aa0e9f7d",
+"x": "dee53265b6b1"
+},
+{
+"w": "2",
+"t": "تنظيم بيانات راو ووضع جداول إحصائية",
+"k": "theoretical",
+"id": "3310f72ad4bb",
+"x": "2bae6591e393"
+},
+{
+"w": "3",
+"t": "كُلّبْ حدودَ الدرجةَ، Boundaries، Widths، ومنتصف نقاطِ",
+"k": "theoretical",
+"id": "59d16f53b385",
+"x": "01fc7e457697"
+},
+{
+"w": "4",
+"t": "بناء \"هيتوجرام\", (بار تشارتس), Pie Charts, و Polygons التواتر",
+"k": "theoretical",
+"id": "93356bf3923a",
+"x": "9550f7dff4e2"
+},
+{
+"w": "5",
+"t": "تصنيع الميدان، الوسيط، وطريقة البيانات المختبرية غير المجمّعة",
+"k": "theoretical",
+"id": "81a4d1596c9e",
+"x": "6595587b806f"
+},
+{
+"w": "6",
+"t": "تصنيع الميدان، الوسطاء، وطريقة البيانات المختبرية الجماعية",
+"k": "theoretical",
+"id": "9d1e21a19f5c",
+"x": "eb4b42ea4699"
+},
+{
+"w": "8",
+"t": "حساب الرنج، الفرق، والانحراف المعياري",
+"k": "theoretical",
+"id": "f5d574c1aa29",
+"x": "9e899d21716a"
+},
+{
+"w": "9",
+"t": "حساب معامل التغيُّر والمقارنات",
+"k": "theoretical",
+"id": "4612b8614a67",
+"x": "a01b7735db72"
+},
+{
+"w": "10",
+"t": "حل مشاكل الاحتمال باستخدام أمثلة مختبرية طبية",
+"k": "theoretical",
+"id": "1f76e6a4e10a",
+"x": "a6ec11658184"
+},
+{
+"w": "11",
+"t": "التوزيع المعياري إلى قياسات الاختبارات المختبرية",
+"k": "theoretical",
+"id": "c14022941be1",
+"x": "07cc63997494"
+},
+{
+"w": "12",
+"t": "حساب الأخطاء المعيارية والتداخل بين الثقة",
+"k": "theoretical",
+"id": "c95d2ce77234",
+"x": "302444fecabb"
+},
+{
+"w": "13",
+"t": "إجراء الاختبارات الافتراضية الأساسية باستخدام البيانات المختبرية",
+"k": "theoretical",
+"id": "9b193f31e9e0",
+"x": "a9426f9782b7"
+},
+{
+"w": "14",
+"t": "التصوير وتحليل التراجع باستخدام مايكروسوفت إكسل",
+"k": "theoretical",
+"id": "0f8858501469",
+"x": "aa79d881a1a0"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "a92b798323b1",
+"x": "66eed1775f44"
 }
 ]
 }

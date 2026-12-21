@@ -562,6 +562,118 @@
 ]
 },
 {
+"name": "الديمقراطية وحقوق أنسان",
+"nameEn": "",
+"code": "MHE00002",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "3af315a0-1b8a-5f96-a31e-1a8040bb6ba1",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmw11rlkfbhel&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "التعريف بحقوق الانسان والاليات الوطنية والاجرائية لتطبيقها",
+"k": "theoretical",
+"id": "543f943fd2c8",
+"x": "deceee1596e2"
+},
+{
+"w": "2",
+"t": "مفهوم الشرعية الدولية لحقوق الانسان وحق المرأه والاقليات وذوي الاعاقة في المواثيق الدولية",
+"k": "theoretical",
+"id": "c032c65a7e2e",
+"x": "ae8addd6f920"
+},
+{
+"w": "3",
+"t": "مكافحة الانتهاكات الجسيمة احقوق الانسان وحماية حقوق الانسان في النزعات",
+"k": "theoretical",
+"id": "28c7091d3207",
+"x": "6e5d7baf7873"
+},
+{
+"w": "4",
+"t": "تنمية مهارات الطلاب بأن حقوق الانسان استكشافا لجوهر الكرامة الانسانية وابعادها القانونية والاخلاقية . تبداء الرحلة من المبادى العالمية التي اقرتها الشرعية الدولية لحقوق ثم تتعمق في الجذور الراسخة لهذة الحقوق في تراثنا الاسلامي العظيم ونستعرض كيفية تكري",
+"k": "theoretical",
+"id": "5a12966e5ad7",
+"x": "ff65c5e8d049"
+},
+{
+"w": "5",
+"t": "اليات الحماية الدولية والاقليمية لحقوق الانسان وسبل المسائلة و التحديات التي تواجة حقوق الانسان",
+"k": "theoretical",
+"id": "2509304cc2fb",
+"x": "6a0e9ff57cc2"
+},
+{
+"w": "6",
+"t": "الاليات الوطنية والاجرائية لتعزيز حقوق الانسان",
+"k": "theoretical",
+"id": "6e4bb5eca34b",
+"x": "192aa64672d1"
+},
+{
+"w": "8",
+"t": "المفاهيم التاريخية لنشاة الديمقراطية واساسها والتطور الديمقراطية في العصر الحديث ومتلازمانها",
+"k": "theoretical",
+"id": "96aee3bb1563",
+"x": "59c474b3452d"
+},
+{
+"w": "9",
+"t": "الديمقراطية في القرن العشرينبين الشمول والتوسع العالمي أنماط الديمقراطية وتطورها في السياقات المعاصرة",
+"k": "theoretical",
+"id": "8121833171a9",
+"x": "1f3140d49e2b"
+},
+{
+"w": "10",
+"t": "السلام والديمقراطية وفصل السلطات ومباى الحكم الديمقراطي",
+"k": "theoretical",
+"id": "17aedf412ec5",
+"x": "0c342c63ac5d"
+},
+{
+"w": "11",
+"t": "العلاقة بين الديمقراطية والحريات العامة ضمانات وتنظيم الحقوق والحريات في النظام الديمقراطي",
+"k": "theoretical",
+"id": "8575ed7d5083",
+"x": "5f88976e9331"
+},
+{
+"w": "12",
+"t": "الاعلام والديمقراطية والانظمة الديمقراطية المقارنة",
+"k": "theoretical",
+"id": "6521af094c3b",
+"x": "b10f3981b0ab"
+},
+{
+"w": "13",
+"t": "الديمقراطية في العالم النامي والتحديات والنماذج التطبيقية",
+"k": "theoretical",
+"id": "2edfb44f61d4",
+"x": "255fa2b4a96e"
+},
+{
+"w": "14",
+"t": "التحول الرقمي في الممارسة الديمقراطية (الديمقراطية الرقمية ) التجربة الديمقراطية في العراق بعد عام 2003",
+"k": "theoretical",
+"id": "06a81c3f2730",
+"x": "27a15f2e9208"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "ed06754a8c1a",
+"x": "89b735969cc8"
+}
+]
+},
+{
 "name": "الرسم الهندسي",
 "nameEn": "Engineering Drawing",
 "code": "AHU14104",
@@ -740,6 +852,216 @@
 "k": "theoretical",
 "id": "6bc62705febd",
 "x": "95a3ef0a245e"
+}
+]
+},
+{
+"name": "الرياضيات",
+"nameEn": "Mathematics",
+"code": "AHU14102",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "4aba2dce-d0eb-587d-ba7a-105b50233104",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvcmic0vlqtf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Matrix, properties, and operations",
+"k": "theoretical",
+"id": "f3f5422dafe9",
+"x": "d82d433b71e8"
+},
+{
+"w": "2",
+"t": "Determinants and properties of determinants Inverse of square matrix by determinants",
+"k": "theoretical",
+"id": "a32662170249",
+"x": "73aa81b54edc"
+},
+{
+"w": "3",
+"t": "Solving linear System equations using the inverse of the coefficient matrix and Cramer's rule",
+"k": "theoretical",
+"id": "f68ae0cd978a",
+"x": "c8e4b574466b"
+},
+{
+"w": "4",
+"t": "Algebraic functions",
+"k": "theoretical",
+"id": "444655c13273",
+"x": "9670e1ca882d"
+},
+{
+"w": "6",
+"t": "inverse trigonometric functions and hyperbolic functions ,,,Derivatives formula and chain rule.",
+"k": "theoretical",
+"id": "0cfbc9619c16",
+"x": "02a5d8381cb9"
+},
+{
+"w": "8",
+"t": "Derivatives of natural logarithm, the exponential function, trigonometric functions",
+"k": "theoretical",
+"id": "32c26a0ef369",
+"x": "233491f459ab"
+},
+{
+"w": "9",
+"t": "inverse trigonometric functions and hyperbolic functions.",
+"k": "theoretical",
+"id": "db1c78f167d3",
+"x": "7187eabd79ff"
+},
+{
+"w": "10",
+"t": "Applications of differentiation.",
+"k": "theoretical",
+"id": "2f3ad8ef069b",
+"x": "8ada760186cb"
+},
+{
+"w": "12",
+"t": "Integration method",
+"k": "theoretical",
+"id": "0750753e2583",
+"x": "f1001a98db60"
+},
+{
+"w": "13",
+"t": "Integration method",
+"k": "theoretical",
+"id": "f53472de5dcd",
+"x": "9098fb60a28c"
+},
+{
+"w": "14",
+"t": "Applications of integration, approximation(trapezoidal rule, Simpson's rule ) Area between curves",
+"k": "theoretical",
+"id": "0ab7b42443ff",
+"x": "d472d576f0ad"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c35e23b4c5e7",
+"x": "60743ea17b22"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English Language I",
+"code": "MHE00003",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "1138ce48-c23d-5ab3-9625-576ee3dd27ae",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvglnuuj9bm8&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "bedec8fe5897",
+"x": "9997cd43f856"
+},
+{
+"w": "2",
+"t": "Unit 1: Nouns",
+"k": "theoretical",
+"id": "587825673166",
+"x": "0da0d0b12f30"
+},
+{
+"w": "3",
+"t": "Unit 2: Pronouns",
+"k": "theoretical",
+"id": "c5d1553948a4",
+"x": "cee28534e550"
+},
+{
+"w": "4",
+"t": "Unit 3: Verbs",
+"k": "theoretical",
+"id": "88f5c8af87ee",
+"x": "4c07d7a58348"
+},
+{
+"w": "5",
+"t": "Unit 4: Prepositions",
+"k": "theoretical",
+"id": "5110367adcee",
+"x": "bb217b431aa6"
+},
+{
+"w": "6",
+"t": "Unit 5: Adjectives",
+"k": "theoretical",
+"id": "dfd989943d97",
+"x": "0a3249430b20"
+},
+{
+"w": "8",
+"t": "Unit 6: Adverbs",
+"k": "theoretical",
+"id": "bfc8a0fc14c9",
+"x": "92724de5a17a"
+},
+{
+"w": "9",
+"t": "Unit 7 : Present Simple",
+"k": "theoretical",
+"id": "4d7f07a6a757",
+"x": "7350ca8e99f0"
+},
+{
+"w": "10",
+"t": "Unit 8 : Past Simple",
+"k": "theoretical",
+"id": "1f4547699783",
+"x": "8e44d125a72e"
+},
+{
+"w": "11",
+"t": "Unit 9: Present Progressive",
+"k": "theoretical",
+"id": "f03f59c211cd",
+"x": "9570252b1865"
+},
+{
+"w": "12",
+"t": "Unit 10: Past Progressive",
+"k": "theoretical",
+"id": "298975798424",
+"x": "87349fd0004e"
+},
+{
+"w": "13",
+"t": "Unit 11: Present Perfect",
+"k": "theoretical",
+"id": "ac0280097d37",
+"x": "5037ee3d7256"
+},
+{
+"w": "14",
+"t": "Unit 12: Past Perfect",
+"k": "theoretical",
+"id": "00fa8a2bd6f6",
+"x": "6d33cb32b8cf"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "7f67d3f0b0ef",
+"x": "71e1b39c4a5a"
 }
 ]
 },
@@ -1661,6 +1983,230 @@
 ]
 },
 {
+"name": "الرياضيات الهندسية",
+"nameEn": "Engineering Mathematics",
+"code": "AHU14112",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "3c75a147-6534-5e92-b701-325b1e53af64",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwrh3fys5fu1&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Techniques of integration: substitution and integration by parts",
+"k": "theoretical",
+"id": "acad37772073",
+"x": "0d278250d7bc"
+},
+{
+"w": "2",
+"t": "Trigonometric integrals, trigonometric substitution and partial fractions",
+"k": "theoretical",
+"id": "78e3c2c71fe4",
+"x": "c21b449d9fd4"
+},
+{
+"w": "3",
+"t": "Applications of the definite integral: area, volume of revolution, arc length, average and RMS value",
+"k": "theoretical",
+"id": "749b353a25be",
+"x": "7035945752dc"
+},
+{
+"w": "4",
+"t": "Polar coordinates: conversion, graphs and areas in polar form",
+"k": "theoretical",
+"id": "ea41c2cb4952",
+"x": "3bd075bfdb8a"
+},
+{
+"w": "5",
+"t": "Hyperbolic functions, their inverses and derivatives",
+"k": "theoretical",
+"id": "1c738ad65a39",
+"x": "253a0381d4ab"
+},
+{
+"w": "6",
+"t": "Complex numbers: rectangular, polar and exponential forms, operations, De Moivre's theorem and roots",
+"k": "theoretical",
+"id": "86bedd9893f5",
+"x": "377da7054896"
+},
+{
+"w": "8",
+"t": "Matrices: types, operations, transpose; determinants and their properties",
+"k": "theoretical",
+"id": "a83df3e20f27",
+"x": "db3d29a777bb"
+},
+{
+"w": "9",
+"t": "Inverse matrix; solution of linear systems by Cramer's rule and Gauss elimination",
+"k": "theoretical",
+"id": "dff015800c14",
+"x": "56d01fb5be3b"
+},
+{
+"w": "10",
+"t": "Vectors in space: dot and cross products, lines and planes",
+"k": "theoretical",
+"id": "64d0f039c72a",
+"x": "637e4c09d036"
+},
+{
+"w": "11",
+"t": "Sequences and series: convergence tests, power series",
+"k": "theoretical",
+"id": "7dd195f843e9",
+"x": "79afc250faa3"
+},
+{
+"w": "12",
+"t": "Functions of several variables and partial derivatives",
+"k": "theoretical",
+"id": "7ad4dd20ff53",
+"x": "0898d4c78f74"
+},
+{
+"w": "13",
+"t": "First-order differential equations: separable and linear equations",
+"k": "theoretical",
+"id": "3d1fa1874373",
+"x": "fbf9e08918e9"
+},
+{
+"w": "14",
+"t": "Applications of first-order ODEs to RC and RL circuits and growth/decay problems",
+"k": "theoretical",
+"id": "73965376fdf9",
+"x": "da48b9e6e32d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "1f645be3d504",
+"x": "2bbef1794608"
+}
+]
+},
+{
+"name": "لغة عربية I",
+"nameEn": "",
+"code": "MHE00004",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "f50646ac-9c4f-5b60-926d-a596162acbef",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwthgo3nx4is&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "سورة الحج 1 - 5",
+"k": "theoretical",
+"id": "2b61d0b0298a",
+"x": "164e45f62e13"
+},
+{
+"w": "2",
+"t": "الحديث النبوي الشريف خيركم من علم القران وتعلمه",
+"k": "theoretical",
+"id": "5305623acf32",
+"x": "75c8a626a9c0"
+},
+{
+"w": "3",
+"t": "المعلقات الشعرية",
+"k": "theoretical",
+"id": "30e0d18316fc",
+"x": "31beb10b4373"
+},
+{
+"w": "4",
+"t": "أقسام الكلام",
+"k": "theoretical",
+"id": "e687b24ad56f",
+"x": "ad0f830a9daa"
+},
+{
+"w": "5",
+"t": "القيم الإنسانية في الشعر الجاهلي الإسلام والشعر",
+"k": "theoretical",
+"id": "d92ae54fde9e",
+"x": "a68f57c80367"
+},
+{
+"w": "6",
+"t": "المبتدأ و الخبر",
+"k": "theoretical",
+"id": "b76c03f06273",
+"x": "9c637dcd29df"
+},
+{
+"w": "8",
+"t": "مهارات لغوية علامات الترقيم",
+"k": "theoretical",
+"id": "d9dfb63c5072",
+"x": "32a75b8b42fe"
+},
+{
+"w": "9",
+"t": "احكام كتابة الهمزة",
+"k": "theoretical",
+"id": "3857a6405af9",
+"x": "05f696c8df77"
+},
+{
+"w": "10",
+"t": "البلاغة العربية تعريفها وعلاقتها باللغة العربية التشبيه تعريفه وأنواعه",
+"k": "theoretical",
+"id": "fa9ecc151cf5",
+"x": "9da151f381d7"
+},
+{
+"w": "11",
+"t": "الأخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "1b30251cdcb5",
+"x": "c46490e58c20"
+},
+{
+"w": "12",
+"t": "عنية من قصيرة بن الرومي عدوك من صديقك مستفاد",
+"k": "theoretical",
+"id": "7a825b59d6d4",
+"x": "da583772bfa9"
+},
+{
+"w": "13",
+"t": "ان و أخواتها",
+"k": "theoretical",
+"id": "8cca73223535",
+"x": "57d96175ab2c"
+},
+{
+"w": "14",
+"t": "كان و أخواتها",
+"k": "theoretical",
+"id": "a40d5ad7adc4",
+"x": "7f54d95c3607"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "2b88a6db27d2",
+"x": "4a5adca329e7"
+}
+]
+},
+{
 "name": "Analog Electronics Fundamentals",
 "nameEn": "Analog Electronics Fundamentals",
 "code": "AHU14122",
@@ -1839,6 +2385,111 @@
 "k": "theoretical",
 "id": "951e518cdd95",
 "x": "b483143fa810"
+}
+]
+},
+{
+"name": "Applied Mathematics",
+"nameEn": "Applied Mathematics",
+"code": "AHU14124",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "4ebabc6c-6fd3-508c-9a7c-080991d20600",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvclbooplezj&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "2",
+"t": "Complex matrices, Hermitian, skew-Hermitian and unitary matrices",
+"k": "theoretical",
+"id": "5ab6e4aab6b3",
+"x": "89b8a88a9b8c"
+},
+{
+"w": "3",
+"t": "Inverse matrices and elementary row operation",
+"k": "theoretical",
+"id": "c19f51a9ac7b",
+"x": "eac78dce73b4"
+},
+{
+"w": "4",
+"t": "Gaussian and Gauss-Jordan elimination.",
+"k": "theoretical",
+"id": "d774560eb9e1",
+"x": "6f2279ea684b"
+},
+{
+"w": "5",
+"t": "rank of a matrix",
+"k": "theoretical",
+"id": "492cce91bd84",
+"x": "64e0dd2e2d6d"
+},
+{
+"w": "6",
+"t": "Eigen values and Eigenvectors.",
+"k": "theoretical",
+"id": "ac99afb528c6",
+"x": "597027c508ed"
+},
+{
+"w": "8",
+"t": "First order differential equations, variable separable, homogeneous .,,,linear first order and exact differential equations",
+"k": "theoretical",
+"id": "46a32eb2ad64",
+"x": "7f91ac93cdb6"
+},
+{
+"w": "9",
+"t": "Non-homogeneous second order with constant coefficients",
+"k": "theoretical",
+"id": "b1283062bf4c",
+"x": "0d0d895d7828"
+},
+{
+"w": "10",
+"t": "Convergence and the Divergence tests-part1",
+"k": "theoretical",
+"id": "1bfe2a4d14a6",
+"x": "8c47dd84139d"
+},
+{
+"w": "11",
+"t": "Convergence and the Divergence tests-part2",
+"k": "theoretical",
+"id": "75500e7195ab",
+"x": "6bdd812d36bf"
+},
+{
+"w": "12",
+"t": "Alternating series ,Absolute and conditional convergence",
+"k": "theoretical",
+"id": "ab7e3a20f086",
+"x": "2514b1618425"
+},
+{
+"w": "13",
+"t": "Power series",
+"k": "theoretical",
+"id": "dc2eef5092b3",
+"x": "ddb5362b8312"
+},
+{
+"w": "14",
+"t": "Taylor and Maclaurin series",
+"k": "theoretical",
+"id": "1df42b8abd64",
+"x": "3fe4e69cdfc9"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "3591a0e1a711",
+"x": "8edd686daeab"
 }
 ]
 },
@@ -2588,6 +3239,125 @@
 "k": "theoretical",
 "id": "3ae3504fe0e5",
 "x": "8709658ce2ab"
+}
+]
+},
+{
+"name": "جرائم حزب البعث",
+"nameEn": "",
+"code": "MHE00001",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "6f7f82be-6b3f-5187-84e7-1bfc5a39622d",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvy0jbavgzsy&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "جرائم نظام البعث وفق قانون المحكمة الجنائية العراقية العليا عام 2005 م , مفهوم الجرائم , تعريفها لغة واصطلاح , وأقسامها .",
+"k": "theoretical",
+"id": "06853b8a4834",
+"x": "b3c3a8cf93ba"
+},
+{
+"w": "2",
+"t": "جرائم نظام البعث وفق قانون المحكمة الجنائية العراقية العليا عام 2005 م , أنواع الجرائم الدوليا , القرارات الصدارة من المحكمة .",
+"k": "theoretical",
+"id": "acbd2bdb5b21",
+"x": "5a4dc58b26d1"
+},
+{
+"w": "3",
+"t": "الجرائم النفسية و الأجتماعية و أثارها , و أبرز أنتهاكات النظام البعثي في العراق , الجرائم النفسية .",
+"k": "theoretical",
+"id": "796db163aff5",
+"x": "0565d23212cb"
+},
+{
+"w": "4",
+"t": "اليات الجرائم النفسية , اثار الجرائم النفسية .",
+"k": "theoretical",
+"id": "9af77093a095",
+"x": "052aa2d831b6"
+},
+{
+"w": "5",
+"t": "الجرائم الأجتماعية , عسكرة المجتمع , موقف النظام البعثي من المدن .",
+"k": "theoretical",
+"id": "630303df84ca",
+"x": "daa0066453fe"
+},
+{
+"w": "6",
+"t": "أنتهاكات القوانين العراقية , صور أنتهاكات حقوق الأنسان , بعض قرارات الأنتهاكات , أماكن السجون و الأحتجاز لنظام البعث .",
+"k": "theoretical",
+"id": "56158a3807fd",
+"x": "2c67b227ed1b"
+},
+{
+"w": "7",
+"t": "الأمتحان النصفي .",
+"k": "theoretical",
+"id": "45426f6de1f6",
+"x": "dac85a12dea8"
+},
+{
+"w": "8",
+"t": "الجرائم البيئية لنظام البعث في العراق , التلوث الحربي و الأشعاعي .",
+"k": "theoretical",
+"id": "9f538477563b",
+"x": "aa30d8562479"
+},
+{
+"w": "9",
+"t": "تدمير المدن والقرى ( سياسة الأرض المحروقة ) .",
+"k": "theoretical",
+"id": "92f350bb3dc0",
+"x": "366847890cf1"
+},
+{
+"w": "10",
+"t": "تجفيف الأهوار .",
+"k": "theoretical",
+"id": "41365491370c",
+"x": "04f9ced9199b"
+},
+{
+"w": "11",
+"t": "تجريف بساتين النخيل و الأشجار و المزروعات .",
+"k": "theoretical",
+"id": "4eec75137e44",
+"x": "5a2073744081"
+},
+{
+"w": "12",
+"t": "جرائم المقابر الجماعية .",
+"k": "theoretical",
+"id": "93c326effcb2",
+"x": "bf191e3d25a0"
+},
+{
+"w": "13",
+"t": "أحداث المقابر الأبادة الجماعية .",
+"k": "theoretical",
+"id": "a7955ba13da0",
+"x": "dd070d09cb3b"
+},
+{
+"w": "14",
+"t": "التصنيف الزمني للمقابر الأبادة الجماعية في العراق للمدة 1963 م _ 2003 م .",
+"k": "theoretical",
+"id": "9955444743e3",
+"x": "4cee8996ad50"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهتائي .",
+"k": "theoretical",
+"id": "829d8092e434",
+"x": "383d5cd39ae2"
 }
 ]
 },
@@ -3491,6 +4261,118 @@
 "k": "theoretical",
 "id": "d3e7f706472e",
 "x": "6f4abeba5dd5"
+}
+]
+},
+{
+"name": "لغة عربية",
+"nameEn": "",
+"code": "MHE00014",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "6662c8ac-c937-58a8-b21e-434962461d2c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwwbvzna44hd&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "سورة يوسف",
+"k": "theoretical",
+"id": "5e8f53c22d51",
+"x": "0c29bdc1fb46"
+},
+{
+"w": "2",
+"t": "الحديث ( العمل )",
+"k": "theoretical",
+"id": "f99d41454605",
+"x": "545339801ed1"
+},
+{
+"w": "3",
+"t": "السياب أنشودة المطر",
+"k": "theoretical",
+"id": "4fb33182501a",
+"x": "5e995e34ee64"
+},
+{
+"w": "4",
+"t": "محمد مهدي الجواهري",
+"k": "theoretical",
+"id": "ad079708feab",
+"x": "dbf1b3ad8f34"
+},
+{
+"w": "5",
+"t": "فنون النثر",
+"k": "theoretical",
+"id": "33be6caf46f8",
+"x": "e06db6c704f6"
+},
+{
+"w": "6",
+"t": "كتابة التاء",
+"k": "theoretical",
+"id": "ecd444a4bc3c",
+"x": "5ce85b7a4b12"
+},
+{
+"w": "8",
+"t": "الفعل المضارع بنصبه وجزمه",
+"k": "theoretical",
+"id": "18df3a267bdf",
+"x": "a4698f2624bd"
+},
+{
+"w": "9",
+"t": "المنصوبات م.به و الحال",
+"k": "theoretical",
+"id": "2a9d1980a8f7",
+"x": "5ae187b2b4ae"
+},
+{
+"w": "10",
+"t": "العدد",
+"k": "theoretical",
+"id": "35358c38c00e",
+"x": "92af018349f0"
+},
+{
+"w": "11",
+"t": "كتابة الضاد و الظاء",
+"k": "theoretical",
+"id": "09ef9c910389",
+"x": "7d074767981d"
+},
+{
+"w": "12",
+"t": "البلاغة علم البديع المحسنات اللفظية",
+"k": "theoretical",
+"id": "098ad6df472b",
+"x": "3e0d1697795d"
+},
+{
+"w": "13",
+"t": "الألف المقصوره و الممدوده",
+"k": "theoretical",
+"id": "1e7c41b0bfc9",
+"x": "447bd831fe40"
+},
+{
+"w": "14",
+"t": "الأخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "bc8afd0901fd",
+"x": "9d9acf7d6483"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "85dc665e905a",
+"x": "8073c32a48cc"
 }
 ]
 },

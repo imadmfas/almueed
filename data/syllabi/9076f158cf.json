@@ -1101,6 +1101,230 @@
 ]
 },
 {
+"name": "Medical Terminology",
+"nameEn": "Medical Terminology",
+"code": "AHU16105",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "d381a979-6324-5a9e-ae5f-d77785f7ac7e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvjuxv2mgsxd&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "(Prefixes & suffixes)",
+"k": "theoretical",
+"id": "95b333d45fe3",
+"x": "668157238dde"
+},
+{
+"w": "2",
+"t": "(Prefixes & suffixes)",
+"k": "theoretical",
+"id": "383ffdaf0dc0",
+"x": "3b7eeaa5b25f"
+},
+{
+"w": "3",
+"t": "Integumentary system",
+"k": "theoretical",
+"id": "dacf97f2720c",
+"x": "b335fb1de2d0"
+},
+{
+"w": "4",
+"t": "Integumentary system",
+"k": "theoretical",
+"id": "b90e04350a06",
+"x": "dec63c32fc3b"
+},
+{
+"w": "5",
+"t": "Muscular system",
+"k": "theoretical",
+"id": "fc503a8abf9c",
+"x": "25fdea3cd7f4"
+},
+{
+"w": "6",
+"t": "Muscular system",
+"k": "theoretical",
+"id": "f592d3c256fc",
+"x": "3fbafa8fcb47"
+},
+{
+"w": "7",
+"t": "Respiratory system",
+"k": "theoretical",
+"id": "b008ccf54bee",
+"x": "2ee30f43fc0f"
+},
+{
+"w": "8",
+"t": "Respiratory system",
+"k": "theoretical",
+"id": "ddd3d687110b",
+"x": "4290a4462e17"
+},
+{
+"w": "9",
+"t": "Digestive system",
+"k": "theoretical",
+"id": "4793ccdbd76c",
+"x": "2043cf793b58"
+},
+{
+"w": "10",
+"t": "Digestive system",
+"k": "theoretical",
+"id": "09d6e735329d",
+"x": "8a4483e9862e"
+},
+{
+"w": "11",
+"t": "Nervous System",
+"k": "theoretical",
+"id": "7f48525a15bd",
+"x": "d6e10463d598"
+},
+{
+"w": "12",
+"t": "Nervous System",
+"k": "theoretical",
+"id": "b65c7944d4db",
+"x": "6940a08ac8c6"
+},
+{
+"w": "13",
+"t": "Cardiovascular system",
+"k": "theoretical",
+"id": "108a4945aa9c",
+"x": "be2baf783755"
+},
+{
+"w": "14",
+"t": "Cardiovascular system",
+"k": "theoretical",
+"id": "569272e92a57",
+"x": "0073b0432950"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "3840bfc53822",
+"x": "46071da8331f"
+},
+{
+"w": "16",
+"t": "Blood and Lymph",
+"k": "theoretical",
+"id": "d942c3876c7a",
+"x": "fb1b4de47d39"
+},
+{
+"w": "17",
+"t": "Immune system",
+"k": "theoretical",
+"id": "77becfc9d2cf",
+"x": "c9e2f32673d6"
+},
+{
+"w": "18",
+"t": "Immune system",
+"k": "theoretical",
+"id": "d76db326e869",
+"x": "b461a3d3a98d"
+},
+{
+"w": "19",
+"t": "Endocrine system",
+"k": "theoretical",
+"id": "0bcfba71c92e",
+"x": "ec02c8c4d3f6"
+},
+{
+"w": "20",
+"t": "Endocrine system",
+"k": "theoretical",
+"id": "1400f142772c",
+"x": "54139cf56ee4"
+},
+{
+"w": "21",
+"t": "Five senses",
+"k": "theoretical",
+"id": "3ce8bd707f01",
+"x": "7e692332b90e"
+},
+{
+"w": "22",
+"t": "Five senses",
+"k": "theoretical",
+"id": "ad6ee4b603d9",
+"x": "61c283bdd11c"
+},
+{
+"w": "23",
+"t": "Genitourinary system",
+"k": "theoretical",
+"id": "00a581955995",
+"x": "7b458ddfda67"
+},
+{
+"w": "24",
+"t": "(Dental terminology (part I)",
+"k": "theoretical",
+"id": "80e75d5f08b5",
+"x": "ac5e5d84c04b"
+},
+{
+"w": "25",
+"t": "(Dental terminology (part I)",
+"k": "theoretical",
+"id": "22d543ecf1ac",
+"x": "3935e8fd2bf3"
+},
+{
+"w": "26",
+"t": "(Dental terminology (part II)",
+"k": "theoretical",
+"id": "44dc7d0e9c21",
+"x": "9b1ee38824fb"
+},
+{
+"w": "27",
+"t": "(Dental terminology (part II)",
+"k": "theoretical",
+"id": "11d9decde0eb",
+"x": "380bc9984c57"
+},
+{
+"w": "28",
+"t": "(Dental terminology (part III)",
+"k": "theoretical",
+"id": "b9b3ddb8fefb",
+"x": "5df7da2d2657"
+},
+{
+"w": "29",
+"t": "(Dental terminology (part III)",
+"k": "theoretical",
+"id": "57f1c9421ada",
+"x": "2c37873fd123"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "2fc2a65393c1",
+"x": "cddbee121703"
+}
+]
+},
+{
 "name": "التشريح العام",
 "nameEn": "General Anatomy",
 "code": "AHU16101",
@@ -1465,6 +1689,216 @@
 ]
 },
 {
+"name": "الديموقراطية حقوق الانسان",
+"nameEn": "",
+"code": "MHE00002",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "c92451ed-b841-5209-80e5-2c817681f108",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvxiplo6bdn1&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "المقدمة /الباب الأول في حقوق الإنسان الفصل الأول /حقوق الإنسان في الحضارات القديمة المبحث الأول /حقوق الإنسان في الحضارات اليونانية والمصرية المطلب الأول /حقوق الإنسان في الحضارة اليونانية المطلب الثاني /حقوق الإنسان قي الحضارة المصرية القديمة المبحث الثاني /حقوق الإنسان في الحضارات القديمة",
+"k": "theoretical",
+"id": "45d3c86ad0a6",
+"x": "dc923827ca3a"
+},
+{
+"w": "2",
+"t": "الفصل الثاني /حقوق الإنسان في الشرائع والأديان السماوية المبحث الأول /حقوق الإنسان في الديانات المسيحية واليهودية المبحث الثاني /حقوق الإنسان في الإسلام",
+"k": "theoretical",
+"id": "5d608b9838ca",
+"x": "e65fa72939e1"
+},
+{
+"w": "3",
+"t": "الفصل الثالث /مصادر حقوق الإنسان المبحث الأول /المصادر الدولية المطلب الأول /الإعلان العالمي لحقوق الإنسان",
+"k": "theoretical",
+"id": "b7ca1a929b4e",
+"x": "ac6938645e95"
+},
+{
+"w": "4",
+"t": "المطلب الثاني /العهدان الدوليان الخاصان بحقوق الإنسان",
+"k": "theoretical",
+"id": "62db67b60ab4",
+"x": "550893f60fcf"
+},
+{
+"w": "5",
+"t": "المبحث الثاني / المصادر الوطنية / المطلب الأول /إعلان حقوق الإنسان والمواطن",
+"k": "theoretical",
+"id": "d78c44578de7",
+"x": "f151e1815397"
+},
+{
+"w": "6",
+"t": "المطلب الثاني /الدساتير والإعلانات الفرنسية التي تلت إعلان الحقوق لسنه 1789",
+"k": "theoretical",
+"id": "0b779e27d66c",
+"x": "deb08ecc2c6f"
+},
+{
+"w": "7",
+"t": "المطلب الثالث /دستور جمهورية العراق لسنه 2",
+"k": "theoretical",
+"id": "b56a85199bb0",
+"x": "da1a765e8cd3"
+},
+{
+"w": "8",
+"t": "الفصل الرابع /ضمانات حقوق الإنسان المبحث الأول /ضمانات حقوق الإنسان على الصعيد الداخلي المطلب الأول /الضمانات الدستورية",
+"k": "theoretical",
+"id": "5441823db619",
+"x": "ff861fecede4"
+},
+{
+"w": "9",
+"t": "المطلب الثاني /الضمانات القضائية",
+"k": "theoretical",
+"id": "4396ad2e5701",
+"x": "8f50551e2ab3"
+},
+{
+"w": "10",
+"t": "المبحث الثاني /ضمانات حقوق الإنسان في الإسلام المطلب الأول /إقرار مبدأ ثنائية المسؤولية في المجتمع الإسلامي المطلب الثاني /الصفة الدينية للقانون الإسلامي",
+"k": "theoretical",
+"id": "6e817a0f467e",
+"x": "9184719af140"
+},
+{
+"w": "11",
+"t": "المطلب الثالث /بعض الأنظمة الإسلامية لمصلحة الفرد والجماعة والسلطات الحاكمة",
+"k": "theoretical",
+"id": "f3c8f196eeb4",
+"x": "3f96df96a9e3"
+},
+{
+"w": "12",
+"t": "المبحث الثالث /ضمانات حقوق الإنسان على الصعيد الدولي المطلب الأول /ميثاق الأمم المتحدة المطلب الثاني /الجمعية العامة للأمم المتحدة",
+"k": "theoretical",
+"id": "590105ac6b8e",
+"x": "6a095c54fe1a"
+},
+{
+"w": "13",
+"t": "الطلب الثالث /المجلس الاقتصادي والاجتماعي المطلب الرابع /مجلس حقوق الإنسان",
+"k": "theoretical",
+"id": "678e47c473a4",
+"x": "9a48c6d02b82"
+},
+{
+"w": "14",
+"t": "المبحث الرابع /دور المنظمات الإقليمية في حماية حقوق الإنسان المطلب الأول /الاتفاقية الأوربية لحقوق الإنسان",
+"k": "theoretical",
+"id": "d6196607129f",
+"x": "303c495d541b"
+},
+{
+"w": "16",
+"t": "المطلب الثاني /الاتفاقية الأمريكية لحقوق الإنسان المطلب الثالث /الميثاق الإفريقي لحقوق الإنسان والشعوب المطلب الرابع /الميثاق العربي لحقوق الإنسان الفصل الخامس /مستقبل حقوق الإنسان المبحث الأول /التقدم التكنولوجي وأثره على الحقوق والحريات حقوق الإنسان والحريات العامة",
+"k": "theoretical",
+"id": "481676def1f3",
+"x": "d18ab0bb0920"
+},
+{
+"w": "17",
+"t": "المطلب الأول /الأحزاب السياسية وحقوق الإنسان المطلب الثاني /دور الإعلام والتنشئة",
+"k": "theoretical",
+"id": "11d08d273e54",
+"x": "10a902841faf"
+},
+{
+"w": "18",
+"t": "المبحث الثاني /العولمة وحقوق الإنسان المطلب الأول /الخصوصية وحقوق الإنسان المطلب الثاني /الهيمنة وحقوق الإنسان",
+"k": "theoretical",
+"id": "38bb577c819b",
+"x": "c30eb3845215"
+},
+{
+"w": "19",
+"t": "الفصل الأول /مفهوم الديمقراطية، تطوره تعريفه وإبعاده المبحث الأول /جذور مفهوم الديمقراطية وتطورها",
+"k": "theoretical",
+"id": "05d73645389e",
+"x": "e92cb878e693"
+},
+{
+"w": "20",
+"t": "المبحث الثاني /تعريف الديمقراطية",
+"k": "theoretical",
+"id": "a0eaa52d52ba",
+"x": "e9a19d15dedc"
+},
+{
+"w": "21",
+"t": "المبحث الثالث /الديمقراطية بين العالمية والخصوصية",
+"k": "theoretical",
+"id": "5414ff683cf4",
+"x": "af8218229483"
+},
+{
+"w": "22",
+"t": "الفصل الثاني /إشكال الديمقراطية البحث الأول /الديمقراطية المباشرة المطلب الأول /مضمون الديمقراطية المباشرة المطلب الثاني /تطبيقات الديمقراطية المباشرة المطلب الثالث /تقدير نظام الديمقراطية المباشرة",
+"k": "theoretical",
+"id": "515b72ba4ac3",
+"x": "9efb0213ba27"
+},
+{
+"w": "23",
+"t": "المبحث الثاني /الديمقراطية شبه المباشرة المطلب الأول /مفهوم الديمقراطية شبه المباشرة مطلب الثاني /مظاهر الديمقراطية شبه المباشرة",
+"k": "theoretical",
+"id": "35ceb13a1a81",
+"x": "dbfc60cc5c4a"
+},
+{
+"w": "24",
+"t": "المطلب الثالث /تقدير نظام الديمقراطية شبه المباشرة المبحث الثالث /الديمقراطية التمثيلية.",
+"k": "theoretical",
+"id": "805c6e2ec722",
+"x": "87b0c792d377"
+},
+{
+"w": "25",
+"t": "المطلب الأول /مفهوم النظام التمثيلي وطبيعته القانونية المطلب الثاني /أركان النظام التمثيلي",
+"k": "theoretical",
+"id": "23b77860d539",
+"x": "148eabfaa755"
+},
+{
+"w": "26",
+"t": "المطلب الثالث /إشكال النظام التمثيلي النيابي",
+"k": "theoretical",
+"id": "963f75be26dc",
+"x": "dd59510aafc9"
+},
+{
+"w": "27",
+"t": "المبحث الرابع / المجلس النيابي المطلب الأول / نظام المجلس النيابي الواحد ونظام المجلسين المطلب الثاني التنظيم الداخلي للمجلس النيابي",
+"k": "theoretical",
+"id": "ca502f1232f2",
+"x": "2c0e5604f3de"
+},
+{
+"w": "28",
+"t": "الفصل الثالث /أليه النظام التمثيلي النيابي: الانتخاب المبحث الأول /مفهوم الانتخاب وتكيفه القانوني المطلب واحد /مفهوم الانتخاب المطلب الثاني /التكيف القانوني للانتخاب المبحث الثاني /هيئة الناخبين المطلب الأول /مفهوم هيئة الناخبين المطلب الثاني /تكوين هيئة الناخبين",
+"k": "theoretical",
+"id": "a2763b03b9a2",
+"x": "f7445573fc1c"
+},
+{
+"w": "29",
+"t": "المطلب الثالث /المرشحون لانتخاب المبحث الثالث /تنظيم عملية الانتخاب المطلب الأول /تحديد الدوائر الانتخابية المطلب الثاني /الدوائر الانتخابية المطلب الثالث /المرشحون",
+"k": "theoretical",
+"id": "fcb3f9493661",
+"x": "d7437fa3f7ad"
+}
+]
+},
+{
 "name": "الكيمياء الطبية",
 "nameEn": "Medical Chemistry",
 "code": "AHU16106",
@@ -1825,6 +2259,209 @@
 "k": "theoretical",
 "id": "6b9297d7b8cc",
 "x": "54960980e589"
+}
+]
+},
+{
+"name": "اللغة العربية",
+"nameEn": "",
+"code": "MHE00004",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "19276ceb-5e3a-53d9-9231-434630041d6c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvha8zq3euvh&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "تحليل ايات من سورة الحج",
+"k": "theoretical",
+"id": "8d15e0391b19",
+"x": "e7cfc2dfb39c"
+},
+{
+"w": "2",
+"t": "تحليل حديث نبوي( خيركم من تعلم القرآن وعلمه)",
+"k": "theoretical",
+"id": "fa7b21a1d804",
+"x": "ba15596383b0"
+},
+{
+"w": "3",
+"t": "الادب العربي المعلقات",
+"k": "theoretical",
+"id": "9c19259ecc7f",
+"x": "1b0fadb1029e"
+},
+{
+"w": "4",
+"t": "النحو العربي( اقسام الكلام /المعرب والمبني )",
+"k": "theoretical",
+"id": "7f8c83bcfd11",
+"x": "66beb54ac14c"
+},
+{
+"w": "5",
+"t": "المبتدأ والخبر",
+"k": "theoretical",
+"id": "4847ee4b4d29",
+"x": "1da6098bc099"
+},
+{
+"w": "6",
+"t": "القيم الانسانية في الشعر الجاهلي",
+"k": "theoretical",
+"id": "29f86ec43764",
+"x": "bb94d3126020"
+},
+{
+"w": "8",
+"t": "كتابة الهمزة",
+"k": "theoretical",
+"id": "52d5e3bf0214",
+"x": "005b0b12d0b7"
+},
+{
+"w": "9",
+"t": "علامات الترقيم",
+"k": "theoretical",
+"id": "a0cddbd6bff8",
+"x": "f7928ba185a0"
+},
+{
+"w": "10",
+"t": "التعريف بعلم البلاغة وعلاقته بعلوم اللغة العربية دراسة التشبيه وتطبيقاته",
+"k": "theoretical",
+"id": "ec75753bdc3a",
+"x": "f55095f53067"
+},
+{
+"w": "11",
+"t": "ابن الرومي",
+"k": "theoretical",
+"id": "641d6c18349b",
+"x": "fcd2644e60a6"
+},
+{
+"w": "12",
+"t": "اخطاء لغوية شائعة",
+"k": "theoretical",
+"id": "b3c9bccc308c",
+"x": "50c32a363f1c"
+},
+{
+"w": "13",
+"t": "إن واخواتها",
+"k": "theoretical",
+"id": "c9be0eda416d",
+"x": "301f7a3ef6d0"
+},
+{
+"w": "14",
+"t": "كان واخواتها",
+"k": "theoretical",
+"id": "03c5e098de7f",
+"x": "b6e0c6cbd92b"
+},
+{
+"w": "16",
+"t": "تحليل ايات من سورة البقرة",
+"k": "theoretical",
+"id": "27d26abfdae8",
+"x": "f132972eb707"
+},
+{
+"w": "17",
+"t": "تحليل الحديث النبوي ( مكارم الاخلاق)",
+"k": "theoretical",
+"id": "09489e5942b4",
+"x": "abfbf96149ed"
+},
+{
+"w": "18",
+"t": "المعرفة والنكرة",
+"k": "theoretical",
+"id": "4c8b3d9947b1",
+"x": "69a9806d38ce"
+},
+{
+"w": "19",
+"t": "الفاعل",
+"k": "theoretical",
+"id": "f4ebfe1118db",
+"x": "c298d71f22be"
+},
+{
+"w": "20",
+"t": "نائب الفاعل",
+"k": "theoretical",
+"id": "f56ba6f59d83",
+"x": "a36982e4084d"
+},
+{
+"w": "21",
+"t": "البلاغة (الكناية )",
+"k": "theoretical",
+"id": "f64cf8464587",
+"x": "9a96aa86482a"
+},
+{
+"w": "22",
+"t": "البلاغة ( المجاز)",
+"k": "theoretical",
+"id": "b34a33aa3760",
+"x": "08d9d12dbd82"
+},
+{
+"w": "23",
+"t": "الميزان الصرفي",
+"k": "theoretical",
+"id": "bc9e572d5170",
+"x": "6d5d6ae64771"
+},
+{
+"w": "24",
+"t": "الجموع في اللغة العربية",
+"k": "theoretical",
+"id": "1bc036831a86",
+"x": "04d5b74467ac"
+},
+{
+"w": "25",
+"t": "موقف الاسلام من الشعر",
+"k": "theoretical",
+"id": "318a9be6c3bd",
+"x": "001941eafb37"
+},
+{
+"w": "26",
+"t": "عنترة بن شداد",
+"k": "theoretical",
+"id": "4eda71901ef0",
+"x": "34744986dc9e"
+},
+{
+"w": "27",
+"t": "الاخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "c729f3347725",
+"x": "d73e3bdac497"
+},
+{
+"w": "28",
+"t": "علامات الترقيم",
+"k": "theoretical",
+"id": "cc124db8f586",
+"x": "7b8e8fdba97c"
+},
+{
+"w": "29",
+"t": "تدريبات على كتابة الهمزة والاخطاء اللغوية",
+"k": "theoretical",
+"id": "606021c2af8f",
+"x": "7a473e62e590"
 }
 ]
 },
@@ -4377,6 +5014,216 @@
 ]
 },
 {
+"name": "جرائم حزب البعث",
+"nameEn": "",
+"code": "MHE00001",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "0dfc8505-a81e-592c-88cc-cb4cb85f4c5c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh07qtr9bfl&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "جرائم نظام البعث وفق قانون المحكمة الجنائية العراقية العليا لعام 2005.",
+"k": "theoretical",
+"id": "3a6e21fa595e",
+"x": "c43b8991f43f"
+},
+{
+"w": "2",
+"t": "مفهوم الجرائم وأقسامها.",
+"k": "theoretical",
+"id": "d5d97de48a54",
+"x": "085131095aba"
+},
+{
+"w": "3",
+"t": "تعريف الجريمة لغةً واصطلاحاً.",
+"k": "theoretical",
+"id": "26f196dff545",
+"x": "b91b28c94161"
+},
+{
+"w": "4",
+"t": "أقسام الجرائم.",
+"k": "theoretical",
+"id": "bb67567dc824",
+"x": "39bb69cdc8b3"
+},
+{
+"w": "5",
+"t": "جرائم نظام البعث وفقاً لقانون المحكمة الجنائية العراقية العليا لعام 2005.",
+"k": "theoretical",
+"id": "c9e0769d3f57",
+"x": "27c171647e7d"
+},
+{
+"w": "6",
+"t": "أنواع الجرائم الدولية.",
+"k": "theoretical",
+"id": "a71065a7762a",
+"x": "412b4d94ba57"
+},
+{
+"w": "7",
+"t": "القرارات الصادرة عن المحكمة الجنائية العراقية العليا.",
+"k": "theoretical",
+"id": "ab4a69312199",
+"x": "fa9315bbc4f9"
+},
+{
+"w": "8",
+"t": "الجرائم النفسية والاجتماعية وآثارها وأبرز انتهاكات نظام البعث في العراق",
+"k": "theoretical",
+"id": "86bf3b07e520",
+"x": "d733ff1aebca"
+},
+{
+"w": "9",
+"t": "الجرائم النفسية.",
+"k": "theoretical",
+"id": "341949d13c5e",
+"x": "feecb7ba71e9"
+},
+{
+"w": "10",
+"t": "آليات الجرائم النفسية.",
+"k": "theoretical",
+"id": "85ba978662c6",
+"x": "59fc3e0d9a18"
+},
+{
+"w": "11",
+"t": "آثار الجرائم النفسية.",
+"k": "theoretical",
+"id": "d71ac4684d7c",
+"x": "d94169602b61"
+},
+{
+"w": "12",
+"t": "الجرائم الاجتماعية.",
+"k": "theoretical",
+"id": "0c55ade7139a",
+"x": "a5dd4643f530"
+},
+{
+"w": "13",
+"t": "عسكرة المجتمع.",
+"k": "theoretical",
+"id": "7e13b989cfc7",
+"x": "4bac527cb19b"
+},
+{
+"w": "14",
+"t": "موقف النظام البعثي من الدين.",
+"k": "theoretical",
+"id": "85747b2bcff0",
+"x": "a06cdaed4ce4"
+},
+{
+"w": "16",
+"t": "انتهاكات القوانين العراقية.",
+"k": "theoretical",
+"id": "c4a40e8d0324",
+"x": "872471afde38"
+},
+{
+"w": "17",
+"t": "صور انتهاكات حقوق الإنسان وجرائم السلطة.",
+"k": "theoretical",
+"id": "4d468157bcd6",
+"x": "410c5b0e7ac0"
+},
+{
+"w": "18",
+"t": "بعض القرارات والانتهاكات السياسية والعسكرية لنظام البعث.",
+"k": "theoretical",
+"id": "67ebe2329a59",
+"x": "940f5f43a117"
+},
+{
+"w": "19",
+"t": "الجرائم البيئية لنظام البعث في العراق.",
+"k": "theoretical",
+"id": "d111b2f151b8",
+"x": "317f1b2ca2a1"
+},
+{
+"w": "20",
+"t": "التلوث الحربي والإشعاعي",
+"k": "theoretical",
+"id": "0866e231c5e9",
+"x": "ac1290852306"
+},
+{
+"w": "21",
+"t": "انفجار الألغام ومخلفات الحروب",
+"k": "theoretical",
+"id": "35bc8ad19646",
+"x": "8e16c5d9ed0f"
+},
+{
+"w": "22",
+"t": "تدمير المدن والقرى",
+"k": "theoretical",
+"id": "18e2fe8fa3c4",
+"x": "4a695807990b"
+},
+{
+"w": "23",
+"t": "سياسة الأرض المحروقة.",
+"k": "theoretical",
+"id": "47cb0e80d1bb",
+"x": "3d5f01a01cbc"
+},
+{
+"w": "24",
+"t": "تجفيف الأهوار.",
+"k": "theoretical",
+"id": "30e8478f24ba",
+"x": "425fd5a75692"
+},
+{
+"w": "25",
+"t": "تجريف بساتين النخيل والأشجار والمزروعات.",
+"k": "theoretical",
+"id": "acc5a5b39f14",
+"x": "f4f392afdb10"
+},
+{
+"w": "26",
+"t": "جرائم المقابر الجماعية .",
+"k": "theoretical",
+"id": "c3ccf04f85a6",
+"x": "0e2634746fec"
+},
+{
+"w": "27",
+"t": "فهوم المقابر الجماعية.",
+"k": "theoretical",
+"id": "e5a465973d6b",
+"x": "53143678301c"
+},
+{
+"w": "28",
+"t": "أحداث المقابر الجماعية المرتكبة من قبل نظام البعث في العراق.",
+"k": "theoretical",
+"id": "f96cd586d8e6",
+"x": "621f6cfbb527"
+},
+{
+"w": "29",
+"t": "جرائم الإبادة الجماعية المرتبطة بالمقابر الجماعية.التصنيف الزمني لمقابر الإبادة الجماعية في العراق للمدة من عام 1963 إلى عام 2003",
+"k": "theoretical",
+"id": "8be9e062d2fe",
+"x": "0237e1cde687"
+}
+]
+},
+{
 "name": "Community Dentistry",
 "nameEn": "Community Dentistry",
 "code": "AHU16147",
@@ -4741,6 +5588,454 @@
 ]
 },
 {
+"name": "Dental Ethics",
+"nameEn": "Dental Ethics",
+"code": "AHU16146",
+"stage": "3",
+"semester": "",
+"system": "annual",
+"oid": "5b57610f-cdce-5acf-89d7-0226d8f7ba9c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvcwfvc2d2tp&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Professional Ethics Review (Evolution, philosophy, human rights, and Dentistry as a Profession)",
+"k": "theoretical",
+"id": "adc5f77ca303",
+"x": "f3cf5cff2fec"
+},
+{
+"w": "2",
+"t": "Principal Features of Dental Ethics, codes of ethics, and patient \"best interests\"",
+"k": "theoretical",
+"id": "9477310c2dda",
+"x": "cc5dc05a48a5"
+},
+{
+"w": "3",
+"t": "Ethical Laws, ethical theories, and the role of the FDI",
+"k": "theoretical",
+"id": "e0c3bca8fdd3",
+"x": "cb8ec74e722a"
+},
+{
+"w": "4",
+"t": "Fundamental Principles of dental ethics (Autonomy, Non-maleficence, Beneficence, Justice, Veracity)",
+"k": "theoretical",
+"id": "2f8936a92d91",
+"x": "9b83d5f5407f"
+},
+{
+"w": "5",
+"t": "Duties and obligations of dentists in general and toward their patients (Models of relationship)",
+"k": "theoretical",
+"id": "8634d981658d",
+"x": "3b7c0b48872e"
+},
+{
+"w": "6",
+"t": "Duties and obligations toward the public, community, and co-professionals",
+"k": "theoretical",
+"id": "3e686f9492cf",
+"x": "76e05d956f49"
+},
+{
+"w": "7",
+"t": "The role of the FDI How does the FDI decide what is ethical? How do individuals ?decide what is ethical How do individuals decide ?what is ethical",
+"k": "theoretical",
+"id": "c29c2331e7b7",
+"x": "768b4a5f73f4"
+},
+{
+"w": "8",
+"t": "Ethical issues and challenges (Access to care, prescriptions, advertising, emergencies, child abuse)",
+"k": "theoretical",
+"id": "5f97209bfddc",
+"x": "dfb1b35b3ff7"
+},
+{
+"w": "9",
+"t": "Ethical issues and challenges (Confidentiality, consent, digital communication, social media, harassment)",
+"k": "theoretical",
+"id": "318441c1bd73",
+"x": "38dce4c89ffc"
+},
+{
+"w": "10",
+"t": "Patients with Compromised Capacity and the impact of business/conflict of interest on dentistry",
+"k": "theoretical",
+"id": "3276c9f72ea2",
+"x": "07e2e825003f"
+},
+{
+"w": "11",
+"t": "Ethics and dental research (Importance, ethical requirements, Ethics Review Committee Approtial)",
+"k": "theoretical",
+"id": "95e8959373fc",
+"x": "430c098ff1df"
+},
+{
+"w": "12",
+"t": "Ethics and dental research (Scientific merit, risks/benefits, informed consent, confidentiality, conflict of roles)",
+"k": "theoretical",
+"id": "628296c036ad",
+"x": "a67cf7ab3965"
+},
+{
+"w": "13",
+"t": "The standard of care, evidence-informed decision making, and conflicting obligations",
+"k": "theoretical",
+"id": "291d8c389fbb",
+"x": "4bcc5d59a145"
+},
+{
+"w": "14",
+"t": "Central Values of Dental Practice, aesthetic values, and the duty to treat (patients of record vs. unknown)",
+"k": "theoretical",
+"id": "7b1b8697f6af",
+"x": "bb206a626d9d"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "61fa360eb4af",
+"x": "286c1c3e697d"
+},
+{
+"w": "16",
+"t": "Four models of the dentist-patient relationship: The Guild Model. The Agent Model Duties and obligation of dentists",
+"k": "theoretical",
+"id": "a23daab142f2",
+"x": "3e8b3cca04de"
+},
+{
+"w": "17",
+"t": "Duties of dental surgeons and specialists in consultations",
+"k": "theoretical",
+"id": "ff8df63165aa",
+"x": "32adf7d068a9"
+},
+{
+"w": "18",
+"t": "Responsibilities of dental surgeons to one another Ideal Relationships between Co- professionals",
+"k": "theoretical",
+"id": "65cd3fe97101",
+"x": "3ea9ca862d08"
+},
+{
+"w": "19",
+"t": "Ethical Questions and Legal Questions Choosing to Re-ethical",
+"k": "theoretical",
+"id": "58ce33ba38aa",
+"x": "03df1ef386fc"
+},
+{
+"w": "20",
+"t": "Examples of ethical issues and Challenges 1- Access to dental care 2- Abuse of prescriptions by patients 3- Advertising 4- Emergency care 5- Financial arrangements 6-Disclosure and misrepresentation Child abuse -7",
+"k": "theoretical",
+"id": "97510aa80a8f",
+"x": "b534ce985cf8"
+},
+{
+"w": "21",
+"t": "8- Competence and judgment - Confidentialit 10- Dating patients 11- Delegation of duties 12- Digital",
+"k": "theoretical",
+"id": "af8be04deb62",
+"x": "8a3c6ce449b1"
+},
+{
+"w": "22",
+"t": "Patients with Compromised Capacity. Treatment decisions for patients with compromised capacity The role of parents and legal guardians The capacity for autonomous decision making. Dealing with patients with partially compromised",
+"k": "theoretical",
+"id": "14d5e55903ba",
+"x": "08f5e2940f39"
+},
+{
+"w": "23",
+"t": "Ethical Requirements Ethics Review Committee - Approtial",
+"k": "theoretical",
+"id": "3de4bf9111fc",
+"x": "ae46392f6dc4"
+},
+{
+"w": "24",
+"t": "Importance of Dental Research Research in Dental Practice",
+"k": "theoretical",
+"id": "1f587e3d5fce",
+"x": "a1d829dfb4ab"
+},
+{
+"w": "25",
+"t": "'- Scientific Merit - Social Value - Risks and Benefits Informed Consent",
+"k": "theoretical",
+"id": "46e45605b568",
+"x": "388a68981d82"
+},
+{
+"w": "26",
+"t": "'- Confidentiality - Conflict of Roles Honest Reporting of - :Results",
+"k": "theoretical",
+"id": "aaf68931a538",
+"x": "c19d4a009ecb"
+},
+{
+"w": "27",
+"t": "Who determines how a dentist should behave? A local or a global standard of care? Transparency of care, guidelines, and protocols. Shared decision-making, evidence informed decision making, and evidence- Individualization",
+"k": "theoretical",
+"id": "7d21795c810c",
+"x": "6621ba2d1dbb"
+},
+{
+"w": "28",
+"t": "Difficult Professional-Ethical Judgments A Model of Professional-Ethical Decision-Making Conflicting Professional Obligations Conflicts Between Professional and Other )bligations Conscientiou",
+"k": "theoretical",
+"id": "58cf7da561fb",
+"x": "2edcc055a562"
+},
+{
+"w": "29",
+"t": "The Central Values of Dental Practice The Patient's Life and General Health The Patient's Oral Health The Patient's Autonomy The Dentist's Preferred Patterns of Practice Aesthetic Values Efficiency in the Use of Resources Ranking Dentistry's Central Values Thinking about the Case",
+"k": "theoretical",
+"id": "9c484040b53a",
+"x": "91aa96838a68"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "2cda2e9c41ed",
+"x": "362055eb6792"
+}
+]
+},
+{
+"name": "Dental Radiology",
+"nameEn": "Dental Radiology",
+"code": "AHU16148",
+"stage": "3",
+"semester": "",
+"system": "annual",
+"oid": "ee3b0513-df3b-5bd3-a518-4167a504d2aa",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvifrxhcn68s&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "(Introduction and definitions of nature of radiation, type of radiation) Production of radiation (x-ray machine, interaction of x-ray with matter) composition of matter/ Part 1",
+"k": "theoretical",
+"id": "f5da2d7d951d",
+"x": "f3edb9838bd4"
+},
+{
+"w": "2",
+"t": "(Introduction and definitions of nature of radiation, type of radiation) Production of radiation (x-ray machine, interaction of x-ray with matter) composition of matter/ Part2",
+"k": "theoretical",
+"id": "ba727ce9fcb6",
+"x": "24d113180613"
+},
+{
+"w": "3",
+"t": "(Types of x-ray films, processing cycle, dark room, intensifying screen Intraoral projection (periapical, bitewing, and occlusal radiography)/ Part1",
+"k": "theoretical",
+"id": "3b5e9a8a2855",
+"x": "5be8e1d2d941"
+},
+{
+"w": "4",
+"t": "(Types of x-ray films, processing cycle, dark room, intensifying screen Intraoral projection (periapical, bitewing, and occlusal radiography)/ Part2",
+"k": "theoretical",
+"id": "5bb9258bdff9",
+"x": "e7e763db7348"
+},
+{
+"w": "5",
+"t": "(Dosimetry and invers square low) Projection geometry (sharpness, distortion, image characteristics and artifacts)/ Part1",
+"k": "theoretical",
+"id": "dea26989bc74",
+"x": "eea4fd29c88f"
+},
+{
+"w": "6",
+"t": "(Dosimetry and invers square low) Projection geometry (sharpness, distortion, image characteristics and artifacts)/ Part2",
+"k": "theoretical",
+"id": "f35a953499a4",
+"x": "f554a5b91163"
+},
+{
+"w": "7",
+"t": "(Direct & indirect effects, deterministic and stochastic effect) Safety and Protection (source of exposure, dose limits, exposure and risk and reducing dental exposure)/ part1",
+"k": "theoretical",
+"id": "a2d05d609fab",
+"x": "620c487720ea"
+},
+{
+"w": "8",
+"t": "(Direct & indirect effects, deterministic and stochastic effect) Safety and Protection (source of exposure, dose limits, exposure and risk and reducing dental exposure)/ Part2",
+"k": "theoretical",
+"id": "4dbb6d730336",
+"x": "29af4bc9a1ec"
+},
+{
+"w": "9",
+"t": "(Teeth, supporting structures, maxilla and mid facial bones) Radiographic anatomy part2 (mandible, TMJ, restorative materials)/ Part1",
+"k": "theoretical",
+"id": "9f537407fc89",
+"x": "6b1df2fe114e"
+},
+{
+"w": "10",
+"t": "(Teeth, supporting structures, maxilla and mid facial bones) Radiographic anatomy part2 (mandible, TMJ, restorative materials)/ Part2",
+"k": "theoretical",
+"id": "df07c52ea14d",
+"x": "cebde190e15f"
+},
+{
+"w": "11",
+"t": "(Acquired and developmental) Craniofacial anomalies (Cleft lip and palate)/ Part 1",
+"k": "theoretical",
+"id": "eb721a48f661",
+"x": "379d5f2b2450"
+},
+{
+"w": "12",
+"t": "(Acquired and developmental) Craniofacial anomalies (Cleft lip and palate)/ Part2",
+"k": "theoretical",
+"id": "e8c71ac88529",
+"x": "81b07ad15e44"
+},
+{
+"w": "13",
+"t": "Panoramic radiography _ (Principles, technique, position and interpretation)",
+"k": "theoretical",
+"id": "1a671c536ecb",
+"x": "fa3d7045f00a"
+},
+{
+"w": "14",
+"t": "Digital radiography (Strength, limitations, comparing with conventional radiography and indications)",
+"k": "theoretical",
+"id": "35c6b9ad2536",
+"x": "60281b01e5ba"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "45b5256ba64f",
+"x": "2820f1f536d8"
+},
+{
+"w": "16",
+"t": "Craniofacial imaging (Types, indication and interpretation) Cephalometric imaging (technique, indications, evaluation of the image)/ Part1",
+"k": "theoretical",
+"id": "2bfe703daea2",
+"x": "452c7aaa268e"
+},
+{
+"w": "17",
+"t": "Craniofacial imaging (Types, indication and interpretation) Cephalometric imaging (technique, indications, evaluation of the image)/ Part 2",
+"k": "theoretical",
+"id": "44c453853c57",
+"x": "9d72f06d4861"
+},
+{
+"w": "18",
+"t": "Radiographic interpretation of common diseases (Interpretation of dental caries, and periodontal disease) Inflammatory conditions of the jaws (periapical inflammatory disease, osteomyelitis, pericoronitis)/ Part 1",
+"k": "theoretical",
+"id": "b1dde7027daa",
+"x": "b0a764d5d29b"
+},
+{
+"w": "19",
+"t": "Radiographic interpretation of common diseases (Interpretation of dental caries, and periodontal disease) Inflammatory conditions of the jaws (periapical inflammatory disease, osteomyelitis, pericoronitis)/ Part 2",
+"k": "theoretical",
+"id": "fdab43030f49",
+"x": "635cf459984e"
+},
+{
+"w": "20",
+"t": "Cysts of the jaw (Odontogenic and nonodontogenic cysts)",
+"k": "theoretical",
+"id": "5eceac7af590",
+"x": "f604416e2750"
+},
+{
+"w": "21",
+"t": "Computed tomography (Indications, strength, limitations) CBCT (principles, components, strength and limitations) . CBCT (clinical applications in maxillofacial region, anatomy and interpretations) / Part 1",
+"k": "theoretical",
+"id": "d74d292c9e0f",
+"x": "520ef08c546d"
+},
+{
+"w": "22",
+"t": "Computed tomography (Indications, strength, limitations) CBCT (principles, components, strength and limitations) . CBCT (clinical applications in maxillofacial region, anatomy and interpretations)/ Part 2",
+"k": "theoretical",
+"id": "6570907c1dfa",
+"x": "4d4daccae25f"
+},
+{
+"w": "23",
+"t": "Computed tomography (Indications, strength, limitations) CBCT (principles, components, strength and limitations) . CBCT (clinical applications in maxillofacial region, anatomy and interpretations)/ Part 3",
+"k": "theoretical",
+"id": "f9e903ce31da",
+"x": "bdcac4a58f48"
+},
+{
+"w": "24",
+"t": "Patient's management (Management of child patient, contrast media & localization technique",
+"k": "theoretical",
+"id": "1a6fba1a061a",
+"x": "de1f4a7d482c"
+},
+{
+"w": "25",
+"t": "Infection control (Infection control in radiography clinic, protection of pt., protection of workers) Prescribing diagnostic imaging (radiologic examination and guide lines for ordering imaging)",
+"k": "theoretical",
+"id": "1d0350920f7a",
+"x": "c89369eeb7a1"
+},
+{
+"w": "26",
+"t": "Infection control (Infection control in radiography clinic, protection of pt., protection of workers) Prescribing diagnostic imaging (radiologic examination and guide lines for ordering imaging)/ Part 2",
+"k": "theoretical",
+"id": "84a2dbb79369",
+"x": "827f373a7763"
+},
+{
+"w": "27",
+"t": "Radiography AND Implantology (modalities, indications) Radiography AND Implantology (modalities, indications)",
+"k": "theoretical",
+"id": "a2958d76b641",
+"x": "0e398f981e77"
+},
+{
+"w": "28",
+"t": "Advanced imaging modalities (CT, MRI and ultrasound) Salivary gland disease (imaging modalities, interpretation) //TMJ abnormalities",
+"k": "theoretical",
+"id": "cf2826ed8302",
+"x": "13b379225432"
+},
+{
+"w": "29",
+"t": "Advanced imaging modalities (CT, MRI and ultrasound) Salivary gland disease (imaging modalities, interpretation) // Trauma",
+"k": "theoretical",
+"id": "43824e559233",
+"x": "40e5a9b1121e"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "bed2719d0064",
+"x": "a8a026e8e079"
+}
+]
+},
+{
 "name": "General Pathology",
 "nameEn": "General Pathology",
 "code": "AHU16149",
@@ -5101,6 +6396,230 @@
 "k": "theoretical",
 "id": "f40d6041f624",
 "x": "b9c58fe00358"
+}
+]
+},
+{
+"name": "Oral Surgery",
+"nameEn": "Oral Surgery",
+"code": "AHU16141",
+"stage": "3",
+"semester": "",
+"system": "annual",
+"oid": "8a5fbb9e-3bab-5222-bf12-1f9343b1031c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgwh42gncxl&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "History taking",
+"k": "theoretical",
+"id": "608051cf6ee3",
+"x": "b6f507acaeb2"
+},
+{
+"w": "2",
+"t": "Examination",
+"k": "theoretical",
+"id": "1971523638fa",
+"x": "403134c18f9c"
+},
+{
+"w": "3",
+"t": "Communicable pathogenic organisms",
+"k": "theoretical",
+"id": "70586f32939a",
+"x": "656ff6b38de8"
+},
+{
+"w": "4",
+"t": "Maintenance of Sterility",
+"k": "theoretical",
+"id": "66082a945f84",
+"x": "1ed0d534e91e"
+},
+{
+"w": "5",
+"t": "Extraction of teeth and Contraindications of extraction",
+"k": "theoretical",
+"id": "007b6c982455",
+"x": "bffe242bd76b"
+},
+{
+"w": "6",
+"t": "Contra-indications of teeth extraction",
+"k": "theoretical",
+"id": "d6bc932b4ebb",
+"x": "abbe6eecaed8"
+},
+{
+"w": "7",
+"t": "Light illumination.",
+"k": "theoretical",
+"id": "0e0288bd5c42",
+"x": "962f1111bee9"
+},
+{
+"w": "8",
+"t": "Forceps for the mandibular teeth.",
+"k": "theoretical",
+"id": "0d8a7757d15a",
+"x": "4e0caee413cb"
+},
+{
+"w": "9",
+"t": "Soft tissue retraction.",
+"k": "theoretical",
+"id": "afde73a28088",
+"x": "32005bc3f80e"
+},
+{
+"w": "10",
+"t": "Line of withdratial",
+"k": "theoretical",
+"id": "c64c847a9c08",
+"x": "e8da141751f2"
+},
+{
+"w": "11",
+"t": "Clinical uses of elevators",
+"k": "theoretical",
+"id": "a7624af39aba",
+"x": "bbad82a50f1d"
+},
+{
+"w": "12",
+"t": "Complications of Dental extraction",
+"k": "theoretical",
+"id": "a09d5c9d23f5",
+"x": "5b0ac5b5e2e0"
+},
+{
+"w": "13",
+"t": "Complications of Dental extraction",
+"k": "theoretical",
+"id": "49987f018e8f",
+"x": "d698c6511673"
+},
+{
+"w": "14",
+"t": "Instruments of basic oral surgery",
+"k": "theoretical",
+"id": "bfd46b5900e9",
+"x": "770bbcad5e73"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "46062174ef41",
+"x": "67a4333fe85c"
+},
+{
+"w": "16",
+"t": "Neurophysiology",
+"k": "theoretical",
+"id": "1cce79fb124a",
+"x": "09603f70be6d"
+},
+{
+"w": "17",
+"t": "Pharmacokinetics of local anesthetics",
+"k": "theoretical",
+"id": "814764092eba",
+"x": "663f7b40e3ea"
+},
+{
+"w": "18",
+"t": "Vasoconstrictors",
+"k": "theoretical",
+"id": "88970ff6529f",
+"x": "1268f8554c46"
+},
+{
+"w": "19",
+"t": "Trigeminal nerve",
+"k": "theoretical",
+"id": "aad439fa3a20",
+"x": "7b21d3b9a3a2"
+},
+{
+"w": "20",
+"t": "Osteology",
+"k": "theoretical",
+"id": "713b8471095c",
+"x": "26589ad1917b"
+},
+{
+"w": "21",
+"t": "Armamentarium",
+"k": "theoretical",
+"id": "2aba45f2d372",
+"x": "94539962919d"
+},
+{
+"w": "22",
+"t": "Basic injection techniques",
+"k": "theoretical",
+"id": "08ce7f5b2239",
+"x": "d34451f1dab8"
+},
+{
+"w": "23",
+"t": "Techniques of mandibular anesthesia",
+"k": "theoretical",
+"id": "9df2e698bfd2",
+"x": "5abd50582730"
+},
+{
+"w": "24",
+"t": "Supplemental injection techniques",
+"k": "theoretical",
+"id": "bdd459df0dfb",
+"x": "8b016ddb8478"
+},
+{
+"w": "25",
+"t": "Local Complications",
+"k": "theoretical",
+"id": "5e3b00ff6637",
+"x": "d2b49c6ed9a7"
+},
+{
+"w": "26",
+"t": "Pain on injection",
+"k": "theoretical",
+"id": "b1d6d3dae033",
+"x": "5cfcc9fcc8d1"
+},
+{
+"w": "27",
+"t": "Systemic complications",
+"k": "theoretical",
+"id": "65184a98f47d",
+"x": "566f9662a2af"
+},
+{
+"w": "28",
+"t": "Computer contro7lled local anesthetic delivery",
+"k": "theoretical",
+"id": "5779611896ec",
+"x": "2b03bda0b676"
+},
+{
+"w": "29",
+"t": "Sedation techniques",
+"k": "theoretical",
+"id": "92ba990e7779",
+"x": "0094b58f4a6e"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "08ca971ecce6",
+"x": "c70b9f9571c1"
 }
 ]
 },
@@ -6925,6 +8444,1126 @@
 ]
 },
 {
+"name": "General Medicine",
+"nameEn": "General Medicine",
+"code": "AHU16167",
+"stage": "4",
+"semester": "",
+"system": "annual",
+"oid": "2644d6b7-a2a9-5ae5-8bad-124c4b0b593e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh13cqr7tbm&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Diabetes Mellitus 1",
+"k": "theoretical",
+"id": "ca55659ca3a3",
+"x": "a8a758ea64e8"
+},
+{
+"w": "2",
+"t": "Diabetes Mellitus 2",
+"k": "theoretical",
+"id": "b085ac2434ec",
+"x": "6b6c0e293d67"
+},
+{
+"w": "3",
+"t": "White Blood Cells Disorders 1",
+"k": "theoretical",
+"id": "e4e1506abbc1",
+"x": "16adcb5532bf"
+},
+{
+"w": "4",
+"t": "White Blood Cells Disorders 2",
+"k": "theoretical",
+"id": "da079ae6df40",
+"x": "4ff29c7251fb"
+},
+{
+"w": "5",
+"t": "Hemostasis and Bleeding Disorders 1",
+"k": "theoretical",
+"id": "7881f674dbf2",
+"x": "7694837d4c45"
+},
+{
+"w": "6",
+"t": "Hemostasis and Bleeding Disorders 2",
+"k": "theoretical",
+"id": "48ce85f4e47f",
+"x": "e45616061287"
+},
+{
+"w": "7",
+"t": "Adrenal Gland Disorders 1",
+"k": "theoretical",
+"id": "0a2186815ca1",
+"x": "02af750cf0d4"
+},
+{
+"w": "8",
+"t": "Adrenal Gland Disorders 2",
+"k": "theoretical",
+"id": "aa9fd7a43743",
+"x": "690a065a959e"
+},
+{
+"w": "9",
+"t": "Gastrointestinal Diseases",
+"k": "theoretical",
+"id": "9b44dd5f45eb",
+"x": "e3a9545da25d"
+},
+{
+"w": "10",
+"t": "Peptic Ulcer Disease 1",
+"k": "theoretical",
+"id": "86f75cecb3ec",
+"x": "00a07b0d7c09"
+},
+{
+"w": "11",
+"t": "Peptic Ulcer Disease 2",
+"k": "theoretical",
+"id": "b748fa6af1e7",
+"x": "5ad4a7d375a7"
+},
+{
+"w": "12",
+"t": "Inestine",
+"k": "theoretical",
+"id": "772d6c3a9f57",
+"x": "9378a6548fd6"
+},
+{
+"w": "13",
+"t": "Inflammatory Bowel Disease 1",
+"k": "theoretical",
+"id": "00aabf2076d1",
+"x": "3b3da1ebcfe4"
+},
+{
+"w": "14",
+"t": "Inflammatory Bowel Disease 2",
+"k": "theoretical",
+"id": "82c2f475fada",
+"x": "f6e935bbef3a"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "4999ab6f0ade",
+"x": "6b28557f4f6c"
+},
+{
+"w": "16",
+"t": "Hypertension",
+"k": "theoretical",
+"id": "690cf1ea72b6",
+"x": "260e2713d0a0"
+},
+{
+"w": "17",
+"t": "Infective Endocarditis",
+"k": "theoretical",
+"id": "b59e7bb824a3",
+"x": "2f5dd93f2d14"
+},
+{
+"w": "18",
+"t": "Ischemic Heart Disease",
+"k": "theoretical",
+"id": "06c1e4a7843b",
+"x": "ecfea71e0699"
+},
+{
+"w": "19",
+"t": "Heart Failure",
+"k": "theoretical",
+"id": "6ef11997365e",
+"x": "005a62f02dbf"
+},
+{
+"w": "20",
+"t": "Cardiac Arrhythmias",
+"k": "theoretical",
+"id": "66cca5807c76",
+"x": "57fb4b69b88a"
+},
+{
+"w": "21",
+"t": "Throid Diseases",
+"k": "theoretical",
+"id": "abde7a6add8d",
+"x": "98d487143bab"
+},
+{
+"w": "22",
+"t": "Kidney Diseases",
+"k": "theoretical",
+"id": "bd1a763ab392",
+"x": "f09aacf7bc94"
+},
+{
+"w": "23",
+"t": "Immunologic Diseases",
+"k": "theoretical",
+"id": "d4a96858227d",
+"x": "0d60025a9662"
+},
+{
+"w": "24",
+"t": "Liver Diseases",
+"k": "theoretical",
+"id": "7cbfb8b37880",
+"x": "11f3a043de12"
+},
+{
+"w": "25",
+"t": "Pulmonary Diseases",
+"k": "theoretical",
+"id": "caab622f2ab4",
+"x": "e8c7d5102d1e"
+},
+{
+"w": "26",
+"t": "Red Blood Cells Disorders",
+"k": "theoretical",
+"id": "0b382cd0a980",
+"x": "df78eef8b598"
+},
+{
+"w": "27",
+"t": "Drug and Alcohol Abuse",
+"k": "theoretical",
+"id": "a61614a65ab6",
+"x": "1148d07db1b3"
+},
+{
+"w": "28",
+"t": "Psychiatric Disorders",
+"k": "theoretical",
+"id": "c127592f3fb3",
+"x": "7e9e10e4fc5b"
+},
+{
+"w": "29",
+"t": "Anxiety andEating Disorders",
+"k": "theoretical",
+"id": "4bc3af85bc9e",
+"x": "fa01270d3035"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "a30daddb421b",
+"x": "4d0a1f7415d4"
+}
+]
+},
+{
+"name": "General Surgery",
+"nameEn": "General Surgery",
+"code": "AHU16168",
+"stage": "4",
+"semester": "",
+"system": "annual",
+"oid": "f9e0bc73-a9ca-5961-9ade-d85688781d77",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuyfhaje45fs&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Metabolic response to injury",
+"k": "theoretical",
+"id": "9bcabc4de0ee",
+"x": "829272713249"
+},
+{
+"w": "2",
+"t": "Metabolic response to injury",
+"k": "theoretical",
+"id": "490993ad9fc9",
+"x": "dadbcc652184"
+},
+{
+"w": "3",
+"t": "Wound healing Introduction",
+"k": "theoretical",
+"id": "354d88c8e329",
+"x": "bd2aa8795f87"
+},
+{
+"w": "4",
+"t": "Wound healing Introduction",
+"k": "theoretical",
+"id": "c5a8ab4d4d98",
+"x": "55ec1ebb809f"
+},
+{
+"w": "5",
+"t": "Surgical wound infections",
+"k": "theoretical",
+"id": "18e8a881f18c",
+"x": "7d99e08aed5e"
+},
+{
+"w": "6",
+"t": "Surgical wound infections",
+"k": "theoretical",
+"id": "e3acb0ddd7c4",
+"x": "f1478328f4f4"
+},
+{
+"w": "7",
+"t": "Hemorrhage Introduction",
+"k": "theoretical",
+"id": "110423c560dc",
+"x": "bdef3cf415a1"
+},
+{
+"w": "8",
+"t": "Hemorrhage Introduction",
+"k": "theoretical",
+"id": "04909047dd1e",
+"x": "687413f588d9"
+},
+{
+"w": "9",
+"t": "Shock Introduction",
+"k": "theoretical",
+"id": "2d5f4dcfeca2",
+"x": "c51cccfbda81"
+},
+{
+"w": "10",
+"t": "Shock Introduction",
+"k": "theoretical",
+"id": "0efc31e12bb3",
+"x": "97aaadbb8f60"
+},
+{
+"w": "11",
+"t": "Blood transfusion",
+"k": "theoretical",
+"id": "644c821cf5fb",
+"x": "b22940c04c2b"
+},
+{
+"w": "12",
+"t": "Blood transfusion",
+"k": "theoretical",
+"id": "b387e3edc0e7",
+"x": "b001b28d56ca"
+},
+{
+"w": "13",
+"t": "Parenteral feeding",
+"k": "theoretical",
+"id": "4a5e6f3d55b7",
+"x": "b77da30f0e2e"
+},
+{
+"w": "14",
+"t": "Parenteral feeding",
+"k": "theoretical",
+"id": "9b7ce0374295",
+"x": "59e1db07dfb0"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "a8d49c355a56",
+"x": "ddf673405809"
+},
+{
+"w": "16",
+"t": "Fluid balance",
+"k": "theoretical",
+"id": "3fa90ea44ee0",
+"x": "caacf727ff32"
+},
+{
+"w": "17",
+"t": "Fluid balance",
+"k": "theoretical",
+"id": "2ec095ec7966",
+"x": "343de253e934"
+},
+{
+"w": "18",
+"t": "Electrolyte’s balance",
+"k": "theoretical",
+"id": "d2f8c776457f",
+"x": "aec7d0bcdbe4"
+},
+{
+"w": "19",
+"t": "Electrolyte’s balance",
+"k": "theoretical",
+"id": "fe0672a0aa96",
+"x": "59f35bdfb04d"
+},
+{
+"w": "20",
+"t": "Head injury",
+"k": "theoretical",
+"id": "ac3106f8f35e",
+"x": "e53473400119"
+},
+{
+"w": "21",
+"t": "Head injury",
+"k": "theoretical",
+"id": "5e88a3e62ba9",
+"x": "fbbfa00d9880"
+},
+{
+"w": "22",
+"t": "Preoperative preparation",
+"k": "theoretical",
+"id": "33a8d3191887",
+"x": "cda805a96ef0"
+},
+{
+"w": "23",
+"t": "Anesthesia & Pain",
+"k": "theoretical",
+"id": "71f232c7b4c0",
+"x": "cbe9d6c1836a"
+},
+{
+"w": "24",
+"t": "Perioperative care",
+"k": "theoretical",
+"id": "fb3fb718a96f",
+"x": "809efc5bdacb"
+},
+{
+"w": "25",
+"t": "Perioperative care",
+"k": "theoretical",
+"id": "749cba4cfe35",
+"x": "d5db551cc6f1"
+},
+{
+"w": "26",
+"t": "General postoperative problems and management",
+"k": "theoretical",
+"id": "84c7203ffa2e",
+"x": "c2edc4df361a"
+},
+{
+"w": "27",
+"t": "Day case surgery",
+"k": "theoretical",
+"id": "78a4bcc6d4d7",
+"x": "210dc15d9909"
+},
+{
+"w": "28",
+"t": "Surgical ethics and law",
+"k": "theoretical",
+"id": "3d9ca2e99a31",
+"x": "b70e3fc11af7"
+},
+{
+"w": "29",
+"t": "Patient safety Introduction",
+"k": "theoretical",
+"id": "6e4be87fc7a0",
+"x": "f829a7afb875"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "9d68c3c9d2f0",
+"x": "5fab0ff9b611"
+}
+]
+},
+{
+"name": "Operative and esthetic dentistry and endodontics",
+"nameEn": "Operative and esthetic dentistry and endodontics",
+"code": "AHU16165",
+"stage": "4",
+"semester": "",
+"system": "annual",
+"oid": "abc4f054-df51-5788-aadf-a61a14223ed8",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvjaba7u309i&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Biologic Considerations of Enamel structure and its Clinical significance in Practice of Operative Dentistry.",
+"k": "theoretical",
+"id": "e1ed3f3e32c2",
+"x": "91dae79968b1"
+},
+{
+"w": "2",
+"t": "Biologic Considerations of Enamel structure and its Clinical significance in Practice of Operative Dentistry.",
+"k": "theoretical",
+"id": "88c42cd01f95",
+"x": "16d5b537d658"
+},
+{
+"w": "3",
+"t": "Biologic Considerations of Dentin structure & its Clinical Significance in Operative Dentistry",
+"k": "theoretical",
+"id": "bc791141f981",
+"x": "94e78b29f55e"
+},
+{
+"w": "4",
+"t": "Biologic Considerations of Dentin structure & its Clinical Significance in Operative Dentistry",
+"k": "theoretical",
+"id": "92a82fedb61b",
+"x": "44fb6abce6f3"
+},
+{
+"w": "5",
+"t": "Patient Evaluation, Diagnosis & Treatment Planning",
+"k": "theoretical",
+"id": "7f3ff5a5be91",
+"x": "5eb9105d44e2"
+},
+{
+"w": "6",
+"t": "Patient Evaluation, Diagnosis & Treatment Planning",
+"k": "theoretical",
+"id": "87046155ad44",
+"x": "cd215285c8ca"
+},
+{
+"w": "7",
+"t": "Caries Management (Diagnosis & treatment strategies)",
+"k": "theoretical",
+"id": "cde15bd2d8cb",
+"x": "6e0d9a202ed8"
+},
+{
+"w": "8",
+"t": "Cervical Lesions (carious and non-carious lesions)",
+"k": "theoretical",
+"id": "83ec23d11f5b",
+"x": "183ad2543492"
+},
+{
+"w": "9",
+"t": "Restorative Dentistry and Pulpal Health",
+"k": "theoretical",
+"id": "6867079d7692",
+"x": "d444894514eb"
+},
+{
+"w": "10",
+"t": "Management of Deep-Seated Caries",
+"k": "theoretical",
+"id": "af764697c4e2",
+"x": "374d549f3d4a"
+},
+{
+"w": "11",
+"t": "Inflammatory Conditions of the Pulp",
+"k": "theoretical",
+"id": "4309c3bd9ba1",
+"x": "0c79127bd650"
+},
+{
+"w": "12",
+"t": "Inflammatory Conditions of the Pulp",
+"k": "theoretical",
+"id": "29e6dfbc1542",
+"x": "7cb990adc475"
+},
+{
+"w": "13",
+"t": "Treatment of Deep-Seated Caries Simplified anatomical modeling.",
+"k": "theoretical",
+"id": "211ce74df613",
+"x": "38076ea9ce37"
+},
+{
+"w": "14",
+"t": "Treatment of Deep-Seated Caries Simplified anatomical modeling.",
+"k": "theoretical",
+"id": "a8b2fdf54603",
+"x": "c1f4ee6e40ef"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "7aa16635f1cd",
+"x": "27eaf8649c66"
+},
+{
+"w": "16",
+"t": "Fluoride – Releasing Materials",
+"k": "theoretical",
+"id": "5f6e56fe6c0d",
+"x": "7d0aea0d4856"
+},
+{
+"w": "17",
+"t": "Indirect aesthetic adhesive restorations Inlays and Onlays (materials, techniques)",
+"k": "theoretical",
+"id": "d383134381e9",
+"x": "a318ac0daac5"
+},
+{
+"w": "18",
+"t": "CAD/CAM Technology",
+"k": "theoretical",
+"id": "2ffe94303ea3",
+"x": "56301f1790cf"
+},
+{
+"w": "19",
+"t": "Direct tooth-colored restorations (Composite)",
+"k": "theoretical",
+"id": "3e9acb596201",
+"x": "04dae588d333"
+},
+{
+"w": "20",
+"t": "Dental Laser",
+"k": "theoretical",
+"id": "75b07f69832f",
+"x": "d5c5415e666f"
+},
+{
+"w": "21",
+"t": "Application of Laser in Conservative Dentistry.",
+"k": "theoretical",
+"id": "64f8ef780602",
+"x": "19f6353585e7"
+},
+{
+"w": "22",
+"t": "Indirect tooth-colored restorations",
+"k": "theoretical",
+"id": "479cdd5bc2cc",
+"x": "1e0a0083db68"
+},
+{
+"w": "23",
+"t": "Techniques of posterior composite Inlay / Onlay restoration system Laboratory-processed composite inlays and onlays.",
+"k": "theoretical",
+"id": "f85dfbae624f",
+"x": "5286cf7e7028"
+},
+{
+"w": "24",
+"t": "Ceramic veneers, inlays and onlays, clinical procedures.",
+"k": "theoretical",
+"id": "57b44d33a45c",
+"x": "df70d02e26da"
+},
+{
+"w": "25",
+"t": "CAD/CAM techniques",
+"k": "theoretical",
+"id": "56973db4fa59",
+"x": "bef9d6e76a2e"
+},
+{
+"w": "26",
+"t": "Objectives of endodontic treatment",
+"k": "theoretical",
+"id": "1df6fd436426",
+"x": "ff7158c3d719"
+},
+{
+"w": "27",
+"t": "Basic Phases of Treatment",
+"k": "theoretical",
+"id": "264c0221c0f4",
+"x": "a4fc4689e0e2"
+},
+{
+"w": "28",
+"t": "Pulp pathologies",
+"k": "theoretical",
+"id": "20054f9ca693",
+"x": "c54f2ee35fa3"
+},
+{
+"w": "29",
+"t": "Classification of periapical diseases, Access Opening Preparation, Endodontic Instruments, Roentgenography in Endodontics and Root canal preparation",
+"k": "theoretical",
+"id": "60b107c52324",
+"x": "7d351f1b647d"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "24420b942bdc",
+"x": "79d6497adc4d"
+}
+]
+},
+{
+"name": "Oral Pathology",
+"nameEn": "Oral Pathology",
+"code": "AHU16169",
+"stage": "4",
+"semester": "",
+"system": "annual",
+"oid": "edacb6c8-ed03-5a4a-8896-8b3f6e5071bc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh66kmhk2ey&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Biopsy in oral pathology",
+"k": "theoretical",
+"id": "5d153eade36f",
+"x": "ae45ba552c80"
+},
+{
+"w": "2",
+"t": "Healing in oral pathology",
+"k": "theoretical",
+"id": "4d8fd98e199e",
+"x": "da6b2e86067c"
+},
+{
+"w": "3",
+"t": "Dental Caries",
+"k": "theoretical",
+"id": "d98c540b89bf",
+"x": "91ed1c0ff231"
+},
+{
+"w": "4",
+"t": "Pulpitis",
+"k": "theoretical",
+"id": "4b09a0750a6d",
+"x": "69188ec69515"
+},
+{
+"w": "5",
+"t": "Periapical lesions",
+"k": "theoretical",
+"id": "bfc229ac99fd",
+"x": "0fe14d4be033"
+},
+{
+"w": "6",
+"t": "Osteomyelitis",
+"k": "theoretical",
+"id": "e27d60d955df",
+"x": "4d3942408ec4"
+},
+{
+"w": "7",
+"t": "Developmental disorder of teeth",
+"k": "theoretical",
+"id": "19726daf486e",
+"x": "c101a5afa8f7"
+},
+{
+"w": "8",
+"t": "Developmental disorder of soft and hard tissue",
+"k": "theoretical",
+"id": "43cad536070f",
+"x": "89071916317f"
+},
+{
+"w": "9",
+"t": "Non odontogenic cysts",
+"k": "theoretical",
+"id": "701087bfebe2",
+"x": "1df3dc9591dd"
+},
+{
+"w": "10",
+"t": "Odontogenic cysts",
+"k": "theoretical",
+"id": "c25d91552522",
+"x": "36201464fb2f"
+},
+{
+"w": "11",
+"t": "Odontogenic tumors 1",
+"k": "theoretical",
+"id": "d874c0e0bdaf",
+"x": "f737cb589c38"
+},
+{
+"w": "12",
+"t": "Odontogenic tumors 2",
+"k": "theoretical",
+"id": "fa5eca7d5bb3",
+"x": "2a95e64c0d24"
+},
+{
+"w": "13",
+"t": "Benign epithelial lesions, leukoplakia",
+"k": "theoretical",
+"id": "b2cf128a8fd0",
+"x": "d35a5171c799"
+},
+{
+"w": "14",
+"t": "Epithelial Hyperplasia, atrophy and dysplasia",
+"k": "theoretical",
+"id": "d53c68c13abe",
+"x": "c0861df25b01"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "a3a3d985fae1",
+"x": "0f0a4cebdc18"
+},
+{
+"w": "16",
+"t": "Squamous cell carcinoma and other malignant epithelial neoplasms",
+"k": "theoretical",
+"id": "5f80381e02b2",
+"x": "40eac695e008"
+},
+{
+"w": "17",
+"t": "Fibro osseous lesions, metabolic and genetic conditions",
+"k": "theoretical",
+"id": "efe6b2cf480e",
+"x": "f95ec60b2c7d"
+},
+{
+"w": "18",
+"t": "Giant cell lesions",
+"k": "theoretical",
+"id": "3589b60605b9",
+"x": "69c183860e3c"
+},
+{
+"w": "19",
+"t": "Benign tumor of the bone",
+"k": "theoretical",
+"id": "eca199e443a8",
+"x": "821d625bad38"
+},
+{
+"w": "20",
+"t": "Malignant tumor of the bone",
+"k": "theoretical",
+"id": "ee8fe735a35f",
+"x": "e7567c63e66f"
+},
+{
+"w": "21",
+"t": "Viral infection",
+"k": "theoretical",
+"id": "29db15f9d61c",
+"x": "0202068a2781"
+},
+{
+"w": "22",
+"t": "Bacterial and fungal infection",
+"k": "theoretical",
+"id": "7764d096c32a",
+"x": "0195dc40472f"
+},
+{
+"w": "23",
+"t": "Immune mediated disorder 1",
+"k": "theoretical",
+"id": "473e4d0e4284",
+"x": "d15c3c10eb1a"
+},
+{
+"w": "24",
+"t": "Immune mediated disorder 2",
+"k": "theoretical",
+"id": "dcbe43e203a0",
+"x": "a6c4b15a107c"
+},
+{
+"w": "25",
+"t": "Connective tissue lesions",
+"k": "theoretical",
+"id": "2988d4ca5fae",
+"x": "b2844bc3928b"
+},
+{
+"w": "26",
+"t": "Salivary gland disorders",
+"k": "theoretical",
+"id": "6886929090a0",
+"x": "c06ffafb9aa4"
+},
+{
+"w": "27",
+"t": "Salivary gland neoplasms",
+"k": "theoretical",
+"id": "50b84dafbaed",
+"x": "7127dd8e5ce1"
+},
+{
+"w": "28",
+"t": "Hematopoietic tumors, Physical and chemical injuries",
+"k": "theoretical",
+"id": "d8231f1d03fd",
+"x": "1dc0af081f8f"
+},
+{
+"w": "29",
+"t": "Forensic dentistry",
+"k": "theoretical",
+"id": "a24c94ba1399",
+"x": "a1330c583d7e"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "6f40d60b5ddb",
+"x": "5717060b978a"
+}
+]
+},
+{
+"name": "Oral Surgery",
+"nameEn": "Oral Surgery",
+"code": "AHU16166",
+"stage": "4",
+"semester": "",
+"system": "annual",
+"oid": "75a1987d-8215-5a6a-961b-10509b529082",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh3sqr5veqf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Impacted teeth",
+"k": "theoretical",
+"id": "e75a489c0fb3",
+"x": "3a7ad1c045c9"
+},
+{
+"w": "2",
+"t": "Surgery for impacted lower 3rd molar",
+"k": "theoretical",
+"id": "35381a29f912",
+"x": "76285e710093"
+},
+{
+"w": "3",
+"t": "Impacted upper canine",
+"k": "theoretical",
+"id": "d214530590e2",
+"x": "4a4f4fbf8248"
+},
+{
+"w": "4",
+"t": "Dental management of diabetic patient",
+"k": "theoretical",
+"id": "0357fb946a6d",
+"x": "1c6d9b806632"
+},
+{
+"w": "5",
+"t": "Epileptic patient",
+"k": "theoretical",
+"id": "870af1b99926",
+"x": "4514b5caaffb"
+},
+{
+"w": "6",
+"t": "Hypertension",
+"k": "theoretical",
+"id": "404fc7ef7794",
+"x": "f1c936be054c"
+},
+{
+"w": "7",
+"t": "Cardiac disease",
+"k": "theoretical",
+"id": "d35992a7bba8",
+"x": "ffc855090479"
+},
+{
+"w": "8",
+"t": "Sexually transmited disease",
+"k": "theoretical",
+"id": "d910233cf0b1",
+"x": "54cb9cfbf4a8"
+},
+{
+"w": "9",
+"t": "Odontogenic infection",
+"k": "theoretical",
+"id": "603fbb3bfc15",
+"x": "1f4ea0da802a"
+},
+{
+"w": "10",
+"t": "Microbiology of odontogenic infection",
+"k": "theoretical",
+"id": "f1c4b3cf8e98",
+"x": "cdf87b50afc4"
+},
+{
+"w": "11",
+"t": "Treatment of odontogenic",
+"k": "theoretical",
+"id": "ea8371a0fea1",
+"x": "33cc27bb11e3"
+},
+{
+"w": "12",
+"t": "Flap design in dentistry",
+"k": "theoretical",
+"id": "ac05b8de33a2",
+"x": "87dbf7140a39"
+},
+{
+"w": "13",
+"t": "Suturing",
+"k": "theoretical",
+"id": "adb1bd39da91",
+"x": "1db1a21ff3ee"
+},
+{
+"w": "14",
+"t": "Asthma",
+"k": "theoretical",
+"id": "9eb3f6f3cc8a",
+"x": "029bcf2a42ff"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "c2ee907b5bb2",
+"x": "7d1d62238df3"
+},
+{
+"w": "16",
+"t": "Adrenal gland",
+"k": "theoretical",
+"id": "fb9df453422f",
+"x": "00c8a5fc3df8"
+},
+{
+"w": "17",
+"t": "Thyroid gland",
+"k": "theoretical",
+"id": "0fd2befff84a",
+"x": "6c378a29e5fb"
+},
+{
+"w": "18",
+"t": "Heart disease",
+"k": "theoretical",
+"id": "58eeb6fc1caa",
+"x": "dd09434f3c9e"
+},
+{
+"w": "19",
+"t": "CVA",
+"k": "theoretical",
+"id": "495099c0eed6",
+"x": "443681457b5c"
+},
+{
+"w": "20",
+"t": "Patient dentist relationship",
+"k": "theoretical",
+"id": "0ac25c6bb3a6",
+"x": "a738dce8efb0"
+},
+{
+"w": "21",
+"t": "Bleedind disorder",
+"k": "theoretical",
+"id": "cb8a8ce857b3",
+"x": "eaf972fc94d0"
+},
+{
+"w": "22",
+"t": "Blood dyscrasia",
+"k": "theoretical",
+"id": "58d3873199d5",
+"x": "bf39790092c0"
+},
+{
+"w": "23",
+"t": "Aids",
+"k": "theoretical",
+"id": "cba3c7e0e1da",
+"x": "b002543eca21"
+},
+{
+"w": "24",
+"t": "Pregnancy",
+"k": "theoretical",
+"id": "2a461dd2c450",
+"x": "8a21d509a6ae"
+},
+{
+"w": "25",
+"t": "Allergy",
+"k": "theoretical",
+"id": "c36ea764915f",
+"x": "2079ffd7a099"
+},
+{
+"w": "26",
+"t": "Renal failure",
+"k": "theoretical",
+"id": "479080dee1bf",
+"x": "c360881b9975"
+},
+{
+"w": "27",
+"t": "Surgical exodontia",
+"k": "theoretical",
+"id": "a78d4742d605",
+"x": "df950bd78536"
+},
+{
+"w": "28",
+"t": "Complication of teeth extraction",
+"k": "theoretical",
+"id": "b65aef77c9ac",
+"x": "2d4e66feaea6"
+},
+{
+"w": "29",
+"t": "Kit of emergency",
+"k": "theoretical",
+"id": "e8cdebfba69c",
+"x": "ef35a7f44e3e"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "e0b7b4c78b65",
+"x": "1810efc7e0a6"
+}
+]
+},
+{
 "name": "Orthodontics",
 "nameEn": "Orthodontics",
 "code": "AHU16161",
@@ -7289,6 +9928,454 @@
 ]
 },
 {
+"name": "Pediatric Dentistry",
+"nameEn": "Pediatric Dentistry",
+"code": "AHU16162",
+"stage": "4",
+"semester": "",
+"system": "annual",
+"oid": "2ef95e55-0551-51e0-b42d-6cb7185ba151",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvii4ne1p4o7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Eruption of teeth",
+"k": "theoretical",
+"id": "0b2f45c5a746",
+"x": "989d814e0093"
+},
+{
+"w": "2",
+"t": "Development or teeth",
+"k": "theoretical",
+"id": "4fee16d7ab68",
+"x": "1f1dd33b4c86"
+},
+{
+"w": "3",
+"t": "Sheding of teeth",
+"k": "theoretical",
+"id": "4240cb536e0d",
+"x": "35e527b487dc"
+},
+{
+"w": "4",
+"t": "Local factor effect on eruption",
+"k": "theoretical",
+"id": "2c27d80847fb",
+"x": "f5356316320f"
+},
+{
+"w": "5",
+"t": "Systemic factor",
+"k": "theoretical",
+"id": "a2a66988abad",
+"x": "4a704aebd855"
+},
+{
+"w": "6",
+"t": "Eruption cyst",
+"k": "theoretical",
+"id": "259685ea40d2",
+"x": "5d95fd81e8d7"
+},
+{
+"w": "7",
+"t": "Function of primary teeth",
+"k": "theoretical",
+"id": "d94aef568a39",
+"x": "e6adfc60b598"
+},
+{
+"w": "8",
+"t": "Morphological differences",
+"k": "theoretical",
+"id": "257d1fe5fa94",
+"x": "4713ea7be2b2"
+},
+{
+"w": "9",
+"t": "Dental caries",
+"k": "theoretical",
+"id": "5772c5d43efb",
+"x": "8bd12527e639"
+},
+{
+"w": "10",
+"t": "Restorative material",
+"k": "theoretical",
+"id": "a32b70f17fd6",
+"x": "4be8bc1c78f2"
+},
+{
+"w": "11",
+"t": "Principle of cavity preparation",
+"k": "theoretical",
+"id": "7dc8d2f32534",
+"x": "6cbccd3e609d"
+},
+{
+"w": "12",
+"t": "Pulp therapy",
+"k": "theoretical",
+"id": "b8a1999aea1f",
+"x": "db3edb394041"
+},
+{
+"w": "13",
+"t": "Vital pulp therapy",
+"k": "theoretical",
+"id": "027d129645ff",
+"x": "4f216abf1c28"
+},
+{
+"w": "14",
+"t": "Non vital pulp therapy",
+"k": "theoretical",
+"id": "40ab8f638ce2",
+"x": "737d051f9c4f"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "b6dd9996da93",
+"x": "3d3c04f5df2b"
+},
+{
+"w": "16",
+"t": "Matrices and retainers",
+"k": "theoretical",
+"id": "75e0d6d8c0ac",
+"x": "c2b9e7282340"
+},
+{
+"w": "17",
+"t": "Rubber dam",
+"k": "theoretical",
+"id": "14bf79a0b761",
+"x": "4805e2fcc6a3"
+},
+{
+"w": "18",
+"t": "Stainless steel crown",
+"k": "theoretical",
+"id": "0a6dc5f6763c",
+"x": "05996db86118"
+},
+{
+"w": "19",
+"t": "Space maintainer",
+"k": "theoretical",
+"id": "4d0f5b492f66",
+"x": "7084cde9245a"
+},
+{
+"w": "20",
+"t": "Space regainer",
+"k": "theoretical",
+"id": "785f54ba3762",
+"x": "517419c071d7"
+},
+{
+"w": "21",
+"t": "Infection",
+"k": "theoretical",
+"id": "25bcf5522132",
+"x": "d11729e43c9e"
+},
+{
+"w": "22",
+"t": "Oral surgery in children",
+"k": "theoretical",
+"id": "faf1a5efb04b",
+"x": "32b77ad5bd04"
+},
+{
+"w": "23",
+"t": "Extraction of primary teeth",
+"k": "theoretical",
+"id": "01facf532450",
+"x": "895cf94a677b"
+},
+{
+"w": "24",
+"t": "Anaesthetic technique",
+"k": "theoretical",
+"id": "4b6e3d475207",
+"x": "e6804be9ab4f"
+},
+{
+"w": "25",
+"t": "Sedation",
+"k": "theoretical",
+"id": "f337cdad4c3d",
+"x": "5c2fbb6cf323"
+},
+{
+"w": "26",
+"t": "Complication",
+"k": "theoretical",
+"id": "c9d969f1921f",
+"x": "7ef2e25250c5"
+},
+{
+"w": "27",
+"t": "Art technique",
+"k": "theoretical",
+"id": "376c9b72309d",
+"x": "7afb3c97f1f8"
+},
+{
+"w": "28",
+"t": "Oral lesion in children",
+"k": "theoretical",
+"id": "e338b223a62f",
+"x": "5dc50927c800"
+},
+{
+"w": "29",
+"t": "Early childhood caries",
+"k": "theoretical",
+"id": "53650648f385",
+"x": "7afed042b36b"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "f90befefc31c",
+"x": "8e3b08eb9e81"
+}
+]
+},
+{
+"name": "Periodontics",
+"nameEn": "Periodontics",
+"code": "AHU16163",
+"stage": "4",
+"semester": "",
+"system": "annual",
+"oid": "f9612916-72a1-5744-9dfc-7a69e6a75d98",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh4ug1brm1d&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Terms, definitions and anatomy of periodontium",
+"k": "theoretical",
+"id": "ebe7c20c6bda",
+"x": "62456ace4b6f"
+},
+{
+"w": "2",
+"t": "anatomy of periodontium",
+"k": "theoretical",
+"id": "871bc6c4f248",
+"x": "9204eff1f63c"
+},
+{
+"w": "3",
+"t": "Anatomy of the Periodontium",
+"k": "theoretical",
+"id": "5c36ea8ec6c8",
+"x": "79f0afd424c9"
+},
+{
+"w": "4",
+"t": "Anatomy of the Periodontium",
+"k": "theoretical",
+"id": "d6996fb3e609",
+"x": "167d57108af5"
+},
+{
+"w": "5",
+"t": "Classification of periodontal diseases and conditions (2017)",
+"k": "theoretical",
+"id": "4a21d431f0e2",
+"x": "2805eea88349"
+},
+{
+"w": "6",
+"t": "Classification of periodontal diseases and conditions (2017)",
+"k": "theoretical",
+"id": "c2e33da311f1",
+"x": "1bafde5f2fed"
+},
+{
+"w": "7",
+"t": "Classification of periodontal diseases and conditions (2017)",
+"k": "theoretical",
+"id": "e689c05860bc",
+"x": "a0710701b402"
+},
+{
+"w": "8",
+"t": "Classification of periodontal diseases and conditions (2017)",
+"k": "theoretical",
+"id": "c8e024094561",
+"x": "a8ca6b281492"
+},
+{
+"w": "9",
+"t": "Etiology of periodontal disease and risk factors",
+"k": "theoretical",
+"id": "400ff3d3bbf6",
+"x": "657367bfc9bc"
+},
+{
+"w": "10",
+"t": "Etiology of periodontal disease and risk factors",
+"k": "theoretical",
+"id": "c770dd2c32d4",
+"x": "8beb2ec69941"
+},
+{
+"w": "11",
+"t": "Microbiologic specificity of periodontal diseases",
+"k": "theoretical",
+"id": "c41be12334ee",
+"x": "8a8b49bab23d"
+},
+{
+"w": "12",
+"t": "Dental calculus",
+"k": "theoretical",
+"id": "a46274202e15",
+"x": "776f7c699a95"
+},
+{
+"w": "13",
+"t": "dental stains",
+"k": "theoretical",
+"id": "6a2cdb205616",
+"x": "2a2cd5e50a9d"
+},
+{
+"w": "14",
+"t": "Etiology of periodontal disease",
+"k": "theoretical",
+"id": "0c977f08d2fc",
+"x": "0a3c3836a619"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "24825c37a879",
+"x": "515209da3f02"
+},
+{
+"w": "16",
+"t": "Etiology of periodontal disease and risk factors",
+"k": "theoretical",
+"id": "5717df225595",
+"x": "424a3ac66d3e"
+},
+{
+"w": "17",
+"t": "impact of periodontal infection on systemic health",
+"k": "theoretical",
+"id": "d211e72e5f4b",
+"x": "ac53ad2333b2"
+},
+{
+"w": "18",
+"t": "Impact of periodontal infection on systemic health",
+"k": "theoretical",
+"id": "2ea549fa8c61",
+"x": "1cfd33de7f16"
+},
+{
+"w": "19",
+"t": "Periodontal indices",
+"k": "theoretical",
+"id": "50c2c93ba87b",
+"x": "cdd4d5128851"
+},
+{
+"w": "20",
+"t": "The periodontal pocket",
+"k": "theoretical",
+"id": "b59ba9b1245a",
+"x": "d4a062233468"
+},
+{
+"w": "21",
+"t": "The periodontal pocket",
+"k": "theoretical",
+"id": "d049a90c6b08",
+"x": "1e7bbd9d74cc"
+},
+{
+"w": "22",
+"t": "Treatment plan guidelines",
+"k": "theoretical",
+"id": "62306931e952",
+"x": "9001b86e301b"
+},
+{
+"w": "23",
+"t": "Treatment plan guidelines",
+"k": "theoretical",
+"id": "b8d60b7f2a9c",
+"x": "0133ead25c3b"
+},
+{
+"w": "24",
+"t": "Plaque biofilm control for the periodontal patient",
+"k": "theoretical",
+"id": "aadc40dbce1c",
+"x": "cd77e2765ac5"
+},
+{
+"w": "25",
+"t": "Plaque biofilm control for the periodontal patient",
+"k": "theoretical",
+"id": "787fa1c56ef6",
+"x": "9dd7c1bc517c"
+},
+{
+"w": "26",
+"t": "Periodontal instruments and sharpening",
+"k": "theoretical",
+"id": "68cc6d2af2d8",
+"x": "fc30fcd56fc4"
+},
+{
+"w": "27",
+"t": "Breath Malodor (Halitosis)",
+"k": "theoretical",
+"id": "5967e3952a8a",
+"x": "4bc6a1934866"
+},
+{
+"w": "28",
+"t": "Breath Malodor (Halitosis)",
+"k": "theoretical",
+"id": "acd6f68176af",
+"x": "ffa83d6f9391"
+},
+{
+"w": "29",
+"t": "Systemic anti-infective therapy for periodontal diseases",
+"k": "theoretical",
+"id": "8bd2089adfa6",
+"x": "30d2536205d4"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "8d787e54a8ff",
+"x": "329df628fc5a"
+}
+]
+},
+{
 "name": "Prosthodontics",
 "nameEn": "Prosthodontics",
 "code": "AHU16164",
@@ -7649,6 +10736,1560 @@
 "k": "theoretical",
 "id": "1b22cec63a44",
 "x": "0a2cea48b159"
+}
+]
+},
+{
+"name": "Clinical Endodontics and Clinical Fixed Prosthodontics",
+"nameEn": "Clinical Endodontics and Clinical Fixed Prosthodontics",
+"code": "AHU16183",
+"stage": "5",
+"semester": "",
+"system": "annual",
+"oid": "27677d54-7daa-501c-856e-f98d47bca93e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvi7tzr6ox12&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Endodontics diagnosis",
+"k": "theoretical",
+"id": "fb25dc448df5",
+"x": "0ad516e0d585"
+},
+{
+"w": "2",
+"t": "Pain control in Endodontics",
+"k": "theoretical",
+"id": "e732b42b5d2f",
+"x": "0a4279285746"
+},
+{
+"w": "3",
+"t": "Endodontics radiography",
+"k": "theoretical",
+"id": "9468e0f49cec",
+"x": "a0248ac3838c"
+},
+{
+"w": "4",
+"t": "Working length Determination",
+"k": "theoretical",
+"id": "c39380fcc5c3",
+"x": "917766ea44bb"
+},
+{
+"w": "5",
+"t": "Microbiology in Endodontics",
+"k": "theoretical",
+"id": "0f108409c60f",
+"x": "b73a89f45a4c"
+},
+{
+"w": "6",
+"t": "Microbiology in Endodontics (Continued)",
+"k": "theoretical",
+"id": "3eb86c48d809",
+"x": "32aa29399640"
+},
+{
+"w": "7",
+"t": "Intracanal instruments",
+"k": "theoretical",
+"id": "d73bf5b29fc8",
+"x": "92b1233261e9"
+},
+{
+"w": "8",
+"t": "Intracanal instruments (Continued)",
+"k": "theoretical",
+"id": "0541c56d525f",
+"x": "9240e800afeb"
+},
+{
+"w": "9",
+"t": "Obturation of the root canal system",
+"k": "theoretical",
+"id": "11f8369e5564",
+"x": "6b640df82020"
+},
+{
+"w": "10",
+"t": "Obturation of the root canal system (Continued)",
+"k": "theoretical",
+"id": "fe4a87054764",
+"x": "63d9816f0391"
+},
+{
+"w": "11",
+"t": "Endodontic Emergency Treatment",
+"k": "theoretical",
+"id": "d870b67856ff",
+"x": "8496b9bf30af"
+},
+{
+"w": "12",
+"t": "Restoration of Endodontically Treated Teeth",
+"k": "theoretical",
+"id": "8cb35d711f4c",
+"x": "4eed290fd992"
+},
+{
+"w": "13",
+"t": "Endodontic-Periodontal Relations",
+"k": "theoretical",
+"id": "4a030fe2aab2",
+"x": "a8ca30b0736d"
+},
+{
+"w": "14",
+"t": "Tooth discoloration and bleaching",
+"k": "theoretical",
+"id": "c2c4d861f713",
+"x": "07a81dc3df5e"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "a90361701b00",
+"x": "eba2ecf93a5d"
+},
+{
+"w": "16",
+"t": "Terminology, definition of fixed partial denture, Effect of Tooth Loss, Comparison with R.P.D",
+"k": "theoretical",
+"id": "d82ab90296f5",
+"x": "ca4aab24ca5f"
+},
+{
+"w": "17",
+"t": "Types of Fixed Bridge including Basic Bridge Design",
+"k": "theoretical",
+"id": "5e30d4e44cd1",
+"x": "304cf3f82cb5"
+},
+{
+"w": "18",
+"t": "Components of Fixed Bridge: Retainers",
+"k": "theoretical",
+"id": "b90bdc434a02",
+"x": "3316c95f2813"
+},
+{
+"w": "19",
+"t": "Components of Fixed Bridge: Pontics & Connectors",
+"k": "theoretical",
+"id": "3ce007b903dd",
+"x": "d80c90f565ba"
+},
+{
+"w": "20",
+"t": "Clinical Consideration for Bridge Construction (Abutment Tooth evaluation and selection, Crown/Root Ratio, Splinting of teeth, Patient Occlusal Status, General Factors)",
+"k": "theoretical",
+"id": "b9b73826b3af",
+"x": "074ee2e6bc39"
+},
+{
+"w": "21",
+"t": "Clinical Situations affecting Bridge Design (Post. Tilted Abutments, Span Length, Pier Abutment, Arch)",
+"k": "theoretical",
+"id": "21d08256cca5",
+"x": "75ceb7d8ecbd"
+},
+{
+"w": "22",
+"t": "Resin bonded bridge",
+"k": "theoretical",
+"id": "31e405d94a2e",
+"x": "83ddb0cf2c80"
+},
+{
+"w": "23",
+"t": "Diagnosis and Treatment Plan: Intra-oral Examination, X-Rays Examination, Diagnostic Cast Examination",
+"k": "theoretical",
+"id": "2ebf3be363dd",
+"x": "0b3657423d2e"
+},
+{
+"w": "24",
+"t": "Gingitial retraction and impression (techniques) and impression disinfection",
+"k": "theoretical",
+"id": "112be172ad2e",
+"x": "b11cecade5bb"
+},
+{
+"w": "25",
+"t": "Provisional Restoration, Occlusion and Aesthetics (Principles of occlusion, occlusal plane, Anterior guidance)",
+"k": "theoretical",
+"id": "3e9ca399303f",
+"x": "d6cd062fc740"
+},
+{
+"w": "26",
+"t": "Bite Registration, and Articulation",
+"k": "theoretical",
+"id": "3e49076c95ee",
+"x": "93f575805656"
+},
+{
+"w": "27",
+"t": "Try-in and Shade Selection (Color dimensions Hue, Chroma, and Value)",
+"k": "theoretical",
+"id": "19974052f3f2",
+"x": "076ee4df6425"
+},
+{
+"w": "28",
+"t": "Final Cementation of F.P.Ds. (Techniques)",
+"k": "theoretical",
+"id": "9ed5c8da0f47",
+"x": "60e62769511d"
+},
+{
+"w": "29",
+"t": "Failure in Fixed Prosthodontics",
+"k": "theoretical",
+"id": "ea22371ee0ae",
+"x": "8a274a4ebf2d"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "b76d2a1b36c3",
+"x": "0ccd61273fc5"
+}
+]
+},
+{
+"name": "Oral Medicine",
+"nameEn": "Oral Medicine",
+"code": "AHU16187",
+"stage": "5",
+"semester": "",
+"system": "annual",
+"oid": "0cdcb6fa-eb39-594b-aca9-4a5c06b0eb46",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvnxf8pef3bn&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "The principles of oral diagnosis Clinical examinations",
+"k": "theoretical",
+"id": "0d7a24196091",
+"x": "638e76993b26"
+},
+{
+"w": "2",
+"t": "The principles of oral diagnosis Clinical examinations",
+"k": "theoretical",
+"id": "8c48c6e61bc1",
+"x": "388423c421c9"
+},
+{
+"w": "3",
+"t": "Laboratory investigations in dentistry",
+"k": "theoretical",
+"id": "f0e30d2b11f1",
+"x": "27c42f0c83d8"
+},
+{
+"w": "4",
+"t": "Laboratory investigations in dentistry",
+"k": "theoretical",
+"id": "0b9e951ff825",
+"x": "a7f3bf659dee"
+},
+{
+"w": "5",
+"t": "Orofacial pain",
+"k": "theoretical",
+"id": "74fc207a0e8a",
+"x": "2d1b05537c72"
+},
+{
+"w": "6",
+"t": "Orofacial pain",
+"k": "theoretical",
+"id": "dea0f7870594",
+"x": "7eac7500d44a"
+},
+{
+"w": "7",
+"t": "TMJ",
+"k": "theoretical",
+"id": "95d012b71ae4",
+"x": "f8a229ea1311"
+},
+{
+"w": "8",
+"t": "TMJ",
+"k": "theoretical",
+"id": "e287150847fc",
+"x": "246b99cd6e5c"
+},
+{
+"w": "9",
+"t": "Oral ulceration and Vesiculobullus lesions",
+"k": "theoretical",
+"id": "e8aae706435a",
+"x": "ae31b9d443e0"
+},
+{
+"w": "10",
+"t": "Oral ulceration and Vesiculobullus lesions",
+"k": "theoretical",
+"id": "f855d655c819",
+"x": "84348b3647e9"
+},
+{
+"w": "11",
+"t": "Oral ulceration and Vesiculobullus lesions",
+"k": "theoretical",
+"id": "d92cf80e558e",
+"x": "379d707566a3"
+},
+{
+"w": "12",
+"t": "White & red lesions",
+"k": "theoretical",
+"id": "783b2fb43d55",
+"x": "bee2499989c3"
+},
+{
+"w": "13",
+"t": "White & red lesions",
+"k": "theoretical",
+"id": "1a25f21a73c2",
+"x": "1f893a8b4091"
+},
+{
+"w": "14",
+"t": "Early detection of oral cancer",
+"k": "theoretical",
+"id": "109cb4ff3e53",
+"x": "5fe7ddd2a920"
+},
+{
+"w": "15",
+"t": "Early detection of oral cancer",
+"k": "theoretical",
+"id": "7e0ecfbdfa48",
+"x": "337115abba94"
+},
+{
+"w": "16",
+"t": "Pigmented oral lesions",
+"k": "theoretical",
+"id": "5b2344e64546",
+"x": "9bdfa3b9274a"
+},
+{
+"w": "17",
+"t": "Pigmented oral lesions",
+"k": "theoretical",
+"id": "f1145adbc96a",
+"x": "002dcdb87c0d"
+},
+{
+"w": "18",
+"t": "Benign, Premalignant and malignant lesions of the oral cavity",
+"k": "theoretical",
+"id": "4942257c30ee",
+"x": "5e83f8c4f144"
+},
+{
+"w": "19",
+"t": "Benign, Premalignant and malignant lesions of the oral cavity",
+"k": "theoretical",
+"id": "2b9224d73340",
+"x": "09492406487a"
+},
+{
+"w": "20",
+"t": "Benign, Premalignant and malignant lesions of the oral cavity",
+"k": "theoretical",
+"id": "ce82b985ad7b",
+"x": "479eecf31967"
+},
+{
+"w": "21",
+"t": "Benign, Premalignant and malignant lesions of the oral cavity",
+"k": "theoretical",
+"id": "58ce6aad21d5",
+"x": "952df8aa9326"
+},
+{
+"w": "22",
+"t": "Neuromuscular disorders",
+"k": "theoretical",
+"id": "f3c246a189b5",
+"x": "d0f35ed3dbb5"
+},
+{
+"w": "23",
+"t": "Neuromuscular disorders",
+"k": "theoretical",
+"id": "cc58c7898de2",
+"x": "e6cea05e621f"
+},
+{
+"w": "24",
+"t": "Salivary gland diseases",
+"k": "theoretical",
+"id": "d8a269582441",
+"x": "9fa21084409d"
+},
+{
+"w": "25",
+"t": "Salivary gland diseases",
+"k": "theoretical",
+"id": "fcfdeb060685",
+"x": "7a70ceba514d"
+},
+{
+"w": "26",
+"t": "Autoimmune diseases",
+"k": "theoretical",
+"id": "782c92173234",
+"x": "75ed691618a3"
+},
+{
+"w": "27",
+"t": "Autoimmune diseases",
+"k": "theoretical",
+"id": "511a8d0eacd6",
+"x": "8177d72bcba9"
+},
+{
+"w": "28",
+"t": "Autoimmune diseases",
+"k": "theoretical",
+"id": "c7dc8b7eaa2d",
+"x": "f8ba590f77af"
+},
+{
+"w": "29",
+"t": "Oral manifestation of allergic reaction",
+"k": "theoretical",
+"id": "4716db06037d",
+"x": "c1b8eb919599"
+},
+{
+"w": "30",
+"t": "Oral manifestation of allergic reaction",
+"k": "theoretical",
+"id": "c862e2180a55",
+"x": "1d51b3f81661"
+}
+]
+},
+{
+"name": "Oral Surgery",
+"nameEn": "Oral Surgery",
+"code": "AHU16188",
+"stage": "5",
+"semester": "",
+"system": "annual",
+"oid": "c2e52c89-1561-5324-856e-813223410450",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh0sm74vrae&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Orofacial pain",
+"k": "theoretical",
+"id": "ec2dbbd08f83",
+"x": "02cb8e3185d5"
+},
+{
+"w": "2",
+"t": "Preliminary management of patients with facial fractures",
+"k": "theoretical",
+"id": "d8e1e3963f5d",
+"x": "b9ccf82d0e3d"
+},
+{
+"w": "3",
+"t": "Fractures of the mandible",
+"k": "theoretical",
+"id": "e435bed6cbc6",
+"x": "abf851dc7b67"
+},
+{
+"w": "4",
+"t": "Fractures of the mandible",
+"k": "theoretical",
+"id": "eb7e4cff86c0",
+"x": "4a00d2a16679"
+},
+{
+"w": "5",
+"t": "Fractures of the middle third of facial skeleton",
+"k": "theoretical",
+"id": "7248239f9602",
+"x": "5e21cc089600"
+},
+{
+"w": "6",
+"t": "Fractures of the middle third of facial skeleton",
+"k": "theoretical",
+"id": "78a7baaef384",
+"x": "ad5dbab922c4"
+},
+{
+"w": "7",
+"t": "Fractures of the middle third of facial skeleton",
+"k": "theoretical",
+"id": "bcdf64b70703",
+"x": "82e4285eb460"
+},
+{
+"w": "8",
+"t": "Dentoalveolar and soft tissue injuries",
+"k": "theoretical",
+"id": "208088eb8e99",
+"x": "cfd0949727f7"
+},
+{
+"w": "9",
+"t": "Preprosthetic surgery",
+"k": "theoretical",
+"id": "1d5997414dbf",
+"x": "dba0b7247642"
+},
+{
+"w": "10",
+"t": "Preprosthetic surgery",
+"k": "theoretical",
+"id": "430c33ad4ba3",
+"x": "1afa6c099048"
+},
+{
+"w": "11",
+"t": "Potentially malignant disorders of the oral mucosa",
+"k": "theoretical",
+"id": "f5bc6439eb6a",
+"x": "d0adac9e3b8d"
+},
+{
+"w": "12",
+"t": "Odontogenic diseases of the maxillary sinus",
+"k": "theoretical",
+"id": "e1f3dceeaaa9",
+"x": "d8562be9d958"
+},
+{
+"w": "13",
+"t": "Odontogenic tumors",
+"k": "theoretical",
+"id": "367dd19f0d6e",
+"x": "64f2f2e73a24"
+},
+{
+"w": "14",
+"t": "Non-odontogenic tumors and fibro-osseous lesions of the jaw",
+"k": "theoretical",
+"id": "57dd72e47c06",
+"x": "a43d22c27466"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "e299aacffaee",
+"x": "ec60705714f1"
+},
+{
+"w": "16",
+"t": "Oral cancer",
+"k": "theoretical",
+"id": "ce1055486db3",
+"x": "a1236b2b7e08"
+},
+{
+"w": "17",
+"t": "Oral cancer",
+"k": "theoretical",
+"id": "17fdbc9205b0",
+"x": "b4b83b828624"
+},
+{
+"w": "18",
+"t": "Implant Treatment: Advanced Concepts",
+"k": "theoretical",
+"id": "e2f6e1328c7f",
+"x": "8173d08331ea"
+},
+{
+"w": "19",
+"t": "Implant Treatment: Advanced Concepts",
+"k": "theoretical",
+"id": "f6f295fec378",
+"x": "59e9bced6048"
+},
+{
+"w": "20",
+"t": "Salivary gland diseases",
+"k": "theoretical",
+"id": "be4dd64e50e7",
+"x": "ef61ab41bbe9"
+},
+{
+"w": "21",
+"t": "Salivary gland diseases",
+"k": "theoretical",
+"id": "3bae14cd6746",
+"x": "6303273ab989"
+},
+{
+"w": "22",
+"t": "Temporomandibular joint (TMJ) disorders",
+"k": "theoretical",
+"id": "5c6f72d388fc",
+"x": "3e7badcfa95a"
+},
+{
+"w": "23",
+"t": "Temporomandibular joint (TMJ) disorders",
+"k": "theoretical",
+"id": "c067e03bf819",
+"x": "531b58e975ba"
+},
+{
+"w": "24",
+"t": "Orthognathic surgery",
+"k": "theoretical",
+"id": "aac5ef074036",
+"x": "58d54383146f"
+},
+{
+"w": "25",
+"t": "Orthognathic surgery",
+"k": "theoretical",
+"id": "1e44da303d90",
+"x": "f49ac14d8e88"
+},
+{
+"w": "26",
+"t": "Cleft lip and palate",
+"k": "theoretical",
+"id": "e31d8b171952",
+"x": "9d4b3065622a"
+},
+{
+"w": "27",
+"t": "Laser and Cryosurgery in oral and maxillofacial surgery",
+"k": "theoretical",
+"id": "37a5c121d35a",
+"x": "c7e72d486a23"
+},
+{
+"w": "28",
+"t": "Vascular anomalies",
+"k": "theoretical",
+"id": "81167cdce6c5",
+"x": "cdc0423f7399"
+},
+{
+"w": "29",
+"t": "Principles of reconstructive surgery of defects of the jaws",
+"k": "theoretical",
+"id": "f59f2a5ef905",
+"x": "642c3eaf63f3"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "2abd5febad09",
+"x": "28ce3c0149ea"
+}
+]
+},
+{
+"name": "Orthodontics",
+"nameEn": "Orthodontics",
+"code": "AHU16185",
+"stage": "5",
+"semester": "",
+"system": "annual",
+"oid": "c2eba397-3a75-51aa-9db5-ab684c62a3de",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvwudeo360gj&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Orthodontic diagnosis *Orthodontic diagnosis and treatment planning: *Personal data Consent form *Clinical examination *General body stature",
+"k": "theoretical",
+"id": "d3efb24e2b6e",
+"x": "dbdb353bd1da"
+},
+{
+"w": "2",
+"t": "Face examination *Face examination in 3 dimensions, skeletal examination, soft tissue examination",
+"k": "theoretical",
+"id": "2f465c3dacd8",
+"x": "c7f1451ff279"
+},
+{
+"w": "3",
+"t": "Occlusion",
+"k": "theoretical",
+"id": "b7ea2232784c",
+"x": "775515a34868"
+},
+{
+"w": "4",
+"t": "Orthopantomography, Other views",
+"k": "theoretical",
+"id": "8df9d8546b1f",
+"x": "f6da915ea321"
+},
+{
+"w": "5",
+"t": "Diognostic aids / Cephalometrics",
+"k": "theoretical",
+"id": "d4e8f0b3e8a4",
+"x": "b5d92df6c0fc"
+},
+{
+"w": "6",
+"t": "Orthopantomography, Other views",
+"k": "theoretical",
+"id": "308285a8aeb7",
+"x": "35bd50c2792d"
+},
+{
+"w": "7",
+"t": "Study models",
+"k": "theoretical",
+"id": "0c3dbc17835d",
+"x": "132d9e89c074"
+},
+{
+"w": "8",
+"t": "Photography 3D imaging",
+"k": "theoretical",
+"id": "0f1b0e02f960",
+"x": "adc6ec0ee968"
+},
+{
+"w": "9",
+"t": "Treatment planning",
+"k": "theoretical",
+"id": "9b0dc7bbbde8",
+"x": "514ffae38125"
+},
+{
+"w": "10",
+"t": "Treatment of Medically compromised patients",
+"k": "theoretical",
+"id": "833edc004c6a",
+"x": "7d502dfa09a6"
+},
+{
+"w": "11",
+"t": "Orthodontic indices",
+"k": "theoretical",
+"id": "482b9c6d9ee5",
+"x": "9ceba4e639ef"
+},
+{
+"w": "12",
+"t": "Space analysis, Bolton's ratio",
+"k": "theoretical",
+"id": "5abe19d67ac7",
+"x": "8c83ae60bfa3"
+},
+{
+"w": "13",
+"t": "Teeth extraction in orthodontics",
+"k": "theoretical",
+"id": "317e525b07dc",
+"x": "db0c8d94895e"
+},
+{
+"w": "14",
+"t": "Serial extraction",
+"k": "theoretical",
+"id": "7fa2d49dd83c",
+"x": "6a9d0bc6f55e"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "9e7a4ed0d688",
+"x": "7da644672ed8"
+},
+{
+"w": "16",
+"t": "Vertical and transverse problems, deep bite",
+"k": "theoretical",
+"id": "20b066c70315",
+"x": "a7ad8c7e8ed1"
+},
+{
+"w": "17",
+"t": "Open bite",
+"k": "theoretical",
+"id": "50b7266f5b01",
+"x": "25081fb21347"
+},
+{
+"w": "18",
+"t": "Cross bite",
+"k": "theoretical",
+"id": "512c8cfa1e0b",
+"x": "296460055e02"
+},
+{
+"w": "19",
+"t": "Treatment of common local factors",
+"k": "theoretical",
+"id": "df296a4a2c38",
+"x": "412844d3c3f0"
+},
+{
+"w": "20",
+"t": "Bad oral habits",
+"k": "theoretical",
+"id": "d0b3906a8b7f",
+"x": "bea15ed3c034"
+},
+{
+"w": "21",
+"t": "Treatment of aberrant position of canines",
+"k": "theoretical",
+"id": "263d764c0341",
+"x": "99c77c535b1b"
+},
+{
+"w": "22",
+"t": "Class I treatment",
+"k": "theoretical",
+"id": "eed5f4400603",
+"x": "c664bb91bfad"
+},
+{
+"w": "23",
+"t": "Class II div. I treatment",
+"k": "theoretical",
+"id": "ca7172b2316a",
+"x": "5c6529a8874d"
+},
+{
+"w": "24",
+"t": "Class II div. II treatment",
+"k": "theoretical",
+"id": "2738d307ec54",
+"x": "69586272353d"
+},
+{
+"w": "25",
+"t": "Class III treatment",
+"k": "theoretical",
+"id": "7154580cd4fd",
+"x": "134799b3fe0d"
+},
+{
+"w": "26",
+"t": "Treatment of adult’s Periodontal problems",
+"k": "theoretical",
+"id": "4b432e0b7736",
+"x": "7f3b72283ea8"
+},
+{
+"w": "27",
+"t": "Orthognathic surgery",
+"k": "theoretical",
+"id": "67c845211a3e",
+"x": "5139ac323555"
+},
+{
+"w": "28",
+"t": "Cleft lip and palate",
+"k": "theoretical",
+"id": "dc022ad6c6c1",
+"x": "dff382d56b72"
+},
+{
+"w": "29",
+"t": "Digital orthodontics",
+"k": "theoretical",
+"id": "41054cbe49c2",
+"x": "dd0aac2bc199"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "aafb70d5bbcc",
+"x": "2dc29fa2b72e"
+}
+]
+},
+{
+"name": "Pediatric dentistry",
+"nameEn": "Pediatric dentistry",
+"code": "AHU16184",
+"stage": "5",
+"semester": "",
+"system": "annual",
+"oid": "9f6c70a1-d794-576a-8684-dad808f8caa4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvhr68068zp6&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Diagnosis and treatment planning",
+"k": "theoretical",
+"id": "85815696effa",
+"x": "19f3e1779990"
+},
+{
+"w": "2",
+"t": "Preliminary medical and dental history",
+"k": "theoretical",
+"id": "8388c5925ea1",
+"x": "f1870ff141b0"
+},
+{
+"w": "3",
+"t": "Art and science of behavior management",
+"k": "theoretical",
+"id": "f3d827dfd078",
+"x": "2fc386065ccf"
+},
+{
+"w": "4",
+"t": "Non pharmacologic management of patient behavior",
+"k": "theoretical",
+"id": "8528ad35b579",
+"x": "8e71183fe3fa"
+},
+{
+"w": "5",
+"t": "Pharmacologic management of patient behavior",
+"k": "theoretical",
+"id": "d6e1a4bf6103",
+"x": "9e972a060712"
+},
+{
+"w": "6",
+"t": "Sedation in pediatric dentistry",
+"k": "theoretical",
+"id": "3e0811b0d73f",
+"x": "6027bb4b1173"
+},
+{
+"w": "7",
+"t": "Management of traumatic injuries",
+"k": "theoretical",
+"id": "1d0bd4aec31f",
+"x": "bccb3acd8fb6"
+},
+{
+"w": "8",
+"t": "Classification of injuries",
+"k": "theoretical",
+"id": "58330c553bed",
+"x": "03d08e1a2663"
+},
+{
+"w": "9",
+"t": "Traumatic injuries",
+"k": "theoretical",
+"id": "3a81aa176094",
+"x": "d56f6edad915"
+},
+{
+"w": "10",
+"t": "Treatment of injury of permanent teeth",
+"k": "theoretical",
+"id": "e572af7cc8e3",
+"x": "43cef9bb95d7"
+},
+{
+"w": "11",
+"t": "Advances in Pediatric Dentistry – Diagnostic Aids and Cavity Preparation",
+"k": "theoretical",
+"id": "824442ac25b3",
+"x": "b5b2f6898e2c"
+},
+{
+"w": "12",
+"t": "Advances in Pediatric Dentistry – Endodontics and Local Anesthesia",
+"k": "theoretical",
+"id": "9499c61f1aab",
+"x": "c64d3eaeec80"
+},
+{
+"w": "13",
+"t": "Advances in Pediatric Dentistry – Restorative Materials and Surgical Procedures",
+"k": "theoretical",
+"id": "1ee3f051f6f0",
+"x": "d848adcf1b08"
+},
+{
+"w": "14",
+"t": "Developmental disturbances of oral structures",
+"k": "theoretical",
+"id": "5101b24b2b15",
+"x": "4f9cabe3a193"
+},
+{
+"w": "16",
+"t": "Gingivitis and periodontal disease in children",
+"k": "theoretical",
+"id": "51a3aa5f611b",
+"x": "b49e4df97e2a"
+},
+{
+"w": "17",
+"t": "Acute candidacies",
+"k": "theoretical",
+"id": "e6cc49964270",
+"x": "54d7e2bda505"
+},
+{
+"w": "18",
+"t": "Gingitial lesions",
+"k": "theoretical",
+"id": "610207847381",
+"x": "d0bce35b3b70"
+},
+{
+"w": "19",
+"t": "Periodontal diseases",
+"k": "theoretical",
+"id": "73ca813d6071",
+"x": "b4c4715aaaf7"
+},
+{
+"w": "20",
+"t": "Periodontal diseases",
+"k": "theoretical",
+"id": "9a4af550ce77",
+"x": "541e6c97753c"
+},
+{
+"w": "21",
+"t": "Management of space problems",
+"k": "theoretical",
+"id": "5e06bd79b47e",
+"x": "5bc2057ad4f2"
+},
+{
+"w": "22",
+"t": "Space Maintenance",
+"k": "theoretical",
+"id": "18d244936633",
+"x": "6dfa18901482"
+},
+{
+"w": "23",
+"t": "Development",
+"k": "theoretical",
+"id": "0e285d2f8a0c",
+"x": "05833648b7ec"
+},
+{
+"w": "24",
+"t": "Arch length analysis",
+"k": "theoretical",
+"id": "ccf4f5f9669b",
+"x": "02944837f9bc"
+},
+{
+"w": "25",
+"t": "Dental problems of the disabled child",
+"k": "theoretical",
+"id": "55816b76b77a",
+"x": "f93836fb288d"
+},
+{
+"w": "26",
+"t": "Mental disability",
+"k": "theoretical",
+"id": "a39f7e9af1f2",
+"x": "ab0a24451d59"
+},
+{
+"w": "27",
+"t": "Fragile X syndrome",
+"k": "theoretical",
+"id": "5368c56a8c19",
+"x": "65fb705d7e75"
+},
+{
+"w": "28",
+"t": "Respiratory diseases",
+"k": "theoretical",
+"id": "0c3b79a9f98e",
+"x": "112abdda7a61"
+},
+{
+"w": "29",
+"t": "Heart disease",
+"k": "theoretical",
+"id": "c8a1f63ad786",
+"x": "3e91cf007952"
+}
+]
+},
+{
+"name": "Periodontics",
+"nameEn": "Periodontics",
+"code": "AHU16182",
+"stage": "5",
+"semester": "",
+"system": "annual",
+"oid": "90f36f8d-dfe9-5361-81c0-06f8dde228da",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvxntvacxnph&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Periodontal examination and diagnosis - Overall appraisal of the patient Medical historyيجب ربطها بمخرجات التعلم",
+"k": "theoretical",
+"id": "ce5c5269e89b",
+"x": "86674345f906"
+},
+{
+"w": "2",
+"t": "Bone loss and patterns of bone destruction",
+"k": "theoretical",
+"id": "3a145c0237f7",
+"x": "78efdbab238d"
+},
+{
+"w": "3",
+"t": "Radiographic aids in the diagnosis of periodontal disease",
+"k": "theoretical",
+"id": "8218c1a4f343",
+"x": "ed0715f3022a"
+},
+{
+"w": "4",
+"t": "Advanced diagnosis",
+"k": "theoretical",
+"id": "638ff285faa4",
+"x": "d170678c8004"
+},
+{
+"w": "5",
+"t": "Periodontal response to external forces",
+"k": "theoretical",
+"id": "6c6628e49e55",
+"x": "47817ffe7d75"
+},
+{
+"w": "6",
+"t": "Immunology - Innate immunity",
+"k": "theoretical",
+"id": "7fae4a1561be",
+"x": "589cc2bcc0c6"
+},
+{
+"w": "7",
+"t": "Immunology - Adaptive immunity",
+"k": "theoretical",
+"id": "19ae24e54a34",
+"x": "7eba7b6ef7a9"
+},
+{
+"w": "8",
+"t": "Tooth mobility",
+"k": "theoretical",
+"id": "7186c7ef25e1",
+"x": "047fbf314312"
+},
+{
+"w": "9",
+"t": "Epidemiology of periodontal",
+"k": "theoretical",
+"id": "2ff8fb35fa6c",
+"x": "5f51df4bd979"
+},
+{
+"w": "10",
+"t": "Determination of prognosis",
+"k": "theoretical",
+"id": "c2cb9968b0eb",
+"x": "15065753f294"
+},
+{
+"w": "11",
+"t": "Interrelationships of periodontal",
+"k": "theoretical",
+"id": "0081fabab04a",
+"x": "993b6790af25"
+},
+{
+"w": "12",
+"t": "Periodontal surgery. General principles",
+"k": "theoretical",
+"id": "627e772919f9",
+"x": "fea047911149"
+},
+{
+"w": "13",
+"t": "Sonic and ultrasonic instrumentation and irrigation",
+"k": "theoretical",
+"id": "5599744511e6",
+"x": "0f29ef2ca4cc"
+},
+{
+"w": "14",
+"t": "Gingivectomy and local Excision",
+"k": "theoretical",
+"id": "a4d6adde6454",
+"x": "a2319ede19f5"
+},
+{
+"w": "15",
+"t": "Flap surgery",
+"k": "theoretical",
+"id": "3da21935e907",
+"x": "edcfe4737c9e"
+},
+{
+"w": "16",
+"t": "Mucogingitial and aesthetic surgery",
+"k": "theoretical",
+"id": "26de52c95b9c",
+"x": "a78f52a4b811"
+},
+{
+"w": "17",
+"t": "Furcation: involvement and treatment",
+"k": "theoretical",
+"id": "c7deabd76b5b",
+"x": "a2ce547903e6"
+},
+{
+"w": "18",
+"t": "Laser therapy Laser physics and biologic interactions",
+"k": "theoretical",
+"id": "d97cff98ff1a",
+"x": "1f4b1dd67d6e"
+},
+{
+"w": "19",
+"t": "Locally delivered, controlled- release antimicrobials",
+"k": "theoretical",
+"id": "374c85cb261d",
+"x": "9dc76d046779"
+},
+{
+"w": "20",
+"t": "Management of medically compromised patients",
+"k": "theoretical",
+"id": "9b0105a661f9",
+"x": "e4835fe71aa6"
+},
+{
+"w": "21",
+"t": "Management of medically compromised patients",
+"k": "theoretical",
+"id": "a9cfbb386291",
+"x": "4639813e6381"
+},
+{
+"w": "22",
+"t": "Gingitial crevicular fluid (GCF)",
+"k": "theoretical",
+"id": "0d140ea59203",
+"x": "306cabf45f55"
+},
+{
+"w": "23",
+"t": "Dentin hypersensitivity",
+"k": "theoretical",
+"id": "f975dad7109f",
+"x": "56859e618d93"
+},
+{
+"w": "24",
+"t": "Tissue regeneration. General principles Periodontal Wound Healin",
+"k": "theoretical",
+"id": "4b7e417381b9",
+"x": "dbdfc302dc65"
+},
+{
+"w": "25",
+"t": "Regenerative periodontal therapy",
+"k": "theoretical",
+"id": "b620f7c93f15",
+"x": "4a501a0a5be7"
+},
+{
+"w": "26",
+"t": "Reconstructive surgical techniques",
+"k": "theoretical",
+"id": "97943bec0bf1",
+"x": "940ec840d2df"
+},
+{
+"w": "27",
+"t": "Advanced regenerative approaches",
+"k": "theoretical",
+"id": "8fac7982d739",
+"x": "a9252394531e"
+},
+{
+"w": "28",
+"t": "Oral implantology",
+"k": "theoretical",
+"id": "2a5bbcb2643b",
+"x": "255f0855e392"
+},
+{
+"w": "29",
+"t": "Oral implantology",
+"k": "theoretical",
+"id": "1f0d7385ac58",
+"x": "b2adef6fc908"
+},
+{
+"w": "30",
+"t": "Year-end exam Oral implan tology",
+"k": "theoretical",
+"id": "9126f8b3ace2",
+"x": "35a780afc723"
+}
+]
+},
+{
+"name": "Preventive dentistry",
+"nameEn": "Preventive dentistry",
+"code": "AHU16181",
+"stage": "5",
+"semester": "",
+"system": "annual",
+"oid": "a2470a8a-a1bc-5d2a-8f0d-f3d80080b4fd",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgbzvsmu9in&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction Prevention of oral diseases (introduction) ft What is preventive dentistry? ft Prevention is better than a cure ft Is preventive dentistry still needed? ft Levels of prevention Caries prevention: how far it had come in one century!",
+"k": "theoretical",
+"id": "b6b220722448",
+"x": "606c084633f6"
+},
+{
+"w": "2",
+"t": "Dental caries Dental caries development ft Etiology of dental caries ft Inorganic and organic components of tooth ft Terminology of dental caries Dynamics Process of De- /Remineralization ft The development of a carious lesion",
+"k": "theoretical",
+"id": "e18bba3c714d",
+"x": "fe2789146ed5"
+},
+{
+"w": "3",
+"t": "Diagnosis of dental caries Diagnosis of dental caries ft Detection systems of caries ft visual and tactile examinations ft Radiographic techniques ft Electrical current measurement (Electronic resistant method) ft Fiber Optic Transillumination (FOTI and DiFOTI) (Enhanced visual techniques) ft Fluorescent techniques Other techniques like Dyes, Ultrasound techniques, Photothermal Radiometry (PTR).",
+"k": "theoretical",
+"id": "2fd5be54a664",
+"x": "16b18d6b71c0"
+},
+{
+"w": "4",
+"t": "Fluoride in Dentistry Fluoride in Dentistry ft Introduction ft Fluoride in Environment Fluoride Metabolism (Absorption, Distribution and Excretion of Fluoride in the Body",
+"k": "theoretical",
+"id": "c6ad186934e3",
+"x": "c8d139adc3a9"
+},
+{
+"w": "5",
+"t": "Fluorides in prevention ft Mechanism of action ft Fluoride’s effect on tooth mineral Fluoride effect on plaque and bacterial metabolism",
+"k": "theoretical",
+"id": "89be76676aeb",
+"x": "2e46c566410f"
+},
+{
+"w": "6",
+"t": "Topical fluoride therapy Topical fluoride therapy Professionally applied fluoride ft Introduction ft Advantages and disadvantages of topical fluoride application ft Fluoride Compounds Classification of Professionally applied fluoride",
+"k": "theoretical",
+"id": "b00026132f7b",
+"x": "877f2ac7731f"
+},
+{
+"w": "7",
+"t": "Fluorides in prevention Topical fluoride therapy: Self- applied fluoride ft Requisites for self-applied fluoride agents ft Fluoride dentifrices and Mechanism of Action Fluoride mouth rinses, Indications and Recommendations",
+"k": "theoretical",
+"id": "8927bfcdd4a4",
+"x": "a1152e0080a4"
+},
+{
+"w": "8",
+"t": "Safety and toxicity of fluoride Safety and toxicity of fluoride ft Fluoride Toxicity ft Factors influencing acute toxicity ft Management of acute toxicity ft Recommendations for parents Chronic Toxicity (Dental fluorosis and bone fluorosis",
+"k": "theoretical",
+"id": "1bebb066a41e",
+"x": "24d28fa1a95a"
+},
+{
+"w": "9",
+"t": "Dental sealants Dental sealants ft definition ft History ft Indication and contraindication ft sealant in adult ft Ideal sealants materials ft Requisites for Sealant Retention ft Sealant Placement Guidelines ft Fluoride-Releasing Sealants ft Glass ionomer sealants ft Colored Versus Clear Sealants ft Sealants for proximal enamel surfaces Sealing over caries lesions",
+"k": "theoretical",
+"id": "bba83ae823d5",
+"x": "a5848e202421"
+},
+{
+"w": "10",
+"t": "New approach in restorative dentistry New approach in restorative dentistry ft Minimally Invasive Treatment Technique ft Minimally Invasive Cavity Preparation ft Non-machinery Preparation ft LASER ft Chemo mechanical Caries Remotial ft Preventive Resin Restorations Remineralization Treatment",
+"k": "theoretical",
+"id": "49d6dbc684d0",
+"x": "314213f28c69"
+},
+{
+"w": "11",
+"t": "Microbiology of dental caries Microbiology of dental caries ft Microbial ecology in the oral cavity ft Acquisition of the resident oral microflora ft Site distribution of oral bacteria ft Ecological factors affecting the growth and metabolism of oral bacteria ft Dental biofilms: development, structure, composition and properties ft Development of dental biofilms ft Pellicle formation ft Microbial colonization ft Initial microbial colonization ft Microbial succession ft Microbial composition of the climax community (mature biofilm) ft Virulence of microorganisms ft Major dental caries associated bacteria Other caries-associated bacteria",
+"k": "theoretical",
+"id": "87e66985fecc",
+"x": "0aefe6c6c840"
+},
+{
+"w": "12",
+"t": "Saliva Saliva and host defense mechanism Function of saliva ft Composition of saliva ft Salivary flow rate ft Influence of saliva on dental caries ft Oral immune system ft Non-specific immune factors ft Specific immune factors Immunization of dental caries",
+"k": "theoretical",
+"id": "f8b9f39d3822",
+"x": "91d96825f5cb"
+},
+{
+"w": "13",
+"t": "Caries risk assessment Caries risk assessment ft Goals of Caries Risk Assessment ft Caries Disease Indicators ft Caries Risk Factors ft Caries Protective Factors ft Factors in Low, Moderate and High Caries Cariogram",
+"k": "theoretical",
+"id": "a8e4cd5f9c28",
+"x": "5d8a788a66c9"
+},
+{
+"w": "14",
+"t": "infection control infection control ft Transmission of infection ft Standard precautions ft Components of infection control ft Treatment room features ft Single use disposable instruments Biomedical waste management",
+"k": "theoretical",
+"id": "3198b7325eb8",
+"x": "a1af0cc8eb6d"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "ee7b4bd43eac",
+"x": "ea477b97176c"
+},
+{
+"w": "16",
+"t": "Oral hygiene measure Oral hygiene measures (Mechanical) ft Acquired pellicle ft Dental plaque ft Dental calculus ft Mechanical plaque control aids ft Toothbrushes ft Tooth brushing methods ft Powered toothbrush ft Objectives of toothbrushing ft Interdental Cleaning aids ft Dental floss ft Wooden tips ft Interdental brushes ft Miswak ft Oral irrigation devices Gingitial massage",
+"k": "theoretical",
+"id": "75290887f9cf",
+"x": "53d6ac502867"
+},
+{
+"w": "17",
+"t": "Diet and dental caries Diet and dental caries ft Role of carbohydrates in caries Development ft Evidences ft Factors affecting food carcinogenicity ft Physical form of food and clearance time ft Types of fermentable carbohydrate ft The basic Stephan curves Frequency of intake sugar and dental caries",
+"k": "theoretical",
+"id": "74a93a3c8a08",
+"x": "a25625391561"
+},
+{
+"w": "18",
+"t": "Diet and dental caries Non- sugar sweeteners ft The sweetness of sugars ft Non- sugar sweeteners ft Bulk sweeteners ft Intense sweeteners ft Protective factors in food ft Fruit and dental caries Testing food cariogenicity",
+"k": "theoretical",
+"id": "1e56c552a846",
+"x": "3bf478a2c1d0"
+},
+{
+"w": "19",
+"t": "Diet and dental caries Dietary counseling in dental practice ft Nutritional status assessment Body Mass Index ft Assessment of dietary Intake ft Objectives of dietary assessment ft 24-hour recall ft Dietary record ft Food frequency questionnaires ft Evaluation of cariogenic potential ft Evaluation of nutritive value ft Dietary counseling ft Approach to counseling Motivation",
+"k": "theoretical",
+"id": "aee3ca416575",
+"x": "1e65d857503a"
+},
+{
+"w": "20",
+"t": "Diet and dental caries Nutrition and dental health ft Nutrition dental caries ft Systemic effect § Morphology of the teeth § The quality of the hard tissues ft Quality of saliva ft Evidences of the effect of some nutrients on dental caries Nutrition and eruption of teeth",
+"k": "theoretical",
+"id": "ea14d9009d6e",
+"x": "87c94a3f1400"
+},
+{
+"w": "21",
+"t": "Prevention of periodontal disease Prevention of periodontal disease and oral cancer by nutrition ft Nutrition and periodontal health ft The mechanisms by which nutrition may affect periodontal disease ft Effect of food texture on periodontal health ft Nutrition and oral mucosal disease ft Nutrition and oral cancer ft Primary prevention Secondary prevention",
+"k": "theoretical",
+"id": "b20d382a1db1",
+"x": "ab6ae762c96c"
+},
+{
+"w": "22",
+"t": "Probiotics and dental health Probiotics and dental health ft Caries-related mechanisms of probiotic activity ft Probiotics and counts of mutans streptococci ft Probiotics and caries occurrence Probiotics and periodontal health",
+"k": "theoretical",
+"id": "d2dee7cf4715",
+"x": "85c58d325dbc"
+},
+{
+"w": "23",
+"t": "Diagnosis and prevention of dental erosion Diagnosis and prevention of dental erosion ft Prevalence ft Early detection ft Etiology ft Protection against erosion Prevention of erosion",
+"k": "theoretical",
+"id": "7db38d3e8077",
+"x": "10bd275570e2"
+},
+{
+"w": "24",
+"t": "Prevention of malocclusion Prevention of malocclusion ft Normal development ft Etiology of malocclusion ft Interceptive measures ft Tooth anomalies Risk assessment",
+"k": "theoretical",
+"id": "943555582aca",
+"x": "cb9ec4d58571"
+},
+{
+"w": "25",
+"t": "Preventive measure for population with developmental disabilities Preventive measure for population with developmental disabilities ft Disability definition ft Classification of disabling conditions ft The issues regarding the delivery of care to people with disabilities ft Dental management and preventive measures among disabled individuals ft The risk factors for dental caries among disabled individuals ft People with physical (neurological) impairment ft Visual Deficits ft Hearing problems ft Mentally retardation ft Specialized Equipment for disabled patient management Dental care for Institutionalized disabled individual",
+"k": "theoretical",
+"id": "0f42f49f0fe4",
+"x": "d1315fa9b23e"
+},
+{
+"w": "26",
+"t": "Preventive treatment strategies for medically compromised populations Preventive treatment strategies for medically compromised populations ft Introduction ft Eating disorders: Characteristics and preventive treatment strategies ft Depression: Characteristics and preventive treatment strategies ft Diabetes mellitus: Characteristics and preventive treatment strategies ft Epilepsy: Characteristics and preventive treatment strategies Blood disorders: Characteristics and preventive treatment strategies",
+"k": "theoretical",
+"id": "02b44c3da3f8",
+"x": "21546bd7d478"
+},
+{
+"w": "27",
+"t": "Ozone in the prevention of dental diseases Ozone in the prevention of dental diseases ft Definition and physical properties ft Mode of action ft Safety ft Application of ozone in dentistry ft Effects of ozone on oral microorganisms and oral cells ft Ozone for disinfecting dentures ft Ozone instruments designed for dentistry ft Ozone in the management of incipient caries ft Ozone in the management of open caries Treating root caries with ozone",
+"k": "theoretical",
+"id": "f3adee542006",
+"x": "a02ee9dfccbf"
+},
+{
+"w": "28",
+"t": "Geriatric dentistry Geriatric dentistry ft population characteristics ft Physiologic Changes ft Functional status ft common oral manifestation ft preventive measures long term care",
+"k": "theoretical",
+"id": "137a738901cf",
+"x": "4830942650cf"
+},
+{
+"w": "29",
+"t": "Implant care Implant care ft Dental implant parts ft Dental implant and biofilm ft Implant Maintenance ft Professional care in dental clinic Home care",
+"k": "theoretical",
+"id": "ce1493ac7c67",
+"x": "571008a1d07b"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "6a184db76c1b",
+"x": "ffe24c108345"
 }
 ]
 },

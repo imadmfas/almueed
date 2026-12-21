@@ -537,6 +537,230 @@
 ]
 },
 {
+"name": "الرياضيات",
+"nameEn": "Mathematics",
+"code": "AHU14303",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "3878e9da-8b68-590d-be71-aca0b87ca6fc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvcnxm9ds5u5&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Mathematical background: matrix types, operations, and properties",
+"k": "theoretical",
+"id": "138e2db7377f",
+"x": "e81d7ba04284"
+},
+{
+"w": "2",
+"t": "Inverse of matrix, absolute value, polynomials, grammar rules for solving systems of equations",
+"k": "theoretical",
+"id": "d0e9c76d6e7a",
+"x": "acbf86c0bebc"
+},
+{
+"w": "3",
+"t": "Functions: definition, domain, and range",
+"k": "theoretical",
+"id": "7ca7b988f9ac",
+"x": "aa20567266b8"
+},
+{
+"w": "4",
+"t": "Graphing functions",
+"k": "theoretical",
+"id": "b022acf796a4",
+"x": "687841a418a7"
+},
+{
+"w": "5",
+"t": "Limits: definition, theorems, and types",
+"k": "theoretical",
+"id": "373826f1ef8e",
+"x": "118f6e10c7f3"
+},
+{
+"w": "6",
+"t": "Limits at infinity, sandwich theorem, continuous functions, Derivatives: definitions, rules, trigonometric, inverse trig, log, and exponential derivatives",
+"k": "theoretical",
+"id": "eb16bb5c7fc7",
+"x": "552e902ee83e"
+},
+{
+"w": "8",
+"t": "Hyperbolic and inverse hyperbolic function derivatives",
+"k": "theoretical",
+"id": "1c33b7eaafe9",
+"x": "19eb422cbd4a"
+},
+{
+"w": "9",
+"t": "The definite and indefinite integration",
+"k": "theoretical",
+"id": "d2d310ed3dee",
+"x": "29dd7c1451a3"
+},
+{
+"w": "10",
+"t": "Integration of trigonometric Functions. Integration of inverse trigonometric functions.",
+"k": "theoretical",
+"id": "2ef28c5dda47",
+"x": "8b0c7175a47f"
+},
+{
+"w": "11",
+"t": "Integration of exponential and logarithmic functions. Methods of integration.",
+"k": "theoretical",
+"id": "9dac4108a516",
+"x": "904b9e21d3b0"
+},
+{
+"w": "12",
+"t": "Integration by parts. Applications of integral",
+"k": "theoretical",
+"id": "142542d402c1",
+"x": "b6df142b6425"
+},
+{
+"w": "13",
+"t": "Matrix, properties, and operations Determinants and properties of determinants",
+"k": "theoretical",
+"id": "073f5a84b17a",
+"x": "b37af0ffdd11"
+},
+{
+"w": "14",
+"t": "Inverse of square matrix by determinants Solving linear system equations using the inverse of the coefficient matrix and Cramer’s rule",
+"k": "theoretical",
+"id": "e61a4acf341c",
+"x": "044c5037ce0d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "af8b5e686e77",
+"x": "b8f7186f83c4"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English Language I",
+"code": "MHE00003",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "6add5741-589f-5667-b5c4-9d6059e9aef9",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgl05dotibx&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "cb24e8dab888",
+"x": "cca9876a12a1"
+},
+{
+"w": "2",
+"t": "Unit 1: Medicine",
+"k": "theoretical",
+"id": "f7502db35eaf",
+"x": "85c693feacbb"
+},
+{
+"w": "3",
+"t": "Unit 2: Hospitals",
+"k": "theoretical",
+"id": "a4c80bfb5567",
+"x": "d9e766af009f"
+},
+{
+"w": "4",
+"t": "Unit 3: Medical Specialists",
+"k": "theoretical",
+"id": "8928b0b21fd1",
+"x": "ec66f2ecd626"
+},
+{
+"w": "5",
+"t": "Unit 4: Medical Supplies and Tools",
+"k": "theoretical",
+"id": "e3ec2b9fba21",
+"x": "5e5337222f9d"
+},
+{
+"w": "6",
+"t": "Unit 5: Pharmacology and Pharmacy",
+"k": "theoretical",
+"id": "97366615c74d",
+"x": "7798c6f3735d"
+},
+{
+"w": "8",
+"t": "Unit 6: Nursing (Nurses are angels of Mercy)",
+"k": "theoretical",
+"id": "5b9d353c7da4",
+"x": "91b3005ef1a2"
+},
+{
+"w": "9",
+"t": "Unit 7 : Diseases",
+"k": "theoretical",
+"id": "4de44e8dfed9",
+"x": "ca5a8ed63677"
+},
+{
+"w": "10",
+"t": "Unit 8 : Drugs and Medicines",
+"k": "theoretical",
+"id": "63c56363daa5",
+"x": "f5bbe06272bc"
+},
+{
+"w": "11",
+"t": "Unit 9: Cells, Organs and Systems",
+"k": "theoretical",
+"id": "e3ec01c05ac7",
+"x": "5e299b0ea502"
+},
+{
+"w": "12",
+"t": "Unit 10: The Human Body",
+"k": "theoretical",
+"id": "af172115743c",
+"x": "b6e9667444a6"
+},
+{
+"w": "13",
+"t": "Unit 11: The Digestive System",
+"k": "theoretical",
+"id": "6c2b131d91e5",
+"x": "62577c9a5b82"
+},
+{
+"w": "14",
+"t": "Unit 12: The Circulatory System",
+"k": "theoretical",
+"id": "f9d7e413b17b",
+"x": "02f5bf59b4ce"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "ebd7b493fa9b",
+"x": "bfb06f887b6b"
+}
+]
+},
+{
 "name": "Alternating Current Circuit Analysis",
 "nameEn": "Alternating Current Circuit Analysis",
 "code": "AHU14311",
@@ -1041,6 +1265,118 @@
 ]
 },
 {
+"name": "Mechanics",
+"nameEn": "Mechanics",
+"code": "AHU14312",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "8ac2d9c9-21b4-58e6-abc9-7fc9f0e92ea7",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqtqgxb700c&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to statics: scope, fundamental quantities, units, Newton's laws and problem-solving method",
+"k": "theoretical",
+"id": "f009037e324d",
+"x": "450b8d8fcdff"
+},
+{
+"w": "2",
+"t": "Vectors: rectangular components, unit vectors, position vectors, dot product and cross product",
+"k": "theoretical",
+"id": "ba7379b13fdd",
+"x": "960848839c87"
+},
+{
+"w": "3",
+"t": "Force systems: resultant of concurrent forces in 2D and 3D; equilibrium of a particle",
+"k": "theoretical",
+"id": "9f6524ddb879",
+"x": "61f67c86a343"
+},
+{
+"w": "4",
+"t": "Moment of a force about a point and about an axis; Varignon's theorem; the couple",
+"k": "theoretical",
+"id": "ba2604a99797",
+"x": "fff637977209"
+},
+{
+"w": "5",
+"t": "Equivalent force-couple systems; reduction of a distributed load to a resultant",
+"k": "theoretical",
+"id": "0d4e4ecbe516",
+"x": "ab28e1e92e48"
+},
+{
+"w": "6",
+"t": "Free-body diagrams; types of supports and their reactions; equilibrium of rigid bodies in 2D",
+"k": "theoretical",
+"id": "c772de7ed152",
+"x": "70bfbe23ce8e"
+},
+{
+"w": "8",
+"t": "Equilibrium of rigid bodies in 3D; two- and three-force members",
+"k": "theoretical",
+"id": "dbd6146b77df",
+"x": "a8ed352a8db8"
+},
+{
+"w": "9",
+"t": "Plane trusses: method of joints; zero-force members",
+"k": "theoretical",
+"id": "1daaf8e6b7a9",
+"x": "2009ef3fc953"
+},
+{
+"w": "10",
+"t": "Method of sections; frames and machines",
+"k": "theoretical",
+"id": "fe0a004b57f4",
+"x": "259d6424775f"
+},
+{
+"w": "11",
+"t": "Friction: laws of dry friction, angle of friction, inclined planes, wedges and belt friction",
+"k": "theoretical",
+"id": "1e65d838b5bc",
+"x": "92ec185bd3c3"
+},
+{
+"w": "12",
+"t": "Centre of gravity and centroids of lines and areas by integration",
+"k": "theoretical",
+"id": "e7347e7d3764",
+"x": "8e9a5dcacf8c"
+},
+{
+"w": "13",
+"t": "Centroids of composite areas; applications to stability of medical equipment",
+"k": "theoretical",
+"id": "2817ef802b62",
+"x": "b61193657e9d"
+},
+{
+"w": "14",
+"t": "Area moment of inertia, radius of gyration, parallel-axis theorem, composite areas",
+"k": "theoretical",
+"id": "98dc8f61ae53",
+"x": "1113af343c0c"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "882bf9934bed",
+"x": "084d136291a9"
+}
+]
+},
+{
 "name": "Medical Physics",
 "nameEn": "Medical Physics",
 "code": "AHU14313",
@@ -1467,6 +1803,118 @@
 "k": "theoretical",
 "id": "58aeb1a00e6b",
 "x": "0d35a59dec49"
+}
+]
+},
+{
+"name": "اللغة العربية",
+"nameEn": "",
+"code": "MHE00004",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "ba526465-09bb-5b34-96b4-42394e16b46b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtdgts4q3n4&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "سورة الحج 1 - 5",
+"k": "theoretical",
+"id": "61f82af44828",
+"x": "2afe11473123"
+},
+{
+"w": "2",
+"t": "الحديث النبوي الشريف خيركم من علم القران وتعلمه",
+"k": "theoretical",
+"id": "90d00c38d1da",
+"x": "eb0a6179e1ca"
+},
+{
+"w": "3",
+"t": "المعلقات الشعريه",
+"k": "theoretical",
+"id": "f64d7647851c",
+"x": "2cc18df11e7c"
+},
+{
+"w": "4",
+"t": "أقسام الكلام",
+"k": "theoretical",
+"id": "1d6948d5803d",
+"x": "48d1b5c5f999"
+},
+{
+"w": "5",
+"t": "القيم الإنسانية في الشعر الجاهلي الإسلام والشعر",
+"k": "theoretical",
+"id": "5a3c644b7a2a",
+"x": "ac0411cfd39c"
+},
+{
+"w": "6",
+"t": "المبتدأ والخبر",
+"k": "theoretical",
+"id": "3a051aa6255c",
+"x": "07ef19428828"
+},
+{
+"w": "8",
+"t": "مهارات لغوية علامات الترقيم",
+"k": "theoretical",
+"id": "c8cf549ad123",
+"x": "81ac7c63ec2f"
+},
+{
+"w": "9",
+"t": "احكام كتابة الهمزة",
+"k": "theoretical",
+"id": "9c8fd1035dfe",
+"x": "dca1cb3c451e"
+},
+{
+"w": "10",
+"t": "البلاغة العربية تعريفها وعلاقتها باللغة العربية التشبيه تعريفه و أنواع",
+"k": "theoretical",
+"id": "914f676f67fc",
+"x": "649d9d9742c4"
+},
+{
+"w": "11",
+"t": "الأخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "8165ddc75e90",
+"x": "e4a4a6283bc2"
+},
+{
+"w": "12",
+"t": "عنية من قصيرة بن الرومي عدوك من صديقك مستفاد",
+"k": "theoretical",
+"id": "dc48c3339d78",
+"x": "6a42109d615f"
+},
+{
+"w": "13",
+"t": "إن وأخواتها",
+"k": "theoretical",
+"id": "70840c3efa0e",
+"x": "d460a9879010"
+},
+{
+"w": "14",
+"t": "كان واخواتها",
+"k": "theoretical",
+"id": "22260096b5d0",
+"x": "6ffc1c9c237c"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "eb9c772532cc",
+"x": "743b27bd6761"
 }
 ]
 },
@@ -2507,6 +2955,223 @@
 ]
 },
 {
+"name": "اللغة الإنكليزية 2",
+"nameEn": "English Language II",
+"code": "MHE00013",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "74a2f5ea-7856-5c0d-95c6-8f9217dd680f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgkx8oavid4&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "42156f9abee7",
+"x": "971ddefea93a"
+},
+{
+"w": "2",
+"t": "Unit 13: Blood Groups and Blood Transfusions",
+"k": "theoretical",
+"id": "92432a6e1a1c",
+"x": "8776cae4fec9"
+},
+{
+"w": "3",
+"t": "Unit 14: The Respiratory System",
+"k": "theoretical",
+"id": "f34aca7fcdcc",
+"x": "48e035c741a0"
+},
+{
+"w": "4",
+"t": "Unit 15: The Nervous System",
+"k": "theoretical",
+"id": "5a1fa91eddf1",
+"x": "280084880449"
+},
+{
+"w": "5",
+"t": "Unit 16: The Immune System",
+"k": "theoretical",
+"id": "5640b1e3facc",
+"x": "e21310532970"
+},
+{
+"w": "6",
+"t": "Unit 17: The Skeletal System",
+"k": "theoretical",
+"id": "7f52828daca8",
+"x": "6b9e7482b2a4"
+},
+{
+"w": "8",
+"t": "Unit 18: Fractures",
+"k": "theoretical",
+"id": "da86d1c2f626",
+"x": "18f99c95b9fc"
+},
+{
+"w": "9",
+"t": "Unit 19: The Human Skin",
+"k": "theoretical",
+"id": "28a44d83d646",
+"x": "9c0bcbb69898"
+},
+{
+"w": "10",
+"t": "Unit 20 : The Muscular System",
+"k": "theoretical",
+"id": "640277ddc73e",
+"x": "0e85ac467eb0"
+},
+{
+"w": "11",
+"t": "Unit 21: The Reproductive Systems",
+"k": "theoretical",
+"id": "fc27699c0cf6",
+"x": "d6bd41b721b4"
+},
+{
+"w": "12",
+"t": "Unit 22: The Urinary System",
+"k": "theoretical",
+"id": "d2e9f56e56c6",
+"x": "3766457b2114"
+},
+{
+"w": "13",
+"t": "Unit 23: Dentistry",
+"k": "theoretical",
+"id": "169e1659972d",
+"x": "1ab1113ba11c"
+},
+{
+"w": "14",
+"t": "Unit 24: Humans Teeth",
+"k": "theoretical",
+"id": "8d96afdb2833",
+"x": "db78910ad445"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "011fd765e277",
+"x": "65b96e8706d8"
+}
+]
+},
+{
+"name": "جرائم حزب البعث",
+"nameEn": "",
+"code": "MHE00001",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "40b204d4-9770-54f8-8286-0d0372dcb753",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh8cixaatsx&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "جرائم نظام البعث وفق قانون المحكمة الجنائية العراقية العليا عام 2005 م , مفهوم الجرائم , تعريفها لغة واصطلاح , وأقسامها .",
+"k": "theoretical",
+"id": "5493165c3af3",
+"x": "287c30f070d3"
+},
+{
+"w": "2",
+"t": "جرائم نظام البعث وفق قانون المحكمة الجنائية العراقية العليا عام 2005 م , أنواع الجرائم الدوليا , القرارات الصدارة من المحكمة .",
+"k": "theoretical",
+"id": "7e7340335a4e",
+"x": "e439bed647c0"
+},
+{
+"w": "3",
+"t": "الجرائم النفسية و الأجتماعية و أثارها , و أبرز أنتهاكات النظام البعثي في العراق , الجرائم النفسية .",
+"k": "theoretical",
+"id": "be0e0a81b6ef",
+"x": "81e5b7b927cf"
+},
+{
+"w": "4",
+"t": "اليات الجرائم النفسية , اثار الجرائم النفسية .",
+"k": "theoretical",
+"id": "7b602fe29aa0",
+"x": "c1c76d3b1ead"
+},
+{
+"w": "5",
+"t": "الجرائم الأجتماعية , عسكرة المجتمع , موقف النظام البعثي من المدن .",
+"k": "theoretical",
+"id": "c4a6aafdffd0",
+"x": "ca368082ed3a"
+},
+{
+"w": "6",
+"t": "أنتهاكات القوانين العراقية , صور أنتهاكات حقوق الأنسان , بعض قرارات الأنتهاكات , أماكن السجون و الأحتجاز لنظام البعث .",
+"k": "theoretical",
+"id": "f3a0b4872a1e",
+"x": "0516a94e36d8"
+},
+{
+"w": "8",
+"t": "الجرائم البيئية لنظام البعث في العراق , التلوث الحربي و الأشعاعي .",
+"k": "theoretical",
+"id": "488629b5de9a",
+"x": "6eb27e31e1aa"
+},
+{
+"w": "9",
+"t": "تدمير المدن والقرى ( سياسة الأرض المحروقة ) .",
+"k": "theoretical",
+"id": "a120f9cbc187",
+"x": "03f5db40bcb9"
+},
+{
+"w": "10",
+"t": "تجفيف الأهوار .",
+"k": "theoretical",
+"id": "7e4b2aef94ec",
+"x": "ca846bbeaaa8"
+},
+{
+"w": "11",
+"t": "تجريف بساتين النخيل و الأشجار و المزروعات .",
+"k": "theoretical",
+"id": "5c6db2ceed9d",
+"x": "b741cdca76bb"
+},
+{
+"w": "12",
+"t": "جرائم المقابر الجماعية .",
+"k": "theoretical",
+"id": "4e0cce465df9",
+"x": "896aa7ed16d4"
+},
+{
+"w": "13",
+"t": "أحداث المقابر الأبادة الجماعية .",
+"k": "theoretical",
+"id": "0c84e1b693e7",
+"x": "03d74afea8b9"
+},
+{
+"w": "14",
+"t": "لتصنيف الزمني للمقابر الأبادة الجماعية في العراق للمدة 1963 م _ 2003 م .",
+"k": "theoretical",
+"id": "a262befd49e5",
+"x": "e5d573efcb1b"
+}
+]
+},
+{
 "name": "Computers",
 "nameEn": "Computers",
 "code": "MHE00015",
@@ -3488,6 +4153,230 @@
 ]
 },
 {
+"name": "الرياضيات الهندسية",
+"nameEn": "Engineering Mathematics",
+"code": "AHU14334",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "ed08f63b-009a-568b-ae65-22fe75e98443",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwriqkbdynke&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Vector analysis: operations on vectors, unit vectors, orthogonality, dot and cross products, applications",
+"k": "theoretical",
+"id": "07c7cfef961e",
+"x": "15c511bc2311"
+},
+{
+"w": "2",
+"t": "Functions of several variables: domain, limits and continuity",
+"k": "theoretical",
+"id": "901f3201d241",
+"x": "afd2cfe8bf0e"
+},
+{
+"w": "3",
+"t": "Partial derivatives, directional derivative, gradient and the chain rule",
+"k": "theoretical",
+"id": "eb9ac5193d1f",
+"x": "1f6649c25ca4"
+},
+{
+"w": "4",
+"t": "Sequences and series: tests of convergence and divergence; Taylor and Maclaurin series",
+"k": "theoretical",
+"id": "1a2f3452c784",
+"x": "41d3d21e5166"
+},
+{
+"w": "5",
+"t": "Ordinary differential equations: first-order (separable, linear, exact) and second order with constant coefficients",
+"k": "theoretical",
+"id": "bb1b0e18f367",
+"x": "a7ef024a3a4d"
+},
+{
+"w": "6",
+"t": "Laplace transform: definition, properties and inverse transform",
+"k": "theoretical",
+"id": "1d0236760510",
+"x": "aa99d5162e5b"
+},
+{
+"w": "8",
+"t": "Solution of differential equations by the Laplace transform; applications to RC and RLC circuits",
+"k": "theoretical",
+"id": "b562d567f18a",
+"x": "743243784479"
+},
+{
+"w": "9",
+"t": "Complex numbers and complex variables; analytic functions and the Cauchy Riemann equations",
+"k": "theoretical",
+"id": "c8c0f07c40cb",
+"x": "b4282b6fc4da"
+},
+{
+"w": "10",
+"t": "Polar coordinates and Cartesian 3-D; cylindrical and spherical coordinates",
+"k": "theoretical",
+"id": "cddbcfaf4a06",
+"x": "a1610e33c148"
+},
+{
+"w": "11",
+"t": "Improper integrals",
+"k": "theoretical",
+"id": "e7c0a2421964",
+"x": "19c76c426ed1"
+},
+{
+"w": "12",
+"t": "Multiple integration (double and triple integrals) and its applications: area, volume, mass and centroid",
+"k": "theoretical",
+"id": "80c64a8b844f",
+"x": "b06e23d6b411"
+},
+{
+"w": "13",
+"t": "Green's theorem and Stokes' theorem",
+"k": "theoretical",
+"id": "c22763aa79d7",
+"x": "a26e09e688a2"
+},
+{
+"w": "14",
+"t": "Fourier series and the Z-transform; applications to biomedical signals",
+"k": "theoretical",
+"id": "ba9bc3b66f04",
+"x": "246f077466ff"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "ef6d49f613f7",
+"x": "3bc52c6c0616"
+}
+]
+},
+{
+"name": "لغة عربية",
+"nameEn": "",
+"code": "MHE00014",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "1cd50f07-0a91-53d4-b357-efed7815b6c6",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwwez2euwmt9&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "سورة يوسف",
+"k": "theoretical",
+"id": "3907cf8cd1c0",
+"x": "51786e7ff9b8"
+},
+{
+"w": "2",
+"t": "الحديث ( العمل )",
+"k": "theoretical",
+"id": "3fea0784006b",
+"x": "10e1444993a8"
+},
+{
+"w": "3",
+"t": "السياب أنشودة المطر",
+"k": "theoretical",
+"id": "f2a66ab61e6d",
+"x": "bdc987711d77"
+},
+{
+"w": "4",
+"t": "محمد مهدي الجواهري",
+"k": "theoretical",
+"id": "0ac676647aab",
+"x": "55b420177423"
+},
+{
+"w": "5",
+"t": "فنون النثر",
+"k": "theoretical",
+"id": "4aaea24f0e04",
+"x": "02ce6227403b"
+},
+{
+"w": "6",
+"t": "كتابة التاء",
+"k": "theoretical",
+"id": "65346154f89d",
+"x": "99db4e87332a"
+},
+{
+"w": "8",
+"t": "الفعل المضارع بنصبه وجزمه",
+"k": "theoretical",
+"id": "be07d3465332",
+"x": "e11aecd37551"
+},
+{
+"w": "9",
+"t": "المنصوبات م.به و الحال",
+"k": "theoretical",
+"id": "b5e757ed4fb0",
+"x": "b3f579d9d158"
+},
+{
+"w": "10",
+"t": "العدد",
+"k": "theoretical",
+"id": "f07519285d9d",
+"x": "e873b0876fde"
+},
+{
+"w": "11",
+"t": "كتابة الضاد و الظاء",
+"k": "theoretical",
+"id": "f9ca3a0c877d",
+"x": "f980be46e4b9"
+},
+{
+"w": "12",
+"t": "البلاغة علم البديع المحسنات اللفظية",
+"k": "theoretical",
+"id": "bfe479c3108b",
+"x": "b160b2f6c836"
+},
+{
+"w": "13",
+"t": "الألف المقصوره و الممدوده",
+"k": "theoretical",
+"id": "84276632d22b",
+"x": "63a47f14a890"
+},
+{
+"w": "14",
+"t": "الأخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "66acc69502f3",
+"x": "c43d3edf02aa"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "212826cb501d",
+"x": "63017f433e55"
+}
+]
+},
+{
 "name": "Computer Applications",
 "nameEn": "Computer Applications",
 "code": "AHU14346",
@@ -3666,6 +4555,118 @@
 "k": "theoretical",
 "id": "af3a7b38a8d4",
 "x": "016c625f430f"
+}
+]
+},
+{
+"name": "English language III",
+"nameEn": "English language III",
+"code": "MHE00023",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "0c17386c-a1bc-5c77-96f7-3732d8d3de50",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuyg1gbbwmc5&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Course Introduction",
+"k": "theoretical",
+"id": "1c1d4dd12941",
+"x": "20e7101f6138"
+},
+{
+"w": "2",
+"t": "Importance of English in Scientific Research and Industry",
+"k": "theoretical",
+"id": "2ddf02315a42",
+"x": "d25d5d714a6e"
+},
+{
+"w": "3",
+"t": "Overview of Scientific and Technical Terminology in Medical Instrumentation",
+"k": "theoretical",
+"id": "9c3ab6bf2cf4",
+"x": "bea4daede584"
+},
+{
+"w": "4",
+"t": "Basic Grammar and Sentence Structure in Scientific Writing",
+"k": "theoretical",
+"id": "645467b4bd26",
+"x": "e206105d42c4"
+},
+{
+"w": "5",
+"t": "Techniques for Reading and Understanding Research Papers",
+"k": "theoretical",
+"id": "47475ce139a0",
+"x": "a1ed7546bb54"
+},
+{
+"w": "6",
+"t": "Analyzing Abstracts, Introductions, Methods, Results, and Discussions.",
+"k": "theoretical",
+"id": "cb2af1360cae",
+"x": "7a35d78d91c1"
+},
+{
+"w": "8",
+"t": "Analyzing Abstracts, Introductions, Methods, Results, and Discussions",
+"k": "theoretical",
+"id": "7ac555a8ff28",
+"x": "6fe1518e1995"
+},
+{
+"w": "9",
+"t": "Preparing and Delivering Scientific Presentations",
+"k": "theoretical",
+"id": "debdc22a6a80",
+"x": "4aeaeb04d212"
+},
+{
+"w": "10",
+"t": "Writing and Responding to Scientific Correspondence (Emails, Letters)",
+"k": "theoretical",
+"id": "3d7a5551250c",
+"x": "72ddb7f1ff7c"
+},
+{
+"w": "11",
+"t": "Research Paper Formatting and Citation Styles",
+"k": "theoretical",
+"id": "db53ee9ce689",
+"x": "244d0268b915"
+},
+{
+"w": "12",
+"t": "Writing Research Proposals",
+"k": "theoretical",
+"id": "85236fdd96b6",
+"x": "0349eec14530"
+},
+{
+"w": "13",
+"t": "Analysis of Case Studies Related to Medical Instrumentation",
+"k": "theoretical",
+"id": "a00aa264fc6b",
+"x": "8f2794cb5888"
+},
+{
+"w": "14",
+"t": "Practice with Medical Device Manuals and Guidelines",
+"k": "theoretical",
+"id": "cdb335b88381",
+"x": "22d7d19a8a59"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "b5ef4e5567dc",
+"x": "b87010da3854"
 }
 ]
 },
@@ -5278,6 +6279,118 @@
 ]
 },
 {
+"name": "Engineering Management",
+"nameEn": "Engineering Management",
+"code": "AHU14365",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "1c82099a-58ff-5d3d-a5fd-635746b55dca",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzn78b3q9n7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Overview of healthcare systems and Hospitals ft History of hospital administration management ft Key stakeholders in hospital administration management",
+"k": "theoretical",
+"id": "489713ec05f2",
+"x": "505af3ea5fbc"
+},
+{
+"w": "2",
+"t": "Hospital governance ft Hospital organizational structure ft Hospital management functions and responsibilities",
+"k": "theoretical",
+"id": "c6e6b0c6a5b1",
+"x": "2e7a4775c845"
+},
+{
+"w": "3",
+"t": "Healthcare financing models ft Healthcare reimbursement systems ft Healthcare payment structures",
+"k": "theoretical",
+"id": "4b3e219b6480",
+"x": "e6ff61e47658"
+},
+{
+"w": "4",
+"t": "Healthcare financing models ft Healthcare reimbursement systems ft Healthcare payment structures",
+"k": "theoretical",
+"id": "bded15856a59",
+"x": "03186b41d35c"
+},
+{
+"w": "5",
+"t": "Healthcare regulations and standards ft Legal and ethical issues in Healthcare ft Healthcare Policy and Reform",
+"k": "theoretical",
+"id": "6e6435c6a7c9",
+"x": "1e8d150fb693"
+},
+{
+"w": "6",
+"t": "Healthcare regulations and standards ft Legal and ethical issues in Healthcare ft Healthcare Policy and Reform",
+"k": "theoretical",
+"id": "fa4c0644fbcb",
+"x": "0e5dca0ea534"
+},
+{
+"w": "8",
+"t": "Patient safety concepts and strategies ft Quality improvement methodologies ft Patient safety concepts and strategies ft Quality improvement methodologies ft Healthcare analytics and data management",
+"k": "theoretical",
+"id": "fb727064657e",
+"x": "72eff6efa840"
+},
+{
+"w": "9",
+"t": "Overview of healthcare marketing and public relations ft Strategies for effective healthcare marketing and public relations ft Ethics and Regulations in healthcare marketing and public relations",
+"k": "theoretical",
+"id": "bed8e1542d6d",
+"x": "c7ba225b82e3"
+},
+{
+"w": "10",
+"t": "Overview of healthcare human resources management ft Recruitment, retention, and training of healthcare professionals ft Healthcare workforce planning and development",
+"k": "theoretical",
+"id": "631747863882",
+"x": "41df36eb10b9"
+},
+{
+"w": "11",
+"t": "Overview of healthcare operations management ft Healthcare process improvement methodologies ft Capacity Planning and resource allocation in healthcare",
+"k": "theoretical",
+"id": "67d05269b5ff",
+"x": "1b08c3f34b82"
+},
+{
+"w": "12",
+"t": "Overview of healthcare supply chain management ft Supply chain strategy and design ft Procurement, inventory management, and logistics in healthcare",
+"k": "theoretical",
+"id": "005e2fc13b75",
+"x": "d8827895aed2"
+},
+{
+"w": "13",
+"t": "Overview of healthcare information technology (HIT) management ft HIT governance and strategic planning ft HIT implementation, adoption, and evaluation",
+"k": "theoretical",
+"id": "613362699069",
+"x": "97b5eecd9554"
+},
+{
+"w": "14",
+"t": "Overview of healthcare information technology (HIT) management ft HIT governance and strategic planning ft HIT implementation, adoption, and evaluation",
+"k": "theoretical",
+"id": "e321d0728165",
+"x": "ad9f0b722c8d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "7adaf085d9e7",
+"x": "f20af6859fc5"
+}
+]
+},
+{
 "name": "Medical Layser Systems",
 "nameEn": "Medical Layser Systems",
 "code": "AHU14362",
@@ -5888,6 +7001,111 @@
 ]
 },
 {
+"name": "Research Methodology",
+"nameEn": "Research Methodology",
+"code": "AHU14364",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "2580f321-e81e-54c6-81dc-51a4428d2316",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuy0qqgkofwq&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Research Methodology: ft Overview of the scientific research process ft Principles of research design and planning ft Ethical considerations in research",
+"k": "theoretical",
+"id": "d36a06adbbce",
+"x": "8d1511c15acf"
+},
+{
+"w": "2",
+"t": "Research Problem Formulation: ft Identifying research gaps and formulating research questions ft Defining objectives and hypotheses",
+"k": "theoretical",
+"id": "9ee31ad99916",
+"x": "5e4fac56516b"
+},
+{
+"w": "3",
+"t": "Literature Review and Information Retrietial: ft Literature review and critical analysis ft Conducting a comprehensive literature review",
+"k": "theoretical",
+"id": "35e055a07feb",
+"x": "a00b9344e705"
+},
+{
+"w": "4",
+"t": "Scientific Databases & Article Evaluation: ft Searching scientific databases ft Critical evaluation of research articles",
+"k": "theoretical",
+"id": "707e58cd25a7",
+"x": "aa3607534ec3"
+},
+{
+"w": "5",
+"t": "Scientific Writing and Referencing: ft Scientific writing principles and structure ft Citation and referencing guidelines",
+"k": "theoretical",
+"id": "41a07a3dbe65",
+"x": "8c71fa4aee06"
+},
+{
+"w": "6",
+"t": "Scientific Writing and Communication: ft Review and application of scientific writing and communication",
+"k": "theoretical",
+"id": "712dfc2a7597",
+"x": "2ca2eb3d3bf5"
+},
+{
+"w": "8",
+"t": "Study Design: ft Experimental, observational, and quasi-experimental study designs ft Randomization and control groups",
+"k": "theoretical",
+"id": "b084182da975",
+"x": "086afff48684"
+},
+{
+"w": "9",
+"t": "Sampling Techniques: ft Determining sample sizes and selecting appropriate sampling techniques",
+"k": "theoretical",
+"id": "87fbfdc8b0c9",
+"x": "0a54cb8765d3"
+},
+{
+"w": "10",
+"t": "Data Collection Methods: ft Quantitative data collection methods (surveys, experiments, etc.) ft Qualitative data collection methods (interviews, focus groups, etc.) ft Data validation and reliability assessment",
+"k": "theoretical",
+"id": "abc93a43b846",
+"x": "b5bd937cb7e1"
+},
+{
+"w": "11",
+"t": "Data Presentation and Visualization: ft Effective data visualization techniques ft Graphical representation of data ft Interpretation of data visualizations",
+"k": "theoretical",
+"id": "3b147942c95a",
+"x": "25645b76e79f"
+},
+{
+"w": "12",
+"t": "Data Interpretation and Discussion: ft Interpreting research findings",
+"k": "theoretical",
+"id": "3d32912320e6",
+"x": "5189af903020"
+},
+{
+"w": "14",
+"t": "Final Project Presentations and Wrap-up: ft Presentation of research projects ft Discussion and feedback on final project",
+"k": "theoretical",
+"id": "e5d614574363",
+"x": "452cab22bbe9"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "481e831949bd",
+"x": "0731f0476fb3"
+}
+]
+},
+{
 "name": "معالجة الصور الرقمية",
 "nameEn": "Digital Image Processing",
 "code": "AHU14363",
@@ -6461,6 +7679,111 @@
 {
 "id": "control-fundamentals",
 "title": "أساسيات هندسة السيطرة"
+}
+]
+},
+{
+"name": "English Language IIII",
+"nameEn": "English Language IIII",
+"code": "MHE00023",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"oid": "ed6083bc-c315-54bc-8b8b-a01e0ed430cb",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwrdqv9c0pn5&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to stage 4 objectives; review of grammar and tenses; vocabulary consolidation",
+"k": "theoretical",
+"id": "0bedf0e532be",
+"x": "05ed7c102d30"
+},
+{
+"w": "3",
+"t": "Listening skills: note-taking, inference and comprehension strategies",
+"k": "theoretical",
+"id": "db6f3dda11eb",
+"x": "ee45a9bd6c7b"
+},
+{
+"w": "4",
+"t": "Writing Task 1 / integrated writing: describing graphs, tables and processes",
+"k": "theoretical",
+"id": "a5ffff8e421a",
+"x": "b83c1f4f7032"
+},
+{
+"w": "5",
+"t": "Writing practice on data from engineering and medical sources; coherence and cohesion",
+"k": "theoretical",
+"id": "665f13d40784",
+"x": "b5a14b5e2a82"
+},
+{
+"w": "6",
+"t": "Writing Task 2 / independent writing: essay structure and argument development",
+"k": "theoretical",
+"id": "be12ba9349ce",
+"x": "c0d2ee4956ed"
+},
+{
+"w": "8",
+"t": "Grammar and vocabulary review: common errors, advanced vocabulary and collocations",
+"k": "theoretical",
+"id": "c1af4cf8a5fa",
+"x": "3d5c0624d90e"
+},
+{
+"w": "9",
+"t": "Speaking Part 1 / independent speaking: answering personal questions and giving opinions",
+"k": "theoretical",
+"id": "067916c9304e",
+"x": "7a09e044e033"
+},
+{
+"w": "10",
+"t": "Speaking Part 2 / integrated speaking: preparing and delivering a short talk; pronunciation and intonation",
+"k": "theoretical",
+"id": "f2f99b5d6157",
+"x": "6b82b58923f6"
+},
+{
+"w": "11",
+"t": "Speaking Part 3: discussion of abstract and technical topics",
+"k": "theoretical",
+"id": "d07fd59e5d13",
+"x": "c75ee00cae57"
+},
+{
+"w": "12",
+"t": "Professional writing: CVs and cover letters",
+"k": "theoretical",
+"id": "b5ff7ca4c7f4",
+"x": "205319621cec"
+},
+{
+"w": "13",
+"t": "Technical e-mails, short reports and avoiding plagiarism",
+"k": "theoretical",
+"id": "dbf608a5b79a",
+"x": "db36318c3175"
+},
+{
+"w": "14",
+"t": "Mock test and individual study plan",
+"k": "theoretical",
+"id": "5cb71b51af28",
+"x": "ef9a0c5c1ccc"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "6882d9ebec5d",
+"x": "56854270bfd2"
 }
 ]
 }

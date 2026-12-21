@@ -52,6 +52,31 @@
    ]
   },
   {
+   "id": "6908097ab9",
+   "alias": [
+    "38489ac647"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "كلية التقنيات الصحية والطبية",
+   "department": "Department of Artificial Kidney Techniques",
+   "year": "2025-2026",
+   "courses": 1,
+   "weeks": 14,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 14,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 1
+    }
+   ]
+  },
+  {
    "id": "fe9fe66b86",
    "alias": [
     "f208984f9e"
@@ -60,11 +85,11 @@
    "college": "كلية التقنيات الصحية والطبية",
    "department": "Department of Artificial Kidney Techniques",
    "year": "2026-2027",
-   "courses": 29,
-   "weeks": 699,
+   "courses": 41,
+   "weeks": 865,
    "lessons": 0,
    "explained": 0,
-   "slots": 432,
+   "slots": 598,
    "systems": [
     "semester"
    ],
@@ -72,32 +97,32 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 6
+     "courses": 8
     },
     {
      "stage": "1",
      "semester": "2",
-     "courses": 4
+     "courses": 5
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 6
+     "courses": 9
     },
     {
      "stage": "2",
      "semester": "4",
-     "courses": 6
+     "courses": 9
     },
     {
      "stage": "3",
      "semester": "5",
-     "courses": 6
+     "courses": 7
     },
     {
      "stage": "3",
      "semester": "6",
-     "courses": 1
+     "courses": 3
     }
    ]
   },
@@ -110,11 +135,11 @@
    "college": "كلية الهندسة التقنية",
    "department": "Department of Computer Technology Engineering - Networks",
    "year": "2026-2027",
-   "courses": 40,
-   "weeks": 967,
+   "courses": 48,
+   "weeks": 1077,
    "lessons": 0,
    "explained": 0,
-   "slots": 599,
+   "slots": 709,
    "systems": [
     "bologna"
    ],
@@ -122,22 +147,22 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 4
+     "courses": 7
     },
     {
      "stage": "1",
      "semester": "2",
-     "courses": 5
+     "courses": 7
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 5
+     "courses": 7
     },
     {
      "stage": "2",
      "semester": "4",
-     "courses": 5
+     "courses": 6
     },
     {
      "stage": "3",
@@ -170,11 +195,11 @@
    "college": "College of Dentistry",
    "department": "Department of Dentistry",
    "year": "2026-2027",
-   "courses": 22,
-   "weeks": 1100,
+   "courses": 43,
+   "weeks": 1721,
    "lessons": 0,
    "explained": 0,
-   "slots": 660,
+   "slots": 1281,
    "systems": [
     "annual"
    ],
@@ -182,26 +207,51 @@
     {
      "stage": "1",
      "semester": "",
-     "courses": 6
+     "courses": 9
     },
     {
      "stage": "2",
      "semester": "",
-     "courses": 6
+     "courses": 7
     },
     {
      "stage": "3",
      "semester": "",
-     "courses": 7
+     "courses": 10
     },
     {
      "stage": "4",
      "semester": "",
-     "courses": 2
+     "courses": 9
     },
     {
      "stage": "5",
      "semester": "",
+     "courses": 8
+    }
+   ]
+  },
+  {
+   "id": "8ae3a0bf35",
+   "alias": [
+    "3f28df1c13"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "كلية التقنيات الصحية والطبية",
+   "department": "Department of Medical Laboratory Techniques",
+   "year": "2025-2026",
+   "courses": 1,
+   "weeks": 14,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 14,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "4",
+     "semester": "8",
      "courses": 1
     }
    ]
@@ -215,11 +265,11 @@
    "college": "كلية التقنيات الصحية والطبية",
    "department": "Department of Medical Laboratory Techniques",
    "year": "2026-2027",
-   "courses": 44,
-   "weeks": 1065,
+   "courses": 54,
+   "weeks": 1203,
    "lessons": 0,
    "explained": 0,
-   "slots": 659,
+   "slots": 797,
    "systems": [
     "semester"
    ],
@@ -227,22 +277,22 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 4
+     "courses": 8
     },
     {
      "stage": "1",
      "semester": "2",
-     "courses": 5
+     "courses": 6
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 5
+     "courses": 6
     },
     {
      "stage": "2",
      "semester": "4",
-     "courses": 6
+     "courses": 7
     },
     {
      "stage": "3",
@@ -252,17 +302,17 @@
     {
      "stage": "3",
      "semester": "6",
-     "courses": 6
+     "courses": 7
     },
     {
      "stage": "4",
      "semester": "7",
-     "courses": 6
+     "courses": 7
     },
     {
      "stage": "4",
      "semester": "8",
-     "courses": 5
+     "courses": 6
     }
    ]
   },
@@ -275,19 +325,20 @@
    "college": "College of Pharmacy",
    "department": "Department of Pharmacy",
    "year": "2026-2027",
-   "courses": 32,
-   "weeks": 785,
+   "courses": 44,
+   "weeks": 967,
    "lessons": 0,
    "explained": 0,
-   "slots": 479,
+   "slots": 661,
    "systems": [
+    "annual",
     "semester"
    ],
    "periods": [
     {
      "stage": "1",
      "semester": "1",
-     "courses": 3
+     "courses": 5
     },
     {
      "stage": "1",
@@ -296,13 +347,18 @@
     },
     {
      "stage": "2",
+     "semester": "",
+     "courses": 1
+    },
+    {
+     "stage": "2",
      "semester": "3",
-     "courses": 5
+     "courses": 6
     },
     {
      "stage": "2",
      "semester": "4",
-     "courses": 2
+     "courses": 4
     },
     {
      "stage": "3",
@@ -312,22 +368,47 @@
     {
      "stage": "3",
      "semester": "6",
-     "courses": 3
+     "courses": 5
     },
     {
      "stage": "4",
      "semester": "7",
-     "courses": 4
+     "courses": 5
     },
     {
      "stage": "4",
      "semester": "8",
-     "courses": 3
+     "courses": 5
     },
     {
      "stage": "5",
      "semester": "9",
-     "courses": 4
+     "courses": 5
+    }
+   ]
+  },
+  {
+   "id": "65b0c1b259",
+   "alias": [
+    "76cfc99c1b"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "كلية الإدارة والاقتصاد",
+   "department": "إدارة الأعمال",
+   "year": "2025-2026",
+   "courses": 1,
+   "weeks": 14,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 14,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 1
     }
    ]
   },
@@ -583,11 +664,11 @@
    "college": "كلية التمريض",
    "department": "التمريض",
    "year": "2026-2027",
-   "courses": 11,
-   "weeks": 251,
+   "courses": 14,
+   "weeks": 294,
    "lessons": 7,
    "explained": 99,
-   "slots": 156,
+   "slots": 199,
    "systems": [
     "bologna"
    ],
@@ -600,17 +681,22 @@
     {
      "stage": "1",
      "semester": "2",
-     "courses": 3
+     "courses": 4
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 3
+     "courses": 4
     },
     {
      "stage": "2",
      "semester": "4",
      "courses": 2
+    },
+    {
+     "stage": "3",
+     "semester": "5",
+     "courses": 1
     }
    ]
   },
@@ -839,11 +925,11 @@
    "college": "كلية الإدارة والاقتصاد",
    "department": "العلوم المالية والمصرفية",
    "year": "2026-2027",
-   "courses": 19,
-   "weeks": 288,
+   "courses": 22,
+   "weeks": 329,
    "lessons": 2,
    "explained": 33,
-   "slots": 269,
+   "slots": 310,
    "systems": [
     "bologna"
    ],
@@ -861,12 +947,17 @@
     {
      "stage": "2",
      "semester": "3",
-     "courses": 4
+     "courses": 6
     },
     {
      "stage": "2",
      "semester": "4",
      "courses": 4
+    },
+    {
+     "stage": "3",
+     "semester": "5",
+     "courses": 1
     }
    ]
   },
@@ -904,11 +995,11 @@
    "college": "كلية القانون",
    "department": "القانون",
    "year": "2026-2027",
-   "courses": 3,
-   "weeks": 63,
+   "courses": 26,
+   "weeks": 381,
    "lessons": 2,
    "explained": 33,
-   "slots": 43,
+   "slots": 361,
    "systems": [
     "bologna"
    ],
@@ -916,17 +1007,22 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 1
+     "courses": 7
     },
     {
      "stage": "1",
      "semester": "2",
-     "courses": 1
+     "courses": 6
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 1
+     "courses": 7
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 6
     }
    ]
   },
@@ -999,11 +1095,11 @@
    "college": "كلية الآداب",
    "department": "اللغة الإنكليزية",
    "year": "2026-2027",
-   "courses": 6,
-   "weeks": 295,
+   "courses": 35,
+   "weeks": 1144,
    "lessons": 2,
    "explained": 63,
-   "slots": 176,
+   "slots": 1025,
    "systems": [
     "annual"
    ],
@@ -1011,12 +1107,22 @@
     {
      "stage": "1",
      "semester": "",
-     "courses": 3
+     "courses": 8
     },
     {
      "stage": "2",
      "semester": "",
-     "courses": 3
+     "courses": 11
+    },
+    {
+     "stage": "3",
+     "semester": "",
+     "courses": 8
+    },
+    {
+     "stage": "4",
+     "semester": "",
+     "courses": 8
     }
    ]
   },
@@ -1227,11 +1333,11 @@
    "college": "كلية الهندسة",
    "department": "الهندسة المدنية",
    "year": "2026-2027",
-   "courses": 10,
-   "weeks": 243,
+   "courses": 23,
+   "weeks": 426,
    "lessons": 8,
    "explained": 103,
-   "slots": 150,
+   "slots": 333,
    "systems": [
     "bologna"
    ],
@@ -1239,22 +1345,22 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 2
+     "courses": 6
     },
     {
      "stage": "1",
      "semester": "2",
-     "courses": 2
+     "courses": 5
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 3
+     "courses": 5
     },
     {
      "stage": "2",
      "semester": "4",
-     "courses": 3
+     "courses": 7
     }
    ]
   },
@@ -1267,11 +1373,11 @@
    "college": "كلية الهندسة",
    "department": "الهندسة المعمارية",
    "year": "2026-2027",
-   "courses": 14,
-   "weeks": 339,
+   "courses": 21,
+   "weeks": 438,
    "lessons": 5,
    "explained": 54,
-   "slots": 209,
+   "slots": 308,
    "systems": [
     "bologna"
    ],
@@ -1279,22 +1385,22 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 2
+     "courses": 4
     },
     {
      "stage": "1",
      "semester": "2",
-     "courses": 3
-    },
-    {
-     "stage": "2",
-     "semester": "3",
      "courses": 4
     },
     {
      "stage": "2",
+     "semester": "3",
+     "courses": 7
+    },
+    {
+     "stage": "2",
      "semester": "4",
-     "courses": 5
+     "courses": 6
     }
    ]
   },
@@ -1390,11 +1496,11 @@
    "college": "كلية التقنيات الصحية والطبية",
    "department": "تقنيات التخدير",
    "year": "2026-2027",
-   "courses": 34,
-   "weeks": 802,
+   "courses": 42,
+   "weeks": 914,
    "lessons": 12,
    "explained": 126,
-   "slots": 507,
+   "slots": 619,
    "systems": [
     "semester"
    ],
@@ -1402,7 +1508,7 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 4
+     "courses": 6
     },
     {
      "stage": "1",
@@ -1417,32 +1523,32 @@
     {
      "stage": "2",
      "semester": "3",
-     "courses": 4
+     "courses": 5
     },
     {
      "stage": "2",
      "semester": "4",
-     "courses": 6
+     "courses": 7
     },
     {
      "stage": "3",
      "semester": "5",
-     "courses": 4
+     "courses": 5
     },
     {
      "stage": "3",
      "semester": "6",
-     "courses": 4
+     "courses": 5
     },
     {
      "stage": "4",
      "semester": "7",
-     "courses": 3
+     "courses": 4
     },
     {
      "stage": "4",
      "semester": "8",
-     "courses": 3
+     "courses": 4
     }
    ]
   },
@@ -1824,11 +1930,11 @@
    "college": "كلية علوم الحاسوب",
    "department": "علوم الحاسوب",
    "year": "2026-2027",
-   "courses": 15,
-   "weeks": 367,
+   "courses": 19,
+   "weeks": 424,
    "lessons": 9,
    "explained": 104,
-   "slots": 225,
+   "slots": 282,
    "systems": [
     "bologna"
    ],
@@ -1836,12 +1942,12 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 3
+     "courses": 5
     },
     {
      "stage": "1",
      "semester": "2",
-     "courses": 3
+     "courses": 4
     },
     {
      "stage": "2",
@@ -1851,7 +1957,7 @@
     {
      "stage": "2",
      "semester": "4",
-     "courses": 5
+     "courses": 6
     }
    ]
   },
@@ -2340,11 +2446,11 @@
    "college": "كلية الهندسة التقنية",
    "department": "هندسة تقنيات الأجهزة الطبية",
    "year": "2026-2027",
-   "courses": 30,
-   "weeks": 728,
+   "courses": 42,
+   "weeks": 893,
    "lessons": 21,
    "explained": 203,
-   "slots": 448,
+   "slots": 613,
    "systems": [
     "bologna"
    ],
@@ -2352,27 +2458,27 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 2
+     "courses": 4
     },
     {
      "stage": "1",
      "semester": "2",
-     "courses": 4
+     "courses": 6
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 5
+     "courses": 7
     },
     {
      "stage": "2",
      "semester": "4",
-     "courses": 4
+     "courses": 6
     },
     {
      "stage": "3",
      "semester": "5",
-     "courses": 4
+     "courses": 5
     },
     {
      "stage": "3",
@@ -2382,12 +2488,12 @@
     {
      "stage": "4",
      "semester": "7",
-     "courses": 4
+     "courses": 6
     },
     {
      "stage": "4",
      "semester": "8",
-     "courses": 2
+     "courses": 3
     }
    ]
   },
@@ -2486,11 +2592,11 @@
    "college": "كلية الهندسة التقنية",
    "department": "هندسة تقنيات الحاسوب - الإلكترونيات",
    "year": "2026-2027",
-   "courses": 40,
-   "weeks": 965,
+   "courses": 47,
+   "weeks": 1060,
    "lessons": 23,
    "explained": 236,
-   "slots": 596,
+   "slots": 691,
    "systems": [
     "bologna"
    ],
@@ -2498,22 +2604,22 @@
     {
      "stage": "1",
      "semester": "1",
-     "courses": 4
+     "courses": 7
     },
     {
      "stage": "1",
      "semester": "2",
-     "courses": 5
+     "courses": 7
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 5
+     "courses": 6
     },
     {
      "stage": "2",
      "semester": "4",
-     "courses": 5
+     "courses": 6
     },
     {
      "stage": "3",

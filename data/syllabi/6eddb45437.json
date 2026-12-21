@@ -9,6 +9,125 @@
 "year": "2026-2027",
 "courses": [
 {
+"name": "Calculus",
+"nameEn": "Calculus",
+"code": "AHU20105",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "e42f3ced-9471-5bf5-af43-7859ae056147",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuykrtot8pv4&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Functions, domains, ranges, and graphical representations",
+"k": "theoretical",
+"id": "3b8767a458d9",
+"x": "9ce009b2b82b"
+},
+{
+"w": "2",
+"t": "Function transformations and inverse functions",
+"k": "theoretical",
+"id": "2b1ede42911c",
+"x": "91632e269856"
+},
+{
+"w": "3",
+"t": "Concept of limits and algebraic evaluation of limits",
+"k": "theoretical",
+"id": "a485ba355f66",
+"x": "2a9e9cc1b4d6"
+},
+{
+"w": "4",
+"t": "One-sided limits, infinite limits, and limits at infinity",
+"k": "theoretical",
+"id": "3371fb0fc8b6",
+"x": "a7ba54729a73"
+},
+{
+"w": "5",
+"t": "Continuity and types of discontinuities",
+"k": "theoretical",
+"id": "9edad1554647",
+"x": "904aa6efaf5f"
+},
+{
+"w": "6",
+"t": "Derivative definition and basic differentiation rules",
+"k": "theoretical",
+"id": "b189d5ebff77",
+"x": "4eb463c67e5d"
+},
+{
+"w": "7",
+"t": "Product, quotient, and chain rules",
+"k": "theoretical",
+"id": "2ba1029d6172",
+"x": "1b8193651b55"
+},
+{
+"w": "8",
+"t": "Midterm examination and review",
+"k": "theoretical",
+"id": "da56a2b6cc29",
+"x": "52618ce7e11b"
+},
+{
+"w": "9",
+"t": "Derivatives of exponential, logarithmic, and trigonometric functions",
+"k": "theoretical",
+"id": "2612926cc958",
+"x": "481178551b64"
+},
+{
+"w": "10",
+"t": "Implicit differentiation and related rates",
+"k": "theoretical",
+"id": "9da7cc7af772",
+"x": "5418b52c84f9"
+},
+{
+"w": "11",
+"t": "Applications of derivatives: extrema and optimization",
+"k": "theoretical",
+"id": "34ebde94bbce",
+"x": "cc0476a60bd4"
+},
+{
+"w": "12",
+"t": "Curve sketching and analysis of function behaviour",
+"k": "theoretical",
+"id": "72d9d1bc2a03",
+"x": "8f55d2f79a3a"
+},
+{
+"w": "13",
+"t": "Antiderivatives and indefinite integrals",
+"k": "theoretical",
+"id": "b6b69ea5bf6d",
+"x": "697ac14de3f7"
+},
+{
+"w": "14",
+"t": "Definite integrals and the Fundamental Theorem of Calculus",
+"k": "theoretical",
+"id": "bf772220354f",
+"x": "d6bcd43b6e84"
+},
+{
+"w": "15",
+"t": "Applications of integration and comprehensive review",
+"k": "theoretical",
+"id": "171ee92b2038",
+"x": "4356c57aef05"
+}
+]
+},
+{
 "name": "Logic Circuits Design",
 "nameEn": "Logic Circuits Design",
 "code": "AHU20102",
@@ -672,6 +791,118 @@
 ]
 },
 {
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English Language I",
+"code": "MHE00003",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "4ef216fb-55eb-5be8-94ab-f6a73446e1e0",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgwkpdiurs7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "The history of computer invention in its simple and creative form",
+"k": "theoretical",
+"id": "7dfd5ff3b64f",
+"x": "674d3b32e7b0"
+},
+{
+"w": "2",
+"t": "The history of computer invention in its simple and creative form",
+"k": "theoretical",
+"id": "d2097a796f51",
+"x": "616a699e573e"
+},
+{
+"w": "3",
+"t": "Date and significance of the invention of computers in contemporary life.",
+"k": "theoretical",
+"id": "4635cc824d0d",
+"x": "34ad4abf93c7"
+},
+{
+"w": "4",
+"t": "Date and significance of the invention of computers in contemporary life.",
+"k": "theoretical",
+"id": "ea86623ad2c9",
+"x": "5ac40bc87b1b"
+},
+{
+"w": "5",
+"t": "Date, significance and role of robots invented in modern civilization.",
+"k": "theoretical",
+"id": "1e12929b9a68",
+"x": "2ea58be704e3"
+},
+{
+"w": "6",
+"t": "Date, significance and role of robots invented in modern civilization.",
+"k": "theoretical",
+"id": "ff77d45604d4",
+"x": "920eaef50969"
+},
+{
+"w": "8",
+"t": "Computers and robots and their entry into various areas of contemporary life.",
+"k": "theoretical",
+"id": "d3082b72bc41",
+"x": "376edc50faa6"
+},
+{
+"w": "9",
+"t": "Computers and robots and their entry into various areas of contemporary life.",
+"k": "theoretical",
+"id": "49a77d380cab",
+"x": "69ffeb35c1e9"
+},
+{
+"w": "10",
+"t": "Students provide and discuss scientific codes on computer and robot applications.",
+"k": "theoretical",
+"id": "9380f0e0c123",
+"x": "2ee1b411917a"
+},
+{
+"w": "11",
+"t": "Students provide and discuss scientific codes on computer and robot applications.",
+"k": "theoretical",
+"id": "e344a603385c",
+"x": "17b324d9446c"
+},
+{
+"w": "12",
+"t": "Students provide and discuss scientific codes on computer and robot applications.",
+"k": "theoretical",
+"id": "b644c516070a",
+"x": "a958ad0fd657"
+},
+{
+"w": "13",
+"t": "Scientific evaluation and discussion of students ' performance.",
+"k": "theoretical",
+"id": "6a823f571842",
+"x": "ff70a7cd1a87"
+},
+{
+"w": "14",
+"t": "Scientific evaluation and discussion of students ' performance.",
+"k": "theoretical",
+"id": "a4b53c7d6302",
+"x": "943f1542beae"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "94a77ff74af9",
+"x": "563d186e280b"
+}
+]
+},
+{
 "name": "Computer",
 "nameEn": "Computer",
 "code": "MHE00005",
@@ -1122,6 +1353,118 @@
 "k": "theoretical",
 "id": "acd6e136c75e",
 "x": "cec96e978d5b"
+}
+]
+},
+{
+"name": "Principles of Statistics",
+"nameEn": "Principles of Statistics",
+"code": "AHU20114",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "6dcbfef2-1e36-5145-a390-0b25531fe6f4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwt0lrbhudmp&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to spreadsheet/statistical software and data entry",
+"k": "theoretical",
+"id": "53d353cd55a3",
+"x": "f508ba00e0a5"
+},
+{
+"w": "2",
+"t": "Coding variables and cleaning a small dataset",
+"k": "theoretical",
+"id": "d0f819cc2ee9",
+"x": "3d10ff35105f"
+},
+{
+"w": "3",
+"t": "Constructing frequency tables",
+"k": "theoretical",
+"id": "d5fd00968963",
+"x": "97e5659d5e23"
+},
+{
+"w": "4",
+"t": "Creating and formatting statistical charts",
+"k": "theoretical",
+"id": "a0332ee0ff16",
+"x": "a6a83695f607"
+},
+{
+"w": "5",
+"t": "Calculating mean, median, and mode",
+"k": "theoretical",
+"id": "e621f2c47a27",
+"x": "1a4c5589e75e"
+},
+{
+"w": "6",
+"t": "Calculating variance and standard deviation, Quartiles, percentiles, and box plots",
+"k": "theoretical",
+"id": "fdf36a919b2d",
+"x": "9c242780c2cb"
+},
+{
+"w": "8",
+"t": "Probability calculations using software",
+"k": "theoretical",
+"id": "78e264757a21",
+"x": "a3f19300ad93"
+},
+{
+"w": "9",
+"t": "Conditional probability exercises",
+"k": "theoretical",
+"id": "0f286be1f254",
+"x": "bdc0b3633863"
+},
+{
+"w": "10",
+"t": "Working with discrete random variables",
+"k": "theoretical",
+"id": "884cbc9819a9",
+"x": "4c59d44b1201"
+},
+{
+"w": "11",
+"t": "Using binomial and normal distributions",
+"k": "theoretical",
+"id": "ebf5e9364905",
+"x": "efa2b4d91f4f"
+},
+{
+"w": "12",
+"t": "Estimating confidence intervals",
+"k": "theoretical",
+"id": "0e5aef053f8f",
+"x": "e425dc49be0e"
+},
+{
+"w": "13",
+"t": "Conducting a basic hypothesis test",
+"k": "theoretical",
+"id": "6c77f75a2c1e",
+"x": "20f2837f893e"
+},
+{
+"w": "14",
+"t": "Correlation, regression, interpretation, and final review",
+"k": "theoretical",
+"id": "c4501aad77a6",
+"x": "2a5ca28da6ba"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "6e7dba1d6d19",
+"x": "c27d12f053ea"
 }
 ]
 },
@@ -2834,6 +3177,118 @@
 "k": "theoretical",
 "id": "35fbff599949",
 "x": "1ce0a94b03b0"
+}
+]
+},
+{
+"name": "English language II",
+"nameEn": "English language II",
+"code": "MHE00013",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "65d7e44d-8502-5068-9f14-9693d223ae42",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwvz0lzx4b4v&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Recognize the structure and organization of paragraphs.",
+"k": "theoretical",
+"id": "51da299455b9",
+"x": "d7ae690a4fff"
+},
+{
+"w": "2",
+"t": "Recognize the structure and organization of paragraphs.",
+"k": "theoretical",
+"id": "c2401e63799c",
+"x": "4180ce2a6052"
+},
+{
+"w": "3",
+"t": "Recognize the structure and organization of paragraphs.",
+"k": "theoretical",
+"id": "38f5d30dc409",
+"x": "fce601af171b"
+},
+{
+"w": "4",
+"t": "Recognize the structure and organization of paragraphs.",
+"k": "theoretical",
+"id": "eb6d9f5dcc97",
+"x": "e99b949526f0"
+},
+{
+"w": "5",
+"t": "Recognize the structure and organization of paragraphs.",
+"k": "theoretical",
+"id": "3ffe087bffbb",
+"x": "0a8dfbb95f2e"
+},
+{
+"w": "6",
+"t": "Recognize the structure and organization of paragraphs.",
+"k": "theoretical",
+"id": "d316f44a9c7e",
+"x": "c0fbd668958d"
+},
+{
+"w": "8",
+"t": "enhance reading comprehension and vocabulary development.",
+"k": "theoretical",
+"id": "03dbf8ba6508",
+"x": "00c5aae93475"
+},
+{
+"w": "9",
+"t": "enhance reading comprehension and vocabulary development.",
+"k": "theoretical",
+"id": "e49234df8ade",
+"x": "4ffe80cfe19d"
+},
+{
+"w": "10",
+"t": "enhance reading comprehension and vocabulary development.",
+"k": "theoretical",
+"id": "e34f301bbb66",
+"x": "42828e69e386"
+},
+{
+"w": "11",
+"t": "enhance reading comprehension and vocabulary development.",
+"k": "theoretical",
+"id": "3c3e24826568",
+"x": "ef957a25ae83"
+},
+{
+"w": "12",
+"t": "enhance reading comprehension and vocabulary development.",
+"k": "theoretical",
+"id": "ca17bc8c3bd3",
+"x": "8468b3502e92"
+},
+{
+"w": "13",
+"t": "enhance reading comprehension and vocabulary development.",
+"k": "theoretical",
+"id": "4247eeccfabf",
+"x": "6cef6265345b"
+},
+{
+"w": "14",
+"t": "enhance reading comprehension and vocabulary development.",
+"k": "theoretical",
+"id": "8432f405630f",
+"x": "ae68c91bfee0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "e4211fc6268a",
+"x": "d89ef45afb2d"
 }
 ]
 },

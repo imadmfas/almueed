@@ -184,6 +184,125 @@
 ]
 },
 {
+"name": "Biostatistics",
+"nameEn": "Biostatistics",
+"code": "AHU17103",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "c0cbf8a9-d9f1-5cb5-b022-16258aa87eea",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv0w3ooi5bhs&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Fundamentals of Biostatistics",
+"k": "theoretical",
+"id": "c834e4f4da09",
+"x": "5084a541a6f6"
+},
+{
+"w": "2",
+"t": "Measures of Central Tendency for Ungrouped Data",
+"k": "theoretical",
+"id": "c5df09392d9d",
+"x": "ed4eda76b774"
+},
+{
+"w": "3",
+"t": "Frequency Distribution",
+"k": "theoretical",
+"id": "246139aecefa",
+"x": "a9730e1acc76"
+},
+{
+"w": "4",
+"t": "Measures of Central Tendency for Grouped Data",
+"k": "theoretical",
+"id": "3f130178ee40",
+"x": "607801d7f3f8"
+},
+{
+"w": "5",
+"t": "Measures of Dispersion",
+"k": "theoretical",
+"id": "6f4bc813e677",
+"x": "24a9fa3a411a"
+},
+{
+"w": "6",
+"t": "Integration",
+"k": "theoretical",
+"id": "b74c7d744ff3",
+"x": "9037ff460ea3"
+},
+{
+"w": "7",
+"t": "Applications of the Area Under the Curve",
+"k": "theoretical",
+"id": "6d1c151d3a3c",
+"x": "7e743033082f"
+},
+{
+"w": "8",
+"t": "Differentiation",
+"k": "theoretical",
+"id": "28c8569b5b0a",
+"x": "05fa495b5707"
+},
+{
+"w": "9",
+"t": "Samples and Sampling Methods",
+"k": "theoretical",
+"id": "1fcbcb1d13e6",
+"x": "ecf0e266165d"
+},
+{
+"w": "10",
+"t": "Types of Variables and Measurement Scales",
+"k": "theoretical",
+"id": "f78ce860afad",
+"x": "0ae6bcb61fc8"
+},
+{
+"w": "11",
+"t": "Hypothesis Testing and Significance",
+"k": "theoretical",
+"id": "de050df91fed",
+"x": "ead85ab03050"
+},
+{
+"w": "12",
+"t": "Correlation",
+"k": "theoretical",
+"id": "b9a63f8f619f",
+"x": "b8d1b8f06f9b"
+},
+{
+"w": "13",
+"t": "Regression",
+"k": "theoretical",
+"id": "99eaf65ff1d7",
+"x": "0f35a8d4b989"
+},
+{
+"w": "14",
+"t": "One-Sample and Two-Sample t-Tests",
+"k": "theoretical",
+"id": "2ac4ea75aad6",
+"x": "166c67bd1fb0"
+},
+{
+"w": "15",
+"t": "Methods for Non-Normal Distributions",
+"k": "theoretical",
+"id": "576eabbf2764",
+"x": "d5191dec50f5"
+}
+]
+},
+{
 "name": "Human Anatomy & Histology",
 "nameEn": "Human Anatomy & Histology",
 "code": "AHU17102",
@@ -558,6 +677,118 @@
 "k": "theoretical",
 "id": "348376bf96b9",
 "x": "16c6d3be5240"
+}
+]
+},
+{
+"name": "Medical Terminology",
+"nameEn": "Medical Terminology",
+"code": "AHU17104",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "c0b873be-8c8f-5d02-acf9-f6c8e083881e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh3bkmsbp66&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Medical Terminology: Prefixes, Suffixes, Word Roots, and Combining Forms",
+"k": "theoretical",
+"id": "0ac91aec4233",
+"x": "e8db5e04539a"
+},
+{
+"w": "2",
+"t": "Medical Terminology of the Human Body",
+"k": "theoretical",
+"id": "0d8ed0da73c5",
+"x": "52f85ecbd329"
+},
+{
+"w": "3",
+"t": "Respiratory System Terminology",
+"k": "theoretical",
+"id": "4bd202fbda1b",
+"x": "c6ab62b17bd1"
+},
+{
+"w": "4",
+"t": "Urinary System Terminology",
+"k": "theoretical",
+"id": "31422e3f3bb6",
+"x": "e75df9b41217"
+},
+{
+"w": "5",
+"t": "Integumentary System Terminology",
+"k": "theoretical",
+"id": "5ea5ea441336",
+"x": "10aceecc9857"
+},
+{
+"w": "6",
+"t": "Reproductive System Terminology",
+"k": "theoretical",
+"id": "d541f7e979a3",
+"x": "99d0f584ca9e"
+},
+{
+"w": "8",
+"t": "Circulatory System Terminology",
+"k": "theoretical",
+"id": "7f8ee6c4cc66",
+"x": "92a5b0e0c76d"
+},
+{
+"w": "9",
+"t": "Gynecology and Pregnancy Terminology",
+"k": "theoretical",
+"id": "93c4578213d1",
+"x": "b2a853b67682"
+},
+{
+"w": "10",
+"t": "Eye and Vision Terminology",
+"k": "theoretical",
+"id": "1db6cecd02d1",
+"x": "788d8f81cc92"
+},
+{
+"w": "11",
+"t": "Central Nervous System Terminology",
+"k": "theoretical",
+"id": "e2fb8c207dfe",
+"x": "7b7c7cd71e00"
+},
+{
+"w": "12",
+"t": "Musculoskeletal, Lymphatic, and Immune System Terminology",
+"k": "theoretical",
+"id": "5e9357e9cab1",
+"x": "1904fdb79f0b"
+},
+{
+"w": "13",
+"t": "Topic to Be Confirmed: “Hard” in the Supplied Syllabus",
+"k": "theoretical",
+"id": "da3cc09ccc15",
+"x": "8e89d8849e42"
+},
+{
+"w": "14",
+"t": "Discussions, Seminars, and Examination",
+"k": "theoretical",
+"id": "0f3a74c40f66",
+"x": "eddf3c756dcd"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "44682c9ff9f6",
+"x": "26997f066ade"
 }
 ]
 },
@@ -2053,6 +2284,118 @@
 ]
 },
 {
+"name": "اللغة العربية",
+"nameEn": "",
+"code": "MHE00014",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "b645a2a3-e137-5a0e-98b3-506d7f7ba444",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwhib7t3hdjn&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "من سورة الاسراء من الآية ( 23 الى 29 ) والحديث النبوي الشريف ( اتقان العمل )",
+"k": "theoretical",
+"id": "faed6014d0ec",
+"x": "22030fff2430"
+},
+{
+"w": "2",
+"t": "أبيات من قصيدة الشريف الرضي في رثاء والدته",
+"k": "theoretical",
+"id": "b12e89d8867d",
+"x": "3e3872764814"
+},
+{
+"w": "3",
+"t": "دالية ابي العلاء المعري",
+"k": "theoretical",
+"id": "85dac637df9d",
+"x": "ded9f52c3bf5"
+},
+{
+"w": "4",
+"t": "حياة الجواهري مع نموذج واحد من قصائده",
+"k": "theoretical",
+"id": "8a14873f3a7d",
+"x": "b6e7cd536f37"
+},
+{
+"w": "5",
+"t": "السياب مقاطع من انشودة المطر",
+"k": "theoretical",
+"id": "3fb3855dcfd0",
+"x": "ac6f787e12f7"
+},
+{
+"w": "6",
+"t": "الفعل المضارع نصبه وجزمه",
+"k": "theoretical",
+"id": "425acefc8598",
+"x": "6082f0ca05d0"
+},
+{
+"w": "8",
+"t": "المجرورات",
+"k": "theoretical",
+"id": "a69525646eb6",
+"x": "49c44af1394c"
+},
+{
+"w": "9",
+"t": "احكام كتابة التاء",
+"k": "theoretical",
+"id": "c820a3ff91ab",
+"x": "ea2250089536"
+},
+{
+"w": "10",
+"t": "المنصوبات",
+"k": "theoretical",
+"id": "6cb20cb42eb2",
+"x": "a3101779b513"
+},
+{
+"w": "11",
+"t": "كتابة الضاد والظاء",
+"k": "theoretical",
+"id": "325669dfd2fd",
+"x": "16b4e1632286"
+},
+{
+"w": "12",
+"t": "مراحل جمع اللغة",
+"k": "theoretical",
+"id": "c80b75c40bca",
+"x": "adc997b785ec"
+},
+{
+"w": "13",
+"t": "معجمات الالفاظ والدلالة",
+"k": "theoretical",
+"id": "39793e7a2342",
+"x": "a69af0e7ccff"
+},
+{
+"w": "14",
+"t": "من الأخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "c63e8d10e3f7",
+"x": "20261346dfd7"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "dc8ff21493a9",
+"x": "0e03286f6883"
+}
+]
+},
+{
 "name": "Medical Microbiology II",
 "nameEn": "Medical Microbiology II",
 "code": "AHU17131",
@@ -2235,6 +2578,118 @@
 ]
 },
 {
+"name": "Nutrition",
+"nameEn": "Nutrition",
+"code": "AHU17137",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "def819d0-5d7a-5074-a59a-17757faf3970",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx0qvp0397sx&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Nutrition & Metabolism",
+"k": "theoretical",
+"id": "ecc0389ac154",
+"x": "4fb1d1c7a891"
+},
+{
+"w": "2",
+"t": "Carbohydrate Structure, Digestion & Metabolism",
+"k": "theoretical",
+"id": "fbca91cfc042",
+"x": "374e93be1a91"
+},
+{
+"w": "3",
+"t": "Dietary Fiber & Metabolic Health",
+"k": "theoretical",
+"id": "b04529b1b85e",
+"x": "c6efe7431ffa"
+},
+{
+"w": "4",
+"t": "Dietary Lipids & Fatty Acid Metabolism",
+"k": "theoretical",
+"id": "bd9845c46256",
+"x": "0ec2998c9990"
+},
+{
+"w": "5",
+"t": "Dietary Proteins & Amino Acid Requirements",
+"k": "theoretical",
+"id": "d48c783d18f7",
+"x": "1ddb078392fc"
+},
+{
+"w": "6",
+"t": "Water-Soluble Vitamins I (B-Complex - Energy & Metabolism)",
+"k": "theoretical",
+"id": "d37402515f33",
+"x": "093b4c401266"
+},
+{
+"w": "8",
+"t": "Water-Soluble Vitamins II (Folate, B12 & Vitamin C)",
+"k": "theoretical",
+"id": "8985b9750651",
+"x": "58f4ff460081"
+},
+{
+"w": "9",
+"t": "Fat-Soluble Vitamins (A, D, E, K",
+"k": "theoretical",
+"id": "8484dc839e4a",
+"x": "e0194a7347a3"
+},
+{
+"w": "10",
+"t": "Major Minerals & Electrolyte Homeostasis",
+"k": "theoretical",
+"id": "788c0702f87d",
+"x": "c8bb0ba5f36f"
+},
+{
+"w": "11",
+"t": "Trace Elements & Micronutrient Deficiencie",
+"k": "theoretical",
+"id": "3c1fe78a850d",
+"x": "31c504ad6bc5"
+},
+{
+"w": "12",
+"t": "Drug-Nutrient Interactions",
+"k": "theoretical",
+"id": "bbb700e351d7",
+"x": "e836e094b667"
+},
+{
+"w": "13",
+"t": "Clinical Nutrition & Metabolic Disorders",
+"k": "theoretical",
+"id": "ff8e28359b9a",
+"x": "ac87257e5635"
+},
+{
+"w": "14",
+"t": "Functional Foods, Nutraceuticals & Dietary Supplements",
+"k": "theoretical",
+"id": "b50818d93822",
+"x": "cb4dcb7c47b4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "165c95233ba8",
+"x": "cef3fbefe078"
+}
+]
+},
+{
 "name": "Pharmacognosy",
 "nameEn": "Pharmacognosy",
 "code": "AHU17133",
@@ -2413,6 +2868,321 @@
 "k": "theoretical",
 "id": "c4bd1b9793a8",
 "x": "14a4f956a303"
+}
+]
+},
+{
+"name": "Physiology III",
+"nameEn": "Physiology III",
+"code": "AHU17135",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "faa7ebb2-4132-5c9c-a9f7-d0753d65d9ac",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx3f8rqqtwf0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General Characteristics of Hormones and Hormonal Control Systems. The Hypothalamus and Pituitary Gland",
+"k": "theoretical",
+"id": "a21041c9d197",
+"x": "3bb1745b1b7a"
+},
+{
+"w": "2",
+"t": "The Thyroid Gland. The Endocrine Response to Stress",
+"k": "theoretical",
+"id": "3354060e317c",
+"x": "cc808dc3d622"
+},
+{
+"w": "3",
+"t": "Endocrine Control of Growth. Endocrine Control of Ca2+ Homeostasis",
+"k": "theoretical",
+"id": "a552cbda4f02",
+"x": "c0e134baf3c7"
+},
+{
+"w": "4",
+"t": "Overview of the Digestive System. Structure of the Gastrointestinal Tract Wall . How Are Gastrointestinal Processes Regulated",
+"k": "theoretical",
+"id": "46cba55ffdf6",
+"x": "0acd4ee37b0a"
+},
+{
+"w": "5",
+"t": "Mouth, Pharynx, and Esophagus. The Stomach",
+"k": "theoretical",
+"id": "e67795cf6147",
+"x": "121270da185f"
+},
+{
+"w": "6",
+"t": "The Small Intestine. The Large Intestine. Pathophysiology of the Digestive System",
+"k": "theoretical",
+"id": "718aed6b53ca",
+"x": "fdcb70cf08ac"
+},
+{
+"w": "8",
+"t": "Basic Principles of Renal Physiology. Renal Functions. Structure of the Kidneys and Urinary System.",
+"k": "theoretical",
+"id": "62523fcba1ec",
+"x": "ab1358109952"
+},
+{
+"w": "9",
+"t": "Basic Renal Processes. The concept of renal clearance. Micturition,",
+"k": "theoretical",
+"id": "853b71e0c257",
+"x": "94a0af421edc"
+},
+{
+"w": "10",
+"t": "Regulation of Ion and Water Balance. Regulation of hydrogen",
+"k": "theoretical",
+"id": "4cef4edf0561",
+"x": "bc01d4ff2f27"
+},
+{
+"w": "11",
+"t": "Organization of the Respiratory System. Principles of Ventilation. Lung Mechanics",
+"k": "theoretical",
+"id": "0765c10f30a3",
+"x": "bd30f04a5468"
+},
+{
+"w": "12",
+"t": "Alveolar Ventilation. Exchange of Gases in Alveoli and Tissues. Transport of Oxygen in Blood",
+"k": "theoretical",
+"id": "0b8ef94c104c",
+"x": "7d3086365b6a"
+},
+{
+"w": "13",
+"t": "Transport of Carbon Dioxide in Blood. Transport of Hydrogen Ion Between Tissues and Lungs. Control of Respiration",
+"k": "theoretical",
+"id": "958c5a854977",
+"x": "72c08b5b372d"
+},
+{
+"w": "14",
+"t": "Hypoxia. Nonrespiratory Functions of the Lungs",
+"k": "theoretical",
+"id": "8d2d1ea132fc",
+"x": "d9e28e00d27a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "b9d7cc725a60",
+"x": "c6bf3cbc674c"
+}
+]
+},
+{
+"name": "جرائم حزب البعث",
+"nameEn": "",
+"code": "MHE00001",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "06086713-ef32-5db3-9ee8-034023a549bd",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvwlk53bqfav&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "مفهوم الجرائم واقسام الجرائم",
+"k": "theoretical",
+"id": "8dfa6be729f4",
+"x": "ca28aa6e0ed4"
+},
+{
+"w": "2",
+"t": "أنواع الجرائم الدولية والقرارات الصادرة من المحكمة الجنائية العليا",
+"k": "theoretical",
+"id": "591503e3fb46",
+"x": "154b29cec939"
+},
+{
+"w": "3",
+"t": "الجرائم النفسية والاجتماعية",
+"k": "theoretical",
+"id": "791771c0ce9d",
+"x": "94ee53ca00d7"
+},
+{
+"w": "4",
+"t": "آليات الجرائم النفسية وآثار الجرائم النفسية",
+"k": "theoretical",
+"id": "a869531de46c",
+"x": "dd38fe73732f"
+},
+{
+"w": "5",
+"t": "الجرائم الاجتماعية و عسكرة المجتمع",
+"k": "theoretical",
+"id": "f5636563aee1",
+"x": "8a80dcf4b622"
+},
+{
+"w": "6",
+"t": "موقف النظام البعثي من الدين",
+"k": "theoretical",
+"id": "44838ad1d027",
+"x": "e72717295c4f"
+},
+{
+"w": "7",
+"t": "انتهاك النظام البعثي للقوانين العراقية",
+"k": "theoretical",
+"id": "6343e5c551bf",
+"x": "75adae8a6b89"
+},
+{
+"w": "8",
+"t": "بعض قرارات الانتهاكات السياسية والعسكرية لنظام البعث",
+"k": "theoretical",
+"id": "db7f9b2849ac",
+"x": "dbb579faf4dc"
+},
+{
+"w": "9",
+"t": "اماكن السجون والاحتجاز لنظام البعث",
+"k": "theoretical",
+"id": "1293adc3dd6c",
+"x": "643aa96a9780"
+},
+{
+"w": "10",
+"t": "الجرائم البيئية لنظام البعث في العراق",
+"k": "theoretical",
+"id": "b9f3a8c40d69",
+"x": "0fae9e301e28"
+},
+{
+"w": "11",
+"t": "التلوث الحربي والاشعاعي وانفجار الالغام التلوث بالمواد المشعة",
+"k": "theoretical",
+"id": "2e16bffa7072",
+"x": "a76424590be1"
+},
+{
+"w": "12",
+"t": "تدمير المدن والقرى",
+"k": "theoretical",
+"id": "e4fae7de0ffd",
+"x": "e750e87b9b86"
+},
+{
+"w": "13",
+"t": "جريمة تجفيف الاهوار",
+"k": "theoretical",
+"id": "b930b0bf56e7",
+"x": "711a3e30a4df"
+},
+{
+"w": "14",
+"t": "تجريف بساتين النخيل والاشجار والمزروعات",
+"k": "theoretical",
+"id": "f6b9ec02089f",
+"x": "c86e29b0d259"
+},
+{
+"w": "16",
+"t": "جرائم المقابر الجماعية",
+"k": "theoretical",
+"id": "f76d3ac15730",
+"x": "349f9d6f2405"
+},
+{
+"w": "17",
+"t": "احداث مقابر الابادة الجماعية المرتكبة من النظام البعثي",
+"k": "theoretical",
+"id": "b0893198a3f0",
+"x": "e73acc1d2787"
+},
+{
+"w": "18",
+"t": "التصنيف الزمني لمقابر الابادة الجماعية في العراق للمدة 1969 م _ 2003 م.",
+"k": "theoretical",
+"id": "2f3e7cf3d20f",
+"x": "d8446d7a619c"
+},
+{
+"w": "19",
+"t": "جرائم القابر الجماعية",
+"k": "theoretical",
+"id": "b5fe4cc5e280",
+"x": "8a283c8fb0c2"
+},
+{
+"w": "20",
+"t": "احداث القابر الجماعية المرتكبة من التظام البعثي",
+"k": "theoretical",
+"id": "da750ff583e3",
+"x": "804f33c4907c"
+},
+{
+"w": "21",
+"t": "جريمة التطهير العرقي والمذهبي",
+"k": "theoretical",
+"id": "577a8f1226e4",
+"x": "c4e47e3b8963"
+},
+{
+"w": "22",
+"t": "استعمال الاسلحة المحرمة ضد الشعب",
+"k": "theoretical",
+"id": "0ff3f289cd3d",
+"x": "a5cf68ae1092"
+},
+{
+"w": "23",
+"t": "احداث عام1963 وعلاقتها بالمقابر الجماعية",
+"k": "theoretical",
+"id": "ba230cc0dd1a",
+"x": "98e35f92130f"
+},
+{
+"w": "24",
+"t": "الحرب العراقية الايرانية وعلاقتها بالمقابر الجماعية",
+"k": "theoretical",
+"id": "74c83e8e8baf",
+"x": "51a2a35a47d6"
+},
+{
+"w": "25",
+"t": "الاختفاء القسري للعراقيين",
+"k": "theoretical",
+"id": "4c7c830b7ce4",
+"x": "920f1b4faa9e"
+},
+{
+"w": "26",
+"t": "الانتهاكات السياسية والعسكرية لنظام البعث",
+"k": "theoretical",
+"id": "4e30a52238c5",
+"x": "cdcf0ea3c5fb"
+},
+{
+"w": "27",
+"t": "السجون واماكن الاحتجاز لنظام البعث",
+"k": "theoretical",
+"id": "fcccd2686333",
+"x": "ccb4e5e4ae7a"
+},
+{
+"w": "28",
+"t": "احداث 1987-1988 وعلاقتها بالمقابر الجماعية",
+"k": "theoretical",
+"id": "503a1f3e7e29",
+"x": "84230a299fe5"
 }
 ]
 },
@@ -3726,6 +4496,118 @@
 ]
 },
 {
+"name": "Pharmacology I",
+"nameEn": "Pharmacology I",
+"code": "AHU17156",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "735ea39b-d179-5a26-834b-f18eb2f2bbac",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx4w2h9vszwq&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Pharmacology (Pharmacodynamics vs. Pharmacokinetics) ft Routes of Drug Administration (Enteral, Parenteral, Topical, Inhalation, Transdermal, Rectal) ft Mechanisms of GI Absorption (Passive/Facilitated diffusion, Active transport, Endocytosis) ft Factors Influencing Absorption (pH/pKa, blood flow, surface area, P-glycoprotein) & Bioavailability",
+"k": "theoretical",
+"id": "e0c83ccf6cc5",
+"x": "4e0d1e866dbe"
+},
+{
+"w": "2",
+"t": "Drug Distribution (Blood flow, capillary permeability/BBB, plasma/tissue protein binding, lipophilicity)ft Volume of Distribution & Body Water Compartmentsft Hepatic Biotransformation (Phase I & Phase II reactions)ft Renal & Non-Renal Clearance (GFR, tubular secretion/reabsorption, ion trapping, total clearance",
+"k": "theoretical",
+"id": "58cc77e90e4e",
+"x": "3dee72dd2a5f"
+},
+{
+"w": "3",
+"t": "Pharmacodynamics & Dose-Response Relationships",
+"k": "theoretical",
+"id": "95763f1752ad",
+"x": "8c45315d184e"
+},
+{
+"w": "4",
+"t": "Autonomic Nervous System (ANS) Foundations",
+"k": "theoretical",
+"id": "55162af1dab2",
+"x": "43a70eef2588"
+},
+{
+"w": "5",
+"t": "Cholinergic Agonists (Direct & Indirect)",
+"k": "theoretical",
+"id": "c78f6ddfcd99",
+"x": "164cf5068137"
+},
+{
+"w": "6",
+"t": "Cholinergic Antagonists & Neuromuscular Blockers",
+"k": "theoretical",
+"id": "e8da35319820",
+"x": "86c49cd922aa"
+},
+{
+"w": "8",
+"t": "Adrenergic Agonists (Sympathomimetics)",
+"k": "theoretical",
+"id": "fbccf9dba070",
+"x": "771a3059944c"
+},
+{
+"w": "9",
+"t": "Adrenergic Antagonists (Sympatholytics)",
+"k": "theoretical",
+"id": "d37a70ff95a5",
+"x": "d4df0fbb10b0"
+},
+{
+"w": "10",
+"t": "Principles of Antimicrobial Therapy",
+"k": "theoretical",
+"id": "dc727ca59af6",
+"x": "5f22dd274011"
+},
+{
+"w": "11",
+"t": "Cell Wall Inhibitors (Part 1): Penicillins & Cephalosporins",
+"k": "theoretical",
+"id": "38147900cb35",
+"x": "81e4498e93dc"
+},
+{
+"w": "12",
+"t": "Cell Wall Inhibitors (Part 2) & Membrane-Active Agents",
+"k": "theoretical",
+"id": "1a568fe66667",
+"x": "2361f51d9aa7"
+},
+{
+"w": "13",
+"t": "Protein Synthesis Inhibitors",
+"k": "theoretical",
+"id": "6ec39bb888fc",
+"x": "608c16ec15a0"
+},
+{
+"w": "14",
+"t": "Fluoroquinolones",
+"k": "theoretical",
+"id": "79772f1cf1ad",
+"x": "06949b7e33a6"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "9082f579b410",
+"x": "8773e7e28180"
+}
+]
+},
+{
 "name": "Pharmacosy III",
 "nameEn": "Pharmacosy III",
 "code": "AHU17155",
@@ -3904,6 +4786,118 @@
 "k": "theoretical",
 "id": "0bf0e2609fde",
 "x": "3c15552a9563"
+}
+]
+},
+{
+"name": "Pharmacy Ethics",
+"nameEn": "Pharmacy Ethics",
+"code": "AHU17152",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "5f7ea18e-d4e3-5b19-8a36-006c25b5a52f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmww7llb1bpqo&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Foundations of Healthcare Ethics & Professional Codes",
+"k": "theoretical",
+"id": "05eb55656cf7",
+"x": "b9078dfbdf80"
+},
+{
+"w": "2",
+"t": "Core Bioethical Principles in Pharmacy Practice",
+"k": "theoretical",
+"id": "9e0ec374fc9a",
+"x": "c0a93c2bebc9"
+},
+{
+"w": "3",
+"t": "Patient Rights, Autonomy, Informed Consent & Confidentiality",
+"k": "theoretical",
+"id": "d1d6124cc847",
+"x": "f3300bac3da6"
+},
+{
+"w": "4",
+"t": "Frameworks for Resolving Ethical Dilemmas in Pharmacy",
+"k": "theoretical",
+"id": "c4e37288e016",
+"x": "44fcb3896670"
+},
+{
+"w": "5",
+"t": "Interprofessional Ethics, Commercial Conflicts & Professional Integrity",
+"k": "theoretical",
+"id": "5be21d3b3164",
+"x": "187629d4bb35"
+},
+{
+"w": "6",
+"t": "Medication Safety, Human Error Disclosure & Truth-Telling",
+"k": "theoretical",
+"id": "19735ce627d2",
+"x": "c8fa4309cc90"
+},
+{
+"w": "8",
+"t": "Conscientious Objection, Special Populations & End-of-Life Care",
+"k": "theoretical",
+"id": "5a87e6ed325b",
+"x": "539490293cfc"
+},
+{
+"w": "9",
+"t": "Clinical Research Ethics, Drug Shortages & Public Health Responsibilities",
+"k": "theoretical",
+"id": "64ca2c2ad0d9",
+"x": "cf74794d0a99"
+},
+{
+"w": "10",
+"t": "Guided Class Debates & Socratic Seminars",
+"k": "theoretical",
+"id": "f79bedcab20a",
+"x": "e9ddf1585a9f"
+},
+{
+"w": "11",
+"t": "Role-Playing & Simulated Patient Scenarios",
+"k": "theoretical",
+"id": "1364ef2c788f",
+"x": "d2de558e4406"
+},
+{
+"w": "12",
+"t": "Interactive Mini-Lectures (Direct Instruction)",
+"k": "theoretical",
+"id": "b7f7962ca60b",
+"x": "d95e09993fe9"
+},
+{
+"w": "13",
+"t": "Reflective Writing & Moral Self-Assessment",
+"k": "theoretical",
+"id": "53f5fd119e55",
+"x": "1252c7b30f5d"
+},
+{
+"w": "14",
+"t": "Short reflective entries or logbooks where students analyze their own values, i",
+"k": "theoretical",
+"id": "162c148812b8",
+"x": "827ea6e00cc0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c6479266604a",
+"x": "f2a6f45ffe88"
 }
 ]
 },
@@ -4657,6 +5651,118 @@
 ]
 },
 {
+"name": "Public Health",
+"nameEn": "Public Health",
+"code": "AHU17165",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "895861cf-99b8-5538-97b0-859106560397",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvhp6rqxtcgj&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "introduction",
+"k": "theoretical",
+"id": "59c46265d47f",
+"x": "21d3c20c7f79"
+},
+{
+"w": "2",
+"t": "Determinant of health",
+"k": "theoretical",
+"id": "fb728ef57eff",
+"x": "12db23b25827"
+},
+{
+"w": "3",
+"t": "Communicable disease",
+"k": "theoretical",
+"id": "8ff993b5360e",
+"x": "622bc93c008f"
+},
+{
+"w": "4",
+"t": "Epidemiology",
+"k": "theoretical",
+"id": "8c9f670bbc5a",
+"x": "98994ad92658"
+},
+{
+"w": "5",
+"t": "Gastrointestinal tract disease",
+"k": "theoretical",
+"id": "225279ae6052",
+"x": "b62d1086399f"
+},
+{
+"w": "6",
+"t": "Respiratory tract disease",
+"k": "theoretical",
+"id": "97db06f78168",
+"x": "21468aeee5f7"
+},
+{
+"w": "8",
+"t": "Non communicable disease",
+"k": "theoretical",
+"id": "06b308d9bbc3",
+"x": "581633185e17"
+},
+{
+"w": "9",
+"t": "Vaccination",
+"k": "theoretical",
+"id": "da90b4864b6d",
+"x": "c6d2c13deae1"
+},
+{
+"w": "10",
+"t": "Role of pharmacist in public health",
+"k": "theoretical",
+"id": "19d85e7e8eb9",
+"x": "92d9415bfb8a"
+},
+{
+"w": "11",
+"t": "Nutrition",
+"k": "theoretical",
+"id": "dc6dc9765003",
+"x": "7862d727b4b1"
+},
+{
+"w": "12",
+"t": "Maternal",
+"k": "theoretical",
+"id": "d2aed02b88a0",
+"x": "724179da4faa"
+},
+{
+"w": "13",
+"t": "The role of pharmacist in community health",
+"k": "theoretical",
+"id": "d5a6618870ff",
+"x": "05d229f86328"
+},
+{
+"w": "14",
+"t": "Influnza",
+"k": "theoretical",
+"id": "debbb96be64e",
+"x": "66ed4e01c705"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d3deaa010a99",
+"x": "2275f28e25d9"
+}
+]
+},
+{
 "name": "Clinical Pharmacy II",
 "nameEn": "Clinical Pharmacy II",
 "code": "AHU17172",
@@ -4828,6 +5934,118 @@
 "k": "theoretical",
 "id": "f91b9308a501",
 "x": "3e60e514a006"
+}
+]
+},
+{
+"name": "Communication Skills",
+"nameEn": "Communication Skills",
+"code": "AHU17171",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "c1428d23-ff57-594a-9a08-adaa45b3d9a4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx1g09c0uecc&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to healthcare communication, communication models,",
+"k": "theoretical",
+"id": "dfd49499516e",
+"x": "e19c80247fa1"
+},
+{
+"w": "2",
+"t": "Barriers to effective communication, active listening, empathy, and professional rapport building in pharmacy",
+"k": "theoretical",
+"id": "b6da04d08feb",
+"x": "82b396d861b6"
+},
+{
+"w": "3",
+"t": "Patient interviewing skills: open- and closed-ended questioning, gathering medication histories, and clinical cues",
+"k": "theoretical",
+"id": "f44ead1929ab",
+"x": "021837139d18"
+},
+{
+"w": "4",
+"t": "Patient medication counseling: dosing schedules, routes of administration, storage, adverse effects, and plain language",
+"k": "theoretical",
+"id": "8b2706e094de",
+"x": "788cd4f65cc3"
+},
+{
+"w": "5",
+"t": "Teach-back verification and structuring clear, safe counseling plans for routine and chronic medications",
+"k": "theoretical",
+"id": "2232579e6993",
+"x": "734a2db61b40"
+},
+{
+"w": "6",
+"t": "Adapting communication to diverse populations: older adults, pediatric caregivers, and cultural or language differences",
+"k": "theoretical",
+"id": "31e74bdfabdc",
+"x": "62bcaf4a8366"
+},
+{
+"w": "8",
+"t": "Health literacy and sensory/cognitive considerations in tailoring patient education and written instructions",
+"k": "theoretical",
+"id": "6f97158e3f93",
+"x": "ab6d565116f4"
+},
+{
+"w": "9",
+"t": "Medication adherence, barriers to adherence, motivational interviewing basics, and shared decision-making",
+"k": "theoretical",
+"id": "c5570649e8f1",
+"x": "83b8af07eff8"
+},
+{
+"w": "10",
+"t": "Interprofessional communication: structured consultations, clarifying prescriptions, and reporting drug-related problems",
+"k": "theoretical",
+"id": "ef925bacb10f",
+"x": "a0dd7eab6312"
+},
+{
+"w": "11",
+"t": "Clinical handoffs and collaborative communication with physicians, nurses, and allied healthcare team members",
+"k": "theoretical",
+"id": "15142ddfe805",
+"x": "51aa63ac3540"
+},
+{
+"w": "12",
+"t": "Managing difficult conversations, de-escalation, conflict resolution, and handling anxious or upset patients",
+"k": "theoretical",
+"id": "e5c4806fb992",
+"x": "7ee485a4ecc5"
+},
+{
+"w": "13",
+"t": "Disclosing sensitive clinical information (medication errors, adverse events, treatment limits) with ethics and professionalism",
+"k": "theoretical",
+"id": "8e7762e2f4d9",
+"x": "9f85e9ef5852"
+},
+{
+"w": "14",
+"t": "Written and digital communication in pharmacy practice: counseling summaries, referral notes, professional correspondence, and reflective peer feedback 9,",
+"k": "theoretical",
+"id": "64451e9fd8e4",
+"x": "49c06dad2501"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "5b2f9ccf584a",
+"x": "05c84bd1f51e"
 }
 ]
 },
@@ -5192,6 +6410,118 @@
 "k": "theoretical",
 "id": "6725752f30a3",
 "x": "8dacf747865b"
+}
+]
+},
+{
+"name": "Pharmacology 3",
+"nameEn": "Pharmacology 3",
+"code": "AHU17176",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "ec40cfe8-2ee1-5abb-bb87-3f7aa84acc2a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwyzxq0oeqrd&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Pituitary glands pharmacology",
+"k": "theoretical",
+"id": "f4c9e4d3a9d9",
+"x": "d221996af331"
+},
+{
+"w": "2",
+"t": "Thyroid glands pharmacology",
+"k": "theoretical",
+"id": "86351a070683",
+"x": "295483b939c9"
+},
+{
+"w": "3",
+"t": "Drugs for Diabetes disease",
+"k": "theoretical",
+"id": "b5c3fb83d1f7",
+"x": "ca85df2610aa"
+},
+{
+"w": "4",
+"t": "Drugs for Diabetes disease",
+"k": "theoretical",
+"id": "1fc4139a19f8",
+"x": "bdc792bab16f"
+},
+{
+"w": "5",
+"t": "Estrogens and Androgens pharmacology",
+"k": "theoretical",
+"id": "825578d4d1f7",
+"x": "96bff8cf559b"
+},
+{
+"w": "6",
+"t": "Estrogens and Androgens pharmacology",
+"k": "theoretical",
+"id": "41a2531bac8d",
+"x": "556d0860ffd5"
+},
+{
+"w": "8",
+"t": "Adrenal Hormones pharmacology",
+"k": "theoretical",
+"id": "f00ab26cc4c6",
+"x": "536904387117"
+},
+{
+"w": "9",
+"t": "Drugs Affecting Bone Metabolism",
+"k": "theoretical",
+"id": "8c04b480841f",
+"x": "476fefa1f0ed"
+},
+{
+"w": "10",
+"t": "Anticancer Drugs",
+"k": "theoretical",
+"id": "f3e3c87387f4",
+"x": "b917b23be31b"
+},
+{
+"w": "11",
+"t": "Anticancer Drugs",
+"k": "theoretical",
+"id": "8738b7e807ea",
+"x": "c566e9073b76"
+},
+{
+"w": "12",
+"t": "Anticancer Drugs",
+"k": "theoretical",
+"id": "b4df84fe70d1",
+"x": "7d162ee12303"
+},
+{
+"w": "13",
+"t": "Anti-inflammatory , Antipyretic, and Analgesic Agents",
+"k": "theoretical",
+"id": "3a20fccbeb33",
+"x": "cf4d9fa8cef2"
+},
+{
+"w": "14",
+"t": "Drugs used for the treatment of Gout",
+"k": "theoretical",
+"id": "ea47258ee2d3",
+"x": "11876bc3a4a5"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "939edc695755",
+"x": "96fd266a8237"
 }
 ]
 },
@@ -5948,6 +7278,118 @@
 "k": "theoretical",
 "id": "0de3e3d74c40",
 "x": "ff3b9d936944"
+}
+]
+},
+{
+"name": "Organic Pharmaceutical Chemistry-IV",
+"nameEn": "Organic Pharmaceutical Chemistry-IV",
+"code": "AHU17186",
+"stage": "5",
+"semester": "9",
+"system": "semester",
+"oid": "54287330-bc65-532b-881b-177d3bf85f2b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv0ofcoo8do5&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to molecular modeling; Molecular targets and ligands; Molecular mechanics; Scoring function.",
+"k": "theoretical",
+"id": "46ceca3d68b2",
+"x": "ce308b1cf92e"
+},
+{
+"w": "2",
+"t": "Structure-based drug design; Ligand-based drug design;",
+"k": "theoretical",
+"id": "c1852f2e022a",
+"x": "e9c5951e864e"
+},
+{
+"w": "3",
+"t": "Fragment-based drug design.",
+"k": "theoretical",
+"id": "f4c799e10d52",
+"x": "a12648241eff"
+},
+{
+"w": "4",
+"t": "Molecular docking",
+"k": "theoretical",
+"id": "00ece22814f9",
+"x": "40eb015b56a5"
+},
+{
+"w": "5",
+"t": "Virtual Screening Techniques",
+"k": "theoretical",
+"id": "f96007957fb8",
+"x": "1eaeb4e9c9bd"
+},
+{
+"w": "6",
+"t": "computational Approaches in Drug Discovery and Design",
+"k": "theoretical",
+"id": "8fb1fffa29a0",
+"x": "2f32bb42bca3"
+},
+{
+"w": "8",
+"t": "Database Resources for Drug Discovery",
+"k": "theoretical",
+"id": "5cc23b4a66be",
+"x": "8fb67f9b8e24"
+},
+{
+"w": "9",
+"t": "Role of ADMET Tools in Drug Design",
+"k": "theoretical",
+"id": "bfa478abf825",
+"x": "04de97cf065c"
+},
+{
+"w": "10",
+"t": "Molecular Dynamics Simulations",
+"k": "theoretical",
+"id": "13c33099250f",
+"x": "61e8bf23d1b8"
+},
+{
+"w": "11",
+"t": "Artificial Intelligent and Machine Learning in Drug Design",
+"k": "theoretical",
+"id": "c6671a81995a",
+"x": "213f77c30b78"
+},
+{
+"w": "12",
+"t": "Prodrugs and applications",
+"k": "theoretical",
+"id": "80424115963f",
+"x": "3010a8560262"
+},
+{
+"w": "13",
+"t": "Bi& tripartate prodrugs",
+"k": "theoretical",
+"id": "fcb8329a49b6",
+"x": "dd67f191bbae"
+},
+{
+"w": "14",
+"t": "Application of AI in pharmacy.",
+"k": "theoretical",
+"id": "0cbf891c6a54",
+"x": "a045f0adcafd"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "153976f7215e",
+"x": "c768d5a15be8"
 }
 ]
 }
