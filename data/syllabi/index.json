@@ -340,24 +340,49 @@
    "college": "كلية الإدارة والاقتصاد",
    "department": "إدارة الأعمال",
    "year": "2026-2027",
-   "courses": 2,
-   "weeks": 48,
+   "courses": 30,
+   "weeks": 440,
    "lessons": 1,
    "explained": 22,
-   "slots": 30,
+   "slots": 422,
    "systems": [
     "bologna"
    ],
    "periods": [
     {
+     "stage": "1",
+     "semester": "1",
+     "courses": 4
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 2
+    },
+    {
      "stage": "2",
      "semester": "3",
-     "courses": 1
+     "courses": 7
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 5
     },
     {
      "stage": "3",
      "semester": "5",
-     "courses": 1
+     "courses": 6
+    },
+    {
+     "stage": "3",
+     "semester": "6",
+     "courses": 4
+    },
+    {
+     "stage": "4",
+     "semester": "8",
+     "courses": 2
     }
    ]
   },
@@ -814,24 +839,34 @@
    "college": "كلية الإدارة والاقتصاد",
    "department": "العلوم المالية والمصرفية",
    "year": "2026-2027",
-   "courses": 2,
-   "weeks": 49,
+   "courses": 19,
+   "weeks": 288,
    "lessons": 2,
    "explained": 33,
-   "slots": 30,
+   "slots": 269,
    "systems": [
     "bologna"
    ],
    "periods": [
     {
      "stage": "1",
+     "semester": "1",
+     "courses": 5
+    },
+    {
+     "stage": "1",
      "semester": "2",
-     "courses": 1
+     "courses": 6
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 1
+     "courses": 4
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 4
     }
    ]
   },
@@ -1024,11 +1059,11 @@
    "college": "كلية الإدارة والاقتصاد",
    "department": "المحاسبة",
    "year": "2026-2027",
-   "courses": 8,
-   "weeks": 144,
+   "courses": 34,
+   "weeks": 517,
    "lessons": 6,
    "explained": 62,
-   "slots": 115,
+   "slots": 479,
    "systems": [
     "bologna"
    ],
@@ -1041,17 +1076,32 @@
     {
      "stage": "1",
      "semester": "2",
-     "courses": 1
+     "courses": 3
     },
     {
      "stage": "2",
      "semester": "3",
-     "courses": 1
+     "courses": 7
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 4
     },
     {
      "stage": "3",
      "semester": "5",
-     "courses": 1
+     "courses": 7
+    },
+    {
+     "stage": "3",
+     "semester": "6",
+     "courses": 4
+    },
+    {
+     "stage": "4",
+     "semester": "8",
+     "courses": 4
     }
    ]
   },
