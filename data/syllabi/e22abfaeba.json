@@ -137,49 +137,77 @@
 "t": "Everyday vocabulary and personal information",
 "k": "theoretical",
 "id": "e253d8011c0b",
-"x": "1cdd5044431d"
+"x": "1cdd5044431d",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "3",
 "t": "Parts of speech and sentence structure",
 "k": "theoretical",
 "id": "963b811f615f",
-"x": "5e1917343ce0"
+"x": "5e1917343ce0",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "4",
 "t": "Present simple and present continuous",
 "k": "theoretical",
 "id": "2fea8ac422a1",
-"x": "c067464779c1"
+"x": "c067464779c1",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "5",
 "t": "Past simple and future forms",
 "k": "theoretical",
 "id": "071f76e96596",
-"x": "b6fd54907595"
+"x": "b6fd54907595",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "6",
 "t": "Articles, pronouns, prepositions, and modal verbs",
 "k": "theoretical",
 "id": "4f756d4d7c35",
-"x": "64c95387a1e7"
+"x": "64c95387a1e7",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "8",
 "t": "Reading comprehension and identifying main ideas",
 "k": "theoretical",
 "id": "eddce7632020",
-"x": "31569d277d53"
+"x": "31569d277d53",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "9",
 "t": "Vocabulary in context and word formation",
 "k": "theoretical",
 "id": "0bfb62449492",
-"x": "dcc021ff1aa1"
+"x": "dcc021ff1aa1",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "10",
@@ -193,7 +221,11 @@
 "t": "Reading about courts, judges, lawyers, rights, and duties",
 "k": "theoretical",
 "id": "fde9df3ac32e",
-"x": "a45c2894b4fe"
+"x": "a45c2894b4fe",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "12",
@@ -207,7 +239,11 @@
 "t": "Sentence construction and paragraph writing",
 "k": "theoretical",
 "id": "c946afe4a438",
-"x": "025c83a788be"
+"x": "025c83a788be",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "14",
@@ -222,6 +258,12 @@
 "k": "theoretical",
 "id": "f6da5bd435b6",
 "x": "399d5bcaa89d"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -347,91 +389,143 @@
 "t": "التعرف بحقوق الانسان والاليات الوطنية والاجرائية لتطبيقها",
 "k": "theoretical",
 "id": "e817deb5b9ab",
-"x": "1d529fdbb225"
+"x": "1d529fdbb225",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "2",
 "t": "مفهوم الشرعية الدولية لحقوق الانسان وحق المرأه والاقليات وذوي الاعاقة في المواثيق الدولية",
 "k": "theoretical",
 "id": "c61ed9c1779f",
-"x": "440a8fff3147"
+"x": "440a8fff3147",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "3",
 "t": "الاليات والأجرات الوطنية لتطبيق الحقوق الخاصة أو الفئوية زمكافحة الانتهاكات الجسيمة لحقوق الانسان",
 "k": "theoretical",
 "id": "5121fad39a28",
-"x": "96097225dce0"
+"x": "96097225dce0",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "4",
 "t": "مكافجة الانتهاكات الجسيمة احقوق الانسان وحماية حقوق الانسان في النزعات",
 "k": "theoretical",
 "id": "51991c11c40d",
-"x": "02383064ffc0"
+"x": "02383064ffc0",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "5",
 "t": "تنمية مهارات الطلاب بأن حقوق الانسان استكشافا لجوهر الكرامة الانسانية وابعادها القانونية والاخلاقية . تبداء الرحلة من المبادى العالمية التي اقرتها الشرعية الدولية لحقوق ثم تتعمق في الجذور الراسخة لهذة الحقوق في تراثنا الاسلامي العظيم ونستعرض كيفية تكري",
 "k": "theoretical",
 "id": "0cd41ae710fc",
-"x": "ac6b298b28d3"
+"x": "ac6b298b28d3",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "6",
 "t": "اليات الحماية الدولية والاقليمية لحقوق الانسان وسبل المسائلة و التحديات التي تواجة حقوق الانسان",
 "k": "theoretical",
 "id": "aa9a40417888",
-"x": "054a468f985c"
+"x": "054a468f985c",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "8",
 "t": "الاليات الوطنية والاجرائية لتعزيز حقوق الانسان",
 "k": "theoretical",
 "id": "76b81cfd8351",
-"x": "d34a9d74e072"
+"x": "d34a9d74e072",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "9",
 "t": "المفاهيم التاريخية لنشاة الديمقراطية واساسها والتطور الديمقراطية في العصر الحديث ومتلازمانها الديمقراطية في القرن العشرينبين الشمول والتوسع العالمي أنماط الديمقراطية وتطورها في السياقات المعاصرة",
 "k": "theoretical",
 "id": "83ebd81a2c12",
-"x": "526340f067a6"
+"x": "526340f067a6",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "10",
 "t": "السلام والديمقراطية وفصل السلطات ومباى الحكم الديمقراطي",
 "k": "theoretical",
 "id": "82dffcce2c0b",
-"x": "50840c8dfd10"
+"x": "50840c8dfd10",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "11",
 "t": "العلاقة بين الديمقراطية والحريات العامة ضمانات وتنظيم الحقوق والحريات في النظام الديمقراطي",
 "k": "theoretical",
 "id": "1367838bb214",
-"x": "5ba1e9303c9f"
+"x": "5ba1e9303c9f",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "12",
 "t": "الاعلام والديمقراطية الانظمة الديمقراطية المقارنة",
 "k": "theoretical",
 "id": "9105d2eb739f",
-"x": "8ca917887a08"
+"x": "8ca917887a08",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "13",
 "t": "الديمقراطية في العالم النامي والتحديات والنماذج التطبيقية",
 "k": "theoretical",
 "id": "ed00ff40d5bb",
-"x": "917d983eb3a2"
+"x": "917d983eb3a2",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "14",
 "t": "التحول الرقمي في الممارسة الديمقراطية (الديمقراطية الرقمية ) التجربة الديمقراطية في العراق بعد عام 2003",
 "k": "theoretical",
 "id": "94bc382139b1",
-"x": "f3c0829103fb"
+"x": "f3c0829103fb",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "15",
@@ -439,6 +533,12 @@
 "k": "theoretical",
 "id": "c8d19867a5b2",
 "x": "b75b4ae9530b"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -1228,14 +1328,22 @@
 "t": "علامات الترقيم",
 "k": "theoretical",
 "id": "fc5c33644a10",
-"x": "5549646b1097"
+"x": "5549646b1097",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "9",
 "t": "كتابة الهمزة",
 "k": "theoretical",
 "id": "f15c3174852e",
-"x": "8baf620931eb"
+"x": "8baf620931eb",
+"L": [
+"arabic",
+0
+]
 },
 {
 "w": "10",
@@ -1278,6 +1386,12 @@
 "k": "theoretical",
 "id": "ce08f8f5311c",
 "x": "046ac6c06424"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -2864,91 +2978,143 @@
 "t": "Reading: Football. Grammar: Simple Present of Main Verbs. Communication: Agreeing and Disagreeing.",
 "k": "theoretical",
 "id": "9fbfd1c313fa",
-"x": "07628f78def4"
+"x": "07628f78def4",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "2",
 "t": "Reading: Walking and Jogging. Grammar: Simple Present of Auxiliary Verbs (Be, Do, Have). Communication: Giving Opinions and Discussing Healthy Habits.",
 "k": "theoretical",
 "id": "0d508bd48687",
-"x": "c9dedbf1c053"
+"x": "c9dedbf1c053",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "3",
 "t": "Reading: Medical Tools. Grammar: Simple Past of Main Verbs. Communication: Identifying and Describing Medical Tools.",
 "k": "theoretical",
 "id": "a771f4e68f82",
-"x": "839094a0a195"
+"x": "839094a0a195",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "4",
 "t": "Reading: Medical Professions. Grammar: Simple Past of Auxiliary Verbs. Communication: Discussing Occupations and Professional Responsibilities.",
 "k": "theoretical",
 "id": "efac665c389f",
-"x": "4a793f78623c"
+"x": "4a793f78623c",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "5",
 "t": "Reading: Blood Groups. Grammar: Present Continuous. Communication: Asking for and Giving Information.",
 "k": "theoretical",
 "id": "c4c214e5cfa7",
-"x": "5ee1494f17f4"
+"x": "5ee1494f17f4",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "6",
 "t": "Reading: Blood Pressure. Grammar: Past Continuous. Communication: Describing Measurements and Reporting Results.",
 "k": "theoretical",
 "id": "5c682e4014ce",
-"x": "bfb1e245fede"
+"x": "bfb1e245fede",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "8",
 "t": "Reading: Kidney Failure. Grammar: Comparison of Present and Past Continuous. Communication: Describing Symptoms and Health Problems.",
 "k": "theoretical",
 "id": "a48ff7034c96",
-"x": "9d36d1963f6e"
+"x": "9d36d1963f6e",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "9",
 "t": "Reading: The Courtroom. Grammar: Present Perfect. Communication: Expressing Opinions and Giving Reasons.",
 "k": "theoretical",
 "id": "5ec129f58919",
-"x": "b8f346a9e3aa"
+"x": "b8f346a9e3aa",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "10",
 "t": "Reading: Writing an Email. Grammar: Past Perfect. Communication: Writing Formal and Informal Emails.",
 "k": "theoretical",
 "id": "4d769b4b3a4e",
-"x": "ab32fbaec488"
+"x": "ab32fbaec488",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "11",
 "t": "Reading: Stitching Wounds. Grammar: Comparison between Present Perfect and Past Perfect. Communication: Giving Instructions and Describing Procedures.",
 "k": "theoretical",
 "id": "be7b75b2b12d",
-"x": "00accda65642"
+"x": "00accda65642",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "12",
 "t": "Reading: Lifts and Lobbies. Grammar: Simple Future. Communication: Asking for and Giving Directions.",
 "k": "theoretical",
 "id": "5a3c738ef2f2",
-"x": "903b481a2600"
+"x": "903b481a2600",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "13",
 "t": "Reading: Diseases. Grammar: Future Continuous. Communication: Giving Advice and Recommendations.",
 "k": "theoretical",
 "id": "628fae5875fd",
-"x": "6e0dc1aa120e"
+"x": "6e0dc1aa120e",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "14",
 "t": "Reading: Medical Ethics. Grammar: Meanings of Modal Verbs. Communication: Expressing Obligation, Permission, and Prohibition.",
 "k": "theoretical",
 "id": "c9a7577af440",
-"x": "e1dd90543b67"
+"x": "e1dd90543b67",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "15",
@@ -2956,6 +3122,12 @@
 "k": "theoretical",
 "id": "15b5739b48c1",
 "x": "f2ee0a4a3b77"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -3011,7 +3183,11 @@
 "t": "كتابة التاء المربوطة والمبسوطة",
 "k": "theoretical",
 "id": "031ad7def2e7",
-"x": "78e776a17ac6"
+"x": "78e776a17ac6",
+"L": [
+"arabic",
+1
+]
 },
 {
 "w": "8",
@@ -3032,7 +3208,11 @@
 "t": "العدد",
 "k": "theoretical",
 "id": "07f5381d579a",
-"x": "fb4f38a41071"
+"x": "fb4f38a41071",
+"L": [
+"arabic",
+2
+]
 },
 {
 "w": "11",
@@ -3068,6 +3248,12 @@
 "k": "theoretical",
 "id": "eee700f9768c",
 "x": "125caf08ae0b"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },

@@ -294,21 +294,33 @@
 "t": "Moment of a force about a point; sign convention; principle of moments; couples and moment of a couple.",
 "k": "theoretical",
 "id": "05d94e708d97",
-"x": "053f20d32891"
+"x": "053f20d32891",
+"L": [
+"engineering-mechanics",
+1
+]
 },
 {
 "w": "4",
 "t": "Resultants of coplanar concurrent and parallel force systems; determination of magnitude and direction.",
 "k": "theoretical",
 "id": "ecf8e283d8cb",
-"x": "ed972db1853a"
+"x": "ed972db1853a",
+"L": [
+"engineering-mechanics",
+2
+]
 },
 {
 "w": "5",
 "t": "Resultants of general coplanar force systems; equivalent force-couple systems; determination of the line of action/location of the resultant.",
 "k": "theoretical",
 "id": "033fe8ab2004",
-"x": "c7d5118a08f6"
+"x": "c7d5118a08f6",
+"L": [
+"engineering-mechanics",
+2
+]
 },
 {
 "w": "6",
@@ -329,7 +341,11 @@
 "t": "Equilibrium of coplanar concurrent force systems; application of the two-dimensional equations of equilibrium.",
 "k": "theoretical",
 "id": "65cb9255c215",
-"x": "0df1e3ab451b"
+"x": "0df1e3ab451b",
+"L": [
+"engineering-mechanics",
+3
+]
 },
 {
 "w": "9",
@@ -350,21 +366,33 @@
 "t": "Introduction to trusses; idealized assumptions; identification of zero-force members; analysis by the method of joints.",
 "k": "theoretical",
 "id": "3e8e41803be5",
-"x": "506a58af38c7"
+"x": "506a58af38c7",
+"L": [
+"engineering-mechanics",
+4
+]
 },
 {
 "w": "12",
 "t": "Analysis of statically determinate trusses using the method of joints; interpretation and checking of member-force results.",
 "k": "theoretical",
 "id": "cc93c477e391",
-"x": "845b5bccfb60"
+"x": "845b5bccfb60",
+"L": [
+"engineering-mechanics",
+4
+]
 },
 {
 "w": "13",
 "t": "Analysis of trusses using the method of sections; introduction to frames and their idealization.",
 "k": "theoretical",
 "id": "b08660923e65",
-"x": "311ac9961adb"
+"x": "311ac9961adb",
+"L": [
+"engineering-mechanics",
+4
+]
 },
 {
 "w": "14",
@@ -379,6 +407,12 @@
 "k": "theoretical",
 "id": "8cde3c8b55f6",
 "x": "bb52a4d85bf7"
+}
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
 }
 ]
 },
@@ -413,7 +447,11 @@
 "t": "Measurements of centralization, measurement of dispersion and disparity, absolute dispersion (for disaggregated and unspecified data)",
 "k": "theoretical",
 "id": "9cc412265102",
-"x": "5caf0f5e58fb"
+"x": "5caf0f5e58fb",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "4",
@@ -434,7 +472,11 @@
 "t": "Strike base, two events (independent events and subversive events)",
 "k": "theoretical",
 "id": "bf186cca1bc2",
-"x": "8b73ad27131c"
+"x": "8b73ad27131c",
+"L": [
+"prob-stats-eng",
+2
+]
 },
 {
 "w": "8",
@@ -491,6 +533,12 @@
 "k": "theoretical",
 "id": "5f90d30160f3",
 "x": "900856ede195"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 },
@@ -812,49 +860,77 @@
 "t": "المفاهيم التاريخية لظهور الديمقراطية وأساسها، وتنمية الديمقراطية وترابطها في العصر الحديث.",
 "k": "theoretical",
 "id": "e3a423dd4dcc",
-"x": "c9b69c5fd65b"
+"x": "c9b69c5fd65b",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "9",
 "t": "الديمقراطية في القرن العشرين: بين الشمول ونباتات التوسع العالمي في الديمقراطية وتطورها في السياقات المعاصرة",
 "k": "theoretical",
 "id": "cd11b509cf95",
-"x": "546354b94fc1"
+"x": "546354b94fc1",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "10",
 "t": "السلام والديمقراطية، والفصل بين السلطات ومبادئ الحكم الديمقراطي.",
 "k": "theoretical",
 "id": "cd37a3b0eae2",
-"x": "ec4511427313"
+"x": "ec4511427313",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "11",
 "t": "العلاقة بين الديمقراطية والحريات العامة: ضمانات وتنظيم الحقوق والحريات في نظام ديمقراطي.",
 "k": "theoretical",
 "id": "5318714d32e5",
-"x": "886d0745959f"
+"x": "886d0745959f",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "12",
 "t": "النظم الديمقراطية المقارنة",
 "k": "theoretical",
 "id": "2da5d29a1a57",
-"x": "6c74c391fb04"
+"x": "6c74c391fb04",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "13",
 "t": "الديمقراطية في العالم النامي: التحديات والنماذج العملية",
 "k": "theoretical",
 "id": "2bd78fa938a3",
-"x": "f92888b651b5"
+"x": "f92888b651b5",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "14",
 "t": "التحول الرقمي في الممارسة الديمقراطية (الديمقراطية الرقمية): التجربة الديمقراطية في العراق بعد عام 2003.",
 "k": "theoretical",
 "id": "9965d35f0d4a",
-"x": "ccf75f06cd82"
+"x": "ccf75f06cd82",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "15",
@@ -862,6 +938,12 @@
 "k": "theoretical",
 "id": "e2c2a25c12c6",
 "x": "0b1c941867a9"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -889,14 +971,22 @@
 "t": "Basic vocabulary, parts of speech, and word formation",
 "k": "theoretical",
 "id": "6dca7094843d",
-"x": "89a9e7233f6c"
+"x": "89a9e7233f6c",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "3",
 "t": "Everyday English Vocabulary and Communication",
 "k": "theoretical",
 "id": "40546a403618",
-"x": "969c1d29a731"
+"x": "969c1d29a731",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "4",
@@ -945,21 +1035,33 @@
 "t": "Common Construction Tools, Equipment, and Safety Vocabulary",
 "k": "theoretical",
 "id": "84b97d20fe3a",
-"x": "59ae5a3f5698"
+"x": "59ae5a3f5698",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "12",
 "t": "Reading Comprehension: Simple Texts about Civil Engineering",
 "k": "theoretical",
 "id": "3729aa38ff1d",
-"x": "54117ea7fbe9"
+"x": "54117ea7fbe9",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "13",
 "t": "Writing Descriptive Paragraphs about Structures and Materials",
 "k": "theoretical",
 "id": "f55618323775",
-"x": "857cdda3c533"
+"x": "857cdda3c533",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "14",
@@ -974,6 +1076,12 @@
 "k": "theoretical",
 "id": "ea94b6901504",
 "x": "38ee97ccb2d4"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -1639,7 +1747,11 @@
 "t": "Concepts of friction (definitions and application examples)",
 "k": "theoretical",
 "id": "11e179b61650",
-"x": "b727a157e8ec"
+"x": "b727a157e8ec",
+"L": [
+"engineering-mechanics",
+6
+]
 },
 {
 "w": "3",
@@ -1653,42 +1765,66 @@
 "t": "Concept of centroids and center of gravities",
 "k": "theoretical",
 "id": "2fcc882b6803",
-"x": "bcd5ba5e608f"
+"x": "bcd5ba5e608f",
+"L": [
+"engineering-mechanics",
+7
+]
 },
 {
 "w": "5",
 "t": "Centroid by integration",
 "k": "theoretical",
 "id": "6b78e5d87904",
-"x": "c934dab89064"
+"x": "c934dab89064",
+"L": [
+"engineering-mechanics",
+7
+]
 },
 {
 "w": "6",
 "t": "Centroids for combined areas and Problems",
 "k": "theoretical",
 "id": "7cb0e298fece",
-"x": "eaac4777b683"
+"x": "eaac4777b683",
+"L": [
+"engineering-mechanics",
+7
+]
 },
 {
 "w": "8",
 "t": "Concept of Moment of Inertia",
 "k": "theoretical",
 "id": "d615451bb829",
-"x": "af97f8b17f01"
+"x": "af97f8b17f01",
+"L": [
+"engineering-mechanics",
+8
+]
 },
 {
 "w": "9",
 "t": "Moment of inertia for combined areas",
 "k": "theoretical",
 "id": "d6d13e6f49cc",
-"x": "4344902fafab"
+"x": "4344902fafab",
+"L": [
+"engineering-mechanics",
+8
+]
 },
 {
 "w": "10",
 "t": "Product of inertia of an area",
 "k": "theoretical",
 "id": "ca1fa5961fb1",
-"x": "e7ce454740bb"
+"x": "e7ce454740bb",
+"L": [
+"engineering-mechanics",
+8
+]
 },
 {
 "w": "11",
@@ -1702,7 +1838,11 @@
 "t": "Moment of inertia for an area about inclined axes",
 "k": "theoretical",
 "id": "219d9f70683e",
-"x": "1d2a37b5492f"
+"x": "1d2a37b5492f",
+"L": [
+"engineering-mechanics",
+8
+]
 },
 {
 "w": "13",
@@ -1725,6 +1865,12 @@
 "id": "85b86a470474",
 "x": "244f9f916287"
 }
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
+}
 ]
 },
 {
@@ -1744,14 +1890,22 @@
 "t": "Continuous Probability Distributions (normal distribution),",
 "k": "theoretical",
 "id": "26fdc8e034d6",
-"x": "8a6593b1a2cb"
+"x": "8a6593b1a2cb",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "2",
 "t": "Rules to obtain the probabllity under the Normal distribution",
 "k": "theoretical",
 "id": "86cbdeb28795",
-"x": "ddfc849237ef"
+"x": "ddfc849237ef",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "3",
@@ -1836,6 +1990,12 @@
 "k": "theoretical",
 "id": "9cc5266b74af",
 "x": "fb52c7fc37e6"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 },
@@ -2324,21 +2484,33 @@
 "t": "Partial Derivative.",
 "k": "theoretical",
 "id": "a58c02b3b7bc",
-"x": "8f5ef5afe6a8"
+"x": "8f5ef5afe6a8",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "2",
 "t": "Second Order Partial Derivative, Higher Order Partial Derivative",
 "k": "theoretical",
 "id": "afa3cd5d9ce8",
-"x": "c25385e5caeb"
+"x": "c25385e5caeb",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "3",
 "t": "Chain Rule,",
 "k": "theoretical",
 "id": "4d1f67258009",
-"x": "8b7dfcaeb37f"
+"x": "8b7dfcaeb37f",
+"L": [
+"eng-math1",
+3
+]
 },
 {
 "w": "4",
@@ -2352,7 +2524,11 @@
 "t": "Lagrange Multipliers",
 "k": "theoretical",
 "id": "47ea85a19e33",
-"x": "de8d5c519308"
+"x": "de8d5c519308",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "6",
@@ -2387,28 +2563,44 @@
 "t": "Introduction to Hyperbolic Functions. Identities of Hyperbolic Functions. Graphs of Hyperbolic Functions",
 "k": "theoretical",
 "id": "91104e717a15",
-"x": "16044c40ec32"
+"x": "16044c40ec32",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "12",
 "t": "Derivative and Integral of hyperbolic Functions Graphs of Inverse Hyperbolic Functions. Identities of Inverse Hyperbolic Functions",
 "k": "theoretical",
 "id": "7a9918b4746d",
-"x": "4524a5f64a5b"
+"x": "4524a5f64a5b",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "13",
 "t": "Derivative of Inverse Hyperbolic Functions. The integral of Inverse Hyperbolic Functions. Relationship between Inverse Hyperbolic Functions and Logarithm Formula",
 "k": "theoretical",
 "id": "9eb08fc4e5a6",
-"x": "e64b9808b13e"
+"x": "e64b9808b13e",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "14",
 "t": "Application of Hyperbolic Functions: Catenary",
 "k": "theoretical",
 "id": "9078d74b672c",
-"x": "ee627dc19953"
+"x": "ee627dc19953",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "15",
@@ -2416,6 +2608,12 @@
 "k": "theoretical",
 "id": "f7a5d8b1c175",
 "x": "5ce7b62dda43"
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
 }
 ]
 },
@@ -3027,21 +3225,33 @@
 "t": "Three-Dimensional Coordinate Systems, The Distance Between two points Vectors, Component Form, Vector Algebra Operations, Properties of Vector Operations, Midpoint of a Line Segment",
 "k": "theoretical",
 "id": "abcf27fa265d",
-"x": "9857260179b3"
+"x": "9857260179b3",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "2",
 "t": "The Dot Product, Angle Between Vectors. The Angle Between Two Nonzero Vectors u and v, Orthogonal Vectors, Dot Product Properties and Vector Projections.",
 "k": "theoretical",
 "id": "c5320524860b",
-"x": "6737c2919f51"
+"x": "6737c2919f51",
+"L": [
+"eng-math2",
+1
+]
 },
 {
 "w": "3",
 "t": "The Cross Product, The Cross Product of Two Vectors in Space, Parallel Vectors Properties of the Cross Product, Area of a Parallelogram, Calculating the Cross Product as a Determinant",
 "k": "theoretical",
 "id": "c3880b437465",
-"x": "ac5da972ac33"
+"x": "ac5da972ac33",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "4",
@@ -3119,6 +3329,12 @@
 "k": "theoretical",
 "id": "ae86554dc5a4",
 "x": "714ba41e00b7"
+}
+],
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
 }
 ]
 },
@@ -3402,7 +3618,11 @@
 "t": "Bending Moment Diagrams by Parts; Example 9.10; Sample Problem 9.11 & Application of Moment-Area Theorems to Beams With Unsymmetric Loadings; Example 9.12; Maximum Deflection; Example 9.13",
 "k": "theoretical",
 "id": "2490f401fa31",
-"x": "b9f5bf65326a"
+"x": "b9f5bf65326a",
+"L": [
+"strength-of-materials",
+0
+]
 },
 {
 "w": "12",
@@ -3432,6 +3652,12 @@
 "id": "1de8697dd028",
 "x": "35fd8010216e"
 }
+],
+"lessons": [
+{
+"id": "strength-of-materials",
+"title": "مقاومة المواد"
+}
 ]
 },
 {
@@ -3451,28 +3677,44 @@
 "t": "Introduction to Construction Safety",
 "k": "theoretical",
 "id": "43ba91fac725",
-"x": "a03eb5757b49"
+"x": "a03eb5757b49",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "2",
 "t": "Construction Hazards and Risks",
 "k": "theoretical",
 "id": "025dbce00db6",
-"x": "82122905bf07"
+"x": "82122905bf07",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "3",
 "t": "Occupational Health and Safety Regulations and Standards",
 "k": "theoretical",
 "id": "ab2678c3b000",
-"x": "df3de75a45b8"
+"x": "df3de75a45b8",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "4",
 "t": "Hazard Identification and Risk Assessment",
 "k": "theoretical",
 "id": "9a416a12e166",
-"x": "effa888900f2"
+"x": "effa888900f2",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "5",
@@ -3486,14 +3728,22 @@
 "t": "Excavation and Foundation Safety",
 "k": "theoretical",
 "id": "515a98f3b8d2",
-"x": "acda3dd9af21"
+"x": "acda3dd9af21",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "8",
 "t": "Concrete Works and Formwork Safety",
 "k": "theoretical",
 "id": "67115e360077",
-"x": "fc6fa97a3ee6"
+"x": "fc6fa97a3ee6",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "9",
@@ -3507,28 +3757,44 @@
 "t": "Construction Machinery and Equipment Safety",
 "k": "theoretical",
 "id": "aef0a5665981",
-"x": "0fd497d505e3"
+"x": "0fd497d505e3",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "11",
 "t": "Electrical Safety and Fire Prevention",
 "k": "theoretical",
 "id": "ce246ae57766",
-"x": "845e54b5f0f1"
+"x": "845e54b5f0f1",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "12",
 "t": "Occupational Health and Environmental Hazards",
 "k": "theoretical",
 "id": "99aeedfccbcf",
-"x": "2e98d811df53"
+"x": "2e98d811df53",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "13",
 "t": "Construction Site Organization and Safety Signs",
 "k": "theoretical",
 "id": "32c8e1efb94d",
-"x": "6cc8fce11ad2"
+"x": "6cc8fce11ad2",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "14",
@@ -3543,6 +3809,12 @@
 "k": "theoretical",
 "id": "5c4fb0aada65",
 "x": "373f42a1ca09"
+}
+],
+"lessons": [
+{
+"id": "engineering-ethics",
+"title": "المشروع الهندسي وأخلاقيات المهنة"
 }
 ]
 },

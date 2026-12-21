@@ -654,49 +654,77 @@
 "t": "Historical concepts of the emergence and foundations of democracy, and the development of democracy in the modern era and its interrelationships.",
 "k": "theoretical",
 "id": "0c9a38d49a6d",
-"x": "9796f6b28f68"
+"x": "9796f6b28f68",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "9",
 "t": "Democracy in the 20th Century: Between Inclusiveness and Global Expansion Patterns of Democracy and Their Evolution in Contemporary Contexts",
 "k": "theoretical",
 "id": "3a725a842165",
-"x": "af752709e492"
+"x": "af752709e492",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "10",
 "t": "Peace and democracy. Separation of powers and principles of democratic governance.",
 "k": "theoretical",
 "id": "903a16011f92",
-"x": "11f365ca4be2"
+"x": "11f365ca4be2",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "11",
 "t": "The relationship between democracy and public freedoms: Guarantees and regulation of rights and freedoms in a democratic system.",
 "k": "theoretical",
 "id": "0eadbca08136",
-"x": "6618d0e5d4b7"
+"x": "6618d0e5d4b7",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "12",
 "t": "Media and Democracy: Comparative Democratic Systems",
 "k": "theoretical",
 "id": "2b00c1d34b51",
-"x": "b01759d0829a"
+"x": "b01759d0829a",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "13",
 "t": "Democracy in the developing world: challenges and practical models",
 "k": "theoretical",
 "id": "51a4d983d826",
-"x": "2e60450c11bf"
+"x": "2e60450c11bf",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "14",
 "t": "Digital transformation in democratic practice (digital democracy): The democratic experience in Iraq after 2003",
 "k": "theoretical",
 "id": "5f81677edf47",
-"x": "57fc055d9b7c"
+"x": "57fc055d9b7c",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "15",
@@ -704,6 +732,12 @@
 "k": "theoretical",
 "id": "c4d81a3cc144",
 "x": "526b0831a4d4"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -1400,14 +1434,22 @@
 "t": "Basic vocabulary, parts of speech, and word formation",
 "k": "theoretical",
 "id": "3a424cd17f76",
-"x": "7fde8af4e294"
+"x": "7fde8af4e294",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "3",
 "t": "Everyday English Vocabulary and Communication",
 "k": "theoretical",
 "id": "117228d120c7",
-"x": "d94fe71ce67a"
+"x": "d94fe71ce67a",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "4",
@@ -1428,7 +1470,11 @@
 "t": "Colours, Lines, Patterns, and Basic Design Vocabulary",
 "k": "theoretical",
 "id": "c1c7bb35b624",
-"x": "d6a126408109"
+"x": "d6a126408109",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "8",
@@ -1449,21 +1495,33 @@
 "t": "Prepositions of Place and Spatial Relationships",
 "k": "theoretical",
 "id": "f9151da8b096",
-"x": "36d59319ecfc"
+"x": "36d59319ecfc",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "11",
 "t": "Reading Comprehension: Simple Texts about Architecture",
 "k": "theoretical",
 "id": "bc9fe1335a29",
-"x": "13eee6772fd2"
+"x": "13eee6772fd2",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "12",
 "t": "Writing Descriptive Paragraphs about Buildings",
 "k": "theoretical",
 "id": "672077562173",
-"x": "4cb9504177f2"
+"x": "4cb9504177f2",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "13",
@@ -1485,6 +1543,12 @@
 "k": "theoretical",
 "id": "f6a948ae745d",
 "x": "1f8973af787f"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -2359,7 +2423,11 @@
 "t": "Introduction to English for Architectural Engineering; basic architectural vocabulary",
 "k": "theoretical",
 "id": "27ac711ed7ef",
-"x": "44c0f0812e38"
+"x": "44c0f0812e38",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "2",
@@ -2415,7 +2483,11 @@
 "t": "Technical Vocabulary for Architectural Drawings",
 "k": "theoretical",
 "id": "ef39f8c2810a",
-"x": "8c4d44a1f5b5"
+"x": "8c4d44a1f5b5",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "11",
@@ -2443,7 +2515,11 @@
 "t": "Reading and Understanding Architectural Texts",
 "k": "theoretical",
 "id": "1c39261e3bb6",
-"x": "b6773c5ccbf9"
+"x": "b6773c5ccbf9",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "15",
@@ -2451,6 +2527,12 @@
 "k": "theoretical",
 "id": "494961bfb56d",
 "x": "6e756e57eeee"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -3321,7 +3403,11 @@
 "t": "Moment of a force and couples.",
 "k": "theoretical",
 "id": "c916e7a48fcf",
-"x": "f24e0d53585d"
+"x": "f24e0d53585d",
+"L": [
+"engineering-mechanics",
+1
+]
 },
 {
 "w": "4",
@@ -3349,21 +3435,33 @@
 "t": "Centroids and centres of areas. composite figures.",
 "k": "theoretical",
 "id": "bb9958d6969b",
-"x": "c1fbd190ebbd"
+"x": "c1fbd190ebbd",
+"L": [
+"engineering-mechanics",
+7
+]
 },
 {
 "w": "9",
 "t": "Moments of inertia.",
 "k": "theoretical",
 "id": "9a86a7403b55",
-"x": "613afcdd209c"
+"x": "613afcdd209c",
+"L": [
+"engineering-mechanics",
+8
+]
 },
 {
 "w": "10",
 "t": "Moments of inertia of composite figures",
 "k": "theoretical",
 "id": "8e8733d0f11f",
-"x": "b1c74ed1bfe0"
+"x": "b1c74ed1bfe0",
+"L": [
+"engineering-mechanics",
+8
+]
 },
 {
 "w": "11",
@@ -3399,6 +3497,12 @@
 "k": "theoretical",
 "id": "3c9d676cb2f5",
 "x": "648b1cd0ccbe"
+}
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
 }
 ]
 },

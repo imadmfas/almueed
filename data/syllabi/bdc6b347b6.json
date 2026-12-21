@@ -1,11 +1,11 @@
 {
 "id": "bdc6b347b6",
 "alias": [
-"1d5dc93f0c"
+"3e32ec1493"
 ],
 "university": "كلية الحدباء الجامعة",
 "college": "كلية التقنيات الصحية والطبية",
-"department": "Department of Medical Laboratory Techniques",
+"department": "تقنيات المختبرات الطبية",
 "year": "2026-2027",
 "courses": [
 {
@@ -1145,49 +1145,77 @@
 "t": "Historical concepts of the emergence and foundations of democracy, and the development of democracy in the modern era and its interrelationships.",
 "k": "theoretical",
 "id": "3c91a5e1e3d1",
-"x": "3f883754b202"
+"x": "3f883754b202",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "9",
 "t": "Democracy in the 20th Century: Between Inclusiveness and Global Expansion Patterns of Democracy and Their Evolution in Contemporary Contexts",
 "k": "theoretical",
 "id": "fbb532148979",
-"x": "f9ff94dd96ad"
+"x": "f9ff94dd96ad",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "10",
 "t": "Peace and democracy. Separation of powers and principles of democratic governance.",
 "k": "theoretical",
 "id": "e991fbe162ff",
-"x": "aa1beb2821ed"
+"x": "aa1beb2821ed",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "11",
 "t": "The relationship between democracy and public freedoms: Guarantees and regulation of rights and freedoms in a democratic system.",
 "k": "theoretical",
 "id": "fb1e062e6eff",
-"x": "85e6964d3588"
+"x": "85e6964d3588",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "12",
 "t": "Media and Democracy: Comparative Democratic Systems",
 "k": "theoretical",
 "id": "53312bf7b073",
-"x": "908a93d68824"
+"x": "908a93d68824",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "13",
 "t": "Democracy in the developing world: challenges and practical models",
 "k": "theoretical",
 "id": "515950ccdaa8",
-"x": "5b38a38d1c8a"
+"x": "5b38a38d1c8a",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "14",
 "t": "Digital transformation in democratic practice (digital democracy): The democratic experience in Iraq after 2003.",
 "k": "theoretical",
 "id": "0754e533d384",
-"x": "4fa16c1687b9"
+"x": "4fa16c1687b9",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "15",
@@ -1195,6 +1223,12 @@
 "k": "theoretical",
 "id": "e71f71b13f88",
 "x": "19b5ea70588a"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -2167,14 +2201,22 @@
 "t": "مهارات لغوية علامات الترقيم",
 "k": "theoretical",
 "id": "1c03fa83c403",
-"x": "523334755db3"
+"x": "523334755db3",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "9",
 "t": "أحكام كتابة الهمزة",
 "k": "theoretical",
 "id": "bac33420dfd2",
-"x": "407a30039b7e"
+"x": "407a30039b7e",
+"L": [
+"arabic",
+0
+]
 },
 {
 "w": "10",
@@ -2217,6 +2259,12 @@
 "k": "theoretical",
 "id": "0dcf2e4592c3",
 "x": "d5e19282f265"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -2447,7 +2495,11 @@
 "t": "Constructing Histograms, Bar Charts, Pie Charts, and Frequency Polygons",
 "k": "theoretical",
 "id": "c18eca50b45d",
-"x": "14046e05f4be"
+"x": "14046e05f4be",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "6",
@@ -2489,7 +2541,11 @@
 "t": "Applying Normal Distribution to Laboratory Test Measurements",
 "k": "theoretical",
 "id": "bf1d5bc9fa4a",
-"x": "c66fbb50559c"
+"x": "c66fbb50559c",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "13",
@@ -2511,6 +2567,12 @@
 "k": "theoretical",
 "id": "80dadcdec348",
 "x": "1c1dcaf2f062"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 },
@@ -4400,7 +4462,11 @@
 "t": "كتابة التاء",
 "k": "theoretical",
 "id": "58fe22110e3a",
-"x": "45ca176c500c"
+"x": "45ca176c500c",
+"L": [
+"arabic",
+1
+]
 },
 {
 "w": "8",
@@ -4421,7 +4487,11 @@
 "t": "العدد",
 "k": "theoretical",
 "id": "dd0aca0f3cc9",
-"x": "5f7eb50b1dbd"
+"x": "5f7eb50b1dbd",
+"L": [
+"arabic",
+2
+]
 },
 {
 "w": "11",
@@ -4457,6 +4527,12 @@
 "k": "theoretical",
 "id": "97467e2efa47",
 "x": "b75b3e250853"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -5786,7 +5862,11 @@
 "t": "Constructing Histograms, Bar Charts, Pie Charts, and Frequency Polygons",
 "k": "theoretical",
 "id": "f36dbcc95cf0",
-"x": "446a7fe65a97"
+"x": "446a7fe65a97",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "5",
@@ -5828,7 +5908,11 @@
 "t": "Applying Normal Distribution to Laboratory Test Measurements",
 "k": "theoretical",
 "id": "aa0f0c3afde0",
-"x": "50dda93e4fd9"
+"x": "50dda93e4fd9",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "12",
@@ -5849,7 +5933,11 @@
 "t": "Correlation and Regression Analysis Using Microsoft Excel",
 "k": "theoretical",
 "id": "6ea6367390af",
-"x": "1ed7ca1d7c7a"
+"x": "1ed7ca1d7c7a",
+"L": [
+"prob-stats-eng",
+6
+]
 },
 {
 "w": "15",
@@ -5857,6 +5945,12 @@
 "k": "theoretical",
 "id": "6b8f6e6a7e21",
 "x": "81e7ef7c783c"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 },
@@ -9090,91 +9184,143 @@
 "t": "Introduction to stem cells, properties, potency, embryonic and adult stem cells",
 "k": "theoretical",
 "id": "5921fd18c4b2",
-"x": "929d89c93ce8"
+"x": "929d89c93ce8",
+"L": [
+"stem-cells-embryology",
+0
+]
 },
 {
 "w": "2",
 "t": "Cell division, aging, telomerase, differentiation, and epigenetics",
 "k": "theoretical",
 "id": "e81830053d33",
-"x": "20082c93b730"
+"x": "20082c93b730",
+"L": [
+"stem-cells-embryology",
+0
+]
 },
 {
 "w": "3",
 "t": "Epigenetics in stem cells and regulation of stem cell differentiation",
 "k": "theoretical",
 "id": "bc5b58d4200b",
-"x": "b9b7518870d5"
+"x": "b9b7518870d5",
+"L": [
+"stem-cells-embryology",
+0
+]
 },
 {
 "w": "4",
 "t": "Characterization, origins and types of stem cells, pluripotent and multipotent stem cells, genetic modification and lineage tracing",
 "k": "theoretical",
 "id": "af30c703aab0",
-"x": "c83ef4f1e424"
+"x": "c83ef4f1e424",
+"L": [
+"stem-cells-embryology",
+0
+]
 },
 {
 "w": "5",
 "t": "Characterization, origins and types of stem cells, pluripotent and multipotent stem cells, genetic modification and lineage tracing",
 "k": "theoretical",
 "id": "4e78798a29b2",
-"x": "52ce5f475076"
+"x": "52ce5f475076",
+"L": [
+"stem-cells-embryology",
+0
+]
 },
 {
 "w": "6",
 "t": "Cell differentiation and growth; stem cells in the body",
 "k": "theoretical",
 "id": "e1795b03e8bf",
-"x": "d496e9026dab"
+"x": "d496e9026dab",
+"L": [
+"stem-cells-embryology",
+0
+]
 },
 {
 "w": "8",
 "t": "Gametogenesis: conversion of germ cells into male and female gametes",
 "k": "theoretical",
 "id": "79813e866c7f",
-"x": "590f198a2264"
+"x": "590f198a2264",
+"L": [
+"stem-cells-embryology",
+1
+]
 },
 {
 "w": "9",
 "t": "First week of development: ovulation to implantation",
 "k": "theoretical",
 "id": "a7d40707ca7a",
-"x": "832430596399"
+"x": "832430596399",
+"L": [
+"stem-cells-embryology",
+1
+]
 },
 {
 "w": "10",
 "t": "Second week of development: bilaminar germ disc",
 "k": "theoretical",
 "id": "211f5df299cd",
-"x": "562218cd4e80"
+"x": "562218cd4e80",
+"L": [
+"stem-cells-embryology",
+1
+]
 },
 {
 "w": "11",
 "t": "Third week of development: trilaminar germ disc",
 "k": "theoretical",
 "id": "fa8d99d4066d",
-"x": "2c687e6aeaae"
+"x": "2c687e6aeaae",
+"L": [
+"stem-cells-embryology",
+2
+]
 },
 {
 "w": "12",
 "t": "Third to eighth week: embryonic period",
 "k": "theoretical",
 "id": "b04aa218c4fc",
-"x": "8b78fbbb9715"
+"x": "8b78fbbb9715",
+"L": [
+"stem-cells-embryology",
+2
+]
 },
 {
 "w": "13",
 "t": "Third month to birth: fetal development and placenta",
 "k": "theoretical",
 "id": "43cfdc30503a",
-"x": "edcb57a55594"
+"x": "edcb57a55594",
+"L": [
+"stem-cells-embryology",
+2
+]
 },
 {
 "w": "14",
 "t": "Birth defects and prenatal diagnosis",
 "k": "theoretical",
 "id": "ebefe8494ebc",
-"x": "a31a56bdb7c4"
+"x": "a31a56bdb7c4",
+"L": [
+"stem-cells-embryology",
+3
+]
 },
 {
 "w": "15",
@@ -9182,6 +9328,12 @@
 "k": "theoretical",
 "id": "e44b70e50b33",
 "x": "1b0b567f6b8a"
+}
+],
+"lessons": [
+{
+"id": "stem-cells-embryology",
+"title": "علم الخلايا الجذعية وعلم الأجنة"
 }
 ]
 }

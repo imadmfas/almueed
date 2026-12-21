@@ -1,11 +1,11 @@
 {
 "id": "8ae3a0bf35",
 "alias": [
-"3f28df1c13"
+"8f4acad292"
 ],
 "university": "كلية الحدباء الجامعة",
 "college": "كلية التقنيات الصحية والطبية",
-"department": "Department of Medical Laboratory Techniques",
+"department": "تقنيات المختبرات الطبية",
 "year": "2025-2026",
 "courses": [
 {
@@ -117,6 +117,12 @@
 "k": "theoretical",
 "id": "fd20f295729c",
 "x": "f5c712920d35"
+}
+],
+"lessons": [
+{
+"id": "lab-management-ethics",
+"title": "إدارة المختبرات وأخلاقيات المهنة"
 }
 ]
 }

@@ -2062,21 +2062,33 @@
 "t": "Pharmacokinetics (ADME) & Pharmacodynamics (Drug-Receptor interaction)",
 "k": "theoretical",
 "id": "01550db00524",
-"x": "1c260e07680c"
+"x": "1c260e07680c",
+"L": [
+"pharmacology-1",
+1
+]
 },
 {
 "w": "3",
 "t": "Autonomic Nervous System - Cholinergic & Anticholinergic drugs",
 "k": "theoretical",
 "id": "45c05b9959eb",
-"x": "04171bd855a0"
+"x": "04171bd855a0",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "4",
 "t": "Adrenergic & Anti-adrenergic drugs",
 "k": "theoretical",
 "id": "968caccf525e",
-"x": "507be7c89b14"
+"x": "507be7c89b14",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "5",
@@ -2125,7 +2137,11 @@
 "t": "Antimicrobial Agents - Antibiotics, Antiviral, Antifungal",
 "k": "theoretical",
 "id": "3b3cd4135061",
-"x": "c9c524852791"
+"x": "c9c524852791",
+"L": [
+"pharmacology-1",
+6
+]
 },
 {
 "w": "13",
@@ -2147,6 +2163,12 @@
 "k": "theoretical",
 "id": "507f38bca732",
 "x": "aaf4cf412d75"
+}
+],
+"lessons": [
+{
+"id": "pharmacology-1",
+"title": "علم الأدوية 1: المبادئ ومضادات الميكروبات"
 }
 ]
 },
@@ -2634,7 +2656,11 @@
 "t": "تصنيع الميدان، الوسيط، وطريقة البيانات المختبرية غير المجمّعة",
 "k": "theoretical",
 "id": "81a4d1596c9e",
-"x": "6595587b806f"
+"x": "6595587b806f",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "6",
@@ -2648,7 +2674,11 @@
 "t": "حساب الرنج، الفرق، والانحراف المعياري",
 "k": "theoretical",
 "id": "f5d574c1aa29",
-"x": "9e899d21716a"
+"x": "9e899d21716a",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "9",
@@ -2698,6 +2728,12 @@
 "k": "theoretical",
 "id": "a92b798323b1",
 "x": "66eed1775f44"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 }

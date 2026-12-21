@@ -730,91 +730,143 @@
 "t": "التعريف بحقوق الانسان والاليات الوطنية والاجرائية لتطبيقها",
 "k": "theoretical",
 "id": "ce36d33a9cbe",
-"x": "669cb1697b28"
+"x": "669cb1697b28",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "2",
 "t": "مفهوم الشرعية الدولية لحقوق الانسان وحق المرأه والاقليات وذوي الاعاقة في المواثيق الدولية",
 "k": "theoretical",
 "id": "3930f09169c3",
-"x": "be0ffa72224b"
+"x": "be0ffa72224b",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "3",
 "t": "الاليات والأجرات الوطنية لتطبيق الحقوق الخاصة أو الفئوية زمكافحة الانتهاكات الجسيمة لحقوق الانسان",
 "k": "theoretical",
 "id": "91de50798363",
-"x": "e6885f2ce746"
+"x": "e6885f2ce746",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "4",
 "t": "مكافحة الانتهاكات الجسيمة احقوق الانسان وحماية حقوق الانسان في النزعات",
 "k": "theoretical",
 "id": "912ec364d3c6",
-"x": "7129eeff9772"
+"x": "7129eeff9772",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "5",
 "t": "تنمية مهارات الطلاب بأن حقوق الانسان استكشافا لجوهر الكرامة الانسانية وابعادها القانونية والاخلاقية . تبداء الرحلة من المبادى العالمية التي اقرتها الشرعية الدولية لحقوق ثم تتعمق في الجذور الراسخة لهذة الحقوق في تراثنا الاسلامي العظيم ونستعرض كيفية تكري",
 "k": "theoretical",
 "id": "30cfb250c91a",
-"x": "bd403c403820"
+"x": "bd403c403820",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "6",
 "t": "اليات الحماية الدولية والاقليمية لحقوق الانسان وسبل المسائلة و التحديات التي تواجة حقوق الانسان",
 "k": "theoretical",
 "id": "39b5afce7c49",
-"x": "cd2bb359a290"
+"x": "cd2bb359a290",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "8",
 "t": "الاليات الوطنية والاجرائية لتعزيز حقوق الانسان",
 "k": "theoretical",
 "id": "baebb62b0016",
-"x": "3c4e6a0702c8"
+"x": "3c4e6a0702c8",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "9",
 "t": "المفاهيم التاريخية لنشاة الديمقراطية واساسها",
 "k": "theoretical",
 "id": "809ee8336c07",
-"x": "21558d2939c4"
+"x": "21558d2939c4",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "10",
 "t": "السلام والديمقراطية وفصل السلطات ومباى الحكم الديمقراطي",
 "k": "theoretical",
 "id": "58008a301441",
-"x": "2ebfc13335b9"
+"x": "2ebfc13335b9",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "11",
 "t": "العلاقة بين الديمقراطية والحريات العامة",
 "k": "theoretical",
 "id": "0264839b3c97",
-"x": "8110e0d35ac5"
+"x": "8110e0d35ac5",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "12",
 "t": "الاعلام والديمقراطية الانظمة الديمقراطية المقارنة",
 "k": "theoretical",
 "id": "16776aef3825",
-"x": "207a60a44f72"
+"x": "207a60a44f72",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "13",
 "t": "الديمقراطية في العالم النامي والتحديات والنماذج التطبيقية",
 "k": "theoretical",
 "id": "31a2ec6a2598",
-"x": "1d251884c868"
+"x": "1d251884c868",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "14",
 "t": "التحول الرقمي في الممارسة الديمقراطية (الديمقراطية الرقمية ) التجربة الديمقراطية في العراق بعد عام 2003",
 "k": "theoretical",
 "id": "a7b16ff22c25",
-"x": "70b05a929153"
+"x": "70b05a929153",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "15",
@@ -822,6 +874,12 @@
 "k": "theoretical",
 "id": "73e77623fd76",
 "x": "ba4fcafa8864"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -1104,42 +1162,66 @@
 "t": "Solving linear System equations using the inverse of the coefficient matrix and Cramer's rule",
 "k": "theoretical",
 "id": "cdcd993c1ea0",
-"x": "7d46b7ef4104"
+"x": "7d46b7ef4104",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "4",
 "t": "Algebraic functions",
 "k": "theoretical",
 "id": "3d54fe890448",
-"x": "7c9beb2bf4ba"
+"x": "7c9beb2bf4ba",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "6",
 "t": "inverse trigonometric functions and hyperbolic functions ,,,Derivatives formula and chain rule.",
 "k": "theoretical",
 "id": "4c9506b67fa8",
-"x": "9e31fee2d11f"
+"x": "9e31fee2d11f",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "8",
 "t": "Derivatives of natural logarithm, the exponential function, trigonometric functions",
 "k": "theoretical",
 "id": "19a67af1a463",
-"x": "d481576e19b2"
+"x": "d481576e19b2",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "9",
 "t": "inverse trigonometric functions and hyperbolic functions.",
 "k": "theoretical",
 "id": "8ffd71b815bb",
-"x": "771f68c25095"
+"x": "771f68c25095",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "10",
 "t": "Applications of differentiation.",
 "k": "theoretical",
 "id": "b88e83eb6981",
-"x": "b5f8d22206b5"
+"x": "b5f8d22206b5",
+"L": [
+"eng-math1",
+4
+]
 },
 {
 "w": "12",
@@ -1169,6 +1251,12 @@
 "id": "ae71cbba02bf",
 "x": "50b02912192c"
 }
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+}
 ]
 },
 {
@@ -1195,56 +1283,88 @@
 "t": "Unit 1: Nouns",
 "k": "theoretical",
 "id": "c15cd2cf9a3e",
-"x": "527c54dc0295"
+"x": "527c54dc0295",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "3",
 "t": "Unit 2: Pronouns",
 "k": "theoretical",
 "id": "c98e97f88768",
-"x": "c4fb31eff449"
+"x": "c4fb31eff449",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "4",
 "t": "Unit 3: Verbs",
 "k": "theoretical",
 "id": "a43447c9c1c1",
-"x": "b0b689fa0864"
+"x": "b0b689fa0864",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "5",
 "t": "Unit 4: Prepositions",
 "k": "theoretical",
 "id": "98404d4dd5ec",
-"x": "314a4658b82b"
+"x": "314a4658b82b",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "6",
 "t": "Unit 5: Adjectives",
 "k": "theoretical",
 "id": "cd66c6c32020",
-"x": "5499abc7b70c"
+"x": "5499abc7b70c",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "8",
 "t": "Unit 6: Adverbs",
 "k": "theoretical",
 "id": "dfe92342dcdc",
-"x": "cb0ac57255c3"
+"x": "cb0ac57255c3",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "9",
 "t": "Unit 7 : Present Simple",
 "k": "theoretical",
 "id": "b94b4184ae42",
-"x": "0b95f8c0a959"
+"x": "0b95f8c0a959",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "10",
 "t": "Unit 8 : Past Simple",
 "k": "theoretical",
 "id": "24662deee190",
-"x": "c0e91b4c8009"
+"x": "c0e91b4c8009",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "11",
@@ -1265,7 +1385,11 @@
 "t": "Unit 11: Present Perfect",
 "k": "theoretical",
 "id": "7d90bedbffab",
-"x": "96acc0342c8f"
+"x": "96acc0342c8f",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "14",
@@ -1280,6 +1404,12 @@
 "k": "theoretical",
 "id": "6f70ed301163",
 "x": "7dac624d108a"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -2156,7 +2286,11 @@
 "t": "Hyperbolic functions, their inverses and derivatives",
 "k": "theoretical",
 "id": "159891d41f14",
-"x": "9ef9471a8f60"
+"x": "9ef9471a8f60",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "6",
@@ -2170,21 +2304,33 @@
 "t": "Matrices: types, operations, transpose; determinants and their properties",
 "k": "theoretical",
 "id": "07ad25627e86",
-"x": "aee5a19c51ae"
+"x": "aee5a19c51ae",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "9",
 "t": "Inverse matrix; solution of linear systems by Cramer's rule and Gauss elimination",
 "k": "theoretical",
 "id": "9b897675119a",
-"x": "a7921c4b3bc8"
+"x": "a7921c4b3bc8",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "10",
 "t": "Vectors in space: dot and cross products, lines and planes",
 "k": "theoretical",
 "id": "01063abba66d",
-"x": "b5a62659785f"
+"x": "b5a62659785f",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "11",
@@ -2205,7 +2351,11 @@
 "t": "First-order differential equations: separable and linear equations",
 "k": "theoretical",
 "id": "c99acb43543f",
-"x": "99144805e809"
+"x": "99144805e809",
+"L": [
+"eng-math2",
+4
+]
 },
 {
 "w": "14",
@@ -2220,6 +2370,12 @@
 "k": "theoretical",
 "id": "ab6d0e2195fe",
 "x": "61109a308135"
+}
+],
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
 }
 ]
 },
@@ -2554,14 +2710,22 @@
 "t": "مهارات لغوية علامات الترقيم",
 "k": "theoretical",
 "id": "76582443932c",
-"x": "5aeab8f4ea11"
+"x": "5aeab8f4ea11",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "9",
 "t": "احكام كتابة الهمزة",
 "k": "theoretical",
 "id": "65be744b4046",
-"x": "dd9c050d1ca0"
+"x": "dd9c050d1ca0",
+"L": [
+"arabic",
+0
+]
 },
 {
 "w": "10",
@@ -2604,6 +2768,12 @@
 "k": "theoretical",
 "id": "a67f46280d0f",
 "x": "1bcf6b4244b8"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -4898,7 +5068,11 @@
 "t": "كتابة التاء",
 "k": "theoretical",
 "id": "8c53dfeac71f",
-"x": "96a441005a87"
+"x": "96a441005a87",
+"L": [
+"arabic",
+1
+]
 },
 {
 "w": "8",
@@ -4919,7 +5093,11 @@
 "t": "العدد",
 "k": "theoretical",
 "id": "e6a643821471",
-"x": "7aabf2f0dd33"
+"x": "7aabf2f0dd33",
+"L": [
+"arabic",
+2
+]
 },
 {
 "w": "11",
@@ -4955,6 +5133,12 @@
 "k": "theoretical",
 "id": "27d6bdf69e98",
 "x": "53f3f0bc4b4d"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },

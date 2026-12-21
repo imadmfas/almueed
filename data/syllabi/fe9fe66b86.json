@@ -1,11 +1,11 @@
 {
 "id": "fe9fe66b86",
 "alias": [
-"f208984f9e"
+"2f825492bd"
 ],
 "university": "كلية الحدباء الجامعة",
 "college": "كلية التقنيات الصحية والطبية",
-"department": "Department of Artificial Kidney Techniques",
+"department": "تقنيات الكلية الصناعية",
 "year": "2026-2027",
 "courses": [
 {
@@ -1166,49 +1166,77 @@
 "t": "Historical concepts of the emergence and foundations of democracy, and the development of democracy in the modern era and its interrelationships.",
 "k": "theoretical",
 "id": "364b22fb2c65",
-"x": "8729bf28b57f"
+"x": "8729bf28b57f",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "9",
 "t": "Democracy in the 20th Century: Between Inclusiveness and Global Expansion Patterns of Democracy and Their Evolution in Contemporary Contexts",
 "k": "theoretical",
 "id": "3525b5f29ebc",
-"x": "993971570100"
+"x": "993971570100",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "10",
 "t": "Peace and democracy. Separation of powers and principles of democratic governance.",
 "k": "theoretical",
 "id": "117bc748f574",
-"x": "20193c8177dc"
+"x": "20193c8177dc",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "11",
 "t": "The relationship between democracy and public freedoms: Guarantees and regulation of rights and freedoms in a democratic system.",
 "k": "theoretical",
 "id": "b714435394dd",
-"x": "fb4029bdd406"
+"x": "fb4029bdd406",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "12",
 "t": "Media and Democracy: Comparative Democratic Systems",
 "k": "theoretical",
 "id": "53b568a3418e",
-"x": "7daa0136f00c"
+"x": "7daa0136f00c",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "13",
 "t": "Democracy in the developing world: challenges and practical models",
 "k": "theoretical",
 "id": "2833104334d4",
-"x": "c35f12855b86"
+"x": "c35f12855b86",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "14",
 "t": "Digital transformation in democratic practice (digital democracy): The democratic experience in Iraq after 2003.",
 "k": "theoretical",
 "id": "462f8fc70f4c",
-"x": "ee5f1cdd0ffb"
+"x": "ee5f1cdd0ffb",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "15",
@@ -1216,6 +1244,12 @@
 "k": "theoretical",
 "id": "b41d7b6b5eed",
 "x": "f9d464a8c3fe"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -1236,35 +1270,55 @@
 "t": "present simple tense/ questions & negatives",
 "k": "theoretical",
 "id": "ad3824302a02",
-"x": "fd23b55ef7db"
+"x": "fd23b55ef7db",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "2",
 "t": "present simple tense / medical text",
 "k": "theoretical",
 "id": "b48934b58c40",
-"x": "165b6cb12948"
+"x": "165b6cb12948",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "3",
 "t": "past simple tense / what time is it?",
 "k": "theoretical",
 "id": "43dbd8ca0ad4",
-"x": "e841990411a9"
+"x": "e841990411a9",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "4",
 "t": "some important verbs with the past and past participle forms / medical text",
 "k": "theoretical",
 "id": "30e87645e405",
-"x": "7e176b9ca4f6"
+"x": "7e176b9ca4f6",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "5",
 "t": "parts of speech / medical terms",
 "k": "theoretical",
 "id": "ed394e1e5e32",
-"x": "18994a7b1770"
+"x": "18994a7b1770",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "6",
@@ -1285,7 +1339,11 @@
 "t": "present continuous tense",
 "k": "theoretical",
 "id": "cb432e3c2226",
-"x": "78006327317e"
+"x": "78006327317e",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "10",
@@ -1299,14 +1357,22 @@
 "t": "future tense / going to / will",
 "k": "theoretical",
 "id": "90fafac2efa7",
-"x": "4524bcad46ec"
+"x": "4524bcad46ec",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "12",
 "t": "some important verbs with the past and past participle forms",
 "k": "theoretical",
 "id": "2e712b465123",
-"x": "26aafc9f8acd"
+"x": "26aafc9f8acd",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "13",
@@ -1328,6 +1394,12 @@
 "k": "theoretical",
 "id": "827982044b99",
 "x": "af1012a179d7"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -2118,14 +2190,22 @@
 "t": "علامات الترقيم",
 "k": "theoretical",
 "id": "e77b56171ec0",
-"x": "9b67a2eb54b7"
+"x": "9b67a2eb54b7",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "9",
 "t": "كتابة الهمزة",
 "k": "theoretical",
 "id": "82dfc2502f76",
-"x": "bf6f8487bafd"
+"x": "bf6f8487bafd",
+"L": [
+"arabic",
+0
+]
 },
 {
 "w": "10",
@@ -2168,6 +2248,12 @@
 "k": "theoretical",
 "id": "087dee62a1d8",
 "x": "3f80981e1675"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -3518,7 +3604,11 @@
 "t": "Present simple tense",
 "k": "theoretical",
 "id": "808a75f79573",
-"x": "52c81e9d4553"
+"x": "52c81e9d4553",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "2",
@@ -3546,14 +3636,22 @@
 "t": "Some important verbs with its past and past participle forms",
 "k": "theoretical",
 "id": "876ae1747261",
-"x": "d225b01eb53d"
+"x": "d225b01eb53d",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "6",
 "t": "Past simple tense",
 "k": "theoretical",
 "id": "2d639093bac4",
-"x": "1672a26af4ae"
+"x": "1672a26af4ae",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "8",
@@ -3567,7 +3665,11 @@
 "t": "Present continous tense",
 "k": "theoretical",
 "id": "d644666720e4",
-"x": "e015d76e54d7"
+"x": "e015d76e54d7",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "10",
@@ -3581,21 +3683,33 @@
 "t": "Some important verbs with its past and past participle forms",
 "k": "theoretical",
 "id": "6864cdb27456",
-"x": "3d4002c3e39c"
+"x": "3d4002c3e39c",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "12",
 "t": "Present perfect tense",
 "k": "theoretical",
 "id": "9dd8b46b1480",
-"x": "50690dea3be6"
+"x": "50690dea3be6",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "13",
 "t": "Countable and uncountable nouns",
 "k": "theoretical",
 "id": "2ad69c30daef",
-"x": "535ffa85d0ac"
+"x": "535ffa85d0ac",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "14",
@@ -3610,6 +3724,12 @@
 "k": "theoretical",
 "id": "d1e3117f659d",
 "x": "0c2b5caeb26e"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -3819,35 +3939,55 @@
 "t": "Classification of Clinical Variables, Tabulation, and Graphical Representation of Hemodialysis Data",
 "k": "practical",
 "id": "4f33b73100d9",
-"x": "4b8d5fc05123"
+"x": "4b8d5fc05123",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "2",
 "t": "Summation notations, frequency distributions, and constructing clinical data tables.",
 "k": "theoretical",
 "id": "726a70f22d3f",
-"x": "3a0834e5e849"
+"x": "3a0834e5e849",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "2",
 "t": "Measures of Central Tendency and Dispersion in Renal Function Tests",
 "k": "practical",
 "id": "80ba4ce262ba",
-"x": "419d176bcab7"
+"x": "419d176bcab7",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "3",
 "t": "Linear Correlation, Time-Series Analysis, and Diagnostic Test Probabilities",
 "k": "practical",
 "id": "8ecbbda5c668",
-"x": "8d747e61015d"
+"x": "8d747e61015d",
+"L": [
+"prob-stats-eng",
+6
+]
 },
 {
 "w": "3",
 "t": "Histograms, bar charts, pie charts, frequency polygons, and visual data interpretation.",
 "k": "theoretical",
 "id": "db632fa1c4eb",
-"x": "7aa0a0c1e203"
+"x": "7aa0a0c1e203",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "4",
@@ -3868,7 +4008,11 @@
 "t": "Range, interquartile range, variance, and measuring variability in biological samples.",
 "k": "theoretical",
 "id": "0c567b36ab0d",
-"x": "4db822e85cfd"
+"x": "4db822e85cfd",
+"L": [
+"prob-stats-eng",
+0
+]
 },
 {
 "w": "5",
@@ -3882,7 +4026,11 @@
 "t": "Constructing and Interpreting Pie Charts, Bar Charts, and Frequency Polygons in Clinical Audits",
 "k": "practical",
 "id": "052f5e0f4d9a",
-"x": "2f64a896a585"
+"x": "2f64a896a585",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "6",
@@ -3910,7 +4058,11 @@
 "t": "Linear correlation, Pearson’s correlation coefficient, and assessing associations between clinical variables.",
 "k": "theoretical",
 "id": "847bfae03591",
-"x": "bd621aabe6a3"
+"x": "bd621aabe6a3",
+"L": [
+"prob-stats-eng",
+6
+]
 },
 {
 "w": "8",
@@ -3952,7 +4104,11 @@
 "t": "Basic probability rules, conditional probability, and diagnostic test sensitivity/specificity concepts.",
 "k": "theoretical",
 "id": "4058cd69b0bc",
-"x": "19df8a02aa87"
+"x": "19df8a02aa87",
+"L": [
+"prob-stats-eng",
+2
+]
 },
 {
 "w": "12",
@@ -3981,6 +4137,12 @@
 "k": "theoretical",
 "id": "693b1adc808f",
 "x": "87292193f7ae"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 },
@@ -4883,7 +5045,11 @@
 "t": "كتابة التاء المربوطة والمبسوطة",
 "k": "theoretical",
 "id": "420a7c8253a0",
-"x": "739352850372"
+"x": "739352850372",
+"L": [
+"arabic",
+1
+]
 },
 {
 "w": "8",
@@ -4904,7 +5070,11 @@
 "t": "العدد",
 "k": "theoretical",
 "id": "1f167f676d3a",
-"x": "65fcb1318134"
+"x": "65fcb1318134",
+"L": [
+"arabic",
+2
+]
 },
 {
 "w": "11",
@@ -4940,6 +5110,12 @@
 "k": "theoretical",
 "id": "cb7d72197dbd",
 "x": "e0500212c511"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -6136,7 +6312,11 @@
 "t": "Future simple tense",
 "k": "theoretical",
 "id": "ad766b1ca238",
-"x": "e370e91d76c9"
+"x": "e370e91d76c9",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "2",
@@ -6150,7 +6330,11 @@
 "t": "writing and listening general paragraph",
 "k": "theoretical",
 "id": "da481f819166",
-"x": "f3e429802a76"
+"x": "f3e429802a76",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "4",
@@ -6164,7 +6348,11 @@
 "t": "some important verbs with its past and past participle form",
 "k": "theoretical",
 "id": "492d3166db4b",
-"x": "d0dceb9d1d55"
+"x": "d0dceb9d1d55",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "6",
@@ -6178,7 +6366,11 @@
 "t": "present continuous tense",
 "k": "theoretical",
 "id": "2c6dc353feb8",
-"x": "9261e7720c07"
+"x": "9261e7720c07",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "9",
@@ -6192,7 +6384,11 @@
 "t": "some important verbs with its past and past participle form",
 "k": "theoretical",
 "id": "91c78012bc6b",
-"x": "f2460ba01f8c"
+"x": "f2460ba01f8c",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "11",
@@ -6206,7 +6402,11 @@
 "t": "present perfect tense",
 "k": "theoretical",
 "id": "06ee48f3023a",
-"x": "b90510201a0a"
+"x": "b90510201a0a",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "13",
@@ -6228,6 +6428,12 @@
 "k": "theoretical",
 "id": "1e5c1a53def0",
 "x": "b6426bb0390d"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -6437,14 +6643,22 @@
 "t": "Objectives, Definitions and Principles of Occupational Safety and Occupational Health",
 "k": "theoretical",
 "id": "f2548aa2e6aa",
-"x": "46fae796f052"
+"x": "46fae796f052",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "3",
 "t": "Physical and Chemical Hazards",
 "k": "theoretical",
 "id": "fb868834b2bc",
-"x": "3cf23afe1f4e"
+"x": "3cf23afe1f4e",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "4",
@@ -6458,7 +6672,11 @@
 "t": "Ergonomic Hazards",
 "k": "theoretical",
 "id": "6ea29d54b485",
-"x": "75b98343fa08"
+"x": "75b98343fa08",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "6",
@@ -6472,7 +6690,11 @@
 "t": "National Policy on Occupational Safety and Governmental Health Duties",
 "k": "theoretical",
 "id": "4a029742bddb",
-"x": "97ddb79fde62"
+"x": "97ddb79fde62",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "9",
@@ -6523,6 +6745,12 @@
 "id": "62dab57cfe79",
 "x": "a44ad4735b16"
 }
+],
+"lessons": [
+{
+"id": "engineering-ethics",
+"title": "المشروع الهندسي وأخلاقيات المهنة"
+}
 ]
 },
 {
@@ -6542,21 +6770,33 @@
 "t": "Parts of speech in English",
 "k": "theoretical",
 "id": "0053607702d4",
-"x": "29356dd857e0"
+"x": "29356dd857e0",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "2",
 "t": "Closed class of parts of speech",
 "k": "theoretical",
 "id": "fcbe0e76b265",
-"x": "ed52e7e023a0"
+"x": "ed52e7e023a0",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "3",
 "t": "Opened class of parts of speech",
 "k": "theoretical",
 "id": "35b4fa913a94",
-"x": "4c4b0c2f1d2e"
+"x": "4c4b0c2f1d2e",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "4",
@@ -6584,21 +6824,33 @@
 "t": "Conditional sentences",
 "k": "theoretical",
 "id": "69a44f19371a",
-"x": "f08eef3dbf47"
+"x": "f08eef3dbf47",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "9",
 "t": "Zero and First conditional sentences",
 "k": "theoretical",
 "id": "a213840aeff9",
-"x": "5d46af718e7f"
+"x": "5d46af718e7f",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "10",
 "t": "Second and third conditional sentences",
 "k": "theoretical",
 "id": "7aea2fd87658",
-"x": "d96088a795c9"
+"x": "d96088a795c9",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "11",
@@ -6619,7 +6871,11 @@
 "t": "Some important verbs with apst and past participle forms",
 "k": "theoretical",
 "id": "6b3c06023e40",
-"x": "ec8cca389324"
+"x": "ec8cca389324",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "14",
@@ -6634,6 +6890,12 @@
 "k": "theoretical",
 "id": "f1ec73357053",
 "x": "41585f029e2e"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 }

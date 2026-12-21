@@ -928,49 +928,77 @@
 "t": "Historical concepts of the emergence and foundations of democracy, and the development of democracy in the modern era and its interrelationships.",
 "k": "theoretical",
 "id": "ea8378c15626",
-"x": "e7d79aabb746"
+"x": "e7d79aabb746",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "9",
 "t": "Democracy in the 20th Century: Between Inclusiveness and Global Expansion Patterns of Democracy and Their Evolution in Contemporary Contexts",
 "k": "theoretical",
 "id": "945389ef814f",
-"x": "1c75b7bd53a0"
+"x": "1c75b7bd53a0",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "10",
 "t": "Peace and democracy. Separation of powers and principles of democratic governance.",
 "k": "theoretical",
 "id": "9d6babce3477",
-"x": "371d0a9f7e6e"
+"x": "371d0a9f7e6e",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "11",
 "t": "The relationship between democracy and public freedoms: Guarantees and regulation of rights and freedoms in a democratic system.",
 "k": "theoretical",
 "id": "492b887daf87",
-"x": "1aa3fdd6eec7"
+"x": "1aa3fdd6eec7",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "12",
 "t": "Media and Democracy: Comparative Democratic Systems",
 "k": "theoretical",
 "id": "cf4385b2d988",
-"x": "00216f21ecac"
+"x": "00216f21ecac",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "13",
 "t": "Democracy in the developing world: challenges and practical models",
 "k": "theoretical",
 "id": "0a11cf4b3052",
-"x": "2268e18e520e"
+"x": "2268e18e520e",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "14",
 "t": "Digital transformation in democratic practice (digital democracy): The democratic experience in Iraq after 2003.",
 "k": "theoretical",
 "id": "4d90ff45dbe0",
-"x": "2fefa06bff3b"
+"x": "2fefa06bff3b",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "15",
@@ -978,6 +1006,12 @@
 "k": "theoretical",
 "id": "baf110cd1a74",
 "x": "c9a19cafc47d"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -1698,14 +1732,22 @@
 "t": "علامات الترقيم",
 "k": "theoretical",
 "id": "5e881932a5de",
-"x": "a54cc5356c3f"
+"x": "a54cc5356c3f",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "9",
 "t": "كتابة الهمزة",
 "k": "theoretical",
 "id": "969abdf26c2c",
-"x": "e31e45d216fe"
+"x": "e31e45d216fe",
+"L": [
+"arabic",
+0
+]
 },
 {
 "w": "10",
@@ -1748,6 +1790,12 @@
 "k": "theoretical",
 "id": "e0de9a45f54a",
 "x": "a8b8810c088e"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -4491,7 +4539,11 @@
 "t": "كتابة التاء المربوطة والمبسوطة",
 "k": "theoretical",
 "id": "97f959a2686f",
-"x": "1db57f01eb73"
+"x": "1db57f01eb73",
+"L": [
+"arabic",
+1
+]
 },
 {
 "w": "8",
@@ -4512,7 +4564,11 @@
 "t": "العدد",
 "k": "theoretical",
 "id": "01b512477361",
-"x": "e361d1b72ad7"
+"x": "e361d1b72ad7",
+"L": [
+"arabic",
+2
+]
 },
 {
 "w": "11",
@@ -4548,6 +4604,12 @@
 "k": "theoretical",
 "id": "00ffb9e5ecc8",
 "x": "502558a95862"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -5548,7 +5610,11 @@
 "t": "Constructing Histograms, Bar Charts, Pie Charts, and Frequency Polygons",
 "k": "theoretical",
 "id": "b719d695670d",
-"x": "da3b89f573f6"
+"x": "da3b89f573f6",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "6",
@@ -5590,7 +5656,11 @@
 "t": "Applying Normal Distribution to Laboratory Test Measurements",
 "k": "theoretical",
 "id": "f6b6b8e1b454",
-"x": "0af8fc71d1ac"
+"x": "0af8fc71d1ac",
+"L": [
+"prob-stats-eng",
+5
+]
 },
 {
 "w": "13",
@@ -5612,6 +5682,12 @@
 "k": "theoretical",
 "id": "9511dee756b7",
 "x": "67dc448e8e78"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 },

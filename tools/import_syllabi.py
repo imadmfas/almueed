@@ -44,6 +44,13 @@ MAP = {
     "Department of Law": "القانون",
     "Department of Medical Equipment Technology Engineering": "هندسة تقنيات الأجهزة الطبية",
     "Department of Nursing": "التمريض",
+    "Department of Artificial Kidney Techniques": "تقنيات الكلية الصناعية",
+    "Department of Medical Laboratory Techniques": "تقنيات المختبرات الطبية",
+    "Department of Computer Technology Engineering - Networks": "هندسة تقنيات الحاسوب - الشبكات",
+    "College of Dentistry": "كلية طب الأسنان",
+    "Department of Dentistry": "طب الأسنان",
+    "College of Pharmacy": "كلية الصيدلة",
+    "Department of Pharmacy": "الصيدلة",
 }
 import argparse, gzip
 _ap = argparse.ArgumentParser()

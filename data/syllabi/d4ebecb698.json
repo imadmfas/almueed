@@ -560,70 +560,110 @@
 "t": "Inverse of matrix, absolute value, polynomials, grammar rules for solving systems of equations",
 "k": "theoretical",
 "id": "d0e9c76d6e7a",
-"x": "acbf86c0bebc"
+"x": "acbf86c0bebc",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "3",
 "t": "Functions: definition, domain, and range",
 "k": "theoretical",
 "id": "7ca7b988f9ac",
-"x": "aa20567266b8"
+"x": "aa20567266b8",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "4",
 "t": "Graphing functions",
 "k": "theoretical",
 "id": "b022acf796a4",
-"x": "687841a418a7"
+"x": "687841a418a7",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "5",
 "t": "Limits: definition, theorems, and types",
 "k": "theoretical",
 "id": "373826f1ef8e",
-"x": "118f6e10c7f3"
+"x": "118f6e10c7f3",
+"L": [
+"eng-math1",
+1
+]
 },
 {
 "w": "6",
 "t": "Limits at infinity, sandwich theorem, continuous functions, Derivatives: definitions, rules, trigonometric, inverse trig, log, and exponential derivatives",
 "k": "theoretical",
 "id": "eb16bb5c7fc7",
-"x": "552e902ee83e"
+"x": "552e902ee83e",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "8",
 "t": "Hyperbolic and inverse hyperbolic function derivatives",
 "k": "theoretical",
 "id": "1c33b7eaafe9",
-"x": "19eb422cbd4a"
+"x": "19eb422cbd4a",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "9",
 "t": "The definite and indefinite integration",
 "k": "theoretical",
 "id": "d2d310ed3dee",
-"x": "29dd7c1451a3"
+"x": "29dd7c1451a3",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "10",
 "t": "Integration of trigonometric Functions. Integration of inverse trigonometric functions.",
 "k": "theoretical",
 "id": "2ef28c5dda47",
-"x": "8b0c7175a47f"
+"x": "8b0c7175a47f",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "11",
 "t": "Integration of exponential and logarithmic functions. Methods of integration.",
 "k": "theoretical",
 "id": "9dac4108a516",
-"x": "904b9e21d3b0"
+"x": "904b9e21d3b0",
+"L": [
+"eng-math1",
+3
+]
 },
 {
 "w": "12",
 "t": "Integration by parts. Applications of integral",
 "k": "theoretical",
 "id": "142542d402c1",
-"x": "b6df142b6425"
+"x": "b6df142b6425",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "13",
@@ -637,7 +677,11 @@
 "t": "Inverse of square matrix by determinants Solving linear system equations using the inverse of the coefficient matrix and Cramer’s rule",
 "k": "theoretical",
 "id": "e61a4acf341c",
-"x": "044c5037ce0d"
+"x": "044c5037ce0d",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "15",
@@ -645,6 +689,12 @@
 "k": "theoretical",
 "id": "af8b5e686e77",
 "x": "b8f7186f83c4"
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
 }
 ]
 },
@@ -757,6 +807,12 @@
 "k": "theoretical",
 "id": "ebd7b493fa9b",
 "x": "bfb06f887b6b"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -1330,42 +1386,66 @@
 "t": "Plane trusses: method of joints; zero-force members",
 "k": "theoretical",
 "id": "1daaf8e6b7a9",
-"x": "2009ef3fc953"
+"x": "2009ef3fc953",
+"L": [
+"engineering-mechanics",
+4
+]
 },
 {
 "w": "10",
 "t": "Method of sections; frames and machines",
 "k": "theoretical",
 "id": "fe0a004b57f4",
-"x": "259d6424775f"
+"x": "259d6424775f",
+"L": [
+"engineering-mechanics",
+4
+]
 },
 {
 "w": "11",
 "t": "Friction: laws of dry friction, angle of friction, inclined planes, wedges and belt friction",
 "k": "theoretical",
 "id": "1e65d838b5bc",
-"x": "92ec185bd3c3"
+"x": "92ec185bd3c3",
+"L": [
+"engineering-mechanics",
+6
+]
 },
 {
 "w": "12",
 "t": "Centre of gravity and centroids of lines and areas by integration",
 "k": "theoretical",
 "id": "e7347e7d3764",
-"x": "8e9a5dcacf8c"
+"x": "8e9a5dcacf8c",
+"L": [
+"engineering-mechanics",
+7
+]
 },
 {
 "w": "13",
 "t": "Centroids of composite areas; applications to stability of medical equipment",
 "k": "theoretical",
 "id": "2817ef802b62",
-"x": "b61193657e9d"
+"x": "b61193657e9d",
+"L": [
+"engineering-mechanics",
+7
+]
 },
 {
 "w": "14",
 "t": "Area moment of inertia, radius of gyration, parallel-axis theorem, composite areas",
 "k": "theoretical",
 "id": "98dc8f61ae53",
-"x": "1113af343c0c"
+"x": "1113af343c0c",
+"L": [
+"engineering-mechanics",
+8
+]
 },
 {
 "w": "15",
@@ -1373,6 +1453,12 @@
 "k": "theoretical",
 "id": "882bf9934bed",
 "x": "084d136291a9"
+}
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
 }
 ]
 },
@@ -1865,14 +1951,22 @@
 "t": "مهارات لغوية علامات الترقيم",
 "k": "theoretical",
 "id": "c8cf549ad123",
-"x": "81ac7c63ec2f"
+"x": "81ac7c63ec2f",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "9",
 "t": "احكام كتابة الهمزة",
 "k": "theoretical",
 "id": "9c8fd1035dfe",
-"x": "dca1cb3c451e"
+"x": "dca1cb3c451e",
+"L": [
+"arabic",
+0
+]
 },
 {
 "w": "10",
@@ -1915,6 +2009,12 @@
 "k": "theoretical",
 "id": "eb9c772532cc",
 "x": "743b27bd6761"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -3064,6 +3164,12 @@
 "id": "011fd765e277",
 "x": "65b96e8706d8"
 }
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
+}
 ]
 },
 {
@@ -4169,7 +4275,11 @@
 "t": "Vector analysis: operations on vectors, unit vectors, orthogonality, dot and cross products, applications",
 "k": "theoretical",
 "id": "07c7cfef961e",
-"x": "15c511bc2311"
+"x": "15c511bc2311",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "2",
@@ -4204,7 +4314,11 @@
 "t": "Laplace transform: definition, properties and inverse transform",
 "k": "theoretical",
 "id": "1d0236760510",
-"x": "aa99d5162e5b"
+"x": "aa99d5162e5b",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "8",
@@ -4262,6 +4376,12 @@
 "id": "ef6d49f613f7",
 "x": "3bc52c6c0616"
 }
+],
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+}
 ]
 },
 {
@@ -4316,7 +4436,11 @@
 "t": "كتابة التاء",
 "k": "theoretical",
 "id": "65346154f89d",
-"x": "99db4e87332a"
+"x": "99db4e87332a",
+"L": [
+"arabic",
+1
+]
 },
 {
 "w": "8",
@@ -4337,7 +4461,11 @@
 "t": "العدد",
 "k": "theoretical",
 "id": "f07519285d9d",
-"x": "e873b0876fde"
+"x": "e873b0876fde",
+"L": [
+"arabic",
+2
+]
 },
 {
 "w": "11",
@@ -4373,6 +4501,12 @@
 "k": "theoretical",
 "id": "212826cb501d",
 "x": "63017f433e55"
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -4596,14 +4730,22 @@
 "t": "Basic Grammar and Sentence Structure in Scientific Writing",
 "k": "theoretical",
 "id": "645467b4bd26",
-"x": "e206105d42c4"
+"x": "e206105d42c4",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "5",
 "t": "Techniques for Reading and Understanding Research Papers",
 "k": "theoretical",
 "id": "47475ce139a0",
-"x": "a1ed7546bb54"
+"x": "a1ed7546bb54",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "6",
@@ -4631,7 +4773,11 @@
 "t": "Writing and Responding to Scientific Correspondence (Emails, Letters)",
 "k": "theoretical",
 "id": "3d7a5551250c",
-"x": "72ddb7f1ff7c"
+"x": "72ddb7f1ff7c",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "11",
@@ -4645,7 +4791,11 @@
 "t": "Writing Research Proposals",
 "k": "theoretical",
 "id": "85236fdd96b6",
-"x": "0349eec14530"
+"x": "0349eec14530",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "13",
@@ -4667,6 +4817,12 @@
 "k": "theoretical",
 "id": "b5ef4e5567dc",
 "x": "b87010da3854"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -6337,7 +6493,11 @@
 "t": "Patient safety concepts and strategies ft Quality improvement methodologies ft Patient safety concepts and strategies ft Quality improvement methodologies ft Healthcare analytics and data management",
 "k": "theoretical",
 "id": "fb727064657e",
-"x": "72eff6efa840"
+"x": "72eff6efa840",
+"L": [
+"engineering-ethics",
+5
+]
 },
 {
 "w": "9",
@@ -6387,6 +6547,12 @@
 "k": "theoretical",
 "id": "7adaf085d9e7",
 "x": "f20af6859fc5"
+}
+],
+"lessons": [
+{
+"id": "engineering-ethics",
+"title": "المشروع الهندسي وأخلاقيات المهنة"
 }
 ]
 },
