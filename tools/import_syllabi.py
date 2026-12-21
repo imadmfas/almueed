@@ -23,6 +23,27 @@ MAP = {
     # لا يذكر دليل القبول أقسام كلية الرافدين الجامعة؛ هذه ترجمة عرض حتى يرد الاسم الرسمي
     "College of Engineering and Engineering Techniques": "كلية الهندسة والتقنيات الهندسية",
     "Mechanical Power Techniques Engineering": "هندسة تقنيات ميكانيك القوى",
+    # كلية الحدباء الجامعة: وثائقها بالإنكليزية؛ ترجمة عرض للكليات والأقسام
+    "College of Administration and Economics": "كلية الإدارة والاقتصاد",
+    "College of Health and Medical Techniques": "كلية التقنيات الصحية والطبية",
+    "College of Engineering": "كلية الهندسة",
+    "College of Computer Science": "كلية علوم الحاسوب",
+    "College of Technical Engineering": "كلية الهندسة التقنية",
+    "College of Arts": "كلية الآداب",
+    "College of Law": "كلية القانون",
+    "College of Nursing": "كلية التمريض",
+    "Department of Accounting": "المحاسبة",
+    "Department of Anesthesia Techniques": "تقنيات التخدير",
+    "Department of Architectural Engineering": "الهندسة المعمارية",
+    "Department of Business Administration": "إدارة الأعمال",
+    "Department of Civil engineering": "الهندسة المدنية",
+    "Department of Computer Science": "علوم الحاسوب",
+    "Department of Computer Technology Engineering - Electronics": "هندسة تقنيات الحاسوب - الإلكترونيات",
+    "Department of English": "اللغة الإنكليزية",
+    "Department of Financial and Banking Sciences": "العلوم المالية والمصرفية",
+    "Department of Law": "القانون",
+    "Department of Medical Equipment Technology Engineering": "هندسة تقنيات الأجهزة الطبية",
+    "Department of Nursing": "التمريض",
 }
 import argparse, gzip
 _ap = argparse.ArgumentParser()

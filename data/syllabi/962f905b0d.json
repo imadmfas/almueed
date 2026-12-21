@@ -1,11 +1,11 @@
 {
 "id": "962f905b0d",
 "alias": [
-"f542bd072f"
+"fffff8128d"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Engineering",
-"department": "Department of Civil engineering",
+"college": "كلية الهندسة",
+"department": "الهندسة المدنية",
 "year": "2026-2027",
 "courses": [
 {
@@ -46,49 +46,77 @@
 "t": "Pencil grades, standard line types, line quality, and applications of visible, hidden, centre, and construction lines.",
 "k": "theoretical",
 "id": "e3aad1935321",
-"x": "6e77e803d596"
+"x": "6e77e803d596",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "3",
 "t": "Engineering lettering; basic lettering styles, size, spacing, and presentation of notes on drawing sheets; introduction to dimensioning.",
 "k": "theoretical",
 "id": "b9b0d1c70e33",
-"x": "c1d38b2045a2"
+"x": "c1d38b2045a2",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "3",
 "t": "Lettering and basic dimensioning exercises; preparation of a neat and correctly labelled drawing sheet.",
 "k": "practical",
 "id": "f0d8bf513b8a",
-"x": "a42c5234037a"
+"x": "a42c5234037a",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "4",
 "t": "Geometrical drawing: construction of parallel and perpendicular lines, angles, and division of lines into equal parts.",
 "k": "theoretical",
 "id": "e9476ccbc5b0",
-"x": "a108ce1e2a5f"
+"x": "a108ce1e2a5f",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "4",
 "t": "Practical construction of parallel and perpendicular lines, angles, and divided lines; submission of classwork.",
 "k": "practical",
 "id": "f910323689c9",
-"x": "02396749b17e"
+"x": "02396749b17e",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "5",
 "t": "Geometric construction exercises involving triangles, polygons, and circles using drawing instruments.",
 "k": "practical",
 "id": "1ecd5cc5adca",
-"x": "2f126a6c4ea1"
+"x": "2f126a6c4ea1",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "5",
 "t": "Construction of basic geometric figures: triangles, polygons, circles, and related geometric constructions using drawing instruments.",
 "k": "theoretical",
 "id": "d2a1afafb29c",
-"x": "f6597770a781"
+"x": "f6597770a781",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "6",
@@ -123,14 +151,22 @@
 "t": "Introduction to projection: projection principles, projection planes, projectors, and orthographic projection.",
 "k": "theoretical",
 "id": "1c465dcdd2d2",
-"x": "be6bc9cb0994"
+"x": "be6bc9cb0994",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "8",
 "t": "Practical exercises on the principles of orthographic projection and the arrangement of principal views.",
 "k": "practical",
 "id": "4733717302bc",
-"x": "4782420e5d09"
+"x": "4782420e5d09",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "9",
@@ -144,21 +180,33 @@
 "t": "Orthographic projection methods; first-angle and third-angle projection and arrangement of principal views.",
 "k": "theoretical",
 "id": "6a2868d6fad4",
-"x": "5f1e81dc1005"
+"x": "5f1e81dc1005",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "10",
 "t": "Projection exercises involving cylinders and objects with inclined surfaces; checking, correction, and submission of drawing sheets.",
 "k": "practical",
 "id": "522307f9d5cd",
-"x": "12c3b11bd9fc"
+"x": "12c3b11bd9fc",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "10",
 "t": "Orthographic projection using parallel projectors perpendicular to the projection plane; selection and alignment of views.",
 "k": "theoretical",
 "id": "fa0b3a81cc28",
-"x": "d6b4daeb0f0b"
+"x": "d6b4daeb0f0b",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "11",
@@ -172,21 +220,33 @@
 "t": "Projection and representation of surfaces; interpretation of surface details and projected views.",
 "k": "theoretical",
 "id": "8a186a4b0b39",
-"x": "e32e55a168e7"
+"x": "e32e55a168e7",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "13",
 "t": "Orthographic projection of cylinders and other basic geometric objects.",
 "k": "theoretical",
 "id": "06836cfe4e03",
-"x": "3b0cd1d469cd"
+"x": "3b0cd1d469cd",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "14",
 "t": "Projection of objects with inclined surfaces; completion and interpretation of related views.",
 "k": "theoretical",
 "id": "8563cf44ac6e",
-"x": "63aef0f2dc5c"
+"x": "63aef0f2dc5c",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "15",
@@ -194,6 +254,12 @@
 "k": "theoretical",
 "id": "1e23a2a592a8",
 "x": "6839ad735af2"
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -221,63 +287,99 @@
 "t": "Definition of engineering geology",
 "k": "theoretical",
 "id": "357fa6f79d2b",
-"x": "a5f0c344c0d5"
+"x": "a5f0c344c0d5",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "2",
 "t": "Types and properties of minerals",
 "k": "practical",
 "id": "6f00b9a1e34b",
-"x": "6e0e6b8a5844"
+"x": "6e0e6b8a5844",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "2",
 "t": "Definition of engineering geology The relationship between geology and civil engineering",
 "k": "theoretical",
 "id": "77f4b858468f",
-"x": "e052cf1216a0"
+"x": "e052cf1216a0",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "3",
 "t": "Definition of natural minerals and their engineering properties Clay Mineralogy",
 "k": "theoretical",
 "id": "a30dd0d1187c",
-"x": "d59e2fb7adfd"
+"x": "d59e2fb7adfd",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "3",
 "t": "Study of the types and composition of igneous rocks",
 "k": "practical",
 "id": "c2d31680456f",
-"x": "77ad2d0edf56"
+"x": "77ad2d0edf56",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "4",
 "t": "Study of the types and composition of metamorphic rocks",
 "k": "practical",
 "id": "2104e13d4f62",
-"x": "de237367ee8a"
+"x": "de237367ee8a",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "4",
 "t": "Introduction to rocks and their types in the Earth's crust Definition of sedimentary, igneous, and metamorphic rocks, their types, and geological characteristics",
 "k": "theoretical",
 "id": "cf6db2e55754",
-"x": "9ae65ed6fccc"
+"x": "9ae65ed6fccc",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "5",
 "t": "Study of the types and composition of sedimentary rocks",
 "k": "practical",
 "id": "77fdeb679b9b",
-"x": "078eb6c39e4d"
+"x": "078eb6c39e4d",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "5",
 "t": "Introduction to rocks and their types in the Earth's crust Definition of sedimentary, igneous, and metamorphic rocks, their types, and geological characteristics",
 "k": "theoretical",
 "id": "cec02e4a0736",
-"x": "717a24acb811"
+"x": "717a24acb811",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "6",
@@ -291,7 +393,11 @@
 "t": "Weathering, erosion, and soil formation",
 "k": "theoretical",
 "id": "85af916364f7",
-"x": "f6d40f6df37e"
+"x": "f6d40f6df37e",
+"L": [
+"engineering-geology",
+3
+]
 },
 {
 "w": "7",
@@ -305,42 +411,66 @@
 "t": "Microscopic Examination of Rocks and Minerals (Petrographic Microscope) -",
 "k": "practical",
 "id": "d75f86a29679",
-"x": "d70df7c2a42a"
+"x": "d70df7c2a42a",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "8",
 "t": "Physical & Mechanical Testing of Rocks and Soil Mechanics (Compressive Strength, Water Absorption, Soil Gradation & Plasticity)",
 "k": "practical",
 "id": "358181a462ea",
-"x": "153bd4c9f477"
+"x": "153bd4c9f477",
+"L": [
+"engineering-geology",
+3
+]
 },
 {
 "w": "8",
 "t": "Engineering properties of rocks - physical and mechanical",
 "k": "theoretical",
 "id": "676d0dd9ee33",
-"x": "609d920825fa"
+"x": "609d920825fa",
+"L": [
+"engineering-geology",
+0
+]
 },
 {
 "w": "9",
 "t": "contour line drow Topographical and geological maps",
 "k": "practical",
 "id": "466715689abb",
-"x": "941f921d625b"
+"x": "941f921d625b",
+"L": [
+"engineering-geology",
+5
+]
 },
 {
 "w": "9",
 "t": "Topographical and geological maps and the purpose of their study",
 "k": "theoretical",
 "id": "662d57d6dc5a",
-"x": "e234ce390ae9"
+"x": "e234ce390ae9",
+"L": [
+"engineering-geology",
+5
+]
 },
 {
 "w": "10",
 "t": "Topographical and geological maps and the purpose of their study2",
 "k": "theoretical",
 "id": "111ad324222b",
-"x": "e625567392ca"
+"x": "e625567392ca",
+"L": [
+"engineering-geology",
+5
+]
 },
 {
 "w": "10",
@@ -384,6 +514,12 @@
 "id": "7f273f84bf82",
 "x": "75bda04262f1"
 }
+],
+"lessons": [
+{
+"id": "engineering-geology",
+"title": "الجيولوجيا الهندسية"
+}
 ]
 },
 {
@@ -403,49 +539,77 @@
 "t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU",
 "k": "theoretical",
 "id": "3339530d4bf5",
-"x": "033f993dacc3"
+"x": "033f993dacc3",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management",
 "k": "practical",
 "id": "e9427113c909",
-"x": "121be4e06291"
+"x": "121be4e06291",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
 "k": "practical",
 "id": "6ebdadd759a0",
-"x": "a21da9665e99"
+"x": "a21da9665e99",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "2",
 "t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types",
 "k": "theoretical",
 "id": "b3e083e7985b",
-"x": "445267cf3b19"
+"x": "445267cf3b19",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
 "t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
 "k": "practical",
 "id": "6a2e24f48cfd",
-"x": "fd62035e012c"
+"x": "fd62035e012c",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "3",
 "t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types)",
 "k": "theoretical",
 "id": "ef9cb639c3a2",
-"x": "5ee06b1ff17b"
+"x": "5ee06b1ff17b",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "4",
 "t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
 "k": "practical",
 "id": "553b9004985d",
-"x": "bb9b2e54c3db"
+"x": "bb9b2e54c3db",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
@@ -459,70 +623,110 @@
 "t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
 "k": "theoretical",
 "id": "77c18a6d257b",
-"x": "f2a3c0f47057"
+"x": "f2a3c0f47057",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",
 "t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
 "k": "practical",
 "id": "fb36e9dd5685",
-"x": "5422f7a989c2"
+"x": "5422f7a989c2",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas",
 "k": "practical",
 "id": "3738572513e9",
-"x": "a0a88b9689cf"
+"x": "a0a88b9689cf",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
 "k": "theoretical",
 "id": "92c95bb926dc",
-"x": "fee47d047797"
+"x": "fee47d047797",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
 "t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
 "k": "practical",
 "id": "43eb6e887b68",
-"x": "4b9acc74a888"
+"x": "4b9acc74a888",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
 "k": "practical",
 "id": "1f7529e22119",
-"x": "e4043d43f1cb"
+"x": "e4043d43f1cb",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers",
 "k": "theoretical",
 "id": "b46b6bbcd142",
-"x": "37cc347cf6f6"
+"x": "37cc347cf6f6",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
 "k": "theoretical",
 "id": "a07988409ceb",
-"x": "00a5acf39f4c"
+"x": "00a5acf39f4c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
 "k": "practical",
 "id": "c14a52cb7190",
-"x": "596cb48e2630"
+"x": "596cb48e2630",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
 "k": "theoretical",
 "id": "20bc231b3d95",
-"x": "2fb69848f065"
+"x": "2fb69848f065",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
@@ -536,28 +740,44 @@
 "t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
 "k": "theoretical",
 "id": "16403962993e",
-"x": "412a66328f25"
+"x": "412a66328f25",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology",
 "k": "theoretical",
 "id": "c74991a0b42a",
-"x": "585fcdacd465"
+"x": "585fcdacd465",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet",
 "k": "theoretical",
 "id": "2ac4127d98e7",
-"x": "c77ccf91e7ab"
+"x": "c77ccf91e7ab",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "14",
 "t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
 "k": "theoretical",
 "id": "648f5b858a34",
-"x": "60e4e74394d6"
+"x": "60e4e74394d6",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "15",
@@ -565,6 +785,12 @@
 "k": "theoretical",
 "id": "9b90f18fffe4",
 "x": "d7e5f36836cb"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -599,63 +825,101 @@
 "t": "Starting AutoCAD, exploring the interface, setting up the workspace, and using the command line.",
 "k": "practical",
 "id": "b20148a4319e",
-"x": "421f5dc51821"
+"x": "421f5dc51821",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "2",
 "t": "Introduction to Autodesk AutoCAD: concepts, applications, and its role in engineering and architectural drawing.",
 "k": "theoretical",
 "id": "f3b0a2b77c1b",
-"x": "d047707b2d3a"
+"x": "d047707b2d3a",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
 "t": "Practicing basic drawing commands: Line, Circle, Arc, Rectangle, and Polygon.",
 "k": "practical",
 "id": "1910d251019d",
-"x": "6b89c8a86468"
+"x": "6b89c8a86468",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
 "t": "AutoCAD User Interface: menus, toolbars, ribbon, workspace, command line, and drawing area.",
 "k": "theoretical",
 "id": "2341ef9503ed",
-"x": "d92230f8cb1f"
+"x": "d92230f8cb1f",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "4",
 "t": "Practicing modification commands: Move, Copy, Rotate, Mirror, Trim, Extend, and Offset.",
 "k": "practical",
 "id": "79625150077f",
-"x": "24f814029291"
+"x": "24f814029291",
+"L": [
+"engineering-drawing-autocad",
+3
+],
+"m": "auto"
 },
 {
 "w": "4",
 "t": "Basic Drawing Commands: Line, Circle, Arc, Rectangle, Polygon, and other geometric construction tools.",
 "k": "theoretical",
 "id": "c2edddd1a769",
-"x": "e2f1a347c894"
+"x": "e2f1a347c894",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "5",
 "t": "Creating simple 2D geometric drawings using drawing and modification commands.",
 "k": "practical",
 "id": "741f67e0da43",
-"x": "3964c9fb6202"
+"x": "3964c9fb6202",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "5",
 "t": "Modification Commands: Move, Copy, Rotate, Mirror, Trim, Extend, Offset, and Scale.",
 "k": "theoretical",
 "id": "a1dfe0cd5834",
-"x": "9c3f98a2ad0a"
+"x": "9c3f98a2ad0a",
+"L": [
+"engineering-drawing-autocad",
+3
+],
+"m": "auto"
 },
 {
 "w": "6",
 "t": "Drawing basic architectural floor plans using appropriate AutoCAD commands and drafting conventions.",
 "k": "practical",
 "id": "28a9118fc922",
-"x": "1f4412e32c37"
+"x": "1f4412e32c37",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "6",
@@ -669,21 +933,33 @@
 "t": "Applying layers, colors, line types, line weights, and dimension settings to architectural drawings.",
 "k": "practical",
 "id": "fad5626608c2",
-"x": "e4b34e2dbb6a"
+"x": "e4b34e2dbb6a",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "8",
 "t": "Midterm Practical Examination: Creating and modifying a 2D drawing using the commands and tools covered.",
 "k": "practical",
 "id": "9f16a56812b2",
-"x": "6a84757c72aa"
+"x": "6a84757c72aa",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "8",
 "t": "Layers and Dimensioning: layer properties, colors, line types, line weights, and dimension styles.",
 "k": "theoretical",
 "id": "b72c0f56f16b",
-"x": "ddb5eef021bd"
+"x": "ddb5eef021bd",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "9",
@@ -711,14 +987,22 @@
 "t": "Preparing a detailed floor plan of a small residential building or rest house. Adding dimensions, text, annotations, hatch patterns, symbols, and architectural details.",
 "k": "practical",
 "id": "9b5c59b23d66",
-"x": "9cdef92a8527"
+"x": "9cdef92a8527",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "11",
 "t": "Annotation and Detailing: text, dimensions, hatch patterns, symbols, and technical details.",
 "k": "theoretical",
 "id": "b44d4de80bce",
-"x": "52b977a3e7ae"
+"x": "52b977a3e7ae",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "12",
@@ -732,14 +1016,22 @@
 "t": "Drawing Presentation: layouts, viewports, UCS, drawing scales, and plotting procedures.",
 "k": "theoretical",
 "id": "517da7c6a731",
-"x": "775dff6f7275"
+"x": "775dff6f7275",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "14",
 "t": "Introduction to 3D Modeling: 3D coordinate systems, basic solids, and modeling concepts.",
 "k": "theoretical",
 "id": "0ea2a793398f",
-"x": "3a31a6e4d237"
+"x": "3a31a6e4d237",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "15",
@@ -747,6 +1039,12 @@
 "k": "theoretical",
 "id": "f4121fa84d3b",
 "x": "e94a5b6668aa"
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -767,28 +1065,44 @@
 "t": "Algorithms & Flowcharts: Understanding the concept of algorithms and how to represent them using flowcharts to solve problems step by step.",
 "k": "practical",
 "id": "91f4292304ca",
-"x": "3ed46f726ab0"
+"x": "3ed46f726ab0",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "1",
 "t": "Algorithms & Flowcharts: Understanding the concept of algorithms and how to represent them using flowcharts to solve problems step by step.",
 "k": "theoretical",
 "id": "cdd1e8243439",
-"x": "24acb9aa8f49"
+"x": "24acb9aa8f49",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "2",
 "t": "Basic Data Types in C++: Familiarizing with fundamental data types in C++ such as integers, floatingpoint numbers, characters, and booleans. Learning how to declare and use variables of these data types.",
 "k": "theoretical",
 "id": "433a7e38f106",
-"x": "da722b82c83f"
+"x": "da722b82c83f",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "2",
 "t": "Basic Data Types in C++: Familiarizing with fundamental data types in C++ such as integers, floating-point numbers, characters, and booleans. Learning how to declare and use variables of these data types.",
 "k": "practical",
 "id": "a96982179195",
-"x": "a44449dd375c"
+"x": "a44449dd375c",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "3",
@@ -809,42 +1123,66 @@
 "t": "if-else Statements: Implementing conditional statements using if-else constructs to make decisions based on specific conditions.",
 "k": "theoretical",
 "id": "9309ea35a5e2",
-"x": "130885f2514d"
+"x": "130885f2514d",
+"L": [
+"prog-cpp-essentials",
+4
+]
 },
 {
 "w": "4",
 "t": "If-else Statements: Implementing conditional statements using if-else constructs to make decisions based on specific conditions.",
 "k": "practical",
 "id": "9f42df1c5de7",
-"x": "7e6c64764cb4"
+"x": "7e6c64764cb4",
+"L": [
+"prog-cpp-essentials",
+4
+]
 },
 {
 "w": "5",
 "t": "Control Structures: Extending the knowledge of control structures beyond if-else statements.",
 "k": "theoretical",
 "id": "2728b002e833",
-"x": "ceebdcb25c06"
+"x": "ceebdcb25c06",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "5",
 "t": "Control Structures: Extending the knowledge of control structures beyond if-else statements.",
 "k": "practical",
 "id": "34cecd7ff3e8",
-"x": "5fd22384fdd3"
+"x": "5fd22384fdd3",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "6",
 "t": "Control Structures: Extending the knowledge of control structures using switch-case.",
 "k": "theoretical",
 "id": "7116c2685bbc",
-"x": "e4cfd4f1d949"
+"x": "e4cfd4f1d949",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "6",
 "t": "Control Structures: Extending the knowledge of control structures using switch-case.",
 "k": "practical",
 "id": "822c264b2ede",
-"x": "d89244380aa3"
+"x": "d89244380aa3",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "7",
@@ -858,77 +1196,121 @@
 "t": "Control Structures: Extending the knowledge of control structures beyond if-else statements.",
 "k": "practical",
 "id": "d677bef85819",
-"x": "4f5ca8074c93"
+"x": "4f5ca8074c93",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "8",
 "t": "Control Structures: Extending the knowledge of control structures using switch-case",
 "k": "practical",
 "id": "09937758b593",
-"x": "4af5911ed29e"
+"x": "4af5911ed29e",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "8",
 "t": "For Looping (Repetition) Structure: Understanding the for-loop structure to execute a block of code repeatedly for a specified number of iterations.",
 "k": "theoretical",
 "id": "5c1d5d358bf5",
-"x": "006c52b526ef"
+"x": "006c52b526ef",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "9",
 "t": "While/ do while Looping (Repetition) Structure: Understanding the while and do while loop structure to execute a block of code repeatedly for a specified number of iterations.",
 "k": "theoretical",
 "id": "5f82779727d9",
-"x": "922295926e0a"
+"x": "922295926e0a",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "9",
 "t": "For Looping (Repetition) Structure: Understanding the for loop structure to execute a block of code repeatedly for a specified number of iterations.",
 "k": "practical",
 "id": "7add51d547e7",
-"x": "4bcf1f1c7762"
+"x": "4bcf1f1c7762",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "10",
 "t": "While/ do while Looping (Repetition) Structure: Understanding the while and do while loop structure to execute a block of code repeatedly for a specified number of iterations.",
 "k": "practical",
 "id": "cb0f61ac4ab6",
-"x": "8fd0cec41aaa"
+"x": "8fd0cec41aaa",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "10",
 "t": "Functions: Learning how to define and use functions in C++ to organize and reuse code.",
 "k": "theoretical",
 "id": "f5426b03ad91",
-"x": "98708323e91c"
+"x": "98708323e91c",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "11",
 "t": "Functions: Understanding function declaration, definition, parameter passing, and return values.",
 "k": "theoretical",
 "id": "afc8c6b3c143",
-"x": "c5118bcd4c22"
+"x": "c5118bcd4c22",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "12",
 "t": "One dimensional Array: Working with arrays in C++, including one-dimensional arrays Learning how to declare, initialize, access, and manipulate array elements.",
 "k": "theoretical",
 "id": "525da70dd6b7",
-"x": "1d209eb22f6f"
+"x": "1d209eb22f6f",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "13",
 "t": "Multidimensional arrays: Working with arrays in C++, two- and multidimensional arrays. Learning how to declare, initialize, access, and manipulate array elements.",
 "k": "theoretical",
 "id": "6497b17da696",
-"x": "d0f4272a492b"
+"x": "d0f4272a492b",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "14",
 "t": "Arrays as Parameters to Functions: Passing arrays as arguments to functions, allowing for efficient manipulation and processing of array data within functions.",
 "k": "theoretical",
 "id": "8c35d573b809",
-"x": "2aa7e90072d7"
+"x": "2aa7e90072d7",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "15",
@@ -936,6 +1318,12 @@
 "k": "theoretical",
 "id": "e206f27bb36c",
 "x": "108151979135"
+}
+],
+"lessons": [
+{
+"id": "prog-cpp-essentials",
+"title": "أساسيات البرمجة بلغة C++‎"
 }
 ]
 },
@@ -1299,7 +1687,11 @@
 "t": "Constitutionality and cross-sections, noise",
 "k": "theoretical",
 "id": "e0a3ebfdfce8",
-"x": "e6e9b56bef39"
+"x": "e6e9b56bef39",
+"L": [
+"surveying",
+3
+]
 },
 {
 "w": "15",
@@ -1307,6 +1699,12 @@
 "k": "theoretical",
 "id": "e8270e3783c5",
 "x": "5392ae91c20d"
+}
+],
+"lessons": [
+{
+"id": "surveying",
+"title": "المساحة"
 }
 ]
 },
@@ -1502,21 +1900,33 @@
 "t": "Components of the Theodolite",
 "k": "theoretical",
 "id": "24641f187666",
-"x": "f0fe72393339"
+"x": "f0fe72393339",
+"L": [
+"surveying",
+5
+]
 },
 {
 "w": "1",
 "t": "Identification , Setting up and levelling of the theodolite components",
 "k": "practical",
 "id": "3cef5ee5e29b",
-"x": "e3f8d45ec54e"
+"x": "e3f8d45ec54e",
+"L": [
+"surveying",
+5
+]
 },
 {
 "w": "2",
 "t": "Setting Up the Theodolite",
 "k": "theoretical",
 "id": "348258934378",
-"x": "a86b53add395"
+"x": "a86b53add395",
+"L": [
+"surveying",
+5
+]
 },
 {
 "w": "2",
@@ -1665,6 +2075,12 @@
 "id": "a08285386368",
 "x": "7ebbf712ffcd"
 }
+],
+"lessons": [
+{
+"id": "surveying",
+"title": "المساحة"
+}
 ]
 },
 {
@@ -1691,7 +2107,11 @@
 "t": "Hydrostatic Force & Center of Pressure",
 "k": "practical",
 "id": "bf0e91bb18b4",
-"x": "b167be86103f"
+"x": "b167be86103f",
+"L": [
+"fluid-mechanics",
+2
+]
 },
 {
 "w": "2",
@@ -1712,7 +2132,11 @@
 "t": "FVerification of Bernoulli’s Theorem",
 "k": "practical",
 "id": "4c26c2d070c7",
-"x": "6280f5f12793"
+"x": "6280f5f12793",
+"L": [
+"fluid-mechanics",
+5
+]
 },
 {
 "w": "3",
@@ -1733,14 +2157,22 @@
 "t": "Flow Measurement: Venturi & Orifice Meters",
 "k": "practical",
 "id": "2b3e4baec137",
-"x": "e72aba64708b"
+"x": "e72aba64708b",
+"L": [
+"fluid-mechanics",
+5
+]
 },
 {
 "w": "5",
 "t": "Pressure measurements and Manometers",
 "k": "theoretical",
 "id": "4ea8a4e92b41",
-"x": "a00539a29d10"
+"x": "a00539a29d10",
+"L": [
+"fluid-mechanics",
+1
+]
 },
 {
 "w": "5",
@@ -1754,14 +2186,22 @@
 "t": "Major Head Losses in Pipes (Friction Factor)",
 "k": "practical",
 "id": "8257d6f33ec1",
-"x": "4dc7d4d276a1"
+"x": "4dc7d4d276a1",
+"L": [
+"fluid-mechanics",
+7
+]
 },
 {
 "w": "6",
 "t": "Hydrostatic forces on flat surfaces",
 "k": "theoretical",
 "id": "ebc168889902",
-"x": "b28b959380a1"
+"x": "b28b959380a1",
+"L": [
+"fluid-mechanics",
+2
+]
 },
 {
 "w": "7",
@@ -1775,14 +2215,22 @@
 "t": "hydrostatic forces on curved surfaces",
 "k": "theoretical",
 "id": "1288b81f1015",
-"x": "0d47646c53e4"
+"x": "0d47646c53e4",
+"L": [
+"fluid-mechanics",
+2
+]
 },
 {
 "w": "8",
 "t": "Minor Head Losses in Pipe Networks",
 "k": "practical",
 "id": "b5d06c7e20f1",
-"x": "f82870354a32"
+"x": "f82870354a32",
+"L": [
+"fluid-mechanics",
+7
+]
 },
 {
 "w": "9",
@@ -1803,7 +2251,11 @@
 "t": "Derive, describe and apply Bernoulli’s equation.",
 "k": "theoretical",
 "id": "9e483de9f68f",
-"x": "49c62e0d7503"
+"x": "49c62e0d7503",
+"L": [
+"fluid-mechanics",
+5
+]
 },
 {
 "w": "10",
@@ -1817,7 +2269,11 @@
 "t": "State the applications of Momentum equation.",
 "k": "theoretical",
 "id": "0c08f296be20",
-"x": "ab37959c4e70"
+"x": "ab37959c4e70",
+"L": [
+"fluid-mechanics",
+6
+]
 },
 {
 "w": "12",
@@ -1846,6 +2302,12 @@
 "k": "theoretical",
 "id": "b24bbd0cac3b",
 "x": "fc5a9f39f10c"
+}
+],
+"lessons": [
+{
+"id": "fluid-mechanics",
+"title": "ميكانيك الموائع"
 }
 ]
 }

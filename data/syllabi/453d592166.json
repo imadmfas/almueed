@@ -1,11 +1,11 @@
 {
 "id": "453d592166",
 "alias": [
-"cbc17d4b8b"
+"84269c0917"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Engineering",
-"department": "Department of Architectural Engineering",
+"college": "كلية الهندسة",
+"department": "الهندسة المعمارية",
 "year": "2026-2027",
 "courses": [
 {
@@ -214,56 +214,88 @@
 "t": "Setting up the drawing board, fixing the drawing sheet, and using drawing instruments. Preparing title blocks and practising standard line types: visible, hidden, centre, dimension, and cutting-plane lines.",
 "k": "practical",
 "id": "759cb0b21c49",
-"x": "56d9032ead4c"
+"x": "56d9032ead4c",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "1",
 "t": "Monge’s Orthographic Projection, Defining points for Monge’s descriptive geometry analysis",
 "k": "theoretical",
 "id": "ea0d1485e7e7",
-"x": "a35b494666c2"
+"x": "a35b494666c2",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "2",
 "t": "Applying drawing scales. Constructing parallel lines, perpendicular bisectors, and tangents.",
 "k": "practical",
 "id": "110e2514549e",
-"x": "17a0115df709"
+"x": "17a0115df709",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "2",
 "t": "Defining lines for Monge’s descriptive geometry analysis",
 "k": "theoretical",
 "id": "ebd75252f7d3",
-"x": "a63195296c11"
+"x": "a63195296c11",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "3",
 "t": "Solve for various projections (1) such as: True size and shape projections, True angles, Distances between points and lines.",
 "k": "theoretical",
 "id": "31965c327d56",
-"x": "a4305f28de43"
+"x": "a4305f28de43",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "3",
 "t": "Constructing tangent arcs between lines and circles, locating arc centres, and drawing reversed shapes.",
 "k": "practical",
 "id": "d76c48c51c56",
-"x": "13070fd3a4a5"
+"x": "13070fd3a4a5",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "4",
 "t": "Arranging and drawing front, top, and side orthographic views of three-dimensional objects.",
 "k": "practical",
 "id": "008bc2a31638",
-"x": "6ffd2280395a"
+"x": "6ffd2280395a",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "4",
 "t": "Solve for various projections (2) such as: True size and shape projections, True angles, Distances between points and lines.",
 "k": "theoretical",
 "id": "c8b5e8f05691",
-"x": "089d62185011"
+"x": "089d62185011",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "5",
@@ -277,28 +309,44 @@
 "t": "Constructing isometric drawings from orthographic views. Establishing isometric axes and applying dimensions.",
 "k": "practical",
 "id": "d45b5d06e57c",
-"x": "1f6529ab7b0b"
+"x": "1f6529ab7b0b",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "6",
 "t": "Deducing a missing third orthographic view from two given views, including objects with inclined surfaces. Practical revision of drawing conventions, geometric constructions, and projection techniques.",
 "k": "practical",
 "id": "aa8306d4c962",
-"x": "a1ca6df277f0"
+"x": "a1ca6df277f0",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "6",
 "t": "Introduction and definition of engineering drawing for students, including the following: Learn about engineering tools and how to use them. * Types of pens used in drawing geometric shapes. * Billboard layout and addresses field numbers. * How to deal with the engineering board and the engineering board and how to install it on the board. Types of lines in engineering drawing: visible lines, hidden lines, center lines, dimension lines, and cutting lines.",
 "k": "theoretical",
 "id": "e125aec82302",
-"x": "174171fb9447"
+"x": "174171fb9447",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "7",
 "t": "Midterm Practical Examination: drawing conventions, scaled geometric constructions, orthographic views, dimensioned isometric drawings, and missing-view problems.",
 "k": "practical",
 "id": "38a17ba2988f",
-"x": "70d679992a2a"
+"x": "70d679992a2a",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "7",
@@ -312,56 +360,88 @@
 "t": "Producing sectional views: selecting cutting planes, identifying cut surfaces, applying hatching, and distinguishing voids and uncut parts.",
 "k": "practical",
 "id": "09b667b616c8",
-"x": "a29f477226ed"
+"x": "a29f477226ed",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "8",
 "t": "Various engineering operations: * Introducing the drawing scale and its types: civil, mechanical, zoom-in, and zoom-out scales. Teach students how to apply and draw the following engineering operations: * Drawing a straight line parallel to a known straight line from a point outside it. * Drawing a perpendicular bisector of a known straight line Draw tangents and learn about tangent points and how to locate them.",
 "k": "theoretical",
 "id": "bba285b001a7",
-"x": "c20181c9dba8"
+"x": "c20181c9dba8",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "9",
 "t": "Various engineering operations * Draw a known arc so that it touches two known lines between which there are angles: right, acute, and obtuse. * Finding the center of a known arc tangent to: a known straight line and a known circle arc, inner circle arcs, and outer circle arcs. * Finding the center of a known arc that touches the arc of a known circle and passes through a point outside it. Draw the inverted shape.",
 "k": "theoretical",
 "id": "5036cef75829",
-"x": "40a1040771d7"
+"x": "40a1040771d7",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "9",
 "t": "Applying sectional drawing conventions and exceptions for ribs, supports, and inclined or vertical appendages. Short practical quiz on sectional views.",
 "k": "practical",
 "id": "dba0f15f985a",
-"x": "5931e1f65760"
+"x": "5931e1f65760",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "10",
 "t": "Quiz Perpendicular projection theory of objects * Types of projection in drawing and their practical importance * Projections with vertical rays * Types of projections resulting from vertical projection and approved in the projection of various engineering objects, the front, vertical, right side, and left side views * How to arrange and draw the projections required for any object on the drawing board",
 "k": "theoretical",
 "id": "cd7f6639d17b",
-"x": "3cd3eda99f4b"
+"x": "3cd3eda99f4b",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "10",
 "t": "Integrated drawing exercise combining scaled orthographic views, a dimensioned isometric drawing, and a sectional view. Final review, correction, and submission of the practical drawing portfolio.",
 "k": "practical",
 "id": "d4cd6a702c6e",
-"x": "1431263e8d1c"
+"x": "1431263e8d1c",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "11",
 "t": "Drawing three-dimensional figures * Types of three-dimensional figures and their practical benefits * Isometric",
 "k": "theoretical",
 "id": "9af8fb832694",
-"x": "8b66e2a3a8b9"
+"x": "8b66e2a3a8b9",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "12",
 "t": "Linking the given projections with the process of imagining and drawing the analogous body * Drawing axes of measurement and how to put dimensions on them",
 "k": "theoretical",
 "id": "12ef2dc8f003",
-"x": "9c362875a4d8"
+"x": "9c362875a4d8",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "13",
@@ -375,7 +455,11 @@
 "t": "Geometric Sections * Rules for cutting objects * Marking the cut areas and leaving blanks and uncut parts Abnormal areas during cutting that were not marked: the oblique and vertical supports and appendages in the body",
 "k": "theoretical",
 "id": "200a4f52eae0",
-"x": "a836bd443c75"
+"x": "a836bd443c75",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "15",
@@ -383,6 +467,12 @@
 "k": "theoretical",
 "id": "8c70586472b0",
 "x": "254d78a1f12c"
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -599,42 +689,66 @@
 "t": "Introduction to construction materials, lab safety regulations, and identification of basic structural components (Foundations, Walls, Roofs, Floors).",
 "k": "practical",
 "id": "90e65d82c213",
-"x": "599d15113c8d"
+"x": "599d15113c8d",
+"L": [
+"building-materials",
+0
+]
 },
 {
 "w": "2",
 "t": "Physical testing and quality inspection of building bricks (dimensions, efflorescence, water absorption test, and masonry bond types)",
 "k": "practical",
 "id": "57ec662a5a00",
-"x": "06a588f59458"
+"x": "06a588f59458",
+"L": [
+"building-materials",
+1
+]
 },
 {
 "w": "2",
 "t": "Construction materials (Brick), building by Brick, constructional Symbols, (Homework)",
 "k": "theoretical",
 "id": "89d8a4371fb1",
-"x": "f94f938ab0ce"
+"x": "f94f938ab0ce",
+"L": [
+"building-materials",
+0
+]
 },
 {
 "w": "3",
 "t": "Stone, Types of stones, building by stone, Gypsum. (H.W.)",
 "k": "theoretical",
 "id": "da000387cf78",
-"x": "c11af080f566"
+"x": "c11af080f566",
+"L": [
+"building-materials",
+1
+]
 },
 {
 "w": "4",
 "t": "Types of cement and Its properties. Concrete, Types of Concrete and Its Properties, Concrete Components. (Quiz1)",
 "k": "theoretical",
 "id": "e4a2944e739b",
-"x": "dcaf468608b4"
+"x": "dcaf468608b4",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "4",
 "t": "Cement testing (fineness, standard consistency, setting time) and concrete mix components proportioning.",
 "k": "practical",
 "id": "f5d33e6c346f",
-"x": "8452ca465e73"
+"x": "8452ca465e73",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "5",
@@ -676,14 +790,22 @@
 "t": "Practical examination of metallic materials (Steel reinforcement tensile testing, Aluminum profiles, and Structural Plastics)",
 "k": "practical",
 "id": "f4a8a6894e3b",
-"x": "b561a32c9fce"
+"x": "b561a32c9fce",
+"L": [
+"building-materials",
+2
+]
 },
 {
 "w": "8",
 "t": "Steel, Aluminum, Plastic materials",
 "k": "theoretical",
 "id": "2d43f45790ba",
-"x": "a82472eaf94b"
+"x": "a82472eaf94b",
+"L": [
+"building-materials",
+3
+]
 },
 {
 "w": "8",
@@ -755,6 +877,12 @@
 "id": "61bd4b9caeb8",
 "x": "e5b4d2648397"
 }
+],
+"lessons": [
+{
+"id": "building-materials",
+"title": "مواد البناء"
+}
 ]
 },
 {
@@ -774,21 +902,33 @@
 "t": "Computer components and peripheral use",
 "k": "practical",
 "id": "1f677d3eca2b",
-"x": "710df2ac3b74"
+"x": "710df2ac3b74",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Computing concepts and applications; hardware and software; diagnostic activity.",
 "k": "theoretical",
 "id": "d9565960dba9",
-"x": "bfd79c37c06a"
+"x": "bfd79c37c06a",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Computer components: processing, memory, storage and peripherals.",
 "k": "theoretical",
 "id": "56030d4fdbaa",
-"x": "76124d5624ae"
+"x": "76124d5624ae",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
@@ -802,7 +942,11 @@
 "t": "Word processing and document formatting",
 "k": "practical",
 "id": "3ea4fae877da",
-"x": "8f80d75512c9"
+"x": "8f80d75512c9",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "3",
@@ -816,49 +960,77 @@
 "t": "Word processing: text editing, paragraph formatting and document structure.",
 "k": "theoretical",
 "id": "2df67e8b2ec2",
-"x": "4ce62365fff3"
+"x": "4ce62365fff3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Word documents with tables and images",
 "k": "practical",
 "id": "dca7be016d23",
-"x": "d86da82c6b68"
+"x": "d86da82c6b68",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Word processing: tables, images, page layout and PDF output; quiz.",
 "k": "theoretical",
 "id": "8676700e15e2",
-"x": "b8b164c6c527"
+"x": "b8b164c6c527",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Spreadsheets with formulas and functions",
 "k": "practical",
 "id": "d3de56bf8bb2",
-"x": "a85dc80126fb"
+"x": "a85dc80126fb",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Spreadsheets: data types, formulas, functions and cell references.",
 "k": "theoretical",
 "id": "c52e10e61eb0",
-"x": "6e68149699fc"
+"x": "6e68149699fc",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Spreadsheet charts and print preparation",
 "k": "practical",
 "id": "f268db2a1e51",
-"x": "f8cc8dbcea43"
+"x": "f8cc8dbcea43",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
 "t": "Slide presentation creation and delivery",
 "k": "practical",
 "id": "0d1175a82727",
-"x": "b8f2a50d3107"
+"x": "b8f2a50d3107",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
@@ -872,42 +1044,66 @@
 "t": "Spreadsheets: charts, data checking and print settings.",
 "k": "theoretical",
 "id": "9852f910adef",
-"x": "1d95614fdf79"
+"x": "1d95614fdf79",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Professional email and attachments",
 "k": "practical",
 "id": "006717078a90",
-"x": "255f12fdf1f8"
+"x": "255f12fdf1f8",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "9",
 "t": "Presentations: slide structure, layouts, text and images.",
 "k": "theoretical",
 "id": "0ea4dfcbefd2",
-"x": "79aee25dd7b3"
+"x": "79aee25dd7b3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Presentations: visual consistency, delivery and file preparation.",
 "k": "theoretical",
 "id": "5885c9f8bcb9",
-"x": "bea12858e37e"
+"x": "bea12858e37e",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Cloud storage and collaborative editing",
 "k": "practical",
 "id": "d57dd0e399a0",
-"x": "3838ee257316"
+"x": "3838ee257316",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "11",
 "t": "Internet and browsers: searching, navigation and downloads.",
 "k": "theoretical",
 "id": "dc9d876d95be",
-"x": "f391c120b01b"
+"x": "f391c120b01b",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "12",
@@ -921,7 +1117,11 @@
 "t": "Email: professional messages, attachments, recipient fields and security.",
 "k": "theoretical",
 "id": "c7f71e9dbfcc",
-"x": "0a38e91cd83c"
+"x": "0a38e91cd83c",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "14",
@@ -936,6 +1136,12 @@
 "k": "theoretical",
 "id": "cd779d043f94",
 "x": "c9d3b81bd1c2"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -2377,7 +2583,11 @@
 "t": "Heat and Temperature – Fundamentals of Thermodynamics.",
 "k": "theoretical",
 "id": "43cf30ff2cef",
-"x": "4d8218999c7f"
+"x": "4d8218999c7f",
+"L": [
+"engineering-physics",
+6
+]
 },
 {
 "w": "14",
@@ -2392,6 +2602,12 @@
 "k": "theoretical",
 "id": "2fb3fb55d946",
 "x": "d9c663e0f895"
+}
+],
+"lessons": [
+{
+"id": "engineering-physics",
+"title": "الفيزياء الهندسية (الإلكترونات وأشباه الموصلات)"
 }
 ]
 },
@@ -2412,28 +2628,44 @@
 "t": "Network identification and connectivity checks",
 "k": "practical",
 "id": "24c7a5947f32",
-"x": "50bb119c242e"
+"x": "50bb119c242e",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "1",
 "t": "Computer networks: types, components and connections; baseline skills check.",
 "k": "theoretical",
 "id": "368c6d9d25c0",
-"x": "4155af47d3ac"
+"x": "4155af47d3ac",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "2",
 "t": "Network security: threats, authentication, updates and secure use.",
 "k": "theoretical",
 "id": "9a14bf79337e",
-"x": "85694625eeed"
+"x": "85694625eeed",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "2",
 "t": "Computer and network security review",
 "k": "practical",
 "id": "f2e7ab065c33",
-"x": "9044e0ce1f42"
+"x": "9044e0ce1f42",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "3",
@@ -2468,7 +2700,11 @@
 "t": "Comparing rule-based and data-driven AI",
 "k": "practical",
 "id": "4d08e9a1aee3",
-"x": "66c20b742e57"
+"x": "66c20b742e57",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
@@ -2566,7 +2802,11 @@
 "t": "Emerging AI applications: evidence-based appraisal; group project presentation.",
 "k": "theoretical",
 "id": "e0d2697ddcd6",
-"x": "dc26d888a0f4"
+"x": "dc26d888a0f4",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "15",
@@ -2574,6 +2814,12 @@
 "k": "theoretical",
 "id": "4ca7fdefeda2",
 "x": "0e2c80bca5d5"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 }

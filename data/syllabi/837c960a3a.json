@@ -1,11 +1,11 @@
 {
 "id": "837c960a3a",
 "alias": [
-"a0422fb8a5"
+"b9b203ac4c"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Health and Medical Techniques",
-"department": "Department of Anesthesia Techniques",
+"college": "كلية التقنيات الصحية والطبية",
+"department": "تقنيات التخدير",
 "year": "2026-2027",
 "courses": [
 {
@@ -39,7 +39,11 @@
 "t": "Cell and tissues.",
 "k": "practical",
 "id": "266a550f68eb",
-"x": "835d9fbd609d"
+"x": "835d9fbd609d",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "2",
@@ -53,7 +57,11 @@
 "t": "Bones- types, joints",
 "k": "practical",
 "id": "12c9cfb1b735",
-"x": "c675d02b7491"
+"x": "c675d02b7491",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "3",
@@ -74,7 +82,11 @@
 "t": "Human body tissues; types and characteristic",
 "k": "theoretical",
 "id": "e385a64a786e",
-"x": "bed2bdfaa819"
+"x": "bed2bdfaa819",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "5",
@@ -88,28 +100,44 @@
 "t": "Skeletal system – skull and vertebral column",
 "k": "practical",
 "id": "b995ed053781",
-"x": "803ceb5226d6"
+"x": "803ceb5226d6",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "6",
 "t": "General skeletal stricture (Skull, and neck",
 "k": "theoretical",
 "id": "25708ccd8869",
-"x": "3d67d4e1b19c"
+"x": "3d67d4e1b19c",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "6",
 "t": "Peripheral skeletal system.",
 "k": "practical",
 "id": "750d4ddd4054",
-"x": "0227f76c6be6"
+"x": "0227f76c6be6",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "7",
 "t": "Muscular system – abdominal wall diaphragm",
 "k": "practical",
 "id": "87b411c5ecd9",
-"x": "d46feed4d97d"
+"x": "d46feed4d97d",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "7",
@@ -130,7 +158,11 @@
 "t": "Diaphragm and abdominal wall muscles.",
 "k": "theoretical",
 "id": "7f3c64fbfa30",
-"x": "af7c0fa1dce5"
+"x": "af7c0fa1dce5",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "9",
@@ -151,7 +183,11 @@
 "t": "Structure of blood vessels wall arteries, veins and capillaries.",
 "k": "theoretical",
 "id": "0b23052e2130",
-"x": "4b9a67873b51"
+"x": "4b9a67873b51",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "10",
@@ -165,21 +201,33 @@
 "t": "Lymphatic system – lymph glands",
 "k": "theoretical",
 "id": "85c6d70f6a30",
-"x": "e7fe25e37795"
+"x": "e7fe25e37795",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "12",
 "t": "Respiratory system – upper respiratory tract",
 "k": "theoretical",
 "id": "15ea41634b9e",
-"x": "28cb10339d3f"
+"x": "28cb10339d3f",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "13",
 "t": "Respiratory system- lower respiratory tract",
 "k": "theoretical",
 "id": "c6ea3168a4b5",
-"x": "2dd2bd0fd171"
+"x": "2dd2bd0fd171",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "14",
@@ -194,6 +242,12 @@
 "k": "theoretical",
 "id": "e52acdeba326",
 "x": "359398b034b2"
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
 }
 ]
 },
@@ -214,14 +268,22 @@
 "t": "The microscope, components and types",
 "k": "practical",
 "id": "471c457889ce",
-"x": "14420ca4145c"
+"x": "14420ca4145c",
+"L": [
+"medical-biology",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to biology, the cells, prokaryotic and eukaryotic cells, animal and plant cell",
 "k": "theoretical",
 "id": "9eb5cec4d3a3",
-"x": "2a4cf1e47b11"
+"x": "2a4cf1e47b11",
+"L": [
+"medical-biology",
+2
+]
 },
 {
 "w": "2",
@@ -256,7 +318,11 @@
 "t": "Cell division: Amitosis, Mitosis and Meiosis",
 "k": "practical",
 "id": "5f21a2916d11",
-"x": "5d24f44a6fd2"
+"x": "5d24f44a6fd2",
+"L": [
+"medical-biology",
+4
+]
 },
 {
 "w": "4",
@@ -270,14 +336,22 @@
 "t": "Cell division: Amitosis, Mitosis and Meiosis",
 "k": "theoretical",
 "id": "2f504e4c19b9",
-"x": "c4081dddea64"
+"x": "c4081dddea64",
+"L": [
+"medical-biology",
+4
+]
 },
 {
 "w": "5",
 "t": "Nucleic acid: DNA and RNA, DNA Replication",
 "k": "practical",
 "id": "50d89cccdaaa",
-"x": "cc1d3306eafa"
+"x": "cc1d3306eafa",
+"L": [
+"medical-biology",
+5
+]
 },
 {
 "w": "6",
@@ -291,35 +365,55 @@
 "t": "Nucleic acid: DNA and RNA, DNA Replication",
 "k": "theoretical",
 "id": "a906ef2a04e3",
-"x": "169c949f8866"
+"x": "169c949f8866",
+"L": [
+"medical-biology",
+5
+]
 },
 {
 "w": "7",
 "t": "Human body tissues: Epithelial tissues",
 "k": "practical",
 "id": "7ce6301b3941",
-"x": "eb2708e07ae9"
+"x": "eb2708e07ae9",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "8",
 "t": "Nucleic acid: DNA and RNA, DNA Replication",
 "k": "theoretical",
 "id": "1548df83d5bd",
-"x": "967dba1bfb83"
+"x": "967dba1bfb83",
+"L": [
+"medical-biology",
+5
+]
 },
 {
 "w": "8",
 "t": "Muscular and Nervous tissues",
 "k": "practical",
 "id": "1f62bb2fe10c",
-"x": "346ce0a1a2b4"
+"x": "346ce0a1a2b4",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "9",
 "t": "Connective tissues: Bone and cartilage",
 "k": "practical",
 "id": "5db595fa7075",
-"x": "9aec0f6f3d5b"
+"x": "9aec0f6f3d5b",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "9",
@@ -333,7 +427,11 @@
 "t": "Human body tissues: Epithelial tissues",
 "k": "theoretical",
 "id": "1311ec544c2e",
-"x": "bf9518277976"
+"x": "bf9518277976",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "10",
@@ -347,28 +445,44 @@
 "t": "Human body tissues: Epithelial tissues",
 "k": "theoretical",
 "id": "0dbcbf7f4428",
-"x": "ef0380c9e92d"
+"x": "ef0380c9e92d",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "12",
 "t": "Muscular and Nervous tissues",
 "k": "theoretical",
 "id": "0e75eb98e3bb",
-"x": "da990050b9e0"
+"x": "da990050b9e0",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "13",
 "t": "Muscular and Nervous tissues",
 "k": "theoretical",
 "id": "92b0bb1230b3",
-"x": "623822d51802"
+"x": "623822d51802",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "14",
 "t": "Connective tissues: Bone and cartilage",
 "k": "theoretical",
 "id": "855b5d48be7b",
-"x": "e47b048a7219"
+"x": "e47b048a7219",
+"L": [
+"medical-biology",
+7
+]
 },
 {
 "w": "15",
@@ -376,6 +490,12 @@
 "k": "theoretical",
 "id": "1809b7f75955",
 "x": "e20938f9671d"
+}
+],
+"lessons": [
+{
+"id": "medical-biology",
+"title": "الأحياء الطبية"
 }
 ]
 },
@@ -578,49 +698,77 @@
 "t": "The Simple Pendulum",
 "k": "practical",
 "id": "1add195e4b77",
-"x": "358b3df8e782"
+"x": "358b3df8e782",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "1",
 "t": "Skeleton physics, pressure",
 "k": "theoretical",
 "id": "5ebeb4cb5c8e",
-"x": "a986989603ea"
+"x": "a986989603ea",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "2",
 "t": "Hook's law",
 "k": "practical",
 "id": "e9d29445f697",
-"x": "9846dddc6885"
+"x": "9846dddc6885",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "2",
 "t": "Skeleton physics, pressure",
 "k": "theoretical",
 "id": "f977209b6552",
-"x": "96a3ea997415"
+"x": "96a3ea997415",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "3",
 "t": "Hook's law",
 "k": "practical",
 "id": "d319b1cf11e2",
-"x": "d0733512fca9"
+"x": "d0733512fca9",
+"L": [
+"medical-physics",
+1
+]
 },
 {
 "w": "3",
 "t": "Body energy, work and power",
 "k": "theoretical",
 "id": "e135e54a6fc3",
-"x": "4c5030c0e48d"
+"x": "4c5030c0e48d",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "4",
 "t": "Body energy, work and power",
 "k": "theoretical",
 "id": "7f3f17c75ea9",
-"x": "5beab811f792"
+"x": "5beab811f792",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "4",
@@ -648,14 +796,22 @@
 "t": "Evacuate fluid, steam pressure, boiling point, humidity, humidity and liquid flow.",
 "k": "theoretical",
 "id": "c1cda9485a46",
-"x": "586c0fb355e2"
+"x": "586c0fb355e2",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "6",
 "t": "Viscosity Coefficient",
 "k": "practical",
 "id": "ea7f270ce478",
-"x": "3c6fe902e81b"
+"x": "3c6fe902e81b",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "7",
@@ -676,14 +832,22 @@
 "t": "Specific heat, heat capacity, heat heating, temperature measurement, species, temperature transport through discharge, amplification and radiation. Organizing heat through the human body.",
 "k": "theoretical",
 "id": "1b462579c542",
-"x": "25375a3303b9"
+"x": "25375a3303b9",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "9",
 "t": "Specific heat, heat capacity, heat heating, temperature measurement, species, temperature transport through discharge, amplification and radiation. Organizing heat through the human body.",
 "k": "theoretical",
 "id": "c5601d2d6975",
-"x": "90969ab44cc5"
+"x": "90969ab44cc5",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "9",
@@ -711,28 +875,44 @@
 "t": "lung and breathing physics",
 "k": "theoretical",
 "id": "32a43df91fea",
-"x": "c192b64e8604"
+"x": "c192b64e8604",
+"L": [
+"medical-physics",
+4
+]
 },
 {
 "w": "12",
 "t": "lung and breathing physics",
 "k": "theoretical",
 "id": "d128dd5ed265",
-"x": "86c03384553b"
+"x": "86c03384553b",
+"L": [
+"medical-physics",
+4
+]
 },
 {
 "w": "13",
 "t": "lung and breathing physics",
 "k": "theoretical",
 "id": "4024ab2ff693",
-"x": "dc2eb549be39"
+"x": "dc2eb549be39",
+"L": [
+"medical-physics",
+4
+]
 },
 {
 "w": "14",
 "t": "Evacuate fluid, steam pressure, boiling point, humidity, humidity and liquid flow.",
 "k": "theoretical",
 "id": "36d54cc76b31",
-"x": "335e2045ba54"
+"x": "335e2045ba54",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "15",
@@ -740,6 +920,12 @@
 "k": "theoretical",
 "id": "a588f250bc85",
 "x": "4433eb00af7b"
+}
+],
+"lessons": [
+{
+"id": "medical-physics",
+"title": "الفيزياء الطبية"
 }
 ]
 },
@@ -767,14 +953,22 @@
 "t": "PNS spinal nerves",
 "k": "theoretical",
 "id": "43756ab9b76f",
-"x": "a2e0c77599e7"
+"x": "a2e0c77599e7",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "2",
 "t": "Nervous system – central – brain and spinal cord.",
 "k": "practical",
 "id": "5aa66db71594",
-"x": "dae39384ac85"
+"x": "dae39384ac85",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "3",
@@ -788,28 +982,44 @@
 "t": "Meninges- spinal nerves, cranial n.n.",
 "k": "practical",
 "id": "4a8f9bc7c8b6",
-"x": "589ad0b43b29"
+"x": "589ad0b43b29",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "4",
 "t": "Peripheral nervous system.",
 "k": "practical",
 "id": "09ff92047102",
-"x": "f077cafd4c25"
+"x": "f077cafd4c25",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "4",
 "t": "GIT system; parts and structure of wall and stomach.",
 "k": "theoretical",
 "id": "5117e33d961a",
-"x": "d094cfc998a0"
+"x": "d094cfc998a0",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "5",
 "t": "Autonomic nervous system. ( sympathetic and parasympathetic)",
 "k": "practical",
 "id": "06c31ee53ea0",
-"x": "cf3331374c7a"
+"x": "cf3331374c7a",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "5",
@@ -823,7 +1033,11 @@
 "t": "Liver anatomy structure and functions",
 "k": "theoretical",
 "id": "14d8df86468a",
-"x": "ddb6efae6862"
+"x": "ddb6efae6862",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "6",
@@ -844,56 +1058,88 @@
 "t": "Urinary system kidney, ureter, urinary bladder, urethra",
 "k": "theoretical",
 "id": "00811e6b1b03",
-"x": "4a1e390db80f"
+"x": "4a1e390db80f",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "8",
 "t": "Kidney- uretha- bladder.",
 "k": "practical",
 "id": "855912e3f158",
-"x": "8e63439724cc"
+"x": "8e63439724cc",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "9",
 "t": "Muscular system.",
 "k": "theoretical",
 "id": "356f11e585d4",
-"x": "4b7b761d88ca"
+"x": "4b7b761d88ca",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "10",
 "t": "Reproductive system- male.",
 "k": "practical",
 "id": "27c99f5ccc7d",
-"x": "43b5b064b843"
+"x": "43b5b064b843",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "10",
 "t": "Reproductive system – male genitalia.",
 "k": "theoretical",
 "id": "7463dd398387",
-"x": "b9b1bb408ed3"
+"x": "b9b1bb408ed3",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "11",
 "t": "Female reproductive organs.",
 "k": "theoretical",
 "id": "2ab16cc72367",
-"x": "28f94f8149c2"
+"x": "28f94f8149c2",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "12",
 "t": "Endocrine glands- anatomy and function.",
 "k": "theoretical",
 "id": "0102bcf2a59a",
-"x": "18944ec3482f"
+"x": "18944ec3482f",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "13",
 "t": "Endocrine glands- anatomy and function.",
 "k": "theoretical",
 "id": "e13e7cc4dfc6",
-"x": "2a40563dace9"
+"x": "2a40563dace9",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "14",
@@ -908,6 +1154,12 @@
 "k": "theoretical",
 "id": "a15c49af329d",
 "x": "2d454af25533"
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
 }
 ]
 },
@@ -928,14 +1180,22 @@
 "t": "Metabolism of protein abnormalities.",
 "k": "theoretical",
 "id": "040f947e9976",
-"x": "bc902ad771ed"
+"x": "bc902ad771ed",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "1",
 "t": "Determination of serum total protein albumin and globuline",
 "k": "practical",
 "id": "e5a69ce79860",
-"x": "2fe7634c8165"
+"x": "2fe7634c8165",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "2",
@@ -949,14 +1209,22 @@
 "t": "Enzymes, definition, classification, general properties, function.",
 "k": "theoretical",
 "id": "6b8f8c825c33",
-"x": "76f47470a510"
+"x": "76f47470a510",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "3",
 "t": "Factors affecting enzymes activity, enzyme inhibition.",
 "k": "theoretical",
 "id": "1fa2a790c4bc",
-"x": "c07b051a3f8e"
+"x": "c07b051a3f8e",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "3",
@@ -970,7 +1238,11 @@
 "t": "Enzymes in clinical diagnosis.",
 "k": "theoretical",
 "id": "e192a5304dae",
-"x": "a3b10e188021"
+"x": "a3b10e188021",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "4",
@@ -991,14 +1263,22 @@
 "t": "Vitamins and coenzymes, fat soluble vitamins, water soluble vitamins.",
 "k": "theoretical",
 "id": "dcd196352dc1",
-"x": "d6e41d2bb42a"
+"x": "d6e41d2bb42a",
+"L": [
+"clinical-biochemistry",
+5
+]
 },
 {
 "w": "6",
 "t": "Nutrition and energy requirements Hormones, definition, chemical nature, steroid hormones, proteins, amines.",
 "k": "theoretical",
 "id": "0f00e7c7f669",
-"x": "c0b92d2b397d"
+"x": "c0b92d2b397d",
+"L": [
+"clinical-biochemistry",
+5
+]
 },
 {
 "w": "6",
@@ -1012,7 +1292,11 @@
 "t": "Estimation of (Vitamin C) (Ascorbic acid) in urine.",
 "k": "practical",
 "id": "26fc74062cce",
-"x": "ce07786e3956"
+"x": "ce07786e3956",
+"L": [
+"clinical-biochemistry",
+5
+]
 },
 {
 "w": "8",
@@ -1047,7 +1331,11 @@
 "t": "Changes in serum enzymes in liver disease.",
 "k": "theoretical",
 "id": "2f0e0e661309",
-"x": "97fba2a4446e"
+"x": "97fba2a4446e",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "10",
@@ -1091,6 +1379,12 @@
 "id": "2e4589bb0315",
 "x": "e34a876d3eb8"
 }
+],
+"lessons": [
+{
+"id": "clinical-biochemistry",
+"title": "الكيمياء الحياتية"
+}
 ]
 },
 {
@@ -1110,7 +1404,11 @@
 "t": "ABO blood types; slide method; true method.",
 "k": "practical",
 "id": "62e3f1a8b43e",
-"x": "7f3666e6782a"
+"x": "7f3666e6782a",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "1",
@@ -1124,7 +1422,11 @@
 "t": "ABO blood types; slide method; true method.",
 "k": "practical",
 "id": "593929a5c7ad",
-"x": "ed9767774930"
+"x": "ed9767774930",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "2",
@@ -1138,7 +1440,11 @@
 "t": "Physiology of digestive system, gastric phases",
 "k": "theoretical",
 "id": "8092f40414e7",
-"x": "9cc7445254c9"
+"x": "9cc7445254c9",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "3",
@@ -1159,14 +1465,22 @@
 "t": "Steps of digestion (carbohydrate, protein, fat digestion and absorption)",
 "k": "theoretical",
 "id": "4cea76c14ab8",
-"x": "e273c62b7c9d"
+"x": "e273c62b7c9d",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "5",
 "t": "Urinary system, renal functions, urine formation.",
 "k": "theoretical",
 "id": "a9d09a2d2411",
-"x": "09857a614bd5"
+"x": "09857a614bd5",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "5",
@@ -1180,7 +1494,11 @@
 "t": "Role of kidney to maintain body fluids to regulate B.Pr., acid base balance",
 "k": "theoretical",
 "id": "565b100d27bf",
-"x": "46d11563d6cf"
+"x": "46d11563d6cf",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "6",
@@ -1194,70 +1512,110 @@
 "t": "Blood coagulation tests; platelets count.",
 "k": "practical",
 "id": "55575845b773",
-"x": "fc09e4ec5a9c"
+"x": "fc09e4ec5a9c",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "8",
 "t": "Blood coagulation tests; platelets count.",
 "k": "practical",
 "id": "39202b326e2d",
-"x": "daabe1b8b0ec"
+"x": "daabe1b8b0ec",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "8",
 "t": "Body temperature regulation and control",
 "k": "theoretical",
 "id": "c2976758c180",
-"x": "47e27ee12fed"
+"x": "47e27ee12fed",
+"L": [
+"anatomy-physiology",
+0
+]
 },
 {
 "w": "9",
 "t": "Nervous system, CNS brain function and centers , Spinal cord, CSF, Spinal reflexes,",
 "k": "theoretical",
 "id": "07cbf993174f",
-"x": "914a7d854c5e"
+"x": "914a7d854c5e",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "9",
 "t": "Scientific movies show bleeding and blood transfusion.",
 "k": "practical",
 "id": "0aa39f353bd7",
-"x": "9c9f7f6b5625"
+"x": "9c9f7f6b5625",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "10",
 "t": "Scientific movies show bleeding and blood transfusion.",
 "k": "practical",
 "id": "3408a4cfc991",
-"x": "00f13245244c"
+"x": "00f13245244c",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "10",
 "t": "PNS Autonomic and Sensory",
 "k": "theoretical",
 "id": "972c7364e19b",
-"x": "3f7b51634c87"
+"x": "3f7b51634c87",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "11",
 "t": "Endocrine system control of hormone , types and secretion , Hormonal secretion form different glands",
 "k": "theoretical",
 "id": "8b308d69028d",
-"x": "ab9c5ba8e195"
+"x": "ab9c5ba8e195",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "12",
 "t": "Reproductive system , male and female reproductive system",
 "k": "theoretical",
 "id": "8677fe00a330",
-"x": "57eeaf54ef3f"
+"x": "57eeaf54ef3f",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "13",
 "t": "Skeletal system physiology.",
 "k": "theoretical",
 "id": "582004865fcb",
-"x": "fe3d8ca4a319"
+"x": "fe3d8ca4a319",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "14",
@@ -1272,6 +1630,12 @@
 "k": "theoretical",
 "id": "02824de316c1",
 "x": "2fedeb427589"
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
 }
 ]
 },
@@ -1292,7 +1656,11 @@
 "t": "Physics of cardiovascular system. Introduction to Biosafety and Security Key components of Biorisk Management Components of safety in all laboratories Universal safety precautions",
 "k": "theoretical",
 "id": "115c59c202c4",
-"x": "24ddae1dc7a1"
+"x": "24ddae1dc7a1",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "1",
@@ -1306,7 +1674,11 @@
 "t": "Physics of cardiovascular system. Introduction to Biosafety and Security Key components of Biorisk Management Components of safety in all laboratories Universal safety precautions",
 "k": "theoretical",
 "id": "1687a299ae6c",
-"x": "cc5fb09c328b"
+"x": "cc5fb09c328b",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "2",
@@ -1320,7 +1692,11 @@
 "t": "Laser in medicine. Biosafety barriers in laboratories Personal protective equipment (PPE) Facility Design",
 "k": "theoretical",
 "id": "72ace3d57974",
-"x": "83addfa14169"
+"x": "83addfa14169",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "3",
@@ -1334,7 +1710,11 @@
 "t": "Electricity within the body. Biosafety level Risk Assessment Strategy Hazard groups, biosafety levels, practices and equipment Standard practices required in biology laboratorie",
 "k": "theoretical",
 "id": "0e765fa3a829",
-"x": "4923daaddaea"
+"x": "4923daaddaea",
+"L": [
+"medical-physics",
+7
+]
 },
 {
 "w": "4",
@@ -1348,70 +1728,110 @@
 "t": "Application of electricity and magnetism in medicine. Biological Agents Routs of infection Basis for control Measures Hazard group classification system A Biosafety cabinet (BSC",
 "k": "theoretical",
 "id": "9d2ef1bd79ed",
-"x": "5134beca6877"
+"x": "5134beca6877",
+"L": [
+"medical-physics",
+7
+]
 },
 {
 "w": "5",
 "t": "Diffraction Angle of Laser Beam",
 "k": "practical",
 "id": "d4475ed8ffc4",
-"x": "19b46385060a"
+"x": "19b46385060a",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "6",
 "t": "Diffraction Angle of Laser Beam",
 "k": "practical",
 "id": "40335c15321b",
-"x": "a2cff2c2b738"
+"x": "a2cff2c2b738",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "6",
 "t": "Light in medicine, sound in medicine. Biorisk and biohazards Control of substances hazardous to health Assessing risk for work with human blood and tissues hazards Control measures for work with human blood and tissue Containment level",
 "k": "theoretical",
 "id": "dcd5018b05e3",
-"x": "7506922a0ffa"
+"x": "7506922a0ffa",
+"L": [
+"medical-physics",
+8
+]
 },
 {
 "w": "7",
 "t": "Graphical Method for determining the focal Length of the Convex Lens",
 "k": "practical",
 "id": "f985e4ac48fb",
-"x": "82ce3bf8f9b8"
+"x": "82ce3bf8f9b8",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "8",
 "t": "Graphical Method for determining the focal Length of the Convex Lens",
 "k": "practical",
 "id": "e1e512440a67",
-"x": "b1c1ddf416b2"
+"x": "b1c1ddf416b2",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "8",
 "t": "Physics of nuclear medicine, radiotherapy, radiation protection",
 "k": "theoretical",
 "id": "f46401f9500f",
-"x": "5791c4e9cb23"
+"x": "5791c4e9cb23",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "9",
 "t": "Laser Diffractive from Single Slit or Fraunhofer Slit Diffraction",
 "k": "practical",
 "id": "2e5d64a94fbf",
-"x": "e95464add348"
+"x": "e95464add348",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "9",
 "t": "Solar energy technology - Availability of solar radiation Photovoltaic devices - Dye sensitized solar cells Photoelectrochemical cells for hydrogen production",
 "k": "theoretical",
 "id": "b8afb5527df6",
-"x": "e087d66331d6"
+"x": "e087d66331d6",
+"L": [
+"medical-physics",
+12
+]
 },
 {
 "w": "10",
 "t": "Laser Diffractive from Single Slit or Fraunhofer Slit Diffraction",
 "k": "practical",
 "id": "5f14512b1b36",
-"x": "0cef2c5031d6"
+"x": "0cef2c5031d6",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "10",
@@ -1425,7 +1845,11 @@
 "t": "Energy sector products using nanomaterials - Light emitting diodes Batteries Catalytic reactors Capacitors, Super capacitors",
 "k": "theoretical",
 "id": "fa1624a788ba",
-"x": "3027c189fe99"
+"x": "3027c189fe99",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "12",
@@ -1454,6 +1878,12 @@
 "k": "theoretical",
 "id": "cc8561b42684",
 "x": "c9f13b8e97ec"
+}
+],
+"lessons": [
+{
+"id": "medical-physics",
+"title": "الفيزياء الطبية"
 }
 ]
 },
@@ -1488,14 +1918,22 @@
 "t": "Bacteria : classification , structure and functions .",
 "k": "practical",
 "id": "5f0b08c31d05",
-"x": "587dbcbb546f"
+"x": "587dbcbb546f",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "2",
 "t": "Bacteria : classification , structure and functions",
 "k": "theoretical",
 "id": "b34ecc93c17f",
-"x": "7145c1f3ea4d"
+"x": "7145c1f3ea4d",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "3",
@@ -1516,14 +1954,22 @@
 "t": "Antibiotics and Antibiotic resistance",
 "k": "practical",
 "id": "079615e70302",
-"x": "9e9296b5e8d4"
+"x": "9e9296b5e8d4",
+"L": [
+"medical-bacteriology",
+4
+]
 },
 {
 "w": "4",
 "t": "Antibiotics and Antibiotic resistance",
 "k": "theoretical",
 "id": "b75689ab96cd",
-"x": "300bb975e599"
+"x": "300bb975e599",
+"L": [
+"medical-bacteriology",
+4
+]
 },
 {
 "w": "5",
@@ -1558,14 +2004,22 @@
 "t": "Parasite: introduction, parasite & host relationship, diagnosis",
 "k": "practical",
 "id": "22b7c96ec516",
-"x": "6d3226a564a3"
+"x": "6d3226a564a3",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "8",
 "t": "Parasite: introduction, parasite & host relationship, diagnosis",
 "k": "theoretical",
 "id": "546cca41a575",
-"x": "e716205cdac3"
+"x": "e716205cdac3",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "8",
@@ -1636,6 +2090,12 @@
 "k": "theoretical",
 "id": "7416c16a3a67",
 "x": "cbd1c4f41ae7"
+}
+],
+"lessons": [
+{
+"id": "medical-bacteriology",
+"title": "علم البكتريا الطبية والتشخيصية"
 }
 ]
 },
@@ -1825,6 +2285,12 @@
 "k": "theoretical",
 "id": "2a06c7ea1bdc",
 "x": "3f08514aedb9"
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
 }
 ]
 },
@@ -2384,42 +2850,66 @@
 "t": "Principles of Drug Therapy Pharmacokinetics: Absorption, distribution, metabolism, and excretion of drugs Pharmacodynamics Drug–receptor interaction Efficacy, potency, agonists, antagonists",
 "k": "practical",
 "id": "0abd68de6d49",
-"x": "5ae6bda32dc7"
+"x": "5ae6bda32dc7",
+"L": [
+"pharmacology-1",
+0
+]
 },
 {
 "w": "1",
 "t": "Principles of Drug Therapy Pharmacokinetics: Absorption, distribution, metabolism, and excretion of drugs Pharmacodynamics Drug–receptor interaction Efficacy, potency, agonists, antagonists",
 "k": "theoretical",
 "id": "9966d731d0bc",
-"x": "deefd04bf02a"
+"x": "deefd04bf02a",
+"L": [
+"pharmacology-1",
+0
+]
 },
 {
 "w": "2",
 "t": "Cholinergic agonists and antagonists",
 "k": "practical",
 "id": "1fd4944ef5bd",
-"x": "6c6ca797f4af"
+"x": "6c6ca797f4af",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "2",
 "t": "Cholinergic agonists and antagonists",
 "k": "theoretical",
 "id": "f68a437e3b4a",
-"x": "7595f81af349"
+"x": "7595f81af349",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "3",
 "t": "Adrenergic agonists and adrenergic antagonists",
 "k": "practical",
 "id": "3cddb7a838fc",
-"x": "1e0cba2eada8"
+"x": "1e0cba2eada8",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "3",
 "t": "Adrenergic agonists and adrenergic antagonists",
 "k": "theoretical",
 "id": "c87b81718df9",
-"x": "ebd0f2bccf9a"
+"x": "ebd0f2bccf9a",
+"L": [
+"pharmacology-1",
+2
+]
 },
 {
 "w": "4",
@@ -2554,6 +3044,12 @@
 "id": "949b691fed92",
 "x": "da7c85a2644c"
 }
+],
+"lessons": [
+{
+"id": "pharmacology-1",
+"title": "علم الأدوية 1: المبادئ ومضادات الميكروبات"
+}
 ]
 },
 {
@@ -2643,7 +3139,11 @@
 "t": "Demonstration of heat loss during anaesthesia and methods of maintaining body temperature",
 "k": "practical",
 "id": "53b1aa7726aa",
-"x": "04ffae998a24"
+"x": "04ffae998a24",
+"L": [
+"anatomy-physiology",
+0
+]
 },
 {
 "w": "7",
@@ -2728,6 +3228,12 @@
 "k": "theoretical",
 "id": "51cd13a5fe4c",
 "x": "8d9ff6554abd"
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
 }
 ]
 },
@@ -3469,98 +3975,154 @@
 "t": "Identification and classification of hypnotic and sedative drugs",
 "k": "practical",
 "id": "491d2568ab9e",
-"x": "e41fca1e85f3"
+"x": "e41fca1e85f3",
+"L": [
+"pharmacology-2",
+1
+]
 },
 {
 "w": "1",
 "t": "Hypnotic and sedative drugs – Classification and mechanisms of action",
 "k": "theoretical",
 "id": "d27b5b6a130e",
-"x": "193b4c905c23"
+"x": "193b4c905c23",
+"L": [
+"pharmacology-2",
+1
+]
 },
 {
 "w": "2",
 "t": "Hypnotic and sedative drugs – Therapeutic uses and adverse effects",
 "k": "theoretical",
 "id": "a0d086be8e5e",
-"x": "d0b97ea80d25"
+"x": "d0b97ea80d25",
+"L": [
+"pharmacology-2",
+1
+]
 },
 {
 "w": "2",
 "t": "Comparison of sedative and hypnotic drugs and their clinical uses",
 "k": "practical",
 "id": "d2a837928bd4",
-"x": "fea4d22a1c3c"
+"x": "fea4d22a1c3c",
+"L": [
+"pharmacology-2",
+1
+]
 },
 {
 "w": "3",
 "t": "Narcotic (Opioid) analgesics – Pharmacological actions and therapeutic uses",
 "k": "theoretical",
 "id": "5bb20f315764",
-"x": "cfd139a0c210"
+"x": "cfd139a0c210",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "3",
 "t": "Opioid analgesics: drug classification, examples, and clinical applications",
 "k": "practical",
 "id": "880ffc8d7aa6",
-"x": "5f071c54583b"
+"x": "5f071c54583b",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "4",
 "t": "Analgesic, antipyretic and anti-inflammatory agents – Classification and mechanisms of action",
 "k": "theoretical",
 "id": "102d077cd15d",
-"x": "54021b1f8ceb"
+"x": "54021b1f8ceb",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "4",
 "t": "Analgesic, antipyretic and anti-inflammatory drugs: classification and examples",
 "k": "practical",
 "id": "f5530c078f82",
-"x": "714bd6236999"
+"x": "714bd6236999",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "5",
 "t": "Comparison of analgesic and anti-inflammatory drugs and their adverse effects",
 "k": "practical",
 "id": "b72c5560806c",
-"x": "7a4a02d3a41a"
+"x": "7a4a02d3a41a",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "5",
 "t": "Analgesic, antipyretic and anti-inflammatory agents – Therapeutic uses and adverse effects",
 "k": "theoretical",
 "id": "ccc4f3a1ef9d",
-"x": "00d524a73b4f"
+"x": "00d524a73b4f",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "6",
 "t": "Gastrointestinal drugs – Classification and pharmacological actions",
 "k": "theoretical",
 "id": "60030745c626",
-"x": "514cf5175b49"
+"x": "514cf5175b49",
+"L": [
+"pharmacology-2",
+6
+]
 },
 {
 "w": "6",
 "t": "Gastrointestinal drugs: classification and therapeutic applications",
 "k": "practical",
 "id": "e4d0708af68f",
-"x": "6aac3060aa84"
+"x": "6aac3060aa84",
+"L": [
+"pharmacology-2",
+6
+]
 },
 {
 "w": "7",
 "t": "Antiemetic drugs – Classification and therapeutic applications",
 "k": "theoretical",
 "id": "26d47d806a2c",
-"x": "9943ce4f630d"
+"x": "9943ce4f630d",
+"L": [
+"pharmacology-2",
+6
+]
 },
 {
 "w": "7",
 "t": "Antiemetic drugs: identification, classification, and clinical uses",
 "k": "practical",
 "id": "eac1805e0482",
-"x": "ce461c6fd6fd"
+"x": "ce461c6fd6fd",
+"L": [
+"pharmacology-2",
+6
+]
 },
 {
 "w": "8",
@@ -3623,14 +4185,22 @@
 "t": "Anti-epileptic drugs – Classification and therapeutic applications",
 "k": "theoretical",
 "id": "cdcbec4d83d1",
-"x": "6f167012cd6a"
+"x": "6f167012cd6a",
+"L": [
+"pharmacology-2",
+3
+]
 },
 {
 "w": "14",
 "t": "Anti-Parkinson's drugs – Classification and therapeutic applications",
 "k": "theoretical",
 "id": "fbdabf0f48e9",
-"x": "b414c20796c1"
+"x": "b414c20796c1",
+"L": [
+"pharmacology-2",
+3
+]
 },
 {
 "w": "15",
@@ -3638,6 +4208,12 @@
 "k": "theoretical",
 "id": "f2491910f6c9",
 "x": "349472c637ad"
+}
+],
+"lessons": [
+{
+"id": "pharmacology-2",
+"title": "علم الأدوية 2: الجهاز العصبي والقلب والدم والهضم والتنفس"
 }
 ]
 },

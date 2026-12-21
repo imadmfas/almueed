@@ -1,11 +1,11 @@
 {
 "id": "f4b41303dd",
 "alias": [
-"6458b60ba4"
+"7a724b3299"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Administration and Economics",
-"department": "Department of Accounting",
+"college": "كلية الإدارة والاقتصاد",
+"department": "المحاسبة",
 "year": "2026-2027",
 "courses": [
 {
@@ -32,7 +32,11 @@
 "t": "Vocabulary and speaking.",
 "k": "theoretical",
 "id": "d65a7e298adc",
-"x": "c56a106e85f1"
+"x": "c56a106e85f1",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "3",
@@ -46,7 +50,11 @@
 "t": "Reading and speaking.",
 "k": "theoretical",
 "id": "c14eb5d84e48",
-"x": "264b50e093e9"
+"x": "264b50e093e9",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "5",
@@ -60,56 +68,88 @@
 "t": "Reading and listening.",
 "k": "theoretical",
 "id": "e8c8af0ded7e",
-"x": "56c4b211720c"
+"x": "56c4b211720c",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "8",
 "t": "Unit 4- Family and friends. our/their ft Possessive 's ft The family ft has/have ft The alphabet",
 "k": "theoretical",
 "id": "c14800695595",
-"x": "43502a82430a"
+"x": "43502a82430a",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "9",
 "t": "Reading and Writing.",
 "k": "theoretical",
 "id": "73acb69c7813",
-"x": "df519f606f22"
+"x": "df519f606f22",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "10",
 "t": "Unit 5- The way I live. Sports/ Food/ Drinks ft Present Simple - l/you/we/they ft a/ an Languages and nationalities ft Numbers and prices.",
 "k": "theoretical",
 "id": "b33df214733d",
-"x": "cace83307622"
+"x": "cace83307622",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "11",
 "t": "Vocabulary and Pronunciation.",
 "k": "theoretical",
 "id": "4ee78d7f7bca",
-"x": "be415d878b5e"
+"x": "be415d878b5e",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "12",
 "t": "Unit 6- My favorites. Question words ft me/him/us/them ft this/that Adjectives ft Can I ...?",
 "k": "theoretical",
 "id": "3330f80b2559",
-"x": "fe5710a9db6a"
+"x": "fe5710a9db6a",
+"L": [
+"english",
+0
+]
 },
 {
 "w": "13",
 "t": "Vocabulary -Adjectives",
 "k": "theoretical",
 "id": "6790de0476b6",
-"x": "daf61e98115d"
+"x": "daf61e98115d",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "14",
 "t": "Reading and Writing.",
 "k": "theoretical",
 "id": "1da484c9cb50",
-"x": "9b65e33682fe"
+"x": "9b65e33682fe",
+"L": [
+"english",
+2
+]
 },
 {
 "w": "15",
@@ -117,6 +157,12 @@
 "k": "theoretical",
 "id": "1c2ec500b175",
 "x": "08b748b5ecff"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -249,14 +295,22 @@
 "t": "اساسيات مبادىء المحاسبة",
 "k": "theoretical",
 "id": "e047487999da",
-"x": "d1018e15b73d"
+"x": "d1018e15b73d",
+"L": [
+"financial-accounting",
+0
+]
 },
 {
 "w": "2",
 "t": "الميزانية العمومية",
 "k": "theoretical",
 "id": "21882b671b3c",
-"x": "df6efc235e00"
+"x": "df6efc235e00",
+"L": [
+"financial-accounting",
+8
+]
 },
 {
 "w": "3",
@@ -291,14 +345,22 @@
 "t": "الأخطاء المحاسبية",
 "k": "theoretical",
 "id": "aa2e85b40490",
-"x": "b35cf6232aa1"
+"x": "b35cf6232aa1",
+"L": [
+"financial-accounting",
+6
+]
 },
 {
 "w": "9",
 "t": "معالجات الأخطاء المحاسبية وحسب الطرق الطويلة والمختصرة",
 "k": "theoretical",
 "id": "1d17b5075b69",
-"x": "6c9b0639ebe2"
+"x": "6c9b0639ebe2",
+"L": [
+"financial-accounting",
+6
+]
 },
 {
 "w": "10",
@@ -342,6 +404,12 @@
 "id": "e84bbfc7320e",
 "x": "c448f1cddce9"
 }
+],
+"lessons": [
+{
+"id": "financial-accounting",
+"title": "المحاسبة المالية (المبادئ)"
+}
 ]
 },
 {
@@ -361,21 +429,33 @@
 "t": "التعرف بحقوق الانسان واليات الوطنية والاجرائية لتطبيقها",
 "k": "theoretical",
 "id": "ccadfbb06f25",
-"x": "1f107d11b7e3"
+"x": "1f107d11b7e3",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "2",
 "t": "مفهوم الشرعة الدولية لحقوق الانسان",
 "k": "theoretical",
 "id": "2753d5b18fdf",
-"x": "efdeef0ee405"
+"x": "efdeef0ee405",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "3",
 "t": "حقوق المرة والطفل والاقليات وذوي الاعاقة في المواثيق الدولية",
 "k": "theoretical",
 "id": "0a3b2dbc6475",
-"x": "f79a6cc71518"
+"x": "f79a6cc71518",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "4",
@@ -389,63 +469,99 @@
 "t": "مكافحة الانتهاكات الجسمية لحقوق الانسان",
 "k": "theoretical",
 "id": "d9186dc76696",
-"x": "bbb4c879d9f5"
+"x": "bbb4c879d9f5",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "6",
 "t": "القانون الدولي الانساني وحماية حقوق الانسان في النزاعات",
 "k": "theoretical",
 "id": "9c5adc42ea5f",
-"x": "7714dc6ad299"
+"x": "7714dc6ad299",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "8",
 "t": "الانتهاكات الجسيمة لحقوق الانسان في العراق",
 "k": "theoretical",
 "id": "7620a3288614",
-"x": "10fa8b300229"
+"x": "10fa8b300229",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "9",
 "t": "مجلس حقوق الانسان والية الاستعراض الدوري الشامل",
 "k": "theoretical",
 "id": "f6b9f9d0ed59",
-"x": "65af893b0e6b"
+"x": "65af893b0e6b",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "10",
 "t": "اليات الحماية الدولية والاقليمية لحقوق الانسان وسبل المساءلة",
 "k": "theoretical",
 "id": "2e5384c9e029",
-"x": "32e72d85e56b"
+"x": "32e72d85e56b",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "11",
 "t": "التحديات التي تواجه حقوق الانسان",
 "k": "theoretical",
 "id": "28e1c4f67651",
-"x": "c0fca779a7ca"
+"x": "c0fca779a7ca",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "12",
 "t": "الاليات الوطنية والاجرائية لتعزيز حقوق الانسان",
 "k": "theoretical",
 "id": "722a531ce73b",
-"x": "e94bdfd47157"
+"x": "e94bdfd47157",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "13",
 "t": "المفاهيم التاريخية لنشاة الديمقراطية",
 "k": "theoretical",
 "id": "8c792dedcd7d",
-"x": "0577dff1ef7d"
+"x": "0577dff1ef7d",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "14",
 "t": "تطوير الديمقراطية في العصر الحديث",
 "k": "theoretical",
 "id": "49667c9e993c",
-"x": "8d807bb5443e"
+"x": "8d807bb5443e",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "15",
@@ -453,6 +569,12 @@
 "k": "theoretical",
 "id": "150674ecd09b",
 "x": "f53bf32806c1"
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -522,7 +644,11 @@
 "t": "مكونات البيئة الخاصة",
 "k": "theoretical",
 "id": "795d9afd4cf0",
-"x": "a4692089b44e"
+"x": "a4692089b44e",
+"L": [
+"principles-management",
+4
+]
 },
 {
 "w": "10",
@@ -536,7 +662,11 @@
 "t": "التخطيط الاستراتيجي",
 "k": "theoretical",
 "id": "66d99ffcfdd1",
-"x": "7c60909feeb2"
+"x": "7c60909feeb2",
+"L": [
+"principles-management",
+1
+]
 },
 {
 "w": "12",
@@ -550,7 +680,11 @@
 "t": "خطوات اتخاذ القرارات الاستراتيجية",
 "k": "theoretical",
 "id": "0af1559b4303",
-"x": "258160caee7e"
+"x": "258160caee7e",
+"L": [
+"principles-management",
+2
+]
 },
 {
 "w": "14",
@@ -565,6 +699,12 @@
 "k": "theoretical",
 "id": "66594ea32d4b",
 "x": "7d02948ec649"
+}
+],
+"lessons": [
+{
+"id": "principles-management",
+"title": "مبادئ الإدارة"
 }
 ]
 },
@@ -585,49 +725,77 @@
 "t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU.",
 "k": "theoretical",
 "id": "a734cefe6a5d",
-"x": "35a1217d1df9"
+"x": "35a1217d1df9",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
 "k": "practical",
 "id": "ff9f1473ec8c",
-"x": "1c60ffae0e68"
+"x": "1c60ffae0e68",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
 "k": "practical",
 "id": "177dd999dbd1",
-"x": "77418dd1fe42"
+"x": "77418dd1fe42",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "2",
 "t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
 "k": "theoretical",
 "id": "26e70493f347",
-"x": "f8fbbc79c4db"
+"x": "f8fbbc79c4db",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
 "t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
 "k": "practical",
 "id": "5e71e4625894",
-"x": "d672eaf07e3f"
+"x": "d672eaf07e3f",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "3",
 "t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
 "k": "theoretical",
 "id": "61a0a1a241b9",
-"x": "4541d0fed1f0"
+"x": "4541d0fed1f0",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "4",
 "t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
 "k": "practical",
 "id": "a410df5e316c",
-"x": "462640427531"
+"x": "462640427531",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
@@ -641,63 +809,99 @@
 "t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
 "k": "theoretical",
 "id": "77d4dc414618",
-"x": "23fe2a2c0c43"
+"x": "23fe2a2c0c43",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",
 "t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
 "k": "practical",
 "id": "acb836681ef4",
-"x": "303a4ed4dc30"
+"x": "303a4ed4dc30",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
 "k": "practical",
 "id": "427d558c3fa9",
-"x": "db48edd644b4"
+"x": "db48edd644b4",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
 "k": "theoretical",
 "id": "a3a2ea00634a",
-"x": "520b33188703"
+"x": "520b33188703",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
 "t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
 "k": "practical",
 "id": "0d9492648df7",
-"x": "39b22418c818"
+"x": "39b22418c818",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
 "k": "practical",
 "id": "2187814e7de6",
-"x": "b267af3370f6"
+"x": "b267af3370f6",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
 "k": "theoretical",
 "id": "30a4822af8a0",
-"x": "c9f957980b7c"
+"x": "c9f957980b7c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
 "k": "practical",
 "id": "b82157066cea",
-"x": "1678fbeccf91"
+"x": "1678fbeccf91",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
 "k": "theoretical",
 "id": "cb7143e448d1",
-"x": "919f63fc3469"
+"x": "919f63fc3469",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
@@ -711,35 +915,55 @@
 "t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
 "k": "theoretical",
 "id": "7af0757b9423",
-"x": "efd1446996b1"
+"x": "efd1446996b1",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
 "t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
 "k": "theoretical",
 "id": "fcbec6a7757e",
-"x": "21e9cc021ecd"
+"x": "21e9cc021ecd",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
 "k": "theoretical",
 "id": "9525fffff0c7",
-"x": "c7593eeb8310"
+"x": "c7593eeb8310",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
 "k": "theoretical",
 "id": "141e204f22b5",
-"x": "b07fe64652ac"
+"x": "b07fe64652ac",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "14",
 "t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
 "k": "theoretical",
 "id": "26b621949213",
-"x": "d7b41b975c96"
+"x": "d7b41b975c96",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "15",
@@ -747,6 +971,12 @@
 "k": "theoretical",
 "id": "a3035742ab12",
 "x": "8d770d55c713"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -767,14 +997,22 @@
 "t": "Security and Networking: What is a network? Types of networks. Basic network components.",
 "k": "theoretical",
 "id": "4f9bf1010d5c",
-"x": "93c10f875d08"
+"x": "93c10f875d08",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "1",
 "t": "Advanced Microsoft Word: Preparing academic research papers and reports, creating automatic tables of contents and indexes, and managing references and citations.",
 "k": "practical",
 "id": "fe442e9dae1f",
-"x": "1212e73a10c3"
+"x": "1212e73a10c3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "2",
@@ -788,7 +1026,11 @@
 "t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
 "k": "theoretical",
 "id": "f18ebf9fb006",
-"x": "316f2eaee277"
+"x": "316f2eaee277",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "3",
@@ -802,21 +1044,33 @@
 "t": "Advanced Microsoft Excel: Using advanced functions, sorting and filtering data, and performing data analysis.",
 "k": "practical",
 "id": "735827703afe",
-"x": "243b315f855e"
+"x": "243b315f855e",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Advanced Google Sheets: Using conditional functions, pivot tables, charts, and creating interactive dashboards.",
 "k": "practical",
 "id": "67d2789d9163",
-"x": "ac61b379204d"
+"x": "ac61b379204d",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter.",
 "k": "theoretical",
 "id": "cf2d454a96cc",
-"x": "2ca0ba1cdd83"
+"x": "2ca0ba1cdd83",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",
@@ -830,7 +1084,11 @@
 "t": "Advanced Microsoft PowerPoint: Designing professional presentations, inserting multimedia elements, and applying animations and transitions.",
 "k": "practical",
 "id": "d5529697644d",
-"x": "0b32fc78dfa0"
+"x": "0b32fc78dfa0",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
@@ -844,7 +1102,11 @@
 "t": "Advanced Google Slides: Creating interactive presentations and collaborating through real-time group editing.",
 "k": "practical",
 "id": "b76d27226d5e",
-"x": "7418178201b7"
+"x": "7418178201b7",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
@@ -858,14 +1120,22 @@
 "t": "Advanced Google Forms: Creating online quizzes and surveys, linking responses to Google Sheets, and analyzing collected data.",
 "k": "practical",
 "id": "b528749a1bc9",
-"x": "98d3e7f801a3"
+"x": "98d3e7f801a3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Microsoft Office and PDF Applications: Converting documents between different formats, managing PDF files, and integrating Microsoft Office applications.",
 "k": "practical",
 "id": "137fc5a1d1a3",
-"x": "4759722586b9"
+"x": "4759722586b9",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
@@ -886,7 +1156,11 @@
 "t": "Artificial Intelligence Applications: Using AI tools for academic research, writing assistance, summarization, and data analysis.",
 "k": "practical",
 "id": "cfe86fe6b9a2",
-"x": "7595fddc7d0b"
+"x": "7595fddc7d0b",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
@@ -900,7 +1174,11 @@
 "t": "Integrated Digital Project: Developing and presenting an integrated project using desktop office applications, cloud-based tools, and artificial intelligence applications.",
 "k": "practical",
 "id": "fabc0719c789",
-"x": "8e2df2d8a3f2"
+"x": "8e2df2d8a3f2",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
@@ -936,6 +1214,12 @@
 "k": "theoretical",
 "id": "c0690e4fc6bb",
 "x": "146c975eb090"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },

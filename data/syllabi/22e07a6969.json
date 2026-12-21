@@ -1,11 +1,11 @@
 {
 "id": "22e07a6969",
 "alias": [
-"3fe81e3285"
+"62a7b7f24b"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Nursing",
-"department": "Department of Nursing",
+"college": "كلية التمريض",
+"department": "التمريض",
 "year": "2026-2027",
 "courses": [
 {
@@ -25,7 +25,11 @@
 "t": "Introduction to anatomy",
 "k": "practical",
 "id": "7c51e9ee6385",
-"x": "30e2188bda74"
+"x": "30e2188bda74",
+"L": [
+"anatomy-physiology",
+0
+]
 },
 {
 "w": "1",
@@ -39,7 +43,11 @@
 "t": "urinary system",
 "k": "practical",
 "id": "1c42948699ee",
-"x": "75bf42745763"
+"x": "75bf42745763",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "2",
@@ -60,7 +68,11 @@
 "t": "digestive system",
 "k": "practical",
 "id": "ad0e5c74068b",
-"x": "afd30919c307"
+"x": "afd30919c307",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "4",
@@ -74,35 +86,55 @@
 "t": "Digestive System (1)",
 "k": "theoretical",
 "id": "fe60856c54cb",
-"x": "8f413055aa4e"
+"x": "8f413055aa4e",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "5",
 "t": "nervous system",
 "k": "practical",
 "id": "1cb656063e7b",
-"x": "d5d45d234880"
+"x": "d5d45d234880",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "5",
 "t": "Digestive System (2)",
 "k": "theoretical",
 "id": "bcb5743edaa7",
-"x": "9f4ecd6d9c26"
+"x": "9f4ecd6d9c26",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "6",
 "t": "Respiratory system (1)",
 "k": "theoretical",
 "id": "630421efdb5e",
-"x": "d423ed62c5dd"
+"x": "d423ed62c5dd",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "6",
 "t": "male reproductive system",
 "k": "practical",
 "id": "b2bec9993c7a",
-"x": "506830cfc0f0"
+"x": "506830cfc0f0",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "7",
@@ -116,21 +148,33 @@
 "t": "female reproductive system",
 "k": "practical",
 "id": "954fc4f19bad",
-"x": "fb3bff45eaf0"
+"x": "fb3bff45eaf0",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "8",
 "t": "respiratory system",
 "k": "practical",
 "id": "553595246726",
-"x": "99900e2f288a"
+"x": "99900e2f288a",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "8",
 "t": "Respiratory system (2)",
 "k": "theoretical",
 "id": "f12f3da06639",
-"x": "2461ef498c42"
+"x": "2461ef498c42",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "9",
@@ -144,49 +188,77 @@
 "t": "lymphatic system",
 "k": "practical",
 "id": "e971e96b5a36",
-"x": "383517387372"
+"x": "383517387372",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "10",
 "t": "Cardiovascular System",
 "k": "theoretical",
 "id": "15725dbc9d63",
-"x": "70c406223e34"
+"x": "70c406223e34",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "10",
 "t": "cardiovascular system",
 "k": "practical",
 "id": "66a8adbea48b",
-"x": "71833a132c3a"
+"x": "71833a132c3a",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "11",
 "t": "Urinary system",
 "k": "theoretical",
 "id": "099741aaeddf",
-"x": "61e9b3d770a1"
+"x": "61e9b3d770a1",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "12",
 "t": "female reproductive system",
 "k": "theoretical",
 "id": "db9e837d7fa5",
-"x": "865d993ef309"
+"x": "865d993ef309",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "13",
 "t": "male reproductive system",
 "k": "theoretical",
 "id": "3e82b95517ea",
-"x": "0747494f644e"
+"x": "0747494f644e",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "14",
 "t": "Endocrine and lymphatic system",
 "k": "theoretical",
 "id": "46c34ee4aa36",
-"x": "65330d4fcc85"
+"x": "65330d4fcc85",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "15",
@@ -194,6 +266,12 @@
 "k": "theoretical",
 "id": "53f2b21fdda6",
 "x": "ccb19b9cdfdd"
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
 }
 ]
 },
@@ -228,7 +306,11 @@
 "t": "Introduction the most commonly used glassware and equipment in biochemistry laboratories Lab. Experiment: We learn about glassware and laboratory devices",
 "k": "practical",
 "id": "51bbdc6381a0",
-"x": "0dc554831014"
+"x": "0dc554831014",
+"L": [
+"clinical-biochemistry",
+0
+]
 },
 {
 "w": "2",
@@ -249,21 +331,33 @@
 "t": "Carbohydrates",
 "k": "theoretical",
 "id": "9de21347a3d8",
-"x": "d94c4302b359"
+"x": "d94c4302b359",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "4",
 "t": "Classification of carbohydrates",
 "k": "theoretical",
 "id": "1b55b69d9b0c",
-"x": "733c8636b375"
+"x": "733c8636b375",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "4",
 "t": "Determination of Albumin, Globulin and Total Protein Lab. Experiment: We estimate the conc. Of albumin in blood serum",
 "k": "practical",
 "id": "792d183af992",
-"x": "6db229ee8710"
+"x": "6db229ee8710",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "5",
@@ -277,14 +371,22 @@
 "t": "Cholesterol Lab. Experiment: We estimate the conc. Of cholesterol in blood serum",
 "k": "practical",
 "id": "f6802c008a21",
-"x": "de52715c4ee7"
+"x": "de52715c4ee7",
+"L": [
+"clinical-biochemistry",
+3
+]
 },
 {
 "w": "6",
 "t": "Digestion of carbohydrates",
 "k": "theoretical",
 "id": "3f1fa69b1651",
-"x": "2218adc6562c"
+"x": "2218adc6562c",
+"L": [
+"clinical-biochemistry",
+1
+]
 },
 {
 "w": "6",
@@ -319,7 +421,11 @@
 "t": "Proteins",
 "k": "theoretical",
 "id": "80416109cd7c",
-"x": "53577986b301"
+"x": "53577986b301",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "9",
@@ -333,21 +439,33 @@
 "t": "Classification of Proteins",
 "k": "theoretical",
 "id": "b1e07af3c9ec",
-"x": "72832354b494"
+"x": "72832354b494",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "10",
 "t": "Lipids",
 "k": "theoretical",
 "id": "472ced8d969e",
-"x": "97146f4ad589"
+"x": "97146f4ad589",
+"L": [
+"clinical-biochemistry",
+3
+]
 },
 {
 "w": "11",
 "t": "Fatty acids",
 "k": "theoretical",
 "id": "97273cfab683",
-"x": "40b313f3ee1d"
+"x": "40b313f3ee1d",
+"L": [
+"clinical-biochemistry",
+3
+]
 },
 {
 "w": "12",
@@ -361,7 +479,11 @@
 "t": "Biuret Test for Proteins",
 "k": "theoretical",
 "id": "44b7d36d3c4e",
-"x": "994a2519c899"
+"x": "994a2519c899",
+"L": [
+"clinical-biochemistry",
+2
+]
 },
 {
 "w": "14",
@@ -376,6 +498,12 @@
 "k": "theoretical",
 "id": "c10976d7a2fd",
 "x": "d6e90f08f011"
+}
+],
+"lessons": [
+{
+"id": "clinical-biochemistry",
+"title": "الكيمياء الحياتية"
 }
 ]
 },
@@ -578,49 +706,77 @@
 "t": "Blood (1)",
 "k": "theoretical",
 "id": "25ad62556116",
-"x": "8ccd9159abac"
+"x": "8ccd9159abac",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "1",
 "t": "blood group",
 "k": "practical",
 "id": "a9be9b3c5d7b",
-"x": "522633f01bc3"
+"x": "522633f01bc3",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "2",
 "t": "urinary system",
 "k": "practical",
 "id": "5e08718847a4",
-"x": "df43aa6dd92c"
+"x": "df43aa6dd92c",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "2",
 "t": "Blood (2)",
 "k": "theoretical",
 "id": "7e45b84ab307",
-"x": "0df777f6f0a5"
+"x": "0df777f6f0a5",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "3",
 "t": "digestive system",
 "k": "practical",
 "id": "6b186245a320",
-"x": "a7626a67531f"
+"x": "a7626a67531f",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "3",
 "t": "Physiology of Upper digestive system (1)",
 "k": "theoretical",
 "id": "e90a2c55e4e4",
-"x": "6dde7f25bba4"
+"x": "6dde7f25bba4",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "4",
 "t": "Physiology of lower of Digestive System (2)",
 "k": "theoretical",
 "id": "41f6154d971a",
-"x": "17cd92362f2b"
+"x": "17cd92362f2b",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "4",
@@ -634,7 +790,11 @@
 "t": "Physiology of Respiratory System",
 "k": "theoretical",
 "id": "4ddf719beae2",
-"x": "3a4fa322b187"
+"x": "3a4fa322b187",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "5",
@@ -648,7 +808,11 @@
 "t": "male reproductive system",
 "k": "practical",
 "id": "6b79ef17294c",
-"x": "2d1c7cb248bb"
+"x": "2d1c7cb248bb",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "6",
@@ -669,77 +833,121 @@
 "t": "respiratory system",
 "k": "practical",
 "id": "f861dabee821",
-"x": "cbd89e6351e8"
+"x": "cbd89e6351e8",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "8",
 "t": "respiratory system",
 "k": "practical",
 "id": "a46d8ba355fa",
-"x": "9aa8bf0b7945"
+"x": "9aa8bf0b7945",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "8",
 "t": "Cardiovascular system physiology",
 "k": "theoretical",
 "id": "be72c323fe37",
-"x": "c8c9369377ac"
+"x": "c8c9369377ac",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "9",
 "t": "Urinary system physiology",
 "k": "theoretical",
 "id": "445acb04455f",
-"x": "0fb58a9273ae"
+"x": "0fb58a9273ae",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "9",
 "t": "female reproductive system",
 "k": "practical",
 "id": "ad64ab553bab",
-"x": "efdde2f5a60f"
+"x": "efdde2f5a60f",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "10",
 "t": "nervous system",
 "k": "practical",
 "id": "057f018a7e11",
-"x": "c311323f75fc"
+"x": "c311323f75fc",
+"L": [
+"anatomy-physiology",
+4
+]
 },
 {
 "w": "10",
 "t": "male reproductive system",
 "k": "theoretical",
 "id": "9157f9c2a9f6",
-"x": "cf88c3c9adfc"
+"x": "cf88c3c9adfc",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "11",
 "t": "female reproductive system(1)",
 "k": "theoretical",
 "id": "66ac63f6ee8f",
-"x": "c37f8e080109"
+"x": "c37f8e080109",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "12",
 "t": "female reproductive system(2)",
 "k": "theoretical",
 "id": "aa9631a79bec",
-"x": "f2c44e9d3302"
+"x": "f2c44e9d3302",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "13",
 "t": "Endocrine System( 1)",
 "k": "theoretical",
 "id": "4a0e120f1d87",
-"x": "7c55360b1dc0"
+"x": "7c55360b1dc0",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "14",
 "t": "Endocrine System( 2)",
 "k": "theoretical",
 "id": "331c48157b0b",
-"x": "1ecbe070b27c"
+"x": "1ecbe070b27c",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "15",
@@ -747,6 +955,12 @@
 "k": "theoretical",
 "id": "9d006fb3ddf8",
 "x": "4c3f0e1b3731"
+}
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
 }
 ]
 },
@@ -767,21 +981,33 @@
 "t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
 "k": "practical",
 "id": "633f458584b4",
-"x": "3ed666632572"
+"x": "3ed666632572",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to computers and their importance in nursing",
 "k": "theoretical",
 "id": "b095714dd79a",
-"x": "d5b86c9f6d29"
+"x": "d5b86c9f6d29",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
 "k": "practical",
 "id": "302df0b77e0b",
-"x": "064b65024598"
+"x": "064b65024598",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "2",
@@ -795,7 +1021,11 @@
 "t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
 "k": "practical",
 "id": "7448a28de089",
-"x": "f077f581b71a"
+"x": "f077f581b71a",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "3",
@@ -809,77 +1039,122 @@
 "t": "CPU, motherboard, RAM, and ROM",
 "k": "theoretical",
 "id": "14238138da8d",
-"x": "2abde2e068ae"
+"x": "2abde2e068ae",
+"L": [
+"computer",
+0
+],
+"m": "auto"
 },
 {
 "w": "4",
 "t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
 "k": "practical",
 "id": "6b4085f10378",
-"x": "43497c49141f"
+"x": "43497c49141f",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
 "k": "practical",
 "id": "8c3fa2ce93fd",
-"x": "d59fe181a072"
+"x": "d59fe181a072",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Storage devices and computer connectivity",
 "k": "theoretical",
 "id": "e7cd99aea178",
-"x": "c7f9d9587134"
+"x": "c7f9d9587134",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "6",
 "t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
 "k": "practical",
 "id": "5acacadd1da4",
-"x": "8b04e47a8fec"
+"x": "8b04e47a8fec",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Introduction to computer software and its types",
 "k": "theoretical",
 "id": "941f435bbd89",
-"x": "14b30c2f05fe"
+"x": "14b30c2f05fe",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "7",
 "t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
 "k": "practical",
 "id": "188f3e34b6c1",
-"x": "d1880e987f18"
+"x": "d1880e987f18",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
 "k": "practical",
 "id": "0d14b676238c",
-"x": "b7803cb5d3c1"
+"x": "b7803cb5d3c1",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Operating systems and Microsoft Windows",
 "k": "theoretical",
 "id": "90e03e5df0ad",
-"x": "3053d51a97ad"
+"x": "3053d51a97ad",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "9",
 "t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
 "k": "practical",
 "id": "85da3e01b7e8",
-"x": "80ec4c2ed11c"
+"x": "80ec4c2ed11c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "File management and computer security",
 "k": "theoretical",
 "id": "e2864004ef3d",
-"x": "ea4aa90db842"
+"x": "ea4aa90db842",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "10",
@@ -893,35 +1168,55 @@
 "t": "Microsoft Word and its applications in nursing",
 "k": "theoretical",
 "id": "1be7b7144588",
-"x": "b72f75fc2fa0"
+"x": "b72f75fc2fa0",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
 "t": "Advanced document formatting",
 "k": "theoretical",
 "id": "633e59f68f97",
-"x": "284b5b94bb1a"
+"x": "284b5b94bb1a",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "Microsoft Excel fundamentals",
 "k": "theoretical",
 "id": "fe7ab42ff64c",
-"x": "8717cf217f74"
+"x": "8717cf217f74",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Excel formulas, functions, and charts",
 "k": "theoretical",
 "id": "55f00b8a1f55",
-"x": "186fc0ceb3d2"
+"x": "186fc0ceb3d2",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "14",
 "t": "Microsoft PowerPoint",
 "k": "theoretical",
 "id": "aef9221d7d5b",
-"x": "b4f04ead678c"
+"x": "b4f04ead678c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "15",
@@ -929,6 +1224,12 @@
 "k": "theoretical",
 "id": "21f1c45633c2",
 "x": "b1484d0de607"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -1383,14 +1684,22 @@
 "t": "Introduction to Microbiology and Classification of Microorganisms",
 "k": "theoretical",
 "id": "6c285314ef17",
-"x": "0ec66a86c608"
+"x": "0ec66a86c608",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "1",
 "t": "Safety in the Microbiology Laboratory",
 "k": "practical",
 "id": "be4d0e5fde65",
-"x": "2f3f8b0ef1ef"
+"x": "2f3f8b0ef1ef",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "2",
@@ -1404,7 +1713,11 @@
 "t": "Sterilization and Disinfection",
 "k": "practical",
 "id": "a6c5f2c2b143",
-"x": "4c7ac0f2bd3c"
+"x": "4c7ac0f2bd3c",
+"L": [
+"medical-bacteriology",
+1
+]
 },
 {
 "w": "3",
@@ -1425,35 +1738,55 @@
 "t": "Gram Stain",
 "k": "practical",
 "id": "4aa80008357e",
-"x": "5088a23f53fb"
+"x": "5088a23f53fb",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "4",
 "t": "Control of Microorganisms by Physical Agents (Sterilization)",
 "k": "theoretical",
 "id": "fdd8f7b5b343",
-"x": "2a2ca69e58d1"
+"x": "2a2ca69e58d1",
+"L": [
+"medical-bacteriology",
+1
+]
 },
 {
 "w": "5",
 "t": "Bacterial Growth, Nutrition and the Growth Curve",
 "k": "theoretical",
 "id": "1087e1493a9c",
-"x": "80b96f25627e"
+"x": "80b96f25627e",
+"L": [
+"medical-bacteriology",
+2
+]
 },
 {
 "w": "5",
 "t": "Gram-Positive Cocci: Genus Staphylococcus",
 "k": "practical",
 "id": "d9827b8a6d47",
-"x": "16cfd41f55ed"
+"x": "16cfd41f55ed",
+"L": [
+"medical-bacteriology",
+5
+]
 },
 {
 "w": "6",
 "t": "Gram-Positive Cocci: Genus Staphylococcus",
 "k": "theoretical",
 "id": "3906a3982ed8",
-"x": "cca6db42ce5c"
+"x": "cca6db42ce5c",
+"L": [
+"medical-bacteriology",
+5
+]
 },
 {
 "w": "6",
@@ -1481,35 +1814,55 @@
 "t": "Culture Media: Types, Preparation and Uses",
 "k": "practical",
 "id": "3a69c93747a1",
-"x": "d4c99e15efef"
+"x": "d4c99e15efef",
+"L": [
+"medical-bacteriology",
+2
+]
 },
 {
 "w": "8",
 "t": "Gram-Positive Cocci: Genus Streptococcus",
 "k": "theoretical",
 "id": "8ce4dbac57fc",
-"x": "2d6d8ab0fbb9"
+"x": "2d6d8ab0fbb9",
+"L": [
+"medical-bacteriology",
+5
+]
 },
 {
 "w": "9",
 "t": "Specimen Collection, Transport and Interpretation of Results",
 "k": "practical",
 "id": "bc5cc64874f9",
-"x": "bf1c76f2e579"
+"x": "bf1c76f2e579",
+"L": [
+"medical-bacteriology",
+2
+]
 },
 {
 "w": "9",
 "t": "Gram-Negative Cocci: Genus Neisseria",
 "k": "theoretical",
 "id": "e9ace175fe32",
-"x": "e625c0b39018"
+"x": "e625c0b39018",
+"L": [
+"medical-bacteriology",
+7
+]
 },
 {
 "w": "10",
 "t": "Gram-Positive Spore-Forming Bacilli: Genus Bacillus",
 "k": "theoretical",
 "id": "7462cc4c57c6",
-"x": "08c0c431cc32"
+"x": "08c0c431cc32",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "10",
@@ -1523,7 +1876,11 @@
 "t": "Gram-Positive Spore-Forming Bacilli: Genus Clostridium",
 "k": "theoretical",
 "id": "f6614e8314e8",
-"x": "e5ff8a08aadb"
+"x": "e5ff8a08aadb",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "12",
@@ -1537,14 +1894,28 @@
 "t": "Gram-Negative Enteric Bacilli: Escherichia coli, Salmonella and Shigella",
 "k": "theoretical",
 "id": "5764a05b8823",
-"x": "8a852acb9e54"
+"x": "8a852acb9e54",
+"L": [
+"medical-bacteriology",
+8
+]
 },
 {
 "w": "14",
 "t": "Genus Mycobacterium: M. tuberculosis and M. leprae",
 "k": "theoretical",
 "id": "b3c32392b7ea",
-"x": "36168f80a1bf"
+"x": "36168f80a1bf",
+"L": [
+"medical-bacteriology",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "medical-bacteriology",
+"title": "علم البكتريا الطبية والتشخيصية"
 }
 ]
 },
@@ -1565,14 +1936,22 @@
 "t": "Security and Networking: What is a network? Types of networks. Basic network components.",
 "k": "theoretical",
 "id": "bf5a2e97dcce",
-"x": "41e466c7bddd"
+"x": "41e466c7bddd",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "1",
 "t": "Advanced Microsoft Word: Preparing academic research papers and reports, creating automatic tables of contents and indexes, and managing references and citations.",
 "k": "practical",
 "id": "bfd2a1c9194a",
-"x": "5f508e54162c"
+"x": "5f508e54162c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "2",
@@ -1586,7 +1965,11 @@
 "t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
 "k": "theoretical",
 "id": "cf461d6953ae",
-"x": "71f47ed1f81d"
+"x": "71f47ed1f81d",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "3",
@@ -1600,28 +1983,44 @@
 "t": "Advanced Microsoft Excel: Using advanced functions, sorting and filtering data, and performing data analysis.",
 "k": "practical",
 "id": "9b7c2e283aea",
-"x": "e18bf7452470"
+"x": "e18bf7452470",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Advanced Google Sheets: Using conditional functions, pivot tables, charts, and creating interactive dashboards.",
 "k": "practical",
 "id": "1b00bb3d858d",
-"x": "94f10ac2d997"
+"x": "94f10ac2d997",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter.",
 "k": "theoretical",
 "id": "1d91e05ec647",
-"x": "443652b0098e"
+"x": "443652b0098e",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",
 "t": "Advanced Microsoft PowerPoint: Designing professional presentations, inserting multimedia elements, and applying animations and transitions.",
 "k": "practical",
 "id": "01f998e427a5",
-"x": "b3de2bce3e8e"
+"x": "b3de2bce3e8e",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
@@ -1635,7 +2034,11 @@
 "t": "Advanced Google Slides: Creating interactive presentations and collaborating through real-time group editing.",
 "k": "practical",
 "id": "365dd2f65a7b",
-"x": "74ffb432fde8"
+"x": "74ffb432fde8",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
@@ -1649,14 +2052,22 @@
 "t": "Advanced Google Forms: Creating online quizzes and surveys, linking responses to Google Sheets, and analyzing collected data.",
 "k": "practical",
 "id": "eb58f7327818",
-"x": "66795dd5138b"
+"x": "66795dd5138b",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Microsoft Office and PDF Applications: Converting documents between different formats, managing PDF files, and integrating Microsoft Office applications.",
 "k": "practical",
 "id": "96139ca5ce4a",
-"x": "22acfad7a1a6"
+"x": "22acfad7a1a6",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
@@ -1670,7 +2081,11 @@
 "t": "Artificial Intelligence Applications: Using AI tools for academic research, writing assistance, summarization, and data analysis.",
 "k": "practical",
 "id": "3f381e175f26",
-"x": "254bbf318870"
+"x": "254bbf318870",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
@@ -1691,7 +2106,11 @@
 "t": "Integrated Digital Project: Developing and presenting an integrated project using desktop office applications, cloud-based tools, and artificial intelligence applications.",
 "k": "practical",
 "id": "8d7fc876d789",
-"x": "64c20e0aa80e"
+"x": "64c20e0aa80e",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
@@ -1728,6 +2147,12 @@
 "id": "40dc3ce58a3f",
 "x": "fd8a973eafb3"
 }
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
+}
 ]
 },
 {
@@ -1747,7 +2172,11 @@
 "t": "Introduction to Parasitology",
 "k": "theoretical",
 "id": "4cb0df670428",
-"x": "07bbd4cd76d5"
+"x": "07bbd4cd76d5",
+"L": [
+"medical-bacteriology",
+0
+]
 },
 {
 "w": "1",
@@ -1887,7 +2316,11 @@
 "t": "General Virology: Properties, Replication and Pathogenesis of Viruses",
 "k": "theoretical",
 "id": "f979d531dbb0",
-"x": "947838cd21b4"
+"x": "947838cd21b4",
+"L": [
+"medical-bacteriology",
+4
+]
 },
 {
 "w": "12",
@@ -1916,6 +2349,12 @@
 "k": "theoretical",
 "id": "3f9e3c981ac9",
 "x": "ac20cf65fdbc"
+}
+],
+"lessons": [
+{
+"id": "medical-bacteriology",
+"title": "علم البكتريا الطبية والتشخيصية"
 }
 ]
 }

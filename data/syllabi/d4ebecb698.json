@@ -1,11 +1,11 @@
 {
 "id": "d4ebecb698",
 "alias": [
-"1a4d827b4c"
+"e303706176"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Technical Engineering",
-"department": "Department of Medical Equipment Technology Engineering",
+"college": "كلية الهندسة التقنية",
+"department": "هندسة تقنيات الأجهزة الطبية",
 "year": "2026-2027",
 "courses": [
 {
@@ -25,7 +25,11 @@
 "t": "Symbols and abbreviations. Resistor types, and how to read resistors values. Resistor values according to different series.",
 "k": "theoretical",
 "id": "91038d8bf82c",
-"x": "429c46c9d7c5"
+"x": "429c46c9d7c5",
+"L": [
+"elec-fund-dc",
+0
+]
 },
 {
 "w": "1",
@@ -39,7 +43,11 @@
 "t": "Voltage, current, charge, and power. Independent voltage and current sources. Dependent four types of voltage and current sources. Network and circuit definitions. Ohm’s law.",
 "k": "theoretical",
 "id": "64df479ccca2",
-"x": "56addb6ce898"
+"x": "56addb6ce898",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "2",
@@ -53,56 +61,88 @@
 "t": "Reading the resistors by color code. Ohm’s law. Series and parallel connection. Effect of temperature on resistor value.",
 "k": "practical",
 "id": "280be3b483be",
-"x": "5726d5908485"
+"x": "5726d5908485",
+"L": [
+"elec-fund-dc",
+0
+]
 },
 {
 "w": "3",
 "t": "Power absorption. Resistivity and Conductivity. Effect of heat on resistance value",
 "k": "theoretical",
 "id": "796bf7d4241e",
-"x": "7e59d6ddf8b1"
+"x": "7e59d6ddf8b1",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "4",
 "t": "Reading the resistors by color code. Ohm’s law. Series and parallel connection. Effect of temperature on resistor value.",
 "k": "practical",
 "id": "0bad27e52abd",
-"x": "b6b879c54633"
+"x": "b6b879c54633",
+"L": [
+"elec-fund-dc",
+0
+]
 },
 {
 "w": "4",
 "t": "Series and parallel resistor connections. Delta-Wye and Wye-Delta transformations.",
 "k": "theoretical",
 "id": "2b8057f4c6b6",
-"x": "557178ce110d"
+"x": "557178ce110d",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "5",
 "t": "Electrical circuit elements, nodes, paths, loops, and branches. Kirchhoff's Current Law (KCL).",
 "k": "theoretical",
 "id": "251d65ea5f76",
-"x": "209849ec8a9b"
+"x": "209849ec8a9b",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "5",
 "t": "Kirchhoff's Voltage Law (KVL), series and parallel connected sources, and basic circuit analysis.",
 "k": "practical",
 "id": "aebb09a69cd8",
-"x": "090d72e049a2"
+"x": "090d72e049a2",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "6",
 "t": "Kirchhoff's Voltage Law (KVL), series and parallel connected sources, and basic circuit analysis.",
 "k": "theoretical",
 "id": "b7ca92e2d6e4",
-"x": "f0fb8d909d36"
+"x": "f0fb8d909d36",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "6",
 "t": "Delta-Wye conversion.",
 "k": "practical",
 "id": "d33e6cf85b61",
-"x": "e137747abbcc"
+"x": "e137747abbcc",
+"L": [
+"elec-fund-dc",
+7
+]
 },
 {
 "w": "7",
@@ -123,63 +163,99 @@
 "t": "Single-loop and single-node-pair circuits. Series and parallel connected sources and resistors.",
 "k": "theoretical",
 "id": "f3424d5dba07",
-"x": "2fc63581b8ac"
+"x": "2fc63581b8ac",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "9",
 "t": "Thevenin’s equivalent circuit.",
 "k": "practical",
 "id": "53e86d8b4c23",
-"x": "2bcc9c7ecdf8"
+"x": "2bcc9c7ecdf8",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "9",
 "t": "Voltage and current division. Nodal analysis, the super node, mesh analysis, the super mesh and, comparison between nodal and mesh analysis",
 "k": "theoretical",
 "id": "e8a43ba6fe96",
-"x": "0d33ec293891"
+"x": "0d33ec293891",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "10",
 "t": "Thevenin’s equivalent circuit.",
 "k": "practical",
 "id": "5794e3ce2986",
-"x": "342ed3cb9898"
+"x": "342ed3cb9898",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "10",
 "t": "Linearity and superposition and, source transformation.",
 "k": "theoretical",
 "id": "a4374a52fa85",
-"x": "aac5ceabfcc6"
+"x": "aac5ceabfcc6",
+"L": [
+"elec-fund-dc",
+4
+]
 },
 {
 "w": "11",
 "t": "Source transformation and applications in DC circuit analysis.",
 "k": "theoretical",
 "id": "72e2019c4d4e",
-"x": "2d5c5f5e078e"
+"x": "2d5c5f5e078e",
+"L": [
+"elec-fund-dc",
+4
+]
 },
 {
 "w": "12",
 "t": "Thevenin’s equivalent circuit.",
 "k": "theoretical",
 "id": "36ae0109eea9",
-"x": "365892b1612d"
+"x": "365892b1612d",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "13",
 "t": "Norton’s equivalent circuit.",
 "k": "theoretical",
 "id": "626802a1df51",
-"x": "2bd43b92de54"
+"x": "2bd43b92de54",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "14",
 "t": "Maximum Power Transfer Theorem.",
 "k": "theoretical",
 "id": "3919d4c84546",
-"x": "6aea5d29ab7d"
+"x": "6aea5d29ab7d",
+"L": [
+"elec-fund-dc",
+10
+]
 },
 {
 "w": "15",
@@ -187,6 +263,12 @@
 "k": "theoretical",
 "id": "eb3ff9a80335",
 "x": "24a7508991ac"
+}
+],
+"lessons": [
+{
+"id": "elec-fund-dc",
+"title": "أساسيات الهندسة الكهربائية (التيار المستمر)"
 }
 ]
 },
@@ -207,14 +289,22 @@
 "t": "'-Get a quick introduction to AutoCAD -Drawing Setup in AutoCAD -Use precision drawing tools such as Grid, Object Snap, and Limits to create accurate measurements in drawings.",
 "k": "theoretical",
 "id": "2cb068a6af9d",
-"x": "680e50b747ef"
+"x": "680e50b747ef",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "1",
 "t": "Getting Started with AutoCAD",
 "k": "practical",
 "id": "8d2b6f9ef473",
-"x": "5c59e4140bd5"
+"x": "5c59e4140bd5",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "2",
@@ -228,28 +318,44 @@
 "t": "Basic Draw Commands",
 "k": "practical",
 "id": "85e02317193f",
-"x": "541737904846"
+"x": "541737904846",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
 "t": "Drawing Precision in AutoCAD",
 "k": "practical",
 "id": "091e56f4fdb5",
-"x": "d65b5b584d8b"
+"x": "d65b5b584d8b",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "3",
 "t": "Draw menu (line, poly line, polygon, rectangle).",
 "k": "theoretical",
 "id": "dc35a3199883",
-"x": "ce09b97d74ab"
+"x": "ce09b97d74ab",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "4",
 "t": "Modify commands",
 "k": "practical",
 "id": "01bf7cbd27b1",
-"x": "94ffe5dc629b"
+"x": "94ffe5dc629b",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "4",
@@ -263,28 +369,45 @@
 "t": "Draw menu ( arc, circle, ellipse, point and text).",
 "k": "theoretical",
 "id": "7d137f9ca800",
-"x": "3699786ee836"
+"x": "3699786ee836",
+"L": [
+"engineering-drawing-autocad",
+2
+],
+"m": "auto"
 },
 {
 "w": "5",
 "t": "Advanced Draw Commands",
 "k": "practical",
 "id": "be95fb76a0d7",
-"x": "d19513299023"
+"x": "d19513299023",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "6",
 "t": "Advanced Modify Commands",
 "k": "practical",
 "id": "45ab5c363128",
-"x": "d94600a611fb"
+"x": "d94600a611fb",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "6",
 "t": "Draw several shapes containing circles and texts ,Modify menu (erase, copy, mirror, move offset, )",
 "k": "theoretical",
 "id": "a44ca09615e9",
-"x": "d1061fe7d127"
+"x": "d1061fe7d127",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "7",
@@ -305,28 +428,44 @@
 "t": "Modify menu (rotate, trim, extend, explode)",
 "k": "theoretical",
 "id": "0a0366c6f2f2",
-"x": "97332e1da0bd"
+"x": "97332e1da0bd",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "8",
 "t": "Adding Dimensions",
 "k": "practical",
 "id": "4d3ea82656ce",
-"x": "7d0a67dd895b"
+"x": "7d0a67dd895b",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "9",
 "t": "Hatching / Text",
 "k": "practical",
 "id": "7541e7c5b80b",
-"x": "fa9a17e7efde"
+"x": "fa9a17e7efde",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "9",
 "t": "Properties and Layers in AutoCAD and dimension",
 "k": "theoretical",
 "id": "80d9d8b2a3c3",
-"x": "0254dc74d7ea"
+"x": "0254dc74d7ea",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "10",
@@ -340,14 +479,22 @@
 "t": "Orthographic projection",
 "k": "theoretical",
 "id": "d479a83c7683",
-"x": "4c22caa28c43"
+"x": "4c22caa28c43",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "11",
 "t": "Draw the three projection(front, side and top) of some shapes",
 "k": "theoretical",
 "id": "882fff62a352",
-"x": "f12e56c9b28d"
+"x": "f12e56c9b28d",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "12",
@@ -368,7 +515,11 @@
 "t": "Printing the graphic",
 "k": "theoretical",
 "id": "cae624d8edd0",
-"x": "fd89aa2d93a4"
+"x": "fd89aa2d93a4",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "15",
@@ -376,6 +527,12 @@
 "k": "theoretical",
 "id": "ade6f3681008",
 "x": "fa2567000a28"
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -396,7 +553,11 @@
 "t": "The Oscilloscope: Block Diagram and Operation",
 "k": "practical",
 "id": "223c095b3e48",
-"x": "ce6fb5b8e3d1"
+"x": "ce6fb5b8e3d1",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "1",
@@ -410,7 +571,11 @@
 "t": "Measuring DC, AC, Average and RMS Values with the Oscilloscope",
 "k": "practical",
 "id": "48fdaf8addaf",
-"x": "61a47512a9d9"
+"x": "61a47512a9d9",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "2",
@@ -452,21 +617,33 @@
 "t": "The series and parallel RLC circuit: overdamped, critically damped and underdamped responses",
 "k": "theoretical",
 "id": "4e16f6248497",
-"x": "2897f5cfb6ed"
+"x": "2897f5cfb6ed",
+"L": [
+"elec-circuits-ac",
+4
+]
 },
 {
 "w": "5",
 "t": "Step Response of a Series RLC Circuit",
 "k": "practical",
 "id": "6d98ec112f45",
-"x": "a0720bb17d08"
+"x": "a0720bb17d08",
+"L": [
+"elec-circuits-ac",
+4
+]
 },
 {
 "w": "6",
 "t": "Sinusoidal Response of an RC Circuit and its Phasor Diagram",
 "k": "practical",
 "id": "261a66e78447",
-"x": "873713f6de68"
+"x": "873713f6de68",
+"L": [
+"elec-circuits-ac",
+2
+]
 },
 {
 "w": "6",
@@ -480,7 +657,11 @@
 "t": "Sinusoidal Response of an RL Circuit and its Phasor Diagram",
 "k": "practical",
 "id": "03bd9aaa9c6c",
-"x": "0ea654109432"
+"x": "0ea654109432",
+"L": [
+"elec-circuits-ac",
+2
+]
 },
 {
 "w": "8",
@@ -494,7 +675,11 @@
 "t": "Series RLC Circuit: Resonance, Phasor Diagram and Power Triangle",
 "k": "practical",
 "id": "b4a9c8cafccb",
-"x": "80efae1c184e"
+"x": "80efae1c184e",
+"L": [
+"elec-circuits-ac",
+4
+]
 },
 {
 "w": "9",
@@ -508,7 +693,11 @@
 "t": "Generation of alternating current; the sinusoidal waveform, frequency, phase and phasor representation",
 "k": "theoretical",
 "id": "6ee9a71b327d",
-"x": "a33fc559a06b"
+"x": "a33fc559a06b",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "10",
@@ -522,21 +711,33 @@
 "t": "Average and effective (RMS) values of current and voltage; impedance and admittance",
 "k": "theoretical",
 "id": "990bde96837d",
-"x": "98fecb2e5e14"
+"x": "98fecb2e5e14",
+"L": [
+"elec-circuits-ac",
+1
+]
 },
 {
 "w": "11",
 "t": "Instantaneous power, average (active) power, reactive and apparent power, power triangle and power factor",
 "k": "theoretical",
 "id": "903ea6878202",
-"x": "d4473724008b"
+"x": "d4473724008b",
+"L": [
+"elec-circuits-ac",
+5
+]
 },
 {
 "w": "12",
 "t": "Poly-phase systems: generation of three-phase voltages, star and delta connections, line and phase quantities",
 "k": "theoretical",
 "id": "393f57a86000",
-"x": "faba9241a0be"
+"x": "faba9241a0be",
+"L": [
+"elec-circuits-ac",
+7
+]
 },
 {
 "w": "13",
@@ -559,6 +760,12 @@
 "id": "58bda35ff3a5",
 "x": "32ebbb22f180"
 }
+],
+"lessons": [
+{
+"id": "elec-circuits-ac",
+"title": "الدوائر الكهربائية (التيار المتناوب)"
+}
 ]
 },
 {
@@ -578,49 +785,77 @@
 "t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU.",
 "k": "theoretical",
 "id": "af95f68fc012",
-"x": "20b60f76587c"
+"x": "20b60f76587c",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
 "k": "practical",
 "id": "be4ad874961f",
-"x": "93c2b167f4ab"
+"x": "93c2b167f4ab",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
 "k": "theoretical",
 "id": "2bb74673eb49",
-"x": "10ed38ebdde0"
+"x": "10ed38ebdde0",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
 "k": "practical",
 "id": "c8151324ec74",
-"x": "e9aa66f12a1f"
+"x": "e9aa66f12a1f",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "3",
 "t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
 "k": "theoretical",
 "id": "d84eeb527cf4",
-"x": "12d8c1a56875"
+"x": "12d8c1a56875",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
 "t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
 "k": "practical",
 "id": "f15c3e4d3ab3",
-"x": "b1de9de138d8"
+"x": "b1de9de138d8",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "4",
 "t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
 "k": "practical",
 "id": "665375c5b590",
-"x": "37870fbfd7f3"
+"x": "37870fbfd7f3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
@@ -634,63 +869,99 @@
 "t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
 "k": "practical",
 "id": "4039d4e4221a",
-"x": "957116ca7123"
+"x": "957116ca7123",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
 "k": "theoretical",
 "id": "8127512396d2",
-"x": "785ad81c674a"
+"x": "785ad81c674a",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "6",
 "t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
 "k": "practical",
 "id": "1c084e46c3b4",
-"x": "b57af1bb9f0f"
+"x": "b57af1bb9f0f",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
 "k": "theoretical",
 "id": "67e4ec6decf4",
-"x": "74b24d3c7a12"
+"x": "74b24d3c7a12",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
 "t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
 "k": "practical",
 "id": "69ee8d1c7871",
-"x": "aa97ad80cd91"
+"x": "aa97ad80cd91",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
 "k": "theoretical",
 "id": "3a47ed7ef3af",
-"x": "c0ed6f64f2ce"
+"x": "c0ed6f64f2ce",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
 "k": "practical",
 "id": "739f43955b73",
-"x": "1fa88b27c906"
+"x": "1fa88b27c906",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
 "k": "theoretical",
 "id": "4599466030c6",
-"x": "e86e03e7bc40"
+"x": "e86e03e7bc40",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
 "k": "practical",
 "id": "50757f04c422",
-"x": "71a250869ea8"
+"x": "71a250869ea8",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
@@ -704,35 +975,55 @@
 "t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
 "k": "theoretical",
 "id": "fd2a5b1467f0",
-"x": "5ffc530fdb89"
+"x": "5ffc530fdb89",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
 "t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
 "k": "theoretical",
 "id": "4c8159662429",
-"x": "3f19cfcf0719"
+"x": "3f19cfcf0719",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
 "k": "theoretical",
 "id": "72df338fb8ff",
-"x": "c32bdd69f4bd"
+"x": "c32bdd69f4bd",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
 "k": "theoretical",
 "id": "5be4bf5864e3",
-"x": "97337e9a9626"
+"x": "97337e9a9626",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "14",
 "t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
 "k": "theoretical",
 "id": "be43b7879ea3",
-"x": "6861abc1d277"
+"x": "6861abc1d277",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "15",
@@ -740,6 +1031,12 @@
 "k": "theoretical",
 "id": "f049dba14f9f",
 "x": "204d0bb8a00a"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -760,7 +1057,11 @@
 "t": "Repressure in the body: blood, eye, skull, bladder and gastrointestinal pressures and their measurement",
 "k": "theoretical",
 "id": "67d8f76b464a",
-"x": "608005636829"
+"x": "608005636829",
+"L": [
+"medical-physics",
+3
+]
 },
 {
 "w": "1",
@@ -781,14 +1082,22 @@
 "t": "Fluid dynamics of blood: viscosity, laminar and turbulent flow, Poiseuille's law, Bernoulli's equation, Reynolds number",
 "k": "theoretical",
 "id": "8f88e5d60148",
-"x": "5120ea270c26"
+"x": "5120ea270c26",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "3",
 "t": "Physics of the cardiovascular system: the heart as a pump, work and power of the heart, blood-pressure measurement",
 "k": "theoretical",
 "id": "770ba1633d2f",
-"x": "ce2866e159a5"
+"x": "ce2866e159a5",
+"L": [
+"medical-physics",
+5
+]
 },
 {
 "w": "3",
@@ -809,21 +1118,33 @@
 "t": "Physics of the lungs and breathing: gas laws, alveolar pressure, compliance, surface tension and surfactant, airway resistance uses of heat (diathermy) and cold (cryosurgery)",
 "k": "theoretical",
 "id": "fc93f1b3819b",
-"x": "d3ccb455059b"
+"x": "d3ccb455059b",
+"L": [
+"medical-physics",
+4
+]
 },
 {
 "w": "5",
 "t": "Electricity in the body: the cell membrane, ion concentrations, Nernst and Goldman equations, resting membrane potential",
 "k": "theoretical",
 "id": "86ed00eb65d9",
-"x": "2970a633b690"
+"x": "2970a633b690",
+"L": [
+"medical-physics",
+7
+]
 },
 {
 "w": "5",
 "t": "Diffraction Angle of Laser Beam",
 "k": "practical",
 "id": "9675ca580dfd",
-"x": "5068a4249f3d"
+"x": "5068a4249f3d",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "6",
@@ -837,14 +1158,22 @@
 "t": "Diffraction Angle of Laser Beam",
 "k": "practical",
 "id": "9567668bc232",
-"x": "e10da96d3a8f"
+"x": "e10da96d3a8f",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "7",
 "t": "Graphical Method for determining the focal Length of the Convex Lens",
 "k": "practical",
 "id": "27295cfdb678",
-"x": "f864d068a255"
+"x": "f864d068a255",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "8",
@@ -858,28 +1187,44 @@
 "t": "Graphical Method for determining the focal Length of the Convex Lens",
 "k": "practical",
 "id": "f3932573d69a",
-"x": "7ec47233cad4"
+"x": "7ec47233cad4",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "9",
 "t": "Ultrasound physics: acoustic impedance, reflection, attenuation, piezoelectric transducers, pulse-echo and Doppler effect",
 "k": "theoretical",
 "id": "2b1539cba736",
-"x": "4c5e191f7c1d"
+"x": "4c5e191f7c1d",
+"L": [
+"medical-physics",
+8
+]
 },
 {
 "w": "9",
 "t": "Laser Diffractive from Single Slit or Fraunhofer Slit Diffraction",
 "k": "practical",
 "id": "e3c32280650d",
-"x": "da96bbef9587"
+"x": "da96bbef9587",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "10",
 "t": "Laser Diffractive from Single Slit or Fraunhofer Slit Diffraction",
 "k": "practical",
 "id": "7e8406c6e1bf",
-"x": "5131ddf6707c"
+"x": "5131ddf6707c",
+"L": [
+"medical-physics",
+9
+]
 },
 {
 "w": "10",
@@ -893,14 +1238,22 @@
 "t": "Physics of X-ray imaging: image formation, contrast, scatter and grids; principle of computed tomography",
 "k": "theoretical",
 "id": "5abbeb399d0c",
-"x": "e86b970ca092"
+"x": "e86b970ca092",
+"L": [
+"medical-physics",
+10
+]
 },
 {
 "w": "12",
 "t": "Nuclear medicine physics: radionuclides and half-life, gamma camera principle; radiation dosimetry and dose units",
 "k": "theoretical",
 "id": "b78df65f1722",
-"x": "4b45c807b9c7"
+"x": "4b45c807b9c7",
+"L": [
+"medical-physics",
+11
+]
 },
 {
 "w": "13",
@@ -914,7 +1267,11 @@
 "t": "Physics of therapy: short-wave and microwave diathermy, therapeutic ultrasound, principles of radiotherapy",
 "k": "theoretical",
 "id": "271a31d35472",
-"x": "f9b2c7027ad6"
+"x": "f9b2c7027ad6",
+"L": [
+"medical-physics",
+8
+]
 },
 {
 "w": "15",
@@ -922,6 +1279,12 @@
 "k": "theoretical",
 "id": "2ce294a6c558",
 "x": "0a8f85515854"
+}
+],
+"lessons": [
+{
+"id": "medical-physics",
+"title": "الفيزياء الطبية"
 }
 ]
 },
@@ -1152,14 +1515,22 @@
 "t": "Tissue Stress-Strain Testing",
 "k": "practical",
 "id": "30c86d2d1456",
-"x": "839fd5d0966f"
+"x": "839fd5d0966f",
+"L": [
+"anatomy-physiology",
+2
+]
 },
 {
 "w": "3",
 "t": "Bones and cartillage",
 "k": "theoretical",
 "id": "4daa06000d61",
-"x": "f1a330a2a06c"
+"x": "f1a330a2a06c",
+"L": [
+"anatomy-physiology",
+3
+]
 },
 {
 "w": "4",
@@ -1180,7 +1551,11 @@
 "t": "ECG & Blood Pressure",
 "k": "practical",
 "id": "28142c9d8645",
-"x": "27f1f93b19f8"
+"x": "27f1f93b19f8",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "5",
@@ -1236,7 +1611,11 @@
 "t": "Organs of digestive system and functions",
 "k": "theoretical",
 "id": "8e4f0713ba3a",
-"x": "89ba4e3fcc4f"
+"x": "89ba4e3fcc4f",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "9",
@@ -1250,7 +1629,11 @@
 "t": "Kidney and urinary tract",
 "k": "theoretical",
 "id": "0404cfcc1a4e",
-"x": "28de460b980f"
+"x": "28de460b980f",
+"L": [
+"anatomy-physiology",
+8
+]
 },
 {
 "w": "10",
@@ -1264,7 +1647,11 @@
 "t": "Endocrines and hormones",
 "k": "theoretical",
 "id": "2b4bdc63d4aa",
-"x": "b6c93213235a"
+"x": "b6c93213235a",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "12",
@@ -1294,6 +1681,12 @@
 "id": "62fe52f8c32b",
 "x": "208bbf1625b3"
 }
+],
+"lessons": [
+{
+"id": "anatomy-physiology",
+"title": "التشريح ووظائف الأعضاء"
+}
 ]
 },
 {
@@ -1320,7 +1713,11 @@
 "t": "Introduction to Clinical Chemistry: - Role of clinical chemistry in healthcare - Quality control and assurance in clinical chemistry - Safety protocols in the clinical chemistry laboratory",
 "k": "theoretical",
 "id": "6b39d74162ef",
-"x": "b058e91642bf"
+"x": "b058e91642bf",
+"L": [
+"clinical-chem-instruments",
+0
+]
 },
 {
 "w": "2",
@@ -1483,6 +1880,12 @@
 "id": "a6098efba666",
 "x": "8a1cb2c982aa"
 }
+],
+"lessons": [
+{
+"id": "clinical-chem-instruments",
+"title": "أجهزة الكيمياء السريرية"
+}
 ]
 },
 {
@@ -1572,7 +1975,11 @@
 "t": "Sterilization Equipment used in Medical LABs ft Water baths ft Ovens ft Autoclave ft Water distiller ftIncubators ft Other thermal instruments",
 "k": "theoretical",
 "id": "447212e5c4ca",
-"x": "93faa9c774e7"
+"x": "93faa9c774e7",
+"L": [
+"medical-lab-instruments",
+7
+]
 },
 {
 "w": "6",
@@ -1593,14 +2000,22 @@
 "t": "Practical training about operating and maintaining the different types of Microscopes",
 "k": "practical",
 "id": "903710d4d855",
-"x": "af816e36fdb8"
+"x": "af816e36fdb8",
+"L": [
+"medical-lab-instruments",
+6
+]
 },
 {
 "w": "8",
 "t": "Separation and Weighing Devices Used in Medical LABs ft Centrifuges ft What is a Centrifuge ft Constructionof a Centrifuge ft Refrigeration System ft Security Protection System ft Principle of Centrifuges ftClassifications and Types of Centrifuges ft Low Speed Centrifuge ft High Speed Centrifuge ft BasketCentrifuge ft Continuous Centrifuge ft Decanter Centrifuge ft High Speed Centrifuge ft Oil Centrifuge ftHorizontal Peeler Centrifuge ft Applications and Benefits of Centrifuges ft Laboratory balances",
 "k": "theoretical",
 "id": "d80cd43d059b",
-"x": "b02ebfbdc7f8"
+"x": "b02ebfbdc7f8",
+"L": [
+"medical-lab-instruments",
+5
+]
 },
 {
 "w": "9",
@@ -1614,14 +2029,22 @@
 "t": "Microscopes ft What is a Microscope ft Principles of operation",
 "k": "theoretical",
 "id": "a340feffcd54",
-"x": "c14d3d1b5e46"
+"x": "c14d3d1b5e46",
+"L": [
+"medical-lab-instruments",
+6
+]
 },
 {
 "w": "10",
 "t": "Classification and Types of Microscopes ft Applications of Microscopes",
 "k": "theoretical",
 "id": "0178e5d2f415",
-"x": "6c0f00455e42"
+"x": "6c0f00455e42",
+"L": [
+"medical-lab-instruments",
+6
+]
 },
 {
 "w": "10",
@@ -1635,7 +2058,11 @@
 "t": "Laboratory Analyzing Equipment ft PCR",
 "k": "theoretical",
 "id": "934f11eeff24",
-"x": "e085bde5d1a0"
+"x": "e085bde5d1a0",
+"L": [
+"medical-lab-instruments",
+9
+]
 },
 {
 "w": "12",
@@ -1665,6 +2092,12 @@
 "id": "63cce0f94db8",
 "x": "c451bc383039"
 }
+],
+"lessons": [
+{
+"id": "medical-lab-instruments",
+"title": "أجهزة المختبرات الطبية"
+}
 ]
 },
 {
@@ -1684,7 +2117,11 @@
 "t": "Semiconductor Diodes Energy Levels p-n junctions",
 "k": "theoretical",
 "id": "92a5997f70fd",
-"x": "cc826dd88706"
+"x": "cc826dd88706",
+"L": [
+"electronics-fundamentals",
+0
+]
 },
 {
 "w": "1",
@@ -1698,14 +2135,22 @@
 "t": "Semiconductor Diodes Energy Levels p-n junctions",
 "k": "theoretical",
 "id": "b39e03f1411a",
-"x": "4c87ea335c1d"
+"x": "4c87ea335c1d",
+"L": [
+"electronics-fundamentals",
+0
+]
 },
 {
 "w": "2",
 "t": "Diode characteristics",
 "k": "practical",
 "id": "e6479969895d",
-"x": "f4a14e4ed89f"
+"x": "f4a14e4ed89f",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "3",
@@ -1719,14 +2164,22 @@
 "t": "Half-wave rectifiers",
 "k": "practical",
 "id": "b4789e21ec60",
-"x": "b44ccfd49887"
+"x": "b44ccfd49887",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "4",
 "t": "Full-wave rectifiers",
 "k": "practical",
 "id": "2c3c3271007c",
-"x": "6298874717e0"
+"x": "6298874717e0",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "4",
@@ -1747,14 +2200,22 @@
 "t": "Filter for Half-wave rectifiers",
 "k": "practical",
 "id": "e7ae2119e1a9",
-"x": "83a9176bf1c2"
+"x": "83a9176bf1c2",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "6",
 "t": "Filter for Full-wave rectifiers",
 "k": "practical",
 "id": "23f3f53fd9ae",
-"x": "9a1a0eeb519b"
+"x": "9a1a0eeb519b",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "6",
@@ -1782,7 +2243,11 @@
 "t": "Zener diode characteristics",
 "k": "practical",
 "id": "75a91eeee87e",
-"x": "5716e7113c59"
+"x": "5716e7113c59",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "9",
@@ -1796,7 +2261,11 @@
 "t": "Transistor Characteristics",
 "k": "practical",
 "id": "d48d2be63cac",
-"x": "a0332306b355"
+"x": "a0332306b355",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "10",
@@ -1839,6 +2308,12 @@
 "k": "theoretical",
 "id": "7a8b23d54da5",
 "x": "79728a66cdb3"
+}
+],
+"lessons": [
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)"
 }
 ]
 },
@@ -2048,14 +2523,22 @@
 "t": "Word: Page Setup and Formatting",
 "k": "practical",
 "id": "91c48d399a3d",
-"x": "57dfcd0b5085"
+"x": "57dfcd0b5085",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "1",
 "t": "Introduction to Microsoft Office; Word interface, page setup, fonts and paragraph formatting",
 "k": "theoretical",
 "id": "a32fcfc25b95",
-"x": "78e4617602a4"
+"x": "78e4617602a4",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "2",
@@ -2069,21 +2552,33 @@
 "t": "Word: Styles, Headers, Footers and Page Numbers",
 "k": "practical",
 "id": "404b30e532a7",
-"x": "4ee01615535c"
+"x": "4ee01615535c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "3",
 "t": "Word: Tables, Figures, Captions and Equations",
 "k": "practical",
 "id": "1d6a54eb4d3c",
-"x": "dd0566eee8d1"
+"x": "dd0566eee8d1",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "3",
 "t": "Tables, images, shapes, captions and the equation editor",
 "k": "theoretical",
 "id": "bc48338ae566",
-"x": "9aa30a749205"
+"x": "9aa30a749205",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
@@ -2097,7 +2592,11 @@
 "t": "Word: Long Documents, References and Review Tools",
 "k": "practical",
 "id": "9a322ed92778",
-"x": "be7f3f6f9f96"
+"x": "be7f3f6f9f96",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
@@ -2111,98 +2610,155 @@
 "t": "Word: Long Documents, References and Review Tools",
 "k": "practical",
 "id": "7c175854fef8",
-"x": "e6af91457d08"
+"x": "e6af91457d08",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Excel: Data Entry, Formatting and Formulas",
 "k": "practical",
 "id": "11a51b17368e",
-"x": "e6e823df3050"
+"x": "e6e823df3050",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Excel: workbook, worksheets, data entry, cell formatting, simple formulas",
 "k": "theoretical",
 "id": "e339e9e1147b",
-"x": "16f78aaaa1bd"
+"x": "16f78aaaa1bd",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
 "t": "Excel: Functions, Sorting and Filtering",
 "k": "practical",
 "id": "b83ad12620b5",
-"x": "5e4f4e14dedb"
+"x": "5e4f4e14dedb",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Excel: Charts and Analysis of Lab Data",
 "k": "practical",
 "id": "56d483e8015f",
-"x": "66ce4dcfd8d7"
+"x": "66ce4dcfd8d7",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Relative and absolute references; functions SUM, AVERAGE, MIN, MAX, ROUND, IF, COUNTIF",
 "k": "theoretical",
 "id": "becefcac3ae7",
-"x": "2f5936511d1b"
+"x": "2f5936511d1b",
+"L": [
+"computer",
+4
+],
+"m": "auto"
 },
 {
 "w": "9",
 "t": "PowerPoint: Designing a Technical Presentation",
 "k": "practical",
 "id": "a4a8484daf06",
-"x": "a5e3d1b2e21a"
+"x": "a5e3d1b2e21a",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Lookup and logical functions (VLOOKUP/XLOOKUP, AND, OR); data validation",
 "k": "theoretical",
 "id": "fd9b8cda7e3e",
-"x": "05565bc357d2"
+"x": "05565bc357d2",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Sorting, filtering, conditional formatting and pivot tables",
 "k": "theoretical",
 "id": "6b4605fb27d1",
-"x": "3a8315ad31a3"
+"x": "3a8315ad31a3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Cloud Storage, Collaboration and Safe Use of E-mail",
 "k": "practical",
 "id": "d58e8e894506",
-"x": "db129c41507a"
+"x": "db129c41507a",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "11",
 "t": "Charts and descriptive statistics of measurement data (mean, standard deviation, trendlines)",
 "k": "theoretical",
 "id": "05b8a8748343",
-"x": "e4c7032afdeb"
+"x": "e4c7032afdeb",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "PowerPoint: slide layouts, masters, themes, images and SmartArt",
 "k": "theoretical",
 "id": "514e44f783de",
-"x": "ce75d24019e6"
+"x": "ce75d24019e6",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Charts, video and animations; presentation skills and timing",
 "k": "theoretical",
 "id": "a1429c0b1c45",
-"x": "7f0e466f710b"
+"x": "7f0e466f710b",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "14",
 "t": "Cloud storage, file sharing, e-mail etiquette, security, licenses and patient-data privacy",
 "k": "theoretical",
 "id": "82fa7f1238b3",
-"x": "1d5d1dc7b6cf"
+"x": "1d5d1dc7b6cf",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "15",
@@ -2210,6 +2766,12 @@
 "k": "theoretical",
 "id": "baa77de3047e",
 "x": "dd82b362b1cf"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -2237,119 +2799,187 @@
 "t": "Number systems: binary, octal, decimal, hexadecimal and conversions; 1's and 2's complement; binary arithmetic",
 "k": "theoretical",
 "id": "83e358550459",
-"x": "64899ec2aad0"
+"x": "64899ec2aad0",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "2",
 "t": "Universal Gates (NAND, NOR) and XOR/XNOR Parity Circuits",
 "k": "practical",
 "id": "1feadc21cb4a",
-"x": "6ebae43381b5"
+"x": "6ebae43381b5",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "2",
 "t": "Binary codes: BCD, excess-3, Gray, ASCII; parity and error detection",
 "k": "theoretical",
 "id": "c217f030bea7",
-"x": "3dbf1f707ba2"
+"x": "3dbf1f707ba2",
+"L": [
+"digital-logic",
+2
+]
 },
 {
 "w": "3",
 "t": "Basic logic gates: AND, OR, NOT; truth tables and timing diagrams",
 "k": "theoretical",
 "id": "1b95aec6ac62",
-"x": "6ef23b0a832a"
+"x": "6ef23b0a832a",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "3",
 "t": "De Morgan's Theorems",
 "k": "practical",
 "id": "fb2869cfadfb",
-"x": "95f0b5601ac9"
+"x": "95f0b5601ac9",
+"L": [
+"digital-logic",
+4
+]
 },
 {
 "w": "4",
 "t": "Realisation and Simplification of Boolean Functions",
 "k": "practical",
 "id": "6cbca1b79370",
-"x": "064dea302b0c"
+"x": "064dea302b0c",
+"L": [
+"digital-logic",
+4
+]
 },
 {
 "w": "4",
 "t": "Additional gates: NAND, NOR, XOR, XNOR; universal gates; TTL and CMOS logic families",
 "k": "theoretical",
 "id": "d7950138caa6",
-"x": "40758027ff1e"
+"x": "40758027ff1e",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "5",
 "t": "Boolean algebra: laws, rules and theorems; De Morgan's theorems",
 "k": "theoretical",
 "id": "0eb45a6b1844",
-"x": "fbdfc9bd0ad3"
+"x": "fbdfc9bd0ad3",
+"L": [
+"digital-logic",
+4
+]
 },
 {
 "w": "5",
 "t": "Full Adder",
 "k": "practical",
 "id": "6125d99f9b83",
-"x": "9dbf1b259b33"
+"x": "9dbf1b259b33",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "6",
 "t": "Magnitude Comparator",
 "k": "practical",
 "id": "6bb6654d735a",
-"x": "801e7da823ec"
+"x": "801e7da823ec",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "6",
 "t": "Standard forms: sum of products and product of sums, minterms and maxterms; algebraic simplification",
 "k": "theoretical",
 "id": "fefae54a6d4a",
-"x": "b2e9160a1b22"
+"x": "b2e9160a1b22",
+"L": [
+"digital-logic",
+4
+]
 },
 {
 "w": "7",
 "t": "4-to-10 Line (BCD-to-Decimal) Decoder and Seven-Segment Display",
 "k": "practical",
 "id": "04dffaee0914",
-"x": "1e0d40823ee8"
+"x": "1e0d40823ee8",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "8",
 "t": "Encoders and Priority Encoders",
 "k": "practical",
 "id": "615c50ddbe48",
-"x": "5fa3bdfade0e"
+"x": "5fa3bdfade0e",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "8",
 "t": "Karnaugh maps of 2, 3 and 4 variables",
 "k": "theoretical",
 "id": "e279f254a110",
-"x": "9f0ef4cf87c4"
+"x": "9f0ef4cf87c4",
+"L": [
+"digital-logic",
+5
+]
 },
 {
 "w": "9",
 "t": "Multiplexers and Demultiplexers",
 "k": "practical",
 "id": "4821a177fa56",
-"x": "f1f842e411d1"
+"x": "f1f842e411d1",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "9",
 "t": "Application of BCD and don't-care conditions in Karnaugh maps",
 "k": "theoretical",
 "id": "aca53ccf44a4",
-"x": "a7d141623e03"
+"x": "a7d141623e03",
+"L": [
+"digital-logic",
+5
+]
 },
 {
 "w": "10",
 "t": "Combinational logic: half and full adders, parallel adders, subtractors, comparators",
 "k": "theoretical",
 "id": "78c6c91aabcc",
-"x": "72b09c445375"
+"x": "72b09c445375",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "10",
@@ -2363,7 +2993,11 @@
 "t": "Decoders, encoders, multiplexers and demultiplexers; code converters",
 "k": "theoretical",
 "id": "770cdd8475ce",
-"x": "4d436933a7bd"
+"x": "4d436933a7bd",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "12",
@@ -2393,6 +3027,12 @@
 "id": "aa982b57fe99",
 "x": "710a4d98f3f3"
 }
+],
+"lessons": [
+{
+"id": "digital-logic",
+"title": "المنطق الرقمي والدوائر التوافقية"
+}
 ]
 },
 {
@@ -2419,7 +3059,11 @@
 "t": "Measurement and error: units, standards, accuracy, precision, resolution, sensitivity, types of error",
 "k": "theoretical",
 "id": "44ef04c0dae2",
-"x": "92915c92ef3d"
+"x": "92915c92ef3d",
+"L": [
+"instrumentation-measurement",
+1
+]
 },
 {
 "w": "2",
@@ -2433,14 +3077,22 @@
 "t": "Voltmeter Loading Effect and Ammeter Shunts",
 "k": "practical",
 "id": "501728847915",
-"x": "d8072c772016"
+"x": "d8072c772016",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "3",
 "t": "DC ammeter: PMMC movement, shunts, multirange and Ayrton shunt",
 "k": "theoretical",
 "id": "2d578ae388fa",
-"x": "2e0c4e6123c7"
+"x": "2e0c4e6123c7",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "3",
@@ -2461,7 +3113,11 @@
 "t": "DC voltmeter: multipliers, sensitivity (Ω/V), loading effect",
 "k": "theoretical",
 "id": "b9f666ee1f66",
-"x": "cddc9339fb72"
+"x": "cddc9339fb72",
+"L": [
+"instrumentation-measurement",
+7
+]
 },
 {
 "w": "5",
@@ -2482,7 +3138,11 @@
 "t": "The Wheatstone Bridge",
 "k": "practical",
 "id": "496ba3485da4",
-"x": "0dc7a31028ea"
+"x": "0dc7a31028ea",
+"L": [
+"instrumentation-measurement",
+5
+]
 },
 {
 "w": "6",
@@ -2503,7 +3163,11 @@
 "t": "Maxwell Bridge",
 "k": "practical",
 "id": "1a44c763c77a",
-"x": "b5946ea08004"
+"x": "b5946ea08004",
+"L": [
+"instrumentation-measurement",
+6
+]
 },
 {
 "w": "8",
@@ -2517,56 +3181,88 @@
 "t": "DC bridges: Wheatstone bridge, sensitivity, Kelvin double bridge, applications",
 "k": "theoretical",
 "id": "288c918e5771",
-"x": "1d56a7854713"
+"x": "1d56a7854713",
+"L": [
+"instrumentation-measurement",
+5
+]
 },
 {
 "w": "9",
 "t": "Oscilloscope: Measurement of Phase Angle",
 "k": "practical",
 "id": "42a7e03d0d33",
-"x": "c0b7302e01b3"
+"x": "c0b7302e01b3",
+"L": [
+"instrumentation-measurement",
+8
+]
 },
 {
 "w": "10",
 "t": "Temperature and Pressure Transducers",
 "k": "practical",
 "id": "5c2bcb2fc24e",
-"x": "865463f770a7"
+"x": "865463f770a7",
+"L": [
+"instrumentation-measurement",
+10
+]
 },
 {
 "w": "10",
 "t": "AC bridges: balance conditions, comparison bridges, Maxwell, Hay and Schering bridges",
 "k": "theoretical",
 "id": "a5fb78e94818",
-"x": "aab6e8c00937"
+"x": "aab6e8c00937",
+"L": [
+"instrumentation-measurement",
+6
+]
 },
 {
 "w": "11",
 "t": "Electronic measuring instruments: the oscilloscope, digital multimeter and frequency counter",
 "k": "theoretical",
 "id": "2b99b7918627",
-"x": "6767778fce66"
+"x": "6767778fce66",
+"L": [
+"instrumentation-measurement",
+8
+]
 },
 {
 "w": "12",
 "t": "Transducers: definition, classification, active and passive types, static characteristics",
 "k": "theoretical",
 "id": "ebc5d7cae8fd",
-"x": "9b955e1f8781"
+"x": "9b955e1f8781",
+"L": [
+"instrumentation-measurement",
+10
+]
 },
 {
 "w": "13",
 "t": "Resistive, capacitive, inductive, piezoelectric, thermal and optical transducers",
 "k": "theoretical",
 "id": "360565c1dc49",
-"x": "47cf3f107b5e"
+"x": "47cf3f107b5e",
+"L": [
+"instrumentation-measurement",
+10
+]
 },
 {
 "w": "14",
 "t": "Medical transducers: pressure transducers, ultrasonic transducers, temperature probes, photo plethysmography",
 "k": "theoretical",
 "id": "c3b063ce6916",
-"x": "94c690af1799"
+"x": "94c690af1799",
+"L": [
+"instrumentation-measurement",
+10
+]
 },
 {
 "w": "15",
@@ -2574,6 +3270,12 @@
 "k": "theoretical",
 "id": "44c1ef845ae5",
 "x": "53fed6168bd0"
+}
+],
+"lessons": [
+{
+"id": "instrumentation-measurement",
+"title": "الأجهزة والقياسات"
 }
 ]
 },
@@ -2706,7 +3408,11 @@
 "t": "Common-Source FET Amplifier",
 "k": "practical",
 "id": "42f1713c7944",
-"x": "997ddff17011"
+"x": "997ddff17011",
+"L": [
+"electronic-circuits",
+2
+]
 },
 {
 "w": "10",
@@ -2720,28 +3426,44 @@
 "t": "resistor and MOSFET Switching Circuits",
 "k": "practical",
 "id": "daf2dbf62aeb",
-"x": "d9f8ccd361e2"
+"x": "d9f8ccd361e2",
+"L": [
+"electronic-circuits",
+1
+]
 },
 {
 "w": "11",
 "t": "Field-effect transistors: JFET and MOSFET structure, characteristics and biasing",
 "k": "theoretical",
 "id": "5b40435d47f4",
-"x": "9ac2bc3487b0"
+"x": "9ac2bc3487b0",
+"L": [
+"electronic-circuits",
+1
+]
 },
 {
 "w": "12",
 "t": "Common-source, common-drain and common-gate FET amplifiers",
 "k": "theoretical",
 "id": "aa2e05a4426a",
-"x": "3207b254b55b"
+"x": "3207b254b55b",
+"L": [
+"electronic-circuits",
+0
+]
 },
 {
 "w": "13",
 "t": "The class D amplifier; MOSFET analogue switching and digital switching (CMOS)",
 "k": "theoretical",
 "id": "3b0d64c2e0d7",
-"x": "b32126508261"
+"x": "b32126508261",
+"L": [
+"electronic-circuits",
+4
+]
 },
 {
 "w": "14",
@@ -2756,6 +3478,12 @@
 "k": "theoretical",
 "id": "1f4fa8e3c60f",
 "x": "5d71b28980c1"
+}
+],
+"lessons": [
+{
+"id": "electronic-circuits",
+"title": "الدوائر الإلكترونية (الترانزستور الحقلي والمضخمات)"
 }
 ]
 },
@@ -2965,14 +3693,22 @@
 "t": "Bioelectric Signals and Electrodes ft Origin of Bioelectric Signals ft Recording Electrodes ft Silver-Silver Chloride Electrodes ft Electrodes for ECG ft Electrodes for EMG ft Electrical Conductivity of Electrode Jellies and Creams ft Microelectrodes",
 "k": "theoretical",
 "id": "7f66a8b6548e",
-"x": "7f4f43908dbb"
+"x": "7f4f43908dbb",
+"L": [
+"diagnostic-instruments",
+1
+]
 },
 {
 "w": "2",
 "t": "Biomedical Recorders ft Electrocardiograph ECG ft Vectorcardiograph VCG ft Phonocardiograph PCG ft Digital Stethoscope",
 "k": "theoretical",
 "id": "659507bd8d6a",
-"x": "78f80bfb0dd8"
+"x": "78f80bfb0dd8",
+"L": [
+"diagnostic-instruments",
+2
+]
 },
 {
 "w": "2",
@@ -2986,7 +3722,11 @@
 "t": "Electroencephalograph EEG ft Electromyograph ft Other Biomedical Recorders ft Biofeedback Instrumentation",
 "k": "theoretical",
 "id": "172b338334c0",
-"x": "8c34797b0d51"
+"x": "8c34797b0d51",
+"L": [
+"diagnostic-instruments",
+2
+]
 },
 {
 "w": "3",
@@ -3000,14 +3740,22 @@
 "t": "Practical training about operating and maintaining the Pulmonary Function Analyzers",
 "k": "practical",
 "id": "882979fc0988",
-"x": "4bd556eb74a5"
+"x": "4bd556eb74a5",
+"L": [
+"diagnostic-instruments",
+7
+]
 },
 {
 "w": "4",
 "t": "Pulmonary Function Analyzers ft Pulmonary Function Measurements ft Spirometry ft Pneumotachometers",
 "k": "theoretical",
 "id": "d9d067ea4488",
-"x": "3832a3d2a383"
+"x": "3832a3d2a383",
+"L": [
+"diagnostic-instruments",
+7
+]
 },
 {
 "w": "5",
@@ -3021,7 +3769,11 @@
 "t": "Measurement of Volume ft Pulmonary Function Analyzers ft Respiratory Gas Analyzers",
 "k": "theoretical",
 "id": "3de4e18ca5b4",
-"x": "99c1c37f88b4"
+"x": "99c1c37f88b4",
+"L": [
+"diagnostic-instruments",
+7
+]
 },
 {
 "w": "6",
@@ -3120,6 +3872,12 @@
 "k": "theoretical",
 "id": "c3de85545435",
 "x": "7f89708ac616"
+}
+],
+"lessons": [
+{
+"id": "diagnostic-instruments",
+"title": "أجهزة التشخيص الطبي 1 (القياسات الفسيولوجية)"
 }
 ]
 },
@@ -3329,21 +4087,33 @@
 "t": "Introduction to Power Electronics and Multisim",
 "k": "practical",
 "id": "057d6537914c",
-"x": "840564c719ce"
+"x": "840564c719ce",
+"L": [
+"power-electronics",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to Power Electronics",
 "k": "theoretical",
 "id": "a7555abddbc3",
-"x": "a95016334f53"
+"x": "a95016334f53",
+"L": [
+"power-electronics",
+0
+]
 },
 {
 "w": "2",
 "t": "Power diodes: characteristics, reverse recovery, and ratings",
 "k": "theoretical",
 "id": "7c4bead99c6b",
-"x": "6168d7f4fb3a"
+"x": "6168d7f4fb3a",
+"L": [
+"power-electronics",
+1
+]
 },
 {
 "w": "2",
@@ -3357,7 +4127,11 @@
 "t": "Thyristors (SCR, TRIAC): operation, ratings, and triggering",
 "k": "theoretical",
 "id": "5af7a2e148c3",
-"x": "3a5ef697aa30"
+"x": "3a5ef697aa30",
+"L": [
+"power-electronics",
+3
+]
 },
 {
 "w": "3",
@@ -3413,7 +4187,11 @@
 "t": "Single-phase Half Wave Rectifier Thyristors (SCRs)",
 "k": "practical",
 "id": "d5164220d562",
-"x": "fd038e94a9f1"
+"x": "fd038e94a9f1",
+"L": [
+"power-electronics",
+3
+]
 },
 {
 "w": "7",
@@ -3434,7 +4212,11 @@
 "t": "Methods of Operating and Stopping Devices",
 "k": "theoretical",
 "id": "da220e1e638f",
-"x": "74b558c76d4c"
+"x": "74b558c76d4c",
+"L": [
+"power-electronics",
+1
+]
 },
 {
 "w": "9",
@@ -3498,6 +4280,12 @@
 "k": "theoretical",
 "id": "216b24cf8aed",
 "x": "f5b3f505aaa0"
+}
+],
+"lessons": [
+{
+"id": "power-electronics",
+"title": "إلكترونيات القدرة"
 }
 ]
 },
@@ -3616,7 +4404,11 @@
 "t": "The Fourier transform: definition, properties and transform pairs",
 "k": "theoretical",
 "id": "8844aa827053",
-"x": "3b735f353dbe"
+"x": "3b735f353dbe",
+"L": [
+"communication-fundamentals",
+5
+]
 },
 {
 "w": "9",
@@ -3680,6 +4472,12 @@
 "k": "theoretical",
 "id": "027f170594cb",
 "x": "2a9a50655596"
+}
+],
+"lessons": [
+{
+"id": "communication-fundamentals",
+"title": "أساسيات الاتصالات (الإشارات والمرشحات)"
 }
 ]
 },
@@ -4045,6 +4843,12 @@
 "id": "85f63a210412",
 "x": "7bcb2c0d442a"
 }
+],
+"lessons": [
+{
+"id": "diagnostic-instruments",
+"title": "أجهزة التشخيص الطبي 1 (القياسات الفسيولوجية)"
+}
 ]
 },
 {
@@ -4253,28 +5057,44 @@
 "t": "Introduction to microprocessors and microprocessor-based systems; 8086 architecture and registers",
 "k": "theoretical",
 "id": "d2f0e8d966d4",
-"x": "d5b16e6d9df5"
+"x": "d5b16e6d9df5",
+"L": [
+"microprocessors-8085",
+0
+]
 },
 {
 "w": "2",
 "t": "Data Movement and Addressing Modes",
 "k": "practical",
 "id": "8c8f72bee3f7",
-"x": "be1b966c3f0d"
+"x": "be1b966c3f0d",
+"L": [
+"microprocessors-8085",
+5
+]
 },
 {
 "w": "2",
 "t": "Data addressing modes: register, immediate, direct",
 "k": "theoretical",
 "id": "b5219f44e3ab",
-"x": "7e2cae65b70d"
+"x": "7e2cae65b70d",
+"L": [
+"microprocessors-8085",
+5
+]
 },
 {
 "w": "3",
 "t": "Arithmetic Instructions: Addition, Subtraction, Multiplication and Division",
 "k": "practical",
 "id": "8dfba098a5ec",
-"x": "4d9eabac36d7"
+"x": "4d9eabac36d7",
+"L": [
+"microprocessors-8085",
+7
+]
 },
 {
 "w": "3",
@@ -4288,14 +5108,22 @@
 "t": "Logic, Shift and Rotate Instructions",
 "k": "practical",
 "id": "690185803ef0",
-"x": "53a0b30dd474"
+"x": "53a0b30dd474",
+"L": [
+"microprocessors-8085",
+8
+]
 },
 {
 "w": "4",
 "t": "Program-memory addressing modes; stack-memory addressing modes (PUSH, POP)",
 "k": "theoretical",
 "id": "70f026a293f4",
-"x": "4f46e71fd4a3"
+"x": "4f46e71fd4a3",
+"L": [
+"microprocessors-8085",
+5
+]
 },
 {
 "w": "5",
@@ -4309,28 +5137,44 @@
 "t": "Data-movement instructions; arithmetic instructions part 1: ADD, SUB, INC, DEC, CMP (signed and unsigned)",
 "k": "theoretical",
 "id": "e68a56fbacbd",
-"x": "cff6872ea625"
+"x": "cff6872ea625",
+"L": [
+"microprocessors-8085",
+7
+]
 },
 {
 "w": "6",
 "t": "Procedures, Stack and I/O Instructions I",
 "k": "practical",
 "id": "5179ced448b3",
-"x": "6fb6339d6e69"
+"x": "6fb6339d6e69",
+"L": [
+"microprocessors-8085",
+9
+]
 },
 {
 "w": "6",
 "t": "Arithmetic instructions part 2: MUL, IMUL, DIV, IDIV; BCD and ASCII arithmetic",
 "k": "theoretical",
 "id": "fa829aecd40d",
-"x": "02cd9755bba1"
+"x": "02cd9755bba1",
+"L": [
+"microprocessors-8085",
+7
+]
 },
 {
 "w": "7",
 "t": "Procedures, Stack and I/O Instructions II",
 "k": "practical",
 "id": "db64e476b3d4",
-"x": "55f6adc2716c"
+"x": "55f6adc2716c",
+"L": [
+"microprocessors-8085",
+9
+]
 },
 {
 "w": "8",
@@ -4344,7 +5188,11 @@
 "t": "Logic instructions; shift and rotate instructions",
 "k": "theoretical",
 "id": "a98fa6f964e6",
-"x": "d8747bf0076d"
+"x": "d8747bf0076d",
+"L": [
+"microprocessors-8085",
+8
+]
 },
 {
 "w": "9",
@@ -4358,14 +5206,22 @@
 "t": "Program-control instructions: jumps, loops, CALL and RET, interrupts",
 "k": "theoretical",
 "id": "34711814972e",
-"x": "5451c001c371"
+"x": "5451c001c371",
+"L": [
+"microprocessors-8085",
+12
+]
 },
 {
 "w": "10",
 "t": "Hardware specifications of the 8086/8088: pin-outs, clock generator, bus buffering and timing",
 "k": "theoretical",
 "id": "6d6a89cf8a76",
-"x": "8a8513c01c79"
+"x": "8a8513c01c79",
+"L": [
+"microprocessors-8085",
+1
+]
 },
 {
 "w": "10",
@@ -4393,7 +5249,11 @@
 "t": "Introduction to microcontrollers: Arduino architecture, digital and analogue I/O",
 "k": "theoretical",
 "id": "089f824e19b4",
-"x": "86c50a5fddc7"
+"x": "86c50a5fddc7",
+"L": [
+"microprocessors-8085",
+1
+]
 },
 {
 "w": "14",
@@ -4408,6 +5268,12 @@
 "k": "theoretical",
 "id": "d6a69c638f20",
 "x": "d256f26a476f"
+}
+],
+"lessons": [
+{
+"id": "microprocessors-8085",
+"title": "المعالجات الدقيقة"
 }
 ]
 },
@@ -4806,35 +5672,55 @@
 "t": "Introduction to C++ and OOP Basics ft Introduction to C++ programming language ft Basic syntax, variables, and data types ft Functions and control structures ft Introduction to object-oriented programming (OOP) concepts: classes, objects, and methods",
 "k": "theoretical",
 "id": "ae42817665ba",
-"x": "03048bd18fe8"
+"x": "03048bd18fe8",
+"L": [
+"oop-cpp",
+0
+]
 },
 {
 "w": "2",
 "t": "Classes and Objects ft Defining and declaring classes ft Creating objects and using constructors ft Encapsulation and access modifiers (public, private, protected) ft Member functions and data members",
 "k": "theoretical",
 "id": "32f9db931a85",
-"x": "ca1e852c12f1"
+"x": "ca1e852c12f1",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "2",
 "t": "Classes and Objects ft classes, objects, and methods document analysis,",
 "k": "practical",
 "id": "87620c338dbc",
-"x": "3aa80bf5928c"
+"x": "3aa80bf5928c",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "3",
 "t": "Encapsulation and access modifiers (public, private, protected)ftMember functions and data member",
 "k": "practical",
 "id": "24790afa2521",
-"x": "c54db08e137b"
+"x": "c54db08e137b",
+"L": [
+"oop-cpp",
+4
+]
 },
 {
 "w": "3",
 "t": "Inheritance hierarchy and base/derived classes Inheritance and Polymorphism ft Single inheritance and multiple inheritance ft Polymorphism and function overriding .Abstract classes and pure virtual functions asses",
 "k": "theoretical",
 "id": "e9fd66c256ad",
-"x": "2d26c841c305"
+"x": "2d26c841c305",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "4",
@@ -4848,7 +5734,11 @@
 "t": "Inheritance and Polymorphism in C++",
 "k": "practical",
 "id": "7fbd63bee67f",
-"x": "9665d3bc9958"
+"x": "9665d3bc9958",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "5",
@@ -4904,14 +5794,22 @@
 "t": "Exception Handling ft Introduction to exception handling ft try-catch blocks and handling exceptions ft Throwing and catching exceptions ft Exception specifications and best practices",
 "k": "theoretical",
 "id": "ef3293bc3b76",
-"x": "6ef69aed1c82"
+"x": "6ef69aed1c82",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "9",
 "t": "Introduction to exception handling ft try-catch blocks and handling exceptions,lab9:File Handling and Streams",
 "k": "practical",
 "id": "271fba16878b",
-"x": "0a1482744a12"
+"x": "0a1482744a12",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "9",
@@ -4925,14 +5823,22 @@
 "t": "Advanced OOP Concepts ft Polymorphism and virtual functions ft Virtual base classes and diamond problem ft Type casting and runtime type identification (RTTI) ft Object slicing and dynamic casting",
 "k": "theoretical",
 "id": "339a412f790d",
-"x": "b7f61c86ab60"
+"x": "b7f61c86ab60",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "10",
 "t": "Introduction to exception handling ft try-catch blocks and handling exceptions,lab9:File Handling and Streams",
 "k": "practical",
 "id": "c8c5de718d53",
-"x": "d7a91b835245"
+"x": "d7a91b835245",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "11",
@@ -4946,7 +5852,11 @@
 "t": "Memory Management ft Smart pointers: unique_ptr, shared_ptr, weak_ptr ft Memory management strategies and pitfalls ft Resource Acquisition Is Initialization (RAII) ft Memory leaks and debugging techniques",
 "k": "theoretical",
 "id": "726be8370100",
-"x": "3bdcb98f494b"
+"x": "3bdcb98f494b",
+"L": [
+"oop-cpp",
+8
+]
 },
 {
 "w": "13",
@@ -4968,6 +5878,12 @@
 "k": "theoretical",
 "id": "0a0e1b9cb5a4",
 "x": "ff84b75b648b"
+}
+],
+"lessons": [
+{
+"id": "oop-cpp",
+"title": "البرمجة الكيانية بلغة C++‎"
 }
 ]
 },
@@ -5157,6 +6073,12 @@
 "k": "theoretical",
 "id": "4ea5097b94b9",
 "x": "881ea360b4a6"
+}
+],
+"lessons": [
+{
+"id": "dip-lab",
+"title": "معالجة الصور الرقمية (تجارب MATLAB)"
 }
 ]
 },
@@ -5387,7 +6309,11 @@
 "t": "Matrices, Transfer function.",
 "k": "theoretical",
 "id": "914dcde896a3",
-"x": "9ff8d0600e00"
+"x": "9ff8d0600e00",
+"L": [
+"control-fundamentals",
+1
+]
 },
 {
 "w": "3",
@@ -5408,7 +6334,11 @@
 "t": "block diagram representation and reduction , signal flow diagram.",
 "k": "theoretical",
 "id": "f3da36ab985e",
-"x": "2ab51a7774c3"
+"x": "2ab51a7774c3",
+"L": [
+"control-fundamentals",
+6
+]
 },
 {
 "w": "5",
@@ -5492,7 +6422,11 @@
 "t": "PID controllers design .",
 "k": "theoretical",
 "id": "86584413bd5a",
-"x": "d0213f2f3fd7"
+"x": "d0213f2f3fd7",
+"L": [
+"control-fundamentals",
+10
+]
 },
 {
 "w": "12",
@@ -5521,6 +6455,12 @@
 "k": "theoretical",
 "id": "d0ecb9fee48a",
 "x": "a84680cfb507"
+}
+],
+"lessons": [
+{
+"id": "control-fundamentals",
+"title": "أساسيات هندسة السيطرة"
 }
 ]
 }

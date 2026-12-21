@@ -1,11 +1,11 @@
 {
 "id": "82c8b02a85",
 "alias": [
-"df07c49548"
+"4b2fd5ddc7"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Arts",
-"department": "Department of English",
+"college": "كلية الآداب",
+"department": "اللغة الإنكليزية",
 "year": "2026-2027",
 "courses": [
 {
@@ -739,7 +739,11 @@
 "t": "Introduction to Computer Systems: Hardware Architecture, Software Layers, and System Operations",
 "k": "theoretical",
 "id": "80401408a7ab",
-"x": "58cbf915cb47"
+"x": "58cbf915cb47",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
@@ -760,7 +764,11 @@
 "t": "Install, configure, and manage Windows operating systems and understand operating system architecture.",
 "k": "practical",
 "id": "2e86fdc077e0",
-"x": "14ecca52db28"
+"x": "14ecca52db28",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
@@ -774,14 +782,22 @@
 "t": "Exploring Internal Computer Components: CPU, Motherboard, RAM, GPU, and Storage Devices",
 "k": "theoretical",
 "id": "25d886e48b98",
-"x": "5fdcd0586ade"
+"x": "5fdcd0586ade",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "4",
 "t": "Understand computer networking principles and perform basic network configuration and troubleshooting.",
 "k": "practical",
 "id": "70a66c1cfe07",
-"x": "83cc2c02b1e0"
+"x": "83cc2c02b1e0",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "4",
@@ -795,14 +811,22 @@
 "t": "Apply fundamental cybersecurity practices to protect operating systems, networks, and digital information.",
 "k": "practical",
 "id": "3dd20d435cc2",
-"x": "12f6e3c1a287"
+"x": "12f6e3c1a287",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "5",
 "t": "Computer Memory and Storage: RAM, ROM, SSD, HDD, and File Storage Mechanisms",
 "k": "theoretical",
 "id": "d205197f8c04",
-"x": "018f9a0aea96"
+"x": "018f9a0aea96",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "6",
@@ -823,7 +847,11 @@
 "t": "Creating, Renaming, Copying, Moving, and Deleting Files and Folders",
 "k": "theoretical",
 "id": "37a4b4fb78ab",
-"x": "117fa3fb3e84"
+"x": "117fa3fb3e84",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "7",
@@ -837,7 +865,11 @@
 "t": "Configuring Windows Settings, User Accounts, Passwords, and Access Permissions",
 "k": "practical",
 "id": "1b4c137eebb1",
-"x": "b3cf13869ff2"
+"x": "b3cf13869ff2",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
@@ -851,42 +883,66 @@
 "t": "Managing Windows Processes, Startup Applications, Services, and System Resources",
 "k": "practical",
 "id": "125cacc7262a",
-"x": "c4e3b8c2cfa5"
+"x": "c4e3b8c2cfa5",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "9",
 "t": "Installing and Configuring Windows Operating Systems Using Virtual Machines",
 "k": "theoretical",
 "id": "e01cbe6adb6b",
-"x": "76c0c6258830"
+"x": "76c0c6258830",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "10",
 "t": "Performing Disk Partitioning, Formatting, and File System Management",
 "k": "practical",
 "id": "433b560ae39b",
-"x": "0d23294af537"
+"x": "0d23294af537",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Windows System Administration: User Accounts, Permissions, Services, and System Settings",
 "k": "theoretical",
 "id": "c7724b9632f6",
-"x": "65d2df2bb58e"
+"x": "65d2df2bb58e",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "11",
 "t": "File Systems and Disk Management: NTFS, FAT32, exFAT, Partitions, and Storage Management",
 "k": "theoretical",
 "id": "97b562def7d7",
-"x": "a443ec047082"
+"x": "a443ec047082",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "11",
 "t": "Using Windows Command Prompt: DIR, CD, MD, COPY, MOVE, DEL, and TASKLIST",
 "k": "practical",
 "id": "b6b490a08083",
-"x": "348b88e7f130"
+"x": "348b88e7f130",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "12",
@@ -921,7 +977,11 @@
 "t": "Managing Linux Users, File Permissions, Processes, and Software Packages",
 "k": "practical",
 "id": "9b8346d8e769",
-"x": "f45e09540ea1"
+"x": "f45e09540ea1",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "14",
@@ -935,7 +995,11 @@
 "t": "Practical Examination: Windows Installation, Linux Commands, and Operating System Management",
 "k": "practical",
 "id": "371e6a143a3f",
-"x": "495a69f9823d"
+"x": "495a69f9823d",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "15",
@@ -949,14 +1013,22 @@
 "t": "Practical Assessment: Installing, Configuring, and Managing Windows and Linux Environments",
 "k": "theoretical",
 "id": "1d118d3711df",
-"x": "25a58266e0e1"
+"x": "25a58266e0e1",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "16",
 "t": "Identifying Network Devices and Building a Simple Local Area Network Using Cisco Packet Tracer",
 "k": "practical",
 "id": "d253a906ab50",
-"x": "1c7946e4afe0"
+"x": "1c7946e4afe0",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "17",
@@ -970,35 +1042,55 @@
 "t": "Introduction to Computer Networks: Network Devices, Topologies, LAN, WAN, and Internet Architecture",
 "k": "theoretical",
 "id": "0ba51cb66ff9",
-"x": "dba668c030c6"
+"x": "dba668c030c6",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "18",
 "t": "Applying data validation, correcting formula errors and creating charts and graphs.",
 "k": "practical",
 "id": "593600fe39ee",
-"x": "0e63ca483161"
+"x": "0e63ca483161",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "18",
 "t": "Network Configuration: IP Addresses, Subnet Masks, DNS, DHCP, and Default Gateways",
 "k": "theoretical",
 "id": "8b7446d2fac6",
-"x": "fe93d55b487e"
+"x": "fe93d55b487e",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "19",
 "t": "Introduction to Microsoft PowerPoint; creating slides and selecting slide layouts.",
 "k": "practical",
 "id": "3c12b7d3725a",
-"x": "21b31c05f0f1"
+"x": "21b31c05f0f1",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "19",
 "t": "Network Troubleshooting: Using Ping, Traceroute, IPConfig, and Basic Network Diagnostic Tools",
 "k": "theoretical",
 "id": "ca60150aa489",
-"x": "1669fc460945"
+"x": "1669fc460945",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "20",
@@ -1012,21 +1104,33 @@
 "t": "Introduction to Cybersecurity: Threats, Malware, Phishing, and Computer Security Principles",
 "k": "theoretical",
 "id": "a24eca6486b7",
-"x": "b6407a940d1f"
+"x": "b6407a940d1f",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "21",
 "t": "Operating System Security: Firewalls, Antivirus Tools, User Permissions, and Software Updates",
 "k": "theoretical",
 "id": "45e040845e1c",
-"x": "80a51136970d"
+"x": "80a51136970d",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "22",
 "t": "Data Protection: Encryption Fundamentals, Password Security, Backup, and Recovery Methods",
 "k": "theoretical",
 "id": "72bbdc9f8757",
-"x": "ec369fb0cd57"
+"x": "ec369fb0cd57",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "23",
@@ -1047,14 +1151,22 @@
 "t": "Understanding AI Models: Artificial Neural Networks, Deep Learning, and Computer Vision",
 "k": "theoretical",
 "id": "f269b8477088",
-"x": "fba1476a0fbe"
+"x": "fba1476a0fbe",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "26",
 "t": "Practical Introduction to Python for AI: Variables, Data Types, Conditions, and Loops",
 "k": "theoretical",
 "id": "18e26d3a0e78",
-"x": "6347a79dd373"
+"x": "6347a79dd373",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "27",
@@ -1068,7 +1180,11 @@
 "t": "Practical Machine Learning: Loading Datasets, Training a Classification Model, and Evaluating Results",
 "k": "theoretical",
 "id": "2c32c15cebe0",
-"x": "7163a4c4aba0"
+"x": "7163a4c4aba0",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "29",
@@ -1083,6 +1199,12 @@
 "k": "theoretical",
 "id": "787db6149681",
 "x": "8c384589345f"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -1810,7 +1932,11 @@
 "t": "Security and Networking: What is a network? Types of networks. Basic network components.",
 "k": "theoretical",
 "id": "a6595c7e8ed2",
-"x": "11468a88243c"
+"x": "11468a88243c",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "1",
@@ -1824,14 +1950,22 @@
 "t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
 "k": "theoretical",
 "id": "2f663b32382a",
-"x": "29f7c173670f"
+"x": "29f7c173670f",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "2",
 "t": "Identifying Computer Hardware Components and Their Functions",
 "k": "practical",
 "id": "7d2526fda058",
-"x": "39b2f472ad5a"
+"x": "39b2f472ad5a",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
@@ -1859,7 +1993,11 @@
 "t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter.",
 "k": "theoretical",
 "id": "a162eb5e0713",
-"x": "85858f79ff0c"
+"x": "85858f79ff0c",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",
@@ -1873,7 +2011,11 @@
 "t": "Exploring the Windows Desktop, Taskbar, and Start Menu",
 "k": "practical",
 "id": "8259d6e9c579",
-"x": "aa6c80c9595e"
+"x": "aa6c80c9595e",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "6",
@@ -1887,14 +2029,22 @@
 "t": "Using Windows Settings and Personalizing the Desktop",
 "k": "practical",
 "id": "ca317e91740c",
-"x": "a366f7a2d05f"
+"x": "a366f7a2d05f",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "7",
 "t": "Creating, Renaming, Copying, Moving, and Deleting Files and Folders",
 "k": "practical",
 "id": "83f898927156",
-"x": "360c4dd4c90e"
+"x": "360c4dd4c90e",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "7",
@@ -1915,63 +2065,99 @@
 "t": "Managing Files Using File Explorer and USB Storage Devices",
 "k": "practical",
 "id": "a241420b6c39",
-"x": "8b7c0339d285"
+"x": "8b7c0339d285",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "9",
 "t": "Introduction to Microsoft Word and Exploring Its Interface",
 "k": "practical",
 "id": "6631b640eaeb",
-"x": "21b79a18d2ce"
+"x": "21b79a18d2ce",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Storage Devices: HDD, SSD, USB Flash Drive, and Optical Discs",
 "k": "theoretical",
 "id": "ff32788dff99",
-"x": "63e31c9024a3"
+"x": "63e31c9024a3",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "10",
 "t": "Motherboard, Power Supply, and Internal Computer Components",
 "k": "theoretical",
 "id": "458e5a57dc7e",
-"x": "46d8b2fc4938"
+"x": "46d8b2fc4938",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "10",
 "t": "Creating, Editing, Saving, and Opening Word Documents",
 "k": "practical",
 "id": "8f365569a324",
-"x": "b981f888a514"
+"x": "b981f888a514",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
 "t": "Computer Software: System Software and Application Software",
 "k": "theoretical",
 "id": "3322aae98236",
-"x": "3d28a5dda1a5"
+"x": "3d28a5dda1a5",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "11",
 "t": "Formatting Text, Paragraphs, Fonts, and Page Layout in Word",
 "k": "practical",
 "id": "c6121eee3701",
-"x": "590f8656c591"
+"x": "590f8656c591",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "Windows Operating System: Desktop, Taskbar, Start Menu, and Settings",
 "k": "theoretical",
 "id": "5556733d8cc4",
-"x": "533107e273a5"
+"x": "533107e273a5",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "12",
 "t": "Inserting and Formatting Tables, Pictures, and Shapes in Word",
 "k": "practical",
 "id": "dd381a1c2de1",
-"x": "9f01c91d6e8e"
+"x": "9f01c91d6e8e",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
@@ -2020,119 +2206,187 @@
 "t": "Introduction to Microsoft Word: Interface, Tools, and Basic Functions",
 "k": "theoretical",
 "id": "0c5d62102472",
-"x": "15a4f6a1c212"
+"x": "15a4f6a1c212",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "16",
 "t": "Introduction to Microsoft Excel and Exploring the Worksheet Interface,Entering, Editing, and Formatting Data in Excel Worksheets",
 "k": "practical",
 "id": "fe0ede7e7091",
-"x": "e69f889bbe36"
+"x": "e69f889bbe36",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "17",
 "t": "Microsoft Word: Creating, Editing, Saving, and Formatting Documents",
 "k": "theoretical",
 "id": "66a12d139929",
-"x": "82ef1eb805ea"
+"x": "82ef1eb805ea",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "17",
 "t": "Working with Cells, Rows, Columns, and Multiple Worksheets , Applying Basic Mathematical Formulas in Excel",
 "k": "practical",
 "id": "d7e728543d17",
-"x": "4d2f81691b43"
+"x": "4d2f81691b43",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "18",
 "t": "Using Excel Functions: SUM, AVERAGE, MAX, MIN, and COUNT",
 "k": "practical",
 "id": "24925e7db76a",
-"x": "50645fd52c15"
+"x": "50645fd52c15",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "18",
 "t": "Microsoft Word: Tables, Pictures, Page Layout, and Printing",
 "k": "theoretical",
 "id": "f20be7c6efe4",
-"x": "a4d53f18336c"
+"x": "a4d53f18336c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "19",
 "t": "Sorting, Filtering, Printing, and Exporting Excel Worksheets to PDF",
 "k": "practical",
 "id": "17711a5ffca7",
-"x": "480b0cb19694"
+"x": "480b0cb19694",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "19",
 "t": "Introduction to Microsoft Excel: Worksheets, Cells, Rows, and Columns",
 "k": "theoretical",
 "id": "8616304ea0db",
-"x": "baaa4688065d"
+"x": "baaa4688065d",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "20",
 "t": "Microsoft Excel: Data Entry, Formatting, and Basic Formulas",
 "k": "theoretical",
 "id": "84ab655ae83d",
-"x": "5b6354239f3c"
+"x": "5b6354239f3c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "20",
 "t": "Creating and Formatting Charts and Tables in Excel",
 "k": "practical",
 "id": "ff339c7f988b",
-"x": "a7379bca2b04"
+"x": "a7379bca2b04",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "21",
 "t": "Microsoft Excel: Functions (SUM, AVERAGE, MAX, MIN, COUNT) and Charts",
 "k": "theoretical",
 "id": "e2625224770d",
-"x": "21103beed48a"
+"x": "21103beed48a",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "22",
 "t": "Introduction to Microsoft PowerPoint: Creating and Designing Presentations",
 "k": "theoretical",
 "id": "3de5c781e440",
-"x": "c052fce5a9f7"
+"x": "c052fce5a9f7",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "23",
 "t": "PowerPoint: Inserting Images, Tables, Transitions, and Animations",
 "k": "theoretical",
 "id": "15a58733d0a0",
-"x": "b438d4f5a918"
+"x": "b438d4f5a918",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "24",
 "t": "Computer Networks: Definition, Components, and Network Types (LAN, MAN, WAN)",
 "k": "theoretical",
 "id": "7d7593c534df",
-"x": "24c6562e65e4"
+"x": "24c6562e65e4",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "25",
 "t": "Internet Fundamentals: Web Browsers, Search Engines, and Online Services",
 "k": "theoretical",
 "id": "cfd21ab666a8",
-"x": "1058eb8025bb"
+"x": "1058eb8025bb",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "26",
 "t": "Email Fundamentals: Creating, Sending, Receiving, and Managing Emails",
 "k": "theoretical",
 "id": "68ca3a71e7a1",
-"x": "7b2df9fd4adf"
+"x": "7b2df9fd4adf",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "27",
 "t": "Computer Security: Viruses, Malware, Antivirus Software, and Data Protection",
 "k": "theoretical",
 "id": "5645f1d50c88",
-"x": "d42e9a5ef657"
+"x": "d42e9a5ef657",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "28",
@@ -2146,7 +2400,11 @@
 "t": "Emerging Technologies: Cloud Computing, Internet of Things (IoT), and Smart Devices",
 "k": "theoretical",
 "id": "faac91066556",
-"x": "3a0c72c63a05"
+"x": "3a0c72c63a05",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "30",
@@ -2154,6 +2412,12 @@
 "k": "theoretical",
 "id": "3d3f0a3a1d10",
 "x": "2e0b78d039af"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 }

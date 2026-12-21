@@ -1,11 +1,11 @@
 {
 "id": "851c04a605",
 "alias": [
-"40f9180cf5"
+"ddf5e79c3e"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Administration and Economics",
-"department": "Department of Business Administration",
+"college": "كلية الإدارة والاقتصاد",
+"department": "إدارة الأعمال",
 "year": "2026-2027",
 "courses": [
 {
@@ -25,84 +25,132 @@
 "t": "Introduction to Advanced Excel in Business: Review of basic functions, data structures, and introduction to complex logical functions (IFS, AND, OR).",
 "k": "theoretical",
 "id": "03bcc710d88e",
-"x": "e5b368bf7fee"
+"x": "e5b368bf7fee",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "1",
 "t": "Introduction to Advanced Excel in Business: Review of basic functions, data structures, and advanced logical functions (IFS, AND, OR).",
 "k": "practical",
 "id": "9d8ca77c5ce4",
-"x": "0a0b79c4ebec"
+"x": "0a0b79c4ebec",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "2",
 "t": "Advanced Logical & Statistical Functions: Nested functions and data processing formulas for administrative decision-making.",
 "k": "practical",
 "id": "74f648e8432a",
-"x": "29ed57f4b8bc"
+"x": "29ed57f4b8bc",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "2",
 "t": "Advanced Logical & Statistical Functions: Nested functions and data processing formulas for administrative decision-making.",
 "k": "theoretical",
 "id": "a951404a2280",
-"x": "69136ac65028"
+"x": "69136ac65028",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "3",
 "t": "Advanced Lookup & Reference Tools: Mastering XLOOKUP, INDEX, and MATCH for efficient data retrietial.",
 "k": "theoretical",
 "id": "50c10d21c385",
-"x": "5d699ca21620"
+"x": "5d699ca21620",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "3",
 "t": "Advanced Lookup & Reference Tools: Mastering XLOOKUP, INDEX, and MATCH for efficient data retrietial.",
 "k": "practical",
 "id": "7f327260a8b0",
-"x": "c925ccd5d2d2"
+"x": "c925ccd5d2d2",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Data Integrity & Control: Implementing Data Validation tools, input restrictions, and dynamic drop-down lists.",
 "k": "theoretical",
 "id": "39e57d321308",
-"x": "e454f1da0789"
+"x": "e454f1da0789",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Data Integrity & Control: Implementing Data Validation tools, input restrictions, and dynamic drop-down lists.",
 "k": "practical",
 "id": "eea1c38ce23d",
-"x": "f92e2f471938"
+"x": "f92e2f471938",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Financial Modeling Basics: Constructing operational budgets and financial sheets in Excel.",
 "k": "theoretical",
 "id": "8a41943510b2",
-"x": "cfd38ee02d3a"
+"x": "cfd38ee02d3a",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Financial Modeling Basics: Constructing operational budgets and financial sheets in Excel.",
 "k": "practical",
 "id": "968c53b79956",
-"x": "fa9e16bf47cd"
+"x": "fa9e16bf47cd",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Advanced Excel Analytics: Using Goal Seek and Scenario Manager for sensitivity analysis and planning.",
 "k": "theoretical",
 "id": "549223e2ac13",
-"x": "9e2321afdf98"
+"x": "9e2321afdf98",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Advanced Excel Analytics: Using Goal Seek and Scenario Manager for sensitivity analysis and planning.",
 "k": "practical",
 "id": "952deae6bd4e",
-"x": "f7a411a8dfad"
+"x": "f7a411a8dfad",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
@@ -116,70 +164,110 @@
 "t": "Data Summarization: Creating and configuring Pivot Tables to analyze large organizational datasets.",
 "k": "theoretical",
 "id": "688f08b3fadc",
-"x": "60aade955566"
+"x": "60aade955566",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Data Summarization: Creating and configuring Pivot Tables to analyze large organizational datasets.",
 "k": "practical",
 "id": "9f3d106d858c",
-"x": "836217485fa3"
+"x": "836217485fa3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Business Dashboards: Designing Pivot Charts and visual summaries for executive reports.",
 "k": "practical",
 "id": "855fb60fc10b",
-"x": "5717a00a6429"
+"x": "5717a00a6429",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Business Dashboards: Designing Pivot Charts and visual summaries for executive reports.",
 "k": "theoretical",
 "id": "fcd9d4af31f2",
-"x": "5e57db0ff54d"
+"x": "5e57db0ff54d",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Introduction to Professional PowerPoint: Modern visual design principles, slide hierarchy, and minimalist corporate layouts.",
 "k": "practical",
 "id": "3483f002dbd6",
-"x": "4a2b6b307eb0"
+"x": "4a2b6b307eb0",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Introduction to Professional PowerPoint: Modern visual design principles, slide hierarchy, and minimalist corporate layouts.",
 "k": "theoretical",
 "id": "8f2806324acf",
-"x": "821090097b46"
+"x": "821090097b46",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
 "t": "Advanced Presentation Features: Utilizing dynamic transitions and presentation tools like Morph and Zoom.",
 "k": "theoretical",
 "id": "f764817a442d",
-"x": "e65b9945bc29"
+"x": "e65b9945bc29",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "Cross-Application Integration: Linking and embedding Excel charts, tables, and data models directly into PowerPoint.",
 "k": "theoretical",
 "id": "8c4080754149",
-"x": "461e0ec00027"
+"x": "461e0ec00027",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Practical Lab Project: Building an integrated management report combining advanced Excel analysis and a professional PowerPoint presentation.",
 "k": "theoretical",
 "id": "21f37becb804",
-"x": "7c033047acaf"
+"x": "7c033047acaf",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "14",
 "t": "Strategic Business Reporting: Translating quantitative data into actionable digital insights to streamline administrative workflows.",
 "k": "theoretical",
 "id": "a28c3ba2de8c",
-"x": "5ed7194f13e2"
+"x": "5ed7194f13e2",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "15",
@@ -187,6 +275,12 @@
 "k": "theoretical",
 "id": "e52f911f042b",
 "x": "d1865e83b073"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },

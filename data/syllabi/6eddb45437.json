@@ -1,11 +1,11 @@
 {
 "id": "6eddb45437",
 "alias": [
-"724099e5b9"
+"898d40328f"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Computer Science",
-"department": "Department of Computer Science",
+"college": "كلية علوم الحاسوب",
+"department": "علوم الحاسوب",
 "year": "2026-2027",
 "courses": [
 {
@@ -25,7 +25,11 @@
 "t": "Basic Logic Gates",
 "k": "practical",
 "id": "ae1baa730f47",
-"x": "afb318476955"
+"x": "afb318476955",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "1",
@@ -46,21 +50,33 @@
 "t": "Universal Logic Gates and the Implementation of Boolean Expressions",
 "k": "practical",
 "id": "fc2e5062b6bf",
-"x": "c62c2295ce4a"
+"x": "c62c2295ce4a",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "3",
 "t": "BCD and Excess 3 Code",
 "k": "theoretical",
 "id": "92d208f1d981",
-"x": "b199263bd5c9"
+"x": "b199263bd5c9",
+"L": [
+"digital-logic",
+2
+]
 },
 {
 "w": "3",
 "t": "Combinational Circuits – Adders & Subtractors",
 "k": "practical",
 "id": "b0a2709241d9",
-"x": "4ea3b48bb5f5"
+"x": "4ea3b48bb5f5",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "4",
@@ -74,21 +90,33 @@
 "t": "Logic Gates",
 "k": "theoretical",
 "id": "d47837266571",
-"x": "a718044685ef"
+"x": "a718044685ef",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "5",
 "t": "Simplification and Boolean Functions",
 "k": "theoretical",
 "id": "1c8615a83121",
-"x": "2e3d7dfdb5d5"
+"x": "2e3d7dfdb5d5",
+"L": [
+"digital-logic",
+4
+]
 },
 {
 "w": "5",
 "t": "Multiplexer & Demultiplexer",
 "k": "practical",
 "id": "eada3b67d920",
-"x": "d103536fe6e8"
+"x": "d103536fe6e8",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "6",
@@ -102,7 +130,11 @@
 "t": "Comparators & Decoders",
 "k": "practical",
 "id": "31dbc3f3c235",
-"x": "e5ecff75a5c1"
+"x": "e5ecff75a5c1",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "7",
@@ -151,7 +183,11 @@
 "t": "Binary Full and Half Adder",
 "k": "theoretical",
 "id": "31936da56825",
-"x": "de056a145a44"
+"x": "de056a145a44",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "10",
@@ -165,14 +201,22 @@
 "t": "Binary Subtractor",
 "k": "theoretical",
 "id": "1be8e5d75831",
-"x": "ea2d7b00ded6"
+"x": "ea2d7b00ded6",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "12",
 "t": "Multiplexer and Demultiplexer",
 "k": "theoretical",
 "id": "cf88b7544812",
-"x": "c3fb2a37bff7"
+"x": "c3fb2a37bff7",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "13",
@@ -194,6 +238,12 @@
 "k": "theoretical",
 "id": "896e21d00d88",
 "x": "c136a1963986"
+}
+],
+"lessons": [
+{
+"id": "digital-logic",
+"title": "المنطق الرقمي والدوائر التوافقية"
 }
 ]
 },
@@ -242,14 +292,22 @@
 "t": "Transfer flowchart to program",
 "k": "practical",
 "id": "0f6eb8c6559b",
-"x": "52c3ea17c27a"
+"x": "52c3ea17c27a",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "3",
 "t": "Algorithm and flowchart design .",
 "k": "theoretical",
 "id": "b79c5f177590",
-"x": "d69f26a46d4d"
+"x": "d69f26a46d4d",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "4",
@@ -263,7 +321,11 @@
 "t": "Advanced flowchart and examples .",
 "k": "theoretical",
 "id": "add28f7d159f",
-"x": "16678a5f33ed"
+"x": "16678a5f33ed",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "5",
@@ -305,21 +367,33 @@
 "t": "Programming variables in C#",
 "k": "practical",
 "id": "9485e841e940",
-"x": "cb083eb04631"
+"x": "cb083eb04631",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "8",
 "t": "Programming operators in C#",
 "k": "practical",
 "id": "17c2dd13d5ec",
-"x": "2ffb75fdd19f"
+"x": "2ffb75fdd19f",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "8",
 "t": "C# Variables .",
 "k": "theoretical",
 "id": "7ac4a1341366",
-"x": "af158182bac7"
+"x": "af158182bac7",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "9",
@@ -333,7 +407,11 @@
 "t": "Operators in C#.",
 "k": "theoretical",
 "id": "f2872f4e702b",
-"x": "f5a3c445bd4d"
+"x": "f5a3c445bd4d",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "10",
@@ -354,7 +432,11 @@
 "t": "Switch statement in C#",
 "k": "theoretical",
 "id": "082b8195e809",
-"x": "d902df54cc49"
+"x": "d902df54cc49",
+"L": [
+"prog-cpp-essentials",
+5
+]
 },
 {
 "w": "12",
@@ -368,14 +450,22 @@
 "t": "While and do while loop .",
 "k": "theoretical",
 "id": "cd2a0f381722",
-"x": "35e1f294bf63"
+"x": "35e1f294bf63",
+"L": [
+"prog-cpp-essentials",
+6
+]
 },
 {
 "w": "14",
 "t": "Operators Precedence .",
 "k": "theoretical",
 "id": "2094007127f1",
-"x": "fc25198a7b70"
+"x": "fc25198a7b70",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "15",
@@ -383,6 +473,12 @@
 "k": "theoretical",
 "id": "741f59826bc8",
 "x": "1648d84f32a2"
+}
+],
+"lessons": [
+{
+"id": "prog-cpp-essentials",
+"title": "أساسيات البرمجة بلغة C++‎"
 }
 ]
 },
@@ -592,42 +688,66 @@
 "t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
 "k": "practical",
 "id": "46c53611a485",
-"x": "fdb0f9c28e8d"
+"x": "fdb0f9c28e8d",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU.",
 "k": "theoretical",
 "id": "a415b98a09a0",
-"x": "db9d464f117c"
+"x": "db9d464f117c",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
 "k": "theoretical",
 "id": "01830f18ec3e",
-"x": "51c8396b7f2b"
+"x": "51c8396b7f2b",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
 "k": "practical",
 "id": "b752aae2f044",
-"x": "6f7a241194d3"
+"x": "6f7a241194d3",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "3",
 "t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
 "k": "theoretical",
 "id": "020b247474b9",
-"x": "de13b49a9498"
+"x": "de13b49a9498",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
 "t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
 "k": "practical",
 "id": "7eea78d07123",
-"x": "ddc9390cfc83"
+"x": "ddc9390cfc83",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "4",
@@ -641,70 +761,110 @@
 "t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
 "k": "practical",
 "id": "66b969b2c249",
-"x": "bca369474165"
+"x": "bca369474165",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
 "k": "theoretical",
 "id": "8832a3c720da",
-"x": "bf075724a319"
+"x": "bf075724a319",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",
 "t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
 "k": "practical",
 "id": "e667bd9ceada",
-"x": "a9017b498360"
+"x": "a9017b498360",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
 "k": "theoretical",
 "id": "9fa3696bf5a0",
-"x": "44907313a40a"
+"x": "44907313a40a",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
 "k": "practical",
 "id": "ff979d3a1604",
-"x": "73a1f50c124c"
+"x": "73a1f50c124c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
 "t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
 "k": "practical",
 "id": "df1d024b7bd9",
-"x": "7129227feb68"
+"x": "7129227feb68",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
 "k": "theoretical",
 "id": "a8900664bd55",
-"x": "023e4b1f6cbc"
+"x": "023e4b1f6cbc",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
 "k": "practical",
 "id": "d3691a574b1f",
-"x": "001bf32fece3"
+"x": "001bf32fece3",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
 "k": "theoretical",
 "id": "1a294fe503c4",
-"x": "d645379c47a8"
+"x": "d645379c47a8",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
 "k": "practical",
 "id": "536792c1b44a",
-"x": "1a751cb51906"
+"x": "1a751cb51906",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
@@ -718,35 +878,55 @@
 "t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
 "k": "theoretical",
 "id": "f9ffa688951e",
-"x": "4a2e8f1b3dd6"
+"x": "4a2e8f1b3dd6",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
 "t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
 "k": "theoretical",
 "id": "0b77ef9c4a41",
-"x": "99ef30ec269d"
+"x": "99ef30ec269d",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
 "k": "theoretical",
 "id": "50e3c1b3220f",
-"x": "71b8b538a88c"
+"x": "71b8b538a88c",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
 "k": "theoretical",
 "id": "6d28021d756d",
-"x": "264baf195f45"
+"x": "264baf195f45",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "14",
 "t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
 "k": "theoretical",
 "id": "0981ec38fa12",
-"x": "9314f52e9915"
+"x": "9314f52e9915",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "15",
@@ -754,6 +934,12 @@
 "k": "theoretical",
 "id": "8ee57cf196ed",
 "x": "95d14a3d91b0"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -1026,14 +1212,24 @@
 "t": "HTML Forms and Handling User Input",
 "k": "theoretical",
 "id": "cb7fb8813f11",
-"x": "6145411dc37a"
+"x": "6145411dc37a",
+"L": [
+"web-php-mysql",
+5
+],
+"m": "auto"
 },
 {
 "w": "6",
 "t": "Creating HTML Forms and Using Input Elements",
 "k": "practical",
 "id": "eb9643bb361b",
-"x": "a073957a23e9"
+"x": "a073957a23e9",
+"L": [
+"web-php-mysql",
+5
+],
+"m": "auto"
 },
 {
 "w": "7",
@@ -1110,7 +1306,11 @@
 "t": "Introduction to JavaScript, Variables, Data Types, and Operators",
 "k": "theoretical",
 "id": "2319cd76f34e",
-"x": "109316098faa"
+"x": "109316098faa",
+"L": [
+"web-php-mysql",
+1
+]
 },
 {
 "w": "15",
@@ -1118,6 +1318,12 @@
 "k": "theoretical",
 "id": "1c647a3ed05d",
 "x": "2900bffe8f12"
+}
+],
+"lessons": [
+{
+"id": "web-php-mysql",
+"title": "تطوير تطبيقات الويب (PHP وMySQL)"
 }
 ]
 },
@@ -1145,7 +1351,11 @@
 "t": "Introduction to data structures and Abstract Data Types (ADTs)",
 "k": "theoretical",
 "id": "e13ee1fdb9c6",
-"x": "0953f7a53b76"
+"x": "0953f7a53b76",
+"L": [
+"data-structures",
+0
+]
 },
 {
 "w": "2",
@@ -1166,7 +1376,11 @@
 "t": "Implementing Singly Linked Lists (insertion, deletion, traversal)",
 "k": "practical",
 "id": "9c9ee6b21fc2",
-"x": "ad413e083d69"
+"x": "ad413e083d69",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "3",
@@ -1187,7 +1401,11 @@
 "t": "Linked Lists: Singly linked lists, insertion, deletion, and traversal operations",
 "k": "theoretical",
 "id": "7774f9f31216",
-"x": "9e1cfa889ee2"
+"x": "9e1cfa889ee2",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "5",
@@ -1201,28 +1419,44 @@
 "t": "Implementing Stacks and evaluating arithmetic expressions",
 "k": "practical",
 "id": "5fbb074e86b9",
-"x": "0110fe6ed707"
+"x": "0110fe6ed707",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "6",
 "t": "Stacks: Stack structure, operations, and expression evaluation",
 "k": "theoretical",
 "id": "42803b72176f",
-"x": "2efb2cdf8113"
+"x": "2efb2cdf8113",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "6",
 "t": "Implementing Queues, Circular Queues, and Priority Queues",
 "k": "practical",
 "id": "5e1bbebac2d7",
-"x": "6dc85dbac2f7"
+"x": "6dc85dbac2f7",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "7",
 "t": "Practical applications of Recursion and sorting algorithms",
 "k": "practical",
 "id": "5cfc593ae9b0",
-"x": "455f222dd1a7"
+"x": "455f222dd1a7",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "7",
@@ -1236,14 +1470,22 @@
 "t": "implementation, circular queues, and priority queues",
 "k": "theoretical",
 "id": "52588a6855e8",
-"x": "a12e2b980d73"
+"x": "a12e2b980d73",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "8",
 "t": "Implementing Binary Search Trees (BST) and tree traversal methods",
 "k": "practical",
 "id": "bbace6e475af",
-"x": "7f19813992fc"
+"x": "7f19813992fc",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "9",
@@ -1257,35 +1499,55 @@
 "t": "Recursion: Solving recursive problems and relationship with data structures",
 "k": "theoretical",
 "id": "1965e4faea90",
-"x": "6272cec12212"
+"x": "6272cec12212",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "10",
 "t": "Implementing Graph representations (Adjacency Matrix) and BFS/DFS algorithms",
 "k": "practical",
 "id": "6a3e079fdb13",
-"x": "63fbfe926847"
+"x": "63fbfe926847",
+"L": [
+"data-structures",
+6
+]
 },
 {
 "w": "10",
 "t": "Trees: Tree terminology, basic representations, and traversal",
 "k": "theoretical",
 "id": "f9521142d7ed",
-"x": "be94e6b53d15"
+"x": "be94e6b53d15",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "11",
 "t": "Binary Search Trees (BST): Search, insertion, and deletion operations",
 "k": "theoretical",
 "id": "ef7acc9b870f",
-"x": "671fd95f648a"
+"x": "671fd95f648a",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "12",
 "t": "Heaps and Heap Sort: Implementing heaps and priority queues",
 "k": "theoretical",
 "id": "dcf6d240bf1d",
-"x": "4a94b2e950e2"
+"x": "4a94b2e950e2",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "13",
@@ -1299,7 +1561,11 @@
 "t": "Graphs: Adjacency matrix representation and graph traversal algorithms (BFS and DFS)",
 "k": "theoretical",
 "id": "e76c08a770f0",
-"x": "d5b3c86f054e"
+"x": "d5b3c86f054e",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "15",
@@ -1307,6 +1573,12 @@
 "k": "theoretical",
 "id": "ad335f1d203c",
 "x": "03adbf416fa7"
+}
+],
+"lessons": [
+{
+"id": "data-structures",
+"title": "هياكل البيانات"
 }
 ]
 },
@@ -1537,7 +1809,11 @@
 "t": "Lab 2: Working with Classes & Objects",
 "k": "practical",
 "id": "8e9f02543f71",
-"x": "1bcb719ad621"
+"x": "1bcb719ad621",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "3",
@@ -1551,7 +1827,11 @@
 "t": "Characteristics of OOP / Classes and Objects",
 "k": "theoretical",
 "id": "c9819fe1e5bf",
-"x": "8a1542675c60"
+"x": "8a1542675c60",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "4",
@@ -1579,7 +1859,11 @@
 "t": "Lab 5: Reusing Code with Inheritance",
 "k": "practical",
 "id": "a7027d9c7119",
-"x": "b47815c32170"
+"x": "b47815c32170",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "6",
@@ -1593,7 +1877,11 @@
 "t": "Lab 6: Polymorphism & Interfaces",
 "k": "practical",
 "id": "5dfdc5ba29c4",
-"x": "6cdce0c206e8"
+"x": "6cdce0c206e8",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "7",
@@ -1628,21 +1916,33 @@
 "t": "Lab 9: Exceptions & Errors Architecture Lab",
 "k": "practical",
 "id": "2193005c9376",
-"x": "f2438af4e16d"
+"x": "f2438af4e16d",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "9",
 "t": "Reusing Existing Code with Inheritance",
 "k": "theoretical",
 "id": "76ad23ad0986",
-"x": "3693e8bdc517"
+"x": "3693e8bdc517",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "10",
 "t": "Inheritance Models & Properties",
 "k": "theoretical",
 "id": "09b12e8da706",
-"x": "d1b86740b2d3"
+"x": "d1b86740b2d3",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "10",
@@ -1656,14 +1956,22 @@
 "t": "Advanced Inheritance Concepts",
 "k": "theoretical",
 "id": "8e693ec1307b",
-"x": "ed1ea0645a2a"
+"x": "ed1ea0645a2a",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "12",
 "t": "Polymorphism & Interfaces",
 "k": "theoretical",
 "id": "4c7ad990f9e6",
-"x": "8066b587b459"
+"x": "8066b587b459",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "13",
@@ -1677,7 +1985,11 @@
 "t": "Exceptions and Errors Handling",
 "k": "theoretical",
 "id": "0c4063dfc55f",
-"x": "7e14babd75ef"
+"x": "7e14babd75ef",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "15",
@@ -1685,6 +1997,12 @@
 "k": "theoretical",
 "id": "224949bec26d",
 "x": "aed1481f2095"
+}
+],
+"lessons": [
+{
+"id": "oop-cpp",
+"title": "البرمجة الكيانية بلغة C++‎"
 }
 ]
 },
@@ -1740,14 +2058,22 @@
 "t": "x86 Microprocessor architecture",
 "k": "theoretical",
 "id": "3670ab288ba4",
-"x": "76869ac0c88d"
+"x": "76869ac0c88d",
+"L": [
+"microprocessors-8085",
+1
+]
 },
 {
 "w": "4",
 "t": "8086 Hardware specifications",
 "k": "theoretical",
 "id": "7bc69b003512",
-"x": "0ea81deaf984"
+"x": "0ea81deaf984",
+"L": [
+"microprocessors-8085",
+1
+]
 },
 {
 "w": "4",
@@ -1761,7 +2087,11 @@
 "t": "Assembly Language Fundamentals: Defining Data, Symbolic Constants",
 "k": "theoretical",
 "id": "7ccbf80f7db1",
-"x": "900970fec439"
+"x": "900970fec439",
+"L": [
+"microprocessors-8085",
+5
+]
 },
 {
 "w": "5",
@@ -1782,7 +2112,11 @@
 "t": "x86 Memory Management: Addressing Modes",
 "k": "theoretical",
 "id": "ebdbd7eeec68",
-"x": "0d8db9db887b"
+"x": "0d8db9db887b",
+"L": [
+"microprocessors-8085",
+5
+]
 },
 {
 "w": "7",
@@ -1831,7 +2165,11 @@
 "t": "Data Transfers, Addressing, and Arithmetic",
 "k": "theoretical",
 "id": "8b5e22982b59",
-"x": "2eccd7b12fb5"
+"x": "2eccd7b12fb5",
+"L": [
+"microprocessors-8085",
+6
+]
 },
 {
 "w": "10",
@@ -1845,14 +2183,22 @@
 "t": "Memory and I/O interfacing",
 "k": "theoretical",
 "id": "cbd79902c561",
-"x": "fd2a442fadab"
+"x": "fd2a442fadab",
+"L": [
+"microprocessors-8085",
+4
+]
 },
 {
 "w": "12",
 "t": "Stack Operations",
 "k": "theoretical",
 "id": "e38398d05d9b",
-"x": "b4d9727eb31b"
+"x": "b4d9727eb31b",
+"L": [
+"microprocessors-8085",
+9
+]
 },
 {
 "w": "13",
@@ -1874,6 +2220,12 @@
 "k": "theoretical",
 "id": "1cbccd04c5e6",
 "x": "d3e417947b81"
+}
+],
+"lessons": [
+{
+"id": "microprocessors-8085",
+"title": "المعالجات الدقيقة"
 }
 ]
 },
@@ -2090,7 +2442,11 @@
 "t": "Implementing Singly Linked Lists: Creating nodes, insertion, deletion, searching, and traversal operations.",
 "k": "practical",
 "id": "4fd743406667",
-"x": "1c43e1a96548"
+"x": "1c43e1a96548",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "2",
@@ -2111,77 +2467,121 @@
 "t": "Implementing Doubly and Circular Linked Lists: Node manipulation, forward and backward traversal, and basic operations.",
 "k": "practical",
 "id": "e98b1d53fcf5",
-"x": "9dc60b1ef433"
+"x": "9dc60b1ef433",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "4",
 "t": "Implementing Stacks: Push, pop, peek operations, and practical applications using arrays and linked lists.",
 "k": "practical",
 "id": "940bae48f5d4",
-"x": "d058bdb80b0f"
+"x": "d058bdb80b0f",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "4",
 "t": "Stacks and Queues: LIFO and FIFO concepts, operations (push, pop, peek, enqueue, dequeue), and applications.",
 "k": "theoretical",
 "id": "e523f05951a9",
-"x": "efa89b6678c0"
+"x": "efa89b6678c0",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "5",
 "t": "Implementing Queues and Recursive Functions: Enqueue, dequeue, circular queues, and recursive programming exercises.",
 "k": "practical",
 "id": "d8465ea52e2a",
-"x": "daf25cd99045"
+"x": "daf25cd99045",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "5",
 "t": "Recursion: Recursive functions, implementation, factorial, Fibonacci sequence, and Tower of Hanoi.",
 "k": "theoretical",
 "id": "d91b869c71b3",
-"x": "fde14efaf9d6"
+"x": "fde14efaf9d6",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "6",
 "t": "Trees: Binary tree representation, tree traversals (in-order, pre-order, post-order), and binary search trees.",
 "k": "theoretical",
 "id": "117399474c93",
-"x": "dec7020a3810"
+"x": "dec7020a3810",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "6",
 "t": "Implementing Trees: Binary tree creation, binary search tree operations, tree insertion, deletion, searching, and traversal.",
 "k": "practical",
 "id": "4d7306844537",
-"x": "fa68e362ce7a"
+"x": "fa68e362ce7a",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "7",
 "t": "Implementing Heaps and Priority Queues: Heap insertion, deletion, heapify, and priority queue operations.",
 "k": "practical",
 "id": "1f72088ad2b0",
-"x": "ae3f9d6e4ad4"
+"x": "ae3f9d6e4ad4",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "8",
 "t": "Balanced Trees: AVL trees, rotation operations, balancing, and Red-Black tree properties and operations.",
 "k": "theoretical",
 "id": "60b981a94f09",
-"x": "fd4ec3c3e7e8"
+"x": "fd4ec3c3e7e8",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "8",
 "t": "Graph Implementation and Traversal: Adjacency matrix, adjacency list, Depth-First Search (DFS), and Breadth-First Search (BFS).",
 "k": "practical",
 "id": "6cc9933bb482",
-"x": "f6e3dae13c63"
+"x": "f6e3dae13c63",
+"L": [
+"data-structures",
+5
+]
 },
 {
 "w": "9",
 "t": "Heaps and Priority Queues: Heap representation, insertion, deletion, heapify, and applications.",
 "k": "theoretical",
 "id": "755e41474f19",
-"x": "13f7b1f3da1e"
+"x": "13f7b1f3da1e",
+"L": [
+"data-structures",
+2
+]
 },
 {
 "w": "9",
@@ -2195,7 +2595,11 @@
 "t": "Graphs (Part I): Graph components, vertices, edges, and graph representations (adjacency matrix and adjacency list).",
 "k": "theoretical",
 "id": "05b5c93c5ccf",
-"x": "9cf2792d8614"
+"x": "9cf2792d8614",
+"L": [
+"data-structures",
+6
+]
 },
 {
 "w": "10",
@@ -2209,7 +2613,11 @@
 "t": "Graphs (Part II): DFS, BFS, connected components, topological sorting, and Minimum Spanning Trees (Prim's and Kruskal's algorithms).",
 "k": "theoretical",
 "id": "54644cd2fce2",
-"x": "1944112e7786"
+"x": "1944112e7786",
+"L": [
+"data-structures",
+6
+]
 },
 {
 "w": "12",
@@ -2238,6 +2646,12 @@
 "k": "theoretical",
 "id": "2ac85cad42fc",
 "x": "e543d001039a"
+}
+],
+"lessons": [
+{
+"id": "data-structures",
+"title": "هياكل البيانات"
 }
 ]
 },
@@ -2482,21 +2896,33 @@
 "t": "Lab 4: Fourth experiment (Reusing Existing Code with Inheritance)",
 "k": "practical",
 "id": "0f7f42f26340",
-"x": "4664872744ec"
+"x": "4664872744ec",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "4",
 "t": "Classes and Objects",
 "k": "theoretical",
 "id": "82b4b7809f95",
-"x": "295b32eabe01"
+"x": "295b32eabe01",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Fifth experiment (Polymorphism, Interfaces and Operator Overloading)",
 "k": "practical",
 "id": "c1da9a8fa552",
-"x": "8a1fd9776919"
+"x": "8a1fd9776919",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "5",
@@ -2517,14 +2943,22 @@
 "t": "Lab 6: Sixth experiment (Exceptions and Errors)",
 "k": "practical",
 "id": "fa481dc148db",
-"x": "b7f887590cd6"
+"x": "b7f887590cd6",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "7",
 "t": "Lab 7: OOP Project — Inheritance, Polymorphism & Safe Exception Handling",
 "k": "practical",
 "id": "f87f7d994964",
-"x": "9c3f56452fd3"
+"x": "9c3f56452fd3",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "8",
@@ -2538,21 +2972,33 @@
 "t": "Lab 8: Interfaces and Abstract Classes in C#",
 "k": "practical",
 "id": "7e4abf948a76",
-"x": "bdc95aaa3efc"
+"x": "bdc95aaa3efc",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "9",
 "t": "Reusing Existing Code with Inheritance",
 "k": "theoretical",
 "id": "d400e4b59095",
-"x": "28277c5d526d"
+"x": "28277c5d526d",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "9",
 "t": "Lab 9: Advanced Exception Handling (Custom Exceptions)",
 "k": "practical",
 "id": "e5ed9e55dd0f",
-"x": "7387874a1ed3"
+"x": "7387874a1ed3",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "10",
@@ -2566,35 +3012,55 @@
 "t": "Reusing Existing Code with Inheritance",
 "k": "theoretical",
 "id": "ef7661b96293",
-"x": "c4ce1444ede9"
+"x": "c4ce1444ede9",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "11",
 "t": "Reusing Existing Code with Inheritance",
 "k": "theoretical",
 "id": "dde1b556deb2",
-"x": "5039bd7e6e06"
+"x": "5039bd7e6e06",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "12",
 "t": "Polymorphism, Interfaces and Operator Overloading",
 "k": "theoretical",
 "id": "0f1b933a0319",
-"x": "e6c722774445"
+"x": "e6c722774445",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "13",
 "t": "Polymorphism, Interfaces and Operator Overloading",
 "k": "theoretical",
 "id": "4ef4d5dce3ff",
-"x": "f2fbee0d2139"
+"x": "f2fbee0d2139",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "14",
 "t": "Exceptions and Errors",
 "k": "theoretical",
 "id": "ad893f46391c",
-"x": "57391379e47f"
+"x": "57391379e47f",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "15",
@@ -2602,6 +3068,12 @@
 "k": "theoretical",
 "id": "288f36c0e271",
 "x": "c2674bd20c7b"
+}
+],
+"lessons": [
+{
+"id": "oop-cpp",
+"title": "البرمجة الكيانية بلغة C++‎"
 }
 ]
 },

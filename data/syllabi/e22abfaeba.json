@@ -1,11 +1,11 @@
 {
 "id": "e22abfaeba",
 "alias": [
-"7afd1ad3ef"
+"3cb7296e5f"
 ],
 "university": "كلية الحدباء الجامعة",
-"college": "College of Law",
-"department": "Department of Law",
+"college": "كلية القانون",
+"department": "القانون",
 "year": "2026-2027",
 "courses": [
 {
@@ -130,42 +130,66 @@
 "t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management",
 "k": "practical",
 "id": "0408a43c7131",
-"x": "d50aa5daf628"
+"x": "d50aa5daf628",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU",
 "k": "theoretical",
 "id": "73b8ba1e9a74",
-"x": "6367d716a415"
+"x": "6367d716a415",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
 "k": "practical",
 "id": "38d80c6ab065",
-"x": "686223dbaef2"
+"x": "686223dbaef2",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "2",
 "t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
 "k": "theoretical",
 "id": "46a916304b54",
-"x": "54da85ad648f"
+"x": "54da85ad648f",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
 "t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
 "k": "theoretical",
 "id": "380b5c5ea6ab",
-"x": "13f79cc432a7"
+"x": "13f79cc432a7",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "3",
 "t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
 "k": "practical",
 "id": "a9bac9840349",
-"x": "6be7f0a68acd"
+"x": "6be7f0a68acd",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "4",
@@ -179,42 +203,66 @@
 "t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
 "k": "practical",
 "id": "7679e817c5f3",
-"x": "10e0ee16ed8f"
+"x": "10e0ee16ed8f",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
 "k": "theoretical",
 "id": "22cd1b693efd",
-"x": "9ff645660481"
+"x": "9ff645660481",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",
 "t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
 "k": "practical",
 "id": "995afcb79e6b",
-"x": "ec1c192689b1"
+"x": "ec1c192689b1",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
 "k": "theoretical",
 "id": "58fdd3aa2070",
-"x": "9b8f25eab17f"
+"x": "9b8f25eab17f",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
 "k": "practical",
 "id": "d6eb06af201c",
-"x": "b2bf4125aa26"
+"x": "b2bf4125aa26",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
 "t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
 "k": "practical",
 "id": "22e30e2711de",
-"x": "641a94bb216e"
+"x": "641a94bb216e",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
@@ -228,35 +276,55 @@
 "t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
 "k": "practical",
 "id": "93809dd32410",
-"x": "29262274cfe8"
+"x": "29262274cfe8",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
 "k": "theoretical",
 "id": "ee3fbc727dda",
-"x": "af3b31f9919b"
+"x": "af3b31f9919b",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
 "k": "practical",
 "id": "920b89fb3485",
-"x": "d29f226367a5"
+"x": "d29f226367a5",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
 "k": "theoretical",
 "id": "9725fe083ca8",
-"x": "31d959369bef"
+"x": "31d959369bef",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
 "k": "theoretical",
 "id": "182890c77e6d",
-"x": "4b3dfb7f9fd1"
+"x": "4b3dfb7f9fd1",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
@@ -270,28 +338,44 @@
 "t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
 "k": "theoretical",
 "id": "fcb48b7401a4",
-"x": "bfbe47f9bed5"
+"x": "bfbe47f9bed5",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "resentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
 "k": "theoretical",
 "id": "60303c34019e",
-"x": "bce70227f683"
+"x": "bce70227f683",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
 "k": "theoretical",
 "id": "9184d0cfb514",
-"x": "29ba4d29cfc7"
+"x": "29ba4d29cfc7",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "14",
 "t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
 "k": "theoretical",
 "id": "357e8f07674a",
-"x": "2690e636fbbf"
+"x": "2690e636fbbf",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "15",
@@ -299,6 +383,12 @@
 "k": "theoretical",
 "id": "fd1e23d82a4a",
 "x": "755487071759"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -319,14 +409,22 @@
 "t": "Advanced Microsoft Word: Preparing academic research papers and reports, creating automatic tables of contents and indexes, and managing references and citations",
 "k": "practical",
 "id": "496c9255ba2e",
-"x": "0ea6c56a1132"
+"x": "0ea6c56a1132",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "1",
 "t": "Security and Networking: What is a network? Types of networks. Basic network components",
 "k": "theoretical",
 "id": "4fe6a135c4e7",
-"x": "d201b009c946"
+"x": "d201b009c946",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "2",
@@ -340,7 +438,11 @@
 "t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
 "k": "theoretical",
 "id": "ef013c108b65",
-"x": "a33c6fc9a0f0"
+"x": "a33c6fc9a0f0",
+"L": [
+"computer",
+3
+]
 },
 {
 "w": "3",
@@ -354,28 +456,44 @@
 "t": "Advanced Microsoft Excel: Using advanced functions, sorting and filtering data, and performing data analysis.",
 "k": "practical",
 "id": "804ebd4ff3b8",
-"x": "53aa27223d23"
+"x": "53aa27223d23",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Advanced Google Sheets: Using conditional functions, pivot tables, charts, and creating interactive dashboards.",
 "k": "practical",
 "id": "858ed7f75680",
-"x": "582d6ac8e68d"
+"x": "582d6ac8e68d",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "4",
 "t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter.",
 "k": "theoretical",
 "id": "ad7f72cb5622",
-"x": "53488ceec5bf"
+"x": "53488ceec5bf",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",
 "t": "Advanced Microsoft PowerPoint: Designing professional presentations, inserting multimedia elements, and applying animations and transitions.",
 "k": "practical",
 "id": "ad4c3f2555dc",
-"x": "4a4062c240d7"
+"x": "4a4062c240d7",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
@@ -396,7 +514,11 @@
 "t": "dvanced Google Slides: Creating interactive presentations and collaborating through real-time group editing.",
 "k": "practical",
 "id": "4447b496f6c7",
-"x": "962b6d1031ce"
+"x": "962b6d1031ce",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
@@ -410,7 +532,11 @@
 "t": "dvanced Google Forms: Creating online quizzes and surveys, linking responses to Google Sheets, and analyzing collected data.",
 "k": "practical",
 "id": "dab9082050f5",
-"x": "f441a668ae85"
+"x": "f441a668ae85",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
@@ -424,7 +550,11 @@
 "t": "Microsoft Office and PDF Applications: Converting documents between different formats, managing PDF files, and integrating Microsoft Office applications.",
 "k": "practical",
 "id": "6099ce9c8ac8",
-"x": "344cd7dbb4d7"
+"x": "344cd7dbb4d7",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
@@ -438,7 +568,11 @@
 "t": "Artificial Intelligence Applications: Using AI tools for academic research, writing assistance, summarization, and data analysis.",
 "k": "practical",
 "id": "44ef14a09a18",
-"x": "2478359333c8"
+"x": "2478359333c8",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
@@ -452,7 +586,11 @@
 "t": "Integrated Digital Project: Developing and presenting an integrated project using desktop office applications, cloud-based tools, and artificial intelligence applications.",
 "k": "practical",
 "id": "57fdacdc283a",
-"x": "71fca6828f2d"
+"x": "71fca6828f2d",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
@@ -488,6 +626,12 @@
 "k": "theoretical",
 "id": "72fd50ee8f76",
 "x": "d69c057918d5"
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 }
