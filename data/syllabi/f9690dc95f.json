@@ -9,6 +9,741 @@
 "year": "2026-2027",
 "courses": [
 {
+"name": "Computer Organization",
+"nameEn": "Computer Organization",
+"code": "AHU14103",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "1d58af0d-0663-5ee6-ba08-1202a1a6eb33",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvyunhen4e4o&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Computer System Parts",
+"k": "practical",
+"id": "0a462a48c817",
+"x": "060a2ad6c4bf"
+},
+{
+"w": "1",
+"t": "Introduction to Computer Systems & Hardware Fundamentals Core Topics & Sub-topics: Definition and functional role of computer systems. Major hardware categories: Supercomputers, Servers, Workstations, Embedded Systems, and Mobile devices. High-level system structure: Input, Output, Processing (CPU), and Storage. Evolution of computing technology from vacuum tubes to modern ICs.",
+"k": "theoretical",
+"id": "f6e1c95217d4",
+"x": "e1e2a29e4fae"
+},
+{
+"w": "2",
+"t": "Computer System Architectures (Von Neumann vs. Harvard) Core Topics & Sub-topics: Fundamental principles of computer architecture. Von Neumann Architecture: Shared memory model for data and instructions, Bus Bottleneck. Harvard Architecture: Separate memory spaces and dedicated buses for code and data. Comparative analysis of throughput, hardware complexity, and modern hybrid implementations.",
+"k": "theoretical",
+"id": "2586d3cbeb03",
+"x": "be433ae6383b"
+},
+{
+"w": "2",
+"t": "Peripherals Devices",
+"k": "practical",
+"id": "6b3e016f0952",
+"x": "ce5ea86d21ac"
+},
+{
+"w": "3",
+"t": "Memory Hierarchy & Semiconductor Memory Basics Core Topics & Sub-topics: Organization of the memory hierarchy: Speed, Capacity, and Cost dynamics. Functional role of Registers, Cache levels (L1, L2, L3), Main Memory, and Secondary Storage. Physical structure of Semiconductor Memory: Memory cell array, Address lines, Data lines.",
+"k": "theoretical",
+"id": "b9f653c343fc",
+"x": "bbb8c78fa2c6"
+},
+{
+"w": "3",
+"t": "Computer Monitors",
+"k": "practical",
+"id": "f697383a35a8",
+"x": "65c35753e00c"
+},
+{
+"w": "4",
+"t": "Computer Cables",
+"k": "practical",
+"id": "97f1a140effb",
+"x": "4843b50f7687"
+},
+{
+"w": "4",
+"t": "Memory Performance & Average Memory Access Time (AMAT) Core Topics & Sub-topics: Cache memory operational principles: Locality of Reference (Temporal & Spatial). Cache hit rate, miss rate, hit time, and miss penalty parameters. Mathematical formulation and computation of Average Memory Access Time",
+"k": "theoretical",
+"id": "eacd7b1bf223",
+"x": "09417dffe07c"
+},
+{
+"w": "5",
+"t": "Types of Microprocessors",
+"k": "practical",
+"id": "868b0954b4ac",
+"x": "803b98bcdfb1"
+},
+{
+"w": "5",
+"t": "CPU Register Organization & Functional Classification Core Topics & Sub-topics: Internal CPU organization: Arithmetic Logic Unit (ALU), Control Unit (CU), and Register File. General-Purpose Registers (GPRs): Data, Pointer, and Index registers.",
+"k": "theoretical",
+"id": "f496a8029d80",
+"x": "19d72b93c4b2"
+},
+{
+"w": "6",
+"t": "Types of Memory in Computer System",
+"k": "practical",
+"id": "72359e755130",
+"x": "5952440966ff"
+},
+{
+"w": "6",
+"t": "System Buses — Structure, Types, and Transfer ProtocolsCore Topics & Sub-topics:System Bus Architecture: Data Bus, Address Bus, and Control Bus.Bus width calculations and maximum addressable memory capacity ($2^N$).Internal (System/Local) Buses vs. External (Expansion/Peripheral) Buses.",
+"k": "theoretical",
+"id": "f784eb6fde24",
+"x": "2fd686cb6e5a"
+},
+{
+"w": "7",
+"t": "Storage in Computer System",
+"k": "practical",
+"id": "a858f592a8a7",
+"x": "2c8064430f56"
+},
+{
+"w": "8",
+"t": "Motherboards and Graphics Card",
+"k": "practical",
+"id": "c573b4cbd84c",
+"x": "212f9aace622"
+},
+{
+"w": "8",
+"t": "Semiconductor Memory Technologies (Part II: ROM Families & Non-Volatile Memory) Core Topics & Sub-topics: Non-Volatile Memory Technologies: Mask ROM, PROM, EPROM, EEPROM. Flash Memory Architecture: NAND vs. NOR Flash cell structures and access operations. Memory read/write/erase cycles and endurance metrics. Storage System Hierarchy: Solid-State Drives (SSDs) vs. Traditional Magnetic Storage.",
+"k": "theoretical",
+"id": "d1f1267a61ba",
+"x": "5bc2b5e3b513"
+},
+{
+"w": "9",
+"t": "Types of Computer Ports",
+"k": "practical",
+"id": "77176f2a8dad",
+"x": "acbe7e8effd2"
+},
+{
+"w": "9",
+"t": "Secondary Storage, Flash Memory & Cloud Storage Systems Core Topics & Sub-topics: Magnetic Storage: Disk geometry, track sectors, seek time, rotational latency, and transfer rate. Optical Storage technologies (CD, DVD, Blu-Ray).",
+"k": "theoretical",
+"id": "cfa25cc8862d",
+"x": "d93b78ce92bb"
+},
+{
+"w": "10",
+"t": "Processor Operations, Instruction Execution & Pipelining Core Topics & Sub-topics: Instruction Cycle phases: Fetch, Decode, Execute, Memory Access, Write-back. Micro-operations and Control Unit signals.",
+"k": "theoretical",
+"id": "0166fde2feb0",
+"x": "1933440d255b"
+},
+{
+"w": "10",
+"t": "Computer Software",
+"k": "practical",
+"id": "84b77e86bfd2",
+"x": "b6b1336e9519"
+},
+{
+"w": "11",
+"t": "Programming Abstraction & Assembly Language Fundamentals Core Topics & Sub-topics: Hierarchy of Programming Languages: Machine Code, Assembly, High-Level Languages.",
+"k": "theoretical",
+"id": "f7c889d7b5e8",
+"x": "b98899ae39b6"
+},
+{
+"w": "12",
+"t": "Evolution of Intel Microprocessors (Part I: 8-bit & 16-bit Era) Core Topics & Sub-topics: Historical milestones: Intel 4004 (4-bit) and 8080/8085 (8-bit) architectures. Intel 8086/8088 (16-bit Architecture): Internal structure (Execution Unit EU vs. Bus Interface Unit BIU). Memory Segmentation: Logical vs. Physical Address calculation",
+"k": "theoretical",
+"id": "871cc102e0ba",
+"x": "a426036f5877"
+},
+{
+"w": "13",
+"t": "Evolution of Intel Microprocessors (Part II: 32-bit, 64-bit & Multicore) Core Topics & Sub-topics: 32-bit Architecture (IA-32): Intel 80386 (Paging, Protected Mode, Virtual 8086 mode) and 80486 (On-chip L1 Cache and FPU integration). Pentium Processor innovations: Superscalar execution and Dual-pipeline design. 64-bit Architectures (x86-64): Extended register set, flat memory model. Multicore Architectures: Shared vs. Private caches, Cache Coherency protocols (MESI), Parallel Processing principles.",
+"k": "theoretical",
+"id": "de6fce74943d",
+"x": "f4abbd797444"
+},
+{
+"w": "14",
+"t": "System Evaluation, Student Presentations & Technical Review Core Topics & Sub-topics: Comprehensive review of computer architecture principles (Hardware, Memory, CPU, Buses). System-level performance metrics and energy efficiency trade-offs. Student Presentations: Team project presentations detailing processor evaluations and assembly implementation results. Final exam preparation and course outcome review.",
+"k": "theoretical",
+"id": "6e8455d731a4",
+"x": "254dbfb08d90"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2cea91b94198",
+"x": "72286f4f1b5a"
+}
+]
+},
+{
+"name": "Digital Logic",
+"nameEn": "Digital Logic",
+"code": "AHU14101",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "8556d409-39c4-58d9-b0b5-b4a99dea52d1",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzbcigceudg&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Numbers Systems, Operations, and Codes: Decimal Numbers, Binary numbers.",
+"k": "theoretical",
+"id": "287fd728b61c",
+"x": "b0d4e34f82e8"
+},
+{
+"w": "1",
+"t": "Introduction to digital laboratory kit operation",
+"k": "practical",
+"id": "3d4ec36c4e16",
+"x": "f3ea460529e0"
+},
+{
+"w": "2",
+"t": "Numbers Systems, Operations, and Codes: Hexadecimal Numbers, Octal numbers.",
+"k": "theoretical",
+"id": "cd5419eaa7f7",
+"x": "dc362cec46c9"
+},
+{
+"w": "2",
+"t": "Logic Gates (AND, OR, NOT, NAND, NOR).",
+"k": "practical",
+"id": "f7e86ead0515",
+"x": "937a43731789"
+},
+{
+"w": "3",
+"t": "Numbers Systems, Operations, and Codes: Data representation ( integer and fraction) using different number systems. Conversion Between Different Numbers Systems .",
+"k": "theoretical",
+"id": "3b94a60fdc54",
+"x": "67f174808b1b"
+},
+{
+"w": "3",
+"t": "Logic Gates (XOR, XNOR).",
+"k": "practical",
+"id": "f3a5784374f0",
+"x": "a3d02a8bd7cc"
+},
+{
+"w": "4",
+"t": "Design of (AND, OR, NOT) gates Using NAND gates.",
+"k": "practical",
+"id": "232a04ed42cb",
+"x": "ddc7870247d7"
+},
+{
+"w": "4",
+"t": "Numbers Systems, Operations, and Codes: Arithmetic operations using 9's and 10's Complements of Decimal Numbers. Arithmetic operations using 1's and 2's Complements of Binary Numbers.",
+"k": "theoretical",
+"id": "7ac78d6f4255",
+"x": "a1e744892dd3"
+},
+{
+"w": "5",
+"t": "Numbers Systems, Operations, and Codes: Signed Numbers, Arithmetic Operations with Signed Numbers.",
+"k": "theoretical",
+"id": "1fefddde25a8",
+"x": "d653f09b5882"
+},
+{
+"w": "5",
+"t": "Design of (AND, OR, NOT) gates Using NOR gates.",
+"k": "practical",
+"id": "b7f2fdd18ea1",
+"x": "3b2d54ed432e"
+},
+{
+"w": "6",
+"t": "Implementation of logic circuits using NANAD-gate only.",
+"k": "practical",
+"id": "42eccda92983",
+"x": "146646f32b19"
+},
+{
+"w": "6",
+"t": "Numbers Systems, Operations, and Codes: Digital Codes (BCD, Excess-3, Parity, Logic Gates: The Inverter (NOT Gate), The AND Gate, The OR Gate. Gray ..... etc.). .",
+"k": "theoretical",
+"id": "588974c96304",
+"x": "462537e118b5"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "cca5c64fea49",
+"x": "0b8ba0696c71"
+},
+{
+"w": "7",
+"t": "Implementation of logic circuits using NOR-gate only.",
+"k": "practical",
+"id": "e5a90081cb4e",
+"x": "8d564441fe60"
+},
+{
+"w": "8",
+"t": "Logic Gates: The NAND Gate, The NOR Gate, The Exclusive-OR Gate and Exclusive-NOR Gate.",
+"k": "theoretical",
+"id": "18fe8b804943",
+"x": "848a8d9cb239"
+},
+{
+"w": "8",
+"t": "Implementation of DeMorgan theory, 1st Law",
+"k": "practical",
+"id": "35f225051558",
+"x": "618003fa5819"
+},
+{
+"w": "9",
+"t": "Boolean Algebra and Logic Simplification: Boolean Operations and Expressions.",
+"k": "theoretical",
+"id": "7469c9153689",
+"x": "1be00efb857c"
+},
+{
+"w": "9",
+"t": "Implementation of DeMorgan theory, 2nd Law",
+"k": "practical",
+"id": "b18254f823ba",
+"x": "7c3794bb0e19"
+},
+{
+"w": "10",
+"t": "Design of a combinational logic circuits .",
+"k": "practical",
+"id": "ba572b774b60",
+"x": "846ee95cecc1"
+},
+{
+"w": "10",
+"t": "Boolean Algebra and Logic Simplification: Laws and Rules of Boolean Algebra.",
+"k": "theoretical",
+"id": "ee76be7508f8",
+"x": "fdbf6d45b175"
+},
+{
+"w": "11",
+"t": "Boolean Algebra and Logic Simplification Simplification Using Boolean Algebra. DeMorgan's theorems.",
+"k": "theoretical",
+"id": "7be8bd4ca8f0",
+"x": "1ffb34655332"
+},
+{
+"w": "12",
+"t": "Boolean Algebra and Logic Simplification : The Karnaugh Map ( 1, 2 , 3 and 4 variables ) , SOP and POS Minimization.",
+"k": "theoretical",
+"id": "4f83474d39e1",
+"x": "6d97e010f868"
+},
+{
+"w": "13",
+"t": "Combinational Logic Analysis: Basic Combinational Logic Circuits.",
+"k": "theoretical",
+"id": "035b630c4e13",
+"x": "c0a36da6b70b"
+},
+{
+"w": "14",
+"t": "Combinational Logic Analysis: Combinational Logic Using NAND and NOR Gates. Logic Circuit Operation with Pulse Waveform Inputs.",
+"k": "theoretical",
+"id": "e306525737cf",
+"x": "bc34a8e32bbc"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "9d7cc082fe1b",
+"x": "f4620722912b"
+}
+]
+},
+{
+"name": "أساسيات الهندسة الكهربائية",
+"nameEn": "Electrical Engineering Fundamentals",
+"code": "AHU14105",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "38fb5154-22bd-5d5b-b0d6-e8e1e6544032",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvwbx9ol4yk7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General Electric System: Constituent parts of an electrical system (source, load, communication & control), Current flow in a circuit, Electromotive force and potential difference, Electrical units.",
+"k": "theoretical",
+"id": "99e499af99e1",
+"x": "a556c7ee79dd"
+},
+{
+"w": "1",
+"t": "Connection of resistances in series and parallel",
+"k": "practical",
+"id": "a57e2db29f68",
+"x": "3f683acddd22"
+},
+{
+"w": "2",
+"t": "Verification of Ohm’s law using hardware",
+"k": "practical",
+"id": "1b217335a76e",
+"x": "0437d2d828aa"
+},
+{
+"w": "2",
+"t": "Ohm’s law, Resistors, Resistivity, Temperature rise & Temperature coefficient of resistance, Voltage & Current sources",
+"k": "theoretical",
+"id": "2ad5c3671a42",
+"x": "1929218a159f"
+},
+{
+"w": "3",
+"t": "DC circuits: Series circuits , Parallel circuits.",
+"k": "theoretical",
+"id": "49f92f5d00b1",
+"x": "6ca8ce25644f"
+},
+{
+"w": "3",
+"t": "Verification of Ohm’s law using digital simulation",
+"k": "practical",
+"id": "d651474f5717",
+"x": "85da5b5a9487"
+},
+{
+"w": "4",
+"t": "Verification of Kirchhoff’s current law and Voltage law using hardware",
+"k": "practical",
+"id": "99be7569e80d",
+"x": "a4ef2decc941"
+},
+{
+"w": "4",
+"t": "Kirchhoff’s laws",
+"k": "theoretical",
+"id": "adaab49b158a",
+"x": "41a016bf58ca"
+},
+{
+"w": "5",
+"t": "Verification of Kirchhoff’s current law and Voltage law using digital simulation",
+"k": "practical",
+"id": "36c3c8411ece",
+"x": "4ba3d09f194d"
+},
+{
+"w": "5",
+"t": "Power and energy .",
+"k": "theoretical",
+"id": "d5486cce46e3",
+"x": "fffb483d04cb"
+},
+{
+"w": "6",
+"t": "Network Theorems: Star-delta & delta-star transformation",
+"k": "theoretical",
+"id": "0c2ae31b2c4c",
+"x": "6c29624930a8"
+},
+{
+"w": "6",
+"t": "Determination of mesh currents using hardware",
+"k": "practical",
+"id": "448f72d0ca98",
+"x": "e765ec192b55"
+},
+{
+"w": "7",
+"t": "Determination of mesh currents using digital simulation",
+"k": "practical",
+"id": "acdea2acf999",
+"x": "2d5835ef8b42"
+},
+{
+"w": "8",
+"t": "Measurement of nodal voltages using hardware and digital simulation",
+"k": "practical",
+"id": "39c838225711",
+"x": "1ed15861c696"
+},
+{
+"w": "8",
+"t": "Network Theorems: Sources transformations",
+"k": "theoretical",
+"id": "ff29ce4eb179",
+"x": "5899639717fd"
+},
+{
+"w": "9",
+"t": "Network Theorems: Mesh analysis.",
+"k": "theoretical",
+"id": "84088a664ba4",
+"x": "eff97ea2d70a"
+},
+{
+"w": "9",
+"t": "Verification of superposition theorem using hardware",
+"k": "practical",
+"id": "a9918fd908de",
+"x": "60420144b278"
+},
+{
+"w": "10",
+"t": "Network Theorems: Superposition theorem.",
+"k": "theoretical",
+"id": "280be5e061b3",
+"x": "2f0b06cb8369"
+},
+{
+"w": "10",
+"t": "Verification of superposition theorem using digital simulation",
+"k": "practical",
+"id": "d833030cc6e5",
+"x": "e079490cd2f2"
+},
+{
+"w": "11",
+"t": "Network Theorems: Thevnin’s theorem",
+"k": "theoretical",
+"id": "fdba81b17642",
+"x": "dd4d8143d949"
+},
+{
+"w": "12",
+"t": "Maximum power transfer theorem",
+"k": "theoretical",
+"id": "80b1166ffc3f",
+"x": "f0308a420ce7"
+},
+{
+"w": "13",
+"t": "Reciprocity theorem",
+"k": "theoretical",
+"id": "1f6d17183d22",
+"x": "f6a9347265df"
+},
+{
+"w": "14",
+"t": "Verification of Nortan’s using digital simulation",
+"k": "theoretical",
+"id": "1bf83f1cbc20",
+"x": "822725d0d451"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "973aa5626fab",
+"x": "5c9cdde512cc"
+}
+]
+},
+{
+"name": "الرسم الهندسي",
+"nameEn": "Engineering Drawing",
+"code": "AHU14104",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "7b861e72-ca6e-51c2-a3be-cd0056d4c8fa",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvsgr86hynmg&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Get a quick introduction to AutoCAD -Drawing Setup in AutoCAD -Use precision drawing tools such as Grid, Object Snap, and Limits to create accurate measurements in drawings.",
+"k": "theoretical",
+"id": "3cd432a8c281",
+"x": "c39ef625a16a"
+},
+{
+"w": "1",
+"t": "Definition of AutoCAD interface",
+"k": "practical",
+"id": "e40c9b5b6a76",
+"x": "377a24dc0d62"
+},
+{
+"w": "2",
+"t": "Applications of Coordinate method",
+"k": "practical",
+"id": "96ef9175c397",
+"x": "c5d9bb658227"
+},
+{
+"w": "2",
+"t": "Coordinate method (Direct distance method, Absolute coordinate, Relative coordinate, Polar coordinate)",
+"k": "theoretical",
+"id": "eaffcdab2178",
+"x": "a4dbfbad903b"
+},
+{
+"w": "3",
+"t": "Draw figures of lines, polygons and rectangle",
+"k": "practical",
+"id": "039f57e82845",
+"x": "86a92d5effb2"
+},
+{
+"w": "3",
+"t": "Draw menu (line, poly line, polygon, rectangle).",
+"k": "theoretical",
+"id": "1be54f8b9523",
+"x": "b30c3a9f9257"
+},
+{
+"w": "4",
+"t": "Drawing objects of Pentagonal, hexagonal and octagonal shapes",
+"k": "practical",
+"id": "0b9ef853faf9",
+"x": "4d86a080dcd4"
+},
+{
+"w": "4",
+"t": "Drawing objects of Pentagonal, hexagonal and octagonal shapes",
+"k": "theoretical",
+"id": "8279d575c456",
+"x": "4caf0bad884e"
+},
+{
+"w": "5",
+"t": "Drawing figures of circles and ellipse",
+"k": "practical",
+"id": "894b25202588",
+"x": "00b0a519733d"
+},
+{
+"w": "5",
+"t": "Draw menu ( arc, circle, ellipse, point and text).",
+"k": "theoretical",
+"id": "d238db129d04",
+"x": "33dec38b3c03"
+},
+{
+"w": "6",
+"t": "Draw several shapes containing circles and texts",
+"k": "practical",
+"id": "3f5a0c9fac5c",
+"x": "760d2f614cd6"
+},
+{
+"w": "6",
+"t": "Draw several shapes containing circles and texts ,Modify menu (erase, copy, mirror, move offset, )",
+"k": "theoretical",
+"id": "ac146bba8ea9",
+"x": "83f38b9b8a93"
+},
+{
+"w": "7",
+"t": "mid exam",
+"k": "practical",
+"id": "42bccf9de573",
+"x": "143914ea55bb"
+},
+{
+"w": "8",
+"t": "Modify menu (rotate, trim, extend, explode)",
+"k": "theoretical",
+"id": "35791fda26de",
+"x": "1be7c3503d38"
+},
+{
+"w": "8",
+"t": "Applications of some order in modify menu",
+"k": "practical",
+"id": "ca9a72198e64",
+"x": "53acf7790a95"
+},
+{
+"w": "9",
+"t": "Applications of other order in modify menu",
+"k": "practical",
+"id": "44987b610d7c",
+"x": "7afab6c0144a"
+},
+{
+"w": "9",
+"t": "Properties and Layers in AutoCAD and dimension",
+"k": "theoretical",
+"id": "81ac32a7f768",
+"x": "332bf2d63b15"
+},
+{
+"w": "10",
+"t": "Orthographic projection",
+"k": "theoretical",
+"id": "5c81985e98bf",
+"x": "6eb1ac88ca26"
+},
+{
+"w": "10",
+"t": "Practicing of using layers",
+"k": "practical",
+"id": "debbf4b1cef2",
+"x": "d3615676a0fc"
+},
+{
+"w": "11",
+"t": "Draw the three projection(front, side and top) of some shapes",
+"k": "theoretical",
+"id": "1216f618c7b6",
+"x": "c3b960956bb8"
+},
+{
+"w": "12",
+"t": "Basics of drawing stereoscopic shapes",
+"k": "theoretical",
+"id": "e2bc3d6d1110",
+"x": "2aba48741ce9"
+},
+{
+"w": "13",
+"t": "Draw stereoscopic shape",
+"k": "theoretical",
+"id": "79107d0aab4a",
+"x": "5ecbc3bb2a21"
+},
+{
+"w": "14",
+"t": "Printing the graphic",
+"k": "theoretical",
+"id": "2cf199d58718",
+"x": "969fce7b9a5a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "6bc62705febd",
+"x": "95a3ef0a245e"
+}
+]
+},
+{
 "name": "Computer Principles",
 "nameEn": "Computer Principles",
 "code": "MHE00005",
@@ -194,6 +929,6411 @@
 "k": "theoretical",
 "id": "9a4d119791f6",
 "x": "bbdb836f68a2"
+}
+]
+},
+{
+"name": "Digital Circuits",
+"nameEn": "Digital Circuits",
+"code": "AHU14111",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "f5eb9c2f-3cfe-5c2b-8246-adfab66760c9",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwrl08q6xqvl&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Functions of combinational logic: basic adders; half and full adders",
+"k": "theoretical",
+"id": "2e12da3bf9e1",
+"x": "95ac1c6e9f86"
+},
+{
+"w": "1",
+"t": "Half and Full Adders",
+"k": "practical",
+"id": "6a0f55f0b307",
+"x": "5debb0863909"
+},
+{
+"w": "2",
+"t": "Half and Full Subtractors",
+"k": "practical",
+"id": "33730ac65bad",
+"x": "fac39ecd5897"
+},
+{
+"w": "2",
+"t": "Basic subtractors: half and full subtractors",
+"k": "theoretical",
+"id": "89e8b529f222",
+"x": "69197c3b7ca6"
+},
+{
+"w": "3",
+"t": "Parallel binary adders and subtractors; 1's and 2's complement subtractor; 2'scomplement adder-subtractor; BCD adder",
+"k": "theoretical",
+"id": "9068ee1a7954",
+"x": "569f0f3c336c"
+},
+{
+"w": "3",
+"t": "Magnitude Comparator",
+"k": "practical",
+"id": "9b5b60121278",
+"x": "c56ec4632010"
+},
+{
+"w": "4",
+"t": "Multiplexers and Demultiplexers",
+"k": "practical",
+"id": "12572e6173d1",
+"x": "12a503c8e78b"
+},
+{
+"w": "4",
+"t": "Comparators and code converters",
+"k": "theoretical",
+"id": "2fa12af50ab6",
+"x": "feddd81252f1"
+},
+{
+"w": "5",
+"t": "Decoders and Seven-Segment Display",
+"k": "practical",
+"id": "3c6f7802941d",
+"x": "c97077389353"
+},
+{
+"w": "5",
+"t": "Decoders and encoders",
+"k": "theoretical",
+"id": "42216ee680bb",
+"x": "41d906b63b2a"
+},
+{
+"w": "6",
+"t": "Encoders and Priority Encoders",
+"k": "practical",
+"id": "0e540ebb0cfe",
+"x": "b195ef496b87"
+},
+{
+"w": "6",
+"t": "Multiplexers (data selectors) and demultiplexers",
+"k": "theoretical",
+"id": "7e8015e8c9cf",
+"x": "62d154cf0761"
+},
+{
+"w": "7",
+"t": "part A: D, JK and T Flip-Flops",
+"k": "practical",
+"id": "3e878f261a9b",
+"x": "14cb6187d22a"
+},
+{
+"w": "8",
+"t": "part B: D, JK and T Flip-Flops",
+"k": "practical",
+"id": "a188fb2e8bfb",
+"x": "b21e5ea2804c"
+},
+{
+"w": "8",
+"t": "Latches: SR and gated D latches",
+"k": "theoretical",
+"id": "a6fd9f9fff30",
+"x": "6feb3d9ebc2f"
+},
+{
+"w": "9",
+"t": "part A: Counters and Shift Registers",
+"k": "practical",
+"id": "da368ea00c4c",
+"x": "523d8e220c69"
+},
+{
+"w": "9",
+"t": "Edge-triggered flip-flops; operating characteristics",
+"k": "theoretical",
+"id": "f006b6b7f534",
+"x": "79ca1670e8d2"
+},
+{
+"w": "10",
+"t": "part B: Counters and Shift Registers",
+"k": "practical",
+"id": "70db0d3c8ab1",
+"x": "47aa1938378d"
+},
+{
+"w": "10",
+"t": "Flip-flop operation (SR, T, JK, D); the 555 timer as one-shot and astable",
+"k": "theoretical",
+"id": "9da68bcad51a",
+"x": "574a626c12e1"
+},
+{
+"w": "11",
+"t": "Asynchronous and synchronous counters; up/down counters",
+"k": "theoretical",
+"id": "05da0484b154",
+"x": "d12c79dee680"
+},
+{
+"w": "12",
+"t": "Design of synchronous counters from state diagrams",
+"k": "theoretical",
+"id": "153386842e21",
+"x": "50128e1ee218"
+},
+{
+"w": "13",
+"t": "Shift registers: basic operations, serial in/serial out, serial in/parallel out",
+"k": "theoretical",
+"id": "eb880d1f14ea",
+"x": "de4833bca5e5"
+},
+{
+"w": "14",
+"t": "Parallel in/serial out, parallel in/parallel out and bidirectional shift registers; ring and Johnson counters",
+"k": "theoretical",
+"id": "7e1542632a1f",
+"x": "de36a4cbeaef"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "cf1104333f9a",
+"x": "eaa0e98a6e81"
+}
+]
+},
+{
+"name": "Electronic Workshop",
+"nameEn": "Electronic Workshop",
+"code": "AHU14114",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "2c8b7d4c-9f57-5ad0-95f8-5ffe6c19968b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqwlep2b2je&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Workshop Safety, Tools and Basic Information",
+"k": "practical",
+"id": "733c2d7ee441",
+"x": "3a90e7b4fbb3"
+},
+{
+"w": "1",
+"t": "Basic information: workshop safety, tools and ESD precautions",
+"k": "theoretical",
+"id": "cd450ee9286f",
+"x": "2e50f9e66769"
+},
+{
+"w": "2",
+"t": "Resistors: types, colour code, tolerance and power rating",
+"k": "theoretical",
+"id": "889eb21ecd12",
+"x": "6985916cebf3"
+},
+{
+"w": "2",
+"t": "Resistors and the Colour Code",
+"k": "practical",
+"id": "a4bfd47f0d57",
+"x": "757928cf6864"
+},
+{
+"w": "3",
+"t": "Capacitors: types, markings and values",
+"k": "theoretical",
+"id": "aefbf546ccb5",
+"x": "7c66fba4ddcc"
+},
+{
+"w": "3",
+"t": "Capacitors and their Values",
+"k": "practical",
+"id": "da789b996393",
+"x": "15ec653c2a30"
+},
+{
+"w": "4",
+"t": "The Multimeter: Measuring Resistors and Capacitors in Circuits",
+"k": "practical",
+"id": "1b22267f300a",
+"x": "b6f148c03f05"
+},
+{
+"w": "4",
+"t": "Measuring devices: multimeter, power supply",
+"k": "theoretical",
+"id": "43426c02af61",
+"x": "724aa05c0e98"
+},
+{
+"w": "5",
+"t": "Measuring DC and AC Voltage and Current",
+"k": "practical",
+"id": "620b6bf8320b",
+"x": "159f392e1e25"
+},
+{
+"w": "5",
+"t": "Measuring resistance and capacitance; series and parallel combinations",
+"k": "theoretical",
+"id": "a9ecb5a83ce6",
+"x": "4418fc1a64cb"
+},
+{
+"w": "6",
+"t": "Diodes, LEDs and Zener Diodes",
+"k": "practical",
+"id": "68c27b262675",
+"x": "b8541ee78d64"
+},
+{
+"w": "6",
+"t": "Measuring DC and AC voltage and current",
+"k": "theoretical",
+"id": "f85fc5f1ba68",
+"x": "d2c8686e64bc"
+},
+{
+"w": "7",
+"t": "Transistors: Identification and Testing",
+"k": "practical",
+"id": "38c4c9aae34e",
+"x": "6e21a804ecf4"
+},
+{
+"w": "8",
+"t": "The Oscilloscope and the Function Generator",
+"k": "practical",
+"id": "3b419e7ea096",
+"x": "52a656a07ecb"
+},
+{
+"w": "8",
+"t": "Diodes: types, testing and characteristics; LEDs and Zener diodes; mid-term practical exam",
+"k": "theoretical",
+"id": "b7030bf8671c",
+"x": "f5dedcd5d647"
+},
+{
+"w": "9",
+"t": "Building DC and AC Circuits from Schematic Diagrams",
+"k": "practical",
+"id": "1f79c4f4c52d",
+"x": "c9bc8991c6fe"
+},
+{
+"w": "9",
+"t": "Operating the oscilloscope",
+"k": "theoretical",
+"id": "cc2b5a285af1",
+"x": "1e601826c6b0"
+},
+{
+"w": "10",
+"t": "Soldering and Team Project",
+"k": "practical",
+"id": "3cc009e48666",
+"x": "441bf9f655b4"
+},
+{
+"w": "10",
+"t": "The function generator: waveforms, frequency and amplitude",
+"k": "theoretical",
+"id": "6bbef1277944",
+"x": "d949592c12eb"
+},
+{
+"w": "11",
+"t": "DC circuits on the breadboard",
+"k": "theoretical",
+"id": "98c7f19c27e5",
+"x": "abb449ffc371"
+},
+{
+"w": "12",
+"t": "AC circuits on the breadboard",
+"k": "theoretical",
+"id": "ef4a1cd1b75b",
+"x": "be0063c9bf88"
+},
+{
+"w": "13",
+"t": "Electric circuit schematic diagrams; soldering and desoldering on PCBs",
+"k": "theoretical",
+"id": "a9551db2ec38",
+"x": "45d9312a972d"
+},
+{
+"w": "14",
+"t": "Team project: assembling and testing a small electronic circuit",
+"k": "theoretical",
+"id": "a72e5176f242",
+"x": "30974b4980a3"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "7696443711a7",
+"x": "8a299a51a0e5"
+}
+]
+},
+{
+"name": "Programming principles",
+"nameEn": "Programming principles",
+"code": "AHU14113",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "9e552e46-65c0-5c46-b637-85775128d781",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmws2bsddsxqb&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the IDE and the First C++ Program",
+"k": "practical",
+"id": "a2dcec073f33",
+"x": "ecfddb97b8df"
+},
+{
+"w": "1",
+"t": "Introduction to programming and C++: problem solving, algorithms, flowcharts;",
+"k": "theoretical",
+"id": "b7da643a6d62",
+"x": "4e2c1b22773b"
+},
+{
+"w": "2",
+"t": "Variables, data types, declaration, scope and initialization; expressions and basic input/output",
+"k": "theoretical",
+"id": "4dd4d183160a",
+"x": "c664ea0628b2"
+},
+{
+"w": "2",
+"t": "Variables, Input/Output and Decisions (if-else, switch)",
+"k": "practical",
+"id": "791661632473",
+"x": "983405ec04bb"
+},
+{
+"w": "3",
+"t": "Loops, Bitwise Operators and Type Casting",
+"k": "practical",
+"id": "61992d55f8ea",
+"x": "cfe9e3aa1f53"
+},
+{
+"w": "3",
+"t": "Operators: assignment, arithmetic, compound assignment, increment and decrement, relational, equality, logical and conditional",
+"k": "theoretical",
+"id": "9c632d17a7f1",
+"x": "11e0b29b5a5b"
+},
+{
+"w": "4",
+"t": "Making decisions: if, if-else, nested if and switch",
+"k": "theoretical",
+"id": "df43c95acd32",
+"x": "a25ae3a75075"
+},
+{
+"w": "4",
+"t": "One- and Two-Dimensional Arrays",
+"k": "practical",
+"id": "f4e222c17814",
+"x": "64a68aba2026"
+},
+{
+"w": "5",
+"t": "Looping: while, do-while and for loops; break and continue; nested loops",
+"k": "theoretical",
+"id": "58546cc642ca",
+"x": "9cbf4c6b5eba"
+},
+{
+"w": "5",
+"t": "Arrays as Function Parameters",
+"k": "practical",
+"id": "6690c1e20039",
+"x": "952180c61113"
+},
+{
+"w": "6",
+"t": "Characters and Strings",
+"k": "practical",
+"id": "ba16874e5f24",
+"x": "f5b3f9596bc8"
+},
+{
+"w": "6",
+"t": "Bitwise operators and explicit type casting",
+"k": "theoretical",
+"id": "d66e355e544a",
+"x": "85e7afe56a99"
+},
+{
+"w": "7",
+"t": "Structures",
+"k": "practical",
+"id": "e9265cc376cf",
+"x": "1133cc230d8b"
+},
+{
+"w": "8",
+"t": "Arrays: one-dimensional arrays and arrays as parameters; searching and sorting",
+"k": "theoretical",
+"id": "3d6dddba3399",
+"x": "d64adb7126b1"
+},
+{
+"w": "8",
+"t": "Pointers and Arrays",
+"k": "practical",
+"id": "4736dc484c57",
+"x": "f2a49a7fff8d"
+},
+{
+"w": "9",
+"t": "Functions: Value and Reference Parameters, Overloading",
+"k": "practical",
+"id": "6aedf1b07a71",
+"x": "a159fea91f5d"
+},
+{
+"w": "9",
+"t": "Two-dimensional arrays and matrices",
+"k": "theoretical",
+"id": "997cad8bc9d1",
+"x": "9e2b09c221d6"
+},
+{
+"w": "10",
+"t": "Character sequences and string handling",
+"k": "theoretical",
+"id": "8759e3b8fb15",
+"x": "865384d86e90"
+},
+{
+"w": "10",
+"t": "Recursion and Mini Project",
+"k": "practical",
+"id": "e78f931122b9",
+"x": "8d3a84292e52"
+},
+{
+"w": "11",
+"t": "Structures",
+"k": "theoretical",
+"id": "44d6759ab9aa",
+"x": "4c0ed54ad07d"
+},
+{
+"w": "12",
+"t": "Pointers: reference and dereference operators, pointer variables, pointers and arrays",
+"k": "theoretical",
+"id": "d8c03cce1a65",
+"x": "8e05da7bb85f"
+},
+{
+"w": "13",
+"t": "Pointers to pointers, void pointers, pointers to functions; functions: local and global variables, arguments by value and by reference",
+"k": "theoretical",
+"id": "aa47a656dc6b",
+"x": "7f37c7221337"
+},
+{
+"w": "14",
+"t": "Default parametervalues, overloaded functions and recursive functions",
+"k": "theoretical",
+"id": "63acb786e2a2",
+"x": "a3425a19a8b2"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "79b4b0314667",
+"x": "6a2048b4c98e"
+}
+]
+},
+{
+"name": "الدوائر الكهربائية",
+"nameEn": "Electrical Circuits",
+"code": "AHU14115",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "c6f4c46c-89bc-5396-8d85-e22c00f96ad6",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwvvxunrvf30&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Measuring Amplitude, Frequency and Time with the Oscilloscope",
+"k": "practical",
+"id": "67f53b535207",
+"x": "0568acc2af95"
+},
+{
+"w": "1",
+"t": "Capacitance: charge and voltage, capacitors in series and parallel; inductance: inductive and non-inductive circuits, series and parallel inductors",
+"k": "theoretical",
+"id": "cd0949279e3e",
+"x": "64838a486352"
+},
+{
+"w": "2",
+"t": "Average, RMS, Form Factor and Peak Factor",
+"k": "practical",
+"id": "318a9b5b9c3d",
+"x": "0cd7ebc8027d"
+},
+{
+"w": "2",
+"t": "Alternating quantities: AC systems, waveforms, terms and definitions",
+"k": "theoretical",
+"id": "a7eff364f2c0",
+"x": "6db6a0198030"
+},
+{
+"w": "3",
+"t": "Measuring power factor of single phase circuits",
+"k": "practical",
+"id": "59cbbf26cb49",
+"x": "cab46e5a9f62"
+},
+{
+"w": "3",
+"t": "Average and RMS values of current and voltage; form factor and peak factor",
+"k": "theoretical",
+"id": "96e24a462531",
+"x": "c093633d268a"
+},
+{
+"w": "4",
+"t": "Phase Relation and Impedance of Series RC Circuits",
+"k": "practical",
+"id": "7c94486b488b",
+"x": "2a4702ea4595"
+},
+{
+"w": "4",
+"t": "Phasor diagrams and complex-number representation",
+"k": "theoretical",
+"id": "d939b2cb1e2a",
+"x": "087f6625ee1c"
+},
+{
+"w": "5",
+"t": "Phase Relation and Impedance of Series RL Circuits",
+"k": "practical",
+"id": "ddfe2f2998ab",
+"x": "f9e4431ffb21"
+},
+{
+"w": "5",
+"t": "AC in resistive, inductive and capacitive circuits",
+"k": "theoretical",
+"id": "f7825dd2f5f6",
+"x": "5fb996a51a77"
+},
+{
+"w": "6",
+"t": "Complex impedance and admittance; AC series and parallel circuits",
+"k": "theoretical",
+"id": "128afe0cb88d",
+"x": "76f01d380df3"
+},
+{
+"w": "6",
+"t": "Series RLC Circuit: Resonance, Phasor Diagram and Power Triangle",
+"k": "practical",
+"id": "794fdf673095",
+"x": "0627b2d1e938"
+},
+{
+"w": "7",
+"t": "Power Triangle for Electric circuits.",
+"k": "practical",
+"id": "2a691afe4b67",
+"x": "92d8097b566c"
+},
+{
+"w": "8",
+"t": "Balanced Three-Phase Loads (Star and Delta)",
+"k": "practical",
+"id": "a925e081029c",
+"x": "af29cfad70a5"
+},
+{
+"w": "8",
+"t": "RL, RC and RLC circuit analysis and phasor representation",
+"k": "theoretical",
+"id": "f5970a54ee7b",
+"x": "d0bbc58201ca"
+},
+{
+"w": "9",
+"t": "Unbalanced Three-Phase Loads and Neutral Current",
+"k": "practical",
+"id": "2c58399bb053",
+"x": "b6be4ab5bae6"
+},
+{
+"w": "9",
+"t": "Power in resistive, inductive and capacitive circuits; power with resistance and reactance",
+"k": "theoretical",
+"id": "aab011f69f92",
+"x": "ecb0852c8371"
+},
+{
+"w": "10",
+"t": "Compensator of Electric circuits",
+"k": "practical",
+"id": "073643ba5cec",
+"x": "51a4574eb319"
+},
+{
+"w": "10",
+"t": "Power factor, its practical importance and improvement; single-phase power measurement",
+"k": "theoretical",
+"id": "eca4ec65ad2a",
+"x": "1003155d6a4d"
+},
+{
+"w": "11",
+"t": "Three-phase circuits: basic concept and advantages 6 Week 12 6 Week 13 6 Week 14",
+"k": "theoretical",
+"id": "68419442c8b5",
+"x": "3dcf93682e19"
+},
+{
+"w": "12",
+"t": "Phasor representation of star and delta connections; phase and line quantities",
+"k": "theoretical",
+"id": "fe6c6017a5d6",
+"x": "d8ea724a78c7"
+},
+{
+"w": "13",
+"t": "Voltage and current computation in balanced and unbalanced three-phase circuits",
+"k": "theoretical",
+"id": "3c2a3cb13dab",
+"x": "9abd28a9568a"
+},
+{
+"w": "14",
+"t": "Real and reactive power; measurement of power and power factor in three-phase systems 6, 10",
+"k": "theoretical",
+"id": "261546d72709",
+"x": "9dcf6867587c"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "5b4a3161291c",
+"x": "4e0579191d63"
+}
+]
+},
+{
+"name": "Analog Electronics Fundamentals",
+"nameEn": "Analog Electronics Fundamentals",
+"code": "AHU14122",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "d84ab34b-c01d-5e06-85dc-aa859180df84",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvt3i956rv9h&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Physics of material, atoms, electrons and energy bands, types of material (insulators, conductors, and semiconductors), N-type and P-type semiconductor",
+"k": "theoretical",
+"id": "b8a84581c724",
+"x": "e4f41edde8a1"
+},
+{
+"w": "1",
+"t": "Lab 1: Introduction to the Electronic Laboratory",
+"k": "practical",
+"id": "f4d39585c0f6",
+"x": "d3f9908c7fe6"
+},
+{
+"w": "2",
+"t": "Lab 2: Diode characteristics",
+"k": "practical",
+"id": "02d5accd5a9a",
+"x": "de4c3d5571cf"
+},
+{
+"w": "2",
+"t": "Diodes, forward bias, reverse bias, V-I characteristics.",
+"k": "theoretical",
+"id": "308d28777a8f",
+"x": "adf585ba53de"
+},
+{
+"w": "3",
+"t": "Half-wave rectifier, average value, r.m.s. value, capacitor filter, ripple voltage",
+"k": "theoretical",
+"id": "1bedb4a5ad42",
+"x": "4d1883c3a1cb"
+},
+{
+"w": "3",
+"t": "Lab 3: Half-wave rectifiers",
+"k": "practical",
+"id": "2667a1b02207",
+"x": "beebe8fb8734"
+},
+{
+"w": "4",
+"t": "Full-wave rectifier, average value, r.m.s. value, capacitor filter, ripple voltage.",
+"k": "theoretical",
+"id": "5b676e385402",
+"x": "5aea989ede01"
+},
+{
+"w": "4",
+"t": "Lab 4: Full-wave rectifiers",
+"k": "practical",
+"id": "5db02e1a3faf",
+"x": "82e81c67b959"
+},
+{
+"w": "5",
+"t": "Diode limiters, output voltage signal.",
+"k": "theoretical",
+"id": "0c06d0e48058",
+"x": "e2ee40cb3f2d"
+},
+{
+"w": "5",
+"t": "Lab 5: Filter for Half-wave rectifiers",
+"k": "practical",
+"id": "5245eea106cb",
+"x": "0296fa4b4dcc"
+},
+{
+"w": "6",
+"t": "Clampers and Voltage Doubler.",
+"k": "theoretical",
+"id": "17e77c37908d",
+"x": "18b55f5c48c2"
+},
+{
+"w": "6",
+"t": "Lab 6: Filter for Full-wave rectifiers",
+"k": "practical",
+"id": "8792a177274c",
+"x": "9e04e810911b"
+},
+{
+"w": "7",
+"t": "Lab 7: Clipping Circuits",
+"k": "practical",
+"id": "0025ef9db747",
+"x": "f5074a7e31f8"
+},
+{
+"w": "8",
+"t": "Zener diodes, V-I characteristics ,Voltage regulators using Zener diode (variable input voltage, and variable load).",
+"k": "theoretical",
+"id": "71cce2676a21",
+"x": "a92afa0b8a9d"
+},
+{
+"w": "8",
+"t": "Lab 8: Zener diode characteristics",
+"k": "practical",
+"id": "dc31371dd49d",
+"x": "8f3b3cfcc5f6"
+},
+{
+"w": "9",
+"t": "limiters",
+"k": "theoretical",
+"id": "7c2543f57cd2",
+"x": "7aa31f1b1377"
+},
+{
+"w": "9",
+"t": "Lab 9: Transistor Characteristics",
+"k": "practical",
+"id": "8abc498875f3",
+"x": "599ba2437ae3"
+},
+{
+"w": "10",
+"t": "Special purpose diodes, Varactor, Light Emitting diode LED, Photo diode, Schottky diode, Tunnel diodes.",
+"k": "theoretical",
+"id": "04c355a3a5ab",
+"x": "5a22ddbbb649"
+},
+{
+"w": "10",
+"t": "Lab 10:Transistor Biasing",
+"k": "practical",
+"id": "d4a5c154940f",
+"x": "268a5b862e66"
+},
+{
+"w": "11",
+"t": "Bipolar junction transistor BJT, current, voltages, and parameters, maximum ratings",
+"k": "theoretical",
+"id": "994bf4a26f03",
+"x": "3bf06f11c977"
+},
+{
+"w": "12",
+"t": "BJT biasing, cutoff, saturation, operating point",
+"k": "theoretical",
+"id": "b5d338cf7a0d",
+"x": "50aa91c4afc1"
+},
+{
+"w": "13",
+"t": "Transistor bias circuits, base-bias, voltage divider",
+"k": "theoretical",
+"id": "a7fd5f8e1092",
+"x": "10f00a7e4f7c"
+},
+{
+"w": "14",
+"t": "Transistor bias circuits, emitter-bias, collector-feedback",
+"k": "theoretical",
+"id": "ff0f53299d6f",
+"x": "b57869547157"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "951e518cdd95",
+"x": "b483143fa810"
+}
+]
+},
+{
+"name": "Data Structures",
+"nameEn": "Data Structures",
+"code": "AHU14125",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "fa6989dd-1863-59b8-8d25-1935be58c44b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvseg4g6si0i&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General introduction to data structures: Introduce to the Basic types of Data Structures and the common algorithm",
+"k": "theoretical",
+"id": "a2ff2f36ff41",
+"x": "6f0df88ece82"
+},
+{
+"w": "1",
+"t": "function declaration and function expression",
+"k": "practical",
+"id": "d6de1c451440",
+"x": "afdb85989669"
+},
+{
+"w": "2",
+"t": "pointer declaration and initialization.",
+"k": "practical",
+"id": "2a438f4bb476",
+"x": "80dc8a1240e2"
+},
+{
+"w": "2",
+"t": "Linear data structures: What is linear data structure, characteristics of linear data structure and types of linear data structure.",
+"k": "theoretical",
+"id": "83a213710094",
+"x": "aea751fba632"
+},
+{
+"w": "3",
+"t": "user defined data structures",
+"k": "practical",
+"id": "3b876a71a408",
+"x": "6960a8e39a15"
+},
+{
+"w": "3",
+"t": "Algorithm Analysis: Algorithm Analysis types and methods,experimental of analysis algorithm",
+"k": "theoretical",
+"id": "68f8c6b6ab55",
+"x": "8f12b8f948a4"
+},
+{
+"w": "4",
+"t": "Implementation problems using iteration/recursion problems",
+"k": "practical",
+"id": "8297c23961c7",
+"x": "3449ce91630d"
+},
+{
+"w": "4",
+"t": "Recursion: Introduction to recursion, some problems that solved by recursion and the difference between recursion and iteration",
+"k": "theoretical",
+"id": "aff46ce92e25",
+"x": "7e7497bb7315"
+},
+{
+"w": "5",
+"t": "implementation of back tracking method",
+"k": "practical",
+"id": "2dbd80574813",
+"x": "0fcd6d27b813"
+},
+{
+"w": "5",
+"t": "Back tracking technique: Introduction to back tracking technique ,general method of back tracking technique ,when to use a Backtracking algorithm and How does Backtracking work.",
+"k": "theoretical",
+"id": "e31c4576bd72",
+"x": "ca67db23d685"
+},
+{
+"w": "6",
+"t": "Linked Lists: Introduction linked lists data structures ,comparison between linked lists and array . Linked Lists: basic operations on linked lists(Insertion, Deletion and traversing).",
+"k": "theoretical",
+"id": "a11a5f4472c7",
+"x": "8c7178aded9b"
+},
+{
+"w": "6",
+"t": "how to define a linked list node and programming traversal operation.",
+"k": "practical",
+"id": "dddbe0ad9ad3",
+"x": "6eafd4a88f81"
+},
+{
+"w": "7",
+"t": "programming a linked list insertion operation.",
+"k": "practical",
+"id": "bb296ae7ff6e",
+"x": "2144a85ed84a"
+},
+{
+"w": "8",
+"t": "Types of linked lists: Doubly linked lists,circular linked lists,memory -efficient doubly linked list,unrolled linked lists",
+"k": "theoretical",
+"id": "64427f732a3f",
+"x": "c54e965289b9"
+},
+{
+"w": "8",
+"t": "programming a linked list deletion operation.",
+"k": "practical",
+"id": "ed86a5f08651",
+"x": "7287fb96362e"
+},
+{
+"w": "9",
+"t": "Implementation of push and pop operation on stack",
+"k": "practical",
+"id": "255a81147d14",
+"x": "d1ea309116db"
+},
+{
+"w": "9",
+"t": "Stacks: What is a Stack,how stacks are used and stack applications and implementations.",
+"k": "theoretical",
+"id": "c1c37c0b4cf7",
+"x": "c8559d1cb900"
+},
+{
+"w": "10",
+"t": "Programming some application using stack.",
+"k": "practical",
+"id": "3dcbb0687af3",
+"x": "26594dc273c1"
+},
+{
+"w": "10",
+"t": "Queue: What is queue ,how are queues used and queue exceptions and implementations",
+"k": "theoretical",
+"id": "c5ea62e90fcc",
+"x": "ff0123d7dd5f"
+},
+{
+"w": "11",
+"t": "Tree : What is tree,binary trees and types of binary trees and properties of binary trees.",
+"k": "theoretical",
+"id": "2a0c0904d2e3",
+"x": "fccdb6290038"
+},
+{
+"w": "12",
+"t": "Tree: Binary tree traverals,generic trees(N-ary trees) and threaded binary tree traversals",
+"k": "theoretical",
+"id": "d0a7a9c6b4af",
+"x": "d2a8325a7744"
+},
+{
+"w": "13",
+"t": "Sorting algorith: What is sorting ,why is sorting necessary and classification of sorting algorithms.",
+"k": "theoretical",
+"id": "d89c6e5dd1b2",
+"x": "4687670b5f65"
+},
+{
+"w": "14",
+"t": "Sorting algorith: Classification of sorting algorithm types:bubble sort, selection sort, insertion sort,shell sort,merge sort ,quick sort and tree sort.",
+"k": "theoretical",
+"id": "a82aa5acec9a",
+"x": "d36e10e8b3da"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f34645b2eea9",
+"x": "9e1bbccaf79c"
+}
+]
+},
+{
+"name": "Measurements Sensors",
+"nameEn": "Measurements Sensors",
+"code": "AHU14126",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "47f6eaec-09b7-5a24-b26e-dc86218cad52",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgfzkgmr4p6&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Measurement and error.",
+"k": "theoretical",
+"id": "57438dd6c29f",
+"x": "6c9aad73b88b"
+},
+{
+"w": "1",
+"t": "Lab1: Measurements of DC current.",
+"k": "practical",
+"id": "81969213e4d2",
+"x": "b9e9a78f6ca1"
+},
+{
+"w": "2",
+"t": "Visiting and mistakes. Magnetic guidance tools",
+"k": "theoretical",
+"id": "8b15b250f2bb",
+"x": "f34515273431"
+},
+{
+"w": "2",
+"t": "Lab2: Measurements of DC voltage.",
+"k": "practical",
+"id": "dc84b676ab6f",
+"x": "5a78263bdf56"
+},
+{
+"w": "3",
+"t": "Electronic mechanical indicators tools",
+"k": "theoretical",
+"id": "24823e1e97df",
+"x": "ce9b6d9c1f60"
+},
+{
+"w": "3",
+"t": "Lab 3: Loading effect on Voltmeter.",
+"k": "practical",
+"id": "9b25a771b33d",
+"x": "fd40b048ef94"
+},
+{
+"w": "4",
+"t": "Lab 4: Series type Ohmmeter.",
+"k": "practical",
+"id": "270475df4cad",
+"x": "4cee86d1db7a"
+},
+{
+"w": "4",
+"t": "Electromechanical Indicting Instruments.",
+"k": "theoretical",
+"id": "dc3d5803e30e",
+"x": "3cc0ebe09f7b"
+},
+{
+"w": "5",
+"t": "Bridges and their applications.",
+"k": "theoretical",
+"id": "656d4cc9d1e4",
+"x": "e048fbd6cc4b"
+},
+{
+"w": "5",
+"t": "Lab 5: AC Voltmeter using half wave rectifier.",
+"k": "practical",
+"id": "efbd44b99524",
+"x": "72d70e516410"
+},
+{
+"w": "6",
+"t": "Lab 6: AC Voltmeter using full wave rectifier.",
+"k": "practical",
+"id": "0b01ef2fa392",
+"x": "aa61ff10b54a"
+},
+{
+"w": "6",
+"t": "Bridges and their Applications.",
+"k": "theoretical",
+"id": "7eae3034133c",
+"x": "7b587ff81f22"
+},
+{
+"w": "7",
+"t": "Lab 7: DC Bridges (Wheatstone bridge).",
+"k": "practical",
+"id": "2bc0f295901b",
+"x": "548f601bc2c1"
+},
+{
+"w": "7",
+"t": "Mid-termexam",
+"k": "theoretical",
+"id": "49ffe614ca42",
+"x": "bfc8836b8959"
+},
+{
+"w": "8",
+"t": "Lab 8: Comparison bridges.",
+"k": "practical",
+"id": "71b153898dca",
+"x": "c40741272c5c"
+},
+{
+"w": "8",
+"t": "Oscilloscopes, Theory of Hall Effect, Hall Effect Sensors, Basic Hall Effect Sensors Analogue output Sensors",
+"k": "theoretical",
+"id": "a0bc7236530a",
+"x": "b626e2a04cd3"
+},
+{
+"w": "9",
+"t": "Digital product sensors. Some examples of sensors influencing the room.",
+"k": "theoretical",
+"id": "a8409e5c191e",
+"x": "8b859e522d6f"
+},
+{
+"w": "9",
+"t": "Lab 9: Maxwell and Hay bridges.",
+"k": "practical",
+"id": "e8ea6befd291",
+"x": "7a6bd4d02911"
+},
+{
+"w": "10",
+"t": "Digital output Sensors. ,Some Examples about Hall Effect Sensors. .",
+"k": "theoretical",
+"id": "1e8020265f32",
+"x": "4b266fab1166"
+},
+{
+"w": "10",
+"t": "Lab 10: Measurements of frequency.",
+"k": "practical",
+"id": "53b29ca8136c",
+"x": "f9bd30e9677a"
+},
+{
+"w": "11",
+"t": "The signal generation.",
+"k": "theoretical",
+"id": "e6c546e77d81",
+"x": "a4c94266ac95"
+},
+{
+"w": "12",
+"t": "Digital data access system",
+"k": "theoretical",
+"id": "7f8abdc82a08",
+"x": "c134b4db9aa7"
+},
+{
+"w": "13",
+"t": "Preparatory Week.",
+"k": "theoretical",
+"id": "26f63d6196f9",
+"x": "3d107929f2ee"
+},
+{
+"w": "14",
+"t": "Control test system.",
+"k": "theoretical",
+"id": "f6b0c8c59f45",
+"x": "c038f769957d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "defce4ee2bb4",
+"x": "f5af94a6811d"
+}
+]
+},
+{
+"name": "البرمجة الكيانية",
+"nameEn": "Object Oriented Programming",
+"code": "AHU14123",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "2e59ac35-2611-5aa7-8cd1-ad0e6683bb45",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgynzd9o59v&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to C++ - Basic syntax, variables, data types, functions, and control structures",
+"k": "practical",
+"id": "4223796844c4",
+"x": "d94f7db22522"
+},
+{
+"w": "1",
+"t": "Introduction to C++ and OOP Basics - Introduction to C++ programming language - Basic syntax, variables, and data types - Functions and control structures - Introduction to object-oriented programming (OOP) concepts: classes, objects, and methods",
+"k": "theoretical",
+"id": "f7d6439bc761",
+"x": "225560b17e09"
+},
+{
+"w": "2",
+"t": "Classes and Objects - Defining and declaring classes - Creating objects and using constructors - Encapsulation and access modifiers (public, private, protected) - Member functions and data members",
+"k": "theoretical",
+"id": "e57b689aaacd",
+"x": "883afdb9bc9b"
+},
+{
+"w": "2",
+"t": "Classes and Objects - Classes, objects, and methods; document analysis",
+"k": "practical",
+"id": "fa6f31e8faac",
+"x": "89a7397e848e"
+},
+{
+"w": "3",
+"t": "Inheritance Hierarchy and Base/Derived Classes, Inheritance and Polymorphism - Single inheritance and multiple inheritance - Polymorphism and function overriding - Abstract classes and pure virtual functions",
+"k": "theoretical",
+"id": "40a08b10d7b9",
+"x": "2a4a08b37753"
+},
+{
+"w": "3",
+"t": "Encapsulation and Access Specifiers - Public, private, and protected; member functions and member data",
+"k": "practical",
+"id": "c16fc1ad76d8",
+"x": "ae6ae2572678"
+},
+{
+"w": "4",
+"t": "Dynamic Memory Allocation and Pointers - Dynamic memory allocation with new and delete - Introduction to pointers and references - Memory management and deallocation - Object lifetime and scope",
+"k": "theoretical",
+"id": "314c745721c0",
+"x": "0fbcde703a9e"
+},
+{
+"w": "4",
+"t": "Introduction to Templates and Generic Programming - Function templates and class templates",
+"k": "practical",
+"id": "37b326de11d9",
+"x": "f2e1e1860cdc"
+},
+{
+"w": "5",
+"t": "Operator Overloading - Overloading unary and binary operators - Overloading comparison and assignment operators - Friend functions and operator overloading - Best practices and guidelines for operator overloading",
+"k": "theoretical",
+"id": "1bf70b30cd9a",
+"x": "259dec556af3"
+},
+{
+"w": "5",
+"t": "Template Specialization - Containers and Standard Template Library (STL) algorithms",
+"k": "practical",
+"id": "6f912d12f963",
+"x": "d7ea1eed209d"
+},
+{
+"w": "6",
+"t": "Introduction to Exception Handling - \"Try-catch\" blocks and handling exceptions",
+"k": "practical",
+"id": "740150beab73",
+"x": "1efdd9f8479c"
+},
+{
+"w": "6",
+"t": "Exception Handling - Introduction to exception handling - Try-catch blocks and handling exceptions - Throwing and catching exceptions - Exception specifications and best practices",
+"k": "theoretical",
+"id": "c14184d4a09b",
+"x": "c14e256699ad"
+},
+{
+"w": "7",
+"t": "Introduction to Exception Handling - \"Try-catch\" blocks and handling exceptions",
+"k": "practical",
+"id": "aeec4c58522c",
+"x": "cdb802dbfee0"
+},
+{
+"w": "7",
+"t": "Exception Handling - Introduction to exception handling - Try-catch blocks and handling exceptions - Throwing and catching exceptions - Exception specifications and best practices",
+"k": "theoretical",
+"id": "eefb2dad1e3d",
+"x": "ab00fe2800fd"
+},
+{
+"w": "8",
+"t": "File Handling and Streams - Input/output streams and file handling - Reading from and writing to files - Error handling and file status flags - Working with text and binary files",
+"k": "theoretical",
+"id": "1652c4742e43",
+"x": "e0852e13d03f"
+},
+{
+"w": "8",
+"t": "Object-Oriented Programming (OOP) Principles - Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion",
+"k": "practical",
+"id": "5c9e68f06fb1",
+"x": "07adab201051"
+},
+{
+"w": "9",
+"t": "Apply smart pointers and resource management techniques to improve memory safety and prevent memory leaks in C++ applications.",
+"k": "theoretical",
+"id": "66a2c0dd42e5",
+"x": "9f7b81f39db0"
+},
+{
+"w": "9",
+"t": "Multithreading and Synchronization in C",
+"k": "practical",
+"id": "be9689965c13",
+"x": "4c501d529bd0"
+},
+{
+"w": "10",
+"t": "Advanced Concepts in Object-Oriented Programming - Polymorphism and virtual functions - Pure virtual functions and the diamond problem - Type casting and Run-Time Type Information (RTTI) - Object slicing and dynamic casting",
+"k": "practical",
+"id": "046fc67d7a1b",
+"x": "7e7af18cbd06"
+},
+{
+"w": "10",
+"t": "Advanced OOP Concepts - Polymorphism and virtual functions - Virtual base classes and diamond problem - Type casting and runtime type identification (RTTI) - Object slicing and dynamic casting",
+"k": "theoretical",
+"id": "5cb29da92510",
+"x": "0b65e34a0c96"
+},
+{
+"w": "11",
+"t": "Standard Library Algorithms - Overview of the standard library algorithms - Sorting and searching algorithms - Numeric algorithms and iterators - Practical applications and usage examples",
+"k": "theoretical",
+"id": "4ee74675111f",
+"x": "94c249d4d151"
+},
+{
+"w": "12",
+"t": "Memory Management - Smart pointers: unique_ptr, shared_ptr, weak_ptr - Memory management strategies and pitfalls - Resource Acquisition Is Initialization (RAII) - Memory leaks and debugging techniques",
+"k": "theoretical",
+"id": "3ef2a1533ea5",
+"x": "6beccf261839"
+},
+{
+"w": "13",
+"t": "Namespaces and Organizing Code - Using namespaces for code organization - Creating and managing namespaces - Namespace conflicts and resolutions - Best practices for code modularization",
+"k": "theoretical",
+"id": "81c41c7d9385",
+"x": "e641457c379a"
+},
+{
+"w": "14",
+"t": "Namespaces and Organizing Code - Using namespaces for code organization - Creating and managing namespaces - Namespace conflicts and resolutions - Best practices for code modularization",
+"k": "theoretical",
+"id": "6addccb2ec94",
+"x": "a8b85aa723ac"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "81d6c3f4e4d6",
+"x": "ca2d8123837d"
+}
+]
+},
+{
+"name": "المعالجات الدقيقة",
+"nameEn": "Microprocessors",
+"code": "AHU14121",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "5827599f-c56b-5656-be79-7e8170909300",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgk02ra58o5&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Microprocessor:",
+"k": "theoretical",
+"id": "0d99e19a9273",
+"x": "18b4decabca9"
+},
+{
+"w": "1",
+"t": "Introduction to debugging program",
+"k": "practical",
+"id": "7fb4afcfbd49",
+"x": "13f137affb72"
+},
+{
+"w": "2",
+"t": "8086 instruction formats",
+"k": "practical",
+"id": "0d4ff8cb0673",
+"x": "66a2c8c88048"
+},
+{
+"w": "2",
+"t": "8085 Microprocessor: Internal Architecture and Fe",
+"k": "theoretical",
+"id": "ee3c4c612a9b",
+"x": "be8139e978fc"
+},
+{
+"w": "3",
+"t": "8086 addressing modes",
+"k": "practical",
+"id": "7c0def391b05",
+"x": "31227bd0287d"
+},
+{
+"w": "3",
+"t": "8086/8088 Microprocessor:",
+"k": "theoretical",
+"id": "992efdd6ae5f",
+"x": "d333cc34f5ea"
+},
+{
+"w": "4",
+"t": "8086 Microprocessor:",
+"k": "theoretical",
+"id": "eae47234690c",
+"x": "b5edee453c4d"
+},
+{
+"w": "4",
+"t": "Program examples of Data movement instructions",
+"k": "practical",
+"id": "f53c6309d1ba",
+"x": "0f25cace7b9d"
+},
+{
+"w": "5",
+"t": "8086 Microprocessor: Pin descriptions and bus cycles.",
+"k": "theoretical",
+"id": "02a466c4f54c",
+"x": "a540171cde93"
+},
+{
+"w": "5",
+"t": "Program examples of Arithmetic instructions",
+"k": "practical",
+"id": "4de87eab3831",
+"x": "3b457ff89bf1"
+},
+{
+"w": "6",
+"t": "8086 Microprocessor: 8284 clock generator and 8288 bus controller circuits",
+"k": "theoretical",
+"id": "27342803a9ba",
+"x": "9d947bc6ef9d"
+},
+{
+"w": "6",
+"t": "Program examples of Arithmetic instructions (addition and subtraction)",
+"k": "practical",
+"id": "c14706b432f5",
+"x": "1484d8e6aeec"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "528733240d9c",
+"x": "1acf25f2ce1b"
+},
+{
+"w": "7",
+"t": "Program examples of Arithmetic instructions (Multiplication and division)",
+"k": "practical",
+"id": "8b3f7cad4b81",
+"x": "c09207928121"
+},
+{
+"w": "8",
+"t": "Program examples of logical instructions",
+"k": "practical",
+"id": "8df82327a5ca",
+"x": "4b4b44aa45b8"
+},
+{
+"w": "8",
+"t": "8086 programming and instruction sets 8086 Addressing Modes, instruction groups",
+"k": "theoretical",
+"id": "b0f787c02b0d",
+"x": "7e943ba7f87c"
+},
+{
+"w": "9",
+"t": "Program examples of shift and rotate instructions",
+"k": "practical",
+"id": "c499c60e9025",
+"x": "19f61bb03f89"
+},
+{
+"w": "9",
+"t": "8086 instruction sets: Data Movement instructions",
+"k": "theoretical",
+"id": "ef61a9c06dfd",
+"x": "05cc240cb909"
+},
+{
+"w": "10",
+"t": "Program examples of JMPs instructions",
+"k": "practical",
+"id": "306e1725864c",
+"x": "e666e09b463c"
+},
+{
+"w": "10",
+"t": "8086 instruction sets: Arithmetic and logical instructions",
+"k": "theoretical",
+"id": "ec12a748a8b8",
+"x": "6d8fc93ddacc"
+},
+{
+"w": "11",
+"t": "8086 instruction sets: Jump instructions",
+"k": "theoretical",
+"id": "1e5d34de9120",
+"x": "bbb1cfbcca6e"
+},
+{
+"w": "12",
+"t": "8086 instruction sets: String instructions",
+"k": "theoretical",
+"id": "712da2c6ca12",
+"x": "a2b2b8428c47"
+},
+{
+"w": "13",
+"t": "8086 instruction sets: Programming examples",
+"k": "theoretical",
+"id": "2db068f29716",
+"x": "f7e8edf3d122"
+},
+{
+"w": "14",
+"t": "Different Microprocessor Architectures: Register Based and Accumulator Based Architecture, RISC and CISC Architectures, Digital Signal Processors.",
+"k": "theoretical",
+"id": "41aafeca76f0",
+"x": "60a1c77b2ffd"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "3ae3504fe0e5",
+"x": "8709658ce2ab"
+}
+]
+},
+{
+"name": "Communication fundamental",
+"nameEn": "Communication fundamental",
+"code": "AHU14134",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "f2cd1c72-585f-59b0-a5ca-cdaa038e061d",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwt3lb2v84pp&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Signals and systems: definitions, periodic and non-periodic, deterministic and random signals",
+"k": "theoretical",
+"id": "d7c56cde2c20",
+"x": "045d404acbc9"
+},
+{
+"w": "1",
+"t": "Signal Properties",
+"k": "practical",
+"id": "f7388ccd72da",
+"x": "2844c3a5849b"
+},
+{
+"w": "2",
+"t": "Linear and Non-Linear Systems; Filters",
+"k": "practical",
+"id": "6f9033493328",
+"x": "c34118c6bb52"
+},
+{
+"w": "2",
+"t": "Linear and non-linear systems; filters",
+"k": "theoretical",
+"id": "7dd692f7e9bb",
+"x": "1560f9be39b3"
+},
+{
+"w": "3",
+"t": "Fourier series: trigonometric and exponential forms, signal harmonics",
+"k": "theoretical",
+"id": "75898362173c",
+"x": "b7b7cc58fd49"
+},
+{
+"w": "3",
+"t": "Harmonic Analysis: Fourier Series",
+"k": "practical",
+"id": "7906ae22c5cc",
+"x": "2da5ae626301"
+},
+{
+"w": "4",
+"t": "Fourier Transform, Spectrum Analysis and its Properties",
+"k": "practical",
+"id": "7f7ed092d521",
+"x": "eae2771120e2"
+},
+{
+"w": "4",
+"t": "Fourier transform: frequency domain, exponential and trigonometric forms",
+"k": "theoretical",
+"id": "8fa1374ddd8f",
+"x": "2003bb981ab6"
+},
+{
+"w": "5",
+"t": "Properties of the Fourier transform and their applications",
+"k": "theoretical",
+"id": "94812f1f6081",
+"x": "e400056c71f8"
+},
+{
+"w": "5",
+"t": "Baseband Signals and Line Codes",
+"k": "practical",
+"id": "f5a26da3e6fb",
+"x": "5cfc2b4f2b06"
+},
+{
+"w": "6",
+"t": "Baseband signal transmission and line coding: polar, bipolar and Manchester codes",
+"k": "theoretical",
+"id": "5992b43a9ca1",
+"x": "371d223a2603"
+},
+{
+"w": "6",
+"t": "Amplitude Modulation",
+"k": "practical",
+"id": "f602c7d6e063",
+"x": "40f353399ae9"
+},
+{
+"w": "7",
+"t": "Frequency and Phase Modulation",
+"k": "practical",
+"id": "bd803ddee63e",
+"x": "3cf9ad2e3caf"
+},
+{
+"w": "8",
+"t": "Pulse Modulation: PAM, PWM and PPM",
+"k": "practical",
+"id": "2f7e75b3e1e3",
+"x": "19b8fa7db06d"
+},
+{
+"w": "8",
+"t": "Analogue modulation techniques: AM, FM and PM",
+"k": "theoretical",
+"id": "ed75fdc99d31",
+"x": "a0e2a71676b5"
+},
+{
+"w": "9",
+"t": "ASK and FSK",
+"k": "practical",
+"id": "64c36f135b88",
+"x": "a4665c55344d"
+},
+{
+"w": "9",
+"t": "Pulse modulation techniques: PAM, PPM and PWM",
+"k": "theoretical",
+"id": "cf17e9fd3f20",
+"x": "ad86dd5c731c"
+},
+{
+"w": "10",
+"t": "PSK and QAM",
+"k": "practical",
+"id": "905a46b12405",
+"x": "fb38e5daa7cb"
+},
+{
+"w": "10",
+"t": "Digital modulation techniques: ASK, PSK and FSK",
+"k": "theoretical",
+"id": "fd77452b932e",
+"x": "5874ba1e80af"
+},
+{
+"w": "11",
+"t": "Multilevel modulation and QAM",
+"k": "theoretical",
+"id": "573dbf72ec21",
+"x": "8a5af25724ef"
+},
+{
+"w": "12",
+"t": "Wireless channels; the Shannon equation and channel capacity",
+"k": "theoretical",
+"id": "dbed1935dc4b",
+"x": "3787aafa745f"
+},
+{
+"w": "13",
+"t": "Transmission lines: equivalent circuit and characteristics; incident and reflected waves",
+"k": "theoretical",
+"id": "40c591b1ae71",
+"x": "2bacf5302957"
+},
+{
+"w": "14",
+"t": "The Smith chart and impedance-matching techniques",
+"k": "theoretical",
+"id": "1dcdd98595c9",
+"x": "aea642ca9538"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "acd70749802c",
+"x": "6da000c0be85"
+}
+]
+},
+{
+"name": "Computer Application",
+"nameEn": "Computer Application",
+"code": "AHU14133",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "c7babb64-dd97-5cc2-a381-30ec44797168",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqsajn3mdr2&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to MATLAB and Basic Commands",
+"k": "practical",
+"id": "8b589104fa2d",
+"x": "cc2090af9c50"
+},
+{
+"w": "1",
+"t": "Introduction to MATLAB programming: environment, settings, preferences and add-ons",
+"k": "theoretical",
+"id": "dbacf4ae4ff2",
+"x": "510c927266e9"
+},
+{
+"w": "2",
+"t": "Matrices and vectors: creating matrices, referencing elements, deleting rows and columns",
+"k": "theoretical",
+"id": "4844b65977fd",
+"x": "4dccc84855f6"
+},
+{
+"w": "2",
+"t": "Working with Matrices and Vectors",
+"k": "practical",
+"id": "488d4f058c58",
+"x": "880999881ce5"
+},
+{
+"w": "3",
+"t": "Relational, Logical and Bitwise Operations",
+"k": "practical",
+"id": "279a46aee313",
+"x": "cf844758fdf0"
+},
+{
+"w": "3",
+"t": "Arithmetic, logical and bitwise operations",
+"k": "theoretical",
+"id": "509733267186",
+"x": "34f9ef19778c"
+},
+{
+"w": "4",
+"t": "Writing MATLAB scripts and functions; custom-made functions",
+"k": "theoretical",
+"id": "09c6faa62d84",
+"x": "991c5b24f55f"
+},
+{
+"w": "4",
+"t": "Input and Output in Script Files",
+"k": "practical",
+"id": "cb26c13c2618",
+"x": "e3d850459232"
+},
+{
+"w": "5",
+"t": "User-Defined Functions and Control Flow",
+"k": "practical",
+"id": "57fc5f09a2d6",
+"x": "2cc260d509b4"
+},
+{
+"w": "5",
+"t": "Loops and control flow: for, while, if and switch",
+"k": "theoretical",
+"id": "c3a2d1c74545",
+"x": "83036ba86bf9"
+},
+{
+"w": "6",
+"t": "Functions: name, inputs and outputs (syntax) with examples; local and nested functions",
+"k": "theoretical",
+"id": "ac432bc0a3f4",
+"x": "caa35f71adc2"
+},
+{
+"w": "6",
+"t": "Two-Dimensional Plotting",
+"k": "practical",
+"id": "ce5d96540ecd",
+"x": "2ac4fa2384f5"
+},
+{
+"w": "7",
+"t": "Three-Dimensional Plots and Animation",
+"k": "practical",
+"id": "2d190e61ed99",
+"x": "c9b28c5c4fed"
+},
+{
+"w": "8",
+"t": "Modelling and Simulation with Simulink",
+"k": "practical",
+"id": "831e167a4a93",
+"x": "32aa12d6d462"
+},
+{
+"w": "8",
+"t": "Plotting: process, graph components, figure tools, selecting plot types",
+"k": "theoretical",
+"id": "ab43af686e2d",
+"x": "a3fd5d9999ad"
+},
+{
+"w": "9",
+"t": "Graphical User Interface Design",
+"k": "practical",
+"id": "3bad68c432c6",
+"x": "0149bf673dc4"
+},
+{
+"w": "9",
+"t": "Basic plotting: multiple data sets, line styles and colours, subplots, axis limits",
+"k": "theoretical",
+"id": "d130b18c60b2",
+"x": "3fc98f536a8b"
+},
+{
+"w": "10",
+"t": "Mesh and surface plots: visualising functions of two variables; handle graphics and animation",
+"k": "theoretical",
+"id": "9a4ea62fe4e5",
+"x": "ed193267ad81"
+},
+{
+"w": "10",
+"t": "Design simple calculator by GUI .",
+"k": "practical",
+"id": "fe603d6b64d1",
+"x": "98cbb849b73f"
+},
+{
+"w": "11",
+"t": "Simulink: concepts, environment, basic elements and libraries",
+"k": "theoretical",
+"id": "8f16d8967db9",
+"x": "c92023b48b12"
+},
+{
+"w": "12",
+"t": "Simulink: block libraries, modifying blocks, model editing and running simulations",
+"k": "theoretical",
+"id": "c761ddb9a299",
+"x": "63c45ad35e5f"
+},
+{
+"w": "13",
+"t": "MATLAB GUIs: introduction to App Designer/GUIDE and laying out a GUI",
+"k": "theoretical",
+"id": "eeac3890a48b",
+"x": "db49b41c862b"
+},
+{
+"w": "14",
+"t": "Programming a GUI: callbacks, menus and controls",
+"k": "theoretical",
+"id": "580154de9882",
+"x": "0d4853071d7a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "be3d2337ba05",
+"x": "1341ddd013ec"
+}
+]
+},
+{
+"name": "Computer Architecture",
+"nameEn": "Computer Architecture",
+"code": "AHU14131",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "33a9379e-5015-5251-8a36-921fa0da271f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqq8ae6bb1t&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Basic computer architecture: computer organisation, primary and secondary memory, memory hierarchy, types of ROM and RAM",
+"k": "theoretical",
+"id": "087111f97708",
+"x": "f357564cc5f8"
+},
+{
+"w": "1",
+"t": "Memory Organisation and the Memory Map",
+"k": "practical",
+"id": "0d83d5d8b206",
+"x": "a35e1ea934b1"
+},
+{
+"w": "2",
+"t": "Primary memory architecture: internal structure and operation of ROM and RAM; memory timing",
+"k": "theoretical",
+"id": "4e1e44a0066a",
+"x": "62112be608dd"
+},
+{
+"w": "2",
+"t": "Memory Address Decoding with Gates and the 74138",
+"k": "practical",
+"id": "af7900b5e6a9",
+"x": "d8d74c4dc3fb"
+},
+{
+"w": "3",
+"t": "Memory address decoders: simple decoding, 2-to-4 and 3-to-8 decoders, PLDbased decoders",
+"k": "theoretical",
+"id": "0bfdc0e58b0d",
+"x": "671ec41c6ef9"
+},
+{
+"w": "3",
+"t": "Interfacing ROM and SRAM to the 8086 (Simulation)",
+"k": "practical",
+"id": "775c0bef4a07",
+"x": "593966c72e83"
+},
+{
+"w": "4",
+"t": "Interfacing ROM and SRAM to the 8088; expanding memory size and word length",
+"k": "theoretical",
+"id": "0d5bfd4d3fc3",
+"x": "77515e2d9f0c"
+},
+{
+"w": "4",
+"t": "8255 PPI: Interfacing Switches and LEDs",
+"k": "practical",
+"id": "3e192640372d",
+"x": "53b1782c55b9"
+},
+{
+"w": "5",
+"t": "Interfacing ROM and SRAM to the 8086: even and odd banks, BHE",
+"k": "theoretical",
+"id": "56c106f1651d",
+"x": "f8a2a29b94c5"
+},
+{
+"w": "5",
+"t": "Seven-Segment Displays and Keypad Interfacing",
+"k": "practical",
+"id": "b12de7655bbb",
+"x": "5d039b56498a"
+},
+{
+"w": "6",
+"t": "Interfacing memory to 32-bit microprocessors: bank selection",
+"k": "theoretical",
+"id": "21235d9e5ef3",
+"x": "a76e324d7f61"
+},
+{
+"w": "6",
+"t": "part A: Interfacing ADC and DAC",
+"k": "practical",
+"id": "aa8523e9ea09",
+"x": "c2f2db685dc2"
+},
+{
+"w": "7",
+"t": "part B: Interfacing ADC and DAC",
+"k": "practical",
+"id": "743a1b3414f5",
+"x": "cb42d87f0247"
+},
+{
+"w": "8",
+"t": "part A: Software and Hardware Interrupts",
+"k": "practical",
+"id": "8493a62a59f0",
+"x": "100a79c8eb51"
+},
+{
+"w": "8",
+"t": "Memory interfacing design examples",
+"k": "theoretical",
+"id": "bbd8d0095bf5",
+"x": "b50ff746d328"
+},
+{
+"w": "9",
+"t": "part B: Software and Hardware Interrupts",
+"k": "practical",
+"id": "b1c27d8e097f",
+"x": "e268c3349247"
+},
+{
+"w": "9",
+"t": "The I/O system: I/O instructions, isolated and memory-mapped I/O, basic input and output interfaces",
+"k": "theoretical",
+"id": "b1fbc79d0a41",
+"x": "54492d7c1227"
+},
+{
+"w": "10",
+"t": "Interfacing simple devices (LEDs and switches) to the 8088/8086; the 8255 PPI",
+"k": "theoretical",
+"id": "3a6c04c629f3",
+"x": "20d14c57ed0d"
+},
+{
+"w": "11",
+"t": "Interfacing ADC and DAC to the 8088/8086",
+"k": "theoretical",
+"id": "b57a56c6eac9",
+"x": "464808506bd1"
+},
+{
+"w": "12",
+"t": "Interfacing keypads and seven-segment displays",
+"k": "theoretical",
+"id": "4eaeb2296ac5",
+"x": "f71ea78764ec"
+},
+{
+"w": "13",
+"t": "Interrupts: basic interrupt processing, interrupt instructions and the interrupt vector table",
+"k": "theoretical",
+"id": "0738b5f27599",
+"x": "e0122835927d"
+},
+{
+"w": "14",
+"t": "Hardware interrupts; the 8259 programmable interrupt controller",
+"k": "theoretical",
+"id": "396e57ed0d88",
+"x": "92b4585c87bf"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "631978e79fb2",
+"x": "bf1762bb2e57"
+}
+]
+},
+{
+"name": "Website Design",
+"nameEn": "Website Design",
+"code": "AHU14135",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "bc85cda6-ffac-5894-b80f-f2b9a9643279",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwvt1ptilot4&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Background and Phases of Evolution of the Web.",
+"k": "theoretical",
+"id": "0e1d17dc9e69",
+"x": "f241db10b502"
+},
+{
+"w": "1",
+"t": "Step-by-Step Guide to Registering Domain Name.",
+"k": "practical",
+"id": "19746eeaf020",
+"x": "d1ba442d9c33"
+},
+{
+"w": "2",
+"t": "Structure of an HTML5 web page.",
+"k": "practical",
+"id": "6d32f1ea47ef",
+"x": "19cce95c8c01"
+},
+{
+"w": "2",
+"t": "Web application architecture.",
+"k": "theoretical",
+"id": "7a148d45b34a",
+"x": "cbaf66173ad0"
+},
+{
+"w": "3",
+"t": "Choosing a Domain Name and Hosting",
+"k": "theoretical",
+"id": "19e65646ab6d",
+"x": "033db52d0ea2"
+},
+{
+"w": "3",
+"t": "How to Design the Menu Items.",
+"k": "practical",
+"id": "19f9ba31fd39",
+"x": "b180e5580bdb"
+},
+{
+"w": "4",
+"t": "Installing WordPress and Account Setup",
+"k": "theoretical",
+"id": "30bc4a20ec2a",
+"x": "50875a99c9df"
+},
+{
+"w": "4",
+"t": "Simple Forms and Table Formatting",
+"k": "practical",
+"id": "604c139b3d36",
+"x": "0e632ba5061a"
+},
+{
+"w": "5",
+"t": "WordPress Admin Dashboard and the Features",
+"k": "theoretical",
+"id": "7add01fcd2a3",
+"x": "5dfbe3f3bf75"
+},
+{
+"w": "5",
+"t": "How to Add Search on the Website.",
+"k": "practical",
+"id": "f7c0475c0f2a",
+"x": "b166ee1d1957"
+},
+{
+"w": "6",
+"t": "How to Change Website Title and Description",
+"k": "practical",
+"id": "091a690fc10c",
+"x": "6e8a12b60398"
+},
+{
+"w": "6",
+"t": "Structure of an HTML5 document.",
+"k": "theoretical",
+"id": "d6f580e1ecf7",
+"x": "39e4d561ffe0"
+},
+{
+"w": "7",
+"t": "Steps in Adding Gallery to a Website using Gallery Widget Option.",
+"k": "practical",
+"id": "1f2ab65a8af4",
+"x": "009134d91f5c"
+},
+{
+"w": "8",
+"t": "Process of creating a website",
+"k": "theoretical",
+"id": "871cfce4a20f",
+"x": "ac24d22256fe"
+},
+{
+"w": "8",
+"t": "How to Place Slider on the Website.",
+"k": "practical",
+"id": "aeaa01395f60",
+"x": "80ca364289fd"
+},
+{
+"w": "9",
+"t": "Different website types and ergonomics the website",
+"k": "theoretical",
+"id": "5e565b15349d",
+"x": "3e39bda7b7a0"
+},
+{
+"w": "9",
+"t": "How to Publish with Post Tool.",
+"k": "practical",
+"id": "813b83cabc43",
+"x": "bbd58f7ba9a8"
+},
+{
+"w": "10",
+"t": "New Theme Installation",
+"k": "theoretical",
+"id": "458a893a99b2",
+"x": "bd336dec272e"
+},
+{
+"w": "10",
+"t": "How to insert Page Break (Block) in a Post.",
+"k": "practical",
+"id": "8946f6917a1d",
+"x": "4e93e5a6520a"
+},
+{
+"w": "11",
+"t": "Header and Landing Page Top Design",
+"k": "theoretical",
+"id": "1e7b161e7599",
+"x": "661cdcc0970b"
+},
+{
+"w": "12",
+"t": "How to Insert Logo, Site Title, and Setup Search Box on a Website",
+"k": "theoretical",
+"id": "10aece6f816f",
+"x": "c7d5d0993e82"
+},
+{
+"w": "13",
+"t": "Explanation of Post Screen Option and its Use",
+"k": "theoretical",
+"id": "4e5cd93da1cf",
+"x": "2466a6b32069"
+},
+{
+"w": "14",
+"t": "Footer Design of a Website and Adding Social Media Link",
+"k": "theoretical",
+"id": "8fb806e874cf",
+"x": "54391581fe89"
+},
+{
+"w": "15",
+"t": "the final Exam",
+"k": "theoretical",
+"id": "9dd4c7238f8c",
+"x": "44785242723c"
+}
+]
+},
+{
+"name": "الدوائر الإلكترونية",
+"nameEn": "Electronic Circuits",
+"code": "AHU14132",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "68bd64bd-81cd-538c-8889-5ec4d251850a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwro0y3tsslp&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "The BJT and MOSFET as Switches",
+"k": "practical",
+"id": "28c9358cb475",
+"x": "980257944290"
+},
+{
+"w": "1",
+"t": "BJT applications: the BJT as a switch, cut-off and saturation",
+"k": "theoretical",
+"id": "7f0d6d3ceaa4",
+"x": "e4adda05d286"
+},
+{
+"w": "2",
+"t": "Linear operation and the DC load line; Q-point and biasing review",
+"k": "theoretical",
+"id": "10b787f8f697",
+"x": "a2864abc1503"
+},
+{
+"w": "2",
+"t": "Common-Emitter Amplifier",
+"k": "practical",
+"id": "c4187ff57e2f",
+"x": "a21eaebd1885"
+},
+{
+"w": "3",
+"t": "Common-Collector Amplifier (Emitter Follower)",
+"k": "practical",
+"id": "1f428e0cf530",
+"x": "e885e419a494"
+},
+{
+"w": "3",
+"t": "3 BJT amplifiers: the common-emitter amplifier",
+"k": "theoretical",
+"id": "badf94dcfde5",
+"x": "632a8aa13ad6"
+},
+{
+"w": "4",
+"t": "The common-collector amplifier (emitter follower)",
+"k": "theoretical",
+"id": "4854a2153c47",
+"x": "0028e9a86972"
+},
+{
+"w": "4",
+"t": "Common-Base Amplifier",
+"k": "practical",
+"id": "9d8571d1fb4c",
+"x": "79b824e7c788"
+},
+{
+"w": "5",
+"t": "The common-base amplifier; comparison of configurations",
+"k": "theoretical",
+"id": "fe077063433d",
+"x": "a9c7f25269e6"
+},
+{
+"w": "5",
+"t": "Frequency Response of a CE Amplifier and the Bode Plot",
+"k": "practical",
+"id": "ff446c889b83",
+"x": "46b1b93843e1"
+},
+{
+"w": "6",
+"t": "Frequency response: the decibel, power and voltage gain in dB",
+"k": "theoretical",
+"id": "494f0da1dbac",
+"x": "1439a6f2411e"
+},
+{
+"w": "6",
+"t": "Two-Stage and Differential Amplifiers",
+"k": "practical",
+"id": "bcb6b69d4601",
+"x": "a373717d2ae3"
+},
+{
+"w": "7",
+"t": "Op-Amp with Negative Feedback: Inverting and Non-Inverting Amplifiers",
+"k": "practical",
+"id": "c327fc034dc2",
+"x": "5f9980ab7fc6"
+},
+{
+"w": "8",
+"t": "Comparator and Output Bounding with Zener Diodes",
+"k": "practical",
+"id": "b5b795915b01",
+"x": "e0e81e3106de"
+},
+{
+"w": "8",
+"t": "Low-frequency amplifier response: effect of coupling and bypass capacitors",
+"k": "theoretical",
+"id": "f9e21e207d4e",
+"x": "718e0e42f914"
+},
+{
+"w": "9",
+"t": "High-frequency amplifier response: internal capacitances and the Miller effect",
+"k": "theoretical",
+"id": "ab87c5417a65",
+"x": "742f0a7a7395"
+},
+{
+"w": "9",
+"t": "FET Characteristics and Biasing",
+"k": "practical",
+"id": "f4512da88f0d",
+"x": "eb4a45c72800"
+},
+{
+"w": "10",
+"t": "Common-Source FET Amplifier",
+"k": "practical",
+"id": "69125a1b61c6",
+"x": "5d233ce12055"
+},
+{
+"w": "10",
+"t": "Total frequency response and Bode plots; bandwidth",
+"k": "theoretical",
+"id": "762f28d32347",
+"x": "d695dcab1de5"
+},
+{
+"w": "11",
+"t": "Differential amplifiers and operational amplifiers; CMRR",
+"k": "theoretical",
+"id": "0fbbb982a127",
+"x": "3c577df1038d"
+},
+{
+"w": "12",
+"t": "Negative feedback: inverting and non-inverting amplifiers",
+"k": "theoretical",
+"id": "290d78f3dbb9",
+"x": "ff2fb28c376d"
+},
+{
+"w": "13",
+"t": "Applications of operational amplifiers: summing, integrator, comparator",
+"k": "theoretical",
+"id": "6b9d398c44cb",
+"x": "c2c0b44572ba"
+},
+{
+"w": "14",
+"t": "Field-effect transistors: JFET and MOSFET characteristics, biasing and amplifiers",
+"k": "theoretical",
+"id": "a8daa9f59109",
+"x": "c3b4d138b786"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d3e7f706472e",
+"x": "6f4abeba5dd5"
+}
+]
+},
+{
+"name": "Control Engineering",
+"nameEn": "Control Engineering",
+"code": "AHU14141",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "bfe99c18-2ca9-5f95-b7c4-31b2d01ff4ba",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvrxxihvwjxr&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "DC Motor Modeling and Speed Response",
+"k": "practical",
+"id": "19c7386b5334",
+"x": "4aed7f32d428"
+},
+{
+"w": "1",
+"t": "Introduction to linear control system, open and closed loop system.",
+"k": "theoretical",
+"id": "e076901aa38c",
+"x": "44cd919a9a8f"
+},
+{
+"w": "2",
+"t": "Transfer Function Modeling and Analysis",
+"k": "practical",
+"id": "005055aeb442",
+"x": "9b7d6ea3c296"
+},
+{
+"w": "2",
+"t": "Mathematical modeling of physical systems and transfer functions,",
+"k": "theoretical",
+"id": "93dc7dc813a8",
+"x": "41d138743a45"
+},
+{
+"w": "3",
+"t": "Time-Domain Response of First-Order Systems",
+"k": "practical",
+"id": "21bf650344fb",
+"x": "21780e26e841"
+},
+{
+"w": "3",
+"t": "Mathematical modeling of D.C. Servo Motor. State space representation and analysis.",
+"k": "theoretical",
+"id": "3531eafa71d5",
+"x": "06acecdcadd2"
+},
+{
+"w": "4",
+"t": "Time-Domain Response of Second-Order Systems",
+"k": "practical",
+"id": "58fe8beeeb90",
+"x": "0d5fe1ba7231"
+},
+{
+"w": "4",
+"t": "Transfer function, block diagram representation and reduction diagram.",
+"k": "theoretical",
+"id": "76f78b320d44",
+"x": "e91ca0cd3094"
+},
+{
+"w": "5",
+"t": "Block Diagram Representation and Reduction",
+"k": "practical",
+"id": "752265fa98e6",
+"x": "e0f0f0bd573c"
+},
+{
+"w": "5",
+"t": "Transfer function, block diagram representation and reduction diagram.",
+"k": "theoretical",
+"id": "7bcd02f67c4c",
+"x": "fcb162c718f5"
+},
+{
+"w": "6",
+"t": "Time domain analysis, steady–state transient analysis. Part-1 -2",
+"k": "theoretical",
+"id": "5428d6649f96",
+"x": "5e93a3206d01"
+},
+{
+"w": "6",
+"t": "ON-OFF and Three-Position Control Systems",
+"k": "practical",
+"id": "9a31cd5d5278",
+"x": "a429c6e5acb4"
+},
+{
+"w": "7",
+"t": "Liquid Level and Temperature Control Simulation",
+"k": "practical",
+"id": "5a59802b318f",
+"x": "e93987959587"
+},
+{
+"w": "8",
+"t": "Stability analysis and Routh stability criteria.",
+"k": "theoretical",
+"id": "45db650f8855",
+"x": "8827bed538b2"
+},
+{
+"w": "8",
+"t": "Frequency Response Analysis – Bode Plot",
+"k": "practical",
+"id": "ec14bd8af62c",
+"x": "ab9e138c4246"
+},
+{
+"w": "9",
+"t": "Root Locus Technique. Part-1",
+"k": "theoretical",
+"id": "32df47d20bcb",
+"x": "970240be3fa9"
+},
+{
+"w": "9",
+"t": "Frequency Response Analysis – Polar and Nyquist Plots",
+"k": "practical",
+"id": "89b4429f4ea1",
+"x": "12412a34023e"
+},
+{
+"w": "10",
+"t": "Closed-Loop Control Using P, PI, PD and PID Controllers",
+"k": "practical",
+"id": "4e61b84db72b",
+"x": "6a09406ee11b"
+},
+{
+"w": "10",
+"t": "Root Locus Technique. Part-2",
+"k": "theoretical",
+"id": "c9bd2df10eb4",
+"x": "5a76c133637d"
+},
+{
+"w": "11",
+"t": "Frequency Response analysis, phase, gain margin and bode plots. Part-1",
+"k": "theoretical",
+"id": "8cd1bbb00251",
+"x": "4263f49c318f"
+},
+{
+"w": "12",
+"t": "Frequency Response analysis, phase, gain margin and bode plots. Part-2",
+"k": "theoretical",
+"id": "61634d6c5f7b",
+"x": "d988a3fd48e3"
+},
+{
+"w": "13",
+"t": "Compensation, phase–lag compensation lag–lead compensation.",
+"k": "theoretical",
+"id": "101a26f62dbf",
+"x": "10cc5c5b6e0e"
+},
+{
+"w": "14",
+"t": "P, PI, PD, and PID Modes of Feedback Control, Realization of PID Controller Using Active and Passive Elements.",
+"k": "theoretical",
+"id": "dd1f5286716d",
+"x": "8db89348b72c"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "96d52c3c9205",
+"x": "63d1e24fd4d5"
+}
+]
+},
+{
+"name": "Digital Signal Processing",
+"nameEn": "Digital Signal Processing",
+"code": "AHU14143",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "41a196b7-d78e-53d5-a38d-237bd75afd21",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvs32z03vud9&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Digital Signal Processing(DSP) system: What DSP,general block diagram,classification and its properties.",
+"k": "theoretical",
+"id": "5fa00fd4a993",
+"x": "9239ef001c0d"
+},
+{
+"w": "1",
+"t": "Lab 1: Represent basic signals like:Unit Impulse, Ramp, Unit Step,Exponential.",
+"k": "practical",
+"id": "bcc640fb9492",
+"x": "04f6f770c6ed"
+},
+{
+"w": "2",
+"t": "A/D and D/A conversion : Understand how digital to analog (D/A) and analog to digital (A/D) converters operate on a signal and be able to model these operations mathematically",
+"k": "theoretical",
+"id": "2463c68ed271",
+"x": "341c04af007f"
+},
+{
+"w": "2",
+"t": "Lab 2:. Generate discrete sine and cosine signals with given sampling frequency",
+"k": "practical",
+"id": "9b8719cda939",
+"x": "0474b3f00958"
+},
+{
+"w": "3",
+"t": "Discrete-Time Signal processing: Define simple non-periodic discrete-time sequences such as the impulse and unit step, and performtime shifting and time-reversal operations on such sequences",
+"k": "theoretical",
+"id": "32c3d601a738",
+"x": "1a3024f7eea3"
+},
+{
+"w": "3",
+"t": "Lab3:Ilustrate the Nyquist sampling theorem",
+"k": "practical",
+"id": "66db875553ff",
+"x": "70f48dc931f2"
+},
+{
+"w": "4",
+"t": "Lab 4: Represent complex exponential as a function of real and imaginary part.",
+"k": "practical",
+"id": "2c0ef5fe0676",
+"x": "4806306d969a"
+},
+{
+"w": "4",
+"t": "Discrete-Time Signal Transformations: Time –Reversal ,Time – Scaling and Time –Shifting",
+"k": "theoretical",
+"id": "cb5f30587187",
+"x": "64113dcffeaa"
+},
+{
+"w": "5",
+"t": "Discrete-Time Signal Amplitude Transformation: Amplitude – Reversal ,Amplitude – Scaling and Amplitude – Shifting",
+"k": "theoretical",
+"id": "096678680d73",
+"x": "8f193ca86374"
+},
+{
+"w": "5",
+"t": "Lab 5: Perform convolution between two vectors",
+"k": "practical",
+"id": "dad23913da6c",
+"x": "a73bfe4619a1"
+},
+{
+"w": "6",
+"t": "Discrete –Time Systems : Interconnected System ,Definition,Types of Interconnected Systems and their mathematical Models Properties of Discrete-Time Systems : System with Memory,Causality and Time –Invariant System .",
+"k": "theoretical",
+"id": "d170227a88d9",
+"x": "a75b636a86c1"
+},
+{
+"w": "6",
+"t": "Lab 5: Perform convolution between two vectors",
+"k": "practical",
+"id": "ebe5a577c9be",
+"x": "70cdbd8ca7bb"
+},
+{
+"w": "8",
+"t": "Lab 6: Determine rational z-transform from the given poles and zeros",
+"k": "practical",
+"id": "9c0d2756ed67",
+"x": "a46e02e834eb"
+},
+{
+"w": "8",
+"t": "Properties of Discrete-Time Systems : Inverse of Systems,Time Invariance,Stability and Linearity",
+"k": "theoretical",
+"id": "ac904727bc9f",
+"x": "4e9579d51f48"
+},
+{
+"w": "9",
+"t": "Discrete-Time Systems : Given the difference equation of a discrete-time system to demonstrate linearity, time-invariance, causality and stability, and hence show whether or not a given system belongs to the important class of causal, LTI systems",
+"k": "theoretical",
+"id": "8a40845405b2",
+"x": "b3a2bbf994d1"
+},
+{
+"w": "9",
+"t": "Lab 7: Compute DFT and IDFT of a given sequence",
+"k": "practical",
+"id": "8f818bb07627",
+"x": "03349583411c"
+},
+{
+"w": "10",
+"t": "Discrete-Time system: Given the impulse response of a causal LTI system, show whether or not the system is bounded- input/bounded-output (BIBO) stable.",
+"k": "theoretical",
+"id": "b949938eaba5",
+"x": "20754267882d"
+},
+{
+"w": "11",
+"t": "Convolution of Discrete-Time Systems: Properties of Discrete-time systems with convolution .Convolution with impulse response and for definite discrete-time signals",
+"k": "theoretical",
+"id": "636e01a72730",
+"x": "c911f5724640"
+},
+{
+"w": "12",
+"t": "Time/Frequency Domain Representation of Signals: Perform time, frequency and Z-transform analysis on signals.",
+"k": "theoretical",
+"id": "a63481f7b76a",
+"x": "a8d6c7f5f2ca"
+},
+{
+"w": "13",
+"t": "Discrete-Time Fourier Transform : Define the Discrete Fourier Transform (DFT) and the inverse DFT (IDFT) of length N",
+"k": "theoretical",
+"id": "a49cbc0427f4",
+"x": "0c3e492fc9e8"
+},
+{
+"w": "14",
+"t": "Digital Filters : Introduction to finite impulse response (FIR) and infinite impulse response (IIR) filters ,the differnce between them and their characteristic. Design filters: . Design of infinite impulse response (IIR) filters and finite impulse response (FIR) filters for a given specification.",
+"k": "theoretical",
+"id": "3a17bc577842",
+"x": "e4b3c008c553"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "620b2f338ab3",
+"x": "067ce3e93ff0"
+}
+]
+},
+{
+"name": "Fundamentals of Digital Communication",
+"nameEn": "Fundamentals of Digital Communication",
+"code": "AHU14145",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "db5f3efc-332b-566d-921b-14945ba67f18",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv25gwd800zu&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Digital Communication: Overview of digital communication systems, Analog vs. digital communication, Elements of a digital communication system",
+"k": "theoretical",
+"id": "e72ca2a30679",
+"x": "676b629a5b0b"
+},
+{
+"w": "1",
+"t": "Lab 1: Introduction to MATLAB/Simulink",
+"k": "practical",
+"id": "f5ae363cb8c6",
+"x": "0cb8b7d44223"
+},
+{
+"w": "2",
+"t": "Signals and Systems: Signal representation and manipulation, Fourier analysis and frequency domain representation Time and frequency domain characteristics of signals.",
+"k": "theoretical",
+"id": "8dfc7d7b3b2a",
+"x": "8fdd56014df0"
+},
+{
+"w": "2",
+"t": "Lab 2: Signal Analysis and Fourier Transform",
+"k": "practical",
+"id": "e9651d82d59d",
+"x": "cd640fe294ce"
+},
+{
+"w": "3",
+"t": "Modulation Techniques: Introduction to digital modulation techniques (ASK, FSK, PSK), Performance metrics: modulation index, bandwidth, power efficiency",
+"k": "theoretical",
+"id": "09846af7418a",
+"x": "6f48a19caae9"
+},
+{
+"w": "3",
+"t": "Lab 3: Digital Modulation Techniques",
+"k": "practical",
+"id": "157216e24b37",
+"x": "3d64e283b904"
+},
+{
+"w": "4",
+"t": "Lab 4: Pulse Amplitude Modulation (PAM)",
+"k": "practical",
+"id": "9ef35e79adfe",
+"x": "b040c7a80f75"
+},
+{
+"w": "4",
+"t": "Pulse Amplitude Modulation (PAM): Introduction to PAM and its applications, PAM waveform generation and detection, Performance analysis of PAM in the presence of noise.",
+"k": "theoretical",
+"id": "fe5c668facd3",
+"x": "b99bc828cd8c"
+},
+{
+"w": "5",
+"t": "Lab 5: Pulse Code Modulation (PCM)",
+"k": "practical",
+"id": "110089062532",
+"x": "658f8ce67e34"
+},
+{
+"w": "5",
+"t": "Pulse Code Modulation (PCM): Sampling theorem and Nyquist criterion, Quantization and coding of PCM signals, Quantization noise and signal-to-noise ratio (SNR).",
+"k": "theoretical",
+"id": "a9b9e5e78fa5",
+"x": "a76764009073"
+},
+{
+"w": "6",
+"t": "Lab 6: Line Coding Techniques",
+"k": "practical",
+"id": "2315d27fb1ab",
+"x": "b0d8db5abffd"
+},
+{
+"w": "6",
+"t": "Baseband Transmission: Introduction to bandpass transmission, Analog and digital modulation schemes, Coherent and non-coherent detection techniques",
+"k": "theoretical",
+"id": "3789bdee852d",
+"x": "9c869e076445"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "3475c69d96cc",
+"x": "8c9e0ca2d634"
+},
+{
+"w": "7",
+"t": "Lab 7: Baseband Transmission",
+"k": "practical",
+"id": "91baac8304de",
+"x": "4767479eb198"
+},
+{
+"w": "8",
+"t": "Lab 8: Analog and Digital Modulation",
+"k": "practical",
+"id": "11a450632256",
+"x": "b5551fb6c767"
+},
+{
+"w": "8",
+"t": "Baseband Transmission: Introduction to bandpass transmission, Analog and digital modulation schemes, Coherent and non-coherent detection techniques",
+"k": "theoretical",
+"id": "718268610fe7",
+"x": "a5b30070d699"
+},
+{
+"w": "9",
+"t": "Error Detection and Correction: Introduction to error detection and correction codes, Parity check, Hamming codes, and cyclic redundancy check (CRC), Bit error rate (BER) and its calculation",
+"k": "theoretical",
+"id": "190fd1a1949b",
+"x": "de4b34128fb1"
+},
+{
+"w": "9",
+"t": "Lab 9: Error Detection and Correction",
+"k": "practical",
+"id": "d65141e77ad3",
+"x": "18dd273bd2a9"
+},
+{
+"w": "10",
+"t": "Lab 10: Channel Capacity and Coding",
+"k": "practical",
+"id": "3584f69cb4d5",
+"x": "be222fe2eab6"
+},
+{
+"w": "10",
+"t": "Channel Capacity and Coding: Shannon's channel capacity theorem, Channel capacity limits for various communication channels, Channel coding techniques (Block codes, Convolutional codes)",
+"k": "theoretical",
+"id": "a539d5b69e0d",
+"x": "c0f324dab557"
+},
+{
+"w": "11",
+"t": "Multiple Access Techniques",
+"k": "theoretical",
+"id": "6aa319c19073",
+"x": "50623c06ba27"
+},
+{
+"w": "12",
+"t": "Equalization and Diversity",
+"k": "theoretical",
+"id": "84ef0773900f",
+"x": "3a42dcb1e1ff"
+},
+{
+"w": "13",
+"t": "Spread Spectrum Techniques",
+"k": "theoretical",
+"id": "89e1858e7d08",
+"x": "0448be303358"
+},
+{
+"w": "14",
+"t": "Wireless Communication Systems",
+"k": "theoretical",
+"id": "1032b2049ace",
+"x": "d6d29d1f2b87"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "112e88449e7e",
+"x": "3da910278aeb"
+}
+]
+},
+{
+"name": "Microprocessor Supported Chips",
+"nameEn": "Microprocessor Supported Chips",
+"code": "AHU14142",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "cd9a5ab6-25ec-5239-8966-4ecd8547a802",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvs6frf4y0yd&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Microprocessor interfacing Circuit Design",
+"k": "theoretical",
+"id": "60d9acdf4c69",
+"x": "7adcd81a3acb"
+},
+{
+"w": "1",
+"t": "Training on Proteus Program to Make Processor work",
+"k": "practical",
+"id": "b82bea923ecf",
+"x": "b474c593fcf3"
+},
+{
+"w": "2",
+"t": "8255 Programmable Peripheral Interface (PPI) I",
+"k": "theoretical",
+"id": "1c8df7840f36",
+"x": "09844ece1f98"
+},
+{
+"w": "2",
+"t": "Microprocessor interfacing Circuit Design in Protues (Leds and Switches)",
+"k": "practical",
+"id": "2753c295eb2a",
+"x": "db2335aca393"
+},
+{
+"w": "3",
+"t": "Microprocessor interfacing Circuit Design in Protues (Seven Segment Display (SSD)",
+"k": "practical",
+"id": "2e9fbe1b7c97",
+"x": "fd499a0b5695"
+},
+{
+"w": "3",
+"t": "8255 Programmable Peripheral Interface (PPI) II",
+"k": "theoretical",
+"id": "ac9a0c7a8fcb",
+"x": "c4126767451a"
+},
+{
+"w": "4",
+"t": "Programmable Peripheral Interface (Keypad and SSD)",
+"k": "practical",
+"id": "80b326e1a1b0",
+"x": "6ce9095f7708"
+},
+{
+"w": "4",
+"t": "8254 Programmable Intertial Timer (PIT) I",
+"k": "theoretical",
+"id": "ad4170df6fb9",
+"x": "8b3cf827f091"
+},
+{
+"w": "5",
+"t": "8254 Programmable Intertial Timer (PIT) II",
+"k": "theoretical",
+"id": "0a231b458fd9",
+"x": "52fcebac0572"
+},
+{
+"w": "5",
+"t": "Programmable Peripheral Interface (Application)",
+"k": "practical",
+"id": "9c945cd924d0",
+"x": "dbd9d233bf35"
+},
+{
+"w": "6",
+"t": "Microprocessor Interrupts",
+"k": "theoretical",
+"id": "b647d7223b45",
+"x": "d8449631fb9f"
+},
+{
+"w": "6",
+"t": "Programmable Intertial Timer",
+"k": "practical",
+"id": "c43e54bc1fc9",
+"x": "3f552e704de1"
+},
+{
+"w": "7",
+"t": "Programmable Intertial Timer (Application)",
+"k": "practical",
+"id": "93981587fa14",
+"x": "28c8796c456d"
+},
+{
+"w": "8",
+"t": "8259A Programmable Interrupt Controller(PIC) I",
+"k": "theoretical",
+"id": "3daf538ecec3",
+"x": "c33b667d1383"
+},
+{
+"w": "8",
+"t": "Programmable interrupt Controller",
+"k": "practical",
+"id": "c79db3888779",
+"x": "9bf1ec0469e4"
+},
+{
+"w": "9",
+"t": "Analog-to-Digital Conversion Application ( ADC0804)",
+"k": "practical",
+"id": "10879b900d33",
+"x": "a21d7d4200bc"
+},
+{
+"w": "9",
+"t": "8259a Programmable Interrupt Controller(PIC) II",
+"k": "theoretical",
+"id": "e19b96632fe7",
+"x": "f18559813299"
+},
+{
+"w": "10",
+"t": "8237 Programming Direct Memory Access (DMA) Controller",
+"k": "theoretical",
+"id": "586f49fbfae5",
+"x": "6823fd8cdeb5"
+},
+{
+"w": "10",
+"t": "Digital-to-Analog Conversion Application ( DAC0808)",
+"k": "practical",
+"id": "8563b9de1518",
+"x": "f645b8fd407e"
+},
+{
+"w": "11",
+"t": "16550 Programmable Communication Interface",
+"k": "theoretical",
+"id": "2a888a4f2ec5",
+"x": "0888bff470d2"
+},
+{
+"w": "12",
+"t": "16550 Programmable Communication Interface Applications",
+"k": "theoretical",
+"id": "59b984224f93",
+"x": "cd663b79544a"
+},
+{
+"w": "13",
+"t": "Analog-to-Digital Conversion Application ADC0804",
+"k": "theoretical",
+"id": "cb1c770f0b2c",
+"x": "5a7de39b968a"
+},
+{
+"w": "14",
+"t": "Digital-to-Analog Conversion Application DAC0808",
+"k": "theoretical",
+"id": "3f776861a01c",
+"x": "c153f1a18ee6"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a4995ebdd74f",
+"x": "91f05535e650"
+}
+]
+},
+{
+"name": "أساسيات شبكات الحاسوب",
+"nameEn": "Computer Network Fundamentals",
+"code": "AHU14146",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "fb75f2f4-e36b-5200-8b7c-3f03c5e6e6cf",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuy0v3k4fz03&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Data Communication and Networks: Data Representations, Data Flows, and classifying computer networks according to application, size, and transmission technology",
+"k": "theoretical",
+"id": "55f0f830d6a5",
+"x": "04b7c9420899"
+},
+{
+"w": "1",
+"t": "Introduction to Network Lab",
+"k": "practical",
+"id": "ea8d6181de86",
+"x": "2ddb7fce7088"
+},
+{
+"w": "2",
+"t": "Network Models: Protocol Layering, The ISO reference Model, and TCP/IP Reference Model",
+"k": "theoretical",
+"id": "08fbdb859fd3",
+"x": "509060870800"
+},
+{
+"w": "2",
+"t": "Network Transmission media",
+"k": "practical",
+"id": "e03338e6dcad",
+"x": "65720b8432ae"
+},
+{
+"w": "3",
+"t": "Cables and LAN tester",
+"k": "practical",
+"id": "55d2fba538e7",
+"x": "02b21794fb47"
+},
+{
+"w": "3",
+"t": "Network Services: Connection-Oriented Versus Connectionless Service, and Service Primitives",
+"k": "theoretical",
+"id": "78f6d0c117f1",
+"x": "f79e774a5cc6"
+},
+{
+"w": "4",
+"t": "Network Devices 1",
+"k": "practical",
+"id": "b8879a9536e4",
+"x": "cb4923b83208"
+},
+{
+"w": "4",
+"t": "LANs Topologies: CSMA/CD, Token Access protocols, and IP addressing",
+"k": "theoretical",
+"id": "d0f256c45362",
+"x": "baec5699091c"
+},
+{
+"w": "5",
+"t": "Network Types: Metropolitan Area Networks, Wide Area Networks, Internetworks, and VPNs",
+"k": "theoretical",
+"id": "452ab65d48ab",
+"x": "64bd9be1eda1"
+},
+{
+"w": "5",
+"t": "Network Devices 2",
+"k": "practical",
+"id": "79e1253838b0",
+"x": "e6deb1f871f0"
+},
+{
+"w": "6",
+"t": "Peer-to-peer Network",
+"k": "practical",
+"id": "99ca318597bf",
+"x": "44ccb327a8c6"
+},
+{
+"w": "6",
+"t": "Network Performance: Performance metrics, Bandwidth, Throughput, Latency (Delay), Bandwidth-Delay product, and Jitter",
+"k": "theoretical",
+"id": "c315a3d20cd7",
+"x": "287a463c97bd"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "199c13a36ab1",
+"x": "a9f294d1420b"
+},
+{
+"w": "7",
+"t": "Building LAN Network using Hub 1",
+"k": "practical",
+"id": "f1e19e687d07",
+"x": "fedb61d57edc"
+},
+{
+"w": "8",
+"t": "Digital Signals Transmission: Impairment (attenuation, distortion, noise, data rate limits), Channel capacity, and Shannon Formula",
+"k": "theoretical",
+"id": "009828128257",
+"x": "63ba9c83df64"
+},
+{
+"w": "8",
+"t": "Building LAN Network using Hub 2",
+"k": "practical",
+"id": "644164f93d68",
+"x": "59b1ed62baed"
+},
+{
+"w": "9",
+"t": "Network Tools",
+"k": "practical",
+"id": "6b41470792a0",
+"x": "543b53d665a6"
+},
+{
+"w": "9",
+"t": "Data Rates: Bandwidth-Limited Signals, and The Maximum Data Rate of a Channel",
+"k": "theoretical",
+"id": "b6bc12bc2620",
+"x": "a636c3b1b520"
+},
+{
+"w": "10",
+"t": "Network commands",
+"k": "practical",
+"id": "0343e3a7769b",
+"x": "f9c5cae2fa24"
+},
+{
+"w": "10",
+"t": "Transmission Media & Modes: Guided transmission media (twisted-pair, coaxial, fiber-optic), wireless transmission, transmission modes, Parallel and Serial Transmissions",
+"k": "theoretical",
+"id": "5ad9ee1622c0",
+"x": "44c728be7efc"
+},
+{
+"w": "11",
+"t": "Digital Signals and Digital Transmission: Line Coding, Baseband, and Passband",
+"k": "theoretical",
+"id": "b32fd329b4df",
+"x": "a335cf1a1994"
+},
+{
+"w": "12",
+"t": "Multiplexing and Demultiplexing: FDM, TDM, and CDM",
+"k": "theoretical",
+"id": "024e7e58cf36",
+"x": "56570fab9ded"
+},
+{
+"w": "13",
+"t": "Public Switched Telephone Network: Structure of the Telephone System, DSL Trunks, and Multiplexing; Switching: Circuit and Datagram Networks, Virtual-Circuit Networks. Circuit switching, packet switching, and virtual switching",
+"k": "theoretical",
+"id": "cbab157c4767",
+"x": "b55d1899540a"
+},
+{
+"w": "14",
+"t": "Wired LANs: Ethernet Standards, Bridged Ethernet, Switched Ethernet, Fast Ethernet, and Gigabit Ethernet",
+"k": "theoretical",
+"id": "34b5c03cbf47",
+"x": "b5c34f8f0be1"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "1e058423969f",
+"x": "6b9a481f6a96"
+}
+]
+},
+{
+"name": "التحليلات الهندسية",
+"nameEn": "Engineering Analysis",
+"code": "AHU14144",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "daf1530a-9f06-5b4e-bc08-83d97c5d75e5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuxw4m0if13k&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Continues Unit Step Function and Impulse Function Definition",
+"k": "theoretical",
+"id": "c19b34afdca0",
+"x": "d183eabe4144"
+},
+{
+"w": "1",
+"t": "Lab 1: Introduction to Unit Step Function and Impulse Function",
+"k": "practical",
+"id": "c8ecf954911c",
+"x": "76a2c7d7cbce"
+},
+{
+"w": "2",
+"t": "Lab 2: Plotting and Control Flow in MATLAB",
+"k": "practical",
+"id": "24223e9246a8",
+"x": "9b215feca78b"
+},
+{
+"w": "2",
+"t": "Laplace transform, Properties, theorems and applications",
+"k": "theoretical",
+"id": "7aadc20ef405",
+"x": "e1c1242c1c95"
+},
+{
+"w": "3",
+"t": "Lab 3: Laplace Transform Properties",
+"k": "practical",
+"id": "5c03008efe63",
+"x": "2661fe154db6"
+},
+{
+"w": "3",
+"t": "Laplace Inverse Transform, Properties, theorems and applications",
+"k": "theoretical",
+"id": "a9b962a456bd",
+"x": "b41ef0ef0465"
+},
+{
+"w": "4",
+"t": "Lab4: Inverse Laplace Transform",
+"k": "practical",
+"id": "4b886182925d",
+"x": "946717745dc1"
+},
+{
+"w": "4",
+"t": "Z-transform, properties, theorems, and applications",
+"k": "theoretical",
+"id": "775cb36d908e",
+"x": "bfd1645768f7"
+},
+{
+"w": "5",
+"t": "Z- Inverse Transform, properties, theorems, and applications",
+"k": "theoretical",
+"id": "1040e3ac016c",
+"x": "8babe7706cb0"
+},
+{
+"w": "5",
+"t": "Lab 5: Inverse Laplace Transform by Partial Fractions",
+"k": "practical",
+"id": "7b6e22818257",
+"x": "3af245910e5e"
+},
+{
+"w": "6",
+"t": "Probability: Basic terminology, probability and set notation",
+"k": "theoretical",
+"id": "10654c671ee2",
+"x": "dff4c50c122c"
+},
+{
+"w": "6",
+"t": "Lab 6: Solving Complex Electrical Circuits using Laplace Transform",
+"k": "practical",
+"id": "5ec524d206fb",
+"x": "a76dcd8e1267"
+},
+{
+"w": "7",
+"t": "Lab 7: Z-Transform",
+"k": "practical",
+"id": "b3c8ee474f07",
+"x": "76365440170c"
+},
+{
+"w": "7",
+"t": "1Mid-term Exam, Probability: law of probability, independent events",
+"k": "theoretical",
+"id": "e9ac3aadfc0e",
+"x": "9b6217d83114"
+},
+{
+"w": "8",
+"t": "Lab 8: Inverse of Z-Transform",
+"k": "practical",
+"id": "8e1ada4c405a",
+"x": "284470c448cd"
+},
+{
+"w": "8",
+"t": "Statistics: Graphical representation, measure of central tendency",
+"k": "theoretical",
+"id": "f45d652591af",
+"x": "6fc04807ea52"
+},
+{
+"w": "9",
+"t": "Lab 9: Solution of Special DE function using Simulink",
+"k": "practical",
+"id": "817081c87ea9",
+"x": "865b809403eb"
+},
+{
+"w": "9",
+"t": "Statistics: measure of dispersion",
+"k": "theoretical",
+"id": "a78126e33e60",
+"x": "416577c94fb5"
+},
+{
+"w": "10",
+"t": "Lab 10: Newton –Raphson Method",
+"k": "practical",
+"id": "a7e07e70567d",
+"x": "758562bc7400"
+},
+{
+"w": "10",
+"t": "Numerical computations: bisection method, false position method",
+"k": "theoretical",
+"id": "ee888ebb9e95",
+"x": "9220a8691c04"
+},
+{
+"w": "11",
+"t": "Newton-Raphson method: solution of algebraic equations, Newton-Raphson method: transcendental equations",
+"k": "theoretical",
+"id": "a8c10055c57b",
+"x": "f76462a9cf77"
+},
+{
+"w": "12",
+"t": "Solution of linear simultaneous equations: 1) Direct methods (Gauss elimination, Gauss Jordan) 2) Iterative method (Jacobi’s, Gauss-seidel iteration)",
+"k": "theoretical",
+"id": "38ebc7248c8e",
+"x": "aec767a38c7a"
+},
+{
+"w": "13",
+"t": "Numerical solution of ordinary differential equation (Picard’s , Euler’s method)",
+"k": "theoretical",
+"id": "8855f19a34ab",
+"x": "cbdb0aaf2cc0"
+},
+{
+"w": "14",
+"t": "Solution of nonlinear equation (Newton-Raphson method)",
+"k": "theoretical",
+"id": "c364536b2c14",
+"x": "65436c896d12"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a45328cf4491",
+"x": "853ed69a21db"
+}
+]
+},
+{
+"name": "Computer Networks System",
+"nameEn": "Computer Networks System",
+"code": "AHU14156",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "bcf432e1-b514-5b69-9b39-83253e203061",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwrmde9nmkgo&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to LAN standards: medium access control, Ethernet (CSMA/CD) and token MAC protocols",
+"k": "theoretical",
+"id": "4483fb1c9b20",
+"x": "3d98dc968933"
+},
+{
+"w": "1",
+"t": "Introduction to Wireless Networks",
+"k": "practical",
+"id": "ddc461405075",
+"x": "40e60b99822f"
+},
+{
+"w": "2",
+"t": "LAN performance: token ring and CSMA/CD performance evaluation",
+"k": "theoretical",
+"id": "3011aa89f9bc",
+"x": "785b5ef2b2e3"
+},
+{
+"w": "2",
+"t": "Wireless Network Characteristics and IEEE 802.11",
+"k": "practical",
+"id": "f54c22632665",
+"x": "6364efd37676"
+},
+{
+"w": "3",
+"t": "Introduction to the data-link layer: HDLC and PPP",
+"k": "theoretical",
+"id": "6a6ea6302103",
+"x": "b1e7121778e1"
+},
+{
+"w": "3",
+"t": "Configuring the Access Point and Wireless Stations",
+"k": "practical",
+"id": "cdd36b24e5fd",
+"x": "145713da5983"
+},
+{
+"w": "4",
+"t": "Data-link layer design issues: framing, error control and flow control",
+"k": "theoretical",
+"id": "0af9fffb9761",
+"x": "11f25def9a45"
+},
+{
+"w": "4",
+"t": "Routing Algorithms and Network Management",
+"k": "practical",
+"id": "0bd36b763801",
+"x": "d8efae8d7b57"
+},
+{
+"w": "5",
+"t": "MikroTik System and Hardware Devices",
+"k": "practical",
+"id": "01895a84d236",
+"x": "50e4cd0ad686"
+},
+{
+"w": "5",
+"t": "Automatic repeat request: stop-and-wait and sliding-window protocols",
+"k": "theoretical",
+"id": "9533062a8762",
+"x": "1d65deab2947"
+},
+{
+"w": "6",
+"t": "Link throughput, utilisation and efficiency",
+"k": "theoretical",
+"id": "dafbb509aee1",
+"x": "6da3e8e8af42"
+},
+{
+"w": "6",
+"t": "Winbox Software",
+"k": "practical",
+"id": "e35778d84d59",
+"x": "3bab97424757"
+},
+{
+"w": "7",
+"t": "Firewall Configuration",
+"k": "practical",
+"id": "e71fdd93cb6d",
+"x": "0c2e7f3d5c75"
+},
+{
+"w": "8",
+"t": "Hotspot Management",
+"k": "practical",
+"id": "43f690806df0",
+"x": "de8ae8ffa9ba"
+},
+{
+"w": "8",
+"t": "Effect of errors, sliding window and ARQ on throughput; error detection and correction, types of errors, redundancy, FEC",
+"k": "theoretical",
+"id": "9bb7b2ff4b5e",
+"x": "614ad7a2a02e"
+},
+{
+"w": "9",
+"t": "User Manager (RADIUS)",
+"k": "practical",
+"id": "1a15de6d209f",
+"x": "1f505ffe6f35"
+},
+{
+"w": "9",
+"t": "Block coding, cyclic codes, CRC and its hardware implementation",
+"k": "theoretical",
+"id": "9ae977d82d4b",
+"x": "9a4e2bbd16b4"
+},
+{
+"w": "10",
+"t": "Advanced Network Tools",
+"k": "practical",
+"id": "0ff425c945b2",
+"x": "80fac8b11495"
+},
+{
+"w": "10",
+"t": "Transport layer: process-to-process delivery; UDP, TCP and SCTP features and connections",
+"k": "theoretical",
+"id": "e9940af31f93",
+"x": "6f914b5b8513"
+},
+{
+"w": "11",
+"t": "TCP congestion control and timers; open- and closed-loop congestion control",
+"k": "theoretical",
+"id": "18a305b3b65c",
+"x": "80f219670530"
+},
+{
+"w": "12",
+"t": "Network layer: delivery, forwarding and routing; unicast routing protocols, intraand inter-domain routing",
+"k": "theoretical",
+"id": "37893040c7f1",
+"x": "b47e98e69486"
+},
+{
+"w": "13",
+"t": "Multicast and broadcast routing protocols",
+"k": "theoretical",
+"id": "050d5df4547b",
+"x": "daf35cde68c2"
+},
+{
+"w": "14",
+"t": "Wireless LANs: IEEE 802.11 standards and Bluetooth",
+"k": "theoretical",
+"id": "a3ecc1a36997",
+"x": "f9828d0cfead"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "fe138f97228a",
+"x": "63c38aa9dbe7"
+}
+]
+},
+{
+"name": "Controllers",
+"nameEn": "Controllers",
+"code": "AHU14151",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "5423b8a5-ab3c-53ec-bebf-ac66f7f0b07f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwvyuzetsxy0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "MikroC Platform: LED Blinking",
+"k": "practical",
+"id": "21f3dd36415b",
+"x": "1143352efd03"
+},
+{
+"w": "1",
+"t": "Introduction to microcontrollers: types, microcontroller vs microprocessor",
+"k": "theoretical",
+"id": "adb60ce29a53",
+"x": "c8eed5aed067"
+},
+{
+"w": "2",
+"t": "Proteus Simulation of a PIC Circuit",
+"k": "practical",
+"id": "954854bae5ae",
+"x": "6a41b90a15ca"
+},
+{
+"w": "2",
+"t": "PIC microcontroller architecture and the PIC family",
+"k": "theoretical",
+"id": "9d40385dbd74",
+"x": "da56c5f8588e"
+},
+{
+"w": "3",
+"t": "Switches and Push-Button Interfacing",
+"k": "practical",
+"id": "6ac83521fda5",
+"x": "beefe74feba7"
+},
+{
+"w": "3",
+"t": "Programming model and instruction set; programming the PIC in C",
+"k": "theoretical",
+"id": "a2d9af4ccf2e",
+"x": "deed1621bc5f"
+},
+{
+"w": "4",
+"t": "Seven-Segment Display and LCD Interfacing",
+"k": "practical",
+"id": "8d4937402dd9",
+"x": "655daf72a6a1"
+},
+{
+"w": "4",
+"t": "Interfacing part 1: push buttons, switches and seven-segment displays",
+"k": "theoretical",
+"id": "e47e8a43b953",
+"x": "f8ce7d973bd5"
+},
+{
+"w": "5",
+"t": "External and Port-Change Interrupts",
+"k": "practical",
+"id": "afeb1ced35ff",
+"x": "b9b8b27f0c25"
+},
+{
+"w": "5",
+"t": "interfacing part 2: LCD, graphic LCD, relays and keypads",
+"k": "theoretical",
+"id": "f17ec84aec37",
+"x": "2418056e2ecf"
+},
+{
+"w": "6",
+"t": "Analogue-to-Digital Conversion",
+"k": "practical",
+"id": "afa405dfc2e5",
+"x": "bd954d626681"
+},
+{
+"w": "6",
+"t": "Interrupts: sources, enabling and service routines",
+"k": "theoretical",
+"id": "df352470d74d",
+"x": "a1b93b355e56"
+},
+{
+"w": "7",
+"t": "Keypad and Relay Interfacing",
+"k": "practical",
+"id": "a558ededfbd9",
+"x": "6ca180c78edb"
+},
+{
+"w": "8",
+"t": "Timers and the Watchdog",
+"k": "practical",
+"id": "27da7c8ecc9d",
+"x": "2dabcffee2be"
+},
+{
+"w": "8",
+"t": "Analogue-to-digital conversion with the PIC ADC",
+"k": "theoretical",
+"id": "8ddef0b8814e",
+"x": "5ddd0b43e2e3"
+},
+{
+"w": "9",
+"t": "Timers: Timer0 and Timer1",
+"k": "theoretical",
+"id": "bfde3fd45887",
+"x": "399e7482a7f6"
+},
+{
+"w": "9",
+"t": "CCP Module: Capture, Compare and PWM",
+"k": "practical",
+"id": "ed9f118dc9dc",
+"x": "ea0409feabab"
+},
+{
+"w": "10",
+"t": "Serial Communication: UART, SPI and I2C",
+"k": "practical",
+"id": "a056b80a3fc2",
+"x": "33698de3d6b8"
+},
+{
+"w": "10",
+"t": "Timer2 and the watchdog timer",
+"k": "theoretical",
+"id": "c32bd0988847",
+"x": "77840c7adf56"
+},
+{
+"w": "11",
+"t": "CCP module: capture and compare",
+"k": "theoretical",
+"id": "f855993ce49b",
+"x": "507b21047c5b"
+},
+{
+"w": "12",
+"t": "CCP module: pulse-width modulation",
+"k": "theoretical",
+"id": "b65c767c150c",
+"x": "2c76784ceb28"
+},
+{
+"w": "13",
+"t": "Memory: program memory, data memory and EEPROM; serial communication: UART, SPI and I2C",
+"k": "theoretical",
+"id": "a6925129bb42",
+"x": "9f51f6feddf5"
+},
+{
+"w": "14",
+"t": "Applications and projects of microcontrollers",
+"k": "theoretical",
+"id": "1ca7679c6685",
+"x": "b0ba3e4e0c86"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "b5276e2f1fb8",
+"x": "d63ed6265d83"
+}
+]
+},
+{
+"name": "Wireless Sensor Network & IoT",
+"nameEn": "Wireless Sensor Network & IoT",
+"code": "AHU14154",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "51bd10b5-6e8b-5864-8dab-58e31fc8de85",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmww1rk6ma9u3&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Overview of WSNs: characteristics, key technologies and applications",
+"k": "theoretical",
+"id": "000881dd0935",
+"x": "4350e111accf"
+},
+{
+"w": "1",
+"t": "Embedded Platforms for IoT: Arduino and Raspberry Pi",
+"k": "practical",
+"id": "7db86ed0ca6d",
+"x": "15272204f47a"
+},
+{
+"w": "2",
+"t": "Hardware platforms: parameters; sensing, computational, communication and power units of a sensor node",
+"k": "theoretical",
+"id": "42f63500c6ba",
+"x": "09d005a604d8"
+},
+{
+"w": "2",
+"t": "Raspberry Pi Architecture",
+"k": "practical",
+"id": "46c8dc8910a7",
+"x": "114fc8bf9a3e"
+},
+{
+"w": "3",
+"t": "Raspberry Pi Architecture and GPIO",
+"k": "practical",
+"id": "714249894d2e",
+"x": "c92d70eb4d13"
+},
+{
+"w": "3",
+"t": "Topologies of WSNs: star, tree and mesh",
+"k": "theoretical",
+"id": "9345b4ff7099",
+"x": "e861d852abf8"
+},
+{
+"w": "4",
+"t": "Raspberry Pi Software and Configuration",
+"k": "practical",
+"id": "243d23e5fade",
+"x": "d7d4382b7f2f"
+},
+{
+"w": "4",
+"t": "Types of WSNs: terrestrial, underground, underwater, multimedia and mobile",
+"k": "theoretical",
+"id": "b0085ab7bf23",
+"x": "8bffe0efa7df"
+},
+{
+"w": "5",
+"t": "Programming the Raspberry Pi with Python: LED Blinking",
+"k": "practical",
+"id": "1b25082eeda5",
+"x": "43f459c75d71"
+},
+{
+"w": "5",
+"t": "Routing protocols: challenges, data-centric, geographic, broadcast, multicast, MANET and resource-aware routing",
+"k": "theoretical",
+"id": "42eb78678a0c",
+"x": "6e81d9664fc8"
+},
+{
+"w": "6",
+"t": "Gas Detection Sensor",
+"k": "practical",
+"id": "36a14c4f11ab",
+"x": "8cf91807c6a6"
+},
+{
+"w": "6",
+"t": "Localization: overview of localization techniques",
+"k": "theoretical",
+"id": "90d18c75962d",
+"x": "bc93adac4a8f"
+},
+{
+"w": "7",
+"t": "Pressure Sensor over I2C",
+"k": "practical",
+"id": "4da0fa6a78b1",
+"x": "c5049b48b49d"
+},
+{
+"w": "8",
+"t": "Embedded operating systems for WSNs: design and examples (TinyOS, Mate, MagnetOS, MANTIS)",
+"k": "theoretical",
+"id": "260cf9aeab10",
+"x": "4b1b643c382c"
+},
+{
+"w": "8",
+"t": "Servo Motor Control",
+"k": "practical",
+"id": "a3a355e766b6",
+"x": "f9cc284c4069"
+},
+{
+"w": "9",
+"t": "Introduction to IoT: network architecture and device architecture; controllers used in IoT",
+"k": "theoretical",
+"id": "6f89d5cfdcb1",
+"x": "751d25f04c0a"
+},
+{
+"w": "9",
+"t": "Controlling a Servo through a Web Page",
+"k": "practical",
+"id": "92c480d900aa",
+"x": "34421135bdd8"
+},
+{
+"w": "10",
+"t": "Temperature and Humidity Monitoring on a Cloud Platform",
+"k": "practical",
+"id": "1a5baf6dcb98",
+"x": "4f8de20c1aaa"
+},
+{
+"w": "10",
+"t": "Hardware in IoT: sensors, actuators, LEDs, resistors, transistors, relays, switches and diodes",
+"k": "theoretical",
+"id": "9217bc9aff14",
+"x": "bc63ca391f01"
+},
+{
+"w": "11",
+"t": "IoT communication protocols: SPI, I2C, UART, USART, Modbus; OSI, TCP/IP and Ethernet",
+"k": "theoretical",
+"id": "4547c319d2f1",
+"x": "61deb4266e99"
+},
+{
+"w": "12",
+"t": "IoT communication modules: RF, Bluetooth, GSM, LAN and Wi-Fi",
+"k": "theoretical",
+"id": "c2753d9cfe63",
+"x": "4c19dd559790"
+},
+{
+"w": "13",
+"t": "Cloud platforms for IoT: virtualization, cloud architecture, providers, Thing Speak API, MQTT, web services",
+"k": "theoretical",
+"id": "7ccb16ddf47c",
+"x": "5193f8886761"
+},
+{
+"w": "14",
+"t": "Application examples of WSN and IoT; IoT security and energy efficiency",
+"k": "theoretical",
+"id": "fc958bb995a7",
+"x": "935627778051"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "829e84705cf2",
+"x": "6da225a8d6e8"
+}
+]
+},
+{
+"name": "أنظمة التشغيل",
+"nameEn": "Operating Systems",
+"code": "AHU14152",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "cff935e0-b19b-50e3-a69c-68705b298b70",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqs7ntqhlfj&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Getting Started with Linux and Windows System Tools",
+"k": "practical",
+"id": "097bc5379ccc",
+"x": "e6beffc37540"
+},
+{
+"w": "1",
+"t": "Introduction to operating systems: functions, structures, kernel and user modes",
+"k": "theoretical",
+"id": "98e56b362dba",
+"x": "d9588a26f5f2"
+},
+{
+"w": "2",
+"t": "Types of operating systems: Windows, Linux, macOS, Unix; real-time and embedded OS",
+"k": "theoretical",
+"id": "2eeee3d44975",
+"x": "132ca063f011"
+},
+{
+"w": "2",
+"t": "CPU Scheduling Simulation",
+"k": "practical",
+"id": "b24884a70967",
+"x": "a37b4a2292ee"
+},
+{
+"w": "3",
+"t": "Process management: process concept, states, PCB, system calls",
+"k": "theoretical",
+"id": "a565272a5aa7",
+"x": "8db744c96d82"
+},
+{
+"w": "3",
+"t": "Building a Simple OS: Bootstrapping",
+"k": "practical",
+"id": "f0c94d8e8506",
+"x": "1efc22cc4148"
+},
+{
+"w": "4",
+"t": "Processes and threads; CPU scheduling: FCFS, SJF, priority, round robin",
+"k": "theoretical",
+"id": "384a039987c0",
+"x": "64efb68aaf82"
+},
+{
+"w": "4",
+"t": "Building a Simple OS: Memory Management",
+"k": "practical",
+"id": "9553b50a052a",
+"x": "6acc16e85bc9"
+},
+{
+"w": "5",
+"t": "Building a Simple OS: Process Management",
+"k": "practical",
+"id": "7084e3379bb7",
+"x": "7cb936998ec0"
+},
+{
+"w": "5",
+"t": "Threads and concurrency; multithreading models",
+"k": "theoretical",
+"id": "acf1e8ca3b0d",
+"x": "c8cea5d62bf2"
+},
+{
+"w": "6",
+"t": "Memory management: contiguous allocation, paging and segmentation",
+"k": "theoretical",
+"id": "21a1215254d2",
+"x": "0119b82ca14e"
+},
+{
+"w": "6",
+"t": "File System Implementation: FAT and EXT",
+"k": "practical",
+"id": "45c68e6b4b72",
+"x": "3d1b61f31f3b"
+},
+{
+"w": "7",
+"t": "Virtual Memory: Page-Replacement Algorithms",
+"k": "practical",
+"id": "1f4d5acc406a",
+"x": "79d69b6b3aae"
+},
+{
+"w": "8",
+"t": "Kernel Debugging in Linux and Windows",
+"k": "practical",
+"id": "38a64596e696",
+"x": "98e68c59f3b1"
+},
+{
+"w": "8",
+"t": "File systems and storage management",
+"k": "theoretical",
+"id": "e9181cfbd0cf",
+"x": "f2bf354228cd"
+},
+{
+"w": "9",
+"t": "Synchronisation: critical section, locks, semaphores and monitors; deadlock",
+"k": "theoretical",
+"id": "19f4624f27ec",
+"x": "384d0948b79b"
+},
+{
+"w": "9",
+"t": "Concurrency Control: Semaphores and Monitors",
+"k": "practical",
+"id": "7393620ebb7a",
+"x": "3ef8a75e2589"
+},
+{
+"w": "10",
+"t": "Device Drivers and Virtualisation",
+"k": "practical",
+"id": "19485cae0250",
+"x": "b353164585d6"
+},
+{
+"w": "10",
+"t": "Virtual memory: demand paging, page tables, page replacement (FIFO, LRU, optimal), thrashing",
+"k": "theoretical",
+"id": "79b6deb18bc2",
+"x": "7eef36826813"
+},
+{
+"w": "11",
+"t": "File systems: the file abstraction and directory structures",
+"k": "theoretical",
+"id": "f5eb899818a5",
+"x": "271266a879cd"
+},
+{
+"w": "12",
+"t": "File systems: disk I/O and disk scheduling; I/O management and device drivers",
+"k": "theoretical",
+"id": "3cae198a7481",
+"x": "59a20d0321c3"
+},
+{
+"w": "13",
+"t": "Virtualisation: hypervisors, virtual machines and containers",
+"k": "theoretical",
+"id": "a8c133e8f011",
+"x": "e4fd33094560"
+},
+{
+"w": "14",
+"t": "Cloud computing and operating systems for servers and network devices",
+"k": "theoretical",
+"id": "4b570d070695",
+"x": "cbc6c8c703d7"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "fa89bc5a48af",
+"x": "b9d02ef4fc0f"
+}
+]
+},
+{
+"name": "الإشارات والأنظمة",
+"nameEn": "Signals and Systems",
+"code": "AHU14153",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "cb1e882b-0e55-5f8f-90a4-a59b0cb6d222",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwrgxz0ovbs6&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Representing Basic Signals: Impulse, Step, Ramp and Exponential",
+"k": "practical",
+"id": "600c531760cb",
+"x": "63a6c9e7ebd0"
+},
+{
+"w": "1",
+"t": "Introduction to signals and systems: classification of signals, continuous/discrete, periodic/non-periodic; transformations of time",
+"k": "theoretical",
+"id": "eea099b48a67",
+"x": "25eb894a34bf"
+},
+{
+"w": "2",
+"t": "Continuous- and Discrete-Time Signals and Sampling",
+"k": "practical",
+"id": "934a9e1802d2",
+"x": "9cdb3ac0d379"
+},
+{
+"w": "2",
+"t": "Sinusoids and complex exponentials; LTI systems; convolution; differential and difference equations",
+"k": "theoretical",
+"id": "c4794d81fbe0",
+"x": "d82f224c18cc"
+},
+{
+"w": "3",
+"t": "Continuous-time periodic signals and Fourier series",
+"k": "theoretical",
+"id": "a359a994d64e",
+"x": "521dd0d69774"
+},
+{
+"w": "3",
+"t": "Signal Transformations",
+"k": "practical",
+"id": "e278333c8fd7",
+"x": "39881061a9c7"
+},
+{
+"w": "4",
+"t": "Signal Transformations",
+"k": "practical",
+"id": "685fc02a7093",
+"x": "435a84418b02"
+},
+{
+"w": "4",
+"t": "Examples of Fourier series; signal energy and Parsetial's theorem",
+"k": "theoretical",
+"id": "bdef840728eb",
+"x": "1f43ffe3123c"
+},
+{
+"w": "5",
+"t": "Fourier transform, spectral function and spectra of typical signals",
+"k": "theoretical",
+"id": "41bf6905472d",
+"x": "f545c159c276"
+},
+{
+"w": "5",
+"t": "Convolution of Sequences and Signals",
+"k": "practical",
+"id": "a041ec43cbbb",
+"x": "6ea1798c42d0"
+},
+{
+"w": "6",
+"t": "Convolution of Sequences and Signals",
+"k": "practical",
+"id": "0aa0c6b81325",
+"x": "322b24d46358"
+},
+{
+"w": "6",
+"t": "Continuous-time systems: Laplace transform, transfer function, frequency response and stability",
+"k": "theoretical",
+"id": "4e12f92771b3",
+"x": "fe69ce75331d"
+},
+{
+"w": "7",
+"t": "Correlation and Fourier Series",
+"k": "practical",
+"id": "1e896b3497e3",
+"x": "df43af19b3cb"
+},
+{
+"w": "8",
+"t": "Correlation and Fourier Series",
+"k": "practical",
+"id": "3b9aedd9776e",
+"x": "eea748f92739"
+},
+{
+"w": "8",
+"t": "Sampling and reconstruction: ideal sampling, aliasing, sampling theorem, spectrum of sampled signals",
+"k": "theoretical",
+"id": "d76ff7482ece",
+"x": "43ef9a8549c9"
+},
+{
+"w": "9",
+"t": "Fourier Transform, Inverse Transform and Properties",
+"k": "practical",
+"id": "3e9d461d79dc",
+"x": "0e57f8904e75"
+},
+{
+"w": "9",
+"t": "Discrete-time Fourier series and transform; circular and fast convolution",
+"k": "theoretical",
+"id": "f2044dfc0cd1",
+"x": "3a56cf9ee7e4"
+},
+{
+"w": "10",
+"t": "The fast Fourier transform (FFT)",
+"k": "theoretical",
+"id": "2d1d804399e3",
+"x": "efac86eaed2c"
+},
+{
+"w": "10",
+"t": "Fourier Transform, Inverse Transform and Properties",
+"k": "practical",
+"id": "ee2220736453",
+"x": "4767c07ac508"
+},
+{
+"w": "11",
+"t": "Discrete systems and the Z-transform: FIR and IIR systems, transfer function, frequency response, stability",
+"k": "theoretical",
+"id": "dd8f445e516c",
+"x": "4dce8b8cc152"
+},
+{
+"w": "12",
+"t": "Design of simple digital filters; windowing; links between continuous and discrete systems",
+"k": "theoretical",
+"id": "e86bc3234290",
+"x": "1b71df57a306"
+},
+{
+"w": "13",
+"t": "Random signals: random variable, distribution and probability density functions; stationarity and ergodicity",
+"k": "theoretical",
+"id": "5340ea68b926",
+"x": "5905f59ccaac"
+},
+{
+"w": "14",
+"t": "Parameters of random signals: mean, variance, correlation, power spectral density; estimation",
+"k": "theoretical",
+"id": "859214d732a9",
+"x": "323d942afb0c"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "9ea6aee67f90",
+"x": "ea32cc3e02db"
+}
+]
+},
+{
+"name": "Computer Protocols I",
+"nameEn": "Computer Protocols I",
+"code": "AHU14163",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "a0dcafd0-4db9-5440-a794-b887616eab9c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvs1k7ac1d18&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Network Simulation Tools and Network Devices",
+"k": "practical",
+"id": "ae161b955fd6",
+"x": "458f5fadd32e"
+},
+{
+"w": "1",
+"t": "Introduction to the OSI Reference Mode, and the TCP/IP Reference Model Protocol Hierarchies in these models.",
+"k": "theoretical",
+"id": "e56432d052e5",
+"x": "704e8b056b1d"
+},
+{
+"w": "2",
+"t": "Study of the OSI and TCP/IP Models",
+"k": "practical",
+"id": "016b21c23ebc",
+"x": "f20bdf494a53"
+},
+{
+"w": "2",
+"t": "Application Layer Protocols WWW (HTTP, HTTPS, FTP)",
+"k": "theoretical",
+"id": "cd774f7a8a43",
+"x": "e65c55806e36"
+},
+{
+"w": "3",
+"t": "Ethernet Communication and MAC Address Identification",
+"k": "practical",
+"id": "3f9535af7df4",
+"x": "dd730113d18a"
+},
+{
+"w": "3",
+"t": "Electronic Mail (SMTP, POP)",
+"k": "theoretical",
+"id": "c9fdf873194f",
+"x": "4c3f3699a268"
+},
+{
+"w": "4",
+"t": "DHCP, DNS, SNMP, SSH, Telnet, BGP, RIP.",
+"k": "theoretical",
+"id": "07ea09801d23",
+"x": "d8d51b4ebe0b"
+},
+{
+"w": "4",
+"t": "IPv4 Addressing and Subnetting Exercises",
+"k": "practical",
+"id": "a49ab576c8dd",
+"x": "0e8da1b0d822"
+},
+{
+"w": "5",
+"t": "IPv6 Addressing and Configuration",
+"k": "practical",
+"id": "cd8044476dae",
+"x": "488ac6e950a1"
+},
+{
+"w": "5",
+"t": "Transport Layer Protocols Congestion Control, Flow Control",
+"k": "theoretical",
+"id": "d3c691fa5f1a",
+"x": "7d1a59422a53"
+},
+{
+"w": "6",
+"t": "Network Layer Protocols",
+"k": "theoretical",
+"id": "f471977c3f52",
+"x": "940b2ca98a1e"
+},
+{
+"w": "6",
+"t": "Configuration of IP Addresses, Subnet Masks, and Default Gateways",
+"k": "practical",
+"id": "f8a77dd07529",
+"x": "9ef9da61de27"
+},
+{
+"w": "7",
+"t": "Analysis of HTTP and HTTPS Protocols Using Wireshark",
+"k": "practical",
+"id": "d790a7c0c738",
+"x": "ab023c8004b9"
+},
+{
+"w": "8",
+"t": "Routing Algorithms",
+"k": "theoretical",
+"id": "3e7322daf4bb",
+"x": "437fe3596ca8"
+},
+{
+"w": "8",
+"t": "DNS Protocol Configuration and Name Resolution Testing",
+"k": "practical",
+"id": "e09f6fd232db",
+"x": "091fea0034e3"
+},
+{
+"w": "9",
+"t": "Shortest path routing",
+"k": "theoretical",
+"id": "3a10810d1835",
+"x": "c89e1298e86f"
+},
+{
+"w": "9",
+"t": "DHCP Configuration and Dynamic IP Address Assignment",
+"k": "practical",
+"id": "8c7539cb46ef",
+"x": "e5e727d6bfb3"
+},
+{
+"w": "10",
+"t": "Network Troubleshooting and Practical Protocol Analysis",
+"k": "practical",
+"id": "2db1b50f9454",
+"x": "8f4964f2afa0"
+},
+{
+"w": "10",
+"t": "Hierarchical routing",
+"k": "theoretical",
+"id": "ec7752dbf7af",
+"x": "55350efc31fc"
+},
+{
+"w": "11",
+"t": "Routing in the Internet Path Vector routing",
+"k": "theoretical",
+"id": "ad0f3d4420e0",
+"x": "d00b4dd8963f"
+},
+{
+"w": "12",
+"t": "OSPF routing",
+"k": "theoretical",
+"id": "bf589da6ee2a",
+"x": "8a88f1306300"
+},
+{
+"w": "13",
+"t": "EIGRP routing",
+"k": "theoretical",
+"id": "9eace7ce698b",
+"x": "2c2e8f830e5d"
+},
+{
+"w": "14",
+"t": "IPv4, IPv6, IPsec,",
+"k": "theoretical",
+"id": "bc119f09c267",
+"x": "361f8a4065ec"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "dcd1211bc8c2",
+"x": "9f63a8611a68"
+}
+]
+},
+{
+"name": "Information Theory and Coding",
+"nameEn": "Information Theory and Coding",
+"code": "AHU14161",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "65b3b0e9-b686-50d8-8823-a75e40de27a4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvaleeqwoo7w&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1: probability and statistical properties",
+"k": "practical",
+"id": "2ff325a34eab",
+"x": "e9effd30e48b"
+},
+{
+"w": "2",
+"t": "Random variables, continuous random variables, discrete random variables",
+"k": "theoretical",
+"id": "8390c2913c5f",
+"x": "3ece611756c1"
+},
+{
+"w": "2",
+"t": "Lab 2: Random variable generation",
+"k": "practical",
+"id": "dd13a7ffd382",
+"x": "d5210442cafa"
+},
+{
+"w": "3",
+"t": "Lab 3: PDF properties",
+"k": "practical",
+"id": "37230098ed83",
+"x": "420b069c8f57"
+},
+{
+"w": "3",
+"t": "Probability density function, mean, variance, standard deviation",
+"k": "theoretical",
+"id": "bdc11f779205",
+"x": "b8663d455731"
+},
+{
+"w": "4",
+"t": "Uniform distribution, Poisson distribution, Gaussian distribution",
+"k": "theoretical",
+"id": "1089ecf820ae",
+"x": "d579b1be9107"
+},
+{
+"w": "4",
+"t": "Lab 4: Distributions transform",
+"k": "practical",
+"id": "d7aaa05eff12",
+"x": "07f32a2f90d8"
+},
+{
+"w": "5",
+"t": "Lab 5: types of channels",
+"k": "practical",
+"id": "3df31520183d",
+"x": "f271f088116f"
+},
+{
+"w": "5",
+"t": "Model of information transmission system. Common sense definition of information. Logarithmic measure of information. Self-information. Model of information transmission system. Common sense definition of information. Logarithmic measure of information. Self-information.",
+"k": "theoretical",
+"id": "eac5da116abd",
+"x": "72da56afd467"
+},
+{
+"w": "6",
+"t": "Lab 6: Shannon Fanno encoding and decoding and Huffman encoding and decoding",
+"k": "practical",
+"id": "a983207189e4",
+"x": "c03bf39e4659"
+},
+{
+"w": "6",
+"t": "Definition of information for noisy channel.. Average mutual information for noisy channel,",
+"k": "theoretical",
+"id": "e9eab8a8b0b7",
+"x": "1f1154284cc2"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "90346ce7d9b7",
+"x": "035f660dfef6"
+},
+{
+"w": "7",
+"t": "Lab7: Error Detection Codes",
+"k": "practical",
+"id": "e5934b584299",
+"x": "293f992fb56d"
+},
+{
+"w": "8",
+"t": "Entropy, source Entropy, Noise Entropy, Conditional Entropy ,Types of channels, discrete memoryless channel, ideal channel, noisy channel, lossless channel",
+"k": "theoretical",
+"id": "969f57e60f20",
+"x": "5faabffaeb3e"
+},
+{
+"w": "8",
+"t": "Lab 8: Sampling theorem",
+"k": "practical",
+"id": "b75acbf553c4",
+"x": "7205012e2d98"
+},
+{
+"w": "9",
+"t": "Channel capacity per bit, channel capacity, maximum information rate",
+"k": "theoretical",
+"id": "48aa147a6860",
+"x": "425146eb4a85"
+},
+{
+"w": "9",
+"t": "Lab 9: PCM",
+"k": "practical",
+"id": "92075a097040",
+"x": "d37af188bcf7"
+},
+{
+"w": "10",
+"t": "Lab 10: Review",
+"k": "practical",
+"id": "67a43a74a986",
+"x": "4fc4283eee4b"
+},
+{
+"w": "10",
+"t": "Source encoding; types of code, Shannon-Fano code, Huffman code, RLE Code",
+"k": "theoretical",
+"id": "753695c3780d",
+"x": "8ce6b928ba99"
+},
+{
+"w": "11",
+"t": "Channel coding, error detection code, CRC, Parity check code",
+"k": "theoretical",
+"id": "4489ebd202d8",
+"x": "fe6f15e39b49"
+},
+{
+"w": "12",
+"t": "Error correction code, Hamming distance Hamming weight, Linear block code",
+"k": "theoretical",
+"id": "f6286c50b5ac",
+"x": "c33ab679af38"
+},
+{
+"w": "13",
+"t": "Sampling theorem, Nyquist rate, linear coding, digital modulation",
+"k": "theoretical",
+"id": "e1422ce553c1",
+"x": "a11ec670fcfd"
+},
+{
+"w": "14",
+"t": "PCM , Quantization error, BER",
+"k": "theoretical",
+"id": "e68dbe896ac7",
+"x": "1cb2956e7e2a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f617798040e1",
+"x": "01f37475be22"
+}
+]
+},
+{
+"name": "Intelligent Systems",
+"nameEn": "Intelligent Systems",
+"code": "AHU14164",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "2c72126c-4e49-5313-9a7d-ffbab120852b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvc3tzhssvic&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduce Python programming tools for intelligent systems development.",
+"k": "theoretical",
+"id": "12ffaa464da1",
+"x": "2be2a07d5ee3"
+},
+{
+"w": "1",
+"t": "Implement mathematical models of artificial neurons.",
+"k": "practical",
+"id": "abb6630858ea",
+"x": "093d6031ba5c"
+},
+{
+"w": "2",
+"t": "Implement basic AI algorithms and problem-solving techniques.",
+"k": "theoretical",
+"id": "40e31ba6801b",
+"x": "fd02f9ae76d9"
+},
+{
+"w": "2",
+"t": "Apply activation functions and analyze their outputs.",
+"k": "practical",
+"id": "f0d36e0b543b",
+"x": "103e83db9bf9"
+},
+{
+"w": "3",
+"t": "Build and simulate artificial neurons and neural networks.",
+"k": "theoretical",
+"id": "a531a5adf9bb",
+"x": "6ef5075e3b7e"
+},
+{
+"w": "3",
+"t": "Construct simple artificial neural networks.",
+"k": "practical",
+"id": "a72861148778",
+"x": "75cc4bcd9916"
+},
+{
+"w": "4",
+"t": "Develop simple supervised and unsupervised learning models.",
+"k": "theoretical",
+"id": "78f3c8434a58",
+"x": "df1242c544b9"
+},
+{
+"w": "4",
+"t": "Implement Hopfield associative memory models.",
+"k": "practical",
+"id": "7bbbe447a2bb",
+"x": "30d05c1fef13"
+},
+{
+"w": "5",
+"t": "Implement Hopfield neural networks for pattern recognition and recovery.",
+"k": "theoretical",
+"id": "149c03a87490",
+"x": "d53c4e523cc0"
+},
+{
+"w": "5",
+"t": "Develop BAM networks for pattern association.",
+"k": "practical",
+"id": "98071e419ff8",
+"x": "0a5ef261ecd2"
+},
+{
+"w": "6",
+"t": "Design BAM networks for bidirectional pattern association.Develop fuzzy logic-based decision systems.",
+"k": "theoretical",
+"id": "3b74f48319e9",
+"x": "3f317212e0c1"
+},
+{
+"w": "6",
+"t": "Design and test basic fuzzy inference systems.",
+"k": "practical",
+"id": "3f909f4553f3",
+"x": "267f7dd4f014"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "1c79d6718062",
+"x": "62b409f3921f"
+},
+{
+"w": "7",
+"t": "Build and evaluate rule-based expert systems.",
+"k": "practical",
+"id": "4b71cd6c7be0",
+"x": "bc1d6aef1e91"
+},
+{
+"w": "8",
+"t": "Implement simple rule-based expert systems.",
+"k": "theoretical",
+"id": "4bca7cca53e3",
+"x": "434861c4c534"
+},
+{
+"w": "8",
+"t": "Analyze intelligent system performance.",
+"k": "practical",
+"id": "e4af57362e93",
+"x": "6dc307efed2e"
+},
+{
+"w": "9",
+"t": "Evaluate the accuracy and performance of intelligent models.",
+"k": "theoretical",
+"id": "37a97c757101",
+"x": "7034b69401a5"
+},
+{
+"w": "9",
+"t": "Complete a practical intelligent systems project.",
+"k": "practical",
+"id": "9279b6030370",
+"x": "0c5eb9fc994e"
+},
+{
+"w": "10",
+"t": "Demonstration and evaluation of practical laboratory skills",
+"k": "practical",
+"id": "32c2801356a5",
+"x": "5fa117aebd78"
+},
+{
+"w": "10",
+"t": "Develop fuzzy logic-based decision systems.",
+"k": "theoretical",
+"id": "e12603ac4e8f",
+"x": "0eb8423b04c7"
+},
+{
+"w": "11",
+"t": "1. Apply intelligent techniques to computer engineering problems.",
+"k": "theoretical",
+"id": "770f2355087f",
+"x": "46d8ea1d1fd5"
+},
+{
+"w": "12",
+"t": "Use Python and Google Colab to implement intelligent algorithms.",
+"k": "theoretical",
+"id": "5ed421d5dd2e",
+"x": "87e241d4400b"
+},
+{
+"w": "13",
+"t": "Perform basic numerical operations using NumPy.",
+"k": "theoretical",
+"id": "487ee967126c",
+"x": "4f13439c280c"
+},
+{
+"w": "14",
+"t": "Develop and test search algorithms.",
+"k": "theoretical",
+"id": "fb2082d6032b",
+"x": "6b373eec37c4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "0aa5b82d6286",
+"x": "41221634bcf6"
+}
+]
+},
+{
+"name": "Managemat",
+"nameEn": "Managemat",
+"code": "AHU14165",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "9d5825af-8292-5d14-bf82-bc42f9a5c9fc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuy18ocj54ok&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1: Creating a Project Plan with its details + Define Tasks",
+"k": "practical",
+"id": "9200ca818f36",
+"x": "1154339cb467"
+},
+{
+"w": "1",
+"t": "Historical review of management.",
+"k": "theoretical",
+"id": "a07a0f66e180",
+"x": "7b9db79a2659"
+},
+{
+"w": "2",
+"t": "Lab 2: Network Drawing / Determining a Total Time.",
+"k": "practical",
+"id": "c298d6c73408",
+"x": "c6219e9c66e1"
+},
+{
+"w": "2",
+"t": "Management Functions.",
+"k": "theoretical",
+"id": "eb95426aae31",
+"x": "56b7e2c78ccc"
+},
+{
+"w": "3",
+"t": "Lab 3: Network Drawing / Determining: Early Stop (ES), Late Stop (LS), Slack Time (ST), Critical Path (CP)",
+"k": "practical",
+"id": "ae6ebb3a7566",
+"x": "e37e5e2db8ec"
+},
+{
+"w": "3",
+"t": "Project Management Networks",
+"k": "theoretical",
+"id": "c48362848637",
+"x": "1863a4828785"
+},
+{
+"w": "4",
+"t": "The Difference between a Manager and a Leader.",
+"k": "theoretical",
+"id": "382de09ec6a1",
+"x": "8011fd2cec85"
+},
+{
+"w": "4",
+"t": "Lab 4: Table Method / Determining: Early Stop (ES), Late Stop (LS), Slack Time (ST), Critical Path (CP)",
+"k": "practical",
+"id": "a5f6567e3f59",
+"x": "f63e2a6acbf5"
+},
+{
+"w": "5",
+"t": "Critical Path Method (CPM).",
+"k": "theoretical",
+"id": "608777fdece1",
+"x": "45cf4ff97fc9"
+},
+{
+"w": "5",
+"t": "Lab 5: PERT / Finding Expected Time.",
+"k": "practical",
+"id": "ba545cdd43f1",
+"x": "ac1e1ce71536"
+},
+{
+"w": "6",
+"t": "Lab 6: Linear Programming / Simplex Method.",
+"k": "practical",
+"id": "b9512530bbe8",
+"x": "273d749e6a97"
+},
+{
+"w": "6",
+"t": "Slack Time (ST).",
+"k": "theoretical",
+"id": "f8172829144b",
+"x": "78b13c23a82d"
+},
+{
+"w": "7",
+"t": "Lab 7: Linear Programming / Graphical Method.",
+"k": "practical",
+"id": "29f896113fc1",
+"x": "8dd2d22f5f25"
+},
+{
+"w": "7",
+"t": "Program Evaluation Review Technique (PERT).",
+"k": "theoretical",
+"id": "bdf598bdcac9",
+"x": "de9c791da160"
+},
+{
+"w": "8",
+"t": "Linear Programming Simplex Method.",
+"k": "theoretical",
+"id": "8accd545869a",
+"x": "06651e09a28a"
+},
+{
+"w": "8",
+"t": "Lab 8: Transporting Problems / North - West corner Method.",
+"k": "practical",
+"id": "b46e93e3981d",
+"x": "855d2bd3644e"
+},
+{
+"w": "9",
+"t": "Lab 9: Transporting Problems / Less Cost (LC) Method. Lab 10: Transporting Problems / stepping stone (SS) Method.",
+"k": "practical",
+"id": "2aaca4fa20c7",
+"x": "8bafd6f33c36"
+},
+{
+"w": "9",
+"t": "Linear Programming Graphical Method.",
+"k": "theoretical",
+"id": "c586ace1782e",
+"x": "8851d672773d"
+},
+{
+"w": "10",
+"t": "Transporting Problems.",
+"k": "theoretical",
+"id": "9130663b8d75",
+"x": "c4d285a835f8"
+},
+{
+"w": "10",
+"t": "Lab 10: Inventory Mathematical Exercises , Making a schedule by the student to carry out maintenance in the computer unit in a factory.",
+"k": "practical",
+"id": "c28db1fc9747",
+"x": "be7592a44cee"
+},
+{
+"w": "11",
+"t": "Inventory Concepts and Determine the economic order quantity",
+"k": "theoretical",
+"id": "3c96bda90c37",
+"x": "70f8178640af"
+},
+{
+"w": "12",
+"t": "Maintenance Concepts.",
+"k": "theoretical",
+"id": "e50483fe6d36",
+"x": "1f585f9b9fb8"
+},
+{
+"w": "13",
+"t": "Maintenance Types and Objectives.",
+"k": "theoretical",
+"id": "ad77dd612313",
+"x": "9eb611ed423f"
+},
+{
+"w": "14",
+"t": "Modern Manufacturing Systems.",
+"k": "theoretical",
+"id": "106484f3c68a",
+"x": "c1483b675e99"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "18219e065072",
+"x": "b32e045dde9e"
+}
+]
+},
+{
+"name": "Security of Computers",
+"nameEn": "Security of Computers",
+"code": "AHU14162",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "47b024a8-9cf6-5656-b5e8-f9d01b9acbdb",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmw4ygttxlk4f&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to symmetric encryption model: plaintext, encryption algorithm, secret key, ciphertext, decryption algorithm, classical cryptography, cryptanalysis, block ciphers, and stream ciphers.",
+"k": "theoretical",
+"id": "006179ee8b2e",
+"x": "64cab40dbc34"
+},
+{
+"w": "1",
+"t": "Introduction to security lab environment, tools setup, and basic Python/C++ implementations of classical ciphers.",
+"k": "practical",
+"id": "75055cc833f1",
+"x": "22ba90a16740"
+},
+{
+"w": "2",
+"t": "Implementation of Caesar and Shift ciphers.",
+"k": "practical",
+"id": "15a46a30a2e7",
+"x": "4fa1693669fe"
+},
+{
+"w": "2",
+"t": "Caesar cipher: affine substitution and shift techniques.",
+"k": "theoretical",
+"id": "7cbbabe72574",
+"x": "1f142cb1c37e"
+},
+{
+"w": "3",
+"t": "Implementation of Monoalphabetic and Playfair substitution ciphers.",
+"k": "practical",
+"id": "4a448fe3ac42",
+"x": "724fcc75a3ec"
+},
+{
+"w": "3",
+"t": "Monoalphabetic substitution ciphers: shift and substitution analysis.",
+"k": "theoretical",
+"id": "5d2004b1eae1",
+"x": "40a1a115504a"
+},
+{
+"w": "4",
+"t": "Implementation of Hill cipher and matrix calculations modulo 26.",
+"k": "practical",
+"id": "1e5a7c50a329",
+"x": "62ca535e77ec"
+},
+{
+"w": "4",
+"t": "Caesar cipher, linear encryption, and Hill cipher.",
+"k": "theoretical",
+"id": "894424e4388f",
+"x": "f6c81fd7689a"
+},
+{
+"w": "5",
+"t": "Playfair cipher and polyalphabetic ciphers.",
+"k": "theoretical",
+"id": "065eca27e11c",
+"x": "1487c6ea3251"
+},
+{
+"w": "5",
+"t": "Implementation of Vigenère and Transposition ciphers.",
+"k": "practical",
+"id": "c393188dd060",
+"x": "76b642ccfa69"
+},
+{
+"w": "6",
+"t": "Vigenère cipher, transposition ciphers, and Affine cipher.",
+"k": "theoretical",
+"id": "26bd71be3ce9",
+"x": "557392a06278"
+},
+{
+"w": "6",
+"t": "Practical cryptanalysis and frequency analysis attacks.",
+"k": "practical",
+"id": "7615380daf5a",
+"x": "315b1e894db2"
+},
+{
+"w": "7",
+"t": "Simulating symmetric encryption concepts (DES structure basics).",
+"k": "practical",
+"id": "6ebf4789de83",
+"x": "6e89c0096828"
+},
+{
+"w": "7",
+"t": "Cryptanalysis of symmetric key algorithms and Euclidean algorithm.",
+"k": "theoretical",
+"id": "cb98eecf1eaa",
+"x": "25017d65b125"
+},
+{
+"w": "8",
+"t": "Midterm Practical Evaluation / Review",
+"k": "practical",
+"id": "e44e5d5492e1",
+"x": "9fb845914eef"
+},
+{
+"w": "9",
+"t": "Implementing Diffie-Hellman key exchange algorithm.",
+"k": "practical",
+"id": "384db752524f",
+"x": "539ad5ce1eed"
+},
+{
+"w": "9",
+"t": "Symmetric encryption algorithms.",
+"k": "theoretical",
+"id": "b84260192640",
+"x": "50c3481af12e"
+},
+{
+"w": "10",
+"t": "Data Encryption Standard (DES), 16-round Feistel cipher system, and RSA Public-Key algorithms.",
+"k": "theoretical",
+"id": "cbc8ee633def",
+"x": "8f4e01cb446d"
+},
+{
+"w": "10",
+"t": "Configuring basic network traffic monitoring and firewall rule simulations.",
+"k": "practical",
+"id": "ec2fa7d7d4bd",
+"x": "8a912e620b85"
+},
+{
+"w": "11",
+"t": "Other public-key algorithms and authentication protocols.",
+"k": "theoretical",
+"id": "3b5b97249c4a",
+"x": "2154ae627d3d"
+},
+{
+"w": "12",
+"t": "Authentication using a shared secret key.",
+"k": "theoretical",
+"id": "d829342af5ab",
+"x": "f2df4e1fbc21"
+},
+{
+"w": "13",
+"t": "Shared key generation and Diffie-Hellman key exchange.",
+"k": "theoretical",
+"id": "b5b31d852361",
+"x": "a6f7b58f8518"
+},
+{
+"w": "14",
+"t": "Authentication using a Key Distribution Center (KDC).",
+"k": "theoretical",
+"id": "986c523594a4",
+"x": "689ec4a8b51f"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "df35dad0a740",
+"x": "9be0a4e7fdc8"
+}
+]
+},
+{
+"name": "Advanced Digital Electronics",
+"nameEn": "Advanced Digital Electronics",
+"code": "AHU14172",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"oid": "6a92df8a-b828-558b-afc9-b368eb8c8016",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwql0vz2m7bk&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Main features of VHDL: library, entity and architecture; modelling types",
+"k": "theoretical",
+"id": "8de4c76e9cc7",
+"x": "b47329a422a2"
+},
+{
+"w": "1",
+"t": "Introduction to Vivado: Logic Gates and Full Adder on the ZedBoard",
+"k": "practical",
+"id": "d52b1b076fc5",
+"x": "376fface62fc"
+},
+{
+"w": "2",
+"t": "Library, Entity and Architecture: Decoder",
+"k": "practical",
+"id": "35af66081d84",
+"x": "bdd518402541"
+},
+{
+"w": "2",
+"t": "VHDL data types: predefined and user-defined",
+"k": "theoretical",
+"id": "e52cf893b728",
+"x": "5bb6435d2959"
+},
+{
+"w": "3",
+"t": "Data Types: Multiplexer and Demultiplexer",
+"k": "practical",
+"id": "703509b931be",
+"x": "7fb632fefc44"
+},
+{
+"w": "3",
+"t": "Operators and attributes",
+"k": "theoretical",
+"id": "c233d31d6b73",
+"x": "7ee7d93a9a73"
+},
+{
+"w": "4",
+"t": "Concurrent code: concurrent vs sequential, when, generate and block",
+"k": "theoretical",
+"id": "29787e0c7d49",
+"x": "7154096a39ea"
+},
+{
+"w": "4",
+"t": "perators and Attributes: Parity Generator",
+"k": "practical",
+"id": "73c8ca4c9ec6",
+"x": "04cb53bcf878"
+},
+{
+"w": "5",
+"t": "Concurrent Code: Comparator",
+"k": "practical",
+"id": "6ca1444c9dff",
+"x": "234875167a04"
+},
+{
+"w": "5",
+"t": "Sequential code: process, if, wait, case and loop",
+"k": "theoretical",
+"id": "6e6269f8cf1f",
+"x": "293f5368bf3b"
+},
+{
+"w": "6",
+"t": "Packages and components",
+"k": "theoretical",
+"id": "3cbb7c652ea9",
+"x": "ccedd842a9ae"
+},
+{
+"w": "6",
+"t": "Sequential Code: D Flip-Flop and Two-Digit Counter",
+"k": "practical",
+"id": "4ce68a26d2c3",
+"x": "e305de5ee707"
+},
+{
+"w": "7",
+"t": "Signals and Variables: Count Ones and Priority Encoder",
+"k": "practical",
+"id": "9175093ce052",
+"x": "3c65d5ae3381"
+},
+{
+"w": "8",
+"t": "Components and Packages: Shift Register and ALU Design",
+"k": "practical",
+"id": "4ab6139001d2",
+"x": "9983aa4f08aa"
+},
+{
+"w": "8",
+"t": "Functions and procedures; VHDL simulation and synthesis; design examples",
+"k": "theoretical",
+"id": "9fa1a8641e48",
+"x": "6a9cb93359b4"
+},
+{
+"w": "9",
+"t": "Functions and Procedures: Signed Multiplier",
+"k": "practical",
+"id": "0ea13ba29371",
+"x": "dbc3b0401108"
+},
+{
+"w": "9",
+"t": "Introduction to FPGAs: uses, design flow, manufacturers (Xilinx and Intel/Altera)",
+"k": "theoretical",
+"id": "b4c8b48371e9",
+"x": "8fe610128bbc"
+},
+{
+"w": "10",
+"t": "Frequency Divider and BCD Counter Project",
+"k": "practical",
+"id": "1605b80d240a",
+"x": "b930b9b84830"
+},
+{
+"w": "10",
+"t": "Programming technologies: fusible link, antifuse, PROM, EPROM, EEPROM, Flash and SRAM",
+"k": "theoretical",
+"id": "aba58be0058f",
+"x": "4029656483c3"
+},
+{
+"w": "11",
+"t": "Basic building blocks: RAM, ROM, programmable ROMs, multiplexers, decoders",
+"k": "theoretical",
+"id": "7e74a0d961b4",
+"x": "5057f7d4d480"
+},
+{
+"w": "12",
+"t": "Programmable logic: PAL, PLA, GAL, SPLDs and CPLDs; macrocells",
+"k": "theoretical",
+"id": "907fd46b6c6c",
+"x": "bb3a674a6822"
+},
+{
+"w": "13",
+"t": "FPGA architecture: configurable logic blocks, I/O standards and programmable interconnect",
+"k": "theoretical",
+"id": "dd9549bf504d",
+"x": "4a1fe3f77182"
+},
+{
+"w": "14",
+"t": "Additional FPGA features: embedded RAM, multipliers, clock managers; SoC FPGAs",
+"k": "theoretical",
+"id": "a536968bf44c",
+"x": "d8a7faa4a51d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "cb3d0f6eedd7",
+"x": "693286270874"
+}
+]
+},
+{
+"name": "Cloud Computing",
+"nameEn": "Cloud Computing",
+"code": "AHU14174",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"oid": "e192bf9f-a980-5b15-81aa-349d6e2b14f7",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqr3m6saawu&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to cloud computing: concepts, architecture, IaaS, PaaS, SaaS; public, private and hybrid clouds",
+"k": "theoretical",
+"id": "15ee1c565c72",
+"x": "5e163a962ed0"
+},
+{
+"w": "1",
+"t": "Introduction to Cloud Platforms",
+"k": "practical",
+"id": "8d8fae4e6267",
+"x": "d6af2d1d289b"
+},
+{
+"w": "2",
+"t": "Virtualisation and Containerisation",
+"k": "practical",
+"id": "46acefdad65d",
+"x": "c87962f6f81b"
+},
+{
+"w": "2",
+"t": "Virtualisation technologies: VMware, Xen, KVM; managing VMs and containers",
+"k": "theoretical",
+"id": "65b6c389677f",
+"x": "fe5d2dbacdce"
+},
+{
+"w": "3",
+"t": "Cloud storage: object and block storage, replication and backup",
+"k": "theoretical",
+"id": "04f799a29952",
+"x": "2155475f53a7"
+},
+{
+"w": "3",
+"t": "Cloud Storage and Cloud Networking",
+"k": "practical",
+"id": "99efdc652f89",
+"x": "aa2b0e342d51"
+},
+{
+"w": "4",
+"t": "Serverless Computing",
+"k": "practical",
+"id": "368641a03942",
+"x": "129a6e6c73b3"
+},
+{
+"w": "4",
+"t": "Cloud networking: virtual networks, VPNs, network security, load balancing and CDNs",
+"k": "theoretical",
+"id": "dc47108d5f54",
+"x": "6b7891e64d89"
+},
+{
+"w": "5",
+"t": "Cloud security: challenges, identity and access management, encryption and key management",
+"k": "theoretical",
+"id": "7ad57122feca",
+"x": "cd7a731422a6"
+},
+{
+"w": "5",
+"t": "Cloud Database Management",
+"k": "practical",
+"id": "a69269aea8a2",
+"x": "1cbe4db236d3"
+},
+{
+"w": "6",
+"t": "Identity and Access Management and Cloud Security",
+"k": "practical",
+"id": "2a292d2e3be0",
+"x": "f238d31dc8e9"
+},
+{
+"w": "6",
+"t": "Cloud platforms: AWS, Microsoft Azure and Google Cloud; deploying applications",
+"k": "theoretical",
+"id": "c90de2ddc4c6",
+"x": "b14ddff4c621"
+},
+{
+"w": "7",
+"t": "Deploying a Scalable Web Application",
+"k": "practical",
+"id": "92dc80354e7c",
+"x": "3f27642e6f9d"
+},
+{
+"w": "8",
+"t": "Containers in the Cloud and Orchestration",
+"k": "practical",
+"id": "21330d7dd8ff",
+"x": "04c137a13135"
+},
+{
+"w": "8",
+"t": "Serverless computing and event-driven architectures",
+"k": "theoretical",
+"id": "4697151599f2",
+"x": "299aec35540f"
+},
+{
+"w": "9",
+"t": "Monitoring, Cost Management and Infrastructure as Code",
+"k": "practical",
+"id": "51786872fc2b",
+"x": "b8e03f4d78fc"
+},
+{
+"w": "9",
+"t": "Cloud databases: relational and NoSQL services",
+"k": "theoretical",
+"id": "902609c89870",
+"x": "278340298bff"
+},
+{
+"w": "10",
+"t": "Cloud Migration Project",
+"k": "practical",
+"id": "a8008a082355",
+"x": "4c8b47b2ae03"
+},
+{
+"w": "10",
+"t": "Containers in the cloud and orchestration with Kubernetes",
+"k": "theoretical",
+"id": "e8cf5159b67f",
+"x": "abc7f08f7a48"
+},
+{
+"w": "11",
+"t": "Monitoring, logging and cost management",
+"k": "theoretical",
+"id": "30b6d4fe5e5c",
+"x": "c651b66a737c"
+},
+{
+"w": "12",
+"t": "Infrastructure as code and automation",
+"k": "theoretical",
+"id": "4d95b2783e8d",
+"x": "33b42f4f3e45"
+},
+{
+"w": "13",
+"t": "Cloud migration and management strategies",
+"k": "theoretical",
+"id": "9ec6792c290d",
+"x": "3ee621a68f25"
+},
+{
+"w": "14",
+"t": "Emerging trends: edge computing, AI services, green cloud",
+"k": "theoretical",
+"id": "01e90cefb426",
+"x": "4c4a693786b1"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a67aae43b60e",
+"x": "b0fd4c53e3ed"
+}
+]
+},
+{
+"name": "Computer Protocols 2",
+"nameEn": "Computer Protocols2",
+"code": "AHU14173",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"oid": "420fd934-f1e6-53c5-a637-4bf798f4f023",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmws4bm2ocbtp&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "DHCP and DNS Protocols",
+"k": "practical",
+"id": "8451a7eda583",
+"x": "848155f1e3d8"
+},
+{
+"w": "1",
+"t": "Application-layer protocols: host configuration with DHCP",
+"k": "theoretical",
+"id": "ac68e0cb0c95",
+"x": "fd2b85cf732a"
+},
+{
+"w": "2",
+"t": "Domain Name System (DNS)",
+"k": "theoretical",
+"id": "0f9fdb1a2e09",
+"x": "76d27a852ef1"
+},
+{
+"w": "2",
+"t": "Remote Login (TELNET, SSH) and File Transfer (FTP, TFTP)",
+"k": "practical",
+"id": "c42ac42167b5",
+"x": "99f2ccc68458"
+},
+{
+"w": "3",
+"t": "World Wide Web and HTTP",
+"k": "practical",
+"id": "84d47e9511c2",
+"x": "fc01a3651c13"
+},
+{
+"w": "3",
+"t": "Remote login: TELNET and SSH",
+"k": "theoretical",
+"id": "dea68b34df24",
+"x": "b5962777e171"
+},
+{
+"w": "4",
+"t": "Electronic Mail: SMTP, POP3 and IMAP",
+"k": "practical",
+"id": "6cfc9cbd116e",
+"x": "7f32306ea747"
+},
+{
+"w": "4",
+"t": "File transfer: FTP and TFTP",
+"k": "theoretical",
+"id": "866a5361dfc4",
+"x": "0a6075593f8e"
+},
+{
+"w": "5",
+"t": "World Wide Web and HTTP",
+"k": "theoretical",
+"id": "a89e9cacad9b",
+"x": "e09ab4e7384d"
+},
+{
+"w": "5",
+"t": "SNMP Network Management and the Point-to-Point Protocol",
+"k": "practical",
+"id": "de1e19467708",
+"x": "c874925cf5a0"
+},
+{
+"w": "6",
+"t": "Ethernet and LLC",
+"k": "practical",
+"id": "062e25f3f6a2",
+"x": "0633a5a0adbe"
+},
+{
+"w": "6",
+"t": "Electronic mail: SMTP, POP, IMAP and MIME",
+"k": "theoretical",
+"id": "5e6190020156",
+"x": "8f3827a5d8cf"
+},
+{
+"w": "7",
+"t": "Bluetooth Protocol Stack",
+"k": "practical",
+"id": "8d9efe38eaee",
+"x": "3af49fbcee4c"
+},
+{
+"w": "8",
+"t": "IEEE 802.1 1 and IEEE 802.3 in Practice",
+"k": "practical",
+"id": "91e5fa28c2f2",
+"x": "8aa3b07dac21"
+},
+{
+"w": "8",
+"t": "Network management: SNMP",
+"k": "theoretical",
+"id": "dbce253c06e6",
+"x": "23032520db84"
+},
+{
+"w": "9",
+"t": "Data-link protocols: logical link control (LLC); point-to-point protocol (PPP)",
+"k": "theoretical",
+"id": "62f4a70cbbf6",
+"x": "307a61dcf624"
+},
+{
+"w": "9",
+"t": "IPv6 and ICMP",
+"k": "practical",
+"id": "7baccd59aecc",
+"x": "f3374b3eecc7"
+},
+{
+"w": "10",
+"t": "Security Protocols: IPsec, TLS and Firewalls",
+"k": "practical",
+"id": "681826d564c9",
+"x": "9a40056c9db1"
+},
+{
+"w": "10",
+"t": "Physical-layer protocols: Ethernet",
+"k": "theoretical",
+"id": "77ea4b54c733",
+"x": "e1732bebc57c"
+},
+{
+"w": "11",
+"t": "Bluetooth, PON, OTN and DSL",
+"k": "theoretical",
+"id": "4297ab01a0d9",
+"x": "02bea9c5eff2"
+},
+{
+"w": "12",
+"t": "IEEE 802.1 1 and IEEE 802.3",
+"k": "theoretical",
+"id": "38417b5d37c8",
+"x": "83015c9b4eea"
+},
+{
+"w": "13",
+"t": "Next-generation protocols: IPv6 and ICMPv4/ICMPv6",
+"k": "theoretical",
+"id": "be1db1a99f83",
+"x": "09d979f820de"
+},
+{
+"w": "14",
+"t": "Internet security: network-, transport- and application-layer security",
+"k": "theoretical",
+"id": "abc17422d4aa",
+"x": "56d663b8754e"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c1602ab473f0",
+"x": "0ac7e94d8de1"
+}
+]
+},
+{
+"name": "Multimedia Computing",
+"nameEn": "Multimedia Computing",
+"code": "AHU14175",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"oid": "6c578aff-cd28-5ed6-a0b0-3df3a2a2e00a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqj38b8ewse&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "What is multimedia? Applications using text, images, graphics, animation, video and sound .",
+"k": "theoretical",
+"id": "92fcc4cdbeac",
+"x": "91b85fe93433"
+},
+{
+"w": "1",
+"t": "Hypertext and Hypermedia Application .",
+"k": "practical",
+"id": "d7128a570a24",
+"x": "b06c7dfe17c1"
+},
+{
+"w": "2",
+"t": "MATLAB for Multimedia and Image Processing Basics",
+"k": "practical",
+"id": "87409d7e9ccd",
+"x": "77b16ba32464"
+},
+{
+"w": "2",
+"t": "Hypermedia and hypertext: definitions and applications; HTTP, URI, HTML and XML",
+"k": "theoretical",
+"id": "8ebf90045bca",
+"x": "46fdcbd17789"
+},
+{
+"w": "3",
+"t": "Image Conversion.",
+"k": "practical",
+"id": "1e92d5b793c9",
+"x": "b953d48a0556"
+},
+{
+"w": "3",
+"t": "Graphics and image data representations; popular file formats",
+"k": "theoretical",
+"id": "ed7feafca436",
+"x": "669f68d880c8"
+},
+{
+"w": "4",
+"t": "Image digitisation: sampling and quantisation of f(x,y)",
+"k": "theoretical",
+"id": "5066787183bf",
+"x": "2f704323a676"
+},
+{
+"w": "4",
+"t": "Rotating and Cropping Images",
+"k": "practical",
+"id": "f66c3597e835",
+"x": "1f861dd3880e"
+},
+{
+"w": "5",
+"t": "Image algebra: arithmetic and logical operations on images",
+"k": "theoretical",
+"id": "be188d1760bd",
+"x": "592f0bea013b"
+},
+{
+"w": "5",
+"t": "Separating Colour Channels.",
+"k": "practical",
+"id": "cb2fddc02544",
+"x": "91a7a17e906b"
+},
+{
+"w": "6",
+"t": "Image histogram: histogram modification and equalisation",
+"k": "theoretical",
+"id": "336f8179ed20",
+"x": "8d7f98723d0a"
+},
+{
+"w": "6",
+"t": "Arithmetic and Logical Operations on Images.",
+"k": "practical",
+"id": "6ea3f07642b9",
+"x": "f586f48e6ced"
+},
+{
+"w": "7",
+"t": "Histogram Equalisation and Frequency-Domain Filtering.",
+"k": "practical",
+"id": "c75f3834e954",
+"x": "555848de8b00"
+},
+{
+"w": "8",
+"t": "Spatial Filtering with imfilter: Average and Gaussian Filters",
+"k": "practical",
+"id": "f228aced4e26",
+"x": "df9e881db7c3"
+},
+{
+"w": "8",
+"t": "Image filtering techniques: spatial domain and frequency domain 4 Week 95 Week.",
+"k": "theoretical",
+"id": "ff2c2a66e5c2",
+"x": "d208eb31c713"
+},
+{
+"w": "9",
+"t": "Image segmentation: point, line and edge detection; region segmentation .",
+"k": "theoretical",
+"id": "4011391604fd",
+"x": "58dc479bab90"
+},
+{
+"w": "9",
+"t": "Image Segmentation .",
+"k": "practical",
+"id": "c1adeb970f29",
+"x": "7cdb110be922"
+},
+{
+"w": "10",
+"t": "Lossless compression: run-length, Huffman, Shannon-Fano, arithmetic and LZW coding",
+"k": "theoretical",
+"id": "ed9f18bbe708",
+"x": "14369a101fb7"
+},
+{
+"w": "10",
+"t": "Compression of Images and Audio; Mini Project.",
+"k": "practical",
+"id": "ef69bb6c5b0e",
+"x": "e5bc8d7c9e8e"
+},
+{
+"w": "11",
+"t": "Lossy compression: distortion measures, transform coding, JPEG",
+"k": "theoretical",
+"id": "57e5649caec7",
+"x": "460da5893bbd"
+},
+{
+"w": "12",
+"t": "Fundamental concepts in video: analogue and digital video, frame rates, colour sub-sampling .",
+"k": "theoretical",
+"id": "ebdb35cf7e4c",
+"x": "d9e171e4de74"
+},
+{
+"w": "13",
+"t": "Video compression: motion compensation, MPEG and H.264/HEVC basics.",
+"k": "theoretical",
+"id": "2284ad4f3648",
+"x": "a77306580535"
+},
+{
+"w": "14",
+"t": "Sound and audio basics: digitisation of sound, MIDI, audio compression (MP3, AAC)",
+"k": "theoretical",
+"id": "7f741b48af48",
+"x": "83e859dc8364"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2091942b8d82",
+"x": "dd76fb9384a7"
+}
+]
+},
+{
+"name": "Wireless Communication",
+"nameEn": "Wireless Communication",
+"code": "AHU14171",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"oid": "13ed6e1e-50f5-55fc-9513-e0cbfd08a710",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwvowqchxs61&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "MATLAB for Wireless Propagation Studies",
+"k": "practical",
+"id": "82bc9946dbc3",
+"x": "af27af1c3b4d"
+},
+{
+"w": "1",
+"t": "Evolution of mobile communication; mobile radio around the world; 2G, 3G, 4G and 5G",
+"k": "theoretical",
+"id": "a2064e8006f6",
+"x": "7ae089501597"
+},
+{
+"w": "2",
+"t": "The cellular concept: cellular systems and hexagonal cell geometry",
+"k": "theoretical",
+"id": "da47e89ecf6b",
+"x": "fa77f7c77955"
+},
+{
+"w": "2",
+"t": "Free-Space Path-Loss Model",
+"k": "practical",
+"id": "dc3e0b606763",
+"x": "0cef4e54ae8e"
+},
+{
+"w": "3",
+"t": "Frequency reuse and cell splitting",
+"k": "theoretical",
+"id": "7b8033251aa0",
+"x": "0501ad6053a8"
+},
+{
+"w": "3",
+"t": "Empirical Path-Loss Models: ITU-R (CCIR) and Okumura-Hata",
+"k": "practical",
+"id": "e124cf0f69e6",
+"x": "016a9a6f9ca6"
+},
+{
+"w": "4",
+"t": "Comparison of Path-Loss Models",
+"k": "practical",
+"id": "82c5008a44a7",
+"x": "7c96712adfff"
+},
+{
+"w": "4",
+"t": "Co-channel interference and S/I ratio; handoff strategies",
+"k": "theoretical",
+"id": "9c1ef5458629",
+"x": "3ebe1792a3ba"
+},
+{
+"w": "5",
+"t": "Rayleigh and Rician Fading Distributions",
+"k": "practical",
+"id": "7c4167ff41de",
+"x": "7e1e62b2a4cb"
+},
+{
+"w": "5",
+"t": "Traffic engineering: trunking and grade of service, Erlang B",
+"k": "theoretical",
+"id": "ddd9ae562017",
+"x": "72a4b242358e"
+},
+{
+"w": "6",
+"t": "Path-loss models: free-space propagation",
+"k": "theoretical",
+"id": "2d85b38a3caa",
+"x": "ccbc83025ba2"
+},
+{
+"w": "6",
+"t": "DS-CDMA Simulation",
+"k": "practical",
+"id": "707d4881ff54",
+"x": "14815edc0eae"
+},
+{
+"w": "7",
+"t": "Bluetooth with Arduino (HC-06) and an Android App",
+"k": "practical",
+"id": "f56d6fffafa3",
+"x": "70a58e00adb4"
+},
+{
+"w": "8",
+"t": "Reflection and the two-ray ground model; empirical models (Hata, ITU-R)",
+"k": "theoretical",
+"id": "677c467e3a36",
+"x": "5489db1ddb18"
+},
+{
+"w": "8",
+"t": "ZigBee with XBee Modules1",
+"k": "practical",
+"id": "fd57840185c5",
+"x": "6cfefe63c59a"
+},
+{
+"w": "9",
+"t": "ZigBee with XBee Modules2",
+"k": "practical",
+"id": "6a7926655502",
+"x": "0c814359b489"
+},
+{
+"w": "9",
+"t": "LOS and NLOS systems; Rayleigh and Rician fading distributions",
+"k": "theoretical",
+"id": "824c5d011948",
+"x": "21e8fb327a13"
+},
+{
+"w": "10",
+"t": "Link Budget of a Cellular or Point-to-Point Link",
+"k": "practical",
+"id": "ed3802daaca4",
+"x": "07d5f02e1fd6"
+},
+{
+"w": "10",
+"t": "Multiple-access techniques: TDMA, FDMA, CDMA",
+"k": "theoretical",
+"id": "f38ebec39e4f",
+"x": "b63fc38f92ac"
+},
+{
+"w": "11",
+"t": "Mobile handoff strategies",
+"k": "theoretical",
+"id": "36d216649c68",
+"x": "418aa90b6cb6"
+},
+{
+"w": "12",
+"t": "Mobile call and data rerouting strategies",
+"k": "theoretical",
+"id": "7c1a49f21486",
+"x": "7fe0677b9bba"
+},
+{
+"w": "13",
+"t": "The GSM system: architecture, channels and call flow",
+"k": "theoretical",
+"id": "a91c6aa96cfa",
+"x": "8e5ea73ea490"
+},
+{
+"w": "14",
+"t": "Recent trends: Wi-Fi, Bluetooth and ZigBee",
+"k": "theoretical",
+"id": "a63491f3c78f",
+"x": "f9c2d8e6e14c"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "4562e828f129",
+"x": "e1a76bb20ccc"
 }
 ]
 }

@@ -1,0 +1,5528 @@
+{
+"id": "d4ebecb698",
+"alias": [
+"1a4d827b4c"
+],
+"university": "كلية الحدباء الجامعة",
+"college": "College of Technical Engineering",
+"department": "Department of Medical Equipment Technology Engineering",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Direct Current Circuit Analysis",
+"nameEn": "Direct Current Circuit Analysis",
+"code": "AHU14301",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "bc0fc5ed-3644-5a65-88bd-a86245418421",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv0umlkmr1kt&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Symbols and abbreviations. Resistor types, and how to read resistors values. Resistor values according to different series.",
+"k": "theoretical",
+"id": "91038d8bf82c",
+"x": "429c46c9d7c5"
+},
+{
+"w": "1",
+"t": "Basic Information (types of, and how to use the multi-meters. Method of writing the reports).",
+"k": "practical",
+"id": "c333f66f49af",
+"x": "ee443d8e6b58"
+},
+{
+"w": "2",
+"t": "Voltage, current, charge, and power. Independent voltage and current sources. Dependent four types of voltage and current sources. Network and circuit definitions. Ohm’s law.",
+"k": "theoretical",
+"id": "64df479ccca2",
+"x": "56addb6ce898"
+},
+{
+"w": "2",
+"t": "Basic Information (types of, and how to use the multi-meters. Method of writing the reports).",
+"k": "practical",
+"id": "7e7c8ce17ad0",
+"x": "ea0ee3c9bb63"
+},
+{
+"w": "3",
+"t": "Reading the resistors by color code. Ohm’s law. Series and parallel connection. Effect of temperature on resistor value.",
+"k": "practical",
+"id": "280be3b483be",
+"x": "5726d5908485"
+},
+{
+"w": "3",
+"t": "Power absorption. Resistivity and Conductivity. Effect of heat on resistance value",
+"k": "theoretical",
+"id": "796bf7d4241e",
+"x": "7e59d6ddf8b1"
+},
+{
+"w": "4",
+"t": "Reading the resistors by color code. Ohm’s law. Series and parallel connection. Effect of temperature on resistor value.",
+"k": "practical",
+"id": "0bad27e52abd",
+"x": "b6b879c54633"
+},
+{
+"w": "4",
+"t": "Series and parallel resistor connections. Delta-Wye and Wye-Delta transformations.",
+"k": "theoretical",
+"id": "2b8057f4c6b6",
+"x": "557178ce110d"
+},
+{
+"w": "5",
+"t": "Electrical circuit elements, nodes, paths, loops, and branches. Kirchhoff's Current Law (KCL).",
+"k": "theoretical",
+"id": "251d65ea5f76",
+"x": "209849ec8a9b"
+},
+{
+"w": "5",
+"t": "Kirchhoff's Voltage Law (KVL), series and parallel connected sources, and basic circuit analysis.",
+"k": "practical",
+"id": "aebb09a69cd8",
+"x": "090d72e049a2"
+},
+{
+"w": "6",
+"t": "Kirchhoff's Voltage Law (KVL), series and parallel connected sources, and basic circuit analysis.",
+"k": "theoretical",
+"id": "b7ca92e2d6e4",
+"x": "f0fb8d909d36"
+},
+{
+"w": "6",
+"t": "Delta-Wye conversion.",
+"k": "practical",
+"id": "d33e6cf85b61",
+"x": "e137747abbcc"
+},
+{
+"w": "7",
+"t": "Super position theorem",
+"k": "practical",
+"id": "3ca926ffb17e",
+"x": "b09aa09272e1"
+},
+{
+"w": "8",
+"t": "Super position theorem",
+"k": "practical",
+"id": "d24ad6939edd",
+"x": "23daee3440fb"
+},
+{
+"w": "8",
+"t": "Single-loop and single-node-pair circuits. Series and parallel connected sources and resistors.",
+"k": "theoretical",
+"id": "f3424d5dba07",
+"x": "2fc63581b8ac"
+},
+{
+"w": "9",
+"t": "Thevenin’s equivalent circuit.",
+"k": "practical",
+"id": "53e86d8b4c23",
+"x": "2bcc9c7ecdf8"
+},
+{
+"w": "9",
+"t": "Voltage and current division. Nodal analysis, the super node, mesh analysis, the super mesh and, comparison between nodal and mesh analysis",
+"k": "theoretical",
+"id": "e8a43ba6fe96",
+"x": "0d33ec293891"
+},
+{
+"w": "10",
+"t": "Thevenin’s equivalent circuit.",
+"k": "practical",
+"id": "5794e3ce2986",
+"x": "342ed3cb9898"
+},
+{
+"w": "10",
+"t": "Linearity and superposition and, source transformation.",
+"k": "theoretical",
+"id": "a4374a52fa85",
+"x": "aac5ceabfcc6"
+},
+{
+"w": "11",
+"t": "Source transformation and applications in DC circuit analysis.",
+"k": "theoretical",
+"id": "72e2019c4d4e",
+"x": "2d5c5f5e078e"
+},
+{
+"w": "12",
+"t": "Thevenin’s equivalent circuit.",
+"k": "theoretical",
+"id": "36ae0109eea9",
+"x": "365892b1612d"
+},
+{
+"w": "13",
+"t": "Norton’s equivalent circuit.",
+"k": "theoretical",
+"id": "626802a1df51",
+"x": "2bd43b92de54"
+},
+{
+"w": "14",
+"t": "Maximum Power Transfer Theorem.",
+"k": "theoretical",
+"id": "3919d4c84546",
+"x": "6aea5d29ab7d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "eb3ff9a80335",
+"x": "24a7508991ac"
+}
+]
+},
+{
+"name": "Engineering drawing",
+"nameEn": "Engineering drawing",
+"code": "AHU14304",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "24eab8d0-fadb-5ec4-a888-de249257e892",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzx9hta484z&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "'-Get a quick introduction to AutoCAD -Drawing Setup in AutoCAD -Use precision drawing tools such as Grid, Object Snap, and Limits to create accurate measurements in drawings.",
+"k": "theoretical",
+"id": "2cb068a6af9d",
+"x": "680e50b747ef"
+},
+{
+"w": "1",
+"t": "Getting Started with AutoCAD",
+"k": "practical",
+"id": "8d2b6f9ef473",
+"x": "5c59e4140bd5"
+},
+{
+"w": "2",
+"t": "Coordinate method (Direct distance method, Absolute coordinate, Relative coordinate, Polar coordinate)",
+"k": "theoretical",
+"id": "62f63998820b",
+"x": "b9a44c6efac5"
+},
+{
+"w": "2",
+"t": "Basic Draw Commands",
+"k": "practical",
+"id": "85e02317193f",
+"x": "541737904846"
+},
+{
+"w": "3",
+"t": "Drawing Precision in AutoCAD",
+"k": "practical",
+"id": "091e56f4fdb5",
+"x": "d65b5b584d8b"
+},
+{
+"w": "3",
+"t": "Draw menu (line, poly line, polygon, rectangle).",
+"k": "theoretical",
+"id": "dc35a3199883",
+"x": "ce09b97d74ab"
+},
+{
+"w": "4",
+"t": "Modify commands",
+"k": "practical",
+"id": "01bf7cbd27b1",
+"x": "94ffe5dc629b"
+},
+{
+"w": "4",
+"t": "Drawing objects of Pentagonal, hexagonal and octagonal shapes",
+"k": "theoretical",
+"id": "3f39b7467c91",
+"x": "5652ba949078"
+},
+{
+"w": "5",
+"t": "Draw menu ( arc, circle, ellipse, point and text).",
+"k": "theoretical",
+"id": "7d137f9ca800",
+"x": "3699786ee836"
+},
+{
+"w": "5",
+"t": "Advanced Draw Commands",
+"k": "practical",
+"id": "be95fb76a0d7",
+"x": "d19513299023"
+},
+{
+"w": "6",
+"t": "Advanced Modify Commands",
+"k": "practical",
+"id": "45ab5c363128",
+"x": "d94600a611fb"
+},
+{
+"w": "6",
+"t": "Draw several shapes containing circles and texts ,Modify menu (erase, copy, mirror, move offset, )",
+"k": "theoretical",
+"id": "a44ca09615e9",
+"x": "d1061fe7d127"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "59a6adda0135",
+"x": "5518f395a605"
+},
+{
+"w": "7",
+"t": "Creating More Complex Objects",
+"k": "practical",
+"id": "bbb8135fd8a4",
+"x": "72804768462f"
+},
+{
+"w": "8",
+"t": "Modify menu (rotate, trim, extend, explode)",
+"k": "theoretical",
+"id": "0a0366c6f2f2",
+"x": "97332e1da0bd"
+},
+{
+"w": "8",
+"t": "Adding Dimensions",
+"k": "practical",
+"id": "4d3ea82656ce",
+"x": "7d0a67dd895b"
+},
+{
+"w": "9",
+"t": "Hatching / Text",
+"k": "practical",
+"id": "7541e7c5b80b",
+"x": "fa9a17e7efde"
+},
+{
+"w": "9",
+"t": "Properties and Layers in AutoCAD and dimension",
+"k": "theoretical",
+"id": "80d9d8b2a3c3",
+"x": "0254dc74d7ea"
+},
+{
+"w": "10",
+"t": "Setting Up a Layout",
+"k": "practical",
+"id": "7e39245e436f",
+"x": "5819977677a6"
+},
+{
+"w": "10",
+"t": "Orthographic projection",
+"k": "theoretical",
+"id": "d479a83c7683",
+"x": "4c22caa28c43"
+},
+{
+"w": "11",
+"t": "Draw the three projection(front, side and top) of some shapes",
+"k": "theoretical",
+"id": "882fff62a352",
+"x": "f12e56c9b28d"
+},
+{
+"w": "12",
+"t": "Basics of drawing stereoscopic shapes",
+"k": "theoretical",
+"id": "13196b4e175a",
+"x": "0a347f005edb"
+},
+{
+"w": "13",
+"t": "Draw stereoscopic shape",
+"k": "theoretical",
+"id": "52d72b5fd9d6",
+"x": "f34f31620641"
+},
+{
+"w": "14",
+"t": "Printing the graphic",
+"k": "theoretical",
+"id": "cae624d8edd0",
+"x": "fd89aa2d93a4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "ade6f3681008",
+"x": "fa2567000a28"
+}
+]
+},
+{
+"name": "Alternating Current Circuit Analysis",
+"nameEn": "Alternating Current Circuit Analysis",
+"code": "AHU14311",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "cbacdbe8-2ae2-5861-945b-0f1dd9bcbf3b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwu4fj7jambc&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "The Oscilloscope: Block Diagram and Operation",
+"k": "practical",
+"id": "223c095b3e48",
+"x": "ce6fb5b8e3d1"
+},
+{
+"w": "1",
+"t": "Capacitors: construction, integral voltage-current relationship, stored energy",
+"k": "theoretical",
+"id": "699941af8513",
+"x": "4f97fc0c6751"
+},
+{
+"w": "2",
+"t": "Measuring DC, AC, Average and RMS Values with the Oscilloscope",
+"k": "practical",
+"id": "48fdaf8addaf",
+"x": "61a47512a9d9"
+},
+{
+"w": "2",
+"t": "Inductors: construction, integral voltage-current relationship, stored energy",
+"k": "theoretical",
+"id": "a2fefc6ffc9c",
+"x": "23b3225ec047"
+},
+{
+"w": "3",
+"t": "Series and parallel combinations of capacitors and inductors; linearity and duality",
+"k": "theoretical",
+"id": "0e8c5a1bae2d",
+"x": "74d5fdd36e9d"
+},
+{
+"w": "3",
+"t": "Time Constant of an RC Circuit",
+"k": "practical",
+"id": "f04395f68f48",
+"x": "4e44e2f3b38f"
+},
+{
+"w": "4",
+"t": "Time Constant of an RL Circuit",
+"k": "practical",
+"id": "d2651c406e6c",
+"x": "006c1f67b5a2"
+},
+{
+"w": "4",
+"t": "Unit-step and rectangular pulse functions; driven RC and RL circuits; natural and forced responses",
+"k": "theoretical",
+"id": "d747c4920dfa",
+"x": "7c57764bcb31"
+},
+{
+"w": "5",
+"t": "The series and parallel RLC circuit: overdamped, critically damped and underdamped responses",
+"k": "theoretical",
+"id": "4e16f6248497",
+"x": "2897f5cfb6ed"
+},
+{
+"w": "5",
+"t": "Step Response of a Series RLC Circuit",
+"k": "practical",
+"id": "6d98ec112f45",
+"x": "a0720bb17d08"
+},
+{
+"w": "6",
+"t": "Sinusoidal Response of an RC Circuit and its Phasor Diagram",
+"k": "practical",
+"id": "261a66e78447",
+"x": "873713f6de68"
+},
+{
+"w": "6",
+"t": "Electromagnetics: magnetic field, flux, magnetomotive force, permeability and reluctance",
+"k": "theoretical",
+"id": "6442cfd2b012",
+"x": "55851041c585"
+},
+{
+"w": "7",
+"t": "Sinusoidal Response of an RL Circuit and its Phasor Diagram",
+"k": "practical",
+"id": "03bd9aaa9c6c",
+"x": "0ea654109432"
+},
+{
+"w": "8",
+"t": "Magnetic circuits and their analogy with electric circuits; series and parallel magnetic circuits",
+"k": "theoretical",
+"id": "6a70ece423dc",
+"x": "090d825013f6"
+},
+{
+"w": "8",
+"t": "Series RLC Circuit: Resonance, Phasor Diagram and Power Triangle",
+"k": "practical",
+"id": "b4a9c8cafccb",
+"x": "80efae1c184e"
+},
+{
+"w": "9",
+"t": "Balanced Three-Phase Loads (Star and Delta)",
+"k": "practical",
+"id": "1251cda0d9df",
+"x": "235af52df79f"
+},
+{
+"w": "9",
+"t": "Generation of alternating current; the sinusoidal waveform, frequency, phase and phasor representation",
+"k": "theoretical",
+"id": "6ee9a71b327d",
+"x": "a33fc559a06b"
+},
+{
+"w": "10",
+"t": "Unbalanced Three-Phase Loads and Neutral Current",
+"k": "practical",
+"id": "7c965be52dae",
+"x": "3c8ff72cf35c"
+},
+{
+"w": "10",
+"t": "Average and effective (RMS) values of current and voltage; impedance and admittance",
+"k": "theoretical",
+"id": "990bde96837d",
+"x": "98fecb2e5e14"
+},
+{
+"w": "11",
+"t": "Instantaneous power, average (active) power, reactive and apparent power, power triangle and power factor",
+"k": "theoretical",
+"id": "903ea6878202",
+"x": "d4473724008b"
+},
+{
+"w": "12",
+"t": "Poly-phase systems: generation of three-phase voltages, star and delta connections, line and phase quantities",
+"k": "theoretical",
+"id": "393f57a86000",
+"x": "faba9241a0be"
+},
+{
+"w": "13",
+"t": "Power in balanced three-phase circuits and its measurement",
+"k": "theoretical",
+"id": "1ea05ebcf65b",
+"x": "2fed4a959b23"
+},
+{
+"w": "14",
+"t": "Unbalanced star and delta loads, neutral current; the rotating magnetic field",
+"k": "theoretical",
+"id": "f1cbbe6c3cb9",
+"x": "f0fea4f98519"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "58bda35ff3a5",
+"x": "32ebbb22f180"
+}
+]
+},
+{
+"name": "Computer",
+"nameEn": "Computer",
+"code": "MHE00005",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "2a15b9ec-ebdf-545a-aebe-abf16b85318d",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtpbqwzdwno&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU.",
+"k": "theoretical",
+"id": "af95f68fc012",
+"x": "20b60f76587c"
+},
+{
+"w": "1",
+"t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
+"k": "practical",
+"id": "be4ad874961f",
+"x": "93c2b167f4ab"
+},
+{
+"w": "2",
+"t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
+"k": "theoretical",
+"id": "2bb74673eb49",
+"x": "10ed38ebdde0"
+},
+{
+"w": "2",
+"t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
+"k": "practical",
+"id": "c8151324ec74",
+"x": "e9aa66f12a1f"
+},
+{
+"w": "3",
+"t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
+"k": "theoretical",
+"id": "d84eeb527cf4",
+"x": "12d8c1a56875"
+},
+{
+"w": "3",
+"t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
+"k": "practical",
+"id": "f15c3e4d3ab3",
+"x": "b1de9de138d8"
+},
+{
+"w": "4",
+"t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
+"k": "practical",
+"id": "665375c5b590",
+"x": "37870fbfd7f3"
+},
+{
+"w": "4",
+"t": "Operating System and Graphical User Interface GUI: Operating System; Basics of Common Operating Systems; The User Interface; Using Mouse Techniques.",
+"k": "theoretical",
+"id": "f391513b7c6a",
+"x": "db9c0579d966"
+},
+{
+"w": "5",
+"t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
+"k": "practical",
+"id": "4039d4e4221a",
+"x": "957116ca7123"
+},
+{
+"w": "5",
+"t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
+"k": "theoretical",
+"id": "8127512396d2",
+"x": "785ad81c674a"
+},
+{
+"w": "6",
+"t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
+"k": "practical",
+"id": "1c084e46c3b4",
+"x": "b57af1bb9f0f"
+},
+{
+"w": "6",
+"t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
+"k": "theoretical",
+"id": "67e4ec6decf4",
+"x": "74b24d3c7a12"
+},
+{
+"w": "7",
+"t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
+"k": "practical",
+"id": "69ee8d1c7871",
+"x": "aa97ad80cd91"
+},
+{
+"w": "8",
+"t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
+"k": "theoretical",
+"id": "3a47ed7ef3af",
+"x": "c0ed6f64f2ce"
+},
+{
+"w": "8",
+"t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
+"k": "practical",
+"id": "739f43955b73",
+"x": "1fa88b27c906"
+},
+{
+"w": "9",
+"t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
+"k": "theoretical",
+"id": "4599466030c6",
+"x": "e86e03e7bc40"
+},
+{
+"w": "9",
+"t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
+"k": "practical",
+"id": "50757f04c422",
+"x": "71a250869ea8"
+},
+{
+"w": "10",
+"t": "Google Forms: Creating online surveys and quizzes and collecting responses.",
+"k": "practical",
+"id": "5dceea777894",
+"x": "620a47b1e007"
+},
+{
+"w": "10",
+"t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
+"k": "theoretical",
+"id": "fd2a5b1467f0",
+"x": "5ffc530fdb89"
+},
+{
+"w": "11",
+"t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
+"k": "theoretical",
+"id": "4c8159662429",
+"x": "3f19cfcf0719"
+},
+{
+"w": "12",
+"t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
+"k": "theoretical",
+"id": "72df338fb8ff",
+"x": "c32bdd69f4bd"
+},
+{
+"w": "13",
+"t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
+"k": "theoretical",
+"id": "5be4bf5864e3",
+"x": "97337e9a9626"
+},
+{
+"w": "14",
+"t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
+"k": "theoretical",
+"id": "be43b7879ea3",
+"x": "6861abc1d277"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f049dba14f9f",
+"x": "204d0bb8a00a"
+}
+]
+},
+{
+"name": "Medical Physics",
+"nameEn": "Medical Physics",
+"code": "AHU14313",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "67d39304-7ce6-5fac-afeb-84a5149deaae",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwssq6xbkjf0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Repressure in the body: blood, eye, skull, bladder and gastrointestinal pressures and their measurement",
+"k": "theoretical",
+"id": "67d8f76b464a",
+"x": "608005636829"
+},
+{
+"w": "1",
+"t": "Ohm's law",
+"k": "practical",
+"id": "76bcad63b593",
+"x": "da23ec8de0f6"
+},
+{
+"w": "2",
+"t": "Ohm's law",
+"k": "practical",
+"id": "7ea6c8a3990b",
+"x": "1da3e5fbf667"
+},
+{
+"w": "2",
+"t": "Fluid dynamics of blood: viscosity, laminar and turbulent flow, Poiseuille's law, Bernoulli's equation, Reynolds number",
+"k": "theoretical",
+"id": "8f88e5d60148",
+"x": "5120ea270c26"
+},
+{
+"w": "3",
+"t": "Physics of the cardiovascular system: the heart as a pump, work and power of the heart, blood-pressure measurement",
+"k": "theoretical",
+"id": "770ba1633d2f",
+"x": "ce2866e159a5"
+},
+{
+"w": "3",
+"t": "Wheatstone Bridge",
+"k": "practical",
+"id": "ecbd6acc61a1",
+"x": "180888b90ae6"
+},
+{
+"w": "4",
+"t": "Wheatstone Bridge",
+"k": "practical",
+"id": "7654f0a2b22a",
+"x": "7878ccbbafc1"
+},
+{
+"w": "4",
+"t": "Physics of the lungs and breathing: gas laws, alveolar pressure, compliance, surface tension and surfactant, airway resistance uses of heat (diathermy) and cold (cryosurgery)",
+"k": "theoretical",
+"id": "fc93f1b3819b",
+"x": "d3ccb455059b"
+},
+{
+"w": "5",
+"t": "Electricity in the body: the cell membrane, ion concentrations, Nernst and Goldman equations, resting membrane potential",
+"k": "theoretical",
+"id": "86ed00eb65d9",
+"x": "2970a633b690"
+},
+{
+"w": "5",
+"t": "Diffraction Angle of Laser Beam",
+"k": "practical",
+"id": "9675ca580dfd",
+"x": "5068a4249f3d"
+},
+{
+"w": "6",
+"t": "Action potential and nerve conduction: depolarisation and repolarisation, conduction velocity, myelination; electrical properties of tissue (resistance, capacitance, impedance",
+"k": "theoretical",
+"id": "1c1e8b54d35e",
+"x": "5649fda1c556"
+},
+{
+"w": "6",
+"t": "Diffraction Angle of Laser Beam",
+"k": "practical",
+"id": "9567668bc232",
+"x": "e10da96d3a8f"
+},
+{
+"w": "7",
+"t": "Graphical Method for determining the focal Length of the Convex Lens",
+"k": "practical",
+"id": "27295cfdb678",
+"x": "f864d068a255"
+},
+{
+"w": "8",
+"t": "Electrical safety: physiological effects of current, let-go and fibrillation thresholds, macroshock and microshock, leakage current, grounding and isolation",
+"k": "theoretical",
+"id": "c53724dbf41d",
+"x": "3dcb82f1fdb0"
+},
+{
+"w": "8",
+"t": "Graphical Method for determining the focal Length of the Convex Lens",
+"k": "practical",
+"id": "f3932573d69a",
+"x": "7ec47233cad4"
+},
+{
+"w": "9",
+"t": "Ultrasound physics: acoustic impedance, reflection, attenuation, piezoelectric transducers, pulse-echo and Doppler effect",
+"k": "theoretical",
+"id": "2b1539cba736",
+"x": "4c5e191f7c1d"
+},
+{
+"w": "9",
+"t": "Laser Diffractive from Single Slit or Fraunhofer Slit Diffraction",
+"k": "practical",
+"id": "e3c32280650d",
+"x": "da96bbef9587"
+},
+{
+"w": "10",
+"t": "Laser Diffractive from Single Slit or Fraunhofer Slit Diffraction",
+"k": "practical",
+"id": "7e8406c6e1bf",
+"x": "5131ddf6707c"
+},
+{
+"w": "10",
+"t": "Fibre optics and optical instruments: total internal reflection, numerical aperture, endoscopes, microscopes, pulse oximetry",
+"k": "theoretical",
+"id": "809f748fb65c",
+"x": "96fadedc693a"
+},
+{
+"w": "11",
+"t": "Physics of X-ray imaging: image formation, contrast, scatter and grids; principle of computed tomography",
+"k": "theoretical",
+"id": "5abbeb399d0c",
+"x": "e86b970ca092"
+},
+{
+"w": "12",
+"t": "Nuclear medicine physics: radionuclides and half-life, gamma camera principle; radiation dosimetry and dose units",
+"k": "theoretical",
+"id": "b78df65f1722",
+"x": "4b45c807b9c7"
+},
+{
+"w": "13",
+"t": "Magnetic resonance physics: nuclear spin, precession, Larmor frequency, T1 and T2 relaxation",
+"k": "theoretical",
+"id": "170f4e3da5cf",
+"x": "bba871133c0c"
+},
+{
+"w": "14",
+"t": "Physics of therapy: short-wave and microwave diathermy, therapeutic ultrasound, principles of radiotherapy",
+"k": "theoretical",
+"id": "271a31d35472",
+"x": "f9b2c7027ad6"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2ce294a6c558",
+"x": "0a8f85515854"
+}
+]
+},
+{
+"name": "الكيمياء",
+"nameEn": "Chemistry",
+"code": "AHU14314",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "034b477a-957a-5e84-ad6e-cbf0c5acedce",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwree4srhlle&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Safety",
+"k": "practical",
+"id": "32a807fd28eb",
+"x": "8b4b7f3c06cb"
+},
+{
+"w": "1",
+"t": "Introduction to analytical chemistry: qualitative and quantitative analysis, classical and instrumental techniques, steps of an analysis",
+"k": "theoretical",
+"id": "6d8dfb918d2e",
+"x": "8dab2af25be6"
+},
+{
+"w": "2",
+"t": "Laboratory Equipment and Glassware",
+"k": "practical",
+"id": "1eb1f2c9d6d5",
+"x": "f8646c0f6dd6"
+},
+{
+"w": "2",
+"t": "Expressing concentration: molarity, normality, formality, mole fraction, ppm, milliequivalents; dilution law",
+"k": "theoretical",
+"id": "d1fd209bfdfa",
+"x": "8952789b1ce1"
+},
+{
+"w": "3",
+"t": "Preparation of Molar Solutions from Concentrated Reagent Bottles",
+"k": "practical",
+"id": "7ab685a16aac",
+"x": "5d962a50f8a0"
+},
+{
+"w": "3",
+"t": "Electrolytes, acid-base theories, chemical equilibrium, ionisation of water, pH and p-functions",
+"k": "theoretical",
+"id": "f35a28b6231d",
+"x": "9db4abac404a"
+},
+{
+"w": "4",
+"t": "Volumetric analysis: principles, standard solutions (primary and secondary), classification of titrations",
+"k": "theoretical",
+"id": "545cf7924264",
+"x": "5e3781f6a063"
+},
+{
+"w": "4",
+"t": "Separation of a Mixture by Simple Distillation",
+"k": "practical",
+"id": "a14836ffe89d",
+"x": "61ef3cbb9c57"
+},
+{
+"w": "5",
+"t": "Fractional Distillation",
+"k": "practical",
+"id": "683b0cfccd99",
+"x": "b9da713adc97"
+},
+{
+"w": "5",
+"t": "End point and equivalence point, indicators; buffer solutions and the buffers of the blood",
+"k": "theoretical",
+"id": "8bd4a2d29a05",
+"x": "3bb13d77baa5"
+},
+{
+"w": "6",
+"t": "Gravimetric analysis: precipitation, steps, calculations and applications",
+"k": "theoretical",
+"id": "beccd27dcca3",
+"x": "f649901b66a5"
+},
+{
+"w": "6",
+"t": "Neutralisation: Acid-Base Titration",
+"k": "practical",
+"id": "e901c505aa03",
+"x": "d425e0a134ac"
+},
+{
+"w": "7",
+"t": "Precipitation Titration: Determination of Chloride (Mohr Method)",
+"k": "practical",
+"id": "788563aea685",
+"x": "8e613de8b7ab"
+},
+{
+"w": "8",
+"t": "Acid-Base Titration Using a pH Meter (Potentiometric Titration)",
+"k": "practical",
+"id": "6df5e81d3dbb",
+"x": "047034f76a53"
+},
+{
+"w": "8",
+"t": "Errors and treatment of analytical data: determinate and indeterminate errors, accuracy, precision, standard deviation, rejection of results",
+"k": "theoretical",
+"id": "d3377ffa59ca",
+"x": "dc5f5bb11b92"
+},
+{
+"w": "9",
+"t": "Thermodynamics: systems and processes, first law, work and heat, internal energy",
+"k": "theoretical",
+"id": "09db997e8d33",
+"x": "92a3b67597de"
+},
+{
+"w": "9",
+"t": "Conductometric Titration Using a Conductivity Meter",
+"k": "practical",
+"id": "334cfdd436a0",
+"x": "4e5300c5765e"
+},
+{
+"w": "10",
+"t": "Reversible and irreversible expansion, heat capacities, enthalpy, adiabatic processes",
+"k": "theoretical",
+"id": "4fa167d2ff9a",
+"x": "20af3ed54c53"
+},
+{
+"w": "10",
+"t": "Separation of Mixtures Using Thin-Layer Chromatography (TLC)",
+"k": "practical",
+"id": "e4335f700c0c",
+"x": "9e223dc554d0"
+},
+{
+"w": "11",
+"t": "Second law of thermodynamics: spontaneous processes, entropy and its applications",
+"k": "theoretical",
+"id": "90aaf571911c",
+"x": "01ec27134c18"
+},
+{
+"w": "12",
+"t": "Electrochemistry: electrochemical cells, types of electrodes, electromotive force, Nernst equation",
+"k": "theoretical",
+"id": "4a8284eac89b",
+"x": "7172984611c1"
+},
+{
+"w": "13",
+"t": "Batteries: primary and secondary cells, lithium-ion batteries in medical devices",
+"k": "theoretical",
+"id": "beb6c60fba8e",
+"x": "bf10829a54c4"
+},
+{
+"w": "14",
+"t": "Photochemistry: electromagnetic spectrum, absorption and emission, Beer Lambert law, components of a spectrophotometer",
+"k": "theoretical",
+"id": "af44e12d10a7",
+"x": "d17f467ee740"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "58aeb1a00e6b",
+"x": "0d35a59dec49"
+}
+]
+},
+{
+"name": "Anatomy and physiology",
+"nameEn": "Anatomy and physiology",
+"code": "AHU14325",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "99e3bb8d-cb00-5494-9532-50867df04ceb",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvf3ql18g92d&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Explain study of anatomy",
+"k": "theoretical",
+"id": "5f7a47cb4955",
+"x": "c86fe260fd5d"
+},
+{
+"w": "1",
+"t": "Anatomical Models & Dissection Software",
+"k": "practical",
+"id": "a125183e2bf4",
+"x": "96e4723fafa0"
+},
+{
+"w": "2",
+"t": "Bio-signal Acquisition Setup",
+"k": "practical",
+"id": "102113201e44",
+"x": "f6a2143ed944"
+},
+{
+"w": "2",
+"t": "Instruments using",
+"k": "theoretical",
+"id": "8d240ec50032",
+"x": "2a63ebc184fc"
+},
+{
+"w": "3",
+"t": "Tissue Stress-Strain Testing",
+"k": "practical",
+"id": "30c86d2d1456",
+"x": "839fd5d0966f"
+},
+{
+"w": "3",
+"t": "Bones and cartillage",
+"k": "theoretical",
+"id": "4daa06000d61",
+"x": "f1a330a2a06c"
+},
+{
+"w": "4",
+"t": "Muscular function",
+"k": "theoretical",
+"id": "04f65548f3de",
+"x": "9e7e0555f034"
+},
+{
+"w": "4",
+"t": "Surface EMG Measurement",
+"k": "practical",
+"id": "ffff8bc68a37",
+"x": "1715a5fd1a77"
+},
+{
+"w": "5",
+"t": "ECG & Blood Pressure",
+"k": "practical",
+"id": "28142c9d8645",
+"x": "27f1f93b19f8"
+},
+{
+"w": "5",
+"t": "Cardio circulatory importance",
+"k": "theoretical",
+"id": "32dba7d2a549",
+"x": "ee37672d23ae"
+},
+{
+"w": "6",
+"t": "Breathing oxygen level effect",
+"k": "theoretical",
+"id": "578fecbfff0c",
+"x": "6002bc34e4a8"
+},
+{
+"w": "6",
+"t": "Spirometry & Pulse Oximetry",
+"k": "practical",
+"id": "ca66b846b5d8",
+"x": "de6096a42a64"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "2544f76f4ad0",
+"x": "149cc7fd9237"
+},
+{
+"w": "7",
+"t": "EEG Rhythm Recording",
+"k": "practical",
+"id": "4c89ae9f99a6",
+"x": "f16d75bdce50"
+},
+{
+"w": "8",
+"t": "Nerve system function",
+"k": "theoretical",
+"id": "5442a7b79c19",
+"x": "88ef2c48970a"
+},
+{
+"w": "8",
+"t": "Membrane Bioimpedance Simulation",
+"k": "practical",
+"id": "fe84dabf686c",
+"x": "a73bc76853db"
+},
+{
+"w": "9",
+"t": "Organs of digestive system and functions",
+"k": "theoretical",
+"id": "8e4f0713ba3a",
+"x": "89ba4e3fcc4f"
+},
+{
+"w": "9",
+"t": "Electrode-Skin Impedance Analysis",
+"k": "practical",
+"id": "b60578ef5bee",
+"x": "61c29eada8ba"
+},
+{
+"w": "10",
+"t": "Kidney and urinary tract",
+"k": "theoretical",
+"id": "0404cfcc1a4e",
+"x": "28de460b980f"
+},
+{
+"w": "10",
+"t": "Electrical Safety Testing",
+"k": "practical",
+"id": "710180202e9d",
+"x": "1d4749297196"
+},
+{
+"w": "11",
+"t": "Endocrines and hormones",
+"k": "theoretical",
+"id": "2b4bdc63d4aa",
+"x": "b6c93213235a"
+},
+{
+"w": "12",
+"t": "fertility",
+"k": "theoretical",
+"id": "2fe6d86fef7a",
+"x": "f6e5d390eb66"
+},
+{
+"w": "13",
+"t": "integuments of body body defense mechanisms",
+"k": "theoretical",
+"id": "4f7ab07cfdb7",
+"x": "d61b50acf6be"
+},
+{
+"w": "14",
+"t": "seminars",
+"k": "theoretical",
+"id": "e6c5c4956215",
+"x": "05cd6c890b50"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "62fe52f8c32b",
+"x": "208bbf1625b3"
+}
+]
+},
+{
+"name": "Clinical Chemistry Techniques",
+"nameEn": "Clinical Chemistry Techniques",
+"code": "AHU14324",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "1a7d9d88-be51-5935-aeb4-efbdede34310",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuyq88evjh12&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Equipment, Analytical Balance",
+"k": "practical",
+"id": "2794a4998f85",
+"x": "81d81cea919b"
+},
+{
+"w": "1",
+"t": "Introduction to Clinical Chemistry: - Role of clinical chemistry in healthcare - Quality control and assurance in clinical chemistry - Safety protocols in the clinical chemistry laboratory",
+"k": "theoretical",
+"id": "6b39d74162ef",
+"x": "b058e91642bf"
+},
+{
+"w": "2",
+"t": "Basic Laboratory Techniques: - Laboratory safety and regulations - Proper specimen collection and handling",
+"k": "theoretical",
+"id": "08e7f380e89c",
+"x": "727e5ba44120"
+},
+{
+"w": "2",
+"t": "Preparation of Different Types of Solutions (Dilution of a Liquid Stock)",
+"k": "practical",
+"id": "4b38fb19e495",
+"x": "5aead1eb590a"
+},
+{
+"w": "3",
+"t": "Basic Laboratory Techniques: - Use of laboratory equipment and glassware",
+"k": "theoretical",
+"id": "39022aa29cfb",
+"x": "f88005989b2c"
+},
+{
+"w": "3",
+"t": "Preparation of Different Types of Solutions (Very Dilute Solutions)",
+"k": "practical",
+"id": "b3fee8910795",
+"x": "a9fc313ec3c5"
+},
+{
+"w": "4",
+"t": "Analytical Techniques in Clinical Chemistry: - Spectrophotometry and photometry",
+"k": "theoretical",
+"id": "40b4b92dcc6f",
+"x": "a94b42012895"
+},
+{
+"w": "4",
+"t": "Preparation of Different Types of Solutions (Percentage and Normal Solutions)",
+"k": "practical",
+"id": "69fb776e0267",
+"x": "88e552326e6b"
+},
+{
+"w": "5",
+"t": "Analytical Techniques in Clinical Chemistry: - Chromatography techniques (e.g., HPLC, GC) - Electrophoresis and immunoassays",
+"k": "theoretical",
+"id": "77a68fde9d0f",
+"x": "824a97200a6f"
+},
+{
+"w": "5",
+"t": "Preparation of Different Types of Solutions Using Solid Materials",
+"k": "practical",
+"id": "c245a1d370b5",
+"x": "7c0f9c0582ef"
+},
+{
+"w": "6",
+"t": "Clinical Chemistry Analytes - Blood glucose and diabetes testing - Lipid profile analysis - Renal function tests (e.g., creatinine, BLrN) - Liver function tests (e.g., ALI AST) - Cardiac biomarkers (e.g., troponin, CK-MB)",
+"k": "theoretical",
+"id": "48a02a3d7f28",
+"x": "4ed66c569749"
+},
+{
+"w": "6",
+"t": "Titration Reactions: Neutralization (Acid–Base Titration)",
+"k": "practical",
+"id": "56dd05d06b8b",
+"x": "37659e7d1bea"
+},
+{
+"w": "7",
+"t": "Titration Reactions: Precipitation Titration (Mohr Method)",
+"k": "practical",
+"id": "84e99563277c",
+"x": "c3afc69427dc"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "ea0dbcd91260",
+"x": "79d47f5f6e88"
+},
+{
+"w": "8",
+"t": "Electrolyte and Acid-Base Balance: - Electrolyte measurements (e.g., sodium. potassium)",
+"k": "theoretical",
+"id": "8b72751b8b29",
+"x": "07e3cdfd0908"
+},
+{
+"w": "8",
+"t": "Titration Reactions: Oxidation–Reduction Titration",
+"k": "practical",
+"id": "f49a19cc9d49",
+"x": "4e05c987238b"
+},
+{
+"w": "9",
+"t": "Electrolyte and Acid-Base Balance: - Acid-base balance and arterial blood gases (ABG) - Disorders of electrolyte and acid-base balance",
+"k": "theoretical",
+"id": "1d94dca217b9",
+"x": "18fcaed722fd"
+},
+{
+"w": "9",
+"t": "Potentiometric Titration Using a pH Meter",
+"k": "practical",
+"id": "ba39141ba18a",
+"x": "6c00094460c8"
+},
+{
+"w": "10",
+"t": "Spectrophotometric Determination of the Maximum Wavelength (λmax)",
+"k": "practical",
+"id": "b77ea2349b2b",
+"x": "8d461f41d5d2"
+},
+{
+"w": "10",
+"t": "Specialized Clinical Chemistry Tests: - Tumor markers and cancer screening",
+"k": "theoretical",
+"id": "e85977e205d0",
+"x": "d4d82b770f68"
+},
+{
+"w": "11",
+"t": "Specialized Clinical Chemistry Tests: - Toxicology and therapeutic drug monitoring",
+"k": "theoretical",
+"id": "5e73878ec470",
+"x": "85232bda260b"
+},
+{
+"w": "12",
+"t": "Clinical Chemistry Automation and Laboratory Information Systems: - Laboratory automation and robotics - Laboratory information management systems (LIMS)",
+"k": "theoretical",
+"id": "dbe35405c9e0",
+"x": "41d0e0a2f6c0"
+},
+{
+"w": "13",
+"t": "Clinical Chemistry Automation and Laboratory Information Systems: - Laboratory information management systems (LIMS)",
+"k": "theoretical",
+"id": "4fe468aa5af8",
+"x": "689404d7c466"
+},
+{
+"w": "14",
+"t": "Emerging Trends in Clinical Chemistry: - Genomics and personalized medicine - Point-of-care testing (POCT) - Molecular diagnostics",
+"k": "theoretical",
+"id": "b9550ef4761b",
+"x": "21e98a127b54"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a6098efba666",
+"x": "8a1cb2c982aa"
+}
+]
+},
+{
+"name": "Medical Laboratory Instrumentation",
+"nameEn": "Medical Laboratory Instrumentation",
+"code": "AHU14321",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "e9615e17-b64e-507d-b8cd-dd38a60be33f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx1olw18gy7m&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Fundamentals of Medical Instrumentation ft ROLE OF TECHNOLOGY IN MEDICINE ft LANDMARKDEVELOPMENTS IN BIOMEDICAL INSTRUMENTATION ft SOURCES OF BIOMEDICAL SIGNALS",
+"k": "theoretical",
+"id": "a5ee5f57706b",
+"x": "f24869f81fac"
+},
+{
+"w": "1",
+"t": "Principles of medical device design",
+"k": "practical",
+"id": "ca33d20ca78a",
+"x": "88dbee8951ac"
+},
+{
+"w": "2",
+"t": "BASIC MEDICAL INSTRUMENTATION SYSTEM ft Measurand ft Transducer/Sensor ft Signal Conditioner ftDisplay System ft Alarm System ft Data Storage ft Data Transmission",
+"k": "theoretical",
+"id": "bc45b8cac326",
+"x": "6eafe12db97c"
+},
+{
+"w": "2",
+"t": "Basics of testing and validation",
+"k": "practical",
+"id": "cf9d819680ee",
+"x": "55ed99390dbf"
+},
+{
+"w": "3",
+"t": "Quality control and assurance",
+"k": "practical",
+"id": "63344dabccdb",
+"x": "1fab01e456ef"
+},
+{
+"w": "3",
+"t": "PERFORMANCE REQUIREMENTS OF MEDICAL INSTRUMENTATION SYSTEMS ft INTELLIGENT MEDICALINSTRUMENTATION SYSTEMS ft Use of Microprocessors in Medical Instruments ft Interfacing Analog Signals to Microprocessors",
+"k": "theoretical",
+"id": "c0ee5398e8b4",
+"x": "e97c47d35d52"
+},
+{
+"w": "4",
+"t": "IMPLANTABLE MEDICAL DEVICES ft MICRO-ELECTRO-MECHANICAL SYSTEMS (MEMS)",
+"k": "theoretical",
+"id": "780ab309ce0e",
+"x": "4cacf392aa52"
+},
+{
+"w": "4",
+"t": "Evaluating student learning",
+"k": "practical",
+"id": "9b224f61c66a",
+"x": "c811243a43d2"
+},
+{
+"w": "5",
+"t": "Hands-on training hands-on training in the laboratory to help students develop practical skills in thetesting and validation of medical devices. This should include training on how to use testing equipment,how to conduct tests, and how to interpret test results.",
+"k": "practical",
+"id": "0cb34a3e0957",
+"x": "e6075819ad47"
+},
+{
+"w": "5",
+"t": "Physiological Transducers ft WHAT IS A TRANSDUCER? ft CLASSIFICATION OF TRANSDUCERS ftPERFORMANCE CHARACTERISTICS OF TRANSDUCERS ft Static Characteristics ft Dynamic Characteristics ftOther Characteristics ft DISPLACEMENT, POSITION AND MOTION TRANSDUCERS ft PRESSURETRANSDUCERS ft TRANSDUCERS FOR BODY TEMPERATURE MEASUREMENT ft PHOTOELECTRICTRANSDUCERS ft OPTICAL FIBRE SENSORS ft BIOSENSORS ft SMART SENSORS",
+"k": "theoretical",
+"id": "e5f7aa089fef",
+"x": "6ddc4b54be7b"
+},
+{
+"w": "6",
+"t": "Sterilization Equipment used in Medical LABs ft Water baths ft Ovens ft Autoclave ft Water distiller ftIncubators ft Other thermal instruments",
+"k": "theoretical",
+"id": "447212e5c4ca",
+"x": "93faa9c774e7"
+},
+{
+"w": "6",
+"t": "Practical training about operating and maintaining the Sterilization Equipment used in Medical LABs",
+"k": "practical",
+"id": "521d54690909",
+"x": "96f0f8c54498"
+},
+{
+"w": "7",
+"t": "Practical training about operating and maintaining the Separation and Weighing Devices used in MedicalLABs",
+"k": "practical",
+"id": "a1a2962c31e9",
+"x": "689e3424f79c"
+},
+{
+"w": "8",
+"t": "Practical training about operating and maintaining the different types of Microscopes",
+"k": "practical",
+"id": "903710d4d855",
+"x": "af816e36fdb8"
+},
+{
+"w": "8",
+"t": "Separation and Weighing Devices Used in Medical LABs ft Centrifuges ft What is a Centrifuge ft Constructionof a Centrifuge ft Refrigeration System ft Security Protection System ft Principle of Centrifuges ftClassifications and Types of Centrifuges ft Low Speed Centrifuge ft High Speed Centrifuge ft BasketCentrifuge ft Continuous Centrifuge ft Decanter Centrifuge ft High Speed Centrifuge ft Oil Centrifuge ftHorizontal Peeler Centrifuge ft Applications and Benefits of Centrifuges ft Laboratory balances",
+"k": "theoretical",
+"id": "d80cd43d059b",
+"x": "b02ebfbdc7f8"
+},
+{
+"w": "9",
+"t": "Practical training about operating and maintaining the Laboratory Analyzing Equipment",
+"k": "practical",
+"id": "9f9fd9af906c",
+"x": "ea2a38e5f0c7"
+},
+{
+"w": "9",
+"t": "Microscopes ft What is a Microscope ft Principles of operation",
+"k": "theoretical",
+"id": "a340feffcd54",
+"x": "c14d3d1b5e46"
+},
+{
+"w": "10",
+"t": "Classification and Types of Microscopes ft Applications of Microscopes",
+"k": "theoretical",
+"id": "0178e5d2f415",
+"x": "6c0f00455e42"
+},
+{
+"w": "10",
+"t": "Practical training about operating and maintaining the Laboratory Analyzing Equipment",
+"k": "practical",
+"id": "abfbf2b907c1",
+"x": "4a530cbb76c8"
+},
+{
+"w": "11",
+"t": "Laboratory Analyzing Equipment ft PCR",
+"k": "theoretical",
+"id": "934f11eeff24",
+"x": "e085bde5d1a0"
+},
+{
+"w": "12",
+"t": "HPLC analyzer",
+"k": "theoretical",
+"id": "2c765f7e13a7",
+"x": "286068447688"
+},
+{
+"w": "13",
+"t": "Immune assay analyzer",
+"k": "theoretical",
+"id": "510b81362225",
+"x": "9d0ee0e70766"
+},
+{
+"w": "14",
+"t": "Hematology Analyzer ft Biochemistry analyzer",
+"k": "theoretical",
+"id": "25edf4f9206d",
+"x": "e8a2329876b0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "63cce0f94db8",
+"x": "c451bc383039"
+}
+]
+},
+{
+"name": "Principles of Electronic Circuits",
+"nameEn": "Principles of Electronic Circuits",
+"code": "AHU14323",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "b44c5878-5374-5d90-b5be-28dc3f56d760",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvls3w3zzufq&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Semiconductor Diodes Energy Levels p-n junctions",
+"k": "theoretical",
+"id": "92a5997f70fd",
+"x": "cc826dd88706"
+},
+{
+"w": "1",
+"t": "Introduction to the Electronic Laboratory",
+"k": "practical",
+"id": "bea87cb837e6",
+"x": "add27ee71609"
+},
+{
+"w": "2",
+"t": "Semiconductor Diodes Energy Levels p-n junctions",
+"k": "theoretical",
+"id": "b39e03f1411a",
+"x": "4c87ea335c1d"
+},
+{
+"w": "2",
+"t": "Diode characteristics",
+"k": "practical",
+"id": "e6479969895d",
+"x": "f4a14e4ed89f"
+},
+{
+"w": "3",
+"t": "Diode operating conditions",
+"k": "theoretical",
+"id": "395a1aba28a0",
+"x": "8a47b886060a"
+},
+{
+"w": "3",
+"t": "Half-wave rectifiers",
+"k": "practical",
+"id": "b4789e21ec60",
+"x": "b44ccfd49887"
+},
+{
+"w": "4",
+"t": "Full-wave rectifiers",
+"k": "practical",
+"id": "2c3c3271007c",
+"x": "6298874717e0"
+},
+{
+"w": "4",
+"t": "Diode operating conditions",
+"k": "theoretical",
+"id": "feb80c4acc5d",
+"x": "b7205357a0f4"
+},
+{
+"w": "5",
+"t": "Types of Diodes",
+"k": "theoretical",
+"id": "dc9f8839760a",
+"x": "b39e4b27937b"
+},
+{
+"w": "5",
+"t": "Filter for Half-wave rectifiers",
+"k": "practical",
+"id": "e7ae2119e1a9",
+"x": "83a9176bf1c2"
+},
+{
+"w": "6",
+"t": "Filter for Full-wave rectifiers",
+"k": "practical",
+"id": "23f3f53fd9ae",
+"x": "9a1a0eeb519b"
+},
+{
+"w": "6",
+"t": "Types of Diodes",
+"k": "theoretical",
+"id": "fa23bed50ef4",
+"x": "75dd83b8ed20"
+},
+{
+"w": "7",
+"t": "Clipping Circuits",
+"k": "practical",
+"id": "2c3ff275b9bd",
+"x": "be2d8aa86035"
+},
+{
+"w": "8",
+"t": "Zener I-V Curve",
+"k": "theoretical",
+"id": "73ac8410800a",
+"x": "01e21b03c75d"
+},
+{
+"w": "8",
+"t": "Zener diode characteristics",
+"k": "practical",
+"id": "75a91eeee87e",
+"x": "5716e7113c59"
+},
+{
+"w": "9",
+"t": "Zener I-V Curve",
+"k": "theoretical",
+"id": "6ca30a9addae",
+"x": "785f2f1d877d"
+},
+{
+"w": "9",
+"t": "Transistor Characteristics",
+"k": "practical",
+"id": "d48d2be63cac",
+"x": "a0332306b355"
+},
+{
+"w": "10",
+"t": "AC or Dynamic resistance",
+"k": "theoretical",
+"id": "19220e266a28",
+"x": "00315dec58db"
+},
+{
+"w": "10",
+"t": "UJT, SCR, Diac, Triac",
+"k": "practical",
+"id": "6faf342a06d6",
+"x": "ebdf31566182"
+},
+{
+"w": "11",
+"t": "AC or Dynamic resistance",
+"k": "theoretical",
+"id": "0e1c5e0cec15",
+"x": "47c5902417cc"
+},
+{
+"w": "12",
+"t": "UJT, SCR, Diac, Triac",
+"k": "theoretical",
+"id": "2f71b78420f0",
+"x": "508393777334"
+},
+{
+"w": "13",
+"t": "UJT, SCR, Diac, Triac",
+"k": "theoretical",
+"id": "318a77ec4c86",
+"x": "a667377bb965"
+},
+{
+"w": "14",
+"t": "UJT, SCR, Diac, Triac",
+"k": "theoretical",
+"id": "7a8b23d54da5",
+"x": "79728a66cdb3"
+}
+]
+},
+{
+"name": "Programming languages",
+"nameEn": "Programming languages",
+"code": "AHU14322",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "ac8ac9eb-33b1-55ba-bbbc-0690c987cd3c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuy0vd5ohesb&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Control statements, condition, and loops",
+"k": "theoretical",
+"id": "698c3bcb9239",
+"x": "f2a0c3747bfd"
+},
+{
+"w": "1",
+"t": "Control Statements: Conditions and Decisions",
+"k": "practical",
+"id": "dff8e8ebddf9",
+"x": "c1cfd0bde8e7"
+},
+{
+"w": "2",
+"t": "Loops: for, Nested for, while and do...while",
+"k": "practical",
+"id": "144d65ca243f",
+"x": "cc6b02ad3465"
+},
+{
+"w": "2",
+"t": "Loop expressions, nested for loops, while loops, do...while loops",
+"k": "theoretical",
+"id": "8a6ce8268869",
+"x": "ccb93d0d61d2"
+},
+{
+"w": "3",
+"t": "Control and management statements",
+"k": "theoretical",
+"id": "6a02a3853c66",
+"x": "cfcad7cb19bf"
+},
+{
+"w": "3",
+"t": "Control and Jump Statements: break, continue, return and goto",
+"k": "practical",
+"id": "d0d50363ab7e",
+"x": "dab3d9ee49cc"
+},
+{
+"w": "4",
+"t": "Tagged variables and arrays",
+"k": "theoretical",
+"id": "14d8049a99c4",
+"x": "e8a9dce87860"
+},
+{
+"w": "4",
+"t": "Indexed (Subscripted) Variables and Arrays",
+"k": "practical",
+"id": "5d11994128a5",
+"x": "81b5e38bb994"
+},
+{
+"w": "5",
+"t": "String arrays and graphical representation",
+"k": "theoretical",
+"id": "0178a79362f7",
+"x": "e8d73002da0f"
+},
+{
+"w": "5",
+"t": "String Arrays and Text-Based Graphical Representation",
+"k": "practical",
+"id": "6ef50931ca7b",
+"x": "5c81d805d052"
+},
+{
+"w": "6",
+"t": "Returning values from the function, constants and variables",
+"k": "theoretical",
+"id": "2775a78fd8b0",
+"x": "374965034186"
+},
+{
+"w": "6",
+"t": "Functions Returning Values",
+"k": "practical",
+"id": "9ba94d221a82",
+"x": "5adaca6604dd"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "f6163aaf9341",
+"x": "3c4043c84bd8"
+},
+{
+"w": "7",
+"t": "Constants, Variables and Scope",
+"k": "practical",
+"id": "fa7cfcfc6512",
+"x": "41d4079b28d1"
+},
+{
+"w": "8",
+"t": "Void Functions and User-Defined Functions",
+"k": "practical",
+"id": "ceae34c57353",
+"x": "e5573b3cd429"
+},
+{
+"w": "8",
+"t": "Returning values from the function, constants and variables",
+"k": "theoretical",
+"id": "f5ad0c7ecc36",
+"x": "22c3c4400463"
+},
+{
+"w": "9",
+"t": "Drawing on the Screen: Graphics and Colour Functions",
+"k": "practical",
+"id": "3f1e5bbb810c",
+"x": "a50da7509e8c"
+},
+{
+"w": "9",
+"t": "Void functions, user-defined functions",
+"k": "theoretical",
+"id": "4460079fdde3",
+"x": "69747bd10f70"
+},
+{
+"w": "10",
+"t": "Complete Application Program",
+"k": "practical",
+"id": "65f0b92b01e4",
+"x": "e04712a5e0b1"
+},
+{
+"w": "10",
+"t": "Void functions, user-defined functions",
+"k": "theoretical",
+"id": "8c1287e48b91",
+"x": "798070c8f2f1"
+},
+{
+"w": "11",
+"t": "Drawing on the screen, color functions, drawing points, lines, rectangles, circles, different shapes",
+"k": "theoretical",
+"id": "11bcd536bc66",
+"x": "cf5ddc0fb7ec"
+},
+{
+"w": "12",
+"t": "Drawing on the screen, color functions, drawing points, lines, rectangles, circles, different shapes",
+"k": "theoretical",
+"id": "6a420e246a0e",
+"x": "0557778e9566"
+},
+{
+"w": "13",
+"t": "Complete application program",
+"k": "theoretical",
+"id": "1189d6103b5f",
+"x": "b9f72db51c22"
+},
+{
+"w": "14",
+"t": "Complete application program",
+"k": "theoretical",
+"id": "7d999cadf17c",
+"x": "1727df977cff"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "b6de6b6c87eb",
+"x": "2dc16197b9b1"
+}
+]
+},
+{
+"name": "Computers",
+"nameEn": "Computers",
+"code": "MHE00015",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "080b4272-0798-5161-8adf-86383e099724",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtnxu32fytp&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Word: Page Setup and Formatting",
+"k": "practical",
+"id": "91c48d399a3d",
+"x": "57dfcd0b5085"
+},
+{
+"w": "1",
+"t": "Introduction to Microsoft Office; Word interface, page setup, fonts and paragraph formatting",
+"k": "theoretical",
+"id": "a32fcfc25b95",
+"x": "78e4617602a4"
+},
+{
+"w": "2",
+"t": "Styles, headings, headers and footers, page numbering, sections",
+"k": "theoretical",
+"id": "097518878d1b",
+"x": "e099d8d203db"
+},
+{
+"w": "2",
+"t": "Word: Styles, Headers, Footers and Page Numbers",
+"k": "practical",
+"id": "404b30e532a7",
+"x": "4ee01615535c"
+},
+{
+"w": "3",
+"t": "Word: Tables, Figures, Captions and Equations",
+"k": "practical",
+"id": "1d6a54eb4d3c",
+"x": "dd0566eee8d1"
+},
+{
+"w": "3",
+"t": "Tables, images, shapes, captions and the equation editor",
+"k": "theoretical",
+"id": "bc48338ae566",
+"x": "9aa30a749205"
+},
+{
+"w": "4",
+"t": "Long documents: automatic table of contents, cross-references, citations and bibliography",
+"k": "theoretical",
+"id": "777e451bd264",
+"x": "b8f58e3b58a3"
+},
+{
+"w": "4",
+"t": "Word: Long Documents, References and Review Tools",
+"k": "practical",
+"id": "9a322ed92778",
+"x": "be7f3f6f9f96"
+},
+{
+"w": "5",
+"t": "Mail merge and document review (track changes and comments)",
+"k": "theoretical",
+"id": "54bf8030ffaf",
+"x": "d69f0f54b5f8"
+},
+{
+"w": "5",
+"t": "Word: Long Documents, References and Review Tools",
+"k": "practical",
+"id": "7c175854fef8",
+"x": "e6af91457d08"
+},
+{
+"w": "6",
+"t": "Excel: Data Entry, Formatting and Formulas",
+"k": "practical",
+"id": "11a51b17368e",
+"x": "e6e823df3050"
+},
+{
+"w": "6",
+"t": "Excel: workbook, worksheets, data entry, cell formatting, simple formulas",
+"k": "theoretical",
+"id": "e339e9e1147b",
+"x": "16f78aaaa1bd"
+},
+{
+"w": "7",
+"t": "Excel: Functions, Sorting and Filtering",
+"k": "practical",
+"id": "b83ad12620b5",
+"x": "5e4f4e14dedb"
+},
+{
+"w": "8",
+"t": "Excel: Charts and Analysis of Lab Data",
+"k": "practical",
+"id": "56d483e8015f",
+"x": "66ce4dcfd8d7"
+},
+{
+"w": "8",
+"t": "Relative and absolute references; functions SUM, AVERAGE, MIN, MAX, ROUND, IF, COUNTIF",
+"k": "theoretical",
+"id": "becefcac3ae7",
+"x": "2f5936511d1b"
+},
+{
+"w": "9",
+"t": "PowerPoint: Designing a Technical Presentation",
+"k": "practical",
+"id": "a4a8484daf06",
+"x": "a5e3d1b2e21a"
+},
+{
+"w": "9",
+"t": "Lookup and logical functions (VLOOKUP/XLOOKUP, AND, OR); data validation",
+"k": "theoretical",
+"id": "fd9b8cda7e3e",
+"x": "05565bc357d2"
+},
+{
+"w": "10",
+"t": "Sorting, filtering, conditional formatting and pivot tables",
+"k": "theoretical",
+"id": "6b4605fb27d1",
+"x": "3a8315ad31a3"
+},
+{
+"w": "10",
+"t": "Cloud Storage, Collaboration and Safe Use of E-mail",
+"k": "practical",
+"id": "d58e8e894506",
+"x": "db129c41507a"
+},
+{
+"w": "11",
+"t": "Charts and descriptive statistics of measurement data (mean, standard deviation, trendlines)",
+"k": "theoretical",
+"id": "05b8a8748343",
+"x": "e4c7032afdeb"
+},
+{
+"w": "12",
+"t": "PowerPoint: slide layouts, masters, themes, images and SmartArt",
+"k": "theoretical",
+"id": "514e44f783de",
+"x": "ce75d24019e6"
+},
+{
+"w": "13",
+"t": "Charts, video and animations; presentation skills and timing",
+"k": "theoretical",
+"id": "a1429c0b1c45",
+"x": "7f0e466f710b"
+},
+{
+"w": "14",
+"t": "Cloud storage, file sharing, e-mail etiquette, security, licenses and patient-data privacy",
+"k": "theoretical",
+"id": "82fa7f1238b3",
+"x": "1d5d1dc7b6cf"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "baa77de3047e",
+"x": "dd82b362b1cf"
+}
+]
+},
+{
+"name": "Logic Circuits",
+"nameEn": "Logic Circuits",
+"code": "AHU14331",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "9b7e4891-f9b7-504f-93de-d33bfb29b5b1",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqpkpyoavk5&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the Digital Lab: Trainer, ICs and Basic Gates",
+"k": "practical",
+"id": "08ae0b9f2078",
+"x": "cd92518a83ce"
+},
+{
+"w": "1",
+"t": "Number systems: binary, octal, decimal, hexadecimal and conversions; 1's and 2's complement; binary arithmetic",
+"k": "theoretical",
+"id": "83e358550459",
+"x": "64899ec2aad0"
+},
+{
+"w": "2",
+"t": "Universal Gates (NAND, NOR) and XOR/XNOR Parity Circuits",
+"k": "practical",
+"id": "1feadc21cb4a",
+"x": "6ebae43381b5"
+},
+{
+"w": "2",
+"t": "Binary codes: BCD, excess-3, Gray, ASCII; parity and error detection",
+"k": "theoretical",
+"id": "c217f030bea7",
+"x": "3dbf1f707ba2"
+},
+{
+"w": "3",
+"t": "Basic logic gates: AND, OR, NOT; truth tables and timing diagrams",
+"k": "theoretical",
+"id": "1b95aec6ac62",
+"x": "6ef23b0a832a"
+},
+{
+"w": "3",
+"t": "De Morgan's Theorems",
+"k": "practical",
+"id": "fb2869cfadfb",
+"x": "95f0b5601ac9"
+},
+{
+"w": "4",
+"t": "Realisation and Simplification of Boolean Functions",
+"k": "practical",
+"id": "6cbca1b79370",
+"x": "064dea302b0c"
+},
+{
+"w": "4",
+"t": "Additional gates: NAND, NOR, XOR, XNOR; universal gates; TTL and CMOS logic families",
+"k": "theoretical",
+"id": "d7950138caa6",
+"x": "40758027ff1e"
+},
+{
+"w": "5",
+"t": "Boolean algebra: laws, rules and theorems; De Morgan's theorems",
+"k": "theoretical",
+"id": "0eb45a6b1844",
+"x": "fbdfc9bd0ad3"
+},
+{
+"w": "5",
+"t": "Full Adder",
+"k": "practical",
+"id": "6125d99f9b83",
+"x": "9dbf1b259b33"
+},
+{
+"w": "6",
+"t": "Magnitude Comparator",
+"k": "practical",
+"id": "6bb6654d735a",
+"x": "801e7da823ec"
+},
+{
+"w": "6",
+"t": "Standard forms: sum of products and product of sums, minterms and maxterms; algebraic simplification",
+"k": "theoretical",
+"id": "fefae54a6d4a",
+"x": "b2e9160a1b22"
+},
+{
+"w": "7",
+"t": "4-to-10 Line (BCD-to-Decimal) Decoder and Seven-Segment Display",
+"k": "practical",
+"id": "04dffaee0914",
+"x": "1e0d40823ee8"
+},
+{
+"w": "8",
+"t": "Encoders and Priority Encoders",
+"k": "practical",
+"id": "615c50ddbe48",
+"x": "5fa3bdfade0e"
+},
+{
+"w": "8",
+"t": "Karnaugh maps of 2, 3 and 4 variables",
+"k": "theoretical",
+"id": "e279f254a110",
+"x": "9f0ef4cf87c4"
+},
+{
+"w": "9",
+"t": "Multiplexers and Demultiplexers",
+"k": "practical",
+"id": "4821a177fa56",
+"x": "f1f842e411d1"
+},
+{
+"w": "9",
+"t": "Application of BCD and don't-care conditions in Karnaugh maps",
+"k": "theoretical",
+"id": "aca53ccf44a4",
+"x": "a7d141623e03"
+},
+{
+"w": "10",
+"t": "Combinational logic: half and full adders, parallel adders, subtractors, comparators",
+"k": "theoretical",
+"id": "78c6c91aabcc",
+"x": "72b09c445375"
+},
+{
+"w": "10",
+"t": "Flip-Flops and Counters",
+"k": "practical",
+"id": "8952a3ae1550",
+"x": "0756e0b84b16"
+},
+{
+"w": "11",
+"t": "Decoders, encoders, multiplexers and demultiplexers; code converters",
+"k": "theoretical",
+"id": "770cdd8475ce",
+"x": "4d436933a7bd"
+},
+{
+"w": "12",
+"t": "Latches and flip-flops: SR, D, JK and T; edge triggering",
+"k": "theoretical",
+"id": "9ae37c856082",
+"x": "9df626ac40b6"
+},
+{
+"w": "13",
+"t": "Counters (asynchronous and synchronous) and shift registers",
+"k": "theoretical",
+"id": "21c9dd0b880a",
+"x": "79dfc926a647"
+},
+{
+"w": "14",
+"t": "Digital-to-analogue and analogue-to-digital converters; applications in medical instruments",
+"k": "theoretical",
+"id": "76a7196362ea",
+"x": "9092313ccc69"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "aa982b57fe99",
+"x": "710a4d98f3f3"
+}
+]
+},
+{
+"name": "Measurements and Medical Transducers",
+"nameEn": "Measurements and Medical Transducers",
+"code": "AHU14332",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "87013b6b-f49b-5534-88f2-fa77b97dae49",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx1omv585qxm&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Instruments and Components",
+"k": "practical",
+"id": "3b1dac2ffd86",
+"x": "d91e6fb475f5"
+},
+{
+"w": "1",
+"t": "Measurement and error: units, standards, accuracy, precision, resolution, sensitivity, types of error",
+"k": "theoretical",
+"id": "44ef04c0dae2",
+"x": "92915c92ef3d"
+},
+{
+"w": "2",
+"t": "Statistical analysis of measurement data: mean, deviation, standard deviation, probable error, limiting errors",
+"k": "theoretical",
+"id": "0f50fa7bf5a3",
+"x": "a25c7bd5453f"
+},
+{
+"w": "2",
+"t": "Voltmeter Loading Effect and Ammeter Shunts",
+"k": "practical",
+"id": "501728847915",
+"x": "d8072c772016"
+},
+{
+"w": "3",
+"t": "DC ammeter: PMMC movement, shunts, multirange and Ayrton shunt",
+"k": "theoretical",
+"id": "2d578ae388fa",
+"x": "2e0c4e6123c7"
+},
+{
+"w": "3",
+"t": "Voltmeter Multipliers and the Series-Type Ohmmeter",
+"k": "practical",
+"id": "36f4c3a29de1",
+"x": "f9c9330eb76a"
+},
+{
+"w": "4",
+"t": "Measurement of Frequency and Period",
+"k": "practical",
+"id": "6f8b45a8658a",
+"x": "49aba9fef3e0"
+},
+{
+"w": "4",
+"t": "DC voltmeter: multipliers, sensitivity (Ω/V), loading effect",
+"k": "theoretical",
+"id": "b9f666ee1f66",
+"x": "cddc9339fb72"
+},
+{
+"w": "5",
+"t": "Ohmmeters: series and shunt types, calibration, multimeter",
+"k": "theoretical",
+"id": "7fe875e2e39f",
+"x": "f42f577017b7"
+},
+{
+"w": "5",
+"t": "Electrodynamometer Wattmeter: Measuring AC Power",
+"k": "practical",
+"id": "febb5f5521ed",
+"x": "14455e2576be"
+},
+{
+"w": "6",
+"t": "The Wheatstone Bridge",
+"k": "practical",
+"id": "496ba3485da4",
+"x": "0dc7a31028ea"
+},
+{
+"w": "6",
+"t": "AC indicating instruments: rectifier-type meters, form factor, true-RMS meters",
+"k": "theoretical",
+"id": "7fca6bb5ebad",
+"x": "8a7101b2bfd3"
+},
+{
+"w": "7",
+"t": "AC Comparison Bridges for Inductance and Capacitance",
+"k": "practical",
+"id": "601f6f30765a",
+"x": "ec833fdc7138"
+},
+{
+"w": "8",
+"t": "Maxwell Bridge",
+"k": "practical",
+"id": "1a44c763c77a",
+"x": "b5946ea08004"
+},
+{
+"w": "8",
+"t": "The electrodynamometer and its applications: wattmeter, power-factor measurement",
+"k": "theoretical",
+"id": "2151f8f846a9",
+"x": "6c2c83bffcb5"
+},
+{
+"w": "9",
+"t": "DC bridges: Wheatstone bridge, sensitivity, Kelvin double bridge, applications",
+"k": "theoretical",
+"id": "288c918e5771",
+"x": "1d56a7854713"
+},
+{
+"w": "9",
+"t": "Oscilloscope: Measurement of Phase Angle",
+"k": "practical",
+"id": "42a7e03d0d33",
+"x": "c0b7302e01b3"
+},
+{
+"w": "10",
+"t": "Temperature and Pressure Transducers",
+"k": "practical",
+"id": "5c2bcb2fc24e",
+"x": "865463f770a7"
+},
+{
+"w": "10",
+"t": "AC bridges: balance conditions, comparison bridges, Maxwell, Hay and Schering bridges",
+"k": "theoretical",
+"id": "a5fb78e94818",
+"x": "aab6e8c00937"
+},
+{
+"w": "11",
+"t": "Electronic measuring instruments: the oscilloscope, digital multimeter and frequency counter",
+"k": "theoretical",
+"id": "2b99b7918627",
+"x": "6767778fce66"
+},
+{
+"w": "12",
+"t": "Transducers: definition, classification, active and passive types, static characteristics",
+"k": "theoretical",
+"id": "ebc5d7cae8fd",
+"x": "9b955e1f8781"
+},
+{
+"w": "13",
+"t": "Resistive, capacitive, inductive, piezoelectric, thermal and optical transducers",
+"k": "theoretical",
+"id": "360565c1dc49",
+"x": "47cf3f107b5e"
+},
+{
+"w": "14",
+"t": "Medical transducers: pressure transducers, ultrasonic transducers, temperature probes, photo plethysmography",
+"k": "theoretical",
+"id": "c3b063ce6916",
+"x": "94c690af1799"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "44c1ef845ae5",
+"x": "53fed6168bd0"
+}
+]
+},
+{
+"name": "الدوائر الإلكترونية",
+"nameEn": "Electronic Circuits",
+"code": "AHU14335",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "e02ece65-2cc1-5bb5-ae1a-c0d8b6b3ba9d",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwuc4s1yy4zd&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "BJT Characteristics",
+"k": "practical",
+"id": "ce5c3eff9fed",
+"x": "f48d532be7f6"
+},
+{
+"w": "1",
+"t": "Bipolar junction transistor: structure, operation, currents and parameters α and β",
+"k": "theoretical",
+"id": "faf220130d0a",
+"x": "b9bc22ec0d4b"
+},
+{
+"w": "2",
+"t": "BJT characteristics: input, output and transfer curves, cut-off, saturation, active region, maximum ratings",
+"k": "theoretical",
+"id": "6eb3e412a73f",
+"x": "3d6ed3f63d46"
+},
+{
+"w": "2",
+"t": "Voltage-Divider Bias",
+"k": "practical",
+"id": "f9c069b54945",
+"x": "fb9f7e34fa5f"
+},
+{
+"w": "3",
+"t": "The BJT as an amplifier (concept of gain) and as a switch; the phototransistor; transistor package",
+"k": "theoretical",
+"id": "b378a1376458",
+"x": "b5f5a76bf4a0"
+},
+{
+"w": "3",
+"t": "Other Bias Circuits and Bias Stability",
+"k": "practical",
+"id": "f18d353b675f",
+"x": "43699fd07b74"
+},
+{
+"w": "4",
+"t": "The DC operating point: DC load line, Q-point, base bias",
+"k": "theoretical",
+"id": "20ad8d13d22d",
+"x": "39693d844a6b"
+},
+{
+"w": "4",
+"t": "Common-Emitter Amplifier",
+"k": "practical",
+"id": "a1cdff8d999d",
+"x": "eba8495d7aa6"
+},
+{
+"w": "5",
+"t": "Common-Collector Amplifier (Emitter Follower)",
+"k": "practical",
+"id": "3bc4066ba935",
+"x": "19d50b69cdad"
+},
+{
+"w": "5",
+"t": "Voltage-divider bias; emitter bias and collector-feedback bias; bias stability",
+"k": "theoretical",
+"id": "e69c45024dc0",
+"x": "04435a8c40e2"
+},
+{
+"w": "6",
+"t": "Amplifier operation and transistor AC models (re model, h-parameters)",
+"k": "theoretical",
+"id": "192845221001",
+"x": "d02a46035b07"
+},
+{
+"w": "6",
+"t": "Common-Base Amplifier",
+"k": "practical",
+"id": "f176dced36cd",
+"x": "f11124ed9444"
+},
+{
+"w": "7",
+"t": "Two-Stage and Differential Amplifiers",
+"k": "practical",
+"id": "0797f7d6cbad",
+"x": "4c0ce80fea7f"
+},
+{
+"w": "8",
+"t": "The common-emitter amplifier: voltage gain, input and output resistance, effect of bypass capacitor",
+"k": "theoretical",
+"id": "32f35c0fcff7",
+"x": "709c6a0346c1"
+},
+{
+"w": "8",
+"t": "FET Characteristics and Biasing",
+"k": "practical",
+"id": "39d78f851668",
+"x": "6f9e4ea22e84"
+},
+{
+"w": "9",
+"t": "The common-collector (emitter follower) and common-base amplifiers",
+"k": "theoretical",
+"id": "0d7a5d9a1422",
+"x": "30724e94134b"
+},
+{
+"w": "9",
+"t": "Common-Source FET Amplifier",
+"k": "practical",
+"id": "42f1713c7944",
+"x": "997ddff17011"
+},
+{
+"w": "10",
+"t": "Multistage amplifiers: RC coupling, overall gain; the differential amplifier and CMRR",
+"k": "theoretical",
+"id": "493d8ab04fc3",
+"x": "f26ffe9db82a"
+},
+{
+"w": "10",
+"t": "resistor and MOSFET Switching Circuits",
+"k": "practical",
+"id": "daf2dbf62aeb",
+"x": "d9f8ccd361e2"
+},
+{
+"w": "11",
+"t": "Field-effect transistors: JFET and MOSFET structure, characteristics and biasing",
+"k": "theoretical",
+"id": "5b40435d47f4",
+"x": "9ac2bc3487b0"
+},
+{
+"w": "12",
+"t": "Common-source, common-drain and common-gate FET amplifiers",
+"k": "theoretical",
+"id": "aa2e05a4426a",
+"x": "3207b254b55b"
+},
+{
+"w": "13",
+"t": "The class D amplifier; MOSFET analogue switching and digital switching (CMOS)",
+"k": "theoretical",
+"id": "3b0d64c2e0d7",
+"x": "b32126508261"
+},
+{
+"w": "14",
+"t": "Transistor circuits in medical instruments: bio-potential pre-amplifiers and drivers; simulation with Multisim",
+"k": "theoretical",
+"id": "f0f6e10b3a08",
+"x": "b631246ea6e2"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "1f4fa8e3c60f",
+"x": "5d71b28980c1"
+}
+]
+},
+{
+"name": "Computer Applications",
+"nameEn": "Computer Applications",
+"code": "AHU14346",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "c6fc19c7-b890-54aa-b2dd-c90a3eb4ea5c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuy0zt2wsznf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to matlab program and importance of matlab in engineering fields Introduction to matlab windows: command windows and editor and debugged windows and its function. Also main menu of matlab ( file, edit, view and tools)",
+"k": "theoretical",
+"id": "68bbb2bc118f",
+"x": "92ba79977520"
+},
+{
+"w": "1",
+"t": "Open matlab, recognition to matlab windows and apply main function about matlab: Clc , clear all, and input the variables.",
+"k": "practical",
+"id": "c3e6087c90da",
+"x": "4096e4e21901"
+},
+{
+"w": "2",
+"t": "Apply the functions on command windows: Cos (), sin (), tan (), exp (), sqrt (), abs(), log(). Apply Examples about mathematical function in command window. Apply the following function and write the results DIR, Demos, date, time, fix(date)",
+"k": "practical",
+"id": "55748210e46f",
+"x": "d3b634e7ca8e"
+},
+{
+"w": "2",
+"t": "Introduction to mathematical functions in MATLAB: cos(), sin(), tan(), exp(), sqrt(), abs(), log(). Examples using mathematical functions in the Command Window. Using useful functions in MATLAB: DIR, Demos, date, time, fix(date)",
+"k": "theoretical",
+"id": "c4ffe0c01dc2",
+"x": "0e74abc82bb5"
+},
+{
+"w": "3",
+"t": "Variables, vectors and matrices in MATLAB. Creating vectors and matrices, indexing and basic operations on arrays. Solving simple engineering examples using vectors and matrices",
+"k": "theoretical",
+"id": "c0a0bd4e317e",
+"x": "b88d85159c88"
+},
+{
+"w": "3",
+"t": "Input the matrix, vectors ) , in several way and apply the function about it. Such as size(), array(), dimension(). apply these instruction( zeros(), ones(), rand(), magic() function) Basic operation on matrices",
+"k": "practical",
+"id": "d102dbf35463",
+"x": "1baaba768a7b"
+},
+{
+"w": "4",
+"t": "Apply the math operation on matrices (addition, subtraction, multiplication, division, transpose, determinate and other operations.",
+"k": "practical",
+"id": "6378570deaef",
+"x": "fb7a511e0aad"
+},
+{
+"w": "4",
+"t": "Fundamentals of programming in Matlab . Introduction to matrices (input the matrix, vectors ) ,function deals with matrices array(), dimension().",
+"k": "theoretical",
+"id": "7eded7be001c",
+"x": "f7a9671e3dd4"
+},
+{
+"w": "5",
+"t": "Programing in matlab : Write simple program in M-FILE and learn the input and output statement (input, fprintf and display). Apply examples about Logical and relational operators Apply programs about : Flow control (if-elseif-else-end) The tiswitchti statement The tifor loopti statement The tiwhile loopti statement. The continue statement.",
+"k": "practical",
+"id": "762527c32c3f",
+"x": "78e67316a114"
+},
+{
+"w": "5",
+"t": "learn about types of matrices zeros(), ones(), rand(), magic function Basic operation on matrices",
+"k": "theoretical",
+"id": "b954d90caea3",
+"x": "9e814cb8158f"
+},
+{
+"w": "6",
+"t": "Mathematical operation on matrices, Programing in matlab : Learn to write program in M-FILE and learn the input and output statement (input, fprintf and display)",
+"k": "theoretical",
+"id": "18524c00eda4",
+"x": "9a33b5daa721"
+},
+{
+"w": "6",
+"t": "Open Simulink, identify the libraries: sources, sinks, math operation, logic operation and advanced library and blocks included. Example to build new model, add blocks to model and run it.",
+"k": "practical",
+"id": "7c12278cfc6f",
+"x": "fbd93a80e81b"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "21d466382ae9",
+"x": "6fef9c0d9f09"
+},
+{
+"w": "7",
+"t": "Apply examples to solve the mathematical function in Simulink. Examples to plot the sine wave and cosine with dsp toolbox",
+"k": "practical",
+"id": "fb513de34abf",
+"x": "40f630f32423"
+},
+{
+"w": "8",
+"t": "Logical and relational operators in MATLAB. Flow control: if-else-end statement and switch statement with examples",
+"k": "theoretical",
+"id": "8550e844883c",
+"x": "2489b5967c55"
+},
+{
+"w": "8",
+"t": "Design models to implement the op-amp circuit with application of it by simscape library. Design circuit with simpower system to implement half and full wave rectifier",
+"k": "practical",
+"id": "faf10477bf42",
+"x": "7fe8b414c63d"
+},
+{
+"w": "9",
+"t": "Loops in MATLAB: for loop statement, while loop statement, break and continue statements. Solving iterative engineering problems using loops",
+"k": "theoretical",
+"id": "36ddbccfaa0c",
+"x": "e2980680a7ef"
+},
+{
+"w": "9",
+"t": "Identify the GUIDE widows with all component and design new model step by step collect the figure component and programing it.",
+"k": "practical",
+"id": "f5d22c734799",
+"x": "e80b66b1567e"
+},
+{
+"w": "10",
+"t": "Build Simulink model",
+"k": "theoretical",
+"id": "03281233c39c",
+"x": "6fa0e21ae17f"
+},
+{
+"w": "10",
+"t": "Design simple calculator by GUI, Apply another examples about matrices and it is operation by GUI. Implement GUI programs to display different signal (sin, cosine....)",
+"k": "practical",
+"id": "c705d852ad4d",
+"x": "c2f0150a730f"
+},
+{
+"w": "11",
+"t": "learn how to plot and process the signals dsp toolbox",
+"k": "theoretical",
+"id": "e6bb75262404",
+"x": "18e93e9db314"
+},
+{
+"w": "12",
+"t": "Introduction to simscape library.",
+"k": "theoretical",
+"id": "b027f25d52c5",
+"x": "204f982f62af"
+},
+{
+"w": "13",
+"t": "Introduction to GUI system in matlab",
+"k": "theoretical",
+"id": "68e19df75708",
+"x": "45148fdd909a"
+},
+{
+"w": "14",
+"t": "use GUI to implement the math operation design (simple calculator)",
+"k": "theoretical",
+"id": "af3a7b38a8d4",
+"x": "016c625f430f"
+}
+]
+},
+{
+"name": "Principles of Medical Diagnostic Instrumentation",
+"nameEn": "Principles of Medical Diagnostic Instrumentation",
+"code": "AHU14341",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "f8080044-5c5c-5d17-aec9-ccafac5686ea",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx1oldck1t5b&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Studying the biomedical signal using the Biomedical Measurement training system KL- 730 kit ECG signal, EMG signals, EEG signals, EOG signals, etc.",
+"k": "practical",
+"id": "48ebe9673b48",
+"x": "864a2a50e98b"
+},
+{
+"w": "1",
+"t": "Bioelectric Signals and Electrodes ft Origin of Bioelectric Signals ft Recording Electrodes ft Silver-Silver Chloride Electrodes ft Electrodes for ECG ft Electrodes for EMG ft Electrical Conductivity of Electrode Jellies and Creams ft Microelectrodes",
+"k": "theoretical",
+"id": "7f66a8b6548e",
+"x": "7f4f43908dbb"
+},
+{
+"w": "2",
+"t": "Biomedical Recorders ft Electrocardiograph ECG ft Vectorcardiograph VCG ft Phonocardiograph PCG ft Digital Stethoscope",
+"k": "theoretical",
+"id": "659507bd8d6a",
+"x": "78f80bfb0dd8"
+},
+{
+"w": "2",
+"t": "Studying the biomedical signal using the Biomedical Measurement training system KL- 730 kit ECG signal, EMG signals, EEG signals, EOG signals, etc.",
+"k": "practical",
+"id": "be7a936fd53a",
+"x": "2054d5d58bc6"
+},
+{
+"w": "3",
+"t": "Electroencephalograph EEG ft Electromyograph ft Other Biomedical Recorders ft Biofeedback Instrumentation",
+"k": "theoretical",
+"id": "172b338334c0",
+"x": "8c34797b0d51"
+},
+{
+"w": "3",
+"t": "Studying the biomedical signal using the Biomedical Measurement training system KL- 730 kit ECG signal, EMG signals, EEG signals, EOG signals, etc.",
+"k": "practical",
+"id": "65c42a48fd83",
+"x": "1c4307fa2a88"
+},
+{
+"w": "4",
+"t": "Practical training about operating and maintaining the Pulmonary Function Analyzers",
+"k": "practical",
+"id": "882979fc0988",
+"x": "4bd556eb74a5"
+},
+{
+"w": "4",
+"t": "Pulmonary Function Analyzers ft Pulmonary Function Measurements ft Spirometry ft Pneumotachometers",
+"k": "theoretical",
+"id": "d9d067ea4488",
+"x": "3832a3d2a383"
+},
+{
+"w": "5",
+"t": "Practical training about operating and maintaining the X-Ray Machines",
+"k": "practical",
+"id": "00909c805f67",
+"x": "841cde685619"
+},
+{
+"w": "5",
+"t": "Measurement of Volume ft Pulmonary Function Analyzers ft Respiratory Gas Analyzers",
+"k": "theoretical",
+"id": "3de4e18ca5b4",
+"x": "99c1c37f88b4"
+},
+{
+"w": "6",
+"t": "Modern Imaging Systems ft X-Ray Machines and Digital Radiography ft Basis of Diagnostic Radiology ft Nature of X-Rays ft Production of X",
+"k": "theoretical",
+"id": "4adf6a880718",
+"x": "63057718918d"
+},
+{
+"w": "6",
+"t": "Practical training about operating and maintaining the X-Ray Computed Tomography",
+"k": "practical",
+"id": "4cf2a1eb6b2f",
+"x": "fb46a2b2e097"
+},
+{
+"w": "7",
+"t": "Practical training about operating and maintaining the Nuclear Medical Imaging Systems",
+"k": "practical",
+"id": "3d42aaba07fd",
+"x": "42a7be751f04"
+},
+{
+"w": "8",
+"t": "Practical training about operating and maintaining Magnetic Resonance Imaging System",
+"k": "practical",
+"id": "5aa1f76e418e",
+"x": "f4e4bea01eaa"
+},
+{
+"w": "8",
+"t": "X-Ray Machine ft Visualization of X-Rays ft Dental X-Ray Machines ft Portable and Mobile X-Ray Units ft Physical Parameters for X-Ray Detectors ft Digital Radiography",
+"k": "theoretical",
+"id": "9916e8f819ed",
+"x": "65aec6c6ca84"
+},
+{
+"w": "9",
+"t": "X-Ray Computed Tomography ft Computed Tomography ft System Components ft Gantry Geometry ft System Electronics ft Patient Dose in CT Scanners",
+"k": "theoretical",
+"id": "9c6a817617b8",
+"x": "6b74ce70e17d"
+},
+{
+"w": "9",
+"t": "Practical training about operating and maintaining Diagnostic Ultrasound",
+"k": "practical",
+"id": "a01ef29f385c",
+"x": "529709813d8f"
+},
+{
+"w": "10",
+"t": "Practical training about operating and maintaining Endoscopic system",
+"k": "practical",
+"id": "058a42e588c9",
+"x": "6c564cfd1b57"
+},
+{
+"w": "10",
+"t": "Nuclear Medical Imaging Systems ft Radio-Isotopes in Medical Diagnosis ft Physics of Radioactivity ft Radiation Detectors 6 ft Pulse Height Analyzer ft Uptake Monitoring Equipment ft The Gamma Camera ft Whole Body Gamma Cameras ft Emission Computed Tomography ft Single-Photon-Emission-Computed Tomography (SPECT) ft Positron Emission Tomography (PET) Scanner",
+"k": "theoretical",
+"id": "8db3ecf12eb5",
+"x": "c9ad2ef22507"
+},
+{
+"w": "11",
+"t": "Magnetic Resonance Imaging System ft Principle of NMR Imaging System ft Image Reconstruction Techniques ft Basic NMR Components ft Biological Effect of NMR Imaging ft Advantages of NMR Imaging System ft Ultrasonic Imaging Systems",
+"k": "theoretical",
+"id": "e957448bf414",
+"x": "e87b8d6d7e71"
+},
+{
+"w": "12",
+"t": "Diagnostic Ultrasound ft Physics of Ultrasonic Waves ft Medical Ultrasound ft Basic Pulse-Echo Apparatus ft Imaging Modes ft Real-Time Ultrasonic Imaging Systems ft Mechanical Sector Scanner ft Multi-Element Linear Array Scanners ft Duplex Scanner ft Modern Ultrasound Imaging Systems ft Area Array Systems",
+"k": "theoretical",
+"id": "e399430174e4",
+"x": "e13231b3d7e8"
+},
+{
+"w": "13",
+"t": "Modern Ultrasound Imaging Systems ft Area Array Systems ft Three-Dimensional Ultrasound Imaging Systems ft Intravascular Imaging ft Tissue Harmonic Imaging ft Portable Ultrasound Systems ft Biological Effects of Ultrasound",
+"k": "theoretical",
+"id": "eff5ac60716d",
+"x": "9bb53255be49"
+},
+{
+"w": "14",
+"t": "Endoscopy ft Introduction to Endoscopy: history, basic principles, and Applications ft Anatomy and Physiology of the gastrointestinal tract ft Components of endoscopes: light sources, cameras, lenses, and image processors ft Types of endoscopes: rigid, flexible, capsule, and robotic ft Techniques for image enhancement: contrast agents, chromoendoscopy, and virtual chromoendoscopy ft Complications associated with endoscopy: bleeding, perforation, and infection ft Patient safety during endoscopic procedures: sedation, monitoring, and emergency response ft Emerging technologies in endoscopy: artificial intelligence, virtual reality, and nanotechnology",
+"k": "theoretical",
+"id": "991d901bea63",
+"x": "a6510d9591fd"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c3de85545435",
+"x": "7f89708ac616"
+}
+]
+},
+{
+"name": "Signal Processing",
+"nameEn": "Signal Processing",
+"code": "AHU14343",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "36b3ff59-759d-5696-8ced-713913928adc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv3gdh3mrlr1&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "ft Overview of signal processing: Definitions and applications ft Types of signals: Continuous-time vs. discrete-time",
+"k": "theoretical",
+"id": "3341cd296f35",
+"x": "fff7d40a7244"
+},
+{
+"w": "1",
+"t": "Introduction to MATLAB/Python and Basic Signal Generation",
+"k": "practical",
+"id": "5e7526fed39b",
+"x": "bbadacac22ec"
+},
+{
+"w": "2",
+"t": "Generation and Representation of Continuous-Time and Discrete-Time Signals",
+"k": "practical",
+"id": "2772b0029e87",
+"x": "2812c495f395"
+},
+{
+"w": "2",
+"t": "Basics of analog and digital signal processing",
+"k": "theoretical",
+"id": "9b33dd80dccb",
+"x": "b9a1b8cbb3ee"
+},
+{
+"w": "3",
+"t": "Basic Signal Operations: Shifting, Scaling, and Sampling",
+"k": "practical",
+"id": "91e833b923a2",
+"x": "7fa18c5c8f90"
+},
+{
+"w": "3",
+"t": "ft Representation of discrete-time signals ft Basic operations on signals: Shifting, scaling, and sampling",
+"k": "theoretical",
+"id": "d3d45a9f588b",
+"x": "193a66540ca5"
+},
+{
+"w": "4",
+"t": "Discrete Fourier Transform (DFT) and Frequency Spectrum Analysis",
+"k": "practical",
+"id": "58434851f7fd",
+"x": "ead02aa7aeb5"
+},
+{
+"w": "4",
+"t": "ft Discrete-time systems: Properties and classifications",
+"k": "theoretical",
+"id": "f0f9445a562a",
+"x": "668db0e9c043"
+},
+{
+"w": "5",
+"t": "Fast Fourier Transform (FFT) for Signal Analysis",
+"k": "practical",
+"id": "542b308f1e63",
+"x": "135af48a9ee8"
+},
+{
+"w": "5",
+"t": "ft Discrete Fourier Transform (DFT): Definition and properties ft Fast Fourier Transform (FFT) algorithm",
+"k": "theoretical",
+"id": "ca1c0b0938c3",
+"x": "7fd7237dc136"
+},
+{
+"w": "6",
+"t": "Frequency domain representation of signals",
+"k": "theoretical",
+"id": "3a7800e74028",
+"x": "83759f132a17"
+},
+{
+"w": "6",
+"t": "Design and Implementation of FIR and IIR Digital Filters",
+"k": "practical",
+"id": "b5f2bb67bcb6",
+"x": "19de89e7a9a2"
+},
+{
+"w": "7",
+"t": "Remotial of Powerline Interference (50/60 Hz) and High-Frequency Noise",
+"k": "practical",
+"id": "066c8008dcd4",
+"x": "d63123edacfd"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "86e6bc6701f2",
+"x": "5deef578b48b"
+},
+{
+"w": "8",
+"t": "Introduction to digital filters: FIR and IIR filters ft Filter design techniques: Window method, frequency sampling method",
+"k": "theoretical",
+"id": "88267734e394",
+"x": "2c53e1e8aa8d"
+},
+{
+"w": "8",
+"t": "ECG Signal Processing: Peak Detection and Baseline Drift Remotial",
+"k": "practical",
+"id": "c4c4ac9402e4",
+"x": "e3d3051b90c1"
+},
+{
+"w": "9",
+"t": "Filter performance: Stability, causality, and frequency response",
+"k": "theoretical",
+"id": "4603a676b718",
+"x": "9ed80df420c0"
+},
+{
+"w": "9",
+"t": "Feature Extraction from ECG, EEG, or EMG Signals Using MATLAB/Python",
+"k": "practical",
+"id": "b731e4234606",
+"x": "e49699b2a039"
+},
+{
+"w": "10",
+"t": "Practical Project: Processing and Analysis of Real-World Biological Signals",
+"k": "practical",
+"id": "8a5963d22fee",
+"x": "379374268228"
+},
+{
+"w": "10",
+"t": "Principles of sampling: Sampling theorem and aliasing",
+"k": "theoretical",
+"id": "912907560656",
+"x": "cd11f820ccab"
+},
+{
+"w": "11",
+"t": "Analog-to-digital conversion: Quantization and coding",
+"k": "theoretical",
+"id": "926397d187d1",
+"x": "9c31f021465d"
+},
+{
+"w": "12",
+"t": "Signal reconstruction from samples",
+"k": "theoretical",
+"id": "4caf213e1ec9",
+"x": "1276db70241a"
+},
+{
+"w": "13",
+"t": "Z-transform: Definition, properties, and applications",
+"k": "theoretical",
+"id": "4b33085f4a75",
+"x": "fa38584167fd"
+},
+{
+"w": "14",
+"t": "Applications of Z-transform in signal processing ft Inverse Z-transform and its applications",
+"k": "theoretical",
+"id": "15d96ce820ed",
+"x": "47788b0936be"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "02f4074e02cd",
+"x": "9af566dc4a45"
+}
+]
+},
+{
+"name": "إلكترونيات القدرة",
+"nameEn": "Power Electronics",
+"code": "AHU14342",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "1e095928-ef87-54d0-9f8c-7c65982bba34",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv22ut0koikt&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Power Electronics and Multisim",
+"k": "practical",
+"id": "057d6537914c",
+"x": "840564c719ce"
+},
+{
+"w": "1",
+"t": "Introduction to Power Electronics",
+"k": "theoretical",
+"id": "a7555abddbc3",
+"x": "a95016334f53"
+},
+{
+"w": "2",
+"t": "Power diodes: characteristics, reverse recovery, and ratings",
+"k": "theoretical",
+"id": "7c4bead99c6b",
+"x": "6168d7f4fb3a"
+},
+{
+"w": "2",
+"t": "Single-Phase Half-Wave Rectifier Using a 1N4007 Diode",
+"k": "practical",
+"id": "c56ee337ffe3",
+"x": "ce9456d0288e"
+},
+{
+"w": "3",
+"t": "Thyristors (SCR, TRIAC): operation, ratings, and triggering",
+"k": "theoretical",
+"id": "5af7a2e148c3",
+"x": "3a5ef697aa30"
+},
+{
+"w": "3",
+"t": "Single-Phase Half-Wave Rectifier Using a 1N4007 Diode, and NLT Virtual Place Transformer",
+"k": "practical",
+"id": "74a600fa6b69",
+"x": "fb67d09f63a3"
+},
+{
+"w": "4",
+"t": "Single-Phase Full-Wave Rectifier Using a 1N4007 Diode, and NLT Virtual Place Transformer",
+"k": "practical",
+"id": "0b6716ffc313",
+"x": "2ef14a8c0506"
+},
+{
+"w": "4",
+"t": "Power MOSFETs: structure and switching characteristics",
+"k": "theoretical",
+"id": "844bca133d40",
+"x": "914b068c0308"
+},
+{
+"w": "5",
+"t": "Types and Classifications of Components (Diodes, Transistors, etc.)",
+"k": "theoretical",
+"id": "797e71ca9d96",
+"x": "cf5dc8d2c249"
+},
+{
+"w": "5",
+"t": "AC to AC Full-Controlled Voltage Controller Using Thyristors (SCRs)",
+"k": "practical",
+"id": "e67502b8b75a",
+"x": "0034c82e4845"
+},
+{
+"w": "6",
+"t": "AC to AC Half-Controlled Voltage Controller Using Two Anti-Parallel SCRs",
+"k": "practical",
+"id": "2c941f3e81ea",
+"x": "c63a209f57e2"
+},
+{
+"w": "6",
+"t": "IGBTs and SiC devices",
+"k": "theoretical",
+"id": "5f4c60f3036f",
+"x": "e41c20b9faaa"
+},
+{
+"w": "7",
+"t": "Single-phase Half Wave Rectifier Thyristors (SCRs)",
+"k": "practical",
+"id": "d5164220d562",
+"x": "fd038e94a9f1"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "f0804a344225",
+"x": "67cdf65faf73"
+},
+{
+"w": "8",
+"t": "AC to Dc Half-Controlled Voltage Controller Using Two Anti-Parallel SCRs",
+"k": "practical",
+"id": "07363f5d995f",
+"x": "fb39faaf7912"
+},
+{
+"w": "8",
+"t": "Methods of Operating and Stopping Devices",
+"k": "theoretical",
+"id": "da220e1e638f",
+"x": "74b558c76d4c"
+},
+{
+"w": "9",
+"t": "Power Device Protection",
+"k": "theoretical",
+"id": "6302342deaa0",
+"x": "aa17a18db01d"
+},
+{
+"w": "9",
+"t": "Full-Controlled Bridge Rectifier Using Four Thyristors (SCRs)",
+"k": "practical",
+"id": "ff2b4f76dc81",
+"x": "e67ce34256ce"
+},
+{
+"w": "10",
+"t": "Full-Controlled Bridge Rectifier Using Four Thyristors (SCRs)",
+"k": "practical",
+"id": "434a108cd413",
+"x": "dd34cb96e674"
+},
+{
+"w": "10",
+"t": "Basic Operation and Control Circuits",
+"k": "theoretical",
+"id": "df42a31fd887",
+"x": "111d1bd0dc97"
+},
+{
+"w": "11",
+"t": "Controlled Rectifiers: Single-phase and Three-phase Circuits",
+"k": "theoretical",
+"id": "6fe72de6021e",
+"x": "3f1e3e8c5972"
+},
+{
+"w": "12",
+"t": "Three-phase rectifiers",
+"k": "theoretical",
+"id": "997678532148",
+"x": "52559b150846"
+},
+{
+"w": "13",
+"t": "Half-wave and Full-wave Circuits",
+"k": "theoretical",
+"id": "3f5ac1bfd703",
+"x": "a8b938d03aa8"
+},
+{
+"w": "14",
+"t": "Final review",
+"k": "theoretical",
+"id": "81640a75eebe",
+"x": "188d9b81cfb2"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "216b24cf8aed",
+"x": "f5b3f505aaa0"
+}
+]
+},
+{
+"name": "Communication Engineering",
+"nameEn": "Communication Engineering",
+"code": "AHU14352",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "ab955143-f32c-5e41-8ec4-48f9d27e5412",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwq8l0iwnion&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to MATLAB for Communications",
+"k": "practical",
+"id": "f8181a183d39",
+"x": "ac3e7ab5a313"
+},
+{
+"w": "1",
+"t": "Sampling theorem: ideal and practical sampling, aliasing and reconstruction",
+"k": "theoretical",
+"id": "ff6ea2f1567f",
+"x": "0e1b3a8206c3"
+},
+{
+"w": "2",
+"t": "Pulse modulation: PAM, PWM and PPM",
+"k": "theoretical",
+"id": "12576b4b7cd9",
+"x": "50f2a8145ab8"
+},
+{
+"w": "2",
+"t": "Introduction to MATLAB for Communications",
+"k": "practical",
+"id": "84933626d215",
+"x": "72df99c8a455"
+},
+{
+"w": "3",
+"t": "Sampling, Aliasing and Reconstruction",
+"k": "practical",
+"id": "e4d6418d71aa",
+"x": "5d71192ca318"
+},
+{
+"w": "3",
+"t": "Pulse code modulation: quantisation, encoding, bit rate, line coding",
+"k": "theoretical",
+"id": "fd7e2e464068",
+"x": "03c897023ad6"
+},
+{
+"w": "4",
+"t": "Sampling, Aliasing and Reconstruction",
+"k": "practical",
+"id": "59ee04602102",
+"x": "80d7f6a8f2be"
+},
+{
+"w": "4",
+"t": "Digital data communication: ASK and FSK",
+"k": "theoretical",
+"id": "64d911c0cfe1",
+"x": "eba54ade1afe"
+},
+{
+"w": "5",
+"t": "Pulse Code Modulation and Quantisation",
+"k": "practical",
+"id": "0df0fe76ca36",
+"x": "b1b23d904905"
+},
+{
+"w": "5",
+"t": "PSK and QPSK; constellation diagrams",
+"k": "theoretical",
+"id": "190b468c278b",
+"x": "6ac2b3c72b8e"
+},
+{
+"w": "6",
+"t": "Quadrature amplitude modulation (QAM); bandwidth efficiency",
+"k": "theoretical",
+"id": "1575cbb823a9",
+"x": "7e506bb141a8"
+},
+{
+"w": "6",
+"t": "Digital Filters in MATLAB",
+"k": "practical",
+"id": "70f17063ff27",
+"x": "22eea21f0733"
+},
+{
+"w": "7",
+"t": "Digital Modulation: ASK, FSK and PSK",
+"k": "practical",
+"id": "91555ace89bb",
+"x": "2c2e8f35e589"
+},
+{
+"w": "8",
+"t": "Noise and Bit-Error Rate",
+"k": "practical",
+"id": "75b4c91e3fdb",
+"x": "11972fb69b55"
+},
+{
+"w": "8",
+"t": "The Fourier transform: definition, properties and transform pairs",
+"k": "theoretical",
+"id": "8844aa827053",
+"x": "3b735f353dbe"
+},
+{
+"w": "9",
+"t": "Spectra and bandwidth of modulated and biomedical signals",
+"k": "theoretical",
+"id": "06301fe9e9ea",
+"x": "c32ac23b704a"
+},
+{
+"w": "9",
+"t": "Group Project: Simulated Medical Telemetry Link",
+"k": "practical",
+"id": "cfa6260023fd",
+"x": "ca0597f501ee"
+},
+{
+"w": "10",
+"t": "Transmission lines: characteristic impedance, reflection, standing waves",
+"k": "theoretical",
+"id": "2c13a693e9c0",
+"x": "1f2609303162"
+},
+{
+"w": "10",
+"t": "Group Project: Simulated Medical Telemetry Link",
+"k": "practical",
+"id": "8e4dc828bd8f",
+"x": "76e5ad89583d"
+},
+{
+"w": "11",
+"t": "Propagation: modes, free-space path loss, link budget",
+"k": "theoretical",
+"id": "824cd383e4df",
+"x": "1c3acda038a4"
+},
+{
+"w": "12",
+"t": "Noise in analogue and digital systems: SNR, noise figure, bit-error rate",
+"k": "theoretical",
+"id": "834fef19f881",
+"x": "196659937a89"
+},
+{
+"w": "13",
+"t": "Microwave passive devices: waveguides, couplers, isolators and circulators",
+"k": "theoretical",
+"id": "980a7e1c5297",
+"x": "2e439b1d7036"
+},
+{
+"w": "14",
+"t": "Antennas: parameters, types; medical telemetry bands and coexistence",
+"k": "theoretical",
+"id": "e8813f4b654e",
+"x": "dbb99c210f2b"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "027f170594cb",
+"x": "2a9a50655596"
+}
+]
+},
+{
+"name": "Digital Signal Processing",
+"nameEn": "Digital Signal Processing",
+"code": "AHU14354",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "a70fb279-c4df-5c26-a119-5ab8295058d2",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqrc8fhrgoc&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Sampling theory in detail and quantisation error",
+"k": "theoretical",
+"id": "26b1ea8a2e37",
+"x": "63cc8b45e2b3"
+},
+{
+"w": "1",
+"t": "Sampling of Sinusoidal Signals",
+"k": "practical",
+"id": "a3724608efaa",
+"x": "2833dc445ae6"
+},
+{
+"w": "2",
+"t": "Sampling Considerations and the Anti-Aliasing Low-Pass Filter",
+"k": "practical",
+"id": "16b783069e8b",
+"x": "2f946618df7d"
+},
+{
+"w": "2",
+"t": "Digital signals: standard sequences, operations on sequences, discrete-time systems and convolution",
+"k": "theoretical",
+"id": "efbe14309a04",
+"x": "4639f17c5b04"
+},
+{
+"w": "3",
+"t": "Introduction to the Z-transform: definition and region of convergence",
+"k": "theoretical",
+"id": "315eabee42d3",
+"x": "a5466a4c11b6"
+},
+{
+"w": "3",
+"t": "Interpolation of Digital Signals",
+"k": "practical",
+"id": "cd1ed1b55c15",
+"x": "c61bb885531b"
+},
+{
+"w": "4",
+"t": "Z-transforms of standard digital signals",
+"k": "theoretical",
+"id": "1515d66696d9",
+"x": "ae3f8537fad1"
+},
+{
+"w": "4",
+"t": "Transfer Function and Frequency Response of a Second-Order Digital System",
+"k": "practical",
+"id": "b4619038ba47",
+"x": "09fe92c7a4d1"
+},
+{
+"w": "5",
+"t": "Z-transform properties, part I: linearity, time shift, scaling",
+"k": "theoretical",
+"id": "212d18c5f05e",
+"x": "6d2763346ba2"
+},
+{
+"w": "5",
+"t": "Z-Transform of Rectangular, Ramp and Triangular Pulses",
+"k": "practical",
+"id": "3fd754982588",
+"x": "1627e8e6e9e8"
+},
+{
+"w": "6",
+"t": "Z-Transform of Delayed Pulses and Truncated Cosine",
+"k": "practical",
+"id": "7329042731ba",
+"x": "dab648c88291"
+},
+{
+"w": "6",
+"t": "Z-transform properties, part II: convolution, initial and final value; inverse Z transform; transfer function and stability",
+"k": "theoretical",
+"id": "cc2238473cce",
+"x": "b5aa86af5ac3"
+},
+{
+"w": "7",
+"t": "DFT and FFT: Spectral Analysis",
+"k": "practical",
+"id": "6d2ccb9c7e43",
+"x": "ced9fd39ab9f"
+},
+{
+"w": "8",
+"t": "Filtering of a Noisy Signal with FIR and IIR Filters",
+"k": "practical",
+"id": "6be929019e71",
+"x": "134dcc7276c8"
+},
+{
+"w": "8",
+"t": "The discrete Fourier transform: definition, properties and frequency resolution",
+"k": "theoretical",
+"id": "7b6e83d7a6c5",
+"x": "4e25353abbcb"
+},
+{
+"w": "9",
+"t": "Project: ECG Spectrum and Filtering with Real Data",
+"k": "practical",
+"id": "7bcd31b4a542",
+"x": "ebe2f0eb1450"
+},
+{
+"w": "9",
+"t": "The fast Fourier transform: radix-2 algorithm and windowing",
+"k": "theoretical",
+"id": "d783df49c267",
+"x": "aaabda6046e7"
+},
+{
+"w": "10",
+"t": "Project: ECG Spectrum and Filtering with Real Data",
+"k": "practical",
+"id": "05aee4f19ea0",
+"x": "950e6601dd03"
+},
+{
+"w": "10",
+"t": "First- and second-order digital systems: difference equations and frequency response",
+"k": "theoretical",
+"id": "3403bd8a8e77",
+"x": "1666e295b1a2"
+},
+{
+"w": "11",
+"t": "Derivation of standard Fourier forms (sgn(t), t·u(t), tri(t)) and their sampled versions",
+"k": "theoretical",
+"id": "d7bb0b77f487",
+"x": "4d70c6c0ad7f"
+},
+{
+"w": "12",
+"t": "Finite impulse response filters, part I: properties and linear phase",
+"k": "theoretical",
+"id": "88bd77d013e6",
+"x": "dd139c824d1f"
+},
+{
+"w": "13",
+"t": "FIR filters, part II: design by the window method",
+"k": "theoretical",
+"id": "25995a789f7b",
+"x": "98203e31ea0b"
+},
+{
+"w": "14",
+"t": "Infinite impulse response filters: bilinear transform design; comparison of FIR and IIR; biomedical applications",
+"k": "theoretical",
+"id": "62f1c15769b8",
+"x": "c05b11c30fdf"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "96696ac37975",
+"x": "1ef55379ac30"
+}
+]
+},
+{
+"name": "Medical Diagnostic Instrumentation",
+"nameEn": "Medical Diagnostic Instrumentation",
+"code": "AHU14355",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "43715eb7-1052-56a0-97c4-dfad57da7b16",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx1omgqmuhns&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Radiation Safety and the X-Ray Machine: Components and Operation",
+"k": "practical",
+"id": "8cc6c359d0ff",
+"x": "1473fc10ee04"
+},
+{
+"w": "1",
+"t": "Nature and production of X-rays; the X-ray tube, anode and cathode, heat ratings",
+"k": "theoretical",
+"id": "bf95bd9edfbd",
+"x": "5fd9e6f86c38"
+},
+{
+"w": "2",
+"t": "Effect of kVp and mAs on Image Quality (Phantom)",
+"k": "practical",
+"id": "a8dab29ddc24",
+"x": "52683e03f00f"
+},
+{
+"w": "2",
+"t": "The X-ray generator and machine: high-voltage circuits, kVp, mA and exposure timing; dental, portable andmobile units",
+"k": "theoretical",
+"id": "d2ae3327c892",
+"x": "b4dfa39b49b1"
+},
+{
+"w": "3",
+"t": "Effect of kVp and mAs on Image Quality (Phantom)",
+"k": "practical",
+"id": "0f55ed2ec0ec",
+"x": "5ba7fee0f7ac"
+},
+{
+"w": "3",
+"t": "Radiographic image formation: attenuation, contrast, scatter, grids, image quality and patient dose",
+"k": "theoretical",
+"id": "73f8bfeb9d09",
+"x": "7d96341724d6"
+},
+{
+"w": "4",
+"t": "Quality Control Tests of the X-Ray Unit",
+"k": "practical",
+"id": "02d66446df42",
+"x": "293f754c0e4f"
+},
+{
+"w": "4",
+"t": "Digital radiography: computed radiography (CR), flat-panel detectors (DR), physical parameters ofdetectors",
+"k": "theoretical",
+"id": "afa6cd645a2d",
+"x": "4eb4d4956941"
+},
+{
+"w": "5",
+"t": "Radiation Measurement: Inverse-Square Law and Shielding",
+"k": "practical",
+"id": "49025031c5de",
+"x": "58589491cd75"
+},
+{
+"w": "5",
+"t": "Computed tomography: principles, generations, gantry geometry and system components",
+"k": "theoretical",
+"id": "900dd48fc36b",
+"x": "4287460bc0db"
+},
+{
+"w": "6",
+"t": "CT system electronics, image reconstruction (back-projection, filtered backprojection), CT numbers, patientdose",
+"k": "theoretical",
+"id": "68913a61d408",
+"x": "1b8e7aa215db"
+},
+{
+"w": "6",
+"t": "Computed Tomography: Reconstruction Simulation and Site Visit",
+"k": "practical",
+"id": "d82c33e09bdb",
+"x": "f75637a77dc5"
+},
+{
+"w": "7",
+"t": "Nuclear Medicine: Pulse-Height Spectrum and Gamma Camera",
+"k": "practical",
+"id": "4ba91aae1076",
+"x": "225970878e18"
+},
+{
+"w": "8",
+"t": "MRI: Site Visit and Magnetic Safety",
+"k": "practical",
+"id": "d5a11aa9284c",
+"x": "ae7c7d0d18aa"
+},
+{
+"w": "8",
+"t": "Nuclear medicine: radioisotopes in diagnosis, physics of radioactivity, radiation detectors and pulse-heightanalyser",
+"k": "theoretical",
+"id": "e8c5242136d2",
+"x": "dc8b2a128ba5"
+},
+{
+"w": "9",
+"t": "Diagnostic Ultrasound: Imaging Modes, Measurements and Doppler",
+"k": "practical",
+"id": "76527b5f4033",
+"x": "aea9f1b7561c"
+},
+{
+"w": "9",
+"t": "The gamma camera; emission computed tomography: SPECT and PET",
+"k": "theoretical",
+"id": "9cea0b31bfdb",
+"x": "a5f658a98174"
+},
+{
+"w": "10",
+"t": "Endoscopy: Components, Testing and Reprocessing",
+"k": "practical",
+"id": "6647eb4fd07d",
+"x": "62f2620e82c1"
+},
+{
+"w": "10",
+"t": "Magnetic resonance imaging: NMR principle, basic components, image reconstruction, biological effectsand safety",
+"k": "theoretical",
+"id": "f78209df6b0f",
+"x": "a4dbdfb2fa52"
+},
+{
+"w": "11",
+"t": "Diagnostic ultrasound: physics of ultrasonic waves, pulse-echo apparatus, A-, Band M-modes",
+"k": "theoretical",
+"id": "744a5ce35ecd",
+"x": "402924bd98da"
+},
+{
+"w": "12",
+"t": "Real-time scanners and arrays; Doppler and duplex scanners; 3-D, intravascular and portable ultrasound;biological effects",
+"k": "theoretical",
+"id": "acc028b75693",
+"x": "6a03f99dea27"
+},
+{
+"w": "13",
+"t": "Endoscopy: principles, components (light source, optics, camera, processor), rigid, flexible and capsuleendoscopes",
+"k": "theoretical",
+"id": "fb7a09c2d7be",
+"x": "4022e15314e4"
+},
+{
+"w": "14",
+"t": "Endoscopy image enhancement, complications, reprocessing and patient safety; emerging imagingtechnologies",
+"k": "theoretical",
+"id": "c54660639390",
+"x": "2b6a075217f0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "85f63a210412",
+"x": "7bcb2c0d442a"
+}
+]
+},
+{
+"name": "الأنظمة الإلكترونية الطبية",
+"nameEn": "Medical Electronic Systems",
+"code": "AHU14351",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "20f0c996-5f2c-5688-969a-f484c8745d48",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwudplow3aq1&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Op-Amp with Negative Feedback: Inverting and Non-Inverting Amplifiers",
+"k": "practical",
+"id": "220445500cb1",
+"x": "b0cc6e7b311a"
+},
+{
+"w": "1",
+"t": "The operational amplifier: introduction, input modes and parameters; op-amp with negative feedback",
+"k": "theoretical",
+"id": "64791e6007cb",
+"x": "6addc3753d04"
+},
+{
+"w": "2",
+"t": "Effects of negative feedback on op-amp impedance; closed-loop frequency response and gain-bandwidth product",
+"k": "theoretical",
+"id": "2f3f886f98b0",
+"x": "3411040ee0b6"
+},
+{
+"w": "2",
+"t": "Comparators, Integrator and Differentiator",
+"k": "practical",
+"id": "fdf00eee9f84",
+"x": "88273f33fa6d"
+},
+{
+"w": "3",
+"t": "Basic op-amp circuits: comparators, level detection, output bounding and comparator applications",
+"k": "theoretical",
+"id": "1fc6a57fbea4",
+"x": "c9b750ce679c"
+},
+{
+"w": "3",
+"t": "Active Low-Pass Filter (First Order and Sallen-Key)",
+"k": "practical",
+"id": "fe331f00582d",
+"x": "5031599847fa"
+},
+{
+"w": "4",
+"t": "Summing amplifiers, op-amp integrator and differentiator",
+"k": "theoretical",
+"id": "a4fd933c94bd",
+"x": "069a24fe834e"
+},
+{
+"w": "4",
+"t": "Active High-Pass Filter (First Order and Sallen-Key)",
+"k": "practical",
+"id": "d87a55b58502",
+"x": "b4693a93f524"
+},
+{
+"w": "5",
+"t": "Active Band-Pass Filter",
+"k": "practical",
+"id": "175d29517c7f",
+"x": "205355dd571a"
+},
+{
+"w": "5",
+"t": "Instrumentation amplifier; analogue-to-digital and digital-to-analogue converters",
+"k": "theoretical",
+"id": "23969f7a924c",
+"x": "d45a8677155e"
+},
+{
+"w": "6",
+"t": "Active filters: basic filter responses and response characteristics (Butterworth, Chebyshev, Bessel",
+"k": "theoretical",
+"id": "eb13f4494a29",
+"x": "71cda088b2d1"
+},
+{
+"w": "6",
+"t": "Band-Stop (Notch) Filters: Twin-T and State-Variable",
+"k": "practical",
+"id": "f43d19be6cc2",
+"x": "557b422c59cb"
+},
+{
+"w": "7",
+"t": "Zener and Series Voltage Regulators",
+"k": "practical",
+"id": "859437f7f0a1",
+"x": "9010b77412d7"
+},
+{
+"w": "8",
+"t": "Shunt Voltage Regulator",
+"k": "practical",
+"id": "625e0f09ef03",
+"x": "24dfd423a42c"
+},
+{
+"w": "8",
+"t": "Active low-pass and high-pass filters (Sallen-Key",
+"k": "theoretical",
+"id": "94890e99f988",
+"x": "e7da273acb0d"
+},
+{
+"w": "9",
+"t": "Relaxation Oscillator and 555 Astable Multivibrator",
+"k": "practical",
+"id": "4633d6268059",
+"x": "573b8a743a8a"
+},
+{
+"w": "9",
+"t": "Active band-pass and band-stop filters; 50 Hz notch filter",
+"k": "theoretical",
+"id": "82421e8b1786",
+"x": "e2539bcc6d2f"
+},
+{
+"w": "10",
+"t": "Instrumentation Amplifier: ECG Front End",
+"k": "practical",
+"id": "0206e47ec320",
+"x": "f7ca3b9f49d1"
+},
+{
+"w": "10",
+"t": "Voltage regulators: line and load regulation, linear series regulators, fold-back current limiting, shunt regulators",
+"k": "theoretical",
+"id": "4da44cb21839",
+"x": "6cea80a54d5d"
+},
+{
+"w": "11",
+"t": "Switching regulators: step-down, step-up and inverting",
+"k": "theoretical",
+"id": "5a2383ca1aae",
+"x": "5ad827c0bf91"
+},
+{
+"w": "12",
+"t": "Oscillators: positive feedback, Wien-bridge, Colpitts and the 555 timer as an oscillator",
+"k": "theoretical",
+"id": "24c55ee09032",
+"x": "f9c0cc664e24"
+},
+{
+"w": "13",
+"t": "Medical electronic systems: bio-potential amplifier chain, driven-right-leg circuit, isolation amplifiers",
+"k": "theoretical",
+"id": "22de8da356af",
+"x": "198edae69d8b"
+},
+{
+"w": "14",
+"t": "Electrical safety of medical electronics: leakage current, isolation, IEC 60601 requirements",
+"k": "theoretical",
+"id": "4ec4c5d5ba10",
+"x": "cb400e3a17d0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "b4a2810ee29e",
+"x": "ad1ab3688760"
+}
+]
+},
+{
+"name": "المعالجات الدقيقة",
+"nameEn": "Microprocessors",
+"code": "AHU14353",
+"stage": "3",
+"semester": "6",
+"system": "bologna",
+"oid": "51a21a7c-2d74-5b83-8d59-3e68e66cca1a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwu4330io61q&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "The Emu8086 Emulator",
+"k": "practical",
+"id": "8188ea74bda7",
+"x": "c321698041b4"
+},
+{
+"w": "1",
+"t": "Introduction to microprocessors and microprocessor-based systems; 8086 architecture and registers",
+"k": "theoretical",
+"id": "d2f0e8d966d4",
+"x": "d5b16e6d9df5"
+},
+{
+"w": "2",
+"t": "Data Movement and Addressing Modes",
+"k": "practical",
+"id": "8c8f72bee3f7",
+"x": "be1b966c3f0d"
+},
+{
+"w": "2",
+"t": "Data addressing modes: register, immediate, direct",
+"k": "theoretical",
+"id": "b5219f44e3ab",
+"x": "7e2cae65b70d"
+},
+{
+"w": "3",
+"t": "Arithmetic Instructions: Addition, Subtraction, Multiplication and Division",
+"k": "practical",
+"id": "8dfba098a5ec",
+"x": "4d9eabac36d7"
+},
+{
+"w": "3",
+"t": "Register indirect, base-plus-index, register relative and base relative-plus-index addressing",
+"k": "theoretical",
+"id": "c2d72e794eff",
+"x": "299fc137e578"
+},
+{
+"w": "4",
+"t": "Logic, Shift and Rotate Instructions",
+"k": "practical",
+"id": "690185803ef0",
+"x": "53a0b30dd474"
+},
+{
+"w": "4",
+"t": "Program-memory addressing modes; stack-memory addressing modes (PUSH, POP)",
+"k": "theoretical",
+"id": "70f026a293f4",
+"x": "4f46e71fd4a3"
+},
+{
+"w": "5",
+"t": "Jumps, Loops and Comparisons",
+"k": "practical",
+"id": "b11d2ca9ced1",
+"x": "ea415c2c15d3"
+},
+{
+"w": "5",
+"t": "Data-movement instructions; arithmetic instructions part 1: ADD, SUB, INC, DEC, CMP (signed and unsigned)",
+"k": "theoretical",
+"id": "e68a56fbacbd",
+"x": "cff6872ea625"
+},
+{
+"w": "6",
+"t": "Procedures, Stack and I/O Instructions I",
+"k": "practical",
+"id": "5179ced448b3",
+"x": "6fb6339d6e69"
+},
+{
+"w": "6",
+"t": "Arithmetic instructions part 2: MUL, IMUL, DIV, IDIV; BCD and ASCII arithmetic",
+"k": "theoretical",
+"id": "fa829aecd40d",
+"x": "02cd9755bba1"
+},
+{
+"w": "7",
+"t": "Procedures, Stack and I/O Instructions II",
+"k": "practical",
+"id": "db64e476b3d4",
+"x": "55f6adc2716c"
+},
+{
+"w": "8",
+"t": "Introduction to Arduino: Digital and Analogue I/O",
+"k": "practical",
+"id": "2bb9565a79f4",
+"x": "b18229ac1482"
+},
+{
+"w": "8",
+"t": "Logic instructions; shift and rotate instructions",
+"k": "theoretical",
+"id": "a98fa6f964e6",
+"x": "d8747bf0076d"
+},
+{
+"w": "9",
+"t": "Introduction to Arduino: Digital and Analogue I/O",
+"k": "practical",
+"id": "2faad4e6a321",
+"x": "6db4a9e03daa"
+},
+{
+"w": "9",
+"t": "Program-control instructions: jumps, loops, CALL and RET, interrupts",
+"k": "theoretical",
+"id": "34711814972e",
+"x": "5451c001c371"
+},
+{
+"w": "10",
+"t": "Hardware specifications of the 8086/8088: pin-outs, clock generator, bus buffering and timing",
+"k": "theoretical",
+"id": "6d6a89cf8a76",
+"x": "8a8513c01c79"
+},
+{
+"w": "10",
+"t": "Project: Digital Thermometer with Arduino",
+"k": "practical",
+"id": "6f1ef68e3bfd",
+"x": "ab247d18ecf3"
+},
+{
+"w": "11",
+"t": "Memory interface of the 8086/8088: memory devices and address decoding",
+"k": "theoretical",
+"id": "442f8fd84e9c",
+"x": "da9480415aa6"
+},
+{
+"w": "12",
+"t": "Basic I/O interface: I/O instructions, isolated and memory-mapped I/O, port decoding",
+"k": "theoretical",
+"id": "c1dac6482933",
+"x": "97e70909e738"
+},
+{
+"w": "13",
+"t": "Introduction to microcontrollers: Arduino architecture, digital and analogue I/O",
+"k": "theoretical",
+"id": "089f824e19b4",
+"x": "86c50a5fddc7"
+},
+{
+"w": "14",
+"t": "Microcontroller applications in medical equipment: sensor reading and display",
+"k": "theoretical",
+"id": "2b58a07cd1ee",
+"x": "0301ac777ec9"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d6a69c638f20",
+"x": "d256f26a476f"
+}
+]
+},
+{
+"name": "Medical Layser Systems",
+"nameEn": "Medical Layser Systems",
+"code": "AHU14362",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "81d3171f-cc31-57dc-8f6f-1801056742f1",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuy0ndcwlgo3&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Single-Slit Diffraction",
+"k": "practical",
+"id": "3c152904b394",
+"x": "98e04951e1e1"
+},
+{
+"w": "1",
+"t": "Course overview and optical fiber basics",
+"k": "theoretical",
+"id": "92b23a559a62",
+"x": "4337be9ed458"
+},
+{
+"w": "2",
+"t": "Polarization of Laser Light",
+"k": "practical",
+"id": "37303b13ec51",
+"x": "e18aa59d90fc"
+},
+{
+"w": "2",
+"t": "Light at a boundary: refraction and total internal reflection",
+"k": "theoretical",
+"id": "851f47478a3f",
+"x": "3f903e61b4d3"
+},
+{
+"w": "3",
+"t": "Fundamentals of lasers: how atoms are made to amplify light",
+"k": "theoretical",
+"id": "08d7d5413c3a",
+"x": "dbd7731929a3"
+},
+{
+"w": "3",
+"t": "Laser Diode Characteristics",
+"k": "practical",
+"id": "91b960bd3133",
+"x": "3be7045c3832"
+},
+{
+"w": "4",
+"t": "Laser generation: gain, threshold and pulsed operation",
+"k": "theoretical",
+"id": "42ba1f394174",
+"x": "e1ca567f9b25"
+},
+{
+"w": "4",
+"t": "Laser Beam Divergence",
+"k": "practical",
+"id": "629e98dd1b63",
+"x": "74f5d7ecc1ef"
+},
+{
+"w": "5",
+"t": "The Helium–Neon Laser",
+"k": "practical",
+"id": "455fc614d424",
+"x": "f1d8f6740117"
+},
+{
+"w": "5",
+"t": "Longitudinal (axial) modes and the shape of the laser beam",
+"k": "theoretical",
+"id": "a053dda3b8a8",
+"x": "37008ebe6749"
+},
+{
+"w": "6",
+"t": "Types of laser I — solid-state lasers: ruby, Nd:YAG and Nd:YLF",
+"k": "theoretical",
+"id": "93c9dba306c2",
+"x": "5ef468892745"
+},
+{
+"w": "6",
+"t": "Numerical Aperture of an Optical Fiber",
+"k": "practical",
+"id": "a09c6624b57d",
+"x": "26e3f0df5e35"
+},
+{
+"w": "7",
+"t": "Optical Fiber Power Losses",
+"k": "practical",
+"id": "41b54779e815",
+"x": "9d824e1b28c7"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "9abd130cfe6d",
+"x": "cea61ee94312"
+},
+{
+"w": "8",
+"t": "The Photodiode Light Detector",
+"k": "practical",
+"id": "81815cd67e91",
+"x": "6a4d15dcc198"
+},
+{
+"w": "8",
+"t": "Types of laser II — gas, dye, semiconductor and fiber lasers",
+"k": "theoretical",
+"id": "bd42c6723082",
+"x": "44edbf9ff754"
+},
+{
+"w": "9",
+"t": "Light propagation in glass fiber: the fiber as a waveguide, and power losses",
+"k": "theoretical",
+"id": "6a4cbe0f8a6f",
+"x": "5b95fcdde057"
+},
+{
+"w": "9",
+"t": "Photoconductive and Photovoltaic Detectors",
+"k": "practical",
+"id": "709ae364a3ae",
+"x": "6e3b7ced3d85"
+},
+{
+"w": "10",
+"t": "Attenuation, dispersion, splices and couplers",
+"k": "theoretical",
+"id": "030d2426cd75",
+"x": "85605f734e71"
+},
+{
+"w": "10",
+"t": "Laser–Tissue Attenuation and Safety Filters",
+"k": "practical",
+"id": "147ffb773295",
+"x": "92653521d0d3"
+},
+{
+"w": "11",
+"t": "Receiver devices and circuits: the photodiode light detector",
+"k": "theoretical",
+"id": "d5338b949c2a",
+"x": "57af19c384da"
+},
+{
+"w": "12",
+"t": "Photoemissive detectors and thermal detectors Photoconductive detectors and photovoltaic detectors",
+"k": "theoretical",
+"id": "c1875d5de7cc",
+"x": "e665ac790de0"
+},
+{
+"w": "13",
+"t": "Types of medical applications of laser",
+"k": "theoretical",
+"id": "c847a370bd76",
+"x": "be586199c5e1"
+},
+{
+"w": "14",
+"t": "Laser hazards, the standard levels for a safe working environment, and lab safety",
+"k": "theoretical",
+"id": "dd60b9d45b82",
+"x": "b3e707c2fe48"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2a62508f65aa",
+"x": "7ddbe6d611ab"
+}
+]
+},
+{
+"name": "Medical Therapiutic Instrumentation",
+"nameEn": "Medical Therapiutic Instrumentation",
+"code": "AHU14361",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "8e6756cb-4115-5942-a997-be6cc94eb53f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx1okvccmpat&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Practical demonstration of surgical tools with presentations about each type",
+"k": "practical",
+"id": "cd900f3cc9c9",
+"x": "c2e3508243c0"
+},
+{
+"w": "1",
+"t": "An introduction to surgical tools:(Ophthalmic microsurgical Instruments, Open heart & cardiovascular instruments, Gynaecology Instruments, etc.)",
+"k": "theoretical",
+"id": "ce46f7c386bc",
+"x": "5465cbaa64ae"
+},
+{
+"w": "2",
+"t": "Hemodialysis Machines · The function of the Kidneys· The Artificial Kidney· 1,5 The Dialyzers · The Membranes for Hemodialysis · The Hemodialysis Machin· The Home (Portable) Kidney Machines",
+"k": "theoretical",
+"id": "67aae511642e",
+"x": "6390ba047409"
+},
+{
+"w": "2",
+"t": "Practical training about operating and maintaining the Hemodialysis Machines",
+"k": "practical",
+"id": "97ee0dca8411",
+"x": "91178583a075"
+},
+{
+"w": "3",
+"t": "Practical training about operating and maintaining the Surgical Diathermy",
+"k": "practical",
+"id": "58dd7bf6d1b9",
+"x": "be49eba12089"
+},
+{
+"w": "3",
+"t": "Instruments for Surgery · Principle of Surgical Diathermy · Surgical Diathermy Machine·Safety Aspects in Electrosurgical Units·Surgical Diathermy Analyzers",
+"k": "theoretical",
+"id": "6cfbd34fe872",
+"x": "9137c5e74d5c"
+},
+{
+"w": "4",
+"t": "Practical demonstration of Artificial organs (internal & external)",
+"k": "practical",
+"id": "338f361cc4ed",
+"x": "f9b5468c9563"
+},
+{
+"w": "4",
+"t": "An introduction to Artificial organs (internal & external), historical perspectives and theft latest innovations regarding this topic",
+"k": "theoretical",
+"id": "e5cecb16e2d2",
+"x": "ce5d9d8338bf"
+},
+{
+"w": "5",
+"t": "Introduction to dental units: history, basic principles, and Applications · 3,9 Anatomy and Physiology of the oral cavity · Components of dental units: handpieces, air and water syringes, suction units, and control . systems",
+"k": "theoretical",
+"id": "3de999660673",
+"x": "0dfae21e3dc3"
+},
+{
+"w": "5",
+"t": "Practical training about operating and maintaining the dental units",
+"k": "practical",
+"id": "6498711101af",
+"x": "fd63d4a3e820"
+},
+{
+"w": "6",
+"t": "Practical training about operating and maintaining Audiometers and Hearing Aids",
+"k": "practical",
+"id": "b51fe115406e",
+"x": "3c2fd9c4aa8e"
+},
+{
+"w": "6",
+"t": "Types of dental units: standalone, mobile, and chair-mounted units· Dental instruments: handpieces, ultrasonic scalers, curing lights, and intraoral cameras ftft Infection control in dental units: sterilization, disinfection, and cross- contamination",
+"k": "theoretical",
+"id": "ce10e9fc7d63",
+"x": "51cda7664c76"
+},
+{
+"w": "7",
+"t": "Practical training about operating and maintaining anesthetic machines",
+"k": "practical",
+"id": "e55865bb98fe",
+"x": "bbc8a6d948c4"
+},
+{
+"w": "8",
+"t": "Audiometers and Hearing Aids · Mechanism of Hearing· Measurement of Sound· Basic Audiometer",
+"k": "theoretical",
+"id": "5514f1a3e8bc",
+"x": "33126b4d02dd"
+},
+{
+"w": "8",
+"t": "Practical training about operating and maintaining Lithotripters",
+"k": "practical",
+"id": "7c2a5fde3655",
+"x": "384bfc1420af"
+},
+{
+"w": "9",
+"t": "Pure-Tone Audiometer· Speech Audiometer· Audiometer System Bekesy .Evoked Response Audiometry System· Calibration of Audiometers",
+"k": "theoretical",
+"id": "2b14cc5f3f61",
+"x": "46741cfb7726"
+},
+{
+"w": "9",
+"t": "Practical demonstration of The Role of Biomedical Engineer in ICUs",
+"k": "practical",
+"id": "ea1344fe9da3",
+"x": "f035088d4912"
+},
+{
+"w": "10",
+"t": "Practical demonstration of The Role of Biomedical Engineer in ICUs",
+"k": "practical",
+"id": "216b03175db9",
+"x": "29ec8ff74ac9"
+},
+{
+"w": "10",
+"t": "Introduction to anesthetic units: history, basic principles, and applications ·· Anatomy and physiology of the respiratory and cardiovascular systems ·· Components of anesthetic units: vaporizers, flowmeters, breathing circuits, and monitoring · devices·Types of anesthetic units: anesthesia machines, portable anesthesia units, and regional· anesthesia equipment",
+"k": "theoretical",
+"id": "fd55628b0743",
+"x": "6f6e59dc6b46"
+},
+{
+"w": "11",
+"t": "Anesthetic agents: inhalational anesthetics, intravenous anesthetics, and local 6,9 12 anesthetics · Patient safety during anesthesia administration: airway management, ventilation, and",
+"k": "theoretical",
+"id": "b99f944a2ed9",
+"x": "a75db8ddf9f5"
+},
+{
+"w": "12",
+"t": "cardiovascular monitoring · Emergencies during anesthesia: prevention and management · Emerging technologies",
+"k": "theoretical",
+"id": "41f201fd8836",
+"x": "fae8817b8b95"
+},
+{
+"w": "13",
+"t": "Lithotripters· The Stone Disease Problem· The Shock Wave· The First 1,4 Lithotripter Machine· Modern Lithotripter Systems· Laser Lithotripsy",
+"k": "theoretical",
+"id": "96b387bb5df2",
+"x": "ffd5c44f0be1"
+},
+{
+"w": "14",
+"t": "Intensive care units ICUs· Introduction to intensive care units: history, basic L0 principles, and applications · Components of ICUs: ventilators, monitors, infusion pumps, and beds ··Types of ICUs: medical, surgical, cardiac, and 3,7 neonatal ·· Monitoring devices: electrocardiography, pulse oximetry, capnography, and invasive · monitoring·· Patient safety in ICUs: infection control, fall prevention, and pressure ulcer prevention ·· Emergencies in ICUs: prevention and management·· Emerging technologies in ICUs: artificial intelligence, telemedicine, and remote monitoring·· The Role of Biomedical Engineer in ICUs",
+"k": "theoretical",
+"id": "1f9c3d92da7a",
+"x": "3fd980d3fb60"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "fe210a62ea7c",
+"x": "e8179facc5f1"
+}
+]
+},
+{
+"name": "Object Oriented Programing",
+"nameEn": "Object Oriented Programing",
+"code": "AHU14366",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "50492a76-88b9-587f-ae20-0da20ae61f20",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzd5qj7rr76&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to C++ ft Basic syntax, variables, and data typesftFunctions and control structures",
+"k": "practical",
+"id": "89a3fdc009a1",
+"x": "5d3dce218de1"
+},
+{
+"w": "1",
+"t": "Introduction to C++ and OOP Basics ft Introduction to C++ programming language ft Basic syntax, variables, and data types ft Functions and control structures ft Introduction to object-oriented programming (OOP) concepts: classes, objects, and methods",
+"k": "theoretical",
+"id": "ae42817665ba",
+"x": "03048bd18fe8"
+},
+{
+"w": "2",
+"t": "Classes and Objects ft Defining and declaring classes ft Creating objects and using constructors ft Encapsulation and access modifiers (public, private, protected) ft Member functions and data members",
+"k": "theoretical",
+"id": "32f9db931a85",
+"x": "ca1e852c12f1"
+},
+{
+"w": "2",
+"t": "Classes and Objects ft classes, objects, and methods document analysis,",
+"k": "practical",
+"id": "87620c338dbc",
+"x": "3aa80bf5928c"
+},
+{
+"w": "3",
+"t": "Encapsulation and access modifiers (public, private, protected)ftMember functions and data member",
+"k": "practical",
+"id": "24790afa2521",
+"x": "c54db08e137b"
+},
+{
+"w": "3",
+"t": "Inheritance hierarchy and base/derived classes Inheritance and Polymorphism ft Single inheritance and multiple inheritance ft Polymorphism and function overriding .Abstract classes and pure virtual functions asses",
+"k": "theoretical",
+"id": "e9fd66c256ad",
+"x": "2d26c841c305"
+},
+{
+"w": "4",
+"t": "Dynamic Memory Allocation and Pointers ft Dynamic memory allocation with new and delete ft Introduction to pointers and references ft Memory management and deallocation ft Object lifetime and scope",
+"k": "theoretical",
+"id": "0404e8db06e6",
+"x": "63de050b67e4"
+},
+{
+"w": "4",
+"t": "Inheritance and Polymorphism in C++",
+"k": "practical",
+"id": "7fbd63bee67f",
+"x": "9665d3bc9958"
+},
+{
+"w": "5",
+"t": "Dynamic Memory Allocation and Pointers in C++",
+"k": "practical",
+"id": "b84959584a24",
+"x": "9a0c82c9ea81"
+},
+{
+"w": "5",
+"t": "Operator Overloading ft Overloading unary and binary operators ft Overloading comparison and assignment operators ft Friend functions and operator overloading ft Best practices and guidelines for operator overloading",
+"k": "theoretical",
+"id": "d50639cbcc27",
+"x": "9fc460a7a1e5"
+},
+{
+"w": "6",
+"t": "Introduction to templates and generic programming ft Function templates and class templates",
+"k": "practical",
+"id": "2ecf04474640",
+"x": "303b78070839"
+},
+{
+"w": "6",
+"t": "Templates and Generic Programming ft Introduction to templates and generic programming ft Function templates and class templates ft Template specialization ft Standard Template Library (STL) containers and algorithms",
+"k": "theoretical",
+"id": "82bb57db055f",
+"x": "bff8185af011"
+},
+{
+"w": "7",
+"t": "MidtermExam",
+"k": "theoretical",
+"id": "040612f69cc3",
+"x": "2af538a76bb6"
+},
+{
+"w": "7",
+"t": "Introduction to templates and generic programming ft Function templates and class templates",
+"k": "practical",
+"id": "e5d45bb0f1f1",
+"x": "873bd3e1138f"
+},
+{
+"w": "8",
+"t": "Operator Overloading ft Overloading unary and binary operators ft Overloading comparison and assignment operators ft Friend functions and operator overloading ft Best practices and guidelines for operator overloading",
+"k": "practical",
+"id": "87a85898ca35",
+"x": "2e4fe8f21d3c"
+},
+{
+"w": "8",
+"t": "Exception Handling ft Introduction to exception handling ft try-catch blocks and handling exceptions ft Throwing and catching exceptions ft Exception specifications and best practices",
+"k": "theoretical",
+"id": "ef3293bc3b76",
+"x": "6ef69aed1c82"
+},
+{
+"w": "9",
+"t": "Introduction to exception handling ft try-catch blocks and handling exceptions,lab9:File Handling and Streams",
+"k": "practical",
+"id": "271fba16878b",
+"x": "0a1482744a12"
+},
+{
+"w": "9",
+"t": "File Handling and Streams ft Input/output streams and file handling ft Reading from and writing to files ft Error handling and file status flags ft Working with text and binary files",
+"k": "theoretical",
+"id": "4cefb23c1c1f",
+"x": "6aa6256bb97a"
+},
+{
+"w": "10",
+"t": "Advanced OOP Concepts ft Polymorphism and virtual functions ft Virtual base classes and diamond problem ft Type casting and runtime type identification (RTTI) ft Object slicing and dynamic casting",
+"k": "theoretical",
+"id": "339a412f790d",
+"x": "b7f61c86ab60"
+},
+{
+"w": "10",
+"t": "Introduction to exception handling ft try-catch blocks and handling exceptions,lab9:File Handling and Streams",
+"k": "practical",
+"id": "c8c5de718d53",
+"x": "d7a91b835245"
+},
+{
+"w": "11",
+"t": "Standard Library Algorithms ft Overview of the standard library algorithms ft Sorting and searching algorithms ft Numeric algorithms and iterators ft Practical applications and usage examples",
+"k": "theoretical",
+"id": "d9324a31fa27",
+"x": "740c57d58e6d"
+},
+{
+"w": "12",
+"t": "Memory Management ft Smart pointers: unique_ptr, shared_ptr, weak_ptr ft Memory management strategies and pitfalls ft Resource Acquisition Is Initialization (RAII) ft Memory leaks and debugging techniques",
+"k": "theoretical",
+"id": "726be8370100",
+"x": "3bdcb98f494b"
+},
+{
+"w": "13",
+"t": "Namespaces and Organizing Code ft Using namespaces for code organization ft Creating and managing namespaces ft",
+"k": "theoretical",
+"id": "ed7c826e39f8",
+"x": "d7177e81c6c4"
+},
+{
+"w": "14",
+"t": "Namespace conflicts and resolutions ft Best practices for code modularization",
+"k": "theoretical",
+"id": "e7754a7c0cbd",
+"x": "d034a2056dea"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "0a0e1b9cb5a4",
+"x": "ff84b75b648b"
+}
+]
+},
+{
+"name": "معالجة الصور الرقمية",
+"nameEn": "Digital Image Processing",
+"code": "AHU14363",
+"stage": "4",
+"semester": "7",
+"system": "bologna",
+"oid": "4af67292-2d76-5de7-b440-3a104afda718",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgkwqrr78ec&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "CORE IMAGE PROCESSING STEPS, GENERAL PURPOSE IMAGE PROCESSING SYSTEM, HUMAN EYE STRUCTURE AND HVS",
+"k": "theoretical",
+"id": "9f5412615afb",
+"x": "31b22dad5ef7"
+},
+{
+"w": "1",
+"t": "Introduction to photo processing",
+"k": "practical",
+"id": "e6621a9cff4e",
+"x": "cd016fc9a635"
+},
+{
+"w": "2",
+"t": "Digital footage",
+"k": "practical",
+"id": "b804fb396368",
+"x": "01973a7c5cae"
+},
+{
+"w": "2",
+"t": ":: Representing digital images, their size and grey solution. She flies and then vomits through sampling. The impact of the different grey level on the images with changing detail",
+"k": "theoretical",
+"id": "e639ee5dd26c",
+"x": "17ff900ae0be"
+},
+{
+"w": "3",
+"t": "Three types of bixel neighbors and their use of candidates, the concept of edge and boundaries, definition of spatial processing.",
+"k": "theoretical",
+"id": "54393b931e0c",
+"x": "4814bc406be6"
+},
+{
+"w": "3",
+"t": "Photos analysis",
+"k": "practical",
+"id": "8746c2587579",
+"x": "b9bd49ecab4a"
+},
+{
+"w": "4",
+"t": "Reinforcement of images in the spatial corner",
+"k": "practical",
+"id": "4a42f6da4e6f",
+"x": "2f2c2259c7a2"
+},
+{
+"w": "4",
+"t": "Negative images, twists, changes in power law",
+"k": "theoretical",
+"id": "602ff60b63e9",
+"x": "cc6ee23e3ed7"
+},
+{
+"w": "5",
+"t": "Frequency image enhancement",
+"k": "practical",
+"id": "0214323d66b7",
+"x": "0a6a9c3a30eb"
+},
+{
+"w": "5",
+"t": "Definition and need of software, software equivalence.",
+"k": "theoretical",
+"id": "5035394932bf",
+"x": "a9c9940f32f5"
+},
+{
+"w": "6",
+"t": "Pressure",
+"k": "practical",
+"id": "370e47fc35f7",
+"x": "055030b02f4d"
+},
+{
+"w": "6",
+"t": "Educational processes Average photography",
+"k": "theoretical",
+"id": "cba0a874ca9b",
+"x": "25c3138eaf67"
+},
+{
+"w": "7",
+"t": "Reimport",
+"k": "practical",
+"id": "71a85a445640",
+"x": "bae210265d2a"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "e45ccfcc2fd6",
+"x": "d6add04abacc"
+},
+{
+"w": "8",
+"t": "Redundancy",
+"k": "practical",
+"id": "d72cad7f69da",
+"x": "cfc00c8d924b"
+},
+{
+"w": "8",
+"t": "Smooth candidate, written and non-written liquidation.",
+"k": "theoretical",
+"id": "d82f7868193b",
+"x": "a03f4973ba7e"
+},
+{
+"w": "9",
+"t": "Foundation for Women Candidates for Dispersal is a candidate for Blackyan and a vehicle.",
+"k": "theoretical",
+"id": "49b541be4b10",
+"x": "af984f6f1d23"
+},
+{
+"w": "9",
+"t": "Photographic chapter",
+"k": "practical",
+"id": "562cc557f09d",
+"x": "38466ded30aa"
+},
+{
+"w": "10",
+"t": "Clearing the clinic for reinforcement, Robert and Sobel masks.",
+"k": "theoretical",
+"id": "58d4005e01c2",
+"x": "b4c5f5ae6869"
+},
+{
+"w": "10",
+"t": "Colored space",
+"k": "practical",
+"id": "cd9b203f3434",
+"x": "8d915701ef78"
+},
+{
+"w": "11",
+"t": "Combining spatial reinforcement methods",
+"k": "theoretical",
+"id": "88b0cecc4c60",
+"x": "d21b7c77c100"
+},
+{
+"w": "12",
+"t": "Definitions, principles and methods",
+"k": "theoretical",
+"id": "a59ac91641ef",
+"x": "35aa8275e140"
+},
+{
+"w": "13",
+"t": "Sound effect, noise model, noise types.",
+"k": "theoretical",
+"id": "7892a285da5a",
+"x": "b2549ac496ec"
+},
+{
+"w": "14",
+"t": "Judge the type of noise and select the appropriate candidate in the spatial area.",
+"k": "theoretical",
+"id": "7d46d6d31f40",
+"x": "2d190788a520"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "4ea5097b94b9",
+"x": "881ea360b4a6"
+}
+]
+},
+{
+"name": "Artificial Intelligence",
+"nameEn": "Artificial Intelligence",
+"code": "AHU14372",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"oid": "4852f68f-fcc1-575a-912c-896c192edc21",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqlig4hx9wl&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to AI Software Tools",
+"k": "practical",
+"id": "3cf8ed9cabe6",
+"x": "2a78fdc87193"
+},
+{
+"w": "1",
+"t": "Introduction to artificial neural networks: biological neuron, artificial neuron, activation functions, architectures",
+"k": "theoretical",
+"id": "8bcf9c7cb9e4",
+"x": "7657fda9ec24"
+},
+{
+"w": "2",
+"t": "Hebb and Perceptron Networks",
+"k": "practical",
+"id": "8143e5048c91",
+"x": "e95bc08e9ab4"
+},
+{
+"w": "2",
+"t": "The Hebb network and the Hebb learning rule",
+"k": "theoretical",
+"id": "aed10b060071",
+"x": "1b00f4909697"
+},
+{
+"w": "3",
+"t": "The perceptron: learning rule, convergence and linear separability",
+"k": "theoretical",
+"id": "059ce2c4b6a1",
+"x": "517540dba3ac"
+},
+{
+"w": "3",
+"t": "Adaline and the Delta Rule",
+"k": "practical",
+"id": "cb72dfd9adcf",
+"x": "5ba82e3001f3"
+},
+{
+"w": "4",
+"t": "Pattern classification with perceptrons; logic functions",
+"k": "theoretical",
+"id": "960d31262cbb",
+"x": "5c2fc25b8473"
+},
+{
+"w": "4",
+"t": "Hetero-Associative and Auto-Associative Memory Networks",
+"k": "practical",
+"id": "dfa36ab97eb3",
+"x": "7943540120bb"
+},
+{
+"w": "5",
+"t": "The Adaline network and the delta (LMS) rule",
+"k": "theoretical",
+"id": "1607ddaf6906",
+"x": "583919c85788"
+},
+{
+"w": "5",
+"t": "Back-Propagation Network: ECG Beat Classification",
+"k": "practical",
+"id": "9a2e5a87572a",
+"x": "841bcd52af8d"
+},
+{
+"w": "6",
+"t": "Deep Learning: CNN and Transfer Learning on Medical Images",
+"k": "practical",
+"id": "857ee2f8f707",
+"x": "00d116b962fe"
+},
+{
+"w": "6",
+"t": "Hetero-associative and auto-associative memory networks; Hopfield network",
+"k": "theoretical",
+"id": "e5545ee1a407",
+"x": "4534e7a75303"
+},
+{
+"w": "7",
+"t": "Fuzzy Inference Systems",
+"k": "practical",
+"id": "e41c7e3b5b5b",
+"x": "82283d7190f3"
+},
+{
+"w": "8",
+"t": "AI Model Optimisation and Performance Evaluation",
+"k": "practical",
+"id": "5cabb4bf8d65",
+"x": "425597b44c34"
+},
+{
+"w": "8",
+"t": "Multilayer networks and back-propagation; training, validation and over-fitting",
+"k": "theoretical",
+"id": "9a212b77b2e7",
+"x": "22b323387772"
+},
+{
+"w": "9",
+"t": "Team-Based AI Project Design and Implementation",
+"k": "practical",
+"id": "162638121253",
+"x": "a4415a7a7800"
+},
+{
+"w": "9",
+"t": "Deep learning: convolutional neural networks, layers and training",
+"k": "theoretical",
+"id": "737277e31ba6",
+"x": "f750da280145"
+},
+{
+"w": "10",
+"t": "AI Project Testing, Results Analysis and Seminar Presentation",
+"k": "practical",
+"id": "4e6a07f74436",
+"x": "a00d1eafd9bd"
+},
+{
+"w": "10",
+"t": "Transfer learning and deep learning applications in medical imaging and signals",
+"k": "theoretical",
+"id": "860b48fcc0c1",
+"x": "f731df4d8fce"
+},
+{
+"w": "11",
+"t": "Fuzzy logic: fuzzy sets, membership functions, operations and rules",
+"k": "theoretical",
+"id": "d348e35e0e3f",
+"x": "e853f76eae9c"
+},
+{
+"w": "12",
+"t": "Fuzzy inference systems: Mamdani and Sugeno; applications in medical devices",
+"k": "theoretical",
+"id": "52230cd8b4c0",
+"x": "c747a9cce6b4"
+},
+{
+"w": "13",
+"t": "Optimisation: gradient descent, genetic algorithms and particle swarm optimisation",
+"k": "theoretical",
+"id": "6f65d8ed75e4",
+"x": "571e3812da06"
+},
+{
+"w": "14",
+"t": "Evaluation metrics (sensitivity, specificity, ROC); ethics, bias and regulation of medical AI",
+"k": "theoretical",
+"id": "c5f11a95666a",
+"x": "5bc8e0d88736"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "eb19ce6add07",
+"x": "c1846f42ff5b"
+}
+]
+},
+{
+"name": "Control Systems",
+"nameEn": "Control Systems",
+"code": "AHU14373",
+"stage": "4",
+"semester": "8",
+"system": "bologna",
+"oid": "9b105196-ebc1-5453-8d33-0cfbc926440c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqom9jtruqi&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "ON-OFF Control of an AC Motor with Contactors",
+"k": "practical",
+"id": "1cf2de048c47",
+"x": "ede78ebffbc4"
+},
+{
+"w": "1",
+"t": "Introduction to linear control engineering, Mathematical background.",
+"k": "theoretical",
+"id": "ed390cd0952f",
+"x": "2631502afc61"
+},
+{
+"w": "2",
+"t": "Three-Step Control and Sequential Starting of Two Motors",
+"k": "practical",
+"id": "7cf4575b4560",
+"x": "f580dd98f8a2"
+},
+{
+"w": "2",
+"t": "Laplace transform, complex variable.",
+"k": "theoretical",
+"id": "e8a48828237e",
+"x": "664f7ccfc489"
+},
+{
+"w": "3",
+"t": "Matrices, Transfer function.",
+"k": "theoretical",
+"id": "914dcde896a3",
+"x": "9ff8d0600e00"
+},
+{
+"w": "3",
+"t": "Liquid Level Control and Motor Reversing",
+"k": "practical",
+"id": "e6265838e2b9",
+"x": "19bc7b9a7185"
+},
+{
+"w": "4",
+"t": "Introduction to the PLC: Configuration and Ladder Logic",
+"k": "practical",
+"id": "ee2bb5364769",
+"x": "eb553b3f7079"
+},
+{
+"w": "4",
+"t": "block diagram representation and reduction , signal flow diagram.",
+"k": "theoretical",
+"id": "f3da36ab985e",
+"x": "2ab51a7774c3"
+},
+{
+"w": "5",
+"t": "Time domain analysis , steady–state transient analysis.",
+"k": "theoretical",
+"id": "0304a36a8413",
+"x": "97406f7427a5"
+},
+{
+"w": "5",
+"t": "PLC Boolean Logic Operations",
+"k": "practical",
+"id": "5a6ba0a447a7",
+"x": "52d0cd327ccd"
+},
+{
+"w": "6",
+"t": "Root locus technique.",
+"k": "theoretical",
+"id": "b54dd5fa23fb",
+"x": "a99b4b83c2e7"
+},
+{
+"w": "6",
+"t": "PLC Latching (Set/Reset) Program",
+"k": "practical",
+"id": "f692b565f538",
+"x": "7e5f522df657"
+},
+{
+"w": "7",
+"t": "PLC Timers and Counters",
+"k": "practical",
+"id": "e95554691117",
+"x": "d6511173a43b"
+},
+{
+"w": "8",
+"t": "Case Study: Conveyor Control",
+"k": "practical",
+"id": "aa40142aabc1",
+"x": "c50a91045091"
+},
+{
+"w": "8",
+"t": "Frequency domain analysis, Gain margin , phase margin and bode plot .",
+"k": "theoretical",
+"id": "f1b0c87dccee",
+"x": "2b439064abfc"
+},
+{
+"w": "9",
+"t": "Frequency domain synthesis , phase lead .",
+"k": "theoretical",
+"id": "22588816d7fa",
+"x": "75f6ca23682c"
+},
+{
+"w": "9",
+"t": "Case Study: Tank Fill and Discharge Control",
+"k": "practical",
+"id": "53cc9f56658c",
+"x": "456b5c4c4ec1"
+},
+{
+"w": "10",
+"t": "Compensation , phase–lag compensation lag–lead compensation .",
+"k": "theoretical",
+"id": "1fb0dac6f2c6",
+"x": "0711516e5e02"
+},
+{
+"w": "10",
+"t": "PLC Project and Presentation",
+"k": "practical",
+"id": "c318cb8c84b8",
+"x": "54058f127702"
+},
+{
+"w": "11",
+"t": "PID controllers design .",
+"k": "theoretical",
+"id": "86584413bd5a",
+"x": "d0213f2f3fd7"
+},
+{
+"w": "12",
+"t": "Introduction to PLC: Microprocessor, I/O Ports, Isolation, Filters, Drivers.",
+"k": "theoretical",
+"id": "d880843622c6",
+"x": "b459eada38bb"
+},
+{
+"w": "13",
+"t": "Introduction to PLC Memory",
+"k": "theoretical",
+"id": "620c1930bfe1",
+"x": "bcfa6f67858e"
+},
+{
+"w": "14",
+"t": "Stepper Motor, Servo Motor and DC Motor",
+"k": "theoretical",
+"id": "c06205ef0e7d",
+"x": "1784c6e0e05a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d0ecb9fee48a",
+"x": "a84680cfb507"
+}
+]
+}
+]
+}

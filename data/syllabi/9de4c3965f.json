@@ -1,0 +1,383 @@
+{
+"id": "9de4c3965f",
+"alias": [
+"4f441b0297"
+],
+"university": "كلية الحدباء الجامعة",
+"college": "College of Administration and Economics",
+"department": "Department of Financial and Banking Sciences",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Fundamentals of Computer Science I",
+"nameEn": "Fundamentals of Computer Science I",
+"code": "MHE00005",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "b60e8fc8-968b-563f-b722-01f08200207a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx0utfaa9sfg&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU.",
+"k": "theoretical",
+"id": "05602abc66c9",
+"x": "fc195297a3bb"
+},
+{
+"w": "1",
+"t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
+"k": "practical",
+"id": "6bbed9c82ec8",
+"x": "c71cfaff63f1"
+},
+{
+"w": "2",
+"t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
+"k": "practical",
+"id": "5dd35702674a",
+"x": "4c0251cbd553"
+},
+{
+"w": "2",
+"t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
+"k": "theoretical",
+"id": "8e3ec3952361",
+"x": "94f48b1916b0"
+},
+{
+"w": "3",
+"t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
+"k": "practical",
+"id": "2163f7fe348b",
+"x": "3c85a97dcff4"
+},
+{
+"w": "3",
+"t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
+"k": "theoretical",
+"id": "4e7b83aaed53",
+"x": "14060ba96c6e"
+},
+{
+"w": "4",
+"t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
+"k": "practical",
+"id": "2d8b53b823dd",
+"x": "0ffaafc9c779"
+},
+{
+"w": "4",
+"t": "Operating System and Graphical User Interface GUI: Operating System; Basics of Common Operating Systems; The User Interface; Using Mouse Techniques.",
+"k": "theoretical",
+"id": "7578e70fb210",
+"x": "7e6f98bd3552"
+},
+{
+"w": "5",
+"t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
+"k": "theoretical",
+"id": "076ed880cf3a",
+"x": "a9ebc89387fc"
+},
+{
+"w": "5",
+"t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
+"k": "practical",
+"id": "b8de8a8901f9",
+"x": "67a750c77f5f"
+},
+{
+"w": "6",
+"t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
+"k": "theoretical",
+"id": "3a754a78fb15",
+"x": "c11c7b68336e"
+},
+{
+"w": "6",
+"t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
+"k": "practical",
+"id": "6e682990f401",
+"x": "ee525dd6b3a7"
+},
+{
+"w": "7",
+"t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
+"k": "practical",
+"id": "dcd9222a56da",
+"x": "9df6c189e2e2"
+},
+{
+"w": "8",
+"t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
+"k": "practical",
+"id": "2b9ba58225c5",
+"x": "ca156ea2cafc"
+},
+{
+"w": "8",
+"t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
+"k": "theoretical",
+"id": "8479f5e2f5de",
+"x": "a34d2f4ab152"
+},
+{
+"w": "9",
+"t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
+"k": "practical",
+"id": "73b578c6645d",
+"x": "0d20b39f54b0"
+},
+{
+"w": "9",
+"t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
+"k": "theoretical",
+"id": "b58b0ec15f1d",
+"x": "1f742becce24"
+},
+{
+"w": "10",
+"t": "Google Forms: Creating online surveys and quizzes and collecting responses.",
+"k": "practical",
+"id": "10ee3a6dc064",
+"x": "3a4a3e9bc801"
+},
+{
+"w": "10",
+"t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
+"k": "theoretical",
+"id": "53fd5fb065bf",
+"x": "5c461e86ec9e"
+},
+{
+"w": "11",
+"t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
+"k": "theoretical",
+"id": "d81d3003f0aa",
+"x": "be10dcda020d"
+},
+{
+"w": "12",
+"t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
+"k": "theoretical",
+"id": "c171d336b7b2",
+"x": "7f6a96c5ac43"
+},
+{
+"w": "13",
+"t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
+"k": "theoretical",
+"id": "9507c335c958",
+"x": "080dacbac83f"
+},
+{
+"w": "14",
+"t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
+"k": "theoretical",
+"id": "d63f3e48cc69",
+"x": "e5ecef2fe19d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "ad77a8b91f6d",
+"x": "325d12fcb264"
+}
+]
+},
+{
+"name": "Fundamentals of Computer Science II",
+"nameEn": "Fundamentals of Computer Science II",
+"code": "MHE00015",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "e91313e2-0a15-5937-849e-8c7f6e1fa856",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvefolvz4rva&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Security and Networking: What is a network? Types of networks. Basic network components.",
+"k": "theoretical",
+"id": "f6a2a2ba235a",
+"x": "93f5b8554f9e"
+},
+{
+"w": "1",
+"t": "Advanced Microsoft Word: Preparing academic research papers and reports, creating automatic tables of contents and indexes, and managing references and citations.",
+"k": "practical",
+"id": "fda26f874801",
+"x": "43f9fbaf84ed"
+},
+{
+"w": "2",
+"t": "Advanced Google Docs: Creating academic documents, collaborative editing, adding comments, and managing document sharing and permissions.",
+"k": "practical",
+"id": "689a7f42815d",
+"x": "74af94e452c6"
+},
+{
+"w": "2",
+"t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
+"k": "theoretical",
+"id": "91f2f3c43c6f",
+"x": "e6aa878ad2c2"
+},
+{
+"w": "3",
+"t": "Advanced Microsoft Excel: Using advanced functions, sorting and filtering data, and performing data analysis.",
+"k": "practical",
+"id": "82b57873b0a9",
+"x": "70209cba40a8"
+},
+{
+"w": "3",
+"t": "E-Commerce: Concepts of Electronic banking services. This includes online banking, ATM and debit card services, Phone banking, SMS banking, electronic alert, Mobile banking.",
+"k": "theoretical",
+"id": "ea334f86477a",
+"x": "2cbe0f39de99"
+},
+{
+"w": "4",
+"t": "Advanced Google Sheets: Using conditional functions, pivot tables, charts, and creating interactive dashboards.",
+"k": "practical",
+"id": "2f39ba1ead06",
+"x": "b6a47db61125"
+},
+{
+"w": "4",
+"t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter.",
+"k": "theoretical",
+"id": "64ec46b7ce0c",
+"x": "6fa67c8df358"
+},
+{
+"w": "5",
+"t": "Advanced Microsoft PowerPoint: Designing professional presentations, inserting multimedia elements, and applying animations and transitions.",
+"k": "practical",
+"id": "53a21b8bec91",
+"x": "a966a6b4a77b"
+},
+{
+"w": "5",
+"t": "Computer Troubleshooting (Cont.): Basic troubleshooting techniques and tools for diagnosing and resolving issues.",
+"k": "theoretical",
+"id": "8d3d67ee2d07",
+"x": "78a4ef9ca22f"
+},
+{
+"w": "6",
+"t": "Introduction to AI: Definition of AI, History of AI, AI Techniques and Approaches.",
+"k": "theoretical",
+"id": "a6432406a6d4",
+"x": "6779d236cf81"
+},
+{
+"w": "6",
+"t": "Advanced Google Slides: Creating interactive presentations and collaborating through real-time group editing.",
+"k": "practical",
+"id": "e7cba39f4c9e",
+"x": "74744eeb4261"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "0f75a81623ea",
+"x": "bffb5c38177d"
+},
+{
+"w": "7",
+"t": "Advanced Google Forms: Creating online quizzes and surveys, linking responses to Google Sheets, and analyzing collected data.",
+"k": "practical",
+"id": "247edc0faf0a",
+"x": "23852c194eb7"
+},
+{
+"w": "8",
+"t": "Microsoft Office and PDF Applications: Converting documents between different formats, managing PDF files, and integrating Microsoft Office applications.",
+"k": "practical",
+"id": "3417231349fd",
+"x": "705e1b020eb6"
+},
+{
+"w": "8",
+"t": "Introduction to AI (Cont.): Key Characteristics of AI, Benefits of AI, Challenges and Ethical considerations.",
+"k": "theoretical",
+"id": "3583d3f6caed",
+"x": "f4390fef0ec6"
+},
+{
+"w": "9",
+"t": "Artificial Intelligence Applications: Using AI tools for academic research, writing assistance, summarization, and data analysis.",
+"k": "practical",
+"id": "21e862b8df0e",
+"x": "41ca1b578d75"
+},
+{
+"w": "9",
+"t": "The Role of AI in Modern Smartphones: AI-Driven Mobile Technologies, Virtual Assistants (Siri, Google Assistant, Alexa).",
+"k": "theoretical",
+"id": "f6465eb7c886",
+"x": "6581ae483d56"
+},
+{
+"w": "10",
+"t": "The Role of AI in Modern Smartphones (Cont.): Adaptive Learning, Real-Time Translation Services.",
+"k": "theoretical",
+"id": "4d55f3a68df5",
+"x": "5f02f2dfe15a"
+},
+{
+"w": "10",
+"t": "Integrated Digital Project: Developing and presenting an integrated project using desktop office applications, cloud-based tools, and artificial intelligence applications.",
+"k": "practical",
+"id": "68c94cc3f5db",
+"x": "0ff26371c2b1"
+},
+{
+"w": "11",
+"t": "Applications and Tools of AI: Overview of AI Applications in Various Industries, Education and Healthcare.",
+"k": "theoretical",
+"id": "0284f2550247",
+"x": "319e26eac04b"
+},
+{
+"w": "12",
+"t": "Applications and Tools of AI (Cont.): Transportation, Marketing and Advertising.",
+"k": "theoretical",
+"id": "f1e70b3c9525",
+"x": "7006bba0ebe2"
+},
+{
+"w": "13",
+"t": "Applications and Tools of AI (Cont.): Finance, Robotics and Automation Technologies.",
+"k": "theoretical",
+"id": "1937d1018a36",
+"x": "d91d4947df00"
+},
+{
+"w": "14",
+"t": "AI and Society: How AI affects social, AI and international relations, AI and the future of humanity.",
+"k": "theoretical",
+"id": "174239de61a7",
+"x": "c98df4891a8a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2f6196ece4c2",
+"x": "27f38f6ff4d9"
+}
+]
+}
+]
+}

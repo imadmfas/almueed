@@ -9,6 +9,2029 @@
 "year": "2026-2027",
 "courses": [
 {
+"name": "Computer Principles I",
+"nameEn": "Computer Principles I",
+"code": "MHE00005",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "d6fb7003-2559-5f75-a10b-7bb07e1580bc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvey066e4ge6&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the Computer Laboratory and Basic Computer Operations",
+"k": "practical",
+"id": "04d625813aca",
+"x": "75b8e9b3f18f"
+},
+{
+"w": "1",
+"t": "Introduction to Computers: Definition, Characteristics, Types, and Applications",
+"k": "theoretical",
+"id": "c8d413cd9707",
+"x": "56751ddce625"
+},
+{
+"w": "2",
+"t": "Computer Hardware: Input, Output, Processing, and Storage Devices",
+"k": "theoretical",
+"id": "44510467272c",
+"x": "760ef85cfaed"
+},
+{
+"w": "2",
+"t": "Using Windows: Desktop, Taskbar, Settings, and File Explorer",
+"k": "practical",
+"id": "7cb7b27d7b33",
+"x": "2db092c58ced"
+},
+{
+"w": "3",
+"t": "Creating, Copying, Moving, Renaming, and Organizing Files and Folders",
+"k": "practical",
+"id": "36f2a494df53",
+"x": "773265e9325e"
+},
+{
+"w": "3",
+"t": "Operating Systems: Functions, Types, and Windows Fundamentals",
+"k": "theoretical",
+"id": "3f2eb5f71ca1",
+"x": "71bf07176084"
+},
+{
+"w": "4",
+"t": "Computer Memory and Storage: RAM, ROM, HDD, SSD, and Storage Units",
+"k": "theoretical",
+"id": "6ed279eac0c5",
+"x": "e52de8fd6aeb"
+},
+{
+"w": "4",
+"t": "Microsoft Word: Creating, Saving, and Formatting Documents",
+"k": "practical",
+"id": "cf6fc193c251",
+"x": "957f5875569a"
+},
+{
+"w": "5",
+"t": "Microsoft Word: Tables, Page Layout, Headers, and Laboratory Report Preparation",
+"k": "practical",
+"id": "6ad475f924e7",
+"x": "feab64db7f0c"
+},
+{
+"w": "5",
+"t": "Computer Networks and Internet Fundamentals",
+"k": "theoretical",
+"id": "db39f4e1390f",
+"x": "9166a838048a"
+},
+{
+"w": "6",
+"t": "Cybersecurity: Malware, Password Protection, and Data Privacy",
+"k": "theoretical",
+"id": "0d4bef31401f",
+"x": "77b5d3e7bdb5"
+},
+{
+"w": "6",
+"t": "Microsoft Excel: Creating Worksheets and Entering Laboratory Data",
+"k": "practical",
+"id": "9a695c8a303b",
+"x": "5d3acf988400"
+},
+{
+"w": "7",
+"t": "Microsoft Excel: Basic Formulas (SUM, AVERAGE, MIN, MAX, COUNT)",
+"k": "practical",
+"id": "08d26a5b00df",
+"x": "10a37e3cb38a"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "4292bf3e7c8f",
+"x": "63e442efec2e"
+},
+{
+"w": "8",
+"t": "Microsoft Excel: Sorting, Filtering, and Organizing Patient Test Results",
+"k": "practical",
+"id": "12888ec1ec2e",
+"x": "201692e47da9"
+},
+{
+"w": "8",
+"t": "Introduction to Microsoft Word and Document Processing",
+"k": "theoretical",
+"id": "aa9334286cba",
+"x": "ee5f4dbb2536"
+},
+{
+"w": "9",
+"t": "Microsoft Excel: Creating Charts for Laboratory Data",
+"k": "practical",
+"id": "63bfde94533d",
+"x": "8206dbffdb79"
+},
+{
+"w": "9",
+"t": "Microsoft Excel: Spreadsheets, Cells, Rows, Columns, and Formulas",
+"k": "theoretical",
+"id": "e40f9c689e68",
+"x": "0b019a31fe81"
+},
+{
+"w": "10",
+"t": "Microsoft Excel: Practical Laboratory Data Analysis Exercises",
+"k": "practical",
+"id": "b82f77e007ab",
+"x": "121abed68815"
+},
+{
+"w": "10",
+"t": "Data Organization and Basic Statistical Functions in Excel",
+"k": "theoretical",
+"id": "e628d3fe4e76",
+"x": "37d995920e08"
+},
+{
+"w": "11",
+"t": "Microsoft PowerPoint and Scientific Presentations",
+"k": "theoretical",
+"id": "4aacc78c35a2",
+"x": "5f1ae6b5203c"
+},
+{
+"w": "12",
+"t": "Computer Applications in Medical Laboratory Techniques",
+"k": "theoretical",
+"id": "b35f193e0700",
+"x": "6b16fa7fa8df"
+},
+{
+"w": "13",
+"t": "Laboratory Information Systems (LIS) and Electronic Medical Records",
+"k": "theoretical",
+"id": "29dbdce486ca",
+"x": "24bc9736c2de"
+},
+{
+"w": "14",
+"t": "Digital Laboratory Data Management and Patient Confidentiality",
+"k": "theoretical",
+"id": "488b0bb35f1c",
+"x": "f381675e50dc"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "9707a253f0e5",
+"x": "75c68995bb27"
+}
+]
+},
+{
+"name": "General Chemistry I",
+"nameEn": "General Chemistry I",
+"code": "AHU15101",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "1ddccd07-87e2-570c-8ddc-0cf908be0539",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh2cn4suen8&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory instruction , safety rule , equipment’s",
+"k": "practical",
+"id": "403abd5ae123",
+"x": "863e77349c64"
+},
+{
+"w": "1",
+"t": "Introduction to chemistry (matter , structure of atom , periodic table , isotopes , atomic number ,mass number, composition of matter ,types of bonds)",
+"k": "theoretical",
+"id": "64e20eba6014",
+"x": "386c59a31af8"
+},
+{
+"w": "2",
+"t": "Analytical chemistry Methods of analysis Types of Solution ,preparation of standard solution unit, concentration , percentage ,",
+"k": "theoretical",
+"id": "40bc5d28e569",
+"x": "b5d6007c4927"
+},
+{
+"w": "2",
+"t": "Practice With balances ( preparation of different types of solutions. Percentage sol (w/v % , v/v % , w/w %) ppm",
+"k": "practical",
+"id": "de896acf1dc0",
+"x": "5ea673eb62d5"
+},
+{
+"w": "3",
+"t": "Normal solution , molar solution , dilution",
+"k": "practical",
+"id": "4d18b8a0ee40",
+"x": "3b9c4e955151"
+},
+{
+"w": "3",
+"t": "Molar solution , Normal solution, parts per million",
+"k": "theoretical",
+"id": "ca843067f277",
+"x": "9ee6f411dc1f"
+},
+{
+"w": "4",
+"t": "Neutralization reaction (standardization of NaOH against standard HCl Determination of acetic acid in vinegar",
+"k": "practical",
+"id": "23633ca1f1c0",
+"x": "6adee8815d26"
+},
+{
+"w": "4",
+"t": "Acid base theory , types of Chemical reactions, ,PH ,neutralization reaction",
+"k": "theoretical",
+"id": "d47b7c83c378",
+"x": "bfa7c37330f5"
+},
+{
+"w": "5",
+"t": "Periodic table, equilibrium constant ,buffer solution",
+"k": "theoretical",
+"id": "25a0cc7861dd",
+"x": "33d7c024d5a3"
+},
+{
+"w": "5",
+"t": "Oxid-edox titration Titration of KMNO4 solution against oxalic acid",
+"k": "practical",
+"id": "c892e87cf33b",
+"x": "c69e0e8c0988"
+},
+{
+"w": "6",
+"t": "Acid-base titration, oxidation –reduction reaction",
+"k": "theoretical",
+"id": "3c18a7d96e2e",
+"x": "8e4f35a38032"
+},
+{
+"w": "6",
+"t": "Buffer solutions preparation and PH determination",
+"k": "practical",
+"id": "6f5b76cc4c0d",
+"x": "6bf5871c51eb"
+},
+{
+"w": "7",
+"t": "Identification of some common inorganic cation",
+"k": "practical",
+"id": "797608dc972c",
+"x": "f30aba9c83c3"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "dc24f686188a",
+"x": "cbe5854bbd8a"
+},
+{
+"w": "8",
+"t": "Spectroscopy (Optical spectroscopy , Beer's lambert law)",
+"k": "theoretical",
+"id": "a8b117d20214",
+"x": "4a0b9d701ad6"
+},
+{
+"w": "8",
+"t": "Identification of some common inorganic anions",
+"k": "practical",
+"id": "e7de32ae94bf",
+"x": "fca3f2c34d5e"
+},
+{
+"w": "9",
+"t": "Determination of melting point",
+"k": "practical",
+"id": "dd93e312a558",
+"x": "af9f4f14fb01"
+},
+{
+"w": "10",
+"t": "Structure of carbon compounds ( alkanes , alkenes , alkynes , halogen compound)",
+"k": "theoretical",
+"id": "36f7475cc1a1",
+"x": "6d4e618148b1"
+},
+{
+"w": "10",
+"t": "Determination of boiling point",
+"k": "practical",
+"id": "bad53fb3ead7",
+"x": "4171c3c460ff"
+},
+{
+"w": "11",
+"t": "Alcohols , classification , properties reaction",
+"k": "theoretical",
+"id": "8107f62035ad",
+"x": "049f9242d16f"
+},
+{
+"w": "12",
+"t": "Aldehydes and ketones properties reaction",
+"k": "theoretical",
+"id": "ef871e59d4f0",
+"x": "76393d52665c"
+},
+{
+"w": "13",
+"t": "Carboxylic acid , Aromatic , Hydrocarbon",
+"k": "theoretical",
+"id": "917e190abdf8",
+"x": "7968bda08441"
+},
+{
+"w": "14",
+"t": "Amines ,properties ,chemical reaction",
+"k": "theoretical",
+"id": "72472bde48f1",
+"x": "38c914df1f88"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "bf22d8093b98",
+"x": "e62db2c3b290"
+}
+]
+},
+{
+"name": "Human biology I",
+"nameEn": "Human biology I",
+"code": "AHU15102",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "a30764c9-a121-5b9e-bf3e-63144e8e9380",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwj7iqmu9c0t&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Definition of Biology, The Science of Biology, Importance of study Biology, Cell Theory, Some subdivision of Biology",
+"k": "theoretical",
+"id": "0e50eb60b90d",
+"x": "d822765d6e3a"
+},
+{
+"w": "1",
+"t": "The Microscope & Wet Mount Preparation",
+"k": "practical",
+"id": "1844c18608f5",
+"x": "def8489004f2"
+},
+{
+"w": "2",
+"t": "The Kingdom of living things, Classification of Organisms, Categories of Classification of Organisms, The five Kingdom Scheme of Classification",
+"k": "theoretical",
+"id": "1b00fabfca67",
+"x": "352471ea8ba5"
+},
+{
+"w": "2",
+"t": "Taxonomy and Classification",
+"k": "practical",
+"id": "6fc95b6fa2bf",
+"x": "aab590760d99"
+},
+{
+"w": "3",
+"t": "Prokaryotes vs Eukaryotes",
+"k": "practical",
+"id": "195b2f556879",
+"x": "d655517763e6"
+},
+{
+"w": "3",
+"t": "Cell Structure, Organelles and Functions, Physical Properties of Cells",
+"k": "theoretical",
+"id": "d665731e6ce9",
+"x": "472f7b168e98"
+},
+{
+"w": "4",
+"t": "Cell Structure, Organelles and Functions, Physical Properties of Cells",
+"k": "theoretical",
+"id": "246c4be6edad",
+"x": "258a8981ec07"
+},
+{
+"w": "4",
+"t": "Meiosis and Gametogenesis",
+"k": "practical",
+"id": "cd8a62ecd97f",
+"x": "d626d0d83e0c"
+},
+{
+"w": "5",
+"t": "DNA Extraction and Structure",
+"k": "practical",
+"id": "56587f7227d0",
+"x": "4782da65ffa2"
+},
+{
+"w": "5",
+"t": "learning Cell Membrane, Structure, Functions, Endocytosis, Exocytosis",
+"k": "theoretical",
+"id": "7d23728788a1",
+"x": "205c7713250c"
+},
+{
+"w": "6",
+"t": "Genetic Codes - Transcription",
+"k": "practical",
+"id": "0e3800643ee3",
+"x": "1956825c26f5"
+},
+{
+"w": "6",
+"t": "Chemical composition of Cells, Biochemistry of cell",
+"k": "theoretical",
+"id": "2d6ab36eea33",
+"x": "568dc718dea0"
+},
+{
+"w": "7",
+"t": "Translation, and Mutation.",
+"k": "practical",
+"id": "1967a7da27a9",
+"x": "ad193cdd8345"
+},
+{
+"w": "7",
+"t": "Prokaryotes Cells, Eukaryotes Cells, Difference, Characteristics and Comparison",
+"k": "theoretical",
+"id": "d72404fcf9cb",
+"x": "898f85528ba1"
+},
+{
+"w": "8",
+"t": "Human Organ Systems.",
+"k": "practical",
+"id": "66585bb2cf60",
+"x": "0a980e72c820"
+},
+{
+"w": "8",
+"t": "The Characteristics of living things (Organisms), Evaluation, Adaptation, Respiration, Homeostasis, Metabolism, Anabolism, Catabolism, Respond to stimuli, Reproduction",
+"k": "theoretical",
+"id": "75d023906d0b",
+"x": "3e671fb3a090"
+},
+{
+"w": "9",
+"t": "Cell Division (Mitosis)",
+"k": "theoretical",
+"id": "63f1e14d33c4",
+"x": "4533a3a1dabd"
+},
+{
+"w": "9",
+"t": "Viruses and Bacteriophages",
+"k": "practical",
+"id": "c3cfc73bdc1b",
+"x": "f0df5d51a5b7"
+},
+{
+"w": "10",
+"t": "Cell Division (Meiosis)",
+"k": "theoretical",
+"id": "108aedd03a21",
+"x": "1d0d436411bb"
+},
+{
+"w": "10",
+"t": "Kingdom Monera - Bacteria Morphology",
+"k": "practical",
+"id": "7423cd45266c",
+"x": "f282bfc939aa"
+},
+{
+"w": "11",
+"t": "Inheritance, Genetic Concepts and Principles",
+"k": "theoretical",
+"id": "c90083f121a8",
+"x": "8407c122a964"
+},
+{
+"w": "12",
+"t": "Gene Expression, Concepts, Mechanism of action",
+"k": "theoretical",
+"id": "7c5c864b0405",
+"x": "ec61570e0494"
+},
+{
+"w": "13",
+"t": "Organ Systems (Digestive, Circulatory, Respiratory, Urinary, Muscularly, Nervous) Systems",
+"k": "theoretical",
+"id": "b07a6731c88d",
+"x": "d96309175d8a"
+},
+{
+"w": "14",
+"t": "Viruses, Viriods, Prions, Bacteriophages, Viral life cycle, Characteristics, Shapes, Viral Human Diseases, Harmful of Viruses",
+"k": "theoretical",
+"id": "42fb6dbcc04e",
+"x": "c7fced189283"
+},
+{
+"w": "15",
+"t": "Kingdom of Monera: Phylum Schizophyta (Bacteria), Classification, Structure, Morphology, Growth, Function,",
+"k": "theoretical",
+"id": "0bfd1adbae60",
+"x": "c79a42e509c9"
+}
+]
+},
+{
+"name": "Laboratory Instruments I",
+"nameEn": "Laboratory Instruments I",
+"code": "AHU15103",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "d7e14698-0b8e-573f-9aba-6b8b05f086c2",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwj7yp6drbig&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General introduction and Ordinary Microscope",
+"k": "theoretical",
+"id": "089a62dd8fbd",
+"x": "ccabcc76aee0"
+},
+{
+"w": "1",
+"t": "General Introduction & Laboratory Safety.",
+"k": "practical",
+"id": "39c47d0d3b38",
+"x": "2e78c58bab16"
+},
+{
+"w": "2",
+"t": "Advanced Light Microscopy (Darkfield, Phase Contrast & Fluorescent).",
+"k": "practical",
+"id": "c745fb86ca4c",
+"x": "2c96c9f841f0"
+},
+{
+"w": "2",
+"t": "Light Microscopes: Microscopes Depending on lens system: Simple microscope ,Compound microscope",
+"k": "theoretical",
+"id": "ec7bf1ed03a0",
+"x": "d7d099f0487a"
+},
+{
+"w": "3",
+"t": "Electron Microscopy (Tutorial & Comparative Lab).",
+"k": "practical",
+"id": "0b3c6f22bdc3",
+"x": "63593031df72"
+},
+{
+"w": "3",
+"t": "Light Microscopes: Microscopes Depending on lens system: Simple microscope , Compound microscope",
+"k": "theoretical",
+"id": "1036f0a41d6b",
+"x": "db996b227d13"
+},
+{
+"w": "4",
+"t": "Parts & principle of the microscope Illumination, Magnification and resolution Setting up & Applications Care & safety",
+"k": "theoretical",
+"id": "3ce574f0488a",
+"x": "d54d030c670b"
+},
+{
+"w": "4",
+"t": "Spectroscopy Principles & Beer-Lambert Law.",
+"k": "practical",
+"id": "e57d38079a7c",
+"x": "7082e4dea3f3"
+},
+{
+"w": "5",
+"t": "Parts & principle of the microscope Illumination, Magnification and resolution ,Setting up & Applications , Care & safety",
+"k": "theoretical",
+"id": "80380c80e677",
+"x": "e239423c9428"
+},
+{
+"w": "5",
+"t": "Photometer and Spectrometer Basics.",
+"k": "practical",
+"id": "f43d11d06c02",
+"x": "83887fc814f1"
+},
+{
+"w": "6",
+"t": "Spectrophotometer Operation & Calibration.",
+"k": "practical",
+"id": "049f8d366c93",
+"x": "78ad50873962"
+},
+{
+"w": "6",
+"t": "Parts & principle of the microscope ,Illumination, Magnification and resolution ,Setting up & Applications , Care & safety",
+"k": "theoretical",
+"id": "5f6cc1ab05e5",
+"x": "468a0820966c"
+},
+{
+"w": "7",
+"t": "Parts & principle of the microscope ,Illumination, Magnification and resolution ,Setting up & Applications ,Care & safety",
+"k": "theoretical",
+"id": "d69e7ec74fdc",
+"x": "08399b7a6570"
+},
+{
+"w": "7",
+"t": "Centrifugation",
+"k": "practical",
+"id": "e7bc47d960e3",
+"x": "89403c88429d"
+},
+{
+"w": "8",
+"t": "Chromatography Apparatus (Paper & Thin Layer).",
+"k": "practical",
+"id": "22b2ebeeb824",
+"x": "aac14feb9c54"
+},
+{
+"w": "8",
+"t": "Electron Microscope: Parts & principle,Magnification & resolution ,Applications",
+"k": "theoretical",
+"id": "b7a9f19964f5",
+"x": "1743303aaa5c"
+},
+{
+"w": "9",
+"t": "Electrophoresis Apparatus & Principles.",
+"k": "practical",
+"id": "a905701f6d2c",
+"x": "8eaaf244193f"
+},
+{
+"w": "9",
+"t": "Spectrophotometer: Parts & principle ,Setting up & Calibration, Uses and care",
+"k": "theoretical",
+"id": "f269c95f8a29",
+"x": "cf357769baa9"
+},
+{
+"w": "10",
+"t": "Filtration Apparatus & Types of Filters",
+"k": "practical",
+"id": "33ec1d0529f4",
+"x": "bc48b9df33a5"
+},
+{
+"w": "10",
+"t": "Spectrophotometer: Parts & principle ,Setting up & Calibration ,Uses and care",
+"k": "theoretical",
+"id": "625703369eb9",
+"x": "5c795acbad88"
+},
+{
+"w": "11",
+"t": "Centrifugation: Parts & principle of the centrifuge ,Types & Applications, Care and safety",
+"k": "theoretical",
+"id": "991d401db114",
+"x": "4b36f3bd935f"
+},
+{
+"w": "12",
+"t": "Autoclave: Principle & Applications, Care and safety",
+"k": "theoretical",
+"id": "3ac3a810743d",
+"x": "13e7106f3114"
+},
+{
+"w": "13",
+"t": "Microbiological Safety Cabinet:Types of safety cabinet ,Principle & Applications ,Maintenance of safety cabinet",
+"k": "theoretical",
+"id": "2350306d27fa",
+"x": "4e1dc4904b30"
+},
+{
+"w": "14",
+"t": "Incubator: Types of incubators Principle & Applications ,Care of incubator",
+"k": "theoretical",
+"id": "aa5eae781d70",
+"x": "2458455ccff8"
+},
+{
+"w": "15",
+"t": "Balance: Types – Parts – Applications – Advantages – Disadvantage",
+"k": "theoretical",
+"id": "abc06e0a5fc7",
+"x": "855102de8d8e"
+}
+]
+},
+{
+"name": "Anatomy",
+"nameEn": "Anatomy",
+"code": "AHU15112",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "e515bc56-4237-5f7d-af05-f5e9fc0e0587",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwza8fnonoac&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to anatomy and human body, level of organization ,anatomical position ,body regions and cavities ,body planes and sections ,directional terms",
+"k": "practical",
+"id": "ab86595ec370",
+"x": "cd72502c0b10"
+},
+{
+"w": "1",
+"t": "General Anatomy :Introduction to anatomy and human body, level of organization ,anatomical position ,body regions and cavities ,body planes and sections ,directional terms .",
+"k": "theoretical",
+"id": "d5b41431b77c",
+"x": "6e3dec60dd55"
+},
+{
+"w": "2",
+"t": "Tissues and membranes",
+"k": "theoretical",
+"id": "c79ae45a145d",
+"x": "8effdec21a74"
+},
+{
+"w": "2",
+"t": "Tissue and membranes",
+"k": "practical",
+"id": "de7e3e02cd2f",
+"x": "cf86f32ddf18"
+},
+{
+"w": "3",
+"t": "Body regions Upper limb ,lower limb ,thorax",
+"k": "theoretical",
+"id": "6789ecd247ea",
+"x": "649d4fd96c38"
+},
+{
+"w": "3",
+"t": "Upper limb, lower limb and thorax",
+"k": "practical",
+"id": "a214155aabfe",
+"x": "6352d724cb9d"
+},
+{
+"w": "4",
+"t": "Abdomen ,pelvis ,head and neck",
+"k": "theoretical",
+"id": "13df9545e3eb",
+"x": "e6bc8d3fd64f"
+},
+{
+"w": "4",
+"t": "Abdomen, pelvis, head and neck",
+"k": "practical",
+"id": "6daa9af4d31b",
+"x": "eb233fcec703"
+},
+{
+"w": "5",
+"t": "Musculoskeletal system: Bones, joints and muscles",
+"k": "practical",
+"id": "2d52f7f5a6fb",
+"x": "d7f470213b69"
+},
+{
+"w": "5",
+"t": "Body systems :Musculoskeletal system: Bones ,joints and muscles",
+"k": "theoretical",
+"id": "3e39a3396758",
+"x": "0ba32bca65bb"
+},
+{
+"w": "6",
+"t": "Digestive system: Digestive tract ,Accessories and glands",
+"k": "practical",
+"id": "e102ecdd0150",
+"x": "ffb06e6ee9ab"
+},
+{
+"w": "6",
+"t": "Digestive system: Digestive tract ,Accessories and glands",
+"k": "theoretical",
+"id": "fe52e60bc177",
+"x": "3a3de9b9cb02"
+},
+{
+"w": "7",
+"t": "Cardiovascular system: heart , blood vessels.",
+"k": "practical",
+"id": "c5f15ca34104",
+"x": "11f88dcd581d"
+},
+{
+"w": "8",
+"t": "Cardiovascular system: heart, blood vessels.",
+"k": "theoretical",
+"id": "6283c9826b4d",
+"x": "a628c0c6fba3"
+},
+{
+"w": "8",
+"t": "Lymphatic system",
+"k": "practical",
+"id": "fbee35748d6e",
+"x": "e492a73eb05c"
+},
+{
+"w": "9",
+"t": "Respiratory system and Endocrine system",
+"k": "practical",
+"id": "1aafc3a072c3",
+"x": "14fac56a2ccd"
+},
+{
+"w": "9",
+"t": "lymphatic system",
+"k": "theoretical",
+"id": "bcdc7bc329e3",
+"x": "755d15d56efc"
+},
+{
+"w": "10",
+"t": "Nervous system: central nervous system ,peripheral nervous system",
+"k": "practical",
+"id": "7259d09f08b8",
+"x": "ad72e84ecf8e"
+},
+{
+"w": "10",
+"t": "Endocrine system",
+"k": "theoretical",
+"id": "e3e40b044180",
+"x": "82730b7a6197"
+},
+{
+"w": "11",
+"t": "Special senses",
+"k": "theoretical",
+"id": "b27e8b22de80",
+"x": "2646a239fe46"
+},
+{
+"w": "12",
+"t": "Urinary system",
+"k": "theoretical",
+"id": "3e874a517d2b",
+"x": "4f9d980a00a3"
+},
+{
+"w": "13",
+"t": "Reproductive system",
+"k": "theoretical",
+"id": "560c1e830848",
+"x": "16e0faf7ca3c"
+},
+{
+"w": "14",
+"t": "Gynecology, pregnancy , childbirth , Embryology, Childhood, growth and development",
+"k": "theoretical",
+"id": "a1dd0831827c",
+"x": "dd4c3802b0f0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "fb5106632a3b",
+"x": "82091ba98993"
+}
+]
+},
+{
+"name": "Computer Principles II",
+"nameEn": "Computer Principles II",
+"code": "MHE00015",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "2ef4d688-3851-50ff-8c38-55646332ae6e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtq66w55dj8&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Advanced Microsoft Word: Preparing academic research papers and reports, creating automatic tables ofcontents and indexes, and managing references and citations.",
+"k": "practical",
+"id": "1ab144d1071f",
+"x": "521e71c7457c"
+},
+{
+"w": "1",
+"t": "Security and Networking: What is a network? Types of networks. Basic network components.",
+"k": "theoretical",
+"id": "f57fecb6de15",
+"x": "e13ed0cd5f17"
+},
+{
+"w": "2",
+"t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
+"k": "theoretical",
+"id": "24c2ebda600a",
+"x": "d34eb2313cc0"
+},
+{
+"w": "2",
+"t": "Advanced Google Docs: Creating academic documents, collaborative editing, adding comments, and managing document sharing and permissions.",
+"k": "practical",
+"id": "fe5e986f3ae9",
+"x": "6278809911a0"
+},
+{
+"w": "3",
+"t": "E-Commerce: Concepts of Electronic banking services. This includes online banking, ATM and debit cardservices, Phone banking, SMS banking, electronic alert, Mobile banking.",
+"k": "theoretical",
+"id": "3c39e0eeb3fc",
+"x": "321c3e29ce5a"
+},
+{
+"w": "3",
+"t": "Advanced Microsoft Excel: Using advanced functions, sorting and filtering data, and performing dataanalysis.",
+"k": "practical",
+"id": "67dabc101227",
+"x": "37d9bef345d3"
+},
+{
+"w": "4",
+"t": "Computer Troubleshooting: Identifying and solving common hardware and software problems thatcomputer users encounter.",
+"k": "theoretical",
+"id": "44e764cb5ddd",
+"x": "f0c5a4c1b76d"
+},
+{
+"w": "4",
+"t": "Advanced Google Sheets: Using conditional functions, pivot tables, charts, and creating interactivedashboards.",
+"k": "practical",
+"id": "617b7a57ac5e",
+"x": "aa5fb4a6c077"
+},
+{
+"w": "5",
+"t": "Advanced Microsoft PowerPoint: Designing professional presentations, inserting multimedia elements, and applying animations and transitions.",
+"k": "practical",
+"id": "23ea821d899d",
+"x": "4c71af2e7682"
+},
+{
+"w": "5",
+"t": "Computer Troubleshooting (Cont.): Basic troubleshooting techniques and tools for diagnosing andresolving issues.",
+"k": "theoretical",
+"id": "8c84cf7b42bb",
+"x": "fa26b54c052b"
+},
+{
+"w": "6",
+"t": "Advanced Google Slides: Creating interactive presentations and collaborating through real-time group editing.",
+"k": "practical",
+"id": "1e144df524f9",
+"x": "be26e12e8595"
+},
+{
+"w": "6",
+"t": "Introduction to AI: Definition of AI, History of AI, AI Techniques and Approaches.",
+"k": "theoretical",
+"id": "52f7dbbf4314",
+"x": "aa65fb0c28ea"
+},
+{
+"w": "7",
+"t": "Advanced Google Forms: Creating online quizzes and surveys, linking responses to Google Sheets, and analyzing collected data.",
+"k": "practical",
+"id": "a1289c3cf11a",
+"x": "724ca75ace10"
+},
+{
+"w": "8",
+"t": "Microsoft Office and PDF Applications: Converting documents between different formats, managing PDF files, and integrating Microsoft Office applications.",
+"k": "practical",
+"id": "4b684d98ca8e",
+"x": "153770f424ef"
+},
+{
+"w": "8",
+"t": "Introduction to AI (Cont.): Key Characteristics of AI, Benefits of AI, Challenges and Ethical considerations.",
+"k": "theoretical",
+"id": "9305acdb4dc4",
+"x": "4a86fce3d954"
+},
+{
+"w": "9",
+"t": "The Role of AI in Modern Smartphones: AI-Driven Mobile Technologies, Virtual Assistants (Siri, GoogleAssistant, Alexa).",
+"k": "theoretical",
+"id": "0a798207c78e",
+"x": "0dddb70e828c"
+},
+{
+"w": "9",
+"t": "Artificial Intelligence Applications: Using AI tools for academic research, writing assistance, summarization,and data analysis.",
+"k": "practical",
+"id": "1e054b71c515",
+"x": "7617af409aaf"
+},
+{
+"w": "10",
+"t": "The Role of AI in Modern Smartphones (Cont.): Adaptive Learning, Real-Time Translation Services.",
+"k": "theoretical",
+"id": "2ebfde9caca2",
+"x": "6eff881b2541"
+},
+{
+"w": "10",
+"t": "Integrated Digital Project: Developing and presenting an integrated project using desktop office applications, cloud-based tools, and artificial intelligence applications.",
+"k": "practical",
+"id": "c13b12f0e85c",
+"x": "122332551997"
+},
+{
+"w": "11",
+"t": "Applications and Tools of AI: Overview of AI Applications in Various Industries, Education and Healthcare.",
+"k": "theoretical",
+"id": "7857bb3b5ec6",
+"x": "0ee9ddda5e3f"
+},
+{
+"w": "12",
+"t": "Applications and Tools of AI (Cont.): Transportation, Marketing and Advertising.",
+"k": "theoretical",
+"id": "02386cb8b11e",
+"x": "78f7e36eed80"
+},
+{
+"w": "13",
+"t": "Applications and Tools of AI (Cont.): Finance, Robotics and Automation Technologies.",
+"k": "theoretical",
+"id": "9e95fdf4f3e3",
+"x": "837fbc3f45c9"
+},
+{
+"w": "14",
+"t": "AI and Society: How AI affects social, AI and international relations, AI and the future of humanity.",
+"k": "theoretical",
+"id": "a7f074e8891a",
+"x": "cf1075fce622"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "b606ef15a1e8",
+"x": "76dfb042d458"
+}
+]
+},
+{
+"name": "General Chemistry II",
+"nameEn": "General Chemistry II",
+"code": "AHU15111",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "0040fa51-3ce1-5ca7-b56f-55e2d713e4c0",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwscss10vsdv&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Carbohydrates: Definition and biological functions",
+"k": "theoretical",
+"id": "09116eca1e29",
+"x": "05eb04c08c6c"
+},
+{
+"w": "1",
+"t": "Laboratory safety rules, standard solution preparation, and qualitative tests for monosaccharides (Molisch, Benedict, Barfoed, Bile, Seliwanoff, and Osazone tests)",
+"k": "practical",
+"id": "a3e571f5b037",
+"x": "cd04b047261d"
+},
+{
+"w": "2",
+"t": "Acid hydrolysis of disaccharides and scheme for identification of unknown carbohydrate solutions",
+"k": "practical",
+"id": "13b282736f87",
+"x": "deec579824f7"
+},
+{
+"w": "2",
+"t": "Carbohydrates: Classification (Monosaccharides, Disaccharides, Polysaccharides)",
+"k": "theoretical",
+"id": "9afb1b972d0c",
+"x": "30aeb6b4a202"
+},
+{
+"w": "3",
+"t": "Lipids: Definition and biological functions",
+"k": "theoretical",
+"id": "137bf6bf2fbc",
+"x": "f79a24263f88"
+},
+{
+"w": "3",
+"t": "Quantitative determination of Vitamin C in orange juice",
+"k": "practical",
+"id": "ae1b415e0ae9",
+"x": "130c624737da"
+},
+{
+"w": "4",
+"t": "Lipids: Classification (Simple, Compound, and Derived lipids)",
+"k": "theoretical",
+"id": "d0c3d34b277a",
+"x": "c0cdf4cf4cff"
+},
+{
+"w": "4",
+"t": "Lipid saponification experiment and characterization of soaps",
+"k": "practical",
+"id": "e2b30e9b8cfd",
+"x": "0d2686cd9b40"
+},
+{
+"w": "5",
+"t": "Amino acids and Proteins: Definition and classification",
+"k": "theoretical",
+"id": "23a174680398",
+"x": "a66bdc50e017"
+},
+{
+"w": "5",
+"t": "Qualitative tests for amino acids and proteins (Biuret and Ninhydrin tests)",
+"k": "practical",
+"id": "32f9e0b6e587",
+"x": "509de9ec8a9d"
+},
+{
+"w": "6",
+"t": "Amino acids and Proteins: Biological functions and structural levels",
+"k": "theoretical",
+"id": "94245067487a",
+"x": "91d5b03dea97"
+},
+{
+"w": "6",
+"t": "Specific qualitative tests for proteins (Xanthoproteic, Sakaguchi, and Cysteine tests)",
+"k": "practical",
+"id": "b85b3ff60ce9",
+"x": "c2b9a9d977f9"
+},
+{
+"w": "7",
+"t": "Practical Mid-term Exam",
+"k": "practical",
+"id": "67f8efdff2e7",
+"x": "60058ee71ea9"
+},
+{
+"w": "8",
+"t": "Nucleotides and Nucleic acids: Definition and classification of nitrogenous bases",
+"k": "theoretical",
+"id": "1277dbc9ee65",
+"x": "dde14b6df567"
+},
+{
+"w": "8",
+"t": "Precipitation of proteins by varying ionic strength, pH, temperature, and organic solvents",
+"k": "practical",
+"id": "cac7a6d82ed2",
+"x": "e6d66d1f4419"
+},
+{
+"w": "9",
+"t": "Nucleotides and Nucleic acids: Biological functions of free nucleotides, general structure and differences between DNA and RNA",
+"k": "theoretical",
+"id": "7d3c3b66f712",
+"x": "eb454c684bd8"
+},
+{
+"w": "9",
+"t": "Separation and identification of biochemical compounds using Paper Chromatography",
+"k": "practical",
+"id": "edd11b540d29",
+"x": "84e786a30120"
+},
+{
+"w": "10",
+"t": "General properties of enzymes: Active sites, catalytic efficiency, specificity, cofactors, regulation, and cellular localization",
+"k": "theoretical",
+"id": "00974b4d221a",
+"x": "443077b00b74"
+},
+{
+"w": "10",
+"t": "Separation and identification of biochemical compounds using Thin-Layer Chromatography (TLC)",
+"k": "practical",
+"id": "ad572ca1ec21",
+"x": "41aa36d491e5"
+},
+{
+"w": "11",
+"t": "Factors affecting enzyme reaction velocity: Substrate concentration, temperature, and pH",
+"k": "theoretical",
+"id": "670560cdab2b",
+"x": "ed9b03be89d6"
+},
+{
+"w": "12",
+"t": "Vitamins: Definition and classification (Water-soluble and Fat-soluble vitamins)",
+"k": "theoretical",
+"id": "5a69d773de63",
+"x": "13154a48895e"
+},
+{
+"w": "13",
+"t": "Vitamins: Dietary sources, daily requirements, and biological functions",
+"k": "theoretical",
+"id": "3803c4bc42df",
+"x": "8f0575b93fa1"
+},
+{
+"w": "14",
+"t": "Vitamins: Abnormal conditions due to deficiency or toxicity",
+"k": "theoretical",
+"id": "55ac5cb5ebde",
+"x": "fafb681eff2d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "8d985e544ff9",
+"x": "3c461853680f"
+}
+]
+},
+{
+"name": "Human Biology II",
+"nameEn": "Human Biology II",
+"code": "AHU15113",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "f8cf8f53-6689-5202-b6f5-fe0cb1f70fef",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx06v05lnjww&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Harmful Activity of Bacteria, ( Bacterial Diseases in Human and Animals, Control of bacteria.",
+"k": "practical",
+"id": "34228fba099a",
+"x": "01939d7f4cd7"
+},
+{
+"w": "1",
+"t": "Harmful Activity of Bacteria, (Bacterial Diseases in Human and Animals, Control of bacteria.",
+"k": "theoretical",
+"id": "36d7f8345d3a",
+"x": "6daf3dabefa0"
+},
+{
+"w": "2",
+"t": "Kingdom of Protista ,Simple Algae, Harmful of Algae",
+"k": "theoretical",
+"id": "8b7740fe4309",
+"x": "216c73c4b6f9"
+},
+{
+"w": "2",
+"t": "Kingdom of Protista ,Simple Algae, Harmful of Algae",
+"k": "practical",
+"id": "ccfd7cb3d868",
+"x": "d7a563c51a4b"
+},
+{
+"w": "3",
+"t": "Kingdom of Protista, Protozoans, Classification of Protozoa",
+"k": "practical",
+"id": "3acbb256ef6f",
+"x": "2cd6eedacabf"
+},
+{
+"w": "3",
+"t": "Kingdom of Protista, Protozoans, Classification of Protozoa",
+"k": "theoretical",
+"id": "800eade02fc3",
+"x": "798ac1bd8358"
+},
+{
+"w": "4",
+"t": "Phylum of Sarcodina, Amoebae's, Phylum of Zoomastigina, Trypanosome, Giardia",
+"k": "practical",
+"id": "1cf3d4f3182c",
+"x": "350dda3cb04c"
+},
+{
+"w": "4",
+"t": "Phylum of Sarcodina, Amoebae's, Phylum of Zoomastigina, Trypanosome, Giardia",
+"k": "theoretical",
+"id": "83375c2685f3",
+"x": "ef203d992544"
+},
+{
+"w": "5",
+"t": "Phylum of Sporozoa, Plasmodium",
+"k": "practical",
+"id": "32e9f204f1fb",
+"x": "ea2b6e40e0c3"
+},
+{
+"w": "5",
+"t": "Phylum of Sporozoa, Plasmodium",
+"k": "theoretical",
+"id": "58bbc6ff8554",
+"x": "a1e07044f25a"
+},
+{
+"w": "6",
+"t": "Kingdom of Fungi, Classification ,Reproduction",
+"k": "practical",
+"id": "a1f0cff87290",
+"x": "226f060f0db0"
+},
+{
+"w": "6",
+"t": "Kingdom of Fungi, Classification, Reproduction",
+"k": "theoretical",
+"id": "d6a96be81f3e",
+"x": "01401b63f793"
+},
+{
+"w": "7",
+"t": "Harmful Activities of Fungi",
+"k": "practical",
+"id": "b34d08bb7bc1",
+"x": "dd3cac475198"
+},
+{
+"w": "8",
+"t": "Harmful Activities of Fungi",
+"k": "theoretical",
+"id": "39576773a66d",
+"x": "460477549f17"
+},
+{
+"w": "8",
+"t": "Yeast and Yeast like Fungi, Characteristic and Classification ,Candida.",
+"k": "practical",
+"id": "7c56377e8459",
+"x": "a9ed8ce852d7"
+},
+{
+"w": "9",
+"t": "Kingdom of Animals, Classification, Invertebrates and Vertebrates, Importance to Human Diseases",
+"k": "practical",
+"id": "53354c2a50c1",
+"x": "a4fe5a734d9a"
+},
+{
+"w": "9",
+"t": "Yeast and Yeast like Fungi, Characteristic and Classification, Candida.",
+"k": "theoretical",
+"id": "d7ff03aa0890",
+"x": "b5ad799d4a1d"
+},
+{
+"w": "10",
+"t": "Kingdom of Animals, Classification, Invertebrates and Vertebrates, Importance to Human Diseases",
+"k": "theoretical",
+"id": "10f8e38f92be",
+"x": "dedd5d82872b"
+},
+{
+"w": "10",
+"t": "Human Bodies, Protection, Support and Locomotion",
+"k": "practical",
+"id": "5799afd5e8db",
+"x": "18519a533e7c"
+},
+{
+"w": "11",
+"t": "Human Bodies, Protection, Support and Locomotion",
+"k": "theoretical",
+"id": "b85122a9c44e",
+"x": "c90fbe014ce7"
+},
+{
+"w": "12",
+"t": "Human Body Defense ( Immunity, Antigen, Antibody), Hormones, Enzymes",
+"k": "theoretical",
+"id": "f67af5df0c2c",
+"x": "9085faeba492"
+},
+{
+"w": "13",
+"t": "Helminths, Characteristics and Classification.",
+"k": "theoretical",
+"id": "98fd3aee12d2",
+"x": "66895df97c0f"
+},
+{
+"w": "14",
+"t": "Flat Worms, Round Worms, Classification, Harm full Activities to Human.",
+"k": "theoretical",
+"id": "95748bfad1c9",
+"x": "126db7133c9f"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "5487b87bde04",
+"x": "00e7d90d1703"
+}
+]
+},
+{
+"name": "Laboratory Instruments II",
+"nameEn": "Laboratory Instruments II",
+"code": "ِAHU15114",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "30193e94-72a9-5312-9fee-c0697c555bc5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwzz7696oa77&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Microtome Types of microtome - Rotary Microtome Rotary Microtome parts - Operation of Rotary Microtome Advantages - Disadvantages Care of the Rotary Microtome",
+"k": "theoretical",
+"id": "1c6af010b02c",
+"x": "614a2fe1fb52"
+},
+{
+"w": "1",
+"t": "Microbiological safety cabinet: Types of safety cabinet",
+"k": "practical",
+"id": "8141b9fc8496",
+"x": "b81c40908ea8"
+},
+{
+"w": "2",
+"t": "Incubator Types of incubators",
+"k": "practical",
+"id": "a765c427c150",
+"x": "7bb38d5aa4be"
+},
+{
+"w": "2",
+"t": "Water bath",
+"k": "theoretical",
+"id": "ec367deb6899",
+"x": "f649b13aae93"
+},
+{
+"w": "3",
+"t": "Hot Air Oven",
+"k": "theoretical",
+"id": "8e6bf5f3dd6f",
+"x": "3b34529fa2e3"
+},
+{
+"w": "3",
+"t": "Pipettes, Bunsen Burner",
+"k": "practical",
+"id": "ce20f547d6d6",
+"x": "f7bc62bbafe6"
+},
+{
+"w": "4",
+"t": "PCR machine",
+"k": "theoretical",
+"id": "a7a682ee3809",
+"x": "5ce0aaed4dfe"
+},
+{
+"w": "4",
+"t": "Water bath & Dry oven",
+"k": "practical",
+"id": "c05aca00e86b",
+"x": "e6b02774a64d"
+},
+{
+"w": "5",
+"t": "Autoclave Principle & Uses",
+"k": "practical",
+"id": "19d20b54e581",
+"x": "11c2dfd3275d"
+},
+{
+"w": "5",
+"t": "Gel Electrophoresis",
+"k": "theoretical",
+"id": "d767f83e567a",
+"x": "61ca545dbe82"
+},
+{
+"w": "6",
+"t": "Molecular Biology equipment : General introduction",
+"k": "practical",
+"id": "32456235c428",
+"x": "5978b59f94b6"
+},
+{
+"w": "6",
+"t": "Automated analysers",
+"k": "theoretical",
+"id": "6da27e3d50bb",
+"x": "d1b0f72ae133"
+},
+{
+"w": "7",
+"t": "PCR machine",
+"k": "practical",
+"id": "58f8f732804e",
+"x": "df8b14be8116"
+},
+{
+"w": "8",
+"t": "Hybridisation equipment DNA sequencing machine",
+"k": "practical",
+"id": "37cbae50c311",
+"x": "d3004fe2bec3"
+},
+{
+"w": "8",
+"t": "Complete Blood Count (CBC) machine (Blood Count Analyzer)",
+"k": "theoretical",
+"id": "8ca1738c307e",
+"x": "14dd33e21dcd"
+},
+{
+"w": "9",
+"t": "Chromatography apparatus (chromatograph)",
+"k": "theoretical",
+"id": "1bc8e9e63dd4",
+"x": "ee23b9946a0e"
+},
+{
+"w": "9",
+"t": "Balances , Microtomes and Principle & uses",
+"k": "practical",
+"id": "84c1c1170fc4",
+"x": "422ee05cfce9"
+},
+{
+"w": "10",
+"t": "Balances , Microtomes and Principle & uses",
+"k": "practical",
+"id": "07ce3b94ee11",
+"x": "2955a0f17741"
+},
+{
+"w": "10",
+"t": "Types & Uses of the filters",
+"k": "theoretical",
+"id": "ed1a26d47f67",
+"x": "391bd287c358"
+},
+{
+"w": "11",
+"t": "Laboratory test tubes",
+"k": "theoretical",
+"id": "49e223b6cfef",
+"x": "08232dba6221"
+},
+{
+"w": "12",
+"t": "Laboratory test tubes Types – Applications",
+"k": "theoretical",
+"id": "3745bef39d71",
+"x": "691e754ebcbb"
+},
+{
+"w": "13",
+"t": "Types & Uses of the filters",
+"k": "theoretical",
+"id": "a86e6fe318d5",
+"x": "2ddda5741dd0"
+},
+{
+"w": "14",
+"t": "Laboratory test tubes Types – Applications",
+"k": "theoretical",
+"id": "2146728f89c2",
+"x": "5511fdaf1abf"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f8ae169390cd",
+"x": "0a0efde9af26"
+}
+]
+},
+{
+"name": "Biochemistry I",
+"nameEn": "Biochemistry I",
+"code": "AHU15122",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "88b441d9-b909-51eb-8073-083b0d65c65c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvoabd8s42cx&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Specimen Collection [blood, urine, CSF].",
+"k": "practical",
+"id": "b9b0b7fb6aae",
+"x": "d1e78879f1ee"
+},
+{
+"w": "1",
+"t": "Introduction of biochemistry, Metabolism (Anabolism & Catabolism), Production of Energy",
+"k": "theoretical",
+"id": "e310e290210b",
+"x": "f72c06e8960f"
+},
+{
+"w": "2",
+"t": "Specimen Transport and Specimen Processing.",
+"k": "practical",
+"id": "224da4fcd14c",
+"x": "085e049fe00a"
+},
+{
+"w": "2",
+"t": "Biochemistry and metabolism in illness and recovery. Obesity. Stress. Exercises",
+"k": "theoretical",
+"id": "7e8ed8ea41ef",
+"x": "8a7010e7c965"
+},
+{
+"w": "3",
+"t": "Blood collection techniques, Anticoagulant, Separation of Serum.",
+"k": "practical",
+"id": "1d81da77a3ed",
+"x": "b6cbe9793c84"
+},
+{
+"w": "3",
+"t": "Biochemistry and metabolism in illness and recovery. Obesity. Stress. Exercise",
+"k": "theoretical",
+"id": "8185a5a5501e",
+"x": "e34fea8aafa4"
+},
+{
+"w": "4",
+"t": "Biochemistry nutrition. dietary. Its direct effect with maintain health and preventive medicine.",
+"k": "theoretical",
+"id": "9ebcdab70999",
+"x": "517b2f79b235"
+},
+{
+"w": "4",
+"t": "Principles Of Instrumentation [photometer, Colorimetry and Spectrophotometry Components]",
+"k": "practical",
+"id": "d507009dc6ed",
+"x": "744ae7250fe5"
+},
+{
+"w": "5",
+"t": "Qualitative test& Quantitative Analysisو ,Carbohydrates tests",
+"k": "practical",
+"id": "485361cf8074",
+"x": "076f31f9e0f2"
+},
+{
+"w": "5",
+"t": "Biochemistry has A Biochemical Basis in all diseases and sciences",
+"k": "theoretical",
+"id": "a358549ade3d",
+"x": "799481da0529"
+},
+{
+"w": "6",
+"t": "Qualitative test& Quantitative Analysisو ,Carbohydrates tests: Molish's test, Iodine test, Benedict’s test and Barfoed's test.",
+"k": "practical",
+"id": "3fc26715837d",
+"x": "b09a3f5258bf"
+},
+{
+"w": "6",
+"t": "Biochemistry at Water pH , acid base balance",
+"k": "theoretical",
+"id": "c392dfdc71e7",
+"x": "fb09d7b6eb0a"
+},
+{
+"w": "7",
+"t": "Seliwanoff’s test, Osazone test, Athrone test and Dinitrosalicylic acid Method.",
+"k": "practical",
+"id": "1a51e9ac4264",
+"x": "9dec8405bc37"
+},
+{
+"w": "8",
+"t": "Roe’s method, Fehling’s test, Somogyi-Nelson method and Mucic acid test.",
+"k": "practical",
+"id": "24e805131f5d",
+"x": "3b6231002fb6"
+},
+{
+"w": "8",
+"t": "Biochemistry and electrolytes",
+"k": "theoretical",
+"id": "531d4fce7826",
+"x": "3f8d49a33126"
+},
+{
+"w": "9",
+"t": "Amino acids tests: Ninhydrin Test, Isatin Test and Xanthoprotic test, Pauly’s diazo test,",
+"k": "practical",
+"id": "bcc94b3d4889",
+"x": "298efeb47dac"
+},
+{
+"w": "9",
+"t": "Metabolism of Carbohydrate: 1)Mono Saccharides, Disaccharides and polysaccharides 2)pentose phosphate pathway 3) Glucosamine lycans. 4)proteoglycans and glycoproteins",
+"k": "theoretical",
+"id": "c5781aa0c71a",
+"x": "e0e5fe589997"
+},
+{
+"w": "10",
+"t": "Metabolism of Carbohydrate: 1)Mono Saccharides, Disaccharides and polysaccharides 2)pentose phosphate pathway 3) Glucosamine lycans. 4)proteoglycans and glycoproteins",
+"k": "theoretical",
+"id": "c8d4c71645bd",
+"x": "274cc624a111"
+},
+{
+"w": "10",
+"t": "Sakaguchi Test, Millon’s Test, Ehrlich Test, Nitroprusside Test, Sullivan and McCarthy’s Test",
+"k": "practical",
+"id": "fd6c07664336",
+"x": "9298ec4b8c87"
+},
+{
+"w": "11",
+"t": "ATP Synthesis The Role of ATP in Carbohydrate reactions",
+"k": "theoretical",
+"id": "671a5d08b2bf",
+"x": "ea18c0297b18"
+},
+{
+"w": "12",
+"t": "Lipids. Biosynthesis, oxidation and Types of Lipids. Metabolism of glycerol",
+"k": "theoretical",
+"id": "de8050bd76c7",
+"x": "75e82b6a29a2"
+},
+{
+"w": "13",
+"t": "Lipids. Biosynthesis, oxidation and Types of Lipids. Metabolism of glycerol",
+"k": "theoretical",
+"id": "c9d131b0735d",
+"x": "eb1a29220e6a"
+},
+{
+"w": "14",
+"t": "Lipids. Biosynthesis, oxidation and Types of Lipids. Metabolism of glycerol",
+"k": "theoretical",
+"id": "c1d812c82683",
+"x": "7c9d4550bc4a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "42e42fbc6b62",
+"x": "072fa7a2b5c7"
+}
+]
+},
+{
+"name": "Histology I",
+"nameEn": "Histology I",
+"code": "AHU15124",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "2e485846-ed86-5e6c-ac88-8802ce730385",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvscq7pz6cup&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Microscope: study the microscope parts of types and lines, how can be used",
+"k": "practical",
+"id": "1cf2c1139cef",
+"x": "3a19940d0014"
+},
+{
+"w": "1",
+"t": "Introduction and overview of methods used in histology, Classification of Histology, Tissue preparation",
+"k": "theoretical",
+"id": "834fa99d969f",
+"x": "25312d32ec4e"
+},
+{
+"w": "2",
+"t": "Preparation of slides, methods and materials used",
+"k": "practical",
+"id": "49bba5fb3adf",
+"x": "ad2991154ce7"
+},
+{
+"w": "2",
+"t": "Overview of Cell structure & types",
+"k": "theoretical",
+"id": "a78fd5f9fbff",
+"x": "b35ba5107fb5"
+},
+{
+"w": "3",
+"t": "Epithelial tissue",
+"k": "practical",
+"id": "a2f476a60f90",
+"x": "180ebb63b988"
+},
+{
+"w": "3",
+"t": "Tissues: Concept and classifications of primary tissues",
+"k": "theoretical",
+"id": "a638bf0e1695",
+"x": "c5f93593b396"
+},
+{
+"w": "4",
+"t": "The Glands",
+"k": "practical",
+"id": "7d43d5019a39",
+"x": "c887227cfd72"
+},
+{
+"w": "4",
+"t": "Epithelial tissue: Simple Ep. T. , Compound Ep. T.",
+"k": "theoretical",
+"id": "bf64333d004b",
+"x": "487ef4566f51"
+},
+{
+"w": "5",
+"t": "Connective tissue",
+"k": "practical",
+"id": "54212d84122d",
+"x": "7e1fab4689df"
+},
+{
+"w": "5",
+"t": "Epithelial tissue: Simple Ep. T. , Compound Ep. T.",
+"k": "theoretical",
+"id": "65cd96f4eb88",
+"x": "cd5e9a838064"
+},
+{
+"w": "6",
+"t": "Cartilage",
+"k": "practical",
+"id": "4361d035673f",
+"x": "83cd67a9cc57"
+},
+{
+"w": "6",
+"t": "Connective and Supportive Tissue: Embryonic and adult C.T.",
+"k": "theoretical",
+"id": "72311e5af5f1",
+"x": "46e4cfd11710"
+},
+{
+"w": "7",
+"t": "Compact Bone Spongy Bone",
+"k": "practical",
+"id": "7924298c0704",
+"x": "1a897632d4c1"
+},
+{
+"w": "8",
+"t": "Bone, bone marrow",
+"k": "practical",
+"id": "10ccee0263e7",
+"x": "83d4fcc12e69"
+},
+{
+"w": "8",
+"t": "Connective Tissue proper (General C.T.)/Cartilage, Histogenesis, Growth and repair of cartilage",
+"k": "theoretical",
+"id": "eddb16cdfdf2",
+"x": "0dfa6c97e361"
+},
+{
+"w": "9",
+"t": "Bone & Histogenesis of Bone",
+"k": "theoretical",
+"id": "dac91e5e6418",
+"x": "f0de1e5cfa63"
+},
+{
+"w": "9",
+"t": "Muscular tissue",
+"k": "practical",
+"id": "fadb293550c3",
+"x": "4ed77aa4359e"
+},
+{
+"w": "10",
+"t": "The Blood",
+"k": "theoretical",
+"id": "b192df0b0060",
+"x": "4123869a0d2f"
+},
+{
+"w": "10",
+"t": "Nervous tissue/Brain, spinal cords, meninges",
+"k": "practical",
+"id": "e4ed825b5a08",
+"x": "f8ef4f9d8d3b"
+},
+{
+"w": "11",
+"t": "The haemopoietic organ (bone marrow), Formation of blood cells.",
+"k": "theoretical",
+"id": "0390467148d5",
+"x": "d707188507f5"
+},
+{
+"w": "12",
+"t": "Muscular tissue",
+"k": "theoretical",
+"id": "cfbae2abe136",
+"x": "c0727d49f82b"
+},
+{
+"w": "13",
+"t": "Nervous tissue: Overview of nervous system (CNS & PNS)",
+"k": "theoretical",
+"id": "bb3d3de0aa5e",
+"x": "96b3aa445f29"
+},
+{
+"w": "14",
+"t": "Nervous system: the Nerve cells (neurons) and their classification/Supporting cells of nervous system",
+"k": "theoretical",
+"id": "065f36c16c73",
+"x": "f2ba0ce91c79"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "fc6f68a604d8",
+"x": "a7209f6b1feb"
+}
+]
+},
+{
 "name": "Human Physiology I",
 "nameEn": "Human Physiology I",
 "code": "AHU15123",
@@ -194,6 +2217,5865 @@
 "k": "theoretical",
 "id": "e4d06ef141d2",
 "x": "5e43749310de"
+}
+]
+},
+{
+"name": "Medical Bacteriology I",
+"nameEn": "Medical Bacteriology I",
+"code": "AHU15121",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "f65e897d-1420-5548-ae88-147dd77c9d22",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgzyopg8aeq&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Orientation microbiology lab",
+"k": "practical",
+"id": "9577d01b7450",
+"x": "75e63354b82c"
+},
+{
+"w": "1",
+"t": "Introduction Classification of bacteria",
+"k": "theoretical",
+"id": "b4f062a88f27",
+"x": "98706a5bc131"
+},
+{
+"w": "2",
+"t": "Sterilization and disinfection",
+"k": "practical",
+"id": "0549bad47878",
+"x": "69e5cf1e84c1"
+},
+{
+"w": "2",
+"t": "Structure and function of bacterial components",
+"k": "theoretical",
+"id": "9b80d45a685c",
+"x": "059ba5441458"
+},
+{
+"w": "3",
+"t": "Growth and death of bacteria",
+"k": "theoretical",
+"id": "6e0dc9a693f9",
+"x": "b541c3027656"
+},
+{
+"w": "3",
+"t": "The microscope",
+"k": "practical",
+"id": "ac421156321d",
+"x": "952edd5f7936"
+},
+{
+"w": "4",
+"t": "Media preparation",
+"k": "practical",
+"id": "04c35cb4d6f5",
+"x": "cf56bba38414"
+},
+{
+"w": "4",
+"t": "Culturing of bacteria and media types",
+"k": "theoretical",
+"id": "7fc2104b33f2",
+"x": "116ca63805f2"
+},
+{
+"w": "5",
+"t": "Aseptic technique and culturing microbes.Mixed culture (isolating microbes from body and environment).",
+"k": "practical",
+"id": "3dadf66ba7ab",
+"x": "2303c852175b"
+},
+{
+"w": "5",
+"t": "Bacterial Physiology (Bacterial metabolism). - Nutrient cycles and regulation)",
+"k": "theoretical",
+"id": "d576d71a082b",
+"x": "bb60d020fe95"
+},
+{
+"w": "6",
+"t": "Preparing streak plates of single bacterial strain.Preparing streak plates to generate single colonies of strains from a mixed culture",
+"k": "practical",
+"id": "4cf519e4a8bd",
+"x": "1d1082fa7e10"
+},
+{
+"w": "6",
+"t": "Bacterial genetics. - Genetic material. - Plasmids, replication, mutation and genetic recombination.",
+"k": "theoretical",
+"id": "decff1d051f9",
+"x": "3d1bf25d11a9"
+},
+{
+"w": "7",
+"t": "Growth on different media",
+"k": "practical",
+"id": "bbd45ff1b5e3",
+"x": "251a804315ca"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "fb0ab42539bc",
+"x": "742ac53b28b3"
+},
+{
+"w": "8",
+"t": "Study colonial morphology and staining.",
+"k": "practical",
+"id": "048e2a211b7a",
+"x": "1b95553602f1"
+},
+{
+"w": "8",
+"t": "Chemotherapy and antibiotic resistance.",
+"k": "theoretical",
+"id": "487a797a45d0",
+"x": "11b9d4ee3baf"
+},
+{
+"w": "9",
+"t": "Vaccination.",
+"k": "theoretical",
+"id": "57417c6068ed",
+"x": "3d0f692ebd44"
+},
+{
+"w": "9",
+"t": "Gram and other staining techniques",
+"k": "practical",
+"id": "779b8c157fa6",
+"x": "20f877e01b7f"
+},
+{
+"w": "10",
+"t": "Gram positive cocci:Staphylococcus, Streptococcus and enterococcus.",
+"k": "theoretical",
+"id": "543422dd28ee",
+"x": "8721d91d5cbc"
+},
+{
+"w": "10",
+"t": "Viable counts. -Growth curve from liquid medium.",
+"k": "practical",
+"id": "b04c9bbbb9c9",
+"x": "9e8d194ec732"
+},
+{
+"w": "11",
+"t": "Gram positive cocci:Staphylococcus, Streptococcus and enterococcus.",
+"k": "theoretical",
+"id": "f16ee139c98b",
+"x": "55349463c0bd"
+},
+{
+"w": "12",
+"t": "Gram positive spore forming bacilli (Clostridium and Bacillus)",
+"k": "theoretical",
+"id": "20097b4e4ef2",
+"x": "b06490d64708"
+},
+{
+"w": "13",
+"t": "Gram positive non spore forming bacilli (Clostridium and Bacillus)",
+"k": "theoretical",
+"id": "4785a91f0b1e",
+"x": "e88c354ba55c"
+},
+{
+"w": "14",
+"t": "Gram positive non spore forming bacilli (listeria and corynebacterium)",
+"k": "theoretical",
+"id": "387f9eba44ba",
+"x": "d6d135b975eb"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "e55b05b46a81",
+"x": "5886c4ffd103"
+}
+]
+},
+{
+"name": "Medical Parasitology I",
+"nameEn": "Medical Parasitology I",
+"code": "AHU15126",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "10959ca7-d313-5953-bd27-156b15e89387",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvscp0oy22jn&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Terms and definitions in parasitology. Parasite ,host, symbiosis, ectoparasite, endoparasite ,accidental parasite, obligate parasite, facultative parasite ,host parasite relation ship, scientific nomenclature, type of life cycles, type of hosts , mechanism of antiparasitic drugs",
+"k": "theoretical",
+"id": "2a781bda2985",
+"x": "e63f22adf45d"
+},
+{
+"w": "1",
+"t": "Introduction to Medical Parasitology and Laboratory Safety",
+"k": "practical",
+"id": "e88e57cecdf3",
+"x": "067a218b5603"
+},
+{
+"w": "2",
+"t": "Laboratory Microscopy and Diagnostic Techniques",
+"k": "practical",
+"id": "b081482314a7",
+"x": "ff986351bae0"
+},
+{
+"w": "2",
+"t": "Introduction to protozoology. Organell of locomotion, mode of living, reproduction, classification of protozoa.",
+"k": "theoretical",
+"id": "e4485a6c18e3",
+"x": "39866c23c6f8"
+},
+{
+"w": "3",
+"t": "Preparation of Wet Mount and Stool Examination",
+"k": "practical",
+"id": "9cc4a1a47534",
+"x": "efdab23262ba"
+},
+{
+"w": "3",
+"t": "Sacodina, Entamoeba histolytica. Biology , medical importance and clinical feature of amoebiasis: 1-Intestinal amoebiasis. 2-Extra intestinal amoebiasis. Lab. Diagnosis: 1.Direct method (G.S.E.). 2.Indirect method (Serological tests)",
+"k": "theoretical",
+"id": "f3d22ea139ec",
+"x": "12e06cada5ea"
+},
+{
+"w": "4",
+"t": "Entamoeba histolytica – Trophozoite and Cyst",
+"k": "practical",
+"id": "5168e9838a6f",
+"x": "a95ce0143045"
+},
+{
+"w": "4",
+"t": "Entamoeba coli Differntiation between E. histolytica & E.coli E. gingivalis. Biology, medical importance,Lab. Diagnosis.",
+"k": "theoretical",
+"id": "f3ed95cd4d6e",
+"x": "7b394401a7ee"
+},
+{
+"w": "5",
+"t": "Giardia lamblia – Trophozoite and Cyst",
+"k": "practical",
+"id": "649b47f9f2f7",
+"x": "3987a1794736"
+},
+{
+"w": "5",
+"t": "4Small amoeba: Endolimax nana Iodamoeba butschlii. Biology of the stages,Lab.",
+"k": "theoretical",
+"id": "d9afd77f9f66",
+"x": "196eefad7c91"
+},
+{
+"w": "6",
+"t": "Trichomonas vaginalis",
+"k": "practical",
+"id": "4b6f438b057f",
+"x": "da1884582193"
+},
+{
+"w": "6",
+"t": "Mastigophora, general characters. Intestinal flagellates. Giardia lamblia. Chilomastix mesnali, Dieantamoeba fragilis. Biology & stages. Diagnostic characters of all stages.",
+"k": "theoretical",
+"id": "d8fd6e88e862",
+"x": "c3abd15a5e7e"
+},
+{
+"w": "7",
+"t": "Intestinal Nematodes: Ascaris lumbricoides",
+"k": "practical",
+"id": "cbcd2d45f5f7",
+"x": "60f930df7600"
+},
+{
+"w": "8",
+"t": "Genus Trichomonas. T. vaginalis/ urogenital flagellate. T. hominis T. tenax Biology , medical importance and Lab. Diagnosis of each species..",
+"k": "theoretical",
+"id": "060e1a8b5884",
+"x": "05e22f485344"
+},
+{
+"w": "8",
+"t": "Enterobius vermicularis and Trichuris trichiura",
+"k": "practical",
+"id": "8fa345b0238f",
+"x": "4164bb5b029e"
+},
+{
+"w": "9",
+"t": "Heamo- flagellates( blood & tissue flagellates),general characters. Developmental stages in the vertebrate & invertebrate hosts. Genus leishmania ,species of leishmania, biology, vector, medical importance of eachspecies, types of leishmaiasis , life cycle ,Lab. Diagnosis, incloding immunological tests.",
+"k": "theoretical",
+"id": "86ab6f212386",
+"x": "de888852fcd7"
+},
+{
+"w": "9",
+"t": "Hookworms: Ancylostoma duodenale and Necator americanus",
+"k": "practical",
+"id": "f7e4cd97a726",
+"x": "451f27fdb2cb"
+},
+{
+"w": "10",
+"t": "Genus Trypanosoma, species of trypanosome, biology , vector, medical importance of each species, forms of parasite, life cycle,Lab. Diagnosis.",
+"k": "theoretical",
+"id": "b2b5f8f35528",
+"x": "54c0c0e154c1"
+},
+{
+"w": "10",
+"t": "Cestodes: Taenia species Hymenolepis nana and Echinococcus granulosus Trematodes: Schistosoma species Blood Parasites: Plasmodium species Leishmania species and blood/tissue parasites Toxoplasma gondii and other medically important protozoa Arthropods of Medical Importance and Final Practical Revision",
+"k": "practical",
+"id": "d6ca09b9cdbe",
+"x": "92d079fe3029"
+},
+{
+"w": "11",
+"t": "Ciliophora: Blantidium coli ,Biology , medical importance, Lab. Diagnosis. Apicomplex: General charcter. Genus Toxoplasma.,T.gondii ,Biology, medical lmportance,acquired and congenital toxoplasosis. Life cycle, role of domesticate animals in the transmission of the disease. Lab. Diagnosis.",
+"k": "theoretical",
+"id": "69ba4ba83d69",
+"x": "77f268605cb0"
+},
+{
+"w": "12",
+"t": "Genus plasmodium. Introduction to malarial parasites, malarial paroxysm, general life cycle of the plasmodium , species of",
+"k": "theoretical",
+"id": "e1f085a116e0",
+"x": "8a324999bb7b"
+},
+{
+"w": "13",
+"t": "P.falciparum, P. vivax, P ovale, P. malarae Disease, pathology, medical importance, distribution, main differences during life cycle",
+"k": "theoretical",
+"id": "6896f04cc9d9",
+"x": "00e229e6ecf9"
+},
+{
+"w": "14",
+"t": "General discussion on malarial parastes ,epidemiology, methods of diagnosis. Time to take clinical samples. Blood films..",
+"k": "theoretical",
+"id": "038c8bcf0988",
+"x": "801afff454ac"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d1f42196ac62",
+"x": "688828252d57"
+}
+]
+},
+{
+"name": "Biochemistry II",
+"nameEn": "Biochemistry II",
+"code": "AHU15132",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "e256580c-cc1f-5b2d-811d-a6277eecb81c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwph89xgqlzm&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Amino Acids: Hopkins-Cole Test, Lead Acetate Test and Gerngross Test.",
+"k": "practical",
+"id": "435a04dedca8",
+"x": "b640e487d77b"
+},
+{
+"w": "1",
+"t": "Theory: Introduction to hormones, their classification and physiological functions. Practical: Qualitative tests for amino acids (Hopkins-Cole Test and Lead Acetate Test).",
+"k": "theoretical",
+"id": "dbf700d9c6ec",
+"x": "3024c3ebd01e"
+},
+{
+"w": "2",
+"t": "Theory: Hormonal metabolism, hormone receptors, types of receptors and hormone degradation. Practical: Gerngross Test and Amino Acids Titration Curve.",
+"k": "theoretical",
+"id": "7b71486238de",
+"x": "8fd314c3dac3"
+},
+{
+"w": "2",
+"t": "Amino Acids and Proteins: Amino Acids Titration Curve, Biuret Protein Assay and Folin-Lowry’s Method.",
+"k": "practical",
+"id": "cdf284354453",
+"x": "b37fe5dab3bc"
+},
+{
+"w": "3",
+"t": "Proteins: Bradford Method, Micro-Kjeldahl Method and Isoelectric Point (pI).",
+"k": "practical",
+"id": "49a2895f480a",
+"x": "d9a06cbbdb73"
+},
+{
+"w": "3",
+"t": "Theory: Protein structure and functions; amino acids and peptides. Practical: Biuret Protein Assay and Folin-Lowry’s Method.",
+"k": "theoretical",
+"id": "a24b3f31bede",
+"x": "eca843b33ec0"
+},
+{
+"w": "4",
+"t": "Lipids: Ethanol Emulsion Test, Acrolein Test and Sudan IV.",
+"k": "practical",
+"id": "8f594e6c0960",
+"x": "7c0ead4718c9"
+},
+{
+"w": "4",
+"t": "Theory: Protein structures: globular and fibrous proteins; enzymes. Practical: Bradford Method and Micro-Kjeldahl Method.",
+"k": "theoretical",
+"id": "8f5f0e3e3322",
+"x": "2ca7a7f85e42"
+},
+{
+"w": "5",
+"t": "Theory: Protein metabolism; structure and functions of myoglobin and hemoglobin. Practical: Isoelectric Point (pI).",
+"k": "theoretical",
+"id": "0f7fd035ac76",
+"x": "317472ece4b8"
+},
+{
+"w": "5",
+"t": "Lipids: Acid Value, Peroxide Value and Saponification Value.",
+"k": "practical",
+"id": "243df5760750",
+"x": "de037f4b814a"
+},
+{
+"w": "6",
+"t": "Theory: Introduction to nucleotide metabolism and purine nucleotide metabolism. Practical: Lipid tests (Ethanol Emulsion Test, Acrolein Test and Sudan IV).",
+"k": "theoretical",
+"id": "0b66c48a7ae7",
+"x": "61b1d3f7a7eb"
+},
+{
+"w": "6",
+"t": "Lipids: Iodine Value and Liebermann-Burchard Method.",
+"k": "practical",
+"id": "e64cf5d0fb71",
+"x": "1dc5c899825f"
+},
+{
+"w": "7",
+"t": "Nucleic Acids: and Fiske- Diphenylamine Method Subbarow Method.",
+"k": "practical",
+"id": "f18f45259ba1",
+"x": "e1e4f4de49ee"
+},
+{
+"w": "8",
+"t": "Nucleic Acids: Bial’s Orcinol Method and Quantitation of DNA by A260 nm.",
+"k": "practical",
+"id": "9d8af9cf9fcc",
+"x": "a0328899a0f2"
+},
+{
+"w": "8",
+"t": "Theory: Pyrimidine nucleotide metabolism: De novo synthesis, salvage pathways and catabolism. Practical: Acid Value, Peroxide Value and Saponification Value.",
+"k": "theoretical",
+"id": "b3a25bebcd8f",
+"x": "d11e11b10253"
+},
+{
+"w": "9",
+"t": "Theory: Vitamins: classification, types and dietary sources. Practical: Iodine Value and Liebermann-Burchard Method.",
+"k": "theoretical",
+"id": "320db9a71c11",
+"x": "bbb69ec8b9f5"
+},
+{
+"w": "9",
+"t": "Enzymology: Alkaline Phosphatase Assay and Acid Phosphatase Assay.",
+"k": "practical",
+"id": "cfe95e3f5fcf",
+"x": "0155d5cef525"
+},
+{
+"w": "10",
+"t": "Enzymology: β-Amylase Assay and Urease Assay.",
+"k": "practical",
+"id": "9ea2ef025f68",
+"x": "67e299502252"
+},
+{
+"w": "10",
+"t": "Theory: Vitamins: biochemical reactions and functions. Practical: Diphenylamine Method and Fiske-Subbarow Method.",
+"k": "theoretical",
+"id": "f46e8e2957d8",
+"x": "69abd96b0c64"
+},
+{
+"w": "11",
+"t": "Theory: Minerals: definition, classification, dietary sources and functions. Practical: Bial’s Orcinol Method and Quantitation of DNA by A260 nm.",
+"k": "theoretical",
+"id": "cdfe81e8d68f",
+"x": "d9c1dedb7958"
+},
+{
+"w": "12",
+"t": "Theory: Minerals: absorption, synthesis and metabolism. Practical: Alkaline Phosphatase Assay and Acid Phosphatase Assay.",
+"k": "theoretical",
+"id": "5e50e1c92fb8",
+"x": "1b4226571870"
+},
+{
+"w": "13",
+"t": "Theory: Minerals: storage and excretion. Practical: β-Amylase Assay and Urease Assay.",
+"k": "theoretical",
+"id": "726c5f384572",
+"x": "57a0af6e9370"
+},
+{
+"w": "14",
+"t": "Theory: Integration and clinical biochemical significance of hormones, proteins, nucleotide metabolism, vitamins and minerals. Practical: Review and integration of biochemical laboratory methods.",
+"k": "theoretical",
+"id": "856c51249683",
+"x": "555cf220a539"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "7a86d5c6739a",
+"x": "a3265688bc95"
+}
+]
+},
+{
+"name": "Histology II",
+"nameEn": "Histology II",
+"code": "AHU15134",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "7d65e85c-e82f-5efc-ab21-9bac14e12724",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqto7lkku5n&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Circulatory system",
+"k": "theoretical",
+"id": "4d9d3bb9e459",
+"x": "db1fb3f2a410"
+},
+{
+"w": "1",
+"t": "Circulatory system",
+"k": "practical",
+"id": "e8366ed99e40",
+"x": "e3c1be25a198"
+},
+{
+"w": "2",
+"t": "Lymphoid system – Lymphatic vessels – Lymph",
+"k": "theoretical",
+"id": "c71d0d87635f",
+"x": "e519150f663c"
+},
+{
+"w": "2",
+"t": "Lymphoid system",
+"k": "practical",
+"id": "e1dcab1c8b0f",
+"x": "487b6cd93adc"
+},
+{
+"w": "3",
+"t": "Lymphoid organs",
+"k": "theoretical",
+"id": "df8dc533dc61",
+"x": "f06708b66b3a"
+},
+{
+"w": "3",
+"t": "Respiratory system",
+"k": "practical",
+"id": "ff7cc5180681",
+"x": "ff2b3796abf2"
+},
+{
+"w": "4",
+"t": "Digestive system",
+"k": "practical",
+"id": "6151f29f9749",
+"x": "5f1368a3d9e4"
+},
+{
+"w": "4",
+"t": "Respiratory system",
+"k": "theoretical",
+"id": "94e968651b2e",
+"x": "fa12c274e268"
+},
+{
+"w": "5",
+"t": "Digestive system / Part one – Oral cavity",
+"k": "theoretical",
+"id": "0de7555302b4",
+"x": "be7e5a103867"
+},
+{
+"w": "5",
+"t": "Urinary system",
+"k": "practical",
+"id": "6840054d9778",
+"x": "d7c35df5995b"
+},
+{
+"w": "6",
+"t": "Digestive system / Part two – Gastrointestinal tracts",
+"k": "theoretical",
+"id": "659fe1a5f540",
+"x": "af161d04ef93"
+},
+{
+"w": "6",
+"t": "Endocrine system",
+"k": "practical",
+"id": "91fd5864a475",
+"x": "3eaac5ad8c0a"
+},
+{
+"w": "7",
+"t": "Male reproductive system",
+"k": "practical",
+"id": "3048e8ea7662",
+"x": "a095f0b5aaf7"
+},
+{
+"w": "8",
+"t": "Digestive system / Part three – Accessory Glands",
+"k": "theoretical",
+"id": "b5e0c097df5e",
+"x": "ec12ea9d4ed3"
+},
+{
+"w": "8",
+"t": "Female reproductive system",
+"k": "practical",
+"id": "ea707e5a79d4",
+"x": "5387aa84730e"
+},
+{
+"w": "9",
+"t": "Sense organ",
+"k": "practical",
+"id": "077c965cd315",
+"x": "bcf29fe158a1"
+},
+{
+"w": "9",
+"t": "Urinary system",
+"k": "theoretical",
+"id": "1c59c45cf9f0",
+"x": "0a70f1c6f8de"
+},
+{
+"w": "10",
+"t": "The integumentary system",
+"k": "practical",
+"id": "17adced3ae24",
+"x": "47704d3aad35"
+},
+{
+"w": "10",
+"t": "Endocrine system",
+"k": "theoretical",
+"id": "712fd5be85f9",
+"x": "86e895e32acf"
+},
+{
+"w": "11",
+"t": "Male reproductive system",
+"k": "theoretical",
+"id": "9b990b4b7d9b",
+"x": "381618030e3c"
+},
+{
+"w": "12",
+"t": "Female reproductive system",
+"k": "theoretical",
+"id": "95548c1be3c7",
+"x": "f6e560d0662d"
+},
+{
+"w": "13",
+"t": "Sense organ",
+"k": "theoretical",
+"id": "9cd73e90fbad",
+"x": "aeeee576e4a0"
+},
+{
+"w": "14",
+"t": "The integumentary system – Skin",
+"k": "theoretical",
+"id": "fd94f3b92414",
+"x": "de321a5186e0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "0bbaf152af76",
+"x": "f3f96d7c29fd"
+}
+]
+},
+{
+"name": "Human Physiology II",
+"nameEn": "Human Physiology II",
+"code": "AHU15133",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "a92f4f98-7d19-58e2-9efe-3d51c23ee908",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmws6k1cg3ksd&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Digestive Physiology: GIT – general functions, food movement and control; swallowing reflex.",
+"k": "theoretical",
+"id": "5089d5046731",
+"x": "822d07c34a0a"
+},
+{
+"w": "1",
+"t": "Urine Sample: Importance, Method of Collection, Preparation, Transport and Storage. Physical Examination of Urine Sample.",
+"k": "practical",
+"id": "a8d7196cae97",
+"x": "2e6302094f5c"
+},
+{
+"w": "2",
+"t": "Microscopic Examination of Urine: The identification of Epithelial Cells, Blood Cells, Crystals, Casts, ..... etc.",
+"k": "practical",
+"id": "a57292fe299d",
+"x": "820e3dd8e626"
+},
+{
+"w": "2",
+"t": "Digestive Physiology: GIT chemical digestion, absorption and control; defecation reflex.",
+"k": "theoretical",
+"id": "d0e20da9cfac",
+"x": "eeacebd1c8b5"
+},
+{
+"w": "3",
+"t": "Microscopic Examination of Urine: The identification of Bacteria, Yeast, Mucus, Casts, ....... Etc.",
+"k": "practical",
+"id": "016b4fb30dd1",
+"x": "ef8aded3e540"
+},
+{
+"w": "3",
+"t": "Digestive Physiology: Accessory organs – secretions and their roles in digestion; secretion control.",
+"k": "theoretical",
+"id": "1fbb02117ff3",
+"x": "ebc387d073c8"
+},
+{
+"w": "4",
+"t": "Chemical Examination of Urine",
+"k": "practical",
+"id": "90d9eaa81f58",
+"x": "eec26fa3d8ce"
+},
+{
+"w": "4",
+"t": "Urinary Physiology: General functions of the urinary system; urine definition, normal constituents, and physical and chemical properties.",
+"k": "theoretical",
+"id": "e71d1521bfd2",
+"x": "8853c2b8462a"
+},
+{
+"w": "5",
+"t": "Role of the kidney in urine formation, maintenance of body fluids and acid–base balance.",
+"k": "theoretical",
+"id": "440aced485cc",
+"x": "a6935039b6f6"
+},
+{
+"w": "5",
+"t": "Semen Analysis: Type of Collection & Physical Examination",
+"k": "practical",
+"id": "b6715d4fa1a8",
+"x": "517dd5c79532"
+},
+{
+"w": "6",
+"t": "Semen Analysis: Cell Counting Technique. Semen Analysis: Motility, Viability, & Morphology",
+"k": "practical",
+"id": "2ea4a5f6e9ef",
+"x": "d8d8c963f811"
+},
+{
+"w": "6",
+"t": "Urinary tract: parts and functions; urine hemodynamics and control; normal daily urine volume and factors affecting it.",
+"k": "theoretical",
+"id": "e58bdda1a56f",
+"x": "3a53e0c24892"
+},
+{
+"w": "7",
+"t": "Blood Group",
+"k": "practical",
+"id": "65f869a78679",
+"x": "a5551dddd1fb"
+},
+{
+"w": "8",
+"t": "Stethoscope and its uses.",
+"k": "practical",
+"id": "31b7b7218d55",
+"x": "0843be96579a"
+},
+{
+"w": "8",
+"t": "Urinary tract: parts and functions; urine hemodynamics and control; normal daily urine volume and factors affecting it.",
+"k": "theoretical",
+"id": "6fd2e560e268",
+"x": "52821586e0d6"
+},
+{
+"w": "9",
+"t": "Endocrine Physiology: endocrine gland types and secretion; hormone types, normal values, functions and control of secretion.",
+"k": "theoretical",
+"id": "a225ab9b4b1c",
+"x": "7c291554cdb5"
+},
+{
+"w": "9",
+"t": "Blood Pressure",
+"k": "practical",
+"id": "d4b38daa19a2",
+"x": "722fa913d78e"
+},
+{
+"w": "10",
+"t": "Body Temperature",
+"k": "practical",
+"id": "9aeb240805a8",
+"x": "b15ecb303adc"
+},
+{
+"w": "10",
+"t": "Reproductive Physiology: Male sex physiology and functions of genital organs; male sex hormones – normal values, production, control and role in reproduction.",
+"k": "theoretical",
+"id": "b878b70a7dc4",
+"x": "f0e1f569ff09"
+},
+{
+"w": "11",
+"t": "Female sex physiology: functions of genital organs; female sex hormones – normal values, production and control; female cycle, pregnancy, parturition and lactation – hormonal fluctuation and control.",
+"k": "theoretical",
+"id": "6d73dc34695a",
+"x": "6426182ecc89"
+},
+{
+"w": "12",
+"t": "Muscle Physiology: types and functions; generation of action potential, contraction and sliding-filament theory.",
+"k": "theoretical",
+"id": "6ad289853105",
+"x": "12f8e0b70077"
+},
+{
+"w": "13",
+"t": "Nervous Physiology: Neuroglia – definition, types and functions; neurons – definition, types and functions; CSF – composition, function and clinical importance.",
+"k": "theoretical",
+"id": "0151d173263e",
+"x": "b12c975cd908"
+},
+{
+"w": "14",
+"t": "Generation of action potential; neuronal conduction – types Central Nervous System (CNS): parts and functions. and speed; synapse – types and function.Spinal cord: parts, general functions and spinal reflexes; Peripheral Nervous System (PNS): types and functions.",
+"k": "theoretical",
+"id": "85369b5911ff",
+"x": "4344745ceddf"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "3a39200c29d7",
+"x": "ac007d001be3"
+}
+]
+},
+{
+"name": "Medical Bacteriology II",
+"nameEn": "Medical Bacteriology II",
+"code": "AHU15131",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "7e8fcf42-2db6-5650-8df2-cd7ef691f1fb",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwph8rk5f9cn&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Gram-negative cocci: Neisseria (N. gonorrhoeae & N. meningitidis) — characteristics, pathogenesis, clinical manifestations, epidemiology, and control",
+"k": "theoretical",
+"id": "06575f6dfad8",
+"x": "a62134815935"
+},
+{
+"w": "1",
+"t": "Initial identification of Neisseria (specimen handling, Gram stain morphology, oxidase test, and selective media observation)",
+"k": "practical",
+"id": "536aa1f830da",
+"x": "b7d0440beaf2"
+},
+{
+"w": "2",
+"t": "Enteric Gram-negative rods (Part 1): Escherichia coli and Klebsiella — virulence factors, pathogenesis, clinical infections, and control",
+"k": "theoretical",
+"id": "96d4edf16709",
+"x": "ac716061ad59"
+},
+{
+"w": "2",
+"t": "Culturing on selective and differential media (e.g., MacConkey agar, EMB, XLD) for enteric Gram-negative rods",
+"k": "practical",
+"id": "cef470f5cdee",
+"x": "c8182e1d8628"
+},
+{
+"w": "3",
+"t": "Enteric Gram-negative rods (Part 2): Proteus and Pseudomonas — pathogenesis, clinical significance, epidemiology, and prevention",
+"k": "theoretical",
+"id": "89ccd10630b6",
+"x": "7a66c195bd0d"
+},
+{
+"w": "3",
+"t": "Biochemical tests (IMViC, TSI, urease, motility, catalase/oxidase) for differentiating enteric Gram-negative rods",
+"k": "practical",
+"id": "fdaca1871620",
+"x": "6b72f8b17124"
+},
+{
+"w": "4",
+"t": "API identification system setup, inoculation, incubation, and reading profiles for enteric Gram-negative rods",
+"k": "practical",
+"id": "a9fb4da22ca4",
+"x": "4a2c736de707"
+},
+{
+"w": "4",
+"t": "Enteric Gram-negative rods (Part 3): Acinetobacter and Shigella — disease mechanisms, clinical symptoms, host resistance, and control",
+"k": "theoretical",
+"id": "b673b4ba9b6c",
+"x": "f24d10d1ba77"
+},
+{
+"w": "5",
+"t": "Enteric Gram-negative rods (Part 4): Salmonella — pathogenesis, enteric fever, gastroenteritis, epidemiology, and prevention",
+"k": "theoretical",
+"id": "196870a1ba1e",
+"x": "857c7229b61f"
+},
+{
+"w": "5",
+"t": "Initial identification of enteric Gram-negative rods (E. coli, Klebsiella, Proteus, Pseudomonas, Acinetobacter, Shigella, Salmonella)",
+"k": "practical",
+"id": "9c70499b5856",
+"x": "a6ae44733863"
+},
+{
+"w": "6",
+"t": "Yersinia (Y. pestis, Y. enterocolitica) — pathogenesis, clinical presentation, epidemiology, and control measures",
+"k": "theoretical",
+"id": "e624e125a0fe",
+"x": "fb3c91f97a3f"
+},
+{
+"w": "6",
+"t": "Initial identification of Yersinia (colony characteristics, biochemical reactions, and phenotypic differentiation)",
+"k": "practical",
+"id": "fe57490d0f35",
+"x": "3ee369007f2f"
+},
+{
+"w": "7",
+"t": "Initial identification of Vibrio cholerae (TCBS agar appearance, string test/oxidase, and diagnostic differentiation)",
+"k": "practical",
+"id": "a1be7683b895",
+"x": "dc269e09214f"
+},
+{
+"w": "8",
+"t": "Initial identification of Campylobacter (microaerophilic growth features, curved rod morphology, and preliminary tests)",
+"k": "practical",
+"id": "0b651aa7e6bd",
+"x": "5e284867b7b0"
+},
+{
+"w": "8",
+"t": "Vibrio (Vibrio cholerae and non-cholera vibrios) — cholera toxin pathogenesis, clinical manifestations, epidemiology, and control",
+"k": "theoretical",
+"id": "a3832afff890",
+"x": "14c74ebf80a6"
+},
+{
+"w": "9",
+"t": "Initial identification of Helicobacter (H. pylori diagnostic tests such as rapid urease test and morphological features)",
+"k": "practical",
+"id": "dee4a73c80cf",
+"x": "179323ea648c"
+},
+{
+"w": "9",
+"t": "Campylobacter and Helicobacter (C. jejuni, H. pylori) — disease mechanisms, clinical syndromes, transmission, and control",
+"k": "theoretical",
+"id": "ee3c9015e05d",
+"x": "26613259926c"
+},
+{
+"w": "10",
+"t": "Initial identification of Haemophilus (X and V factor requirements / satellitism and chocolate agar features)",
+"k": "practical",
+"id": "31678f066c13",
+"x": "66fb64e15ff2"
+},
+{
+"w": "10",
+"t": "Haemophilus and Bordetella (H. influenzae, B. pertussis) — microbiological features, clinical manifestations, and prevention",
+"k": "theoretical",
+"id": "9dc7e298d70b",
+"x": "85219181dc3a"
+},
+{
+"w": "11",
+"t": "Brucella species — zoonotic transmission, pathogenesis, clinical course of brucellosis, epidemiology, and control measures",
+"k": "theoretical",
+"id": "ada9edbc50de",
+"x": "56b5555ac0bb"
+},
+{
+"w": "12",
+"t": "Chlamydia species (C. trachomatis, C. pneumoniae, C. psittaci) — developmental cycle, pathogenesis, clinical presentations, and control",
+"k": "theoretical",
+"id": "2126cba87c8b",
+"x": "b3a44aea8367"
+},
+{
+"w": "13",
+"t": "Spirochaetes (Treponema, Borrelia, Leptospira) — biological nature, pathogenesis, clinical stages, epidemiology, and control",
+"k": "theoretical",
+"id": "0e77da7d1a31",
+"x": "ca624efc83e6"
+},
+{
+"w": "14",
+"t": "Mycobacterium species (focus on Mycobacterium tuberculosis) — pathogenesis, host immune response, clinical course, and public health control",
+"k": "theoretical",
+"id": "8dde1bf57591",
+"x": "7d594140109a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c3da852c7b19",
+"x": "bc25ce42f4ba"
+}
+]
+},
+{
+"name": "Medical Parasitology & Entomology",
+"nameEn": "Medical Parasitology & Entomology",
+"code": "AHU15135",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "90a908c2-ddb9-56a0-89fe-3600c147867e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwoupr9jlxkb&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": ". Platyhelminth: Introduction, General characters, Morphology, Strategies for diagnosis of helminths infection. . Class Cestoda: General characters, Morphology. Taenia saginata, Taenia solium: Morphology of the adult worm and the lartial stages of each species, life cycle, Lab. Diagnosis of each species, Staining methods.",
+"k": "practical",
+"id": "10013c1ac924",
+"x": "637a6908c8c2"
+},
+{
+"w": "1",
+"t": "Platyhelminth: General characters. Class Cestoda: General characters. Taenia saginata. Taenia solium. Morphology of the adult worm and the lartial stages of each species. Biology. Life cycle of each species. Pathogenicity of each species. Lab. Diagnosis.",
+"k": "theoretical",
+"id": "d4b1e81a6669",
+"x": "639139d678fd"
+},
+{
+"w": "2",
+"t": "Hymenolepis nana, Hymenolepis diminuta. Dipilidium caninum, Diphyllobothrium latum, morphology of each species, characteristic of the egg, Lab. Diagnosis. 4. Echinococcus granulosus, Echinococcus multilocularis. Life cycle, medical importance of hydatid cyst disease, Lab. Diagnosis, characteristic of the eggs, Staining.",
+"k": "practical",
+"id": "0d4af2805ca0",
+"x": "952106cd3735"
+},
+{
+"w": "2",
+"t": "Hymenolepis nana. Hymenolepis diminuta. Dipylidium caninum. Diphyllobothrium latum. Biology, morphology, pathogenicity of each species, Lab. Diagnosis.",
+"k": "theoretical",
+"id": "6339b0e4f74d",
+"x": "e582303636d4"
+},
+{
+"w": "3",
+"t": "Class Trematoda: Blood flukes, General characters, morphology. 6. Genus Schistosoma. Species of human schistosoma, life cycle. Schistosoma hematobium, Schistosoma mansoni. Differences between species, characteristic of the eggs, Lab. diagnosis.",
+"k": "practical",
+"id": "add7b3b9d8cf",
+"x": "761849267d74"
+},
+{
+"w": "3",
+"t": "Echinococcus granulosus. Echinococcus multilocularis. Biology, life cycle, pathogenicity, medical importance of hydatid cyst disease, Lab. Diagnosis.",
+"k": "theoretical",
+"id": "cfddd21a58e9",
+"x": "366cf765a82b"
+},
+{
+"w": "4",
+"t": "Class Trematoda: General characters. Genus Schistosoma: Species of human Schistosoma. Life cycle...",
+"k": "theoretical",
+"id": "33f5938258b4",
+"x": "b8823a0d337b"
+},
+{
+"w": "4",
+"t": "Fasciola hepatica: general characters, characteristic of the eggs, Lab. diagnosis.",
+"k": "practical",
+"id": "edb992b387a2",
+"x": "e1d6fe327339"
+},
+{
+"w": "5",
+"t": "Ascaris lumbricoides Enterobius vermicularis. Biology of adult worm, life cycle, pathogenicity and medical importance of each species, Lab. Diagnosis of each species.",
+"k": "theoretical",
+"id": "1ecdff1c4054",
+"x": "9e681f045c8f"
+},
+{
+"w": "5",
+"t": "Nemathelminthis. Class Nematoda, general characters. Ascaris lumbricoides. Enterobius vermicularis, life cycle, medical importance of each species, characteristic of the eggs, Lab. Diagnosis of each species.",
+"k": "practical",
+"id": "522258a68d6c",
+"x": "204df98f8df4"
+},
+{
+"w": "6",
+"t": "Trichuris trichura. Trichenala spiralis. Biology, life cycle, pathogenicity, medical importance of each species, Lab. Diagnosis of each species.",
+"k": "theoretical",
+"id": "319c21b8b9ab",
+"x": "fda271849a5d"
+},
+{
+"w": "6",
+"t": "Trichuris trichura. Trichenella spiralis. Life cycle, medical importance of each species, characteristic of the eggs, Lab. Diagnosis. Strongyloides stercoralis. Life cycle, medical importance, characteristic of the larvae, Lab. Diagnosis.",
+"k": "practical",
+"id": "5403213a2860",
+"x": "d6e103143f81"
+},
+{
+"w": "7",
+"t": "Ancylostoma duodenale, Necator Americanus (Hooks worm). Life cycle, medical importance of each species, Lab. Diagnosis.",
+"k": "practical",
+"id": "e4a5e43454cf",
+"x": "12688c9c40d2"
+},
+{
+"w": "8",
+"t": "The filariae: life cycle, medical importance of each species, Lab. Diagnosis of each species. Visceral larvae migrance, Cutaneous larvae migrance. Entomology",
+"k": "practical",
+"id": "1943e63c78b3",
+"x": "2457d1c1b8f9"
+},
+{
+"w": "8",
+"t": "Strongyloides stercoralis. Biology, life cycle, pathogenicity, medical importance, Lab. Diagnosis.",
+"k": "theoretical",
+"id": "d88f612450f6",
+"x": "ed1f31b1932f"
+},
+{
+"w": "9",
+"t": "Sand fly, Black fly, Mosquitoes: Morphology, medical importance of each species.",
+"k": "practical",
+"id": "d4943b0a9d94",
+"x": "7f86460a0e5d"
+},
+{
+"w": "9",
+"t": "Ancylostoma duodenale, Necator Americanus (Hooks worm). Biology, life cycle, pathogenicity, medical importance of each species, Lab. Diagnosis.",
+"k": "theoretical",
+"id": "d9a6db392822",
+"x": "feae7edc0785"
+},
+{
+"w": "10",
+"t": "The filariae: Biology, pathogenicity and medical importance of each species, Lab. Diagnosis of each species. Visceral larvae migrance, Cutaneous larvae migrance.",
+"k": "theoretical",
+"id": "3388f122fdd7",
+"x": "9c4ba8b61fa1"
+},
+{
+"w": "10",
+"t": "Ticks & Mites Fleas: Morphology, medical importance of each species.",
+"k": "practical",
+"id": "b9a8f0e8ebec",
+"x": "54a2e556191f"
+},
+{
+"w": "11",
+"t": ". Fasciula hepatica Biology, life cycle, pathogenicity, Lab diagnosis. Nemathelminthis. Class Nemtoda, general characters.",
+"k": "theoretical",
+"id": "0034f8bd62ef",
+"x": "74f66e351ef7"
+},
+{
+"w": "12",
+"t": "Sand fly, Black fly.",
+"k": "theoretical",
+"id": "58b54405c27e",
+"x": "51d21cdbc3ea"
+},
+{
+"w": "13",
+"t": "Mosquitoes.",
+"k": "theoretical",
+"id": "8caeed3804ab",
+"x": "5dd081ef301f"
+},
+{
+"w": "14",
+"t": "Ticks & Mites.",
+"k": "theoretical",
+"id": "0e43b415062d",
+"x": "5ea273f57489"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a389b0178974",
+"x": "0d5f2252d9e8"
+}
+]
+},
+{
+"name": "Molecular Biology",
+"nameEn": "Molecular Biology",
+"code": "AHU15136",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "38afb368-64aa-5083-8b3c-91afc55330b4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwwnwtj3eqqu&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "nucleic Acid chemical structure",
+"k": "theoretical",
+"id": "0e760ea35791",
+"x": "a79619808482"
+},
+{
+"w": "1",
+"t": "Acid , Base buffer preparation",
+"k": "practical",
+"id": "4eaeca296e3b",
+"x": "7ad89362a576"
+},
+{
+"w": "2",
+"t": "light microscope for visualizing dividing cells (important constriction of light microscope)",
+"k": "practical",
+"id": "28930cad314e",
+"x": "980803240296"
+},
+{
+"w": "2",
+"t": "chromosome organization of Pro and Eukaryotic organism",
+"k": "theoretical",
+"id": "33a5d10d747c",
+"x": "b561f16a1ed3"
+},
+{
+"w": "3",
+"t": "DNA Replication of pro and eukaryotic organism",
+"k": "theoretical",
+"id": "46ee301bd266",
+"x": "7bbf59ef7c83"
+},
+{
+"w": "3",
+"t": "Cell extract preparation (whole blood , bacterial cells)",
+"k": "practical",
+"id": "5df0f59c9af7",
+"x": "e940ddadb60d"
+},
+{
+"w": "4",
+"t": "protein synthesis in prokaryotes ,transcription process",
+"k": "theoretical",
+"id": "1e1b62294e7b",
+"x": "1bbc7c22b43f"
+},
+{
+"w": "4",
+"t": "RNA detection and extraction from bacterial or whole blood",
+"k": "practical",
+"id": "45eb77c74127",
+"x": "e1b40a7f0ac2"
+},
+{
+"w": "5",
+"t": "Eukaryotic RNA processing",
+"k": "theoretical",
+"id": "134b9a3ff7ee",
+"x": "b68f8644776e"
+},
+{
+"w": "5",
+"t": "DNA extraction and detection from bacterial or whole blood",
+"k": "practical",
+"id": "6b786db5ef02",
+"x": "65e8e5e0cc6c"
+},
+{
+"w": "6",
+"t": "Translation process in prokaryotes and the differences of eukaryotes",
+"k": "theoretical",
+"id": "57c81b2c4dd9",
+"x": "cc8521917207"
+},
+{
+"w": "6",
+"t": "DNA invitro duplication by PCR",
+"k": "practical",
+"id": "efdfd3b0fc42",
+"x": "81fd9c6c6259"
+},
+{
+"w": "7",
+"t": "DNA quantification via UV spectrophotometry",
+"k": "practical",
+"id": "853569574e07",
+"x": "a1d9f0bfe5d1"
+},
+{
+"w": "8",
+"t": "Gel Electrophoresis for DNA or protein isolation",
+"k": "practical",
+"id": "53e066cfe087",
+"x": "5da389738160"
+},
+{
+"w": "8",
+"t": "pro and eukaryotic genome (chemical structure of the genes)",
+"k": "theoretical",
+"id": "e629b44d7a67",
+"x": "c7227001096e"
+},
+{
+"w": "9",
+"t": "DNA Microarray",
+"k": "practical",
+"id": "274fa3afd2de",
+"x": "c5c44eeb9244"
+},
+{
+"w": "9",
+"t": "gene expression and the genetic code",
+"k": "theoretical",
+"id": "ef158f08d1ce",
+"x": "0ab7304369bc"
+},
+{
+"w": "10",
+"t": "regulation of gene expression",
+"k": "theoretical",
+"id": "038c1fcab41e",
+"x": "81f7ebdd73df"
+},
+{
+"w": "10",
+"t": "DNA cloning",
+"k": "practical",
+"id": "f2f141bacafb",
+"x": "b21c0bf0a6a1"
+},
+{
+"w": "11",
+"t": "DNA mutation",
+"k": "theoretical",
+"id": "cadde864ef15",
+"x": "2bd1f9bcb8ba"
+},
+{
+"w": "12",
+"t": "Epigenetic of DNA",
+"k": "theoretical",
+"id": "c16edca8f825",
+"x": "85d88239614d"
+},
+{
+"w": "13",
+"t": "DNA repair",
+"k": "theoretical",
+"id": "e8f890e69baa",
+"x": "e12717e237ed"
+},
+{
+"w": "14",
+"t": "DNA cloning",
+"k": "theoretical",
+"id": "16b5a1cb483b",
+"x": "5c868f38f907"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "63c78371ed34",
+"x": "519e4c62b591"
+}
+]
+},
+{
+"name": "Advanced Laboratory Techniques",
+"nameEn": "Advanced Laboratory Techniques",
+"code": "AHU15147",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "930e820c-9b17-525d-af33-bb5221dd227e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh5i1wgmik4&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Sample Collection",
+"k": "practical",
+"id": "2789493caef1",
+"x": "aa533430a262"
+},
+{
+"w": "1",
+"t": "Sample collection ,Solution Biopsy",
+"k": "theoretical",
+"id": "31bc314e1460",
+"x": "e1f4f13362f7"
+},
+{
+"w": "2",
+"t": "Spectroscopy ,Spectrophotometer",
+"k": "practical",
+"id": "006de503315a",
+"x": "c7abcd78b217"
+},
+{
+"w": "2",
+"t": "Tissue Collection",
+"k": "theoretical",
+"id": "3a516a56c2a4",
+"x": "3b382fa92bc0"
+},
+{
+"w": "3",
+"t": "Spectroscopy Technique",
+"k": "theoretical",
+"id": "0d10c9a4a711",
+"x": "3b143076067f"
+},
+{
+"w": "3",
+"t": "Absorbance chang to Concentration",
+"k": "practical",
+"id": "151fc3987a87",
+"x": "391c17996dff"
+},
+{
+"w": "4",
+"t": "Immunochromatography assays, pregnancy test",
+"k": "practical",
+"id": "44ad9e1b36c6",
+"x": "8e03cbc18221"
+},
+{
+"w": "4",
+"t": "Immunochromatography",
+"k": "theoretical",
+"id": "8815abc8cc82",
+"x": "601b92cdc85c"
+},
+{
+"w": "5",
+"t": "Latex Serological test, C reactive protein as an indicator for metabolic disorder",
+"k": "practical",
+"id": "7b6092ad04dc",
+"x": "5690a89711ab"
+},
+{
+"w": "5",
+"t": "ELISA Technique",
+"k": "theoretical",
+"id": "a60e504188d3",
+"x": "d399ad6b39da"
+},
+{
+"w": "6",
+"t": "Flow cytometry",
+"k": "theoretical",
+"id": "97bb24cdfb78",
+"x": "f2baa417664a"
+},
+{
+"w": "6",
+"t": "Urine Analysis , Ninhydrin test for amino acid detection",
+"k": "practical",
+"id": "e5968be9507c",
+"x": "82dd46af9980"
+},
+{
+"w": "7",
+"t": "Separation techniques, Separation of proteins ,Separation of amino acids",
+"k": "practical",
+"id": "2c1571084da4",
+"x": "e5a17d7a935f"
+},
+{
+"w": "8",
+"t": "Turbiditymetry",
+"k": "theoretical",
+"id": "b386a8bd91a2",
+"x": "597dd0a15133"
+},
+{
+"w": "8",
+"t": "Ultrasonic Technique for Bacterial extract preparation",
+"k": "practical",
+"id": "cecbd62713f0",
+"x": "3ad7a52ebb32"
+},
+{
+"w": "9",
+"t": "Separation techniques, Separation of proteins ,Separation of amino acids",
+"k": "theoretical",
+"id": "2b54bbf9ed72",
+"x": "03655e37f56d"
+},
+{
+"w": "9",
+"t": "Microscopic Urine Analysis",
+"k": "practical",
+"id": "3f33942ed861",
+"x": "68470e926d86"
+},
+{
+"w": "10",
+"t": "ELISA Techniques",
+"k": "practical",
+"id": "0506f29f0378",
+"x": "dc1fedd46b61"
+},
+{
+"w": "10",
+"t": "Seminal fluid, urine) Fluid analysis ( CSF, synovial fluid",
+"k": "theoretical",
+"id": "3f036e2089dc",
+"x": "d2a0ceffefd4"
+},
+{
+"w": "11",
+"t": "Types of PCR",
+"k": "theoretical",
+"id": "ccdcf6a0c983",
+"x": "782f723edd93"
+},
+{
+"w": "12",
+"t": "Microarrays",
+"k": "theoretical",
+"id": "85429df391a0",
+"x": "2de7c93618a4"
+},
+{
+"w": "13",
+"t": "Tissue Culture",
+"k": "theoretical",
+"id": "e647340e7627",
+"x": "3ffcb490215b"
+},
+{
+"w": "14",
+"t": "Immunofluorescence & Radioimmunoassay",
+"k": "theoretical",
+"id": "5f096615fbc9",
+"x": "acb3cb75a645"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "213c0f98c1ac",
+"x": "d664c4a2e24b"
+}
+]
+},
+{
+"name": "Clinical Endocrinology",
+"nameEn": "Clinical Endocrinology",
+"code": "AHU15144",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "ed503aa7-7554-5465-b784-ff72f5191914",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgxy3r301ka&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Endocrinology and types of glands, Definition of Hormones, Similarities and Dissimilarities of Hormone and Enzyme, Classification of Hormones, Factors Regulating Hormone Action, and Regulation of hormone secretion",
+"k": "theoretical",
+"id": "b94a820d0620",
+"x": "d0cf8a941881"
+},
+{
+"w": "1",
+"t": "Estimation of Growth Hormone (GH) ​Week 3: Estimation of Insulin",
+"k": "practical",
+"id": "eac2720b22e7",
+"x": "b297aa681ce2"
+},
+{
+"w": "2",
+"t": "Estimation of Insulin",
+"k": "practical",
+"id": "60cfe055278b",
+"x": "01c0ab0b6a0c"
+},
+{
+"w": "2",
+"t": "Weeks 2 & 3: Mechanism of Action of Hormones: ​Interaction with nuclear chromatin (nuclear action).",
+"k": "theoretical",
+"id": "a49c449abd00",
+"x": "2b03f5548385"
+},
+{
+"w": "3",
+"t": "Estimation of TSH (Thyroid-Stimulating Hormone)",
+"k": "practical",
+"id": "5669df7db978",
+"x": "e7c012942501"
+},
+{
+"w": "3",
+"t": "The Hypothalamus releasing factors",
+"k": "theoretical",
+"id": "ef8ade6fd23d",
+"x": "8bc360f9d79d"
+},
+{
+"w": "4",
+"t": "Estimation of T3 and T4",
+"k": "practical",
+"id": "427fcd4d2691",
+"x": "585f88cb5142"
+},
+{
+"w": "4",
+"t": "The pituitary anterior gland",
+"k": "theoretical",
+"id": "654e1e403bf2",
+"x": "79210ececb06"
+},
+{
+"w": "5",
+"t": "Estimation of Prolactin",
+"k": "practical",
+"id": "31fba0211339",
+"x": "765326928fb4"
+},
+{
+"w": "5",
+"t": "Estimation of Prolactin",
+"k": "theoretical",
+"id": "b1c8e9586978",
+"x": "4414bac2ba6d"
+},
+{
+"w": "6",
+"t": "Estimation of human chorionic gonadotrophin (hCG)",
+"k": "theoretical",
+"id": "048fc25d4576",
+"x": "0cf2903e93bd"
+},
+{
+"w": "6",
+"t": "Estimation of human chorionic gonadotrophin (hCG)",
+"k": "practical",
+"id": "a28f6b4c39e7",
+"x": "c6b8e79bf5fd"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "8e53954c5a5f",
+"x": "423f9c96c5db"
+},
+{
+"w": "7",
+"t": "Estimation of Estrogen",
+"k": "practical",
+"id": "b45c61180e12",
+"x": "1a87a6bd8858"
+},
+{
+"w": "8",
+"t": "Estimation of Estrogen",
+"k": "theoretical",
+"id": "3807b142ff74",
+"x": "87256f69b7ec"
+},
+{
+"w": "8",
+"t": "Estimation of Progesterone",
+"k": "practical",
+"id": "98bca9ef91a6",
+"x": "66f505930f9a"
+},
+{
+"w": "9",
+"t": "Estimation of Progesterone",
+"k": "theoretical",
+"id": "8eece538ed6c",
+"x": "173bce470159"
+},
+{
+"w": "9",
+"t": "Estimation of LH (Luteinizing Hormone) and FSH (Follicle-Stimulating Hormone)",
+"k": "practical",
+"id": "96309b26f0a9",
+"x": "775aba4b5b79"
+},
+{
+"w": "10",
+"t": "Estimation of Adrenocorticotrophic hormone (ACTH)",
+"k": "practical",
+"id": "b912fe7397a3",
+"x": "314e0c5c4d80"
+},
+{
+"w": "10",
+"t": "Estimation of Luteinizing Hormone (LH) and Follicle-Stimulating Hormone (FSH)",
+"k": "theoretical",
+"id": "fc7c02895316",
+"x": "0d4c0d03ee25"
+},
+{
+"w": "11",
+"t": "Estimation of Adrenocorticotrophic hormone (ACTH)",
+"k": "theoretical",
+"id": "9ffef79f1f68",
+"x": "c43d4514522b"
+},
+{
+"w": "12",
+"t": "Estimation of Cortisol",
+"k": "theoretical",
+"id": "7787ffe62461",
+"x": "f6c484911183"
+},
+{
+"w": "13",
+"t": "Insulin",
+"k": "theoretical",
+"id": "82921d5b4c8a",
+"x": "c87d1991f825"
+},
+{
+"w": "14",
+"t": "Estimation of \\alpha-Fetoprotein (AFP)",
+"k": "theoretical",
+"id": "ea5d431bf341",
+"x": "5840efd48ec4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "009e0798eb0d",
+"x": "4ea8febfa2e8"
+}
+]
+},
+{
+"name": "Hematology I",
+"nameEn": "Hematology I",
+"code": "AHU15142",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "818868d9-e08f-5679-9ddc-3d05632f3dfd",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwq4jbmo8un1&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to haematology: history and scope; composition and functions of blood; plasma and plasma proteins; overview of red cells, white cells and platelets; the complete blood count and how the analyser works",
+"k": "theoretical",
+"id": "39978c9b60f1",
+"x": "d244e173155a"
+},
+{
+"w": "1",
+"t": "Blood collection: laboratory safety and universal precautions; patient identification and sample labelling; venepuncture on a training arm and capillary puncture; order of draw; causes of sample rejection",
+"k": "practical",
+"id": "8f5c41bf8f58",
+"x": "6ff11c59034b"
+},
+{
+"w": "2",
+"t": "Haematopoiesis and erythropoiesis: stem and precursor cells, extramedullary haematopoiesis, bone marrow investigations; sites of red cell production; reticulocytes; red cell structure, membrane and metabolism",
+"k": "theoretical",
+"id": "2d05960b04d5",
+"x": "23d2a35f3696"
+},
+{
+"w": "2",
+"t": "Anticoagulants and blood collection tubes: EDTA, citrate, heparin and fluoride–oxalate and how each works; tube colour, additive and test; plasma versus serum; effects of wrong tube or blood-to-anticoagulant ratio",
+"k": "practical",
+"id": "803058e55a23",
+"x": "f932807c7407"
+},
+{
+"w": "3",
+"t": "Morphology of red cells: normal red cells; abnormalities of size, colour and shape (acanthocytes, sickle cells, schistocytes, echinocytes, elliptocytes, tear cells, bite and blister cells); rouleaux and agglutination; dimorphic picture; investigations (blood film, CBC and red cell indices)",
+"k": "theoretical",
+"id": "2b65bb39b730",
+"x": "bf4177d24566"
+},
+{
+"w": "3",
+"t": "Packed cell volume (PCV): microhaematocrit method; reading with a microhaematocrit reader; reference ranges; sources of error",
+"k": "practical",
+"id": "63eb194e0546",
+"x": "404eb3afbae4"
+},
+{
+"w": "4",
+"t": "Blood film preparation and staining: thin (spreader) and thick films; fixation and Leishman/Giemsa staining; features of a good film; examination of normal red cells",
+"k": "practical",
+"id": "6299270469ea",
+"x": "3882ad8d14aa"
+},
+{
+"w": "4",
+"t": "Haemoglobin: functions, structure, normal types (HbA, HbA2, HbF); haem and globin synthesis; structural variants and introduction to thalassaemia; haemoglobin catabolism and bilirubin formation",
+"k": "theoretical",
+"id": "9bab2826f489",
+"x": "75df9ae5565f"
+},
+{
+"w": "5",
+"t": "Manual red cell count: 1:200 dilution; charging the improved Neubauer chamber; counting the correct squares; calculation, reference ranges and sources of error",
+"k": "practical",
+"id": "5ab19947eed0",
+"x": "6e0cddef6e4b"
+},
+{
+"w": "5",
+"t": "Regulation of erythropoiesis: erythropoietin and the hypoxia response",
+"k": "theoretical",
+"id": "8b62b2d9de63",
+"x": "4eb8b019a856"
+},
+{
+"w": "6",
+"t": "Haemoglobin estimation and red cell indices: cyanmethaemoglobin (HiCN) method; calculation of MCV, MCH and MCHC; classification of anaemia by indices; safe handling of cyanide-containing reagent",
+"k": "practical",
+"id": "788d7419656b",
+"x": "787ae11a9f64"
+},
+{
+"w": "6",
+"t": "Nutritional requirements: iron absorption, transport and storage; vitamin B12 and folate",
+"k": "theoretical",
+"id": "880f40e6381c",
+"x": "ef119e512a6c"
+},
+{
+"w": "7",
+"t": "Abnormal red cell morphology (2 sessions): systematic film examination; abnormalities of size and colour; poikilocytes; red cell inclusions, rouleaux and agglutination",
+"k": "practical",
+"id": "8001947c3dec",
+"x": "a8cac0c56bcd"
+},
+{
+"w": "8",
+"t": "Red cell lifespan and destruction: extravascular and intravascular haemolysis; laboratory markers of haemolysis",
+"k": "theoretical",
+"id": "e7af90814212",
+"x": "744681c446d8"
+},
+{
+"w": "8",
+"t": "Reticulocyte count and ESR: supravital staining and counting of reticulocytes; percentage, absolute and corrected counts; Westergren ESR; interpretation of results",
+"k": "practical",
+"id": "ff67f449eeca",
+"x": "9b875e05070c"
+},
+{
+"w": "9",
+"t": "Anaemia: definition, clinical features, morphological and causal classification; reticulocyte response",
+"k": "theoretical",
+"id": "0d601d4fa971",
+"x": "5874a45f2ca0"
+},
+{
+"w": "9",
+"t": "Automated haematology analyser and quality control (2 sessions): impedance and photometric principles; running a sample; red cell parameters and RBC histogram; flags and spurious results; internal QC and result reporting",
+"k": "practical",
+"id": "8eab26c41706",
+"x": "03f125d8a325"
+},
+{
+"w": "10",
+"t": "Hypochromic microcytic anaemias: iron deficiency, anaemia of chronic disease, sideroblastic anaemia",
+"k": "theoretical",
+"id": "0a58561690a7",
+"x": "00fcae92b624"
+},
+{
+"w": "10",
+"t": "Reading the full blood count report in anaemia (2 sessions): red cell parameters against reference ranges; classifying anaemia by Hb, MCV, MCH and RDW; correlation with the blood film; suggesting further tests",
+"k": "practical",
+"id": "342931830241",
+"x": "05d9cd5d1f20"
+},
+{
+"w": "11",
+"t": "Macrocytic anaemias: megaloblastic (B12 and folate deficiency) and non-megaloblastic causes",
+"k": "theoretical",
+"id": "0a2eb53bfd13",
+"x": "a0a12bdbff95"
+},
+{
+"w": "12",
+"t": "Haemolytic anaemias: hereditary spherocytosis, G6PD and PK deficiency, immune and acquired haemolysis",
+"k": "theoretical",
+"id": "45baed8079a2",
+"x": "fe9acbfdf579"
+},
+{
+"w": "13",
+"t": "Haemoglobinopathies: alpha and beta thalassaemia, sickle cell disease; screening in Iraq",
+"k": "theoretical",
+"id": "173db3159521",
+"x": "3454af2be6cd"
+},
+{
+"w": "14",
+"t": "Bone marrow failure: aplastic anaemia, pure red cell aplasia, Polycythaemia: primary (polycythaemia vera) and secondary erythrocytosis",
+"k": "theoretical",
+"id": "167f7d0c82ff",
+"x": "1dd0e6d93363"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "7204ab6980ef",
+"x": "ac150e976e54"
+}
+]
+},
+{
+"name": "Histopathology I",
+"nameEn": "Histopathology I",
+"code": "AHU15141",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "71747b6a-12fb-585f-b2d9-959bdfd7ccb2",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmw585svzl8av&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "3d44d1adb81a",
+"x": "b67d3621e8c2"
+},
+{
+"w": "1",
+"t": "Pathology laboratory management",
+"k": "practical",
+"id": "f4a3dec89ea1",
+"x": "5cf13b103c08"
+},
+{
+"w": "2",
+"t": "History of Pathology",
+"k": "theoretical",
+"id": "0fa2ce54b182",
+"x": "2940b457019d"
+},
+{
+"w": "2",
+"t": "Chemical safety in the laboratory",
+"k": "practical",
+"id": "f06d13e07441",
+"x": "01660a542a81"
+},
+{
+"w": "3",
+"t": "Light microscopy",
+"k": "practical",
+"id": "c90f6c87fe53",
+"x": "771dfc902614"
+},
+{
+"w": "3",
+"t": "Cell Injury and Cell Death",
+"k": "theoretical",
+"id": "e955aa3a1138",
+"x": "c28015a4bbce"
+},
+{
+"w": "4",
+"t": "Fixation of tissues",
+"k": "practical",
+"id": "1772e92acca7",
+"x": "0f2253e945b5"
+},
+{
+"w": "4",
+"t": "Inflammation",
+"k": "theoretical",
+"id": "acde5cd6599a",
+"x": "12df3531d0d4"
+},
+{
+"w": "5",
+"t": "The gross room/surgical cut-up including sample handling",
+"k": "practical",
+"id": "1448b153f574",
+"x": "0a370b4f3251"
+},
+{
+"w": "5",
+"t": "Tissue Repair (Healing) ,Haemodynamic Disorders",
+"k": "theoretical",
+"id": "448d76c60f36",
+"x": "4043a4bc4564"
+},
+{
+"w": "6",
+"t": "Cellular Adaptations of Growth and Differentiation",
+"k": "theoretical",
+"id": "53bbb6ad638a",
+"x": "f6dc28d70d4a"
+},
+{
+"w": "6",
+"t": "Tissue processing",
+"k": "practical",
+"id": "df9964bf1d38",
+"x": "01478a55b4e2"
+},
+{
+"w": "7",
+"t": "Microtomy for paraffin and frozen sections",
+"k": "practical",
+"id": "e6f9d545d6d3",
+"x": "8fba35dc8143"
+},
+{
+"w": "8",
+"t": "Neoplasia",
+"k": "theoretical",
+"id": "09318175467d",
+"x": "d82bdcd3b83a"
+},
+{
+"w": "8",
+"t": "Resin (plastic) embedding for microscopy and tissue analysis",
+"k": "practical",
+"id": "6afebb09f132",
+"x": "f9313572e933"
+},
+{
+"w": "9",
+"t": "Diseases of Immunity",
+"k": "theoretical",
+"id": "516b6468db4b",
+"x": "514eddaff1dc"
+},
+{
+"w": "9",
+"t": "Theory of histological staining",
+"k": "practical",
+"id": "5fe268440051",
+"x": "52a1a0995cf8"
+},
+{
+"w": "10",
+"t": "Nutritional Diseases",
+"k": "theoretical",
+"id": "29ebdd5cf640",
+"x": "c5985b3f8db3"
+},
+{
+"w": "10",
+"t": "The hematoxylins and eosin",
+"k": "practical",
+"id": "930dbc9936bc",
+"x": "9126ffff8b13"
+},
+{
+"w": "11",
+"t": "Physical and Chemical Injuries",
+"k": "theoretical",
+"id": "b1ae673c2fb7",
+"x": "bd89550a1646"
+},
+{
+"w": "12",
+"t": "Concretions",
+"k": "theoretical",
+"id": "3cbda82cd853",
+"x": "e80555fc276a"
+},
+{
+"w": "13",
+"t": "Genetic Diseases",
+"k": "theoretical",
+"id": "5fcf875fe79f",
+"x": "e75d649ae2ac"
+},
+{
+"w": "14",
+"t": "Obstructive Circulatory Disturbances ,General Pathology of Infectious Diseases Index",
+"k": "theoretical",
+"id": "fa1830e69119",
+"x": "0f3af14b64fb"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "00f858952e5f",
+"x": "d41cb8ad1369"
+}
+]
+},
+{
+"name": "Immunology I",
+"nameEn": "Immunology I",
+"code": "AHU15146",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "7eb0a1e9-a2d4-5449-9b9f-455c7beb556e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwka61jrh2xh&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory safety guidelines and an introduction to serological principles.",
+"k": "practical",
+"id": "2aab4bed4584",
+"x": "4ed8db70d2de"
+},
+{
+"w": "1",
+"t": "Introduction of the immune system, innate and adaptive immunity.",
+"k": "theoretical",
+"id": "3219821713ef",
+"x": "2f42ab52f62b"
+},
+{
+"w": "2",
+"t": "Methods for collecting blood specimens and preparing red blood cell suspensions.",
+"k": "practical",
+"id": "150aec5a4fe0",
+"x": "429257ba0a61"
+},
+{
+"w": "2",
+"t": "Cells and organs of the immune system, Haematopoiesis",
+"k": "theoretical",
+"id": "5b22b11a8d2c",
+"x": "52767e8e05d4"
+},
+{
+"w": "3",
+"t": "phagocytosis, lymphoid tissues.",
+"k": "theoretical",
+"id": "1ced9f6f9238",
+"x": "0f7eec19179c"
+},
+{
+"w": "3",
+"t": "Practical training on normality calculations, solution dilutions, and titration procedures",
+"k": "practical",
+"id": "3da0f2f75f85",
+"x": "ec104ea9fcce"
+},
+{
+"w": "4",
+"t": "Protocols for antigen preparation, including bacterial, red blood cell, and protein antigens",
+"k": "practical",
+"id": "41dd540fd307",
+"x": "5ea117352113"
+},
+{
+"w": "4",
+"t": "Antigen, definition, properties, B-cell and T-cell epitopes, superantigen, haptens, and adjuvants.",
+"k": "theoretical",
+"id": "d2da3e0fcec9",
+"x": "33475058b933"
+},
+{
+"w": "5",
+"t": "Techniques regarding laboratory animal immunization procedures and heart puncture sampling.",
+"k": "practical",
+"id": "7cc8e9ad35a1",
+"x": "cf36f9d01ebd"
+},
+{
+"w": "5",
+"t": "Antibody: definition, structures, classes, properties, and monoclonal Ab formation.",
+"k": "theoretical",
+"id": "cf16e3284197",
+"x": "b51a121f5324"
+},
+{
+"w": "6",
+"t": "Generation of antibody diversity",
+"k": "theoretical",
+"id": "0a9e7eb025f0",
+"x": "b7a16dcc0839"
+},
+{
+"w": "6",
+"t": "Investigations into natural antibodies.",
+"k": "practical",
+"id": "3715b8793477",
+"x": "b73fddb41090"
+},
+{
+"w": "7",
+"t": "Observation of complement system activities against bacteria.",
+"k": "practical",
+"id": "7d7139d1c903",
+"x": "0532c3509f9d"
+},
+{
+"w": "8",
+"t": "T-cell receptors: structure, organization, rearrangement",
+"k": "theoretical",
+"id": "46a0e18a5f03",
+"x": "52efb03785a1"
+},
+{
+"w": "8",
+"t": "Execution and analysis of antigen-antibody agglutination reactions.",
+"k": "practical",
+"id": "9120ea370d88",
+"x": "e8ee9502824d"
+},
+{
+"w": "9",
+"t": "Performance of anti-bacterial immunity screening assays such as the Widal test and Rose-Bengal test.",
+"k": "practical",
+"id": "cca2bfe491d9",
+"x": "c1e51bcc2c5d"
+},
+{
+"w": "9",
+"t": "complementarity determining regions (CDR)",
+"k": "theoretical",
+"id": "e4ba7947eb72",
+"x": "348411c92a08"
+},
+{
+"w": "10",
+"t": "Execution of diagnostic serological screenings including the Weil-Felix test and VDRL test.",
+"k": "practical",
+"id": "078a6e3db460",
+"x": "0da394f8a76d"
+},
+{
+"w": "10",
+"t": "T-Cell Activation, Helper Subset Differentiation, and Memory.",
+"k": "theoretical",
+"id": "b458fca310d7",
+"x": "34844949a6e8"
+},
+{
+"w": "11",
+"t": "B-Cell Activation, Differentiation, and Memory Generation.",
+"k": "theoretical",
+"id": "ac10b6b021d2",
+"x": "54a5a14658a1"
+},
+{
+"w": "12",
+"t": "Immune response: types, activation, humoral",
+"k": "theoretical",
+"id": "67c35cca7d75",
+"x": "eee4584259a1"
+},
+{
+"w": "13",
+"t": "cell-mediated immune response",
+"k": "theoretical",
+"id": "66e43a2bc7fa",
+"x": "cddb96f23cf7"
+},
+{
+"w": "14",
+"t": "Bacterial Immunity, anti-virulence mechanism, Evade Host Defense Mechanisms, and Viral Immunity, Defense Mechanisms",
+"k": "theoretical",
+"id": "17bc43f4e5ac",
+"x": "610568bd1bed"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "8527e719fe87",
+"x": "08070e33b5f9"
+}
+]
+},
+{
+"name": "Medical Genetics I",
+"nameEn": "Medical Genetics I",
+"code": "AHU15145",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "06c4d571-5815-506f-b943-9102409ac08b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgzb92g6iks&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction of medical genetics",
+"k": "theoretical",
+"id": "4146e773f070",
+"x": "408097bf5350"
+},
+{
+"w": "1",
+"t": "Instruments &materials used in medical genetics field",
+"k": "practical",
+"id": "e2c5ae4d9751",
+"x": "08e00146f7f4"
+},
+{
+"w": "2",
+"t": "Cell division, Mitosis, Meiosis",
+"k": "theoretical",
+"id": "abcb8e3cb3c5",
+"x": "035773745078"
+},
+{
+"w": "2",
+"t": "preparation of different concentration of solutions",
+"k": "practical",
+"id": "d80361aa5dbe",
+"x": "97cae70a3bc8"
+},
+{
+"w": "3",
+"t": "Cell cycle Check point",
+"k": "theoretical",
+"id": "2d448299fd5f",
+"x": "3596163397fe"
+},
+{
+"w": "3",
+"t": "Cell division ,Mitosis, slides of mitosis division",
+"k": "practical",
+"id": "3724cf45bdce",
+"x": "763e7cbf1591"
+},
+{
+"w": "4",
+"t": "Cell cycle regulation ,cyclin and cyclin dependent kinase",
+"k": "theoretical",
+"id": "15338a69a719",
+"x": "47d708a68e90"
+},
+{
+"w": "4",
+"t": "Cell Division ,Meiosis , Slide of Meiosis and video",
+"k": "practical",
+"id": "6697856b7822",
+"x": "59801727234f"
+},
+{
+"w": "5",
+"t": "Chromosomes, structure , karyotyping",
+"k": "theoretical",
+"id": "125631c0ff4e",
+"x": "71431d8295c4"
+},
+{
+"w": "5",
+"t": "sample collecting ,blood ,urine",
+"k": "practical",
+"id": "ca6b4af52ea1",
+"x": "cca70dd513eb"
+},
+{
+"w": "6",
+"t": "Euchromatin, Heterochromatin and nucleosome",
+"k": "theoretical",
+"id": "a6ef1dc24242",
+"x": "ed75c4730c7a"
+},
+{
+"w": "6",
+"t": "Cellular extract preparation ,Animal , bacteria and plant cells",
+"k": "practical",
+"id": "b5e248da9497",
+"x": "1009d1ae0295"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "0a5991985b9c",
+"x": "d1dc2bbfc13f"
+},
+{
+"w": "7",
+"t": "DNA detection by diphenylamine reagent",
+"k": "practical",
+"id": "5579d9cbe993",
+"x": "d12eb54b0900"
+},
+{
+"w": "8",
+"t": "Banding technique Gemza stain of DNA",
+"k": "practical",
+"id": "1a5880f1bb32",
+"x": "1767deb5c118"
+},
+{
+"w": "8",
+"t": "The chromosomal abnormalities ,Numerical abnormality",
+"k": "theoretical",
+"id": "cabe1a7ee2e6",
+"x": "02460f828b3b"
+},
+{
+"w": "9",
+"t": "RNA extraction (kit)",
+"k": "practical",
+"id": "2000271fbb37",
+"x": "8a5f373eb964"
+},
+{
+"w": "9",
+"t": "Structural abnormality ,and disease related to these abnormality",
+"k": "theoretical",
+"id": "2b6be532ab0c",
+"x": "eea1bf9e12dd"
+},
+{
+"w": "10",
+"t": "Pattern of inheritance Mendel's laws ,alleles ,dominant and recessive",
+"k": "theoretical",
+"id": "47d7836f6a67",
+"x": "48ea69b13695"
+},
+{
+"w": "10",
+"t": "Description of PCR instrument and video about the DNA duplication",
+"k": "practical",
+"id": "d899c43033dc",
+"x": "abb38076253e"
+},
+{
+"w": "11",
+"t": "The genetic disease of sex linked abnormality",
+"k": "theoretical",
+"id": "58e0d49b2190",
+"x": "1d223f59ce22"
+},
+{
+"w": "12",
+"t": "The diseases linked to X chromosomes abnormality",
+"k": "theoretical",
+"id": "7a7882fc96f7",
+"x": "4f2a51938e31"
+},
+{
+"w": "13",
+"t": "The diseases linked to Y Chromosome",
+"k": "theoretical",
+"id": "c6ce78ad46fd",
+"x": "8fbfa63cc60f"
+},
+{
+"w": "14",
+"t": "The Mitochondrial related diseases",
+"k": "theoretical",
+"id": "271511c66b0c",
+"x": "47238adec803"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "95aa97f031bc",
+"x": "c800adb89a42"
+}
+]
+},
+{
+"name": "Medical Virology",
+"nameEn": "Medical Virology",
+"code": "AHU15143",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "8deda18b-c4ad-5f01-bf26-c697b835f44b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwjmf6jszvr4&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory safety guidelines and aseptic techniques",
+"k": "practical",
+"id": "648806b7373d",
+"x": "677c3e46cf32"
+},
+{
+"w": "1",
+"t": "General properties of viruses, viral structure, and taxonomy/classification.",
+"k": "theoretical",
+"id": "e7ddf527a869",
+"x": "9d096eb1d238"
+},
+{
+"w": "2",
+"t": "Specimen Collection, Transport and Storage",
+"k": "practical",
+"id": "c4337ce58563",
+"x": "48c309818939"
+},
+{
+"w": "2",
+"t": "Atypical virus-like agents: Prions, defective viruses, pseudovirions, and viroids.",
+"k": "theoretical",
+"id": "ca2d2e5779b5",
+"x": "9312e68b451f"
+},
+{
+"w": "3",
+"t": "Viral replication cycles and viral genetics.",
+"k": "theoretical",
+"id": "1860b0c3f362",
+"x": "af6055689128"
+},
+{
+"w": "3",
+"t": "Direct viral examination (Light Microscopy, Electron Microscopy Examination)",
+"k": "practical",
+"id": "9cb078c0cccf",
+"x": "74f40cce149b"
+},
+{
+"w": "4",
+"t": "Isolation and cultivation of viruses",
+"k": "practical",
+"id": "0e418df041b4",
+"x": "134e3e3071ef"
+},
+{
+"w": "4",
+"t": "Mechanisms of viral pathogenesis and laboratory diagnosis. Overview of viral immunity and host defensemechanisms",
+"k": "theoretical",
+"id": "3f8b83c0e118",
+"x": "06e2f32ca425"
+},
+{
+"w": "5",
+"t": "Complement Fixation test",
+"k": "practical",
+"id": "8b7bf268c933",
+"x": "7aea6c503f17"
+},
+{
+"w": "5",
+"t": "Enveloped DNA viruses: Family characteristics",
+"k": "theoretical",
+"id": "fea53f87350e",
+"x": "ce49b2bfda1a"
+},
+{
+"w": "6",
+"t": "Virus Neutralization test",
+"k": "practical",
+"id": "cc77b730b137",
+"x": "02f3e6233c4e"
+},
+{
+"w": "6",
+"t": "clinical impact, and laboratory diagnostics of Herpesviruses and Poxviruses.",
+"k": "theoretical",
+"id": "f9070a5b046e",
+"x": "b40858f5c1a5"
+},
+{
+"w": "7",
+"t": "Hemagglutination test",
+"k": "practical",
+"id": "44576d6c5cc8",
+"x": "e0e34b7cd3ba"
+},
+{
+"w": "8",
+"t": "Non-enveloped DNA viruses: Characteristics and pathologies associated with Adenoviruses andParvoviruses.",
+"k": "theoretical",
+"id": "13d32c8962a5",
+"x": "49f74ea1f645"
+},
+{
+"w": "8",
+"t": "PCR (Conventional PCR)",
+"k": "practical",
+"id": "351836ed42a0",
+"x": "e859beb09c16"
+},
+{
+"w": "9",
+"t": "Real Time-PCR",
+"k": "practical",
+"id": "395e8a32dc08",
+"x": "3fb133df50cc"
+},
+{
+"w": "9",
+"t": "Hepatitis viruses",
+"k": "theoretical",
+"id": "f65ac921feda",
+"x": "afc2e240cff4"
+},
+{
+"w": "10",
+"t": "Human Immunodeficiency Virus (HIV): Retrovirus structure, pathogenesis, clinical stages, andimmunological impact.",
+"k": "theoretical",
+"id": "26d8ceeae3c6",
+"x": "742dc09c89a1"
+},
+{
+"w": "10",
+"t": "In Situ Hybridization Technique",
+"k": "practical",
+"id": "90351aa1888a",
+"x": "78b409507761"
+},
+{
+"w": "11",
+"t": "paramyxoviruses: Overview of key respiratory and systemic pathogens (such as Measles, Mumps, andRespiratory Syncytial Virus).",
+"k": "theoretical",
+"id": "6c67836f7579",
+"x": "f71c7e2af2af"
+},
+{
+"w": "12",
+"t": "Non-enveloped RNA viruses: Enteric viruses including Rotaviruses and Polioviruses",
+"k": "theoretical",
+"id": "25cde367ae6d",
+"x": "20c79cbc12a0"
+},
+{
+"w": "13",
+"t": "Oncogenic viruses: Mechanisms of viral-induced cellular transformation and tumor development.",
+"k": "theoretical",
+"id": "14fb2bcc9fb2",
+"x": "e6e722cb8fe8"
+},
+{
+"w": "14",
+"t": "Antiviral pharmacology: Mechanisms of action of key antiviral drugs. Principles of viral immunology,vaccine development, and preventative immunization strategies.",
+"k": "theoretical",
+"id": "d0fde326d77d",
+"x": "ff38366e88d7"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "6397d39ee5f9",
+"x": "2d790847bacd"
+}
+]
+},
+{
+"name": "Hematology II",
+"nameEn": "Hematology II",
+"code": "AHU15152",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "52346553-6f97-5d39-84bf-978117df3564",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwwosrxitum0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to white cells; leucopoiesis and growth factors",
+"k": "theoretical",
+"id": "549ca40a231a",
+"x": "06efb2d0e06e"
+},
+{
+"w": "1",
+"t": "Laboratory safety and quality control; manual white cell count (haemocytometer)",
+"k": "practical",
+"id": "94c6abed06aa",
+"x": "02ebb6974e21"
+},
+{
+"w": "2",
+"t": "Blood film preparation and staining; identification of normal white cells",
+"k": "practical",
+"id": "adc35476f4aa",
+"x": "65c6ace7f738"
+},
+{
+"w": "2",
+"t": "Granulocytes and monocytes: structure, kinetics and functions",
+"k": "theoretical",
+"id": "eda1058e245b",
+"x": "fe17f663e676"
+},
+{
+"w": "3",
+"t": "Manual differential leucocyte count",
+"k": "practical",
+"id": "bc46173d5f72",
+"x": "08e0058a02ad"
+},
+{
+"w": "3",
+"t": "Lymphocytes and the lymphoid system",
+"k": "theoretical",
+"id": "ccce7fd073c0",
+"x": "7025ebca2895"
+},
+{
+"w": "4",
+"t": "Benign white cell disorders: reactive changes, leucocytosis and leucopenia",
+"k": "theoretical",
+"id": "2324e857fdc1",
+"x": "be38bc22f143"
+},
+{
+"w": "4",
+"t": "Reactive and abnormal white cell morphology",
+"k": "practical",
+"id": "2b8efcbc2d45",
+"x": "caf3100dbc58"
+},
+{
+"w": "5",
+"t": "Haematological malignancies: classification; acute leukaemias (AML, ALL)",
+"k": "theoretical",
+"id": "52e4bbc6be36",
+"x": "cbbeae6ac7e2"
+},
+{
+"w": "5",
+"t": "Automated haematology analyser: WBC and platelet counts, histograms and flags",
+"k": "practical",
+"id": "7bd7c93bca64",
+"x": "ebf4667bcfcb"
+},
+{
+"w": "6",
+"t": "Leukaemia blood films, bone marrow smear demonstration; MPO / Sudan Black B stain",
+"k": "practical",
+"id": "2ef6cbc10197",
+"x": "ddd48e1b1991"
+},
+{
+"w": "6",
+"t": "Chronic leukaemias (CML, CLL) and myeloproliferative neoplasms",
+"k": "theoretical",
+"id": "caad9d98efc9",
+"x": "3b9893a75a1f"
+},
+{
+"w": "7",
+"t": "Manual platelet count, platelet morphology, bleeding time and clot retraction",
+"k": "practical",
+"id": "e141f580b7a4",
+"x": "bccd6b465a31"
+},
+{
+"w": "8",
+"t": "Lymphomas and plasma cell disorders (multiple myeloma)",
+"k": "theoretical",
+"id": "ea2fdef5e20c",
+"x": "23dd05d8fc5a"
+},
+{
+"w": "8",
+"t": "Coagulation sample collection and processing; PT and INR",
+"k": "practical",
+"id": "f5314e1adb59",
+"x": "bbca9ce11efc"
+},
+{
+"w": "9",
+"t": "Platelets: megakaryopoiesis, structure and function; primary haemostasis",
+"k": "theoretical",
+"id": "1c8d11f5877b",
+"x": "6960eff902ee"
+},
+{
+"w": "9",
+"t": "APTT and mixing studies",
+"k": "practical",
+"id": "e566023cda76",
+"x": "6429cd47f681"
+},
+{
+"w": "10",
+"t": "Coagulation cascade, natural anticoagulants and fibrinolysis",
+"k": "theoretical",
+"id": "4a7d3ba27869",
+"x": "e35bf60c329a"
+},
+{
+"w": "10",
+"t": "Thrombin time, fibrinogen and D-dimer; case-based interpretation of results",
+"k": "practical",
+"id": "78da00615a89",
+"x": "fa0d2df2d2e6"
+},
+{
+"w": "11",
+"t": "Platelet disorders: thrombocytopenia (ITP, TTP, HIT) and platelet function disorders",
+"k": "theoretical",
+"id": "e05e8b52e5de",
+"x": "928eb488a0ee"
+},
+{
+"w": "12",
+"t": "Inherited coagulation disorders: haemophilia A and B, von Willebrand disease",
+"k": "theoretical",
+"id": "5803a77717c7",
+"x": "4464f2b35427"
+},
+{
+"w": "13",
+"t": "Acquired coagulation disorders: DIC, liver disease, vitamin K deficiency",
+"k": "theoretical",
+"id": "af16e89c56db",
+"x": "4e8d670281a7"
+},
+{
+"w": "14",
+"t": "Thrombosis, thrombophilia and laboratory monitoring of anticoagulants",
+"k": "theoretical",
+"id": "d4b788cdc886",
+"x": "fe96de5b945a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f1899fdcfb93",
+"x": "137241b7810b"
+}
+]
+},
+{
+"name": "Histopathology II",
+"nameEn": "Histopathology II",
+"code": "AHU15151",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "5864477e-fc29-5b3e-b451-7c00ae12d41d",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsukcejegjd&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Pigments and minerals",
+"k": "practical",
+"id": "3d0cc39e18fc",
+"x": "5a4e2a1a261b"
+},
+{
+"w": "1",
+"t": "Environment and life-style related pathology",
+"k": "theoretical",
+"id": "7d051ddda6d2",
+"x": "9f5bfd4370cf"
+},
+{
+"w": "2",
+"t": "Nutritional Diseases",
+"k": "theoretical",
+"id": "6bec86e67cab",
+"x": "4dd19120e395"
+},
+{
+"w": "2",
+"t": "Amyloid",
+"k": "practical",
+"id": "c734b6eebce2",
+"x": "b3b7b7aa0296"
+},
+{
+"w": "3",
+"t": "Genetic Diseases",
+"k": "theoretical",
+"id": "ab3f38f486d7",
+"x": "578576dac5f6"
+},
+{
+"w": "3",
+"t": "Traditional stains and modern techniques for demonstrating microorganisms in histology",
+"k": "practical",
+"id": "df135dd837b9",
+"x": "e2bf6e15bbb8"
+},
+{
+"w": "4",
+"t": "Clinical Aspects of Neoplasia",
+"k": "theoretical",
+"id": "d80457472de2",
+"x": "d549618cab48"
+},
+{
+"w": "4",
+"t": "Neuropathology and muscle biopsy techniques",
+"k": "practical",
+"id": "f53f5dee7219",
+"x": "188d894e0816"
+},
+{
+"w": "5",
+"t": "Immunohistochemically techniques",
+"k": "practical",
+"id": "91dae9a958e3",
+"x": "61168314f8f6"
+},
+{
+"w": "5",
+"t": "Molecular Basis of Cancer",
+"k": "theoretical",
+"id": "ceddc093c3e5",
+"x": "0a78e4467520"
+},
+{
+"w": "6",
+"t": "Immunofluorescent techniques",
+"k": "practical",
+"id": "3a86cfe31590",
+"x": "be922f47de87"
+},
+{
+"w": "6",
+"t": "Diseases Caused by Viruses",
+"k": "theoretical",
+"id": "db28d4a463fa",
+"x": "77190eae48d5"
+},
+{
+"w": "7",
+"t": "Flowcytometry techniques",
+"k": "practical",
+"id": "b8e9f725447c",
+"x": "4ba564088c50"
+},
+{
+"w": "8",
+"t": "Immunopathology Including Amyloidosis",
+"k": "theoretical",
+"id": "61ce69330d89",
+"x": "d79da3155f3e"
+},
+{
+"w": "8",
+"t": "Enzyme histochemistry techniques",
+"k": "practical",
+"id": "abec8fa450aa",
+"x": "59926887f1df"
+},
+{
+"w": "9",
+"t": "Genetic Diseases",
+"k": "theoretical",
+"id": "80aaa5c185af",
+"x": "6fa4ccb3f62e"
+},
+{
+"w": "9",
+"t": "Transmission electron microscopy",
+"k": "practical",
+"id": "e86b3bcc7a6f",
+"x": "207bd6ab539e"
+},
+{
+"w": "10",
+"t": "Molecular pathology",
+"k": "practical",
+"id": "1bc73be463be",
+"x": "d6d9c6125b49"
+},
+{
+"w": "10",
+"t": "Bone",
+"k": "theoretical",
+"id": "4ff4d3653bca",
+"x": "8778a8e1e1c8"
+},
+{
+"w": "11",
+"t": "Techniques for analyzing bone",
+"k": "theoretical",
+"id": "86a75fbdf3d3",
+"x": "61c4acef449e"
+},
+{
+"w": "12",
+"t": "Neuropathology and muscle biopsy techniques",
+"k": "theoretical",
+"id": "8b2820a23d66",
+"x": "2f6bcfea1645"
+},
+{
+"w": "13",
+"t": "Muscle biopsies",
+"k": "theoretical",
+"id": "86543f98f94b",
+"x": "2a8e84f980c3"
+},
+{
+"w": "14",
+"t": "Molecular pathology",
+"k": "theoretical",
+"id": "80809bba71bf",
+"x": "289f1f228bd7"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "10e38ea15530",
+"x": "87d12570cbea"
+}
+]
+},
+{
+"name": "Immunology II",
+"nameEn": "Immunology II",
+"code": "AHU15156",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "0833d32d-5b4d-56fe-a323-88eb6872063c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsxondyb0y7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Complement: definition, activation, type of activation, complement deficiency, properdin.",
+"k": "theoretical",
+"id": "2a438461d733",
+"x": "7646601d470f"
+},
+{
+"w": "1",
+"t": "Precipitation test & Pregnancy test.",
+"k": "practical",
+"id": "b00108a5c36b",
+"x": "30ae3546362e"
+},
+{
+"w": "2",
+"t": "Anti-Streptolysin O (ASO) test.",
+"k": "practical",
+"id": "542ab788fa66",
+"x": "5f7b1be9ac5e"
+},
+{
+"w": "2",
+"t": "MHC: definition, types, Antigen Presentation and Processing.",
+"k": "theoretical",
+"id": "dc5be560eddf",
+"x": "127e3d4ee176"
+},
+{
+"w": "3",
+"t": "MHC: Antigen Presentation and Processing (continued) & Cytokines and Mediators.",
+"k": "theoretical",
+"id": "42683938380c",
+"x": "df2dcf06ea44"
+},
+{
+"w": "3",
+"t": "C-Reactive Protein (CRP) test.",
+"k": "practical",
+"id": "f336f19a6e72",
+"x": "8914d91afd8b"
+},
+{
+"w": "4",
+"t": "Hypersensitivity: types (Type I & Type II), and diseases caused by hypersensitivity.",
+"k": "theoretical",
+"id": "5c7133c754e2",
+"x": "4caa3d11f77e"
+},
+{
+"w": "4",
+"t": "Syphilis serological tests: VDRL and RPR tests.",
+"k": "practical",
+"id": "d48abf2c4124",
+"x": "60353cfd5fa6"
+},
+{
+"w": "5",
+"t": "Autoimmunity assays: SLE test and Rheumatoid Factor (RF) test.",
+"k": "practical",
+"id": "17d316433eeb",
+"x": "ca0c5016827a"
+},
+{
+"w": "5",
+"t": "Hypersensitivity: types (Type III & Type IV), and diseases caused by hypersensitivity.",
+"k": "theoretical",
+"id": "332759dd95f6",
+"x": "54c241b77eab"
+},
+{
+"w": "6",
+"t": "Immunodiffusion assay.",
+"k": "practical",
+"id": "06161009dc1e",
+"x": "427da428714b"
+},
+{
+"w": "6",
+"t": "Tolerance: Central and peripheral, mechanisms, Anergy.",
+"k": "theoretical",
+"id": "e16cebd78f09",
+"x": "4dbaec69bf34"
+},
+{
+"w": "7",
+"t": "Mid-term Practical Exam / Immunoelectrophoresis assay.",
+"k": "practical",
+"id": "4b781eb6d7ef",
+"x": "6690d519ebb1"
+},
+{
+"w": "8",
+"t": "Enzyme-Linked Immunosorbent Assay (ELISA): Anti-citrullinated peptide antibody (ACPA) test.",
+"k": "practical",
+"id": "3eebf261c353",
+"x": "dffe5efe8ab6"
+},
+{
+"w": "8",
+"t": "Autoimmunity: definition, mechanisms, types.",
+"k": "theoretical",
+"id": "e9177aa6ab5d",
+"x": "f362584ea9ad"
+},
+{
+"w": "9",
+"t": "Lymphocyte isolation: T-cell and B-cell separation.",
+"k": "practical",
+"id": "5a8dd6f8368d",
+"x": "a84945f4010e"
+},
+{
+"w": "9",
+"t": "Transplantation: Introduction, types of graft rejection.",
+"k": "theoretical",
+"id": "5e3b9f7b6fd3",
+"x": "91c63ede0883"
+},
+{
+"w": "10",
+"t": "Hypersensitivity: clinical uses and interpretation of diagnostic tests.",
+"k": "practical",
+"id": "0392a23a452b",
+"x": "814c91f6695f"
+},
+{
+"w": "10",
+"t": "Immunosuppressive therapy of allograft rejection, immunology of xenogeneic and organ transplantation.",
+"k": "theoretical",
+"id": "fb3d9eeeb827",
+"x": "872054561157"
+},
+{
+"w": "11",
+"t": "Vaccines & Vaccination: definition, types.",
+"k": "theoretical",
+"id": "46dc2cfc4aad",
+"x": "b9dafd658485"
+},
+{
+"w": "12",
+"t": "Vaccines & Vaccination: advantages & disadvantages, vaccination strategies.",
+"k": "theoretical",
+"id": "31ae2fd468da",
+"x": "4da1bf5a2e7a"
+},
+{
+"w": "13",
+"t": "Immunodeficiencies: types, primary and secondary Immunodeficiency.",
+"k": "theoretical",
+"id": "f34ea30925bd",
+"x": "6f47cf552455"
+},
+{
+"w": "14",
+"t": "Tumor, Anti-tumor immunity, types, immune defense against tumors.",
+"k": "theoretical",
+"id": "0b813e9c544b",
+"x": "ec781a62088e"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "5a37bd33f678",
+"x": "2d29e2df4eea"
+}
+]
+},
+{
+"name": "Medical Genetics II",
+"nameEn": "Medical Genetics II",
+"code": "AHU15155",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "5504dd3b-e821-5030-a605-85b85e38d4b7",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtf0nkxqn60&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Sex chromosome inheritance ,xlinked diseases",
+"k": "theoretical",
+"id": "1bf7a3804d56",
+"x": "5cd81443c28a"
+},
+{
+"w": "1",
+"t": "instruments and material used in genetic laboratory",
+"k": "practical",
+"id": "83b1574a32a2",
+"x": "8ac12453ce4c"
+},
+{
+"w": "2",
+"t": "Human Karyotyping technique, gimza stain and its utilization",
+"k": "practical",
+"id": "14ee727c372f",
+"x": "c8f00f9c5322"
+},
+{
+"w": "2",
+"t": "Mitochondrial inheritance and related diseases",
+"k": "theoretical",
+"id": "2a3baa70f0e7",
+"x": "8483b8c1e4be"
+},
+{
+"w": "3",
+"t": "Family Pedigree ,symbols",
+"k": "theoretical",
+"id": "d34adf959a87",
+"x": "9535cdaf09d0"
+},
+{
+"w": "3",
+"t": "Sex chromatins Barr body Microscopic examination",
+"k": "practical",
+"id": "ec7dfa6720f3",
+"x": "43d5767554a0"
+},
+{
+"w": "4",
+"t": "Genetic disorder , Single Nucleotide Polymorphism",
+"k": "theoretical",
+"id": "1d335205e7f4",
+"x": "c9e7ec146c36"
+},
+{
+"w": "4",
+"t": "Polymerase Chain Reaction PCR",
+"k": "practical",
+"id": "8fd4cba0ffc1",
+"x": "dc074cf5676c"
+},
+{
+"w": "5",
+"t": "DNA Mutations ,types",
+"k": "theoretical",
+"id": "73175ca8ca37",
+"x": "f97e859e7b87"
+},
+{
+"w": "5",
+"t": "Gel Electrophoresis technique",
+"k": "practical",
+"id": "a0accf3e96bd",
+"x": "c5318531215c"
+},
+{
+"w": "6",
+"t": "In Situ Hybridization technique",
+"k": "practical",
+"id": "85b95740bca2",
+"x": "c88c5414244b"
+},
+{
+"w": "6",
+"t": "Mutagen .chemical .physiological",
+"k": "theoretical",
+"id": "f70e56ea53e2",
+"x": "79a5fce7e4c0"
+},
+{
+"w": "7",
+"t": "Isolation of cellular organelles by density gradient centrifugation",
+"k": "practical",
+"id": "ec44a1fcbadd",
+"x": "095968045d3e"
+},
+{
+"w": "8",
+"t": "Clinical Pedigree construction and phenylthiocarbamide PTC Taste testing",
+"k": "practical",
+"id": "b2600242d239",
+"x": "5e74c0c40674"
+},
+{
+"w": "8",
+"t": "Radiation and its effects on human DNA",
+"k": "theoretical",
+"id": "e1c805b4523f",
+"x": "b996b61501fb"
+},
+{
+"w": "9",
+"t": "Diseases related to gene mutation",
+"k": "theoretical",
+"id": "47f5439f4f60",
+"x": "01c135555b34"
+},
+{
+"w": "9",
+"t": "Onion Root Tip (Allium cepa) Mitotic Index & Mutagen Effect Assay",
+"k": "practical",
+"id": "ef1a6cde8dcd",
+"x": "2e67ca2cf617"
+},
+{
+"w": "10",
+"t": "Thalassemia genetic disease",
+"k": "theoretical",
+"id": "429ab8535ee5",
+"x": "79335201f2ea"
+},
+{
+"w": "10",
+"t": "detection of mitochondria by some enzyme detection",
+"k": "practical",
+"id": "fc0565b19085",
+"x": "bb3000578a93"
+},
+{
+"w": "11",
+"t": "Repetitive DNA sequences and relative diseases",
+"k": "theoretical",
+"id": "c264911c1a65",
+"x": "0bb48a68e630"
+},
+{
+"w": "12",
+"t": "Oncogenes ,definition and its related to cancer diseases",
+"k": "theoretical",
+"id": "d8c96968e862",
+"x": "a178efae38cd"
+},
+{
+"w": "13",
+"t": "DNA repair mechanism",
+"k": "theoretical",
+"id": "5bf1267b7c9b",
+"x": "1017fa2115df"
+},
+{
+"w": "14",
+"t": "Apoptosis and diseases",
+"k": "theoretical",
+"id": "ec5aa1957713",
+"x": "a26d63572b55"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "09be5a8d29a9",
+"x": "7cb96472fc14"
+}
+]
+},
+{
+"name": "Medical Mycology",
+"nameEn": "Medical Mycology",
+"code": "AHU15153",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "7085aff0-c286-5491-a8e6-916f0733a59e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwuiq2rfqyky&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to medical mycology, History and Epidemiology of medical mycology",
+"k": "theoretical",
+"id": "383fab53d284",
+"x": "8aba1854aa76"
+},
+{
+"w": "1",
+"t": "Specimen collection: transport and storage .",
+"k": "practical",
+"id": "f85a2e652100",
+"x": "3f83423ff847"
+},
+{
+"w": "2",
+"t": "Morphology, Classification",
+"k": "theoretical",
+"id": "72943c1c9043",
+"x": "8df9dbde3f0b"
+},
+{
+"w": "2",
+"t": "Lab. Methods diagnosis of fungi",
+"k": "practical",
+"id": "bdc6f8c323d5",
+"x": "13b5dc400051"
+},
+{
+"w": "3",
+"t": "Reproduction of pathogenic fungi.",
+"k": "theoretical",
+"id": "2fdb199a6012",
+"x": "57c6b346392c"
+},
+{
+"w": "3",
+"t": "Direct microscope examination of clinical specimens.",
+"k": "practical",
+"id": "d8a56e6bf509",
+"x": "1bad0cafbfc6"
+},
+{
+"w": "4",
+"t": "Superficial mycosis :Tinea types and Dematiaceuos (black fungi).",
+"k": "theoretical",
+"id": "2c44a53747a7",
+"x": "6bfa05998686"
+},
+{
+"w": "4",
+"t": "Culture of Fungi.",
+"k": "practical",
+"id": "662aa67bf662",
+"x": "e64243b7752c"
+},
+{
+"w": "5",
+"t": "Serological and Skin tests.",
+"k": "practical",
+"id": "0714d5148a77",
+"x": "b281436f0d05"
+},
+{
+"w": "5",
+"t": "Cutaneous mycosis: Trychophytonspp, Microsporiumspp andEpidermophytonspp .",
+"k": "theoretical",
+"id": "936bdb03117c",
+"x": "bff8ff2cbb46"
+},
+{
+"w": "6",
+"t": "Superficial: Trichophytonspp, Microsporiumspp, Epidermophyton spp.",
+"k": "practical",
+"id": "679288936154",
+"x": "6e4344d0275c"
+},
+{
+"w": "6",
+"t": "Subcutaneous mycosis: Sporothricosis and Mycetoma.",
+"k": "theoretical",
+"id": "dc95d6e0f05c",
+"x": "61735c8aea39"
+},
+{
+"w": "7",
+"t": "Superficial mycosis :Tinea types and Dematiaceuos (Black fungi).",
+"k": "practical",
+"id": "09365214d171",
+"x": "6f278f45177a"
+},
+{
+"w": "8",
+"t": "Infection due to filamentous fungi (Zygomycosis and Aspergillosis).",
+"k": "theoretical",
+"id": "165dcea6e167",
+"x": "03db5d57352a"
+},
+{
+"w": "8",
+"t": "Infection caused by Yeasts(Candidiasis and Cryptococcosis)",
+"k": "practical",
+"id": "46ae5204f08f",
+"x": "061fb5fcb5bd"
+},
+{
+"w": "9",
+"t": "Opportunistic mycosis: Mucor and Penicillosis.",
+"k": "practical",
+"id": "1cdb83697331",
+"x": "863c8447e111"
+},
+{
+"w": "9",
+"t": "Infection caused by yeasts(Candidiasis and Cryptococcosis).",
+"k": "theoretical",
+"id": "4d91f40cfb5f",
+"x": "e96aa5b71a9a"
+},
+{
+"w": "10",
+"t": "Opportunistic mycosis: Mucor and Penicillosis. Antibiotics produced by fungi",
+"k": "theoretical",
+"id": "2303e372aa46",
+"x": "1b75ee77446b"
+},
+{
+"w": "10",
+"t": "Systemic mycosis: Coccidiomycosis and Blastomycosis",
+"k": "practical",
+"id": "994d68ac70be",
+"x": "f31d7c1fc310"
+},
+{
+"w": "11",
+"t": "Systemic mycosis: Coccidiomycosis andBlastomycosis.",
+"k": "theoretical",
+"id": "5cc78eec94b9",
+"x": "582b057a7d9f"
+},
+{
+"w": "12",
+"t": "Histoplasmosis and Paracoccidiomycosis",
+"k": "theoretical",
+"id": "dbc37a82ef9a",
+"x": "6ebf2de1e056"
+},
+{
+"w": "13",
+"t": "Antifungal agents",
+"k": "theoretical",
+"id": "69997e10b38b",
+"x": "5505fb3d5e3d"
+},
+{
+"w": "14",
+"t": "Mycotoxins",
+"k": "theoretical",
+"id": "1e0e08523f7b",
+"x": "f93f95002d27"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d787624a77a1",
+"x": "2fbf5b8efb09"
+}
+]
+},
+{
+"name": "Metabolic Disorders",
+"nameEn": "Metabolic Disorders",
+"code": "AHU15154",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "d4b2cbff-d1c3-523f-abfc-257c8874c2b4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwpdzjadto1u&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Estimation of molarity, molality,osmolarity, osmolalityand Equivalent",
+"k": "practical",
+"id": "a29d926d6715",
+"x": "ff4bc0b3dcef"
+},
+{
+"w": "1",
+"t": "Water And Electrolytes Balance and Imbalance",
+"k": "theoretical",
+"id": "c4806437b9fb",
+"x": "8f3be5e8675b"
+},
+{
+"w": "2",
+"t": "Estimation of Na++, K+,P++and Ca++",
+"k": "practical",
+"id": "2948cffa9534",
+"x": "3f6f9bbfbd1b"
+},
+{
+"w": "2",
+"t": "Water And Electrolytes Balance and Imbalance",
+"k": "theoretical",
+"id": "34857fb0a925",
+"x": "b4b511e7170a"
+},
+{
+"w": "3",
+"t": "Estimation of blood gases",
+"k": "practical",
+"id": "3294e35f0b0b",
+"x": "680c03d99168"
+},
+{
+"w": "3",
+"t": "Acid base Balance and Imbalance",
+"k": "theoretical",
+"id": "a421785c0629",
+"x": "7b57babf67b0"
+},
+{
+"w": "4",
+"t": "Estimation of Ze and I",
+"k": "practical",
+"id": "25dd8c97b579",
+"x": "d7cbc145334b"
+},
+{
+"w": "4",
+"t": "Acid base Balance and Imbalance",
+"k": "theoretical",
+"id": "32851b178e1d",
+"x": "b6ce82690459"
+},
+{
+"w": "5",
+"t": "Estimation of urea creatinine, andcreatinine clearance",
+"k": "practical",
+"id": "23636dd72569",
+"x": "c05d957410c9"
+},
+{
+"w": "5",
+"t": "Disorder of vitamins, trace elements and metals metabolism",
+"k": "theoretical",
+"id": "3bf04a1703e1",
+"x": "b4e5662dc788"
+},
+{
+"w": "6",
+"t": "Estimation of GOT, GPT and ALP",
+"k": "practical",
+"id": "0b0df404f1e3",
+"x": "f27f2d5525d2"
+},
+{
+"w": "6",
+"t": "Renal disorder",
+"k": "theoretical",
+"id": "a3d897272f0a",
+"x": "cde3e8342a6e"
+},
+{
+"w": "7",
+"t": "Estimation of Bilirubin (direct and indirect)",
+"k": "practical",
+"id": "d1cb5d5398b2",
+"x": "6a780a6ed51d"
+},
+{
+"w": "8",
+"t": "Liver disorders and gallstones",
+"k": "theoretical",
+"id": "a79d1ba4ed50",
+"x": "3b9c102cca00"
+},
+{
+"w": "8",
+"t": "Estimation of amylase enzyme",
+"k": "practical",
+"id": "ce87ef6d0d8f",
+"x": "3d57c3bfa74a"
+},
+{
+"w": "9",
+"t": "Pancreatic disorders",
+"k": "theoretical",
+"id": "50acd326eba8",
+"x": "4537e1e379b4"
+},
+{
+"w": "9",
+"t": "Estimation of uric acid,Estimation of total protein andAlbumin/Globulin Ratio",
+"k": "practical",
+"id": "5a7000a63afa",
+"x": "be3005fb358c"
+},
+{
+"w": "10",
+"t": "Estimation of HbA1c and BMI",
+"k": "practical",
+"id": "3da45bd0d113",
+"x": "fe4748a219d2"
+},
+{
+"w": "10",
+"t": "Disorders of lipid metabolism",
+"k": "theoretical",
+"id": "e882af84c42c",
+"x": "3a3fdcb9b78a"
+},
+{
+"w": "11",
+"t": "Metabolic syndrome",
+"k": "theoretical",
+"id": "3dce30521629",
+"x": "d0e1f22e9ff1"
+},
+{
+"w": "12",
+"t": "Disorder of protein, Uric acid, gout and purine metabolism",
+"k": "theoretical",
+"id": "07ed32c30692",
+"x": "04676806d902"
+},
+{
+"w": "13",
+"t": "Disorders of haem metabolism: iron and the porphyrias",
+"k": "theoretical",
+"id": "da47c2cf48c0",
+"x": "0edf06075561"
+},
+{
+"w": "14",
+"t": "Cardiovascular disorders",
+"k": "theoretical",
+"id": "728f842ae415",
+"x": "e66c1351a3cb"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2e15cf2a4310",
+"x": "84eba812bb31"
+}
+]
+},
+{
+"name": "Blood Transfusion",
+"nameEn": "Blood Transfusion",
+"code": "AHU15165",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "bb16bc40-dd10-5f00-bbda-9a1e438c97cb",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvha3li4sav7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Blood bank safety; sample labelling; reagents",
+"k": "practical",
+"id": "03e5cb2aad75",
+"x": "a744d689f54d"
+},
+{
+"w": "1",
+"t": "Introduction to transfusion medicine; overview of blood components",
+"k": "theoretical",
+"id": "dc4221418767",
+"x": "65d59b84fe56"
+},
+{
+"w": "2",
+"t": "Preparing red cell suspensions; grading agglutination",
+"k": "practical",
+"id": "84609f4c2d9f",
+"x": "f6582c7a3d92"
+},
+{
+"w": "2",
+"t": "Antigens, antibodies, complement; agglutination reactions",
+"k": "theoretical",
+"id": "b631f494cf26",
+"x": "1f4a5fc4f47a"
+},
+{
+"w": "3",
+"t": "ABO forward grouping (slide and tube)",
+"k": "practical",
+"id": "199467b27399",
+"x": "f4dcdd7bc491"
+},
+{
+"w": "3",
+"t": "ABO blood group system",
+"k": "theoretical",
+"id": "86b1af925fac",
+"x": "c27421da07e5"
+},
+{
+"w": "4",
+"t": "Rh system; weak D and partial D",
+"k": "theoretical",
+"id": "13ac9817cf8b",
+"x": "238e9e96fb33"
+},
+{
+"w": "4",
+"t": "ABO reverse grouping; resolving discrepancies",
+"k": "practical",
+"id": "baab0b3393c2",
+"x": "65145379b89e"
+},
+{
+"w": "5",
+"t": "Other clinically important blood group systems",
+"k": "theoretical",
+"id": "0f5a2b6e3be4",
+"x": "fe3fdc6a54a5"
+},
+{
+"w": "5",
+"t": "Rh D typing; weak D test",
+"k": "practical",
+"id": "d7ec76ecdebb",
+"x": "e66412af9245"
+},
+{
+"w": "6",
+"t": "Antiglobulin test: principles of DAT and IAT",
+"k": "theoretical",
+"id": "00cd38f3af03",
+"x": "b820505f9ff8"
+},
+{
+"w": "6",
+"t": "Column (gel) agglutination technique",
+"k": "practical",
+"id": "e377b20ede3d",
+"x": "de6542b0910b"
+},
+{
+"w": "7",
+"t": "Pretransfusion testing: antibody screen, identification, crossmatch",
+"k": "theoretical",
+"id": "64dc44ec94e1",
+"x": "bc5c02818897"
+},
+{
+"w": "7",
+"t": "Direct antiglobulin test (DAT)",
+"k": "practical",
+"id": "d412765a0404",
+"x": "4b1a503608ee"
+},
+{
+"w": "8",
+"t": "Mid-term",
+"k": "theoretical",
+"id": "439fe0ca579b",
+"x": "84022650e274"
+},
+{
+"w": "8",
+"t": "Indirect antiglobulin test; antibody screening",
+"k": "practical",
+"id": "6c2ea76e2d9e",
+"x": "c78b5f559918"
+},
+{
+"w": "9",
+"t": "Donor selection; blood collection; donor reactions",
+"k": "theoretical",
+"id": "995a40e390c1",
+"x": "cbd55c442832"
+},
+{
+"w": "9",
+"t": "Antibody identification using a red cell panel",
+"k": "practical",
+"id": "f3789c58b078",
+"x": "655d406265d8"
+},
+{
+"w": "10",
+"t": "Crossmatch: immediate spin and AHG",
+"k": "practical",
+"id": "5b1cf60d9d59",
+"x": "b43dc26a4b9a"
+},
+{
+"w": "10",
+"t": "Anticoagulant–preservatives; storage; storage lesion",
+"k": "theoretical",
+"id": "a0e9acefd538",
+"x": "479b9ef03485"
+},
+{
+"w": "11",
+"t": "Component preparation and indications for use",
+"k": "theoretical",
+"id": "b1bc9dddee07",
+"x": "9ccf327eb875"
+},
+{
+"w": "12",
+"t": "Screening for transfusion-transmitted infections",
+"k": "theoretical",
+"id": "3070d456209d",
+"x": "e6e9a1c37f71"
+},
+{
+"w": "13",
+"t": "Transfusion reactions: acute and delayed; investigation; haemovigilance",
+"k": "theoretical",
+"id": "2c1fe528bfb8",
+"x": "8e49a5d22c42"
+},
+{
+"w": "14",
+"t": "HDFN; antenatal testing; anti-D prophylaxis",
+"k": "theoretical",
+"id": "4fd7ebd8cccd",
+"x": "979ad97a9da2"
+},
+{
+"w": "15",
+"t": "teach massive, emergency transfusion",
+"k": "theoretical",
+"id": "93fabd08d07e",
+"x": "be4edb1d93b3"
+}
+]
+},
+{
+"name": "Clinical Enzymology",
+"nameEn": "Clinical Enzymology",
+"code": "AHU15163",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "b013045e-13f6-52eb-8475-5fd36b37d4e5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgz3roygnby&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Definition of Enzyme, Chemical Nature of Enzymesnzyme, chemical nature",
+"k": "theoretical",
+"id": "0ca47601ec7d",
+"x": "c0f030e3772e"
+},
+{
+"w": "1",
+"t": "Reviews Subject biochemistry of enzyme",
+"k": "practical",
+"id": "3951f581f392",
+"x": "dfccadf47ebc"
+},
+{
+"w": "2",
+"t": "Creatine Kinase test",
+"k": "practical",
+"id": "aba32badcea9",
+"x": "9d16fe39c79c"
+},
+{
+"w": "2",
+"t": "Mechanism of enzyme action: Lock and key model and induced fit theory",
+"k": "theoretical",
+"id": "d9fac9a74c3c",
+"x": "7a3e3aa5bc16"
+},
+{
+"w": "3",
+"t": "Lactate Dehydrogenase",
+"k": "practical",
+"id": "1858303028ee",
+"x": "d4dc0feffce2"
+},
+{
+"w": "3",
+"t": "Active site, Substrate binding site, Catalytic site",
+"k": "theoretical",
+"id": "fd7907e914f4",
+"x": "1e6872a64476"
+},
+{
+"w": "4",
+"t": "Alanine Aminotransferase, Asparteate Aminotransferase",
+"k": "practical",
+"id": "1db764440a7f",
+"x": "44c786fb2b15"
+},
+{
+"w": "4",
+"t": "Classification with examples &Enzyme Specificity",
+"k": "theoretical",
+"id": "449e9b2b03eb",
+"x": "bcc283852f9f"
+},
+{
+"w": "5",
+"t": "Factors affecting enzyme activity",
+"k": "theoretical",
+"id": "77200af40f6d",
+"x": "bf5f2e61c406"
+},
+{
+"w": "5",
+"t": "'-Glutamyltransferase",
+"k": "practical",
+"id": "972d8c17eda9",
+"x": "bd58dc0ed82f"
+},
+{
+"w": "6",
+"t": "ENZYMES OF CLINICAL SIGNIFICANCE Creatine Kinase, Lactate Dehydrogenase",
+"k": "theoretical",
+"id": "d46391f3f349",
+"x": "0112df3b307e"
+},
+{
+"w": "6",
+"t": "Alkaline phosphates",
+"k": "practical",
+"id": "dbc7046808bb",
+"x": "8aaef0bbcbd4"
+},
+{
+"w": "7",
+"t": "Acidic phosphates",
+"k": "practical",
+"id": "d820de02d398",
+"x": "78e8294d8a79"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "d8365e00c969",
+"x": "75d1822efad7"
+},
+{
+"w": "8",
+"t": "Amylase",
+"k": "practical",
+"id": "1b32080c9552",
+"x": "d1cdb5c9fea6"
+},
+{
+"w": "8",
+"t": "Alanine Aminotransferase, Acid Phosphatase",
+"k": "theoretical",
+"id": "2e3778e01f11",
+"x": "1402a7af6a7a"
+},
+{
+"w": "9",
+"t": "Lipase",
+"k": "practical",
+"id": "7a753410a621",
+"x": "9acba658ec61"
+},
+{
+"w": "9",
+"t": "'-Glutamyltransferase, Amylase, Lipase Glucose-6-Phosphate Dehydrogenase",
+"k": "theoretical",
+"id": "8c30734ab0b5",
+"x": "d99b2207e665"
+},
+{
+"w": "10",
+"t": "Drug-Metabolizing Enzymes",
+"k": "theoretical",
+"id": "8fb829175f43",
+"x": "ec959fa4d3ed"
+},
+{
+"w": "10",
+"t": "Diagnostic Enzymology",
+"k": "practical",
+"id": "bda1d202d45e",
+"x": "bcef8dc6c286"
+},
+{
+"w": "11",
+"t": "Diagnostic Enzymology (Clinical importance of enzymes)",
+"k": "theoretical",
+"id": "bcde0d328dfb",
+"x": "b3b21b50d7f6"
+},
+{
+"w": "13",
+"t": "Lab Procedures / Spectrophotometric kinetic assays",
+"k": "theoretical",
+"id": "93653f4dc78f",
+"x": "a35a62b550e2"
+},
+{
+"w": "14",
+"t": "Pre-analytical variables (Hemolysis, Lipemia effects) & Quality Control (Westgard rules)",
+"k": "theoretical",
+"id": "3b08fe367315",
+"x": "c7739fe591bc"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "dae5b0a3d9ff",
+"x": "372a90822d60"
+}
+]
+},
+{
+"name": "Clinical Immunology I",
+"nameEn": "Clinical Immunology I",
+"code": "AHU15161",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "77ff11fa-7418-534d-bb7f-7154b2fe3704",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwj47i23tbbh&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Rheumatoid Arthritis: RF Test & Anti-CCP Test",
+"k": "practical",
+"id": "4b932714397f",
+"x": "01270eb593ff"
+},
+{
+"w": "1",
+"t": "Rheumatoid Arthritis (Definition of disease, clinical features, immunopathogenicity, criteria for classification, epidemiology, lab-findings, diagnosis & differential diagnosis).",
+"k": "theoretical",
+"id": "c11aa63b8a39",
+"x": "95d45982b6d0"
+},
+{
+"w": "2",
+"t": "Systemic Lupus Erythematosus: ANA & ds-DNA",
+"k": "practical",
+"id": "8bfcae01539a",
+"x": "3bb8c97739c7"
+},
+{
+"w": "2",
+"t": "Systemic Lupus Erythematosus (SLE).",
+"k": "theoretical",
+"id": "d331776b05aa",
+"x": "e2e691d48b34"
+},
+{
+"w": "3",
+"t": "Sjögren's Syndrome: Schirmer's Test & Sialometry",
+"k": "practical",
+"id": "29db644f01a0",
+"x": "d9c2116f02c2"
+},
+{
+"w": "3",
+"t": "Sjögren's Syndrome.",
+"k": "theoretical",
+"id": "6a0dc115f2f9",
+"x": "120a27d8a1ef"
+},
+{
+"w": "4",
+"t": "Ankylosing Spondylitis.",
+"k": "theoretical",
+"id": "1d6a2b8f07d5",
+"x": "b48cd3109806"
+},
+{
+"w": "4",
+"t": "Ankylosing Spondylitis: HLA-B 27 Typing; Schober's Test",
+"k": "practical",
+"id": "cdc696c39b3a",
+"x": "dd1e09ff5c1b"
+},
+{
+"w": "5",
+"t": "Bechet's Disease.",
+"k": "theoretical",
+"id": "04e4edebb755",
+"x": "ef1a179da810"
+},
+{
+"w": "5",
+"t": "Bechet's Disease: Pathergy Test & HLA-B51 typing",
+"k": "practical",
+"id": "f83bd7015247",
+"x": "8ec6e068c5e8"
+},
+{
+"w": "6",
+"t": "Psoriatic Arthritis.",
+"k": "theoretical",
+"id": "6cf9ca7ba8fa",
+"x": "a62dfb2f6065"
+},
+{
+"w": "6",
+"t": "Flow cytometry Flow cytometry",
+"k": "practical",
+"id": "c9db2f7622dd",
+"x": "2638c405c0a8"
+},
+{
+"w": "7",
+"t": "Liver & Gastrointestinal Diseases - Gluten sensitive Enteropathy: sIgA Anti-Gliadin Ab, Anti-Endomesial Ab & Anti-tTG Ab Test",
+"k": "practical",
+"id": "8afd57b3a22d",
+"x": "b894ef5d455b"
+},
+{
+"w": "8",
+"t": "Nephelometry for the estimation of serum complements (C3, C4) and immunoglobulins (IgG, IgM, IgA, IgE )",
+"k": "practical",
+"id": "24484020870f",
+"x": "30f428c4b0c3"
+},
+{
+"w": "8",
+"t": "Liver & Gastrointestinal Diseases: Gluten-sensitive Enteropathy.",
+"k": "theoretical",
+"id": "fea0fcfb88ce",
+"x": "5afd1f049fff"
+},
+{
+"w": "9",
+"t": "Inflammatory Bowel Diseases - Ulcerative Colitis: ANCA Ab Test",
+"k": "practical",
+"id": "573894d646c7",
+"x": "345980de4061"
+},
+{
+"w": "9",
+"t": "Type A Gastritis (Pernicious Anemia) & Type B Gastritis (Mucosa-associated lymphoid tissue lymphoma).",
+"k": "theoretical",
+"id": "d688b841c6e8",
+"x": "5acb57961853"
+},
+{
+"w": "10",
+"t": "Inflammatory Bowel Diseases: Ulcerative Colitis, Crohn's Disease",
+"k": "theoretical",
+"id": "2c767e7c9203",
+"x": "7b29ccf96e68"
+},
+{
+"w": "10",
+"t": "Liver & Gall Bladder Disorders - Autoimmune Chronic Active hepatitis (AIH): Anti-Smooth Muscle Test, Anti-Liver/Kidney Microsome Test & Anti-Soluble Liver Antigen",
+"k": "practical",
+"id": "9e62bcc55d24",
+"x": "f2fd49ac01b4"
+},
+{
+"w": "11",
+"t": "Primary Biliary Cirrhosis & Primary Sclerosing Cholangitis.",
+"k": "theoretical",
+"id": "e9d0643a3720",
+"x": "135b3ccfa7a2"
+},
+{
+"w": "12",
+"t": "Renal Diseases - Circulating immune complexes Disorders: Serum Sickness, Lupus Nephritis.",
+"k": "theoretical",
+"id": "57a3beacfa3d",
+"x": "572fd0b666b3"
+},
+{
+"w": "13",
+"t": "Post infection Glomerulonephritis,Membrano-proliferative glomerulonephritis (MPGN) with cryoglobulinemia; In situ immune complex formation related diseases (Membranous GN/Nephrotic Syndrome, IgA-Nephropathy, Henoch-Schonlein Purpura)",
+"k": "theoretical",
+"id": "6e296a474d70",
+"x": "b98260a57975"
+},
+{
+"w": "14",
+"t": "ANCA-associated diseases (Wegener's granulomatosis, Microscopic polyangiitis, Churg-Strauss Vasculitis) along with T-Lymphocyte mediated Renal Injury (Tubulointerstitial nephritis - TIN).",
+"k": "theoretical",
+"id": "c883a5533baa",
+"x": "6825e4d51297"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f42d1d821cc4",
+"x": "bd8e117c1e59"
+}
+]
+},
+{
+"name": "Diagnostic Bacteriology I",
+"nameEn": "Diagnostic Bacteriology I",
+"code": "AHU15162",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "1001bef4-e9d4-5f3f-ab8a-d547794c8e25",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh3cm02jb0f&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Diagnostic Microbiology, Biosafety Levels (BSL 1-4), and Quality Control in Clinical Bacteriology Lab",
+"k": "theoretical",
+"id": "db1bdad7bc9e",
+"x": "7e98d0e4d39a"
+},
+{
+"w": "1",
+"t": "Biosafety Rules, Personal Protective Equipment (PPE), Waste Management, and Preparation of Culture Media",
+"k": "practical",
+"id": "e5376fd232ed",
+"x": "88da12473e05"
+},
+{
+"w": "2",
+"t": "Specimen Collection, Transport, Processing, and Microscopic Examination (Gram Stain, Acid-Fast Stain, and Special Stains)",
+"k": "theoretical",
+"id": "1a5c26afdb5a",
+"x": "7246fd44505a"
+},
+{
+"w": "2",
+"t": "Specimen Handling, Inoculation Methods (Streak Plate, Pour Plate), and Gram Stain Technique",
+"k": "practical",
+"id": "d3918e2ddc52",
+"x": "a759eb9591ef"
+},
+{
+"w": "3",
+"t": "Ziehl-Neelsen (Acid-Fast) Staining and Special Stains (Spore and Capsule Staining)",
+"k": "practical",
+"id": "1fdc2d61646d",
+"x": "07662d347002"
+},
+{
+"w": "3",
+"t": "Culture Media Types (Enriched, Selective, Differential, Transport Media) and Inoculation Techniques",
+"k": "theoretical",
+"id": "fa0788d42821",
+"x": "33ccd31240cc"
+},
+{
+"w": "4",
+"t": "Diagnostic Identification of Gram-Positive Cocci: Staphylococcus species (S. aureus, CoNS) and Identification Tests (Catalase, Coagulase, DNase, Novobiocin)",
+"k": "theoretical",
+"id": "d0b65b713494",
+"x": "de480b4cac5a"
+},
+{
+"w": "4",
+"t": "Laboratory Diagnosis of Staphylococcus spp. (Catalase, Coagulase, Mannitol Salt Agar, Novobiocin Test)",
+"k": "practical",
+"id": "fa0cab4dfcc3",
+"x": "6cf43d3f0d8c"
+},
+{
+"w": "5",
+"t": "Laboratory Diagnosis of Streptococcus spp. (Hemolysis, Bacitracin, Optochin, Bile Esculin, and CAMP Test)",
+"k": "practical",
+"id": "9df031b58d2e",
+"x": "91c845d9f3af"
+},
+{
+"w": "5",
+"t": "Diagnostic Identification of Streptococcus species, Enterococcus species, Hemolytic Patterns, and Lancefield Grouping (Optochin, Bacitracin, Bile Esculin Tests)",
+"k": "theoretical",
+"id": "ee0a95849ae9",
+"x": "60b2cab70bc4"
+},
+{
+"w": "6",
+"t": "Diagnostic Identification of Aerobic Gram-Positive Bacilli: Corynebacterium diphtheriae, Listeria monocytogenes, and Bacillus species",
+"k": "theoretical",
+"id": "43ffd8d53fff",
+"x": "249fb8548d13"
+},
+{
+"w": "6",
+"t": "Identification of Enterobacteriaceae (Part 1): Indole, MR-VP, Citrate, TSI, and Urease Tests",
+"k": "practical",
+"id": "d9b5565f4cde",
+"x": "1f15b134463d"
+},
+{
+"w": "7",
+"t": "Identification of Enterobacteriaceae (Part 2) & Non-Fermenters: Salmonella, Shigella differentiation, and Oxidase/Pigment Tests for Pseudomonas",
+"k": "practical",
+"id": "054d50888d87",
+"x": "a9ab00d2bd83"
+},
+{
+"w": "7",
+"t": "(Midterm Examination)",
+"k": "theoretical",
+"id": "9e49917601e2",
+"x": "d47e0b3c7428"
+},
+{
+"w": "8",
+"t": "Diagnostic Identification of Enterobacteriaceae (Part 1): Escherichia coli, Klebsiella, Enterobacter, and Biochemical Reactions (IMViC Tests, TSI Agar)",
+"k": "theoretical",
+"id": "6b6c5bc19765",
+"x": "700a7b36e1ed"
+},
+{
+"w": "8",
+"t": "Diagnosis of Fastidious and Anaerobic Bacteria (Chocolate Agar, X/V Factors, Anaerobic Jar Operation)",
+"k": "practical",
+"id": "e31f4be7bbfb",
+"x": "4284e376442c"
+},
+{
+"w": "9",
+"t": "Antimicrobial Susceptibility Testing (AST) using Kirby-Bauer Method and Zone Size Measurement according to CLSI Standards",
+"k": "practical",
+"id": "863ddb7c7fe3",
+"x": "415d1db9f426"
+},
+{
+"w": "9",
+"t": "Diagnostic Identification of Enterobacteriaceae (Part 2): Salmonella, Shigella, Proteus, Yersinia, and Serological Identification",
+"k": "theoretical",
+"id": "ff8e72017a82",
+"x": "9fabbe855f62"
+},
+{
+"w": "10",
+"t": "Unknown Sample Identification (Practical Case Study & Final Laboratory Exam)",
+"k": "practical",
+"id": "73e4ef5f0571",
+"x": "209c3c7c57c6"
+},
+{
+"w": "10",
+"t": "Non-Fermentative Gram-Negative Bacilli: Pseudomonas aeruginosa, Acinetobacter baumannii, Oxidase Test, and Pigment Production",
+"k": "theoretical",
+"id": "743e74defa8f",
+"x": "1166cdd728a3"
+},
+{
+"w": "11",
+"t": "Fastidious Gram-Negative Organisms: Haemophilus species (X and V factors), Neisseria species (N. gonorrhoeae, N. meningitidis), and Campylobacter/Helicobacter.",
+"k": "theoretical",
+"id": "d2f6a5f00d27",
+"x": "38017d27acbf"
+},
+{
+"w": "12",
+"t": "Anaerobic Bacteriology: Cultivation Methods, Identification of Clostridium species (C. perfringens, C. tetani, C. botulinum), and Bacteroides",
+"k": "theoretical",
+"id": "062fa41ce4e2",
+"x": "a7a4f89139c7"
+},
+{
+"w": "13",
+"t": "Mycobacteriology: Diagnosis of Mycobacterium tuberculosis, AFB Staining, Lowenstein-Jensen Media, and GeneXpert Assay.",
+"k": "theoretical",
+"id": "f38e14831abc",
+"x": "2a72d1dead94"
+},
+{
+"w": "14",
+"t": "Antimicrobial Susceptibility Testing (AST): Kirby-Bauer Disk Diffusion, MIC Determination, Resistance Mechanisms (ESBL, MRSA, VRE), and Molecular Diagnostic Techniques (PCR)",
+"k": "theoretical",
+"id": "7c7f41d13c8a",
+"x": "46ca9edcd3a3"
+},
+{
+"w": "15",
+"t": "Preparatory Week & Comprehensive Case Studies Review",
+"k": "theoretical",
+"id": "6835a07d55a7",
+"x": "fb42eab54db3"
+}
+]
+},
+{
+"name": "Diagnostic Parasitology I",
+"nameEn": "Diagnostic Parasitology I",
+"code": "AHU15164",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "317eb38c-49fb-5b02-8669-242aefc17526",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwkhzrq530ta&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory safety, introduction to diagnostic parasitology equipment, microscope handling, and micrometry.",
+"k": "practical",
+"id": "4732fcdf05da",
+"x": "98661ef81159"
+},
+{
+"w": "1",
+"t": "Recent classification, systematic grouping, and general terms of parasites, host-parasite relationships, life cycles, and laboratory diagnosis.",
+"k": "theoretical",
+"id": "8f4269ba5295",
+"x": "207c6fc3bb6e"
+},
+{
+"w": "2",
+"t": "Collection, preservation, and transport of clinical specimens (feces, urine, and blood).",
+"k": "practical",
+"id": "4e9239a971df",
+"x": "bd46bc80873a"
+},
+{
+"w": "2",
+"t": "Protozoa general features, structure, reproduction, classification, and stool specimen collection/transport strategies.",
+"k": "theoretical",
+"id": "aa94b0bba958",
+"x": "d495f054e1d5"
+},
+{
+"w": "3",
+"t": "Entamoeba histolytica, extraintestinal amoebiasis, macroscopic/microscopic stool examination, and non-pathogenic intestinal amoebae",
+"k": "theoretical",
+"id": "5ea50e8926ca",
+"x": "f076bbb8e347"
+},
+{
+"w": "3",
+"t": "Macroscopic and Microscopic Examination of Stool.",
+"k": "practical",
+"id": "ded7777d8e55",
+"x": "7b2268d9bf84"
+},
+{
+"w": "4",
+"t": "Pathogenic free-living amoebae (Naegleria fowleri, Acanthamoeba) and differentiation of E. histolytica from E. dispar.",
+"k": "theoretical",
+"id": "60f2e1a9cca6",
+"x": "c7a9451f7647"
+},
+{
+"w": "4",
+"t": "Coprological examination: macroscopic examination of stool and microscopic wet mounts (saline, iodine, and eosin solutions).",
+"k": "practical",
+"id": "7f08841d3b04",
+"x": "87504257f869"
+},
+{
+"w": "5",
+"t": "Intestinal, oral, and genital flagellates (Giardia lamblia, Trichomonas vaginalis) and enteric protozoa ELISA diagnostics.",
+"k": "theoretical",
+"id": "8df8e48e6475",
+"x": "b231f27f3fab"
+},
+{
+"w": "5",
+"t": "Preparation of Preservatives and Fixatives",
+"k": "practical",
+"id": "b0a0e8d51b53",
+"x": "e13efac95d18"
+},
+{
+"w": "6",
+"t": "Tissue flagellates (Genus Trypanosoma) and routine, immunological, and molecular assays.",
+"k": "theoretical",
+"id": "40ccaa2779f4",
+"x": "e673f80c759c"
+},
+{
+"w": "6",
+"t": "Stool Concentration Methods. (sedimentation methods like formol-ether/formalin-ethyl acetate, and flotation techniques like zinc sulfate).",
+"k": "practical",
+"id": "ce43c8072368",
+"x": "8adef4cfc4fa"
+},
+{
+"w": "7",
+"t": "Identification of intestinal protozoan cysts and trophozoites (Entamoeba species, Giardia lamblia, and Trichomonas vaginalis).",
+"k": "practical",
+"id": "863193a03e0a",
+"x": "702af107ebd4"
+},
+{
+"w": "8",
+"t": "Buffered Methylene Blue (BMB) Staining",
+"k": "practical",
+"id": "77e96f32f0ac",
+"x": "513a15c14fbc"
+},
+{
+"w": "8",
+"t": "Genus Leishmania and vaccine trials.",
+"k": "theoretical",
+"id": "874280347105",
+"x": "a82014552b2f"
+},
+{
+"w": "9",
+"t": "Artifacts in Fecal Specimens and Kato-Katz Technique",
+"k": "practical",
+"id": "a1081f4d95d7",
+"x": "ea63cf6437f0"
+},
+{
+"w": "9",
+"t": "Phylum Apicomplexa properties and First Term Examination.",
+"k": "theoretical",
+"id": "daecf1879987",
+"x": "093c67ebb2aa"
+},
+{
+"w": "10",
+"t": "Intestinal coccidia (Cryptosporidium parvum) and Ziehl-Neelsen technique.",
+"k": "theoretical",
+"id": "818309bd3f26",
+"x": "8ae0808a56cc"
+},
+{
+"w": "10",
+"t": "Application of immunodiagnostic and serological methods (ELISA and rapid antibody/antigen detection tests)",
+"k": "practical",
+"id": "be992a79a7e2",
+"x": "9350d382771b"
+},
+{
+"w": "11",
+"t": "Extra-intestinal coccidia (Toxoplasma gondii, Isospora) and Genus Plasmodium (malaria blood smear diagnostics).",
+"k": "theoretical",
+"id": "b9e369a6771e",
+"x": "480c6619090a"
+},
+{
+"w": "12",
+"t": "Isospora belli morphology, life cycle, and diagnosis.",
+"k": "theoretical",
+"id": "835562cfb12c",
+"x": "2dc61206f9e2"
+},
+{
+"w": "13",
+"t": "Cyclospora cayetanensis morphology, life cycle, and diagnosis",
+"k": "theoretical",
+"id": "bbc6d23ccf75",
+"x": "9f74a6a9f44c"
+},
+{
+"w": "14",
+"t": "Sarcocystis hominis morphology, life cycle, and diagnosis",
+"k": "theoretical",
+"id": "7f5d8418b5a3",
+"x": "a89d704e9c88"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "822011c628ed",
+"x": "c4c5e8e27baa"
+}
+]
+},
+{
+"name": "Pathology",
+"nameEn": "Pathology",
+"code": "AHU15166",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "7fa64e2a-054b-508b-b433-a679614f9acd",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvfeaoqi57l7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Surgical pathology & techniques",
+"k": "practical",
+"id": "0dc676bc6ede",
+"x": "757873d7b60a"
+},
+{
+"w": "1",
+"t": "introduction",
+"k": "theoretical",
+"id": "39521411067b",
+"x": "8795627d6685"
+},
+{
+"w": "2",
+"t": "inflammation",
+"k": "theoretical",
+"id": "258290379493",
+"x": "c8b02a960086"
+},
+{
+"w": "2",
+"t": "Cytogenesis",
+"k": "practical",
+"id": "7d4023007951",
+"x": "8b48333ee871"
+},
+{
+"w": "3",
+"t": "Cytopathology",
+"k": "practical",
+"id": "71bab3190557",
+"x": "148c2bd0e69e"
+},
+{
+"w": "3",
+"t": "respiratory pathology",
+"k": "theoretical",
+"id": "b7b255865716",
+"x": "25c8eb024ae7"
+},
+{
+"w": "4",
+"t": "Tissue culture",
+"k": "practical",
+"id": "4072451856c0",
+"x": "f4af323c877f"
+},
+{
+"w": "4",
+"t": "Gi pathology",
+"k": "theoretical",
+"id": "dc320f86a417",
+"x": "5fa459322585"
+},
+{
+"w": "5",
+"t": "hepatobiliary pathology",
+"k": "theoretical",
+"id": "3947a4bc9dcc",
+"x": "fec8c24ad147"
+},
+{
+"w": "5",
+"t": "Techniques for analyzing bone",
+"k": "practical",
+"id": "3d38da6d8f12",
+"x": "70294f0faa51"
+},
+{
+"w": "6",
+"t": "Renal",
+"k": "theoretical",
+"id": "89a33266765e",
+"x": "ba8ad2f430c5"
+},
+{
+"w": "6",
+"t": "Techniques for analyzing bone",
+"k": "practical",
+"id": "eb076f53561f",
+"x": "27c6885f69f9"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "049e1bedb81c",
+"x": "da1449669086"
+},
+{
+"w": "7",
+"t": "Molecular Biology",
+"k": "practical",
+"id": "ab460559f20d",
+"x": "c37ea76770d2"
+},
+{
+"w": "8",
+"t": "female pathology",
+"k": "theoretical",
+"id": "5cc6cc9070b3",
+"x": "1e1475e591e2"
+},
+{
+"w": "8",
+"t": "Molecular Biology",
+"k": "practical",
+"id": "5f59ae5ab58d",
+"x": "88d109e70661"
+},
+{
+"w": "9",
+"t": "Muscle biopsies",
+"k": "practical",
+"id": "711acb8baaad",
+"x": "b72ec823fb46"
+},
+{
+"w": "9",
+"t": "Breast pathology",
+"k": "theoretical",
+"id": "dc54b1f554ac",
+"x": "7b0c5d8a0bf3"
+},
+{
+"w": "10",
+"t": "CNS pathology",
+"k": "theoretical",
+"id": "950bfa66659e",
+"x": "713c11bdd7e5"
+},
+{
+"w": "10",
+"t": "Muscle biopsies",
+"k": "practical",
+"id": "a2e25c96f4a0",
+"x": "d7bd629b139a"
+},
+{
+"w": "11",
+"t": "Skin pathology",
+"k": "theoretical",
+"id": "371b5ee6bf09",
+"x": "a3e4bd7589f8"
+},
+{
+"w": "12",
+"t": "Endocrine pathology",
+"k": "theoretical",
+"id": "ec1d5d1ece01",
+"x": "37b829278e6e"
+},
+{
+"w": "13",
+"t": "Muskuloskeletal pathology",
+"k": "theoretical",
+"id": "8e4b983b7843",
+"x": "f146a9dff1d6"
+},
+{
+"w": "14",
+"t": "Integrated pathology",
+"k": "theoretical",
+"id": "3644f8e8d849",
+"x": "e080e8d24535"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "02501570fb26",
+"x": "49b53d986bb8"
+}
+]
+},
+{
+"name": "Antibiotic Resistance & Infection Control",
+"nameEn": "Antibiotic Resistance & Infection Control",
+"code": "AHU15176",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "00808d63-6be4-5453-9075-fea50dcbb60c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwxn6nljsvmm&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Principles of Antibiotic Susceptibility Test (C&S) & Pure Culture Isolation",
+"k": "practical",
+"id": "6f9b0e40cb4d",
+"x": "ed4452b483cb"
+},
+{
+"w": "1",
+"t": "Introduction to Antibiotics (Definition, discovery, and sources)",
+"k": "theoretical",
+"id": "a1f9a15cbc35",
+"x": "53b3b11b2591"
+},
+{
+"w": "2",
+"t": "Antibiotics: Side effects and spectrum of activity Antibiotics: Types and clinical uses",
+"k": "theoretical",
+"id": "360d487022c5",
+"x": "238d7ae1d953"
+},
+{
+"w": "2",
+"t": "Inoculum Standardization (0.5 McFarland Standard)",
+"k": "practical",
+"id": "59698b7cf63f",
+"x": "6a01a5686772"
+},
+{
+"w": "3",
+"t": "Disc Diffusion Method (Kirby-Bauer Method)",
+"k": "practical",
+"id": "6d5159ba7c6d",
+"x": "50e95a73bb07"
+},
+{
+"w": "3",
+"t": "Antibiotics: Side effects and spectrum of activity",
+"k": "theoretical",
+"id": "a7d6d30025bc",
+"x": "48db12c4b0b6"
+},
+{
+"w": "4",
+"t": "Minimum Inhibitory Concentration (MIC) - Broth Dilution (Part 1)",
+"k": "practical",
+"id": "0666fe27f4f5",
+"x": "d5090fac8dee"
+},
+{
+"w": "4",
+"t": "Mode of action of Antibiotics (Overview)",
+"k": "theoretical",
+"id": "8d4abe28e018",
+"x": "c0821e6ae885"
+},
+{
+"w": "5",
+"t": "Minimum Inhibitory Concentration (MIC) - Broth Dilution (Part 2)",
+"k": "practical",
+"id": "4141182f2e8a",
+"x": "38e0898551b1"
+},
+{
+"w": "5",
+"t": "Cell wall Inhibition (Beta-Lactams: penicillins, cephalosporins, carbapenems, monobactams)",
+"k": "theoretical",
+"id": "fec5ee55eb73",
+"x": "2664c79228d8"
+},
+{
+"w": "6",
+"t": "Advanced AST Techniques (Synergy & ESBL Detection)",
+"k": "practical",
+"id": "1ed57fdeb2ce",
+"x": "d7636a00c019"
+},
+{
+"w": "6",
+"t": "Mycolic acid and arabinogalactan biosynthesis Inhibition in mycobacteria",
+"k": "theoretical",
+"id": "2d34c09244c7",
+"x": "464c2c3dc3d9"
+},
+{
+"w": "7",
+"t": "Reading the AST Results",
+"k": "practical",
+"id": "3d796f78eac0",
+"x": "e223ae87e5c6"
+},
+{
+"w": "8",
+"t": "Protein synthesis Inhibition (Aminoglycosides, Tetracyclines, Chloramphenicol, etc.)",
+"k": "theoretical",
+"id": "c7af8d9a4401",
+"x": "6c95db3fea55"
+},
+{
+"w": "8",
+"t": "Interpretation of AST Results (S, I, R) (Lab 7 in manual)",
+"k": "practical",
+"id": "ef44394564e2",
+"x": "580622d95091"
+},
+{
+"w": "9",
+"t": "CLSI Guidelines & Quality Control (QC) (Lab 8 in manual)",
+"k": "practical",
+"id": "15ad12db844a",
+"x": "ec4b77c93e72"
+},
+{
+"w": "9",
+"t": "Nucleic acid Inhibition (Fluoroquinolones, Rifampicin, and Rifabutin)",
+"k": "theoretical",
+"id": "be1bd9c48b3b",
+"x": "e8654e178098"
+},
+{
+"w": "10",
+"t": "Microbial metabolism Inhibition (Sulphonamides, DHFR inhibitors - trimethoprim, etc.)",
+"k": "theoretical",
+"id": "1a31fcfcbae0",
+"x": "0994b0d9b3ed"
+},
+{
+"w": "10",
+"t": "Molecular Method & Statistical Analysis (Antibiogram)",
+"k": "practical",
+"id": "8846181920da",
+"x": "fff5b1903a15"
+},
+{
+"w": "11",
+"t": "Antibiotic resistance: Basis, genetic and biochemical causes",
+"k": "theoretical",
+"id": "86663eb6c661",
+"x": "7040ad85bd60"
+},
+{
+"w": "12",
+"t": "Antibiotic resistance: Types (MDR, XDR, PDR) and control strategies",
+"k": "theoretical",
+"id": "0c96e5db18d0",
+"x": "21bacdfa0321"
+},
+{
+"w": "13",
+"t": "Antibiotic Susceptibility tests (Disk diffusion, MIC) and Interpretation of Results",
+"k": "theoretical",
+"id": "c2fd68c74d36",
+"x": "3775dbf60550"
+},
+{
+"w": "14",
+"t": "Principles and applications of Infection Control",
+"k": "theoretical",
+"id": "c175c91c913e",
+"x": "5b78b08a3f91"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "fbcf4f3ba9c5",
+"x": "22d76fe6cf25"
+}
+]
+},
+{
+"name": "Clinical Chemistry",
+"nameEn": "Clinical Chemistry",
+"code": "AHU15175",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "1920f433-891e-55c8-8169-ce08ba8cddd0",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsdzcg8dvn9&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Water and Electrolytes (Cations and Anions)",
+"k": "theoretical",
+"id": "8c59bb0a8b37",
+"x": "132304f4e01f"
+},
+{
+"w": "1",
+"t": "Patient sample collection &use of the laboratory.",
+"k": "practical",
+"id": "ac47af0e6971",
+"x": "3f49f3bd54d0"
+},
+{
+"w": "2",
+"t": "Analytical Techniques, Blood Gases, and pH",
+"k": "theoretical",
+"id": "44b94a832f48",
+"x": "e926d3c4d366"
+},
+{
+"w": "2",
+"t": "Basic laboratory principle and techniques",
+"k": "practical",
+"id": "afbf35f69b22",
+"x": "d2550a15d4f1"
+},
+{
+"w": "3",
+"t": "Laboratory management",
+"k": "practical",
+"id": "02421624c5fd",
+"x": "530462fe939f"
+},
+{
+"w": "3",
+"t": "Buffer Systems and Acid-Base Balance",
+"k": "theoretical",
+"id": "696803c0c0c5",
+"x": "6bd5ba126c2f"
+},
+{
+"w": "4",
+"t": "Sources and control of pre-analytical variation",
+"k": "practical",
+"id": "39a9a42f0dc9",
+"x": "fd05d37843e3"
+},
+{
+"w": "4",
+"t": "Trace Elements",
+"k": "theoretical",
+"id": "ad5323e2e330",
+"x": "7aa1e187ebad"
+},
+{
+"w": "5",
+"t": "Sources and control of analytical, variation",
+"k": "practical",
+"id": "3c3036142b10",
+"x": "f4bfe3453143"
+},
+{
+"w": "5",
+"t": "Cardiac Function Tests",
+"k": "theoretical",
+"id": "3dbd6135c34a",
+"x": "cde6f3f58e24"
+},
+{
+"w": "6",
+"t": "Technical for body fluids (CSF, Urine ,G.S.E)",
+"k": "practical",
+"id": "2559b919cbcd",
+"x": "89936eafdfda"
+},
+{
+"w": "6",
+"t": "Renal Function Tests",
+"k": "theoretical",
+"id": "96e253fe667d",
+"x": "1a1d37ce2487"
+},
+{
+"w": "7",
+"t": "Spectral techniques DM",
+"k": "practical",
+"id": "b2cde4be5bd0",
+"x": "cdc1f737d391"
+},
+{
+"w": "8",
+"t": "Separation technical HbA1c",
+"k": "practical",
+"id": "711bddee6c13",
+"x": "a9810490a805"
+},
+{
+"w": "9",
+"t": "Chromatography theory and practice",
+"k": "practical",
+"id": "027e68422fe3",
+"x": "b153d142a0e9"
+},
+{
+"w": "9",
+"t": "Liver Function Tests",
+"k": "theoretical",
+"id": "2ac097aca5ab",
+"x": "a693152cf2f3"
+},
+{
+"w": "10",
+"t": "Radioisotopes in clinical chemistry",
+"k": "practical",
+"id": "3916bf70be34",
+"x": "c6651a717300"
+},
+{
+"w": "10",
+"t": "Pancreatic Function and Gastrointestinal Function Tests",
+"k": "theoretical",
+"id": "528d372688b7",
+"x": "ef9475080ac0"
+},
+{
+"w": "11",
+"t": "Clinical Chemistry and Pediatric Patients",
+"k": "theoretical",
+"id": "80141ab60779",
+"x": "c02f072d5e54"
+},
+{
+"w": "12",
+"t": "Clinical Toxicology",
+"k": "theoretical",
+"id": "3f96e84ab21b",
+"x": "fea423aa76b9"
+},
+{
+"w": "13",
+"t": "Tumor Markers (Part I: Classification and Principles)",
+"k": "theoretical",
+"id": "813fe04e9771",
+"x": "0107ae25d63d"
+},
+{
+"w": "14",
+"t": "Tumor Markers (Part II: Clinical Applications) & Flow Cytometry",
+"k": "theoretical",
+"id": "85c20861aabc",
+"x": "d405d9f9c509"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "55b8eab4f483",
+"x": "ed1c00c91f04"
+}
+]
+},
+{
+"name": "Clinical Immunology II",
+"nameEn": "Clinical Immunology II",
+"code": "AHU15171",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "3d659abc-baf8-5750-880a-5ac3a3ed59ad",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwt45jarsoih&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Endocrine Diseases: Hashimoto's Thyroiditis — Anti-TPO (anti-thyroid peroxidase) and anti-Tg (anti-thyroglobulin) antibodies",
+"k": "practical",
+"id": "50425907c2e6",
+"x": "d89c84ac982b"
+},
+{
+"w": "1",
+"t": "Endocrine Diseases: Hashimoto's Thyroiditis and Graves' Disease.",
+"k": "theoretical",
+"id": "7edd8811ca4a",
+"x": "c35a75f70614"
+},
+{
+"w": "2",
+"t": "Endocrine Diseases: Insulin-Dependent & Non-dependent Diabetes Mellitus",
+"k": "theoretical",
+"id": "8595dc295f22",
+"x": "003af3758889"
+},
+{
+"w": "2",
+"t": "Endocrine Diseases: Insulin-Dependent & Non-dependent Diabetes Mellitus — C-Peptide Test, PFS, Urinalysis (glucose, ketones, protein), HbA1c Estimation, Islet cell antibodies",
+"k": "practical",
+"id": "9e5896d1f35c",
+"x": "9866331175c4"
+},
+{
+"w": "3",
+"t": "Endocrine Diseases: Addison's Disease — Autoantibodies against 21-hydroxylase",
+"k": "practical",
+"id": "11d7dd499542",
+"x": "23c72b7aa536"
+},
+{
+"w": "3",
+"t": "Endocrine Diseases: Addison's Disease",
+"k": "theoretical",
+"id": "2b6ce89c7b86",
+"x": "8e5eb4681bf1"
+},
+{
+"w": "4",
+"t": "Hypersensitivity Diseases: Asthma — Total serum IgE Estimation (By ELISA)",
+"k": "practical",
+"id": "15ca1fa3ef80",
+"x": "efe7cdee250e"
+},
+{
+"w": "4",
+"t": "Hypersensitivity Diseases: Asthma and Allergic Rhinitis (AR)",
+"k": "theoretical",
+"id": "71530cf6123d",
+"x": "d3ca72376f79"
+},
+{
+"w": "5",
+"t": "Hypersensitivity Diseases: Allergic Rhinitis (AR) — Skin Test, Eosinophilia",
+"k": "practical",
+"id": "381fb5a826c1",
+"x": "bd3716a2ac15"
+},
+{
+"w": "5",
+"t": "Hypersensitivity Diseases: Atopic Dermatitis (AD) and Contact Dermatitis",
+"k": "theoretical",
+"id": "b67368044f40",
+"x": "9e3eb6c10118"
+},
+{
+"w": "6",
+"t": "Hypersensitivity Diseases: Atopic Dermatitis (AD) — Eosinophilia in eye & Skin Test or specific IgE Detection, Serum Total IgE Estimation",
+"k": "practical",
+"id": "30c2a2bc6b7e",
+"x": "5d67af59e23c"
+},
+{
+"w": "6",
+"t": "Respiratory Diseases: Drug-induced Respiratory Diseases",
+"k": "theoretical",
+"id": "4f40dc7e152c",
+"x": "073f78fd40f7"
+},
+{
+"w": "7",
+"t": "Mid-term Practical Exam & Hypersensitivity Diseases: Contact Dermatitis (Patch Test)",
+"k": "practical",
+"id": "536c2012aedf",
+"x": "00ec676735dc"
+},
+{
+"w": "8",
+"t": "Respiratory Diseases: Eosinophilic Pneumonias & Occupational/Environmental Lung Diseases",
+"k": "theoretical",
+"id": "e11cad1c13d8",
+"x": "22cd1589cace"
+},
+{
+"w": "8",
+"t": "Respiratory Diseases: Drug-induced Respiratory Diseases — Eosinophilia in Lung Lavage",
+"k": "practical",
+"id": "ff6c0e9f7369",
+"x": "12336dd6f1d6"
+},
+{
+"w": "9",
+"t": "Tumor Immunology: Oncogene and cancer induction, Tumor antigens, Immune response to tumors",
+"k": "theoretical",
+"id": "2766732afd18",
+"x": "bfc7adee7763"
+},
+{
+"w": "9",
+"t": "Respiratory Diseases: Eosinophilic Pneumonias — CBC for Eosinophils in Bronchoalveolar Lavage (BAL), IgE quantitation",
+"k": "practical",
+"id": "b5f4c95fd9cc",
+"x": "f666a2a057f0"
+},
+{
+"w": "10",
+"t": "Tumor Immunology: Relation between tumor type and nature of immune response; Angiogenesis and tumor metastasis; Anti-tumor drug resistance; Immunotherapy",
+"k": "theoretical",
+"id": "0537d10488c9",
+"x": "484544263010"
+},
+{
+"w": "10",
+"t": "Blood Disorders: Autoimmune Hemolytic Anemia — CBC, Reticulocyte Count, LDH, Haptoglobin Test, Direct Antiglobulin Test (DAT)",
+"k": "practical",
+"id": "6126b3e61c75",
+"x": "cb184d99ae87"
+},
+{
+"w": "11",
+"t": "Transplantation Immunology, Immunotherapy and Regenerative Medicine: Types, mechanism of transplant rejection, prevention of graft rejection 1, 5",
+"k": "theoretical",
+"id": "6a7ffda5c189",
+"x": "1f365a4e7d4c"
+},
+{
+"w": "12",
+"t": "Immunohematology: Antigen and antibodies in blood, concept of titer, blood groups (ABO, Rh-typing, MN group), conditions and basic principles for blood transfusion",
+"k": "theoretical",
+"id": "61f7978df097",
+"x": "da3aaf0c5577"
+},
+{
+"w": "13",
+"t": "Blood Disorders: Autoimmune Hemolytic Anemia, Warm & Cold Gammaglobulinemia, Hodgkin & Non-Hodgkin Lymphoma",
+"k": "theoretical",
+"id": "2ec6bd7cf67a",
+"x": "52998e164c72"
+},
+{
+"w": "14",
+"t": "Blood Disorders: Acute & Chronic Leukemia; Lymphoid & Myeloid Leukemia",
+"k": "theoretical",
+"id": "8002afbca6a5",
+"x": "774c94126782"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "9bcd3d26cc8d",
+"x": "c64071282633"
+}
+]
+},
+{
+"name": "Diagnostic Bacteriology II",
+"nameEn": "Diagnostic Bacteriology II",
+"code": "AHU15172",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "85ec0902-e299-52c7-bbc7-d3b34c149ffd",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwwlb4in0vll&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Dental and Periodontal Infections: Aseptic collection of dental plaque, gingitial crevicular fluid, and periodontal swabs; microscopic examination (Gram stain and dark-field/phase-contrast microscopy for spirochetes), and anaerobic/capnophilic culturing and identification of key oral pathogens (Streptococcus mutans, Porphyromonas gingivalis, Prevotella, and Fusobacterium spp.).",
+"k": "practical",
+"id": "2c388d05e78c",
+"x": "67e2b1a50b14"
+},
+{
+"w": "1",
+"t": "Dental and periodontal infections",
+"k": "theoretical",
+"id": "8406db51ee8f",
+"x": "cfdcf20aee92"
+},
+{
+"w": "2",
+"t": "Bacterial infections of gastrointestinal tract (Part 1)",
+"k": "theoretical",
+"id": "03130bb14197",
+"x": "5c9e380b7901"
+},
+{
+"w": "2",
+"t": "Bacterial Infections of Gastrointestinal Tract (Part 1): Stool specimen collection, macroscopic examination, microscopic wet mount, and inoculation on selective/differential media (MacConkey, SS, and XLD agar)",
+"k": "practical",
+"id": "6d0fb93ed863",
+"x": "f9f9c035a961"
+},
+{
+"w": "3",
+"t": "Bacterial Infections of Gastrointestinal Tract (Part 2): Biochemical identification of enteric pathogens (IMViC tests, TSI slant, urease, and oxidase tests) and serological typing",
+"k": "practical",
+"id": "4a047bba0f5a",
+"x": "c6163d7e614b"
+},
+{
+"w": "3",
+"t": "Bacterial infections of gastrointestinal tract (Part 2)",
+"k": "theoretical",
+"id": "6fc691a11fe6",
+"x": "6683f2cd0ab0"
+},
+{
+"w": "4",
+"t": "Virulence factors (toxins, biofilm, efflux pumps) – Part 1",
+"k": "theoretical",
+"id": "1a4d86e30dae",
+"x": "de92aaf31140"
+},
+{
+"w": "4",
+"t": "Phenotypic Detection of Bacterial Virulence Factors: Laboratory demonstration of hemolysin production on blood agar, coagulase, DNase, gelatinase, and capsule staining",
+"k": "practical",
+"id": "b8af9cdcac33",
+"x": "a7871921eeb4"
+},
+{
+"w": "5",
+"t": "Virulence factors (toxins, biofilm, efflux pumps) – Part 2",
+"k": "theoretical",
+"id": "55cdcf6c6639",
+"x": "2c7721dd7268"
+},
+{
+"w": "5",
+"t": "Biofilm Formation and Efflux Pump Assays: Microtiter plate assay and Congo red agar method for biofilm detection, and phenotypic screening for active efflux pump activity.",
+"k": "practical",
+"id": "86833988abf3",
+"x": "7267d81543bd"
+},
+{
+"w": "6",
+"t": "Bacterial Infections of Urinary Tract Systems: Midstream clean-catch urine collection, semi-quantitative calibrated loop culture (CLED/Blood agar), colony count (CFU/mL) interpretation, and microscopic urinalysis",
+"k": "practical",
+"id": "0e2e0ec96c31",
+"x": "d2dac2eda512"
+},
+{
+"w": "6",
+"t": "Bacterial infections of urinary tract systems",
+"k": "theoretical",
+"id": "1b3dae45ea2f",
+"x": "5103480c7a35"
+},
+{
+"w": "7",
+"t": "Bloodstream Infections (Bacteremia & Septicemia): Strict skin antisepsis and aseptic venipuncture for blood culture collection, inoculation into biphasic blood culture bottles (Castaneda medium) and automated blood culture systems, daily inspection for turbidity/hemolysis, Gram staining, subculturing onto solid media, and rapid identification of septicemia-causing bacteria.",
+"k": "practical",
+"id": "6482ea8d1256",
+"x": "f9291ee1e87e"
+},
+{
+"w": "8",
+"t": "Diagnosis of Bacterial Genital Tract Infections & CNS Specimens: Microscopic examination (wet mount, Gram stain for intracellular diplococci) and selective culture (Thayer-Martin) for genital swabs, plus CSF processing for meningitis",
+"k": "practical",
+"id": "129bc9a3c103",
+"x": "22fc3ff18342"
+},
+{
+"w": "8",
+"t": "Diagnosis of bacterial genital tract infections (Part 1)",
+"k": "theoretical",
+"id": "1699e9312f8b",
+"x": "4246f0da09bf"
+},
+{
+"w": "9",
+"t": "Diagnosis of bacterial genital tract infections (Part 2",
+"k": "theoretical",
+"id": "92df474de35e",
+"x": "b31195a924c9"
+},
+{
+"w": "9",
+"t": "Antibiotic Susceptibility Testing (AST — Disk Diffusion & MIC): Preparation of 0.5 McFarland turbidity standard, lawn inoculation onto Mueller-Hinton agar, performing the Kirby-Bauer disk diffusion method according to CLSI guidelines, measuring inhibition zones (S, I, R), and determining Minimum Inhibitory Concentration (MIC) via Broth Dilution and E-test.",
+"k": "practical",
+"id": "ef56d31bbba6",
+"x": "62926f3c56d1"
+},
+{
+"w": "10",
+"t": "Blood Stream infections",
+"k": "theoretical",
+"id": "5eec2aa6bbea",
+"x": "9d7415679b97"
+},
+{
+"w": "10",
+"t": "Antibiotic Susceptibility Testing (Resistance Mechanisms & Quality Control) / Final Practical Evaluation: Phenotypic detection of multidrug-resistance mechanisms including MRSA (Cefoxitin screen), ESBLs (Double Disk Synergy Test), and Carbapenemases (mCIM), quality control using standard ATCC reference strains, and comprehensive practical assessment (OSPE).",
+"k": "practical",
+"id": "7e671f39b36d",
+"x": "5e460955db31"
+},
+{
+"w": "11",
+"t": "Meningitis and other infections of the central nervous system",
+"k": "theoretical",
+"id": "6c58122ad9b2",
+"x": "61b45395bd52"
+},
+{
+"w": "12",
+"t": "Antibiotic susceptibility tests (Part 1)",
+"k": "theoretical",
+"id": "6451bea8d7c9",
+"x": "7b32c81a28fc"
+},
+{
+"w": "13",
+"t": "Antibiotic susceptibility tests (Part 2)",
+"k": "theoretical",
+"id": "4b787528cc4d",
+"x": "6842e0d551f3"
+},
+{
+"w": "14",
+"t": "General Review & Clinical Case Discussions",
+"k": "theoretical",
+"id": "ff098aa1e697",
+"x": "86e829747613"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c3e2b7325bc1",
+"x": "62747646a24f"
+}
+]
+},
+{
+"name": "Diagnostic Parasitology II",
+"nameEn": "Diagnostic Parasitology II",
+"code": "AHU15174",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "f43e1ac0-d2ff-52ff-9aad-9ea781eb0dab",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtouerxx7cj&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Preparation of Preservatives and Fixatives for Stool Specimens (Formalin, PVA, and Schaudinn's Fixative)",
+"k": "practical",
+"id": "07ed3278cafe",
+"x": "ebfd2bd0d8e9"
+},
+{
+"w": "1",
+"t": "Introduction to Medical Helminthology: general features, classification (Platyhelminthes vs. Nemathelminthes), routes of entry, and general Cestoda morphology.",
+"k": "theoretical",
+"id": "35654ba39ca4",
+"x": "1ee99ed57406"
+},
+{
+"w": "2",
+"t": "Laboratory Diagnosis of Enteric Protozoa (Routine Diagnostic Workflow)",
+"k": "practical",
+"id": "9a61f8cee8ad",
+"x": "b1043aa0b7b2"
+},
+{
+"w": "2",
+"t": "Cestodes (Part I): Taenia solium and Taenia saginata (taeniasis vs. cysticercosis, life cycles, pathogenesis, clinical findings, diagnosis, and treatment).",
+"k": "theoretical",
+"id": "b919da8aab35",
+"x": "5b72f51b3c2a"
+},
+{
+"w": "3",
+"t": "Preparation of Buffered Methylene Blue (BMB) Stain & Detection of Amoebic Trophozoites.",
+"k": "practical",
+"id": "0727296166f1",
+"x": "97ade01d22f7"
+},
+{
+"w": "3",
+"t": "Cestodes (Part II): Echinococcus granulosus (unilocular hydatid cyst disease) and Diphyllobothrium latum (life cycles, pathology, and diagnosis).",
+"k": "theoretical",
+"id": "da65b9ec7a1b",
+"x": "63eaca52baa8"
+},
+{
+"w": "4",
+"t": "Concentration Methods in Diagnostic Parasitology (Sedimentation and Flotation Techniques).",
+"k": "practical",
+"id": "41ca028c616a",
+"x": "9d027044332b"
+},
+{
+"w": "4",
+"t": "Cestodes (Part III): Hymenolepis nana (dwarf tapeworm & autoinfection), Hymenolepis diminuta, and Dipylidium caninum.",
+"k": "theoretical",
+"id": "6df3e6e80dc5",
+"x": "d64cd1ff3b2a"
+},
+{
+"w": "5",
+"t": "Introduction to Trematodes (Flukes) and Blood Flukes (Schistosoma mansoni, S. japonicum, S. haematobium): life cycles, granuloma pathogenesis, and clinical stages.",
+"k": "theoretical",
+"id": "1715f450ffdd",
+"x": "9e0a886a9a5b"
+},
+{
+"w": "5",
+"t": "Artifacts Found in Fecal Specimens and Quantitative Kato–Katz Method.",
+"k": "practical",
+"id": "67b8d06d38ab",
+"x": "9336ab6c8917"
+},
+{
+"w": "6",
+"t": "Lung and Liver Flukes: Paragonimus westermani, Clonorchis sinensis, and minor flukes (Fasciola hepatica, Fasciolopsis buski, Heterophyes heterophyes).",
+"k": "theoretical",
+"id": "ac71833080db",
+"x": "a0f311e91e85"
+},
+{
+"w": "6",
+"t": "Application of Immunological Methods in Diagnosis of Parasites — Serum Antibody Detection (ELISA).",
+"k": "practical",
+"id": "e90601b62269",
+"x": "bc6963069c25"
+},
+{
+"w": "7",
+"t": "Detection of Antigens in Stool & Blood — Rapid Diagnostic Tests (RDTs).",
+"k": "practical",
+"id": "796bdde7c5c9",
+"x": "1c60a3932b3b"
+},
+{
+"w": "8",
+"t": "Introduction to Nematodes (Roundworms): general characteristics, cuticle, rhabditiform vs. filariform larvae, and classification (intestinal vs. tissue).",
+"k": "theoretical",
+"id": "1265eadf01c1",
+"x": "8ccfa3cb6c56"
+},
+{
+"w": "8",
+"t": "Laboratory Diagnosis of Intestinal Coccidia (Modified Ziehl–Neelsen Acid-Fast Stain)",
+"k": "practical",
+"id": "4a94b5d6e14e",
+"x": "ecfb54b0c8ed"
+},
+{
+"w": "9",
+"t": "Intestinal Nematodes (Part I): Enterobius vermicularis (pinworm) and Trichuris trichiura (whipworm) - life cycles, clinical presentation, and diagnosis.",
+"k": "theoretical",
+"id": "53a93258b1e6",
+"x": "274f917f92d5"
+},
+{
+"w": "9",
+"t": "Methods of Laboratory Diagnosis — Thick and Thin Blood Smears.",
+"k": "practical",
+"id": "56b7c3e056d1",
+"x": "b888eadb0714"
+},
+{
+"w": "10",
+"t": "Intestinal Nematodes (Part II): Ascaris lumbricoides (giant roundworm) - lartial migration, Ascaris pneumonia, intestinal obstruction, and diagnosis.",
+"k": "theoretical",
+"id": "072f7f2b5893",
+"x": "dfc94fd7bd60"
+},
+{
+"w": "10",
+"t": "Laboratory Diagnosis_ Quantitative Buffy Coat (QBC), RDTs, and Non-Microscopic Methods",
+"k": "practical",
+"id": "83d66bd08b99",
+"x": "16b549e35fdd"
+},
+{
+"w": "11",
+"t": "Intestinal Nematodes (Part III): Hookworms (Ancylostoma duodenale and Necator americanus) - life cycle, iron-deficiency anemia, and diagnosis.",
+"k": "theoretical",
+"id": "a6aed6e9cd9b",
+"x": "e6da9573684e"
+},
+{
+"w": "12",
+"t": "Intestinal Nematodes (Part IV): Strongyloides stercoralis (free-living vs. parasitic cycles, autoinfection, hyperinfection in immunocompromised hosts).",
+"k": "theoretical",
+"id": "a4ad018d2d42",
+"x": "8ab802163fb5"
+},
+{
+"w": "13",
+"t": "Tissue-Invading Intestinal Nematodes: Trichinella spiralis (trichinosis, nurse cells in striated muscle) and Anisakis spp.",
+"k": "theoretical",
+"id": "2ade5dd50565",
+"x": "b92fc5d94707"
+},
+{
+"w": "14",
+"t": "Material Covered Tissue Nematodes (Filarial Worms & Larva Migrans): Wuchereria, Onchocerca, Loa, Dracunculus, and visceral/cutaneous larva migrans (Toxocara and Ancylostoma larvae).",
+"k": "theoretical",
+"id": "3e289e45fa81",
+"x": "a102e4c3b70b"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2c4375f6e378",
+"x": "a8c7721527bb"
 }
 ]
 }

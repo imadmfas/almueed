@@ -1,0 +1,2161 @@
+{
+"id": "82c8b02a85",
+"alias": [
+"df07c49548"
+],
+"university": "كلية الحدباء الجامعة",
+"college": "College of Arts",
+"department": "Department of English",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Communication skills I",
+"nameEn": "Communication skills I",
+"code": "AHU13104",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "81113d38-34dd-5593-acac-8b302d73bd23",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgksk2ojw8j&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Unit1: haven't we met before?",
+"k": "theoretical",
+"id": "207d0d2d435e",
+"x": "25c4622871da"
+},
+{
+"w": "1",
+"t": "Introduction to Communication Skills",
+"k": "practical",
+"id": "8d2a6e865f0d",
+"x": "bf710b46fd7f"
+},
+{
+"w": "2",
+"t": "Ice-breaking & Self-Introduction",
+"k": "practical",
+"id": "3f3e8604d734",
+"x": "3d789aff8b79"
+},
+{
+"w": "2",
+"t": "Unit1: I've heard a lot about you.",
+"k": "theoretical",
+"id": "d6ee65b61aac",
+"x": "0c836437ac8d"
+},
+{
+"w": "3",
+"t": "Unit2: Where can I get this cleaned?",
+"k": "theoretical",
+"id": "221201e9465f",
+"x": "b00bf5358a8e"
+},
+{
+"w": "3",
+"t": "Body Language & Non-verbal Communication",
+"k": "practical",
+"id": "a7cd93af62bf",
+"x": "9396c9f20601"
+},
+{
+"w": "4",
+"t": "Unit2: Where can I find a clothing store?",
+"k": "theoretical",
+"id": "62ef0f9c37e8",
+"x": "9976a5fb4344"
+},
+{
+"w": "4",
+"t": "Active Listening Skills",
+"k": "practical",
+"id": "9f8754f363a4",
+"x": "4ba791607d05"
+},
+{
+"w": "5",
+"t": "Tone of Voice & Pronunciation Basics",
+"k": "practical",
+"id": "6ee2ca7b848c",
+"x": "7477095a89d8"
+},
+{
+"w": "5",
+"t": "Unit 3: could I please speak to Jo?",
+"k": "theoretical",
+"id": "ce2903ee4515",
+"x": "d9a0c1718189"
+},
+{
+"w": "6",
+"t": "Unit 3: I'm sorry. Her line is busy right now.",
+"k": "theoretical",
+"id": "2365477ff9a5",
+"x": "569da40b39e3"
+},
+{
+"w": "6",
+"t": "Social & Small Talk",
+"k": "practical",
+"id": "8210769fc7dd",
+"x": "0d2a01fa98d7"
+},
+{
+"w": "7",
+"t": "Asking Effective Questions",
+"k": "practical",
+"id": "38e4962b1bdf",
+"x": "d177a1745917"
+},
+{
+"w": "7",
+"t": "Unit 4: what can we do?",
+"k": "theoretical",
+"id": "74468a4965ed",
+"x": "ae5e8d41ccb5"
+},
+{
+"w": "8",
+"t": "Expressing Opinions, Agreement & Disagreement",
+"k": "practical",
+"id": "6452bd3caca4",
+"x": "c1e675cfa091"
+},
+{
+"w": "8",
+"t": "First term exam",
+"k": "theoretical",
+"id": "cee8fec8d2a6",
+"x": "01652d191499"
+},
+{
+"w": "9",
+"t": "Reading Aloud & Fluency",
+"k": "practical",
+"id": "12c2c6dc2a62",
+"x": "4780d6250368"
+},
+{
+"w": "9",
+"t": "Unit 4: what would you do?",
+"k": "theoretical",
+"id": "306d0a94d023",
+"x": "eddf3f50edbd"
+},
+{
+"w": "10",
+"t": "Unit 5: Haven't you heard yet?",
+"k": "theoretical",
+"id": "3a6993c7ba8e",
+"x": "0a6e6b73e0c6"
+},
+{
+"w": "10",
+"t": "Mid-term Review & Practical Speaking Tasks",
+"k": "practical",
+"id": "cbd6e700bb61",
+"x": "6cc7f5fff0c7"
+},
+{
+"w": "11",
+"t": "Unit 5: Wait a minute. Was she hurt?",
+"k": "theoretical",
+"id": "11688090c095",
+"x": "04b12bcea259"
+},
+{
+"w": "11",
+"t": "Introduction to Presentation Skills",
+"k": "practical",
+"id": "a82040e20e21",
+"x": "a41e11d9729b"
+},
+{
+"w": "12",
+"t": "Structuring a Presentation",
+"k": "practical",
+"id": "ee35e54bd8c9",
+"x": "bc03b8a375ad"
+},
+{
+"w": "12",
+"t": "Unit 6: I feel terrible.",
+"k": "theoretical",
+"id": "f42c363a6098",
+"x": "278f716b553f"
+},
+{
+"w": "13",
+"t": "Using Visual Aids & Slides",
+"k": "practical",
+"id": "98661968d243",
+"x": "f3d15641b4f9"
+},
+{
+"w": "13",
+"t": "Unit 6: What do you think I should take?",
+"k": "theoretical",
+"id": "c2a063efb84c",
+"x": "57da594e5b57"
+},
+{
+"w": "14",
+"t": "Overcoming Stage Fright & Public Speaking",
+"k": "practical",
+"id": "9488c9c7fbef",
+"x": "5464c29548fb"
+},
+{
+"w": "14",
+"t": "Unit 7: what's this thing?",
+"k": "theoretical",
+"id": "cc414fe3e0cb",
+"x": "ea9c0ab9eda4"
+},
+{
+"w": "15",
+"t": "Academic Communication & Email Etiquette",
+"k": "practical",
+"id": "aa850b0f8da0",
+"x": "c6c12b0efac5"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "b2d1931e89c6",
+"x": "31ddd1ce9135"
+},
+{
+"w": "16",
+"t": "Unit 7: what else do I need",
+"k": "theoretical",
+"id": "1f0c518641c2",
+"x": "af5db4c41a02"
+},
+{
+"w": "16",
+"t": "Group Work & Team Communication",
+"k": "practical",
+"id": "9d565e616f56",
+"x": "b38321385360"
+},
+{
+"w": "17",
+"t": "Persuasion & Influencing Skills",
+"k": "practical",
+"id": "868135cec38c",
+"x": "ada11a3bb61d"
+},
+{
+"w": "17",
+"t": "Unit 7: what else do I need",
+"k": "theoretical",
+"id": "9bc5cef9f44d",
+"x": "99c4ac978482"
+},
+{
+"w": "18",
+"t": "Unit 8: We'd like to book a hotel.",
+"k": "theoretical",
+"id": "44dae0b01c50",
+"x": "8c456c1d1719"
+},
+{
+"w": "18",
+"t": "Class Debates & Discussions",
+"k": "practical",
+"id": "ef464a91eb29",
+"x": "07923914dc62"
+},
+{
+"w": "19",
+"t": "Unit 8: We'd like to check in, please.",
+"k": "theoretical",
+"id": "6ae634a15101",
+"x": "209b4b60f03c"
+},
+{
+"w": "19",
+"t": "Basic Interview Skills",
+"k": "practical",
+"id": "a48ada759a9a",
+"x": "1718df6343ad"
+},
+{
+"w": "20",
+"t": "Unit 9: If you like shopping...",
+"k": "theoretical",
+"id": "74a156efc870",
+"x": "65d8380985de"
+},
+{
+"w": "20",
+"t": "Final Presentations & Evaluation",
+"k": "practical",
+"id": "bc6373085eba",
+"x": "146d6c707cc9"
+},
+{
+"w": "21",
+"t": "Unit 9: How do I get there?",
+"k": "theoretical",
+"id": "92e6f5131726",
+"x": "1a735949ddae"
+},
+{
+"w": "22",
+"t": "Unit 10: Who's that guy?",
+"k": "theoretical",
+"id": "96db915f2ce6",
+"x": "08b304358f59"
+},
+{
+"w": "23",
+"t": "Unit 10: What's she like?",
+"k": "theoretical",
+"id": "b02492517620",
+"x": "bbcd7fc8b2f6"
+},
+{
+"w": "24",
+"t": "Unit 11: Have you ever tried it?",
+"k": "theoretical",
+"id": "292db9980a3e",
+"x": "ac1f4dd9f1a8"
+},
+{
+"w": "25",
+"t": "Unit 11: I'll never forget the time I .",
+"k": "theoretical",
+"id": "b278033c96f9",
+"x": "12cc6b8ea1a1"
+},
+{
+"w": "26",
+"t": "Unit 12: What did you think of it?",
+"k": "theoretical",
+"id": "5af9dc0739b4",
+"x": "a43a3fbb6fcf"
+},
+{
+"w": "27",
+"t": "Unit 12: If you ask me",
+"k": "theoretical",
+"id": "ad65702b56f7",
+"x": "61fe2edce37d"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "9b4ba614db54",
+"x": "c2acb49e26ab"
+}
+]
+},
+{
+"name": "Phonetics",
+"nameEn": "Phonetics",
+"code": "AHU13103",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "2a6efba6-6d6a-5064-a23a-3faca68ccb1e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgk3ramuze8&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Sound Study",
+"k": "theoretical",
+"id": "112e899dede5",
+"x": "a4e6782c8b74"
+},
+{
+"w": "1",
+"t": "Introduction to Phonetics Lab",
+"k": "practical",
+"id": "ef27efa75f67",
+"x": "c45aaede08d4"
+},
+{
+"w": "2",
+"t": "Anatomy of Speech Production",
+"k": "theoretical",
+"id": "053d2d8c48bb",
+"x": "472b4dc56d4c"
+},
+{
+"w": "2",
+"t": "Plosives: /p/, /b/, /t/, /d/, /k/, /g/",
+"k": "practical",
+"id": "080c389bf2d0",
+"x": "4ba44a0d8879"
+},
+{
+"w": "3",
+"t": "Fricatives & Affricates: /f/, /v/, /θ/, /ð/, /s/, /z/, /ʃ/, /ʒ/, /h/, /tʃ/, /dʒ/",
+"k": "practical",
+"id": "0821f6ec6a24",
+"x": "aa3f4eda2ff7"
+},
+{
+"w": "3",
+"t": "Anatomy of Speech Production",
+"k": "theoretical",
+"id": "633966d538ad",
+"x": "e1bec00fd5fd"
+},
+{
+"w": "4",
+"t": "Mechanism of Voicing",
+"k": "theoretical",
+"id": "930ea827c012",
+"x": "10802f3de632"
+},
+{
+"w": "4",
+"t": "Nasals & Approximants: /m/, /n/, /ŋ/, /l/, /r/, /w/, /j/",
+"k": "practical",
+"id": "c1b79fe0f3c0",
+"x": "5ecb82b4efa3"
+},
+{
+"w": "5",
+"t": "The International Phonetic Alphabet (IPA)",
+"k": "theoretical",
+"id": "8d3a431da37a",
+"x": "6de45db6cdbe"
+},
+{
+"w": "5",
+"t": "Transcription Practice: Consonants",
+"k": "practical",
+"id": "a9856b464376",
+"x": "dd168657dbe8"
+},
+{
+"w": "6",
+"t": "Plosives",
+"k": "theoretical",
+"id": "22a4961c8ed8",
+"x": "b4f2ace5a5cf"
+},
+{
+"w": "6",
+"t": "Short & Long Vowels",
+"k": "practical",
+"id": "d74c226d6ab5",
+"x": "77ef70e73e90"
+},
+{
+"w": "7",
+"t": "The English Consonant System ft Classification parameters: Voicing, Place of Articulation, and Manner of Articulation.",
+"k": "theoretical",
+"id": "1674c5a78e9d",
+"x": "91d46a44f0e4"
+},
+{
+"w": "7",
+"t": "Diphthongs & Triphthongs",
+"k": "practical",
+"id": "c209b8798611",
+"x": "468dc80aa057"
+},
+{
+"w": "8",
+"t": "Phonemic Transcription: Single Words",
+"k": "practical",
+"id": "68956aa32506",
+"x": "55b32a2de0f1"
+},
+{
+"w": "8",
+"t": "First term exam",
+"k": "theoretical",
+"id": "d0be20068a9b",
+"x": "8399fd3d7720"
+},
+{
+"w": "9",
+"t": "The English Consonant System ft Fricatives and Affricates: Production, features, and distribution.",
+"k": "theoretical",
+"id": "4c77d891bf9c",
+"x": "93bde4c2f733"
+},
+{
+"w": "9",
+"t": "Audio Recording & Error Analysis",
+"k": "practical",
+"id": "f5ba8447a510",
+"x": "b6487ff4f4a3"
+},
+{
+"w": "10",
+"t": "The English Consonant System ft Nasals, Liquids, Glides (semi-vowels), and Approximants.",
+"k": "theoretical",
+"id": "89132e87e86b",
+"x": "671acf601881"
+},
+{
+"w": "10",
+"t": "Mid-term Lab Practical Exam",
+"k": "practical",
+"id": "e53f3cc32703",
+"x": "d672fa11520a"
+},
+{
+"w": "11",
+"t": "The English Vowel System",
+"k": "theoretical",
+"id": "8278ca26effe",
+"x": "02cce85b64e5"
+},
+{
+"w": "11",
+"t": "Word Stress",
+"k": "practical",
+"id": "f5bee79f045e",
+"x": "b9c25bc2bcc2"
+},
+{
+"w": "12",
+"t": "Short Vowels",
+"k": "theoretical",
+"id": "98a76da9e12e",
+"x": "a69f96e311ab"
+},
+{
+"w": "12",
+"t": "Sentence Stress",
+"k": "practical",
+"id": "f918efe7e038",
+"x": "788bfc018df2"
+},
+{
+"w": "13",
+"t": "Assimilation",
+"k": "practical",
+"id": "48c2dad68297",
+"x": "515a348e107e"
+},
+{
+"w": "13",
+"t": "Long Vowels",
+"k": "theoretical",
+"id": "f1686790acff",
+"x": "a806aa742c8d"
+},
+{
+"w": "14",
+"t": "Diphthongs and Triphthongs",
+"k": "theoretical",
+"id": "129236177976",
+"x": "e67b40a079f2"
+},
+{
+"w": "14",
+"t": "Elision",
+"k": "practical",
+"id": "3c5ce8d84c57",
+"x": "591860aed426"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "2c40fc3ceaec",
+"x": "0258ee5c887b"
+},
+{
+"w": "15",
+"t": "Linking: Linking /r/, Intrusive /r/, /w/, /j/",
+"k": "practical",
+"id": "397b8c15ac81",
+"x": "b10ffd9b40a6"
+},
+{
+"w": "16",
+"t": "Mid-year exam",
+"k": "theoretical",
+"id": "a3f66ce6464c",
+"x": "435c134ff022"
+},
+{
+"w": "16",
+"t": "Intonation: Falling & Rising Tones",
+"k": "practical",
+"id": "b194a4f4204d",
+"x": "f305abfd4aab"
+},
+{
+"w": "17",
+"t": "Transcription Practice: Connected Speech",
+"k": "practical",
+"id": "40d62d86e5dd",
+"x": "22c16a2f8396"
+},
+{
+"w": "17",
+"t": "comparison between short, long and diphthongs",
+"k": "theoretical",
+"id": "a5b2a9705908",
+"x": "4da0bafa2a0f"
+},
+{
+"w": "18",
+"t": "Fluency & Reading Aloud Practice",
+"k": "practical",
+"id": "13b3df77b26e",
+"x": "398e45177735"
+},
+{
+"w": "18",
+"t": "Syllable Structure ft Syllable Structure (Onset, Peak, Coda).",
+"k": "theoretical",
+"id": "ebef2848f719",
+"x": "89c717511694"
+},
+{
+"w": "19",
+"t": "Consonant Clusters",
+"k": "theoretical",
+"id": "9f751f1f0823",
+"x": "d4578ec47333"
+},
+{
+"w": "19",
+"t": "Shadowing Technique",
+"k": "practical",
+"id": "ba0b58bd9586",
+"x": "e538a9232852"
+},
+{
+"w": "20",
+"t": "Word Stress ft Nature and levels of stress (primary, secondary, unstressed).",
+"k": "theoretical",
+"id": "47d09cffe63b",
+"x": "1dce1b235a16"
+},
+{
+"w": "20",
+"t": "Final Lab Practical Exam",
+"k": "practical",
+"id": "efabb5842a1f",
+"x": "399431dbbee4"
+},
+{
+"w": "21",
+"t": "Word Stress ft How word class and morphology affect stress placement.",
+"k": "theoretical",
+"id": "ff02c1c3cfd8",
+"x": "32f34725ae09"
+},
+{
+"w": "22",
+"t": "Connected Speech Phenomena ft Strong forms of functional words.",
+"k": "theoretical",
+"id": "620f44b9a12b",
+"x": "8fa7f4cac2f9"
+},
+{
+"w": "23",
+"t": "Connected Speech Phenomena ft Weak forms of functional words.",
+"k": "theoretical",
+"id": "b2e1775f7baa",
+"x": "eec2cc38aa21"
+},
+{
+"w": "24",
+"t": "Second term Exam",
+"k": "theoretical",
+"id": "66707137f7b9",
+"x": "a6b306b49b4f"
+},
+{
+"w": "25",
+"t": "Connected Speech Phenomena ft Sentence stress",
+"k": "theoretical",
+"id": "fa5f27fc6ae3",
+"x": "b01cd50b1d8a"
+},
+{
+"w": "26",
+"t": "Connected Speech Phenomena ft Sentence stress",
+"k": "theoretical",
+"id": "f7b85c26b6a0",
+"x": "69ae6d5b4386"
+},
+{
+"w": "27",
+"t": "Connected Speech Phenomena ft Rhythm and Intonation",
+"k": "theoretical",
+"id": "45d0cbe3ca02",
+"x": "10f08eee0517"
+},
+{
+"w": "28",
+"t": "Connected Speech Phenomena ft Rhythm and Intonation",
+"k": "theoretical",
+"id": "2141d0b14abc",
+"x": "e3dcd6a08288"
+},
+{
+"w": "29",
+"t": "Accent Variation & Sound Change ft Comparing major regional accents (e.g., Received Pronunciation, General American).",
+"k": "theoretical",
+"id": "72146a012179",
+"x": "9f0d62d417ad"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "c56d5c42c0f3",
+"x": "dd6008b6921b"
+}
+]
+},
+{
+"name": "الحاسوب 1",
+"nameEn": "Computer I",
+"code": "MHE00005",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "34e38dba-0cd1-597c-8111-d37c31cbf6bb",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuze2szs4kym&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Computer Systems: Hardware Architecture, Software Layers, and System Operations",
+"k": "theoretical",
+"id": "80401408a7ab",
+"x": "58cbf915cb47"
+},
+{
+"w": "1",
+"t": "Identify and analyze the architecture, internal components, and performance characteristics of modern computers.",
+"k": "practical",
+"id": "e65c73589a1d",
+"x": "4f38e58ed8a1"
+},
+{
+"w": "2",
+"t": "Computer Generations, Modern Computing Technologies, and Computer Classification",
+"k": "theoretical",
+"id": "1dc7a7a6ef5d",
+"x": "db9113459c57"
+},
+{
+"w": "2",
+"t": "Install, configure, and manage Windows operating systems and understand operating system architecture.",
+"k": "practical",
+"id": "2e86fdc077e0",
+"x": "14ecca52db28"
+},
+{
+"w": "3",
+"t": "Perform basic Linux administration tasks using graphical interfaces and command-line tools.",
+"k": "practical",
+"id": "13d4c390ca95",
+"x": "4ab4e1587d46"
+},
+{
+"w": "3",
+"t": "Exploring Internal Computer Components: CPU, Motherboard, RAM, GPU, and Storage Devices",
+"k": "theoretical",
+"id": "25d886e48b98",
+"x": "5fdcd0586ade"
+},
+{
+"w": "4",
+"t": "Understand computer networking principles and perform basic network configuration and troubleshooting.",
+"k": "practical",
+"id": "70a66c1cfe07",
+"x": "83cc2c02b1e0"
+},
+{
+"w": "4",
+"t": "Understanding CPU Architecture, Processing Cores, Cache Memory, and System Performance",
+"k": "theoretical",
+"id": "db3a9f4b60b1",
+"x": "a33a48dc6926"
+},
+{
+"w": "5",
+"t": "Apply fundamental cybersecurity practices to protect operating systems, networks, and digital information.",
+"k": "practical",
+"id": "3dd20d435cc2",
+"x": "12f6e3c1a287"
+},
+{
+"w": "5",
+"t": "Computer Memory and Storage: RAM, ROM, SSD, HDD, and File Storage Mechanisms",
+"k": "theoretical",
+"id": "d205197f8c04",
+"x": "018f9a0aea96"
+},
+{
+"w": "6",
+"t": "BIOS, UEFI, Boot Process, and Computer Startup Configuration",
+"k": "theoretical",
+"id": "1330d0502d4c",
+"x": "678f06df92cf"
+},
+{
+"w": "6",
+"t": "Understand artificial intelligence principles and implement introductory machine learning applications.",
+"k": "practical",
+"id": "2fbe4ece63d9",
+"x": "a96381dc06d1"
+},
+{
+"w": "7",
+"t": "Creating, Renaming, Copying, Moving, and Deleting Files and Folders",
+"k": "theoretical",
+"id": "37a4b4fb78ab",
+"x": "117fa3fb3e84"
+},
+{
+"w": "7",
+"t": "Explore emerging computing technologies and integrate fundamental computing knowledge into practical projects.",
+"k": "practical",
+"id": "5afae31c1f20",
+"x": "fa76f6137338"
+},
+{
+"w": "8",
+"t": "Configuring Windows Settings, User Accounts, Passwords, and Access Permissions",
+"k": "practical",
+"id": "1b4c137eebb1",
+"x": "b3cf13869ff2"
+},
+{
+"w": "8",
+"t": "Introduction to Operating Systems: Architecture, Kernel, System Calls, and Core Functions",
+"k": "theoretical",
+"id": "77ea2742c331",
+"x": "d2301bb99e51"
+},
+{
+"w": "9",
+"t": "Managing Windows Processes, Startup Applications, Services, and System Resources",
+"k": "practical",
+"id": "125cacc7262a",
+"x": "c4e3b8c2cfa5"
+},
+{
+"w": "9",
+"t": "Installing and Configuring Windows Operating Systems Using Virtual Machines",
+"k": "theoretical",
+"id": "e01cbe6adb6b",
+"x": "76c0c6258830"
+},
+{
+"w": "10",
+"t": "Performing Disk Partitioning, Formatting, and File System Management",
+"k": "practical",
+"id": "433b560ae39b",
+"x": "0d23294af537"
+},
+{
+"w": "10",
+"t": "Windows System Administration: User Accounts, Permissions, Services, and System Settings",
+"k": "theoretical",
+"id": "c7724b9632f6",
+"x": "65d2df2bb58e"
+},
+{
+"w": "11",
+"t": "File Systems and Disk Management: NTFS, FAT32, exFAT, Partitions, and Storage Management",
+"k": "theoretical",
+"id": "97b562def7d7",
+"x": "a443ec047082"
+},
+{
+"w": "11",
+"t": "Using Windows Command Prompt: DIR, CD, MD, COPY, MOVE, DEL, and TASKLIST",
+"k": "practical",
+"id": "b6b490a08083",
+"x": "348b88e7f130"
+},
+{
+"w": "12",
+"t": "Introduction to Linux: Installing Ubuntu, Exploring the Desktop, and Understanding Linux Architecture",
+"k": "theoretical",
+"id": "31f377767a61",
+"x": "494d303b53ed"
+},
+{
+"w": "12",
+"t": "Installing Ubuntu Linux in a Virtual Machine",
+"k": "practical",
+"id": "8bb6d88c0193",
+"x": "0127cdfe97ff"
+},
+{
+"w": "13",
+"t": "Linux Terminal: Basic Commands, Directory Navigation, File Operations, and Permissions",
+"k": "theoretical",
+"id": "4b6703a71af8",
+"x": "7f770a623049"
+},
+{
+"w": "13",
+"t": "Practicing Linux Terminal Commands: pwd, ls, cd, mkdir, cp, mv, rm, and cat",
+"k": "practical",
+"id": "7cdad2cd993b",
+"x": "828fb79aeeb1"
+},
+{
+"w": "14",
+"t": "Managing Linux Users, File Permissions, Processes, and Software Packages",
+"k": "practical",
+"id": "9b8346d8e769",
+"x": "f45e09540ea1"
+},
+{
+"w": "14",
+"t": "Linux System Administration: Process Management, Package Installation, and System Monitoring",
+"k": "theoretical",
+"id": "def7ad98948f",
+"x": "3aa0e9859da8"
+},
+{
+"w": "15",
+"t": "Practical Examination: Windows Installation, Linux Commands, and Operating System Management",
+"k": "practical",
+"id": "371e6a143a3f",
+"x": "495a69f9823d"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "fd8c9c29a351",
+"x": "594867340c1c"
+},
+{
+"w": "16",
+"t": "Practical Assessment: Installing, Configuring, and Managing Windows and Linux Environments",
+"k": "theoretical",
+"id": "1d118d3711df",
+"x": "25a58266e0e1"
+},
+{
+"w": "16",
+"t": "Identifying Network Devices and Building a Simple Local Area Network Using Cisco Packet Tracer",
+"k": "practical",
+"id": "d253a906ab50",
+"x": "1c7946e4afe0"
+},
+{
+"w": "17",
+"t": "Configuring IP Addresses, Subnet Masks, Default Gateways, and DNS Settings",
+"k": "practical",
+"id": "068f56958919",
+"x": "18b2d0925b1f"
+},
+{
+"w": "17",
+"t": "Introduction to Computer Networks: Network Devices, Topologies, LAN, WAN, and Internet Architecture",
+"k": "theoretical",
+"id": "0ba51cb66ff9",
+"x": "dba668c030c6"
+},
+{
+"w": "18",
+"t": "Applying data validation, correcting formula errors and creating charts and graphs.",
+"k": "practical",
+"id": "593600fe39ee",
+"x": "0e63ca483161"
+},
+{
+"w": "18",
+"t": "Network Configuration: IP Addresses, Subnet Masks, DNS, DHCP, and Default Gateways",
+"k": "theoretical",
+"id": "8b7446d2fac6",
+"x": "fe93d55b487e"
+},
+{
+"w": "19",
+"t": "Introduction to Microsoft PowerPoint; creating slides and selecting slide layouts.",
+"k": "practical",
+"id": "3c12b7d3725a",
+"x": "21b31c05f0f1"
+},
+{
+"w": "19",
+"t": "Network Troubleshooting: Using Ping, Traceroute, IPConfig, and Basic Network Diagnostic Tools",
+"k": "theoretical",
+"id": "ca60150aa489",
+"x": "1669fc460945"
+},
+{
+"w": "20",
+"t": "Adding speaker notes, hyperlinks, action buttons and slide timings.",
+"k": "practical",
+"id": "110bcf063d6c",
+"x": "218e1f22345a"
+},
+{
+"w": "20",
+"t": "Introduction to Cybersecurity: Threats, Malware, Phishing, and Computer Security Principles",
+"k": "theoretical",
+"id": "a24eca6486b7",
+"x": "b6407a940d1f"
+},
+{
+"w": "21",
+"t": "Operating System Security: Firewalls, Antivirus Tools, User Permissions, and Software Updates",
+"k": "theoretical",
+"id": "45e040845e1c",
+"x": "80a51136970d"
+},
+{
+"w": "22",
+"t": "Data Protection: Encryption Fundamentals, Password Security, Backup, and Recovery Methods",
+"k": "theoretical",
+"id": "72bbdc9f8757",
+"x": "ec369fb0cd57"
+},
+{
+"w": "23",
+"t": "Introduction to Artificial Intelligence: AI Concepts, Categories, Applications, and Intelligent Systems",
+"k": "theoretical",
+"id": "9093f56b68d2",
+"x": "f353c7d73be1"
+},
+{
+"w": "24",
+"t": "Machine Learning Fundamentals: Supervised, Unsupervised, and Reinforcement Learning",
+"k": "theoretical",
+"id": "ed323b296cb4",
+"x": "8c5b2d57c36f"
+},
+{
+"w": "25",
+"t": "Understanding AI Models: Artificial Neural Networks, Deep Learning, and Computer Vision",
+"k": "theoretical",
+"id": "f269b8477088",
+"x": "fba1476a0fbe"
+},
+{
+"w": "26",
+"t": "Practical Introduction to Python for AI: Variables, Data Types, Conditions, and Loops",
+"k": "theoretical",
+"id": "18e26d3a0e78",
+"x": "6347a79dd373"
+},
+{
+"w": "27",
+"t": "AI Development Environments: Python, Jupyter Notebook, Google Colab, and Basic AI Libraries",
+"k": "theoretical",
+"id": "9b798d0e28f3",
+"x": "fb7717d4a9fd"
+},
+{
+"w": "28",
+"t": "Practical Machine Learning: Loading Datasets, Training a Classification Model, and Evaluating Results",
+"k": "theoretical",
+"id": "2c32c15cebe0",
+"x": "7163a4c4aba0"
+},
+{
+"w": "29",
+"t": "Generative Artificial Intelligence: Large Language Models, AI Assistants, and Responsible AI Usage",
+"k": "theoretical",
+"id": "5e30688801b9",
+"x": "9f4828979967"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "787db6149681",
+"x": "8c384589345f"
+}
+]
+},
+{
+"name": "Communication skills II",
+"nameEn": "Communication skills II",
+"code": "AHU13124",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "c0539ca0-1668-57af-8063-59f327785738",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvf4llsjadvw&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Unit 1: Let's get started!",
+"k": "theoretical",
+"id": "d0601a093a1c",
+"x": "24c29eff9cc1"
+},
+{
+"w": "1",
+"t": "Introduction to Professional Communication",
+"k": "practical",
+"id": "e470f7420bc7",
+"x": "d1eea33764e9"
+},
+{
+"w": "2",
+"t": "Advanced Academic & Business Email Writing",
+"k": "practical",
+"id": "3a53ee628233",
+"x": "a763a495e9fe"
+},
+{
+"w": "2",
+"t": "Unit 1: Do you want to meet him?",
+"k": "theoretical",
+"id": "eb1e7c991fce",
+"x": "6ef03573def2"
+},
+{
+"w": "3",
+"t": "Intercultural Communication",
+"k": "practical",
+"id": "57db09c98726",
+"x": "3464c9acf1d5"
+},
+{
+"w": "3",
+"t": "Unit 2: Are these your keys?",
+"k": "theoretical",
+"id": "fab8d072b509",
+"x": "9e3c569723af"
+},
+{
+"w": "4",
+"t": "Unit 2: Where are they?",
+"k": "theoretical",
+"id": "8d0709d97876",
+"x": "79cc6fee7cd8"
+},
+{
+"w": "4",
+"t": "Persuasive Communication & Argumentation",
+"k": "practical",
+"id": "9e814e2eff96",
+"x": "1aea8dc085ff"
+},
+{
+"w": "5",
+"t": "Negotiation & Conflict Resolution",
+"k": "practical",
+"id": "e342eadae9b7",
+"x": "3bc4640b7a5b"
+},
+{
+"w": "5",
+"t": "Unit 3: How old are you?",
+"k": "theoretical",
+"id": "e4f579ae1884",
+"x": "d5b282c65182"
+},
+{
+"w": "6",
+"t": "Unit 3: Tell me about your family.",
+"k": "theoretical",
+"id": "8b8d922ba7a8",
+"x": "961010807e74"
+},
+{
+"w": "6",
+"t": "Critical Listening & Critical Thinking",
+"k": "practical",
+"id": "ac2c06ae21f1",
+"x": "357bbdad0d6a"
+},
+{
+"w": "7",
+"t": "Unit 4: What does she look like?",
+"k": "theoretical",
+"id": "e87f21c27bfd",
+"x": "e5ba7da82e45"
+},
+{
+"w": "7",
+"t": "CV & Resume Writing",
+"k": "practical",
+"id": "f62882614e51",
+"x": "7da23146ac8e"
+},
+{
+"w": "8",
+"t": "Professional Job Interview Skills",
+"k": "practical",
+"id": "7b21f64810f3",
+"x": "0f36cebe6664"
+},
+{
+"w": "8",
+"t": "First term exam",
+"k": "theoretical",
+"id": "b316157d3d7a",
+"x": "7d46e2810fec"
+},
+{
+"w": "9",
+"t": "Digital Communication & Netiquette",
+"k": "practical",
+"id": "2ef743114df8",
+"x": "02ef89d67edb"
+},
+{
+"w": "9",
+"t": "Unit 4: Do you like this sweater?",
+"k": "theoretical",
+"id": "a62240b5aac8",
+"x": "4b13fd5e90e4"
+},
+{
+"w": "10",
+"t": "Unit 5: What time is it?",
+"k": "theoretical",
+"id": "1f82fc276e01",
+"x": "32db9cc955de"
+},
+{
+"w": "10",
+"t": "Mid-term Evaluation: Mock Interviews",
+"k": "practical",
+"id": "5f2a0b6ec940",
+"x": "98be3feb5537"
+},
+{
+"w": "11",
+"t": "Unit 5: Are you busy?",
+"k": "theoretical",
+"id": "a849439a8b17",
+"x": "b095cfb6c82e"
+},
+{
+"w": "11",
+"t": "Advanced Public Speaking",
+"k": "practical",
+"id": "d610862d0ca6",
+"x": "fe41a3bf70a2"
+},
+{
+"w": "12",
+"t": "Unit 6: Tell me about yourself.",
+"k": "theoretical",
+"id": "06cb3480da6f",
+"x": "d0380b27a5d6"
+},
+{
+"w": "12",
+"t": "Advanced Body Language & Vocal Variety",
+"k": "practical",
+"id": "40ae83d1e498",
+"x": "38b2c45ae615"
+},
+{
+"w": "13",
+"t": "Introduction to Debating & Logical Fallacies",
+"k": "practical",
+"id": "bec369b3e440",
+"x": "a90dcfabf38d"
+},
+{
+"w": "13",
+"t": "Unit 6: Tell me about your friend.",
+"k": "theoretical",
+"id": "c63523e9f8f3",
+"x": "ef0742de53a3"
+},
+{
+"w": "14",
+"t": "Classroom Debates - Session 1",
+"k": "practical",
+"id": "2f5cfbf77c0d",
+"x": "662f03e19a43"
+},
+{
+"w": "14",
+"t": "Unit 7: I love tennis!",
+"k": "theoretical",
+"id": "ee473b3c49ef",
+"x": "443a35e2756a"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "0b130af17509",
+"x": "7f74cc0c1ea5"
+},
+{
+"w": "15",
+"t": "Communication for Leadership & Team Management",
+"k": "practical",
+"id": "a7cb16996e1d",
+"x": "88fb08e0c44a"
+},
+{
+"w": "16",
+"t": "Unit 7: How was your weekend?",
+"k": "theoretical",
+"id": "191e8e508689",
+"x": "70f57ff3d1d2"
+},
+{
+"w": "16",
+"t": "Giving & Receiving Constructive Feedback",
+"k": "practical",
+"id": "4053b28e75c8",
+"x": "600be8520f4d"
+},
+{
+"w": "17",
+"t": "Elevator Pitch & Summarizing Skills",
+"k": "practical",
+"id": "405820f21990",
+"x": "1418c28c8ef1"
+},
+{
+"w": "17",
+"t": "Unit 7: How was your weekend?",
+"k": "theoretical",
+"id": "e1de30f14631",
+"x": "1354df837fc3"
+},
+{
+"w": "18",
+"t": "Preparing Academic Research Presentations",
+"k": "practical",
+"id": "34f3d5556af2",
+"x": "8001f2d870e2"
+},
+{
+"w": "18",
+"t": "Unit 8: What do you have for breakfast?",
+"k": "theoretical",
+"id": "68d36a5ddcf8",
+"x": "7dc301e3cb78"
+},
+{
+"w": "19",
+"t": "Unit 8: Are you hungry?",
+"k": "theoretical",
+"id": "1aafee85e924",
+"x": "c3536d854b43"
+},
+{
+"w": "19",
+"t": "Final Presentations - Part 1",
+"k": "practical",
+"id": "a6f206641738",
+"x": "95b44f71547c"
+},
+{
+"w": "20",
+"t": "Unit 9: You are really creative.",
+"k": "theoretical",
+"id": "7a0a11e15485",
+"x": "24afb88a94a5"
+},
+{
+"w": "20",
+"t": "Final Evaluation & Wrap-up",
+"k": "practical",
+"id": "dbf6003e70ea",
+"x": "6c939b3c0811"
+},
+{
+"w": "21",
+"t": "Unit 9: Can you play the guitar?",
+"k": "theoretical",
+"id": "ffe3796a6d95",
+"x": "66dacbb34452"
+},
+{
+"w": "22",
+"t": "Unit 10: Let's have coffee.",
+"k": "theoretical",
+"id": "d4918f7a082d",
+"x": "f4454be310df"
+},
+{
+"w": "23",
+"t": "Unit 10: How do I get there?",
+"k": "theoretical",
+"id": "57b718dc596b",
+"x": "1de7f76792fb"
+},
+{
+"w": "24",
+"t": "Unit 11: Could you lend me $20?",
+"k": "theoretical",
+"id": "a52e1fd41cac",
+"x": "cec0883532fe"
+},
+{
+"w": "25",
+"t": "Unit 11: Let's have a party!",
+"k": "theoretical",
+"id": "95b0e5415036",
+"x": "abd37353751b"
+},
+{
+"w": "26",
+"t": "Unit 12: How was your year?",
+"k": "theoretical",
+"id": "2d5a98c10fb0",
+"x": "7fd8bf2a5d86"
+},
+{
+"w": "27",
+"t": "Unit 12: What are your plans?",
+"k": "theoretical",
+"id": "3ae7340470b9",
+"x": "c038c1a7bded"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "24ac0b156060",
+"x": "a0477f1b715a"
+}
+]
+},
+{
+"name": "Phonology",
+"nameEn": "Phonology",
+"code": "AHU13123",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "736bc099-3101-5943-9f9f-14223f87f4dc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvhr03i8wd9d&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the Phonology Lab: Speech Sounds and Basic Phonological Concepts",
+"k": "practical",
+"id": "20e95609098b",
+"x": "d6c21146dcf9"
+},
+{
+"w": "1",
+"t": "Introduction to Phonology: Definition, Scope, and Basic Concepts",
+"k": "theoretical",
+"id": "828a6ff19c72",
+"x": "11f346f7a85e"
+},
+{
+"w": "2",
+"t": "Identification and Classification of English Consonants and Vowels",
+"k": "practical",
+"id": "1b0af06ee470",
+"x": "258ace776b4c"
+},
+{
+"w": "2",
+"t": "Phonetics and Phonology: Differences and Relationships",
+"k": "theoretical",
+"id": "268133638e9b",
+"x": "b717194c4127"
+},
+{
+"w": "3",
+"t": "Practical Exercises on English Consonant and Vowel Sounds",
+"k": "practical",
+"id": "686669c3eb92",
+"x": "8a25741fa13a"
+},
+{
+"w": "3",
+"t": "The English Sound System: Overview of Consonants and Vowels",
+"k": "theoretical",
+"id": "a538b3ba6d4c",
+"x": "bc28b5d77184"
+},
+{
+"w": "4",
+"t": "Phonemes and Allophones: Identification and Practice",
+"k": "practical",
+"id": "10391550deab",
+"x": "6a60cc6d078e"
+},
+{
+"w": "4",
+"t": "Phonemes and Allophones",
+"k": "theoretical",
+"id": "c4d63432f09f",
+"x": "38d72cef266d"
+},
+{
+"w": "5",
+"t": "Minimal Pairs and Phonemic Contrasts",
+"k": "practical",
+"id": "5cab4beb1313",
+"x": "2d8656c26639"
+},
+{
+"w": "5",
+"t": "Phonemic Distribution: Contrastive and Complementary Distribution",
+"k": "theoretical",
+"id": "f8a53d1e514c",
+"x": "c4ea24302659"
+},
+{
+"w": "6",
+"t": "Minimal Pairs and Phonemic Contrasts",
+"k": "theoretical",
+"id": "557303bc83a2",
+"x": "789e892ee2ac"
+},
+{
+"w": "6",
+"t": "Introduction to the International Phonetic Alphabet (IPA)",
+"k": "practical",
+"id": "a60f9d2da8cc",
+"x": "04921ffb9223"
+},
+{
+"w": "7",
+"t": "Practical IPA Transcription of English Words",
+"k": "practical",
+"id": "6117a8942613",
+"x": "19d3a8d75fb2"
+},
+{
+"w": "7",
+"t": "The International Phonetic Alphabet (IPA) and Phonological Transcription",
+"k": "theoretical",
+"id": "bbc32c2004bb",
+"x": "7d89afdd846a"
+},
+{
+"w": "8",
+"t": "Distinctive Features of English Speech Sounds",
+"k": "theoretical",
+"id": "162da55138e3",
+"x": "e24fe2dab9df"
+},
+{
+"w": "8",
+"t": "Transcription of Simple English Phrases and Utterances",
+"k": "practical",
+"id": "7edbfd25632d",
+"x": "5ab0d5297c42"
+},
+{
+"w": "9",
+"t": "Phonological Rules and Sound Representations",
+"k": "theoretical",
+"id": "e60d946d0d89",
+"x": "b0597e536b29"
+},
+{
+"w": "9",
+"t": "Distinctive Features of English Speech Sounds",
+"k": "practical",
+"id": "ea6b6950e346",
+"x": "22ce76008235"
+},
+{
+"w": "10",
+"t": "Syllable Structure: Onset, Nucleus, and Coda",
+"k": "theoretical",
+"id": "9b76b745e2dc",
+"x": "1426282b060e"
+},
+{
+"w": "10",
+"t": "Syllable Structure: Identifying Onsets, Nuclei, and Codas",
+"k": "practical",
+"id": "d065b5a32283",
+"x": "c78da3c0dbfe"
+},
+{
+"w": "11",
+"t": "Syllabification and Consonant Clusters",
+"k": "theoretical",
+"id": "3da8bfef9335",
+"x": "c9b1ae8661e8"
+},
+{
+"w": "11",
+"t": "Syllabification and Analysis of Consonant Clusters",
+"k": "practical",
+"id": "d0c06a8de644",
+"x": "bcb57147f2b7"
+},
+{
+"w": "12",
+"t": "Phonotactics and Constraints on Sound Sequences",
+"k": "theoretical",
+"id": "61e93d6b0c88",
+"x": "00fe1138be5b"
+},
+{
+"w": "12",
+"t": "Phonological Processes: Assimilation, Elision, and Insertion",
+"k": "practical",
+"id": "68bdebbbdb10",
+"x": "0a9079328a1f"
+},
+{
+"w": "13",
+"t": "Phonological Processes: Assimilation",
+"k": "theoretical",
+"id": "7e1a5fde76d2",
+"x": "dbd086c7c977"
+},
+{
+"w": "13",
+"t": "Identification and Practice of Word Stress Patterns",
+"k": "practical",
+"id": "9a01602fc225",
+"x": "9fffb0f9dbe5"
+},
+{
+"w": "14",
+"t": "Sentence Stress and Prominence in Spoken English",
+"k": "practical",
+"id": "78a9b072b456",
+"x": "1db22c29ba77"
+},
+{
+"w": "14",
+"t": "Phonological Processes: Assimilation",
+"k": "theoretical",
+"id": "b7272b973832",
+"x": "7e273beb9a47"
+},
+{
+"w": "15",
+"t": "Mid-Year Practical Assessment and Review",
+"k": "practical",
+"id": "244c06eb632d",
+"x": "c27b2dd7e1b4"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "82b8a25f0158",
+"x": "dbbbb03bf9f6"
+},
+{
+"w": "16",
+"t": "Practical Exercises on Word Stress and Stress Placement",
+"k": "practical",
+"id": "e426a5ed1aa0",
+"x": "97c8c1efea10"
+},
+{
+"w": "17",
+"t": "Listening Exercises on English Rhythm",
+"k": "practical",
+"id": "0e4d21c245c7",
+"x": "5dfb485083a3"
+},
+{
+"w": "17",
+"t": "Word Stress: Patterns and Placement",
+"k": "theoretical",
+"id": "7c7539f96d1a",
+"x": "4e8fcd62e397"
+},
+{
+"w": "18",
+"t": "Identification and Practice of Intonation Patterns",
+"k": "practical",
+"id": "07aed619b4df",
+"x": "c8df0c0c869d"
+},
+{
+"w": "18",
+"t": "Stress in Simple and Complex Words",
+"k": "theoretical",
+"id": "3c6bf9212017",
+"x": "ea7b938c108d"
+},
+{
+"w": "19",
+"t": "Sentence Stress and Prominence",
+"k": "theoretical",
+"id": "3d926b7a0369",
+"x": "f7657120260d"
+},
+{
+"w": "19",
+"t": "Connected Speech: Linking and Sound Modification",
+"k": "practical",
+"id": "bf3d40f87109",
+"x": "714b9e4d298e"
+},
+{
+"w": "20",
+"t": "Rhythm in English Speech",
+"k": "theoretical",
+"id": "0e8fc0140ed7",
+"x": "433dcc609502"
+},
+{
+"w": "20",
+"t": "Integrated Phonological Analysis: Transcription, Syllables, Stress, and Intonation",
+"k": "practical",
+"id": "51430dce7679",
+"x": "f1f6d5599ba0"
+},
+{
+"w": "21",
+"t": "Intonation: Basic Patterns and Functions",
+"k": "theoretical",
+"id": "905ebdffa62e",
+"x": "40f1f360e645"
+},
+{
+"w": "22",
+"t": "Intonation and Meaning in Spoken English",
+"k": "theoretical",
+"id": "5749401adb73",
+"x": "fa48f5e4fe9f"
+},
+{
+"w": "23",
+"t": "Connected Speech: Linking and Sound Modification",
+"k": "theoretical",
+"id": "d71d5caede97",
+"x": "fe1a69574e73"
+},
+{
+"w": "24",
+"t": "Practical IPA Transcription and Sound Analysis",
+"k": "theoretical",
+"id": "547a30771933",
+"x": "ea3d452633b2"
+},
+{
+"w": "25",
+"t": "Phonological Analysis of Minimal Pairs and Sound Patterns",
+"k": "theoretical",
+"id": "0d46823fe41f",
+"x": "3cc4a7565115"
+},
+{
+"w": "26",
+"t": "Comparative Analysis of English Consonants and Vowels",
+"k": "theoretical",
+"id": "acdd6a466bcf",
+"x": "80c6750de6fa"
+},
+{
+"w": "27",
+"t": "Phonological Rules: Identification and Application",
+"k": "theoretical",
+"id": "52cbe275df73",
+"x": "5bfd27aa5180"
+},
+{
+"w": "28",
+"t": "Integrated Analysis of Syllables, Stress, and Intonation",
+"k": "theoretical",
+"id": "9709078960ad",
+"x": "c827f3356d2d"
+},
+{
+"w": "29",
+"t": "Practical Phonological Exercises and Student Presentations",
+"k": "theoretical",
+"id": "7927d293e2b9",
+"x": "6877076022db"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "11ba17f79ec2",
+"x": "d1abab0eab89"
+}
+]
+},
+{
+"name": "الحاسوب 2",
+"nameEn": "Computer II",
+"code": "MHE00015",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "3a8be1f9-d3fc-5a80-a8bf-f0b8d7873db3",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuze772p22r1&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Security and Networking: What is a network? Types of networks. Basic network components.",
+"k": "theoretical",
+"id": "a6595c7e8ed2",
+"x": "11468a88243c"
+},
+{
+"w": "1",
+"t": "Introduction to the Computer Laboratory and Basic Computer Operation",
+"k": "practical",
+"id": "d1dc4600783b",
+"x": "ba9248b3fc3d"
+},
+{
+"w": "2",
+"t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
+"k": "theoretical",
+"id": "2f663b32382a",
+"x": "29f7c173670f"
+},
+{
+"w": "2",
+"t": "Identifying Computer Hardware Components and Their Functions",
+"k": "practical",
+"id": "7d2526fda058",
+"x": "39b2f472ad5a"
+},
+{
+"w": "3",
+"t": "E-Commerce: Concepts of Electronic banking services. This includes online banking, ATM and debit card services, Phone banking, SMS banking, electronic alert, Mobile banking",
+"k": "theoretical",
+"id": "6793307e891c",
+"x": "c0396201058d"
+},
+{
+"w": "3",
+"t": "Connecting Input and Output Devices to a Computer",
+"k": "practical",
+"id": "b30cd49e1bd8",
+"x": "6da844d130fd"
+},
+{
+"w": "4",
+"t": "Practicing Computer Startup, Shutdown, and Restart Procedures",
+"k": "practical",
+"id": "465db6bcfba0",
+"x": "a76755f46939"
+},
+{
+"w": "4",
+"t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter.",
+"k": "theoretical",
+"id": "a162eb5e0713",
+"x": "85858f79ff0c"
+},
+{
+"w": "5",
+"t": "Computer Troubleshooting (Cont.): Basic troubleshooting techniques and tools for diagnosing and resolving issues.",
+"k": "theoretical",
+"id": "40e07a3890f8",
+"x": "052717fcb1ae"
+},
+{
+"w": "5",
+"t": "Exploring the Windows Desktop, Taskbar, and Start Menu",
+"k": "practical",
+"id": "8259d6e9c579",
+"x": "aa6c80c9595e"
+},
+{
+"w": "6",
+"t": "Introduction to AI: Definition of AI, History of AI, AI Techniques and Approaches.",
+"k": "theoretical",
+"id": "a9aefa028b89",
+"x": "3a3eaa67d9ff"
+},
+{
+"w": "6",
+"t": "Using Windows Settings and Personalizing the Desktop",
+"k": "practical",
+"id": "ca317e91740c",
+"x": "a366f7a2d05f"
+},
+{
+"w": "7",
+"t": "Creating, Renaming, Copying, Moving, and Deleting Files and Folders",
+"k": "practical",
+"id": "83f898927156",
+"x": "360c4dd4c90e"
+},
+{
+"w": "7",
+"t": "Central Processing Unit (CPU): Components and Functions",
+"k": "theoretical",
+"id": "c6f16712e13d",
+"x": "4e93d3e4b685"
+},
+{
+"w": "8",
+"t": "Computer Memory: RAM, ROM, Cache Memory, and Their Differences",
+"k": "theoretical",
+"id": "8ff75a883eb5",
+"x": "dca6cd644e93"
+},
+{
+"w": "8",
+"t": "Managing Files Using File Explorer and USB Storage Devices",
+"k": "practical",
+"id": "a241420b6c39",
+"x": "8b7c0339d285"
+},
+{
+"w": "9",
+"t": "Introduction to Microsoft Word and Exploring Its Interface",
+"k": "practical",
+"id": "6631b640eaeb",
+"x": "21b79a18d2ce"
+},
+{
+"w": "9",
+"t": "Storage Devices: HDD, SSD, USB Flash Drive, and Optical Discs",
+"k": "theoretical",
+"id": "ff32788dff99",
+"x": "63e31c9024a3"
+},
+{
+"w": "10",
+"t": "Motherboard, Power Supply, and Internal Computer Components",
+"k": "theoretical",
+"id": "458e5a57dc7e",
+"x": "46d8b2fc4938"
+},
+{
+"w": "10",
+"t": "Creating, Editing, Saving, and Opening Word Documents",
+"k": "practical",
+"id": "8f365569a324",
+"x": "b981f888a514"
+},
+{
+"w": "11",
+"t": "Computer Software: System Software and Application Software",
+"k": "theoretical",
+"id": "3322aae98236",
+"x": "3d28a5dda1a5"
+},
+{
+"w": "11",
+"t": "Formatting Text, Paragraphs, Fonts, and Page Layout in Word",
+"k": "practical",
+"id": "c6121eee3701",
+"x": "590f8656c591"
+},
+{
+"w": "12",
+"t": "Windows Operating System: Desktop, Taskbar, Start Menu, and Settings",
+"k": "theoretical",
+"id": "5556733d8cc4",
+"x": "533107e273a5"
+},
+{
+"w": "12",
+"t": "Inserting and Formatting Tables, Pictures, and Shapes in Word",
+"k": "practical",
+"id": "dd381a1c2de1",
+"x": "9f01c91d6e8e"
+},
+{
+"w": "13",
+"t": "Using Headers, Footers, Page Numbers, and Printing Options",
+"k": "practical",
+"id": "176f000a0579",
+"x": "b79e2008768f"
+},
+{
+"w": "13",
+"t": "Comprehensive review and integrated applications",
+"k": "theoretical",
+"id": "7379073d4cb1",
+"x": "9efdeea53f85"
+},
+{
+"w": "14",
+"t": "Creating a Complete Formatted Document and Exporting It to PDF",
+"k": "practical",
+"id": "54291bf18f33",
+"x": "cc0279c95d43"
+},
+{
+"w": "14",
+"t": "Comprehensive review and integrated applications",
+"k": "theoretical",
+"id": "666f38dd43e2",
+"x": "33cde64d95ae"
+},
+{
+"w": "15",
+"t": "First Semester Practical Review and Laboratory Assessment",
+"k": "practical",
+"id": "88f9f3ff0467",
+"x": "0b6659e82cae"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "a059fa9cc9b8",
+"x": "7eac7425ead7"
+},
+{
+"w": "16",
+"t": "Introduction to Microsoft Word: Interface, Tools, and Basic Functions",
+"k": "theoretical",
+"id": "0c5d62102472",
+"x": "15a4f6a1c212"
+},
+{
+"w": "16",
+"t": "Introduction to Microsoft Excel and Exploring the Worksheet Interface,Entering, Editing, and Formatting Data in Excel Worksheets",
+"k": "practical",
+"id": "fe0ede7e7091",
+"x": "e69f889bbe36"
+},
+{
+"w": "17",
+"t": "Microsoft Word: Creating, Editing, Saving, and Formatting Documents",
+"k": "theoretical",
+"id": "66a12d139929",
+"x": "82ef1eb805ea"
+},
+{
+"w": "17",
+"t": "Working with Cells, Rows, Columns, and Multiple Worksheets , Applying Basic Mathematical Formulas in Excel",
+"k": "practical",
+"id": "d7e728543d17",
+"x": "4d2f81691b43"
+},
+{
+"w": "18",
+"t": "Using Excel Functions: SUM, AVERAGE, MAX, MIN, and COUNT",
+"k": "practical",
+"id": "24925e7db76a",
+"x": "50645fd52c15"
+},
+{
+"w": "18",
+"t": "Microsoft Word: Tables, Pictures, Page Layout, and Printing",
+"k": "theoretical",
+"id": "f20be7c6efe4",
+"x": "a4d53f18336c"
+},
+{
+"w": "19",
+"t": "Sorting, Filtering, Printing, and Exporting Excel Worksheets to PDF",
+"k": "practical",
+"id": "17711a5ffca7",
+"x": "480b0cb19694"
+},
+{
+"w": "19",
+"t": "Introduction to Microsoft Excel: Worksheets, Cells, Rows, and Columns",
+"k": "theoretical",
+"id": "8616304ea0db",
+"x": "baaa4688065d"
+},
+{
+"w": "20",
+"t": "Microsoft Excel: Data Entry, Formatting, and Basic Formulas",
+"k": "theoretical",
+"id": "84ab655ae83d",
+"x": "5b6354239f3c"
+},
+{
+"w": "20",
+"t": "Creating and Formatting Charts and Tables in Excel",
+"k": "practical",
+"id": "ff339c7f988b",
+"x": "a7379bca2b04"
+},
+{
+"w": "21",
+"t": "Microsoft Excel: Functions (SUM, AVERAGE, MAX, MIN, COUNT) and Charts",
+"k": "theoretical",
+"id": "e2625224770d",
+"x": "21103beed48a"
+},
+{
+"w": "22",
+"t": "Introduction to Microsoft PowerPoint: Creating and Designing Presentations",
+"k": "theoretical",
+"id": "3de5c781e440",
+"x": "c052fce5a9f7"
+},
+{
+"w": "23",
+"t": "PowerPoint: Inserting Images, Tables, Transitions, and Animations",
+"k": "theoretical",
+"id": "15a58733d0a0",
+"x": "b438d4f5a918"
+},
+{
+"w": "24",
+"t": "Computer Networks: Definition, Components, and Network Types (LAN, MAN, WAN)",
+"k": "theoretical",
+"id": "7d7593c534df",
+"x": "24c6562e65e4"
+},
+{
+"w": "25",
+"t": "Internet Fundamentals: Web Browsers, Search Engines, and Online Services",
+"k": "theoretical",
+"id": "cfd21ab666a8",
+"x": "1058eb8025bb"
+},
+{
+"w": "26",
+"t": "Email Fundamentals: Creating, Sending, Receiving, and Managing Emails",
+"k": "theoretical",
+"id": "68ca3a71e7a1",
+"x": "7b2df9fd4adf"
+},
+{
+"w": "27",
+"t": "Computer Security: Viruses, Malware, Antivirus Software, and Data Protection",
+"k": "theoretical",
+"id": "5645f1d50c88",
+"x": "d42e9a5ef657"
+},
+{
+"w": "28",
+"t": "Introduction to Artificial Intelligence: Concepts, Types, and Applications",
+"k": "theoretical",
+"id": "f828c183f0f2",
+"x": "c275d5a9550c"
+},
+{
+"w": "29",
+"t": "Emerging Technologies: Cloud Computing, Internet of Things (IoT), and Smart Devices",
+"k": "theoretical",
+"id": "faac91066556",
+"x": "3a0c72c63a05"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "3d3f0a3a1d10",
+"x": "2e0b78d039af"
+}
+]
+}
+]
+}

@@ -1,0 +1,2791 @@
+{
+"id": "6eddb45437",
+"alias": [
+"724099e5b9"
+],
+"university": "كلية الحدباء الجامعة",
+"college": "College of Computer Science",
+"department": "Department of Computer Science",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Logic Circuits Design",
+"nameEn": "Logic Circuits Design",
+"code": "AHU20102",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "d4ddb396-3ec8-572b-b05d-a96ee7aa41f5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzazfngkone&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Basic Logic Gates",
+"k": "practical",
+"id": "ae1baa730f47",
+"x": "afb318476955"
+},
+{
+"w": "1",
+"t": "Numbering Systems",
+"k": "theoretical",
+"id": "b2bd151bf8c0",
+"x": "1b9b6ab5cf20"
+},
+{
+"w": "2",
+"t": "Arithmetic Operations",
+"k": "theoretical",
+"id": "75ad187ff7af",
+"x": "3442b0225693"
+},
+{
+"w": "2",
+"t": "Universal Logic Gates and the Implementation of Boolean Expressions",
+"k": "practical",
+"id": "fc2e5062b6bf",
+"x": "c62c2295ce4a"
+},
+{
+"w": "3",
+"t": "BCD and Excess 3 Code",
+"k": "theoretical",
+"id": "92d208f1d981",
+"x": "b199263bd5c9"
+},
+{
+"w": "3",
+"t": "Combinational Circuits – Adders & Subtractors",
+"k": "practical",
+"id": "b0a2709241d9",
+"x": "4ea3b48bb5f5"
+},
+{
+"w": "4",
+"t": "7-Segment Display",
+"k": "practical",
+"id": "72dd24cf162e",
+"x": "ebf94e6e442c"
+},
+{
+"w": "4",
+"t": "Logic Gates",
+"k": "theoretical",
+"id": "d47837266571",
+"x": "a718044685ef"
+},
+{
+"w": "5",
+"t": "Simplification and Boolean Functions",
+"k": "theoretical",
+"id": "1c8615a83121",
+"x": "2e3d7dfdb5d5"
+},
+{
+"w": "5",
+"t": "Multiplexer & Demultiplexer",
+"k": "practical",
+"id": "eada3b67d920",
+"x": "d103536fe6e8"
+},
+{
+"w": "6",
+"t": "Karnauph Map",
+"k": "theoretical",
+"id": "2c81f813f59d",
+"x": "42c64c63f4fe"
+},
+{
+"w": "6",
+"t": "Comparators & Decoders",
+"k": "practical",
+"id": "31dbc3f3c235",
+"x": "e5ecff75a5c1"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "a8a22f3f8d2a",
+"x": "0005fc7dd415"
+},
+{
+"w": "7",
+"t": "Evaluate students' practical understanding",
+"k": "practical",
+"id": "aaf1fd144202",
+"x": "4fd0128eaa76"
+},
+{
+"w": "8",
+"t": "Digital Circuit Design",
+"k": "theoretical",
+"id": "9e8c70e62fdc",
+"x": "68b02e0e9e81"
+},
+{
+"w": "8",
+"t": "Shift Registers",
+"k": "practical",
+"id": "bb669794389e",
+"x": "7b37bbf6edeb"
+},
+{
+"w": "9",
+"t": "COUNTERS",
+"k": "practical",
+"id": "a0885dc2096e",
+"x": "c3d2261048b9"
+},
+{
+"w": "9",
+"t": "Combinational Circuits",
+"k": "theoretical",
+"id": "abba1394bbd3",
+"x": "7842678fc8d2"
+},
+{
+"w": "10",
+"t": "Binary Full and Half Adder",
+"k": "theoretical",
+"id": "31936da56825",
+"x": "de056a145a44"
+},
+{
+"w": "10",
+"t": "Final Lab Project",
+"k": "practical",
+"id": "a45692bc2a09",
+"x": "028e72306ece"
+},
+{
+"w": "11",
+"t": "Binary Subtractor",
+"k": "theoretical",
+"id": "1be8e5d75831",
+"x": "ea2d7b00ded6"
+},
+{
+"w": "12",
+"t": "Multiplexer and Demultiplexer",
+"k": "theoretical",
+"id": "cf88b7544812",
+"x": "c3fb2a37bff7"
+},
+{
+"w": "13",
+"t": "Decoder and Encoder",
+"k": "theoretical",
+"id": "340647acfa01",
+"x": "8e024bb03f5d"
+},
+{
+"w": "14",
+"t": "Sequential Circuits",
+"k": "theoretical",
+"id": "d1ffa4ccebed",
+"x": "3a2d7425436e"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "896e21d00d88",
+"x": "c136a1963986"
+}
+]
+},
+{
+"name": "Programming Fundamentals",
+"nameEn": "Programming Fundamentals",
+"code": "AHU20101",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "0933c9ec-b840-5551-b4e5-d86f8976dda3",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx5weomljotp&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Problem Solving and Programming; course overview .",
+"k": "theoretical",
+"id": "4dc7f360d898",
+"x": "c7517a52669a"
+},
+{
+"w": "1",
+"t": "Visual Studio installation",
+"k": "practical",
+"id": "ce2de827596d",
+"x": "6ad2d98ef409"
+},
+{
+"w": "2",
+"t": "Input-process-output model .",
+"k": "theoretical",
+"id": "7ee1da3e7eb3",
+"x": "85868a05cba1"
+},
+{
+"w": "2",
+"t": "Basic printing operations",
+"k": "practical",
+"id": "9b1e91dc8cca",
+"x": "8a5629edb763"
+},
+{
+"w": "3",
+"t": "Transfer flowchart to program",
+"k": "practical",
+"id": "0f6eb8c6559b",
+"x": "52c3ea17c27a"
+},
+{
+"w": "3",
+"t": "Algorithm and flowchart design .",
+"k": "theoretical",
+"id": "b79c5f177590",
+"x": "d69f26a46d4d"
+},
+{
+"w": "4",
+"t": "Writing basic program",
+"k": "practical",
+"id": "47f79c259d98",
+"x": "6e5b97ee8a8d"
+},
+{
+"w": "4",
+"t": "Advanced flowchart and examples .",
+"k": "theoretical",
+"id": "add28f7d159f",
+"x": "16678a5f33ed"
+},
+{
+"w": "5",
+"t": "Program debugging",
+"k": "practical",
+"id": "b7d2a34a40bd",
+"x": "9602a83afae4"
+},
+{
+"w": "5",
+"t": "Software Development Methods .",
+"k": "theoretical",
+"id": "fe289c16e44f",
+"x": "fbb8792c898c"
+},
+{
+"w": "6",
+"t": "Practical programming",
+"k": "practical",
+"id": "3a740ec1dc97",
+"x": "8b09d667efc3"
+},
+{
+"w": "6",
+"t": "Introduction to C# .",
+"k": "theoretical",
+"id": "9ed1a90d1af7",
+"x": "6f0764e611a6"
+},
+{
+"w": "7",
+"t": "..Mid-term Exam .",
+"k": "theoretical",
+"id": "62fccc23448a",
+"x": "decdbd59171b"
+},
+{
+"w": "7",
+"t": "Programming variables in C#",
+"k": "practical",
+"id": "9485e841e940",
+"x": "cb083eb04631"
+},
+{
+"w": "8",
+"t": "Programming operators in C#",
+"k": "practical",
+"id": "17c2dd13d5ec",
+"x": "2ffb75fdd19f"
+},
+{
+"w": "8",
+"t": "C# Variables .",
+"k": "theoretical",
+"id": "7ac4a1341366",
+"x": "af158182bac7"
+},
+{
+"w": "9",
+"t": "Additional examples",
+"k": "practical",
+"id": "caa55f8d454e",
+"x": "946b86d93830"
+},
+{
+"w": "9",
+"t": "Operators in C#.",
+"k": "theoretical",
+"id": "f2872f4e702b",
+"x": "f5a3c445bd4d"
+},
+{
+"w": "10",
+"t": "If statement in C#",
+"k": "theoretical",
+"id": "23c2e65ca86c",
+"x": "50c29b0351d9"
+},
+{
+"w": "10",
+"t": "Programming If statement in C#",
+"k": "practical",
+"id": "ef91174b0e48",
+"x": "011b22d18e03"
+},
+{
+"w": "11",
+"t": "Switch statement in C#",
+"k": "theoretical",
+"id": "082b8195e809",
+"x": "d902df54cc49"
+},
+{
+"w": "12",
+"t": "For loop and nested for loop .",
+"k": "theoretical",
+"id": "d20c4dae57f7",
+"x": "08fef5092b57"
+},
+{
+"w": "13",
+"t": "While and do while loop .",
+"k": "theoretical",
+"id": "cd2a0f381722",
+"x": "35e1f294bf63"
+},
+{
+"w": "14",
+"t": "Operators Precedence .",
+"k": "theoretical",
+"id": "2094007127f1",
+"x": "fc25198a7b70"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "741f59826bc8",
+"x": "1648d84f32a2"
+}
+]
+},
+{
+"name": "System Analysis and Design",
+"nameEn": "System Analysis and Design",
+"code": "AHU20103",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "b754e58d-ab13-5953-a7bb-abf8df62377b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgfgtev2ga6&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Requirements & Use Case Modeling (E-Commerce Order & Checkout System)",
+"k": "practical",
+"id": "2296b75c3481",
+"x": "23580e03826a"
+},
+{
+"w": "1",
+"t": "System Analysis Fundamentals: Introduction, concepts, roles of system analyst.",
+"k": "theoretical",
+"id": "92eb12e2ff42",
+"x": "44dec7d12f39"
+},
+{
+"w": "2",
+"t": "Systems Development Methodologies.",
+"k": "theoretical",
+"id": "c1d3309cdca8",
+"x": "5e9379778bbe"
+},
+{
+"w": "2",
+"t": "Project Scheduling and Feasibility Analysis using Gantt Charts (Hospital Information System)",
+"k": "practical",
+"id": "d197434925da",
+"x": "b1f9ab2b7848"
+},
+{
+"w": "3",
+"t": "System Planning Phase.",
+"k": "theoretical",
+"id": "0fd2465db35a",
+"x": "37fc0f37c449"
+},
+{
+"w": "3",
+"t": "Information Gathering & SRS Documentation (Library Book Reservation System)",
+"k": "practical",
+"id": "7e8551f70781",
+"x": "843a9164bd8b"
+},
+{
+"w": "4",
+"t": "Process Modeling (Data Flow Diagrams - DFD) - ATM Cash Withdratial System",
+"k": "practical",
+"id": "75d510dff02e",
+"x": "e9e27d3064b0"
+},
+{
+"w": "4",
+"t": "Project Management.",
+"k": "theoretical",
+"id": "f1d1c1f7a1fe",
+"x": "74376f430713"
+},
+{
+"w": "5",
+"t": "Information Gathering.",
+"k": "theoretical",
+"id": "43978661b232",
+"x": "8d7eb3c76dc7"
+},
+{
+"w": "5",
+"t": "Data Modeling (Entity-Relationship Diagram - ERD) - Hospital Clinic Reservation System",
+"k": "practical",
+"id": "628426a159c2",
+"x": "38fe6bd64506"
+},
+{
+"w": "6",
+"t": "System Architecture (3-Tier Enterprise Architecture) - E-Banking Loan Application System",
+"k": "practical",
+"id": "652d48307178",
+"x": "9dbc8d69907c"
+},
+{
+"w": "6",
+"t": "Process Modeling and Data Flow Diagramming.",
+"k": "theoretical",
+"id": "9476cabc9d88",
+"x": "6b7a7b6b6162"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "6a9b618d186b",
+"x": "aac9ec23e745"
+},
+{
+"w": "7",
+"t": "UI & Navigation Design (Hospital Appointment System UI)",
+"k": "practical",
+"id": "f919b9e17b61",
+"x": "7aa4e4c3981f"
+},
+{
+"w": "8",
+"t": "Database Schema Design & Relational Storage Setup (Hospital Patient Management Database)",
+"k": "practical",
+"id": "10add3fb3731",
+"x": "aa16f0563ea2"
+},
+{
+"w": "8",
+"t": "Data Modeling.",
+"k": "theoretical",
+"id": "ead053c35524",
+"x": "72ae1ca50fa9"
+},
+{
+"w": "9",
+"t": "Design Phase.",
+"k": "theoretical",
+"id": "c3cb92b382f3",
+"x": "9da2bbd2681f"
+},
+{
+"w": "9",
+"t": "Detailed Program & Class Design (Notification Service Engine)",
+"k": "practical",
+"id": "cf06d529be59",
+"x": "5f85c8baf1d7"
+},
+{
+"w": "10",
+"t": "Prototype Implementation & System Integration (Library Book Loan Prototype)",
+"k": "practical",
+"id": "9258f8ecc02e",
+"x": "37005c07155e"
+},
+{
+"w": "10",
+"t": "Architecture Design.",
+"k": "theoretical",
+"id": "c1ac4ad683f3",
+"x": "48f705b6807e"
+},
+{
+"w": "11",
+"t": "User Interface Design and Navigation Design.",
+"k": "theoretical",
+"id": "284f90724a3e",
+"x": "e147936d455e"
+},
+{
+"w": "12",
+"t": "Data Storage Design.",
+"k": "theoretical",
+"id": "5eb908093849",
+"x": "6681f76afd38"
+},
+{
+"w": "13",
+"t": "Designing Data.",
+"k": "theoretical",
+"id": "7068b0410096",
+"x": "ce0a80d84572"
+},
+{
+"w": "14",
+"t": "Program Design.",
+"k": "theoretical",
+"id": "e992838e6f6c",
+"x": "9c89818eab0f"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f8a322ec185f",
+"x": "ee953d06ab82"
+}
+]
+},
+{
+"name": "Computer",
+"nameEn": "Computer",
+"code": "MHE00005",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "fc43c692-1f5e-5bbe-8cdd-6a31ac21f22e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtewu0q6htm&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
+"k": "practical",
+"id": "46c53611a485",
+"x": "fdb0f9c28e8d"
+},
+{
+"w": "1",
+"t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU.",
+"k": "theoretical",
+"id": "a415b98a09a0",
+"x": "db9d464f117c"
+},
+{
+"w": "2",
+"t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
+"k": "theoretical",
+"id": "01830f18ec3e",
+"x": "51c8396b7f2b"
+},
+{
+"w": "2",
+"t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
+"k": "practical",
+"id": "b752aae2f044",
+"x": "6f7a241194d3"
+},
+{
+"w": "3",
+"t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
+"k": "theoretical",
+"id": "020b247474b9",
+"x": "de13b49a9498"
+},
+{
+"w": "3",
+"t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
+"k": "practical",
+"id": "7eea78d07123",
+"x": "ddc9390cfc83"
+},
+{
+"w": "4",
+"t": "Operating System and Graphical User Interface GUI: Operating System; Basics of Common Operating Systems; The User Interface; Using Mouse Techniques.",
+"k": "theoretical",
+"id": "38018033b9b5",
+"x": "739f63dfa389"
+},
+{
+"w": "4",
+"t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
+"k": "practical",
+"id": "66b969b2c249",
+"x": "bca369474165"
+},
+{
+"w": "5",
+"t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
+"k": "theoretical",
+"id": "8832a3c720da",
+"x": "bf075724a319"
+},
+{
+"w": "5",
+"t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
+"k": "practical",
+"id": "e667bd9ceada",
+"x": "a9017b498360"
+},
+{
+"w": "6",
+"t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
+"k": "theoretical",
+"id": "9fa3696bf5a0",
+"x": "44907313a40a"
+},
+{
+"w": "6",
+"t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
+"k": "practical",
+"id": "ff979d3a1604",
+"x": "73a1f50c124c"
+},
+{
+"w": "7",
+"t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
+"k": "practical",
+"id": "df1d024b7bd9",
+"x": "7129227feb68"
+},
+{
+"w": "8",
+"t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
+"k": "theoretical",
+"id": "a8900664bd55",
+"x": "023e4b1f6cbc"
+},
+{
+"w": "8",
+"t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
+"k": "practical",
+"id": "d3691a574b1f",
+"x": "001bf32fece3"
+},
+{
+"w": "9",
+"t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
+"k": "theoretical",
+"id": "1a294fe503c4",
+"x": "d645379c47a8"
+},
+{
+"w": "9",
+"t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
+"k": "practical",
+"id": "536792c1b44a",
+"x": "1a751cb51906"
+},
+{
+"w": "10",
+"t": "Google Forms: Creating online surveys and quizzes and collecting responses.",
+"k": "practical",
+"id": "ab09c8d335a4",
+"x": "c18fd432ae62"
+},
+{
+"w": "10",
+"t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
+"k": "theoretical",
+"id": "f9ffa688951e",
+"x": "4a2e8f1b3dd6"
+},
+{
+"w": "11",
+"t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
+"k": "theoretical",
+"id": "0b77ef9c4a41",
+"x": "99ef30ec269d"
+},
+{
+"w": "12",
+"t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
+"k": "theoretical",
+"id": "50e3c1b3220f",
+"x": "71b8b538a88c"
+},
+{
+"w": "13",
+"t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
+"k": "theoretical",
+"id": "6d28021d756d",
+"x": "264baf195f45"
+},
+{
+"w": "14",
+"t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
+"k": "theoretical",
+"id": "0981ec38fa12",
+"x": "9314f52e9915"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "8ee57cf196ed",
+"x": "95d14a3d91b0"
+}
+]
+},
+{
+"name": "Principles of Computer Organization",
+"nameEn": "Principles of Computer Organization",
+"code": "AHU20112",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "8a95179c-6221-5965-9d99-5a353dc79a45",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtxsyt3egw8&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "The PC & its DEBUG Program",
+"k": "practical",
+"id": "e59f012e9c5c",
+"x": "50cea9653c58"
+},
+{
+"w": "1",
+"t": "Introduction To Computer Organization and Architecture, Basic Organization of Computer - CPU Structure, Input-Output Organization",
+"k": "theoretical",
+"id": "fb56af09854b",
+"x": "813380c941b0"
+},
+{
+"w": "2",
+"t": "Examining & Modify the Contents of Memory (Dump command, Data Entry Commands)",
+"k": "practical",
+"id": "34cf76670937",
+"x": "eb155baa20c8"
+},
+{
+"w": "2",
+"t": "Von Neumann Model, Introduction to Microprocessors and Microcomputers, General Architecture of a Microcomputer System",
+"k": "theoretical",
+"id": "6931f1696210",
+"x": "8a427892ae0e"
+},
+{
+"w": "3",
+"t": "Move & compare commands",
+"k": "practical",
+"id": "3d7dd527f3ae",
+"x": "77502ea68263"
+},
+{
+"w": "3",
+"t": "Memory System, Basic concepts semiconductor RAMs, read-only memories, Cache memories performance considerations, Virtual memories, secondary storage.",
+"k": "theoretical",
+"id": "6027e109c3d0",
+"x": "b0f97227ce98"
+},
+{
+"w": "4",
+"t": "debugging program (assemble command and unassembled command, trace command)",
+"k": "practical",
+"id": "00f40b77126f",
+"x": "d2f1e9a03606"
+},
+{
+"w": "4",
+"t": "System Buses Structure and Expansion Cards, CPU Fetch and Execute cycle",
+"k": "theoretical",
+"id": "3726ef0bf2e4",
+"x": "43a96b0331ae"
+},
+{
+"w": "5",
+"t": "The Evolution of Intel X86 Architecture, Software architecture of 8088/8086 microprocessors, Software Model of the 8088/8086 Microprocessor, Memory address space& data organization 8086.",
+"k": "theoretical",
+"id": "22b5c00921de",
+"x": "77df8523271b"
+},
+{
+"w": "5",
+"t": "General purpose registers, Pointer register & instruction pointer",
+"k": "practical",
+"id": "e4fe23f3aaff",
+"x": "32d8cf01c107"
+},
+{
+"w": "6",
+"t": "Segment Registers and Memory Segmentation, Instruction Pointer, Data Registers, Pointer, and Index Registers.",
+"k": "theoretical",
+"id": "9d9b65ece19c",
+"x": "52c9858f6f2e"
+},
+{
+"w": "6",
+"t": "Registers commands & flag register",
+"k": "practical",
+"id": "a5790bec7f8c",
+"x": "47e7b2b0fd7b"
+},
+{
+"w": "7",
+"t": "Write & execute the program in the debugger by applying MOV inst.",
+"k": "practical",
+"id": "82e95f4937b7",
+"x": "9f1137d2dd41"
+},
+{
+"w": "8",
+"t": "Status Register, Generating a Memory Address",
+"k": "theoretical",
+"id": "4548d53c572d",
+"x": "84de9fbc60bd"
+},
+{
+"w": "8",
+"t": "Write & execute The Program in the debugger applying MOV inst.",
+"k": "practical",
+"id": "d4b292df844d",
+"x": "3f884650496a"
+},
+{
+"w": "9",
+"t": "Use data transfer instructions in programming",
+"k": "practical",
+"id": "6be4be1d350c",
+"x": "0adc0172baec"
+},
+{
+"w": "9",
+"t": "Introduction to Assembly Language Programming, Instruction Set Architecture (ISA), The MOV instruction, 80X86 Addressing Modes",
+"k": "theoretical",
+"id": "cda3bde02d3b",
+"x": "d248bfbc9bf1"
+},
+{
+"w": "10",
+"t": "80X86 Addressing Modes",
+"k": "theoretical",
+"id": "2f31e0e10e64",
+"x": "73b74d4e6c67"
+},
+{
+"w": "10",
+"t": "Use data transfer instructions in programming",
+"k": "practical",
+"id": "a9a14e753a56",
+"x": "9fc31d93da74"
+},
+{
+"w": "11",
+"t": "Data Transfer instructions",
+"k": "theoretical",
+"id": "5c9ae5647ef1",
+"x": "e0756eaff06b"
+},
+{
+"w": "12",
+"t": "Arithmetic Instructions",
+"k": "theoretical",
+"id": "f8f36427578c",
+"x": "1f500b2cb75c"
+},
+{
+"w": "13",
+"t": "Arithmetic Instructions",
+"k": "theoretical",
+"id": "f909d21aa26e",
+"x": "5c94f87afad5"
+},
+{
+"w": "14",
+"t": "Logic Instructions",
+"k": "theoretical",
+"id": "8957bf421b27",
+"x": "58cfc0152c59"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "acd6e136c75e",
+"x": "cec96e978d5b"
+}
+]
+},
+{
+"name": "Web Programming",
+"nameEn": "Web Programming",
+"code": "AHU20113",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "8e7012dd-1069-5625-b8fa-0148f755509d",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwpa52xookm5&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to HTML and Creating a Basic Web Page",
+"k": "practical",
+"id": "330f8d05d7c7",
+"x": "9b50cd228365"
+},
+{
+"w": "1",
+"t": "Introduction to Web Programming, Web Technologies, and Client-Server Architecture",
+"k": "theoretical",
+"id": "d71bb64261b9",
+"x": "45d049aad152"
+},
+{
+"w": "2",
+"t": "Introduction to HTML, Basic HTML Tags, and Document Structure",
+"k": "theoretical",
+"id": "ada225531df2",
+"x": "497a8a137a93"
+},
+{
+"w": "2",
+"t": "HTML Document Structure, Headings, Paragraphs, and Text Formatting",
+"k": "practical",
+"id": "cf85f504ec8d",
+"x": "05440a8e0306"
+},
+{
+"w": "3",
+"t": "HTML Attributes and Comments",
+"k": "theoretical",
+"id": "4d0484da7c43",
+"x": "0115ffdf8574"
+},
+{
+"w": "3",
+"t": "HTML Attributes, Comments, and Basic Elements",
+"k": "practical",
+"id": "82f975cae1c0",
+"x": "d552adc819f8"
+},
+{
+"w": "4",
+"t": "Creating HTML Tables and Lists",
+"k": "practical",
+"id": "8c6f995e8ca7",
+"x": "14363a8c99a2"
+},
+{
+"w": "4",
+"t": "HTML Tables and Lists",
+"k": "theoretical",
+"id": "8d1ad0d1c255",
+"x": "27b31ecd9dbc"
+},
+{
+"w": "5",
+"t": "Adding Images, Hyperlinks, and Anchors to Web Pages",
+"k": "practical",
+"id": "1096384b2856",
+"x": "5a07b78b33cd"
+},
+{
+"w": "5",
+"t": "Adding Images to Web Pages, Hyperlinks, and Anchors",
+"k": "theoretical",
+"id": "fc7af615e570",
+"x": "cf25b0839fb4"
+},
+{
+"w": "6",
+"t": "HTML Forms and Handling User Input",
+"k": "theoretical",
+"id": "cb7fb8813f11",
+"x": "6145411dc37a"
+},
+{
+"w": "6",
+"t": "Creating HTML Forms and Using Input Elements",
+"k": "practical",
+"id": "eb9643bb361b",
+"x": "a073957a23e9"
+},
+{
+"w": "7",
+"t": "Practical Review and Midterm Laboratory Assessment",
+"k": "practical",
+"id": "5584ec7d921e",
+"x": "d1b69d4ad571"
+},
+{
+"w": "8",
+"t": "Introduction to CSS and Its Role in Web Design",
+"k": "theoretical",
+"id": "f6ca4ccd0f5e",
+"x": "5437105f316f"
+},
+{
+"w": "8",
+"t": "Introduction to CSS and Applying Inline, Internal, and External Styles",
+"k": "practical",
+"id": "fe20be5948b2",
+"x": "fbb45b43603b"
+},
+{
+"w": "9",
+"t": "CSS Selectors and the Box Model",
+"k": "theoretical",
+"id": "1d76200ee0ab",
+"x": "4e3772775745"
+},
+{
+"w": "9",
+"t": "CSS Selectors, Colors, Fonts, and Backgrounds",
+"k": "practical",
+"id": "d869940f6f5e",
+"x": "26d7d7beacb3"
+},
+{
+"w": "10",
+"t": "Styling Text, Colors, and Backgrounds",
+"k": "theoretical",
+"id": "9114f15c2461",
+"x": "4e9271e01a33"
+},
+{
+"w": "10",
+"t": "CSS Box Model, Borders, Margins, Padding, and Page Layout",
+"k": "practical",
+"id": "b3cc439c893f",
+"x": "879624563cd3"
+},
+{
+"w": "11",
+"t": "CSS Tables and Their Formatting",
+"k": "theoretical",
+"id": "c594e5a8078d",
+"x": "8f97f978230a"
+},
+{
+"w": "12",
+"t": "CSS Borders and Lists",
+"k": "theoretical",
+"id": "c4edf4238939",
+"x": "bbc8401b972f"
+},
+{
+"w": "13",
+"t": "CSS Text and Image Effects",
+"k": "theoretical",
+"id": "fe5cc09f2b8a",
+"x": "e0ca98a3bbf3"
+},
+{
+"w": "14",
+"t": "Introduction to JavaScript, Variables, Data Types, and Operators",
+"k": "theoretical",
+"id": "2319cd76f34e",
+"x": "109316098faa"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "1c647a3ed05d",
+"x": "2900bffe8f12"
+}
+]
+},
+{
+"name": "Data Structures I",
+"nameEn": "Data Structures I",
+"code": "AHU20124",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "1dbc385a-2559-5e74-926f-c73efa577f30",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvflsmzowl5n&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to C++programming environment for data structures",
+"k": "practical",
+"id": "88072bc99ed1",
+"x": "a43477e47486"
+},
+{
+"w": "1",
+"t": "Introduction to data structures and Abstract Data Types (ADTs)",
+"k": "theoretical",
+"id": "e13ee1fdb9c6",
+"x": "0953f7a53b76"
+},
+{
+"w": "2",
+"t": "Algorithm complexity analysis and Big-O notation",
+"k": "theoretical",
+"id": "75c666a08b83",
+"x": "d60107486925"
+},
+{
+"w": "2",
+"t": "Implementing single and multi-dimensional arrays and memory representation",
+"k": "practical",
+"id": "a42be8105bda",
+"x": "f07dc830a6d2"
+},
+{
+"w": "3",
+"t": "Implementing Singly Linked Lists (insertion, deletion, traversal)",
+"k": "practical",
+"id": "9c9ee6b21fc2",
+"x": "ad413e083d69"
+},
+{
+"w": "3",
+"t": "Arrays: Single and multidimensional arrays, search and update operations",
+"k": "theoretical",
+"id": "d0db3175d20d",
+"x": "ccb252e77509"
+},
+{
+"w": "4",
+"t": "Implementing Doubly and Circular Linked Lists",
+"k": "practical",
+"id": "494b21f865cb",
+"x": "211febd67262"
+},
+{
+"w": "4",
+"t": "Linked Lists: Singly linked lists, insertion, deletion, and traversal operations",
+"k": "theoretical",
+"id": "7774f9f31216",
+"x": "9e1cfa889ee2"
+},
+{
+"w": "5",
+"t": "Doubly and Circular Linked Lists: Comparison and applications",
+"k": "theoretical",
+"id": "2ba4c3263bf7",
+"x": "7bd5e5aff518"
+},
+{
+"w": "5",
+"t": "Implementing Stacks and evaluating arithmetic expressions",
+"k": "practical",
+"id": "5fbb074e86b9",
+"x": "0110fe6ed707"
+},
+{
+"w": "6",
+"t": "Stacks: Stack structure, operations, and expression evaluation",
+"k": "theoretical",
+"id": "42803b72176f",
+"x": "2efb2cdf8113"
+},
+{
+"w": "6",
+"t": "Implementing Queues, Circular Queues, and Priority Queues",
+"k": "practical",
+"id": "5e1bbebac2d7",
+"x": "6dc85dbac2f7"
+},
+{
+"w": "7",
+"t": "Practical applications of Recursion and sorting algorithms",
+"k": "practical",
+"id": "5cfc593ae9b0",
+"x": "455f222dd1a7"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "99d54b70e85c",
+"x": "993ac03dea55"
+},
+{
+"w": "8",
+"t": "implementation, circular queues, and priority queues",
+"k": "theoretical",
+"id": "52588a6855e8",
+"x": "a12e2b980d73"
+},
+{
+"w": "8",
+"t": "Implementing Binary Search Trees (BST) and tree traversal methods",
+"k": "practical",
+"id": "bbace6e475af",
+"x": "7f19813992fc"
+},
+{
+"w": "9",
+"t": "Implementing Heap Sort and Hash Tables with collision handling",
+"k": "practical",
+"id": "0f62d819175a",
+"x": "68e65a668bb4"
+},
+{
+"w": "9",
+"t": "Recursion: Solving recursive problems and relationship with data structures",
+"k": "theoretical",
+"id": "1965e4faea90",
+"x": "6272cec12212"
+},
+{
+"w": "10",
+"t": "Implementing Graph representations (Adjacency Matrix) and BFS/DFS algorithms",
+"k": "practical",
+"id": "6a3e079fdb13",
+"x": "63fbfe926847"
+},
+{
+"w": "10",
+"t": "Trees: Tree terminology, basic representations, and traversal",
+"k": "theoretical",
+"id": "f9521142d7ed",
+"x": "be94e6b53d15"
+},
+{
+"w": "11",
+"t": "Binary Search Trees (BST): Search, insertion, and deletion operations",
+"k": "theoretical",
+"id": "ef7acc9b870f",
+"x": "671fd95f648a"
+},
+{
+"w": "12",
+"t": "Heaps and Heap Sort: Implementing heaps and priority queues",
+"k": "theoretical",
+"id": "dcf6d240bf1d",
+"x": "4a94b2e950e2"
+},
+{
+"w": "13",
+"t": "Hash Tables: Storage mechanics and collision handling strategies",
+"k": "theoretical",
+"id": "58d85077bed4",
+"x": "4ee8547100f7"
+},
+{
+"w": "14",
+"t": "Graphs: Adjacency matrix representation and graph traversal algorithms (BFS and DFS)",
+"k": "theoretical",
+"id": "e76c08a770f0",
+"x": "d5b3c86f054e"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "ad335f1d203c",
+"x": "03adbf416fa7"
+}
+]
+},
+{
+"name": "Database Fundamentals",
+"nameEn": "Database Fundamentals",
+"code": "AHU20122",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "831a5710-2fd0-572e-91f4-1a510ada6a23",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgdmq5vxghp&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "definitions of database and its characteristics",
+"k": "theoretical",
+"id": "0b6084feae80",
+"x": "016a470ef3c6"
+},
+{
+"w": "1",
+"t": "Material Covered: Introduction to SQL & Microsoft SQL Server Management Studio",
+"k": "practical",
+"id": "b72742a9238e",
+"x": "8df790906d1a"
+},
+{
+"w": "2",
+"t": "Material Covered: Install SQL Server, Structure of SQL language, create, update, remove tables.",
+"k": "practical",
+"id": "217486a568a5",
+"x": "2f7a049bbf45"
+},
+{
+"w": "2",
+"t": "The roles of database management systems",
+"k": "theoretical",
+"id": "2de02fcd300d",
+"x": "35aeee4d75c4"
+},
+{
+"w": "3",
+"t": "Data independence characteristic in database systems",
+"k": "theoretical",
+"id": "206b9d151022",
+"x": "5138cf85add0"
+},
+{
+"w": "3",
+"t": "Material Covered: Advanced Table Modification (ALTER TABLE) & Data Manipulation Statements (INSERT, UPDATE, DELETE)",
+"k": "practical",
+"id": "72403f230293",
+"x": "e36495c87d54"
+},
+{
+"w": "4",
+"t": "Views of the database system",
+"k": "theoretical",
+"id": "b9d9f32d27a8",
+"x": "28b7833a4c22"
+},
+{
+"w": "4",
+"t": "Material Covered: Advanced Table Modification (ALTER TABLE) & Data Manipulation Statements (INSERT, UPDATE, DELETE)",
+"k": "practical",
+"id": "d6389e252d15",
+"x": "6f8e30ac8122"
+},
+{
+"w": "5",
+"t": "Conceptual, logical, physical levels of database system",
+"k": "theoretical",
+"id": "5407d100d66d",
+"x": "f94626b3fa50"
+},
+{
+"w": "5",
+"t": "Material Covered:Table Design Tools & SQL Database Constraints (PRIMARY KEY, FOREIGN KEY, NOT NULL, UNIQUE, CHECK, DEFAULT, IDENTITY)",
+"k": "practical",
+"id": "b702a7b5d8f7",
+"x": "575996cfadf1"
+},
+{
+"w": "6",
+"t": "Material Covered:Table Design Tools & SQL Database Constraints (PRIMARY KEY, FOREIGN KEY, NOT NULL, UNIQUE, CHECK, DEFAULT, IDENTITY)",
+"k": "practical",
+"id": "10c020daa419",
+"x": "df68db1b9bb2"
+},
+{
+"w": "6",
+"t": "Network architecture and database system",
+"k": "theoretical",
+"id": "9b6dbf08be44",
+"x": "4144da0b0496"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "949f82b279d7",
+"x": "7a322b6d8d1c"
+},
+{
+"w": "7",
+"t": "Material Covered: Advanced Data Retrietial with SELECT Statement (Sorting, Filtering, Operators, Wildcards, Aliases & Multi-Table Joins)",
+"k": "practical",
+"id": "e62753929b9b",
+"x": "4e2929f231cd"
+},
+{
+"w": "8",
+"t": "Material Covered: Advanced SQL Scripting (Variables, Global System Variables @@IDENTITY, Flow Control IF-ELSE / WHILE / CASE & Cursors)",
+"k": "practical",
+"id": "56cf7af8afe5",
+"x": "3efe18b2d42f"
+},
+{
+"w": "8",
+"t": "view of Entity Models",
+"k": "theoretical",
+"id": "7d8f5b7cebd2",
+"x": "1e5e67e509a7"
+},
+{
+"w": "9",
+"t": "Material Covered: Database Triggers (INSERTED & DELETED Logical Tables) & External Application Connectivity via ODBC & MS Exce",
+"k": "practical",
+"id": "6f069ca99d44",
+"x": "2bab630715e2"
+},
+{
+"w": "9",
+"t": "Entity properties",
+"k": "theoretical",
+"id": "929c44c6eba1",
+"x": "b09582969d7a"
+},
+{
+"w": "10",
+"t": "Candidate keys and focus on Primary Key",
+"k": "theoretical",
+"id": "6b6d100600ac",
+"x": "7cd28808ebd1"
+},
+{
+"w": "10",
+"t": "Material Covered: Database Virtual Tables (Views Creation via T-SQL & SSMS Graphical Designer) Equipment &",
+"k": "practical",
+"id": "bb8dd00acea2",
+"x": "441ceaf111a4"
+},
+{
+"w": "11",
+"t": "Basics Entity-Relational model",
+"k": "theoretical",
+"id": "ec1c51e90b7a",
+"x": "75bf72e83e3c"
+},
+{
+"w": "12",
+"t": "Normalization and Normal Form",
+"k": "theoretical",
+"id": "3acfd7242797",
+"x": "20622f2b2eae"
+},
+{
+"w": "13",
+"t": "Basic concepts of Relational Algebra",
+"k": "theoretical",
+"id": "6f33123d9f66",
+"x": "05b8f3839522"
+},
+{
+"w": "14",
+"t": "ACID properties and Transactions",
+"k": "theoretical",
+"id": "e53987d29f0f",
+"x": "0d974b5254b1"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d9f7b0b796d1",
+"x": "0bdd34b92406"
+}
+]
+},
+{
+"name": "Object Oriented Programming I",
+"nameEn": "Object Oriented Programming I",
+"code": "AHU20121",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "d5d8ae8b-8912-5a4f-b089-bccf3e8e3e96",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv0qitrctgrt&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Lab 1: Write first program in C#",
+"k": "practical",
+"id": "822ebd0540cd",
+"x": "6c4915246566"
+},
+{
+"w": "1",
+"t": "Getting Started & Understanding C# Programs",
+"k": "theoretical",
+"id": "bbae765478b0",
+"x": "889666e886e6"
+},
+{
+"w": "2",
+"t": "Basics of C# & Variables",
+"k": "theoretical",
+"id": "7d56d73202bc",
+"x": "77d9a8d0cb75"
+},
+{
+"w": "2",
+"t": "Lab 2: Working with Classes & Objects",
+"k": "practical",
+"id": "8e9f02543f71",
+"x": "1bcb719ad621"
+},
+{
+"w": "3",
+"t": "Lab 3: Constructors Implementation",
+"k": "practical",
+"id": "4e7fdccb76d1",
+"x": "632f4644da9f"
+},
+{
+"w": "3",
+"t": "Characteristics of OOP / Classes and Objects",
+"k": "theoretical",
+"id": "c9819fe1e5bf",
+"x": "8a1542675c60"
+},
+{
+"w": "4",
+"t": "Lab 4: Methods & Constructors Overloading",
+"k": "practical",
+"id": "1594e20d075c",
+"x": "92eee30539c7"
+},
+{
+"w": "4",
+"t": "Advanced Class Design & Data Members",
+"k": "theoretical",
+"id": "8ec2b7acc7e2",
+"x": "b8e288e55c90"
+},
+{
+"w": "5",
+"t": "Constructors & Data Members Implementation",
+"k": "theoretical",
+"id": "2b31fb2b75b5",
+"x": "242d0dca92a4"
+},
+{
+"w": "5",
+"t": "Lab 5: Reusing Code with Inheritance",
+"k": "practical",
+"id": "a7027d9c7119",
+"x": "b47815c32170"
+},
+{
+"w": "6",
+"t": "Static Variables & Scope",
+"k": "theoretical",
+"id": "1246c76b50d1",
+"x": "6dff01067b79"
+},
+{
+"w": "6",
+"t": "Lab 6: Polymorphism & Interfaces",
+"k": "practical",
+"id": "5dfdc5ba29c4",
+"x": "6cdce0c206e8"
+},
+{
+"w": "7",
+"t": "mid term",
+"k": "theoretical",
+"id": "843abc940650",
+"x": "ac09e5b2a179"
+},
+{
+"w": "7",
+"t": "Lab 7:Functions, Recursion & Call Stack",
+"k": "practical",
+"id": "be70997f2fc7",
+"x": "2b864b945287"
+},
+{
+"w": "8",
+"t": "Lab 8: Static & Scope Practical Lab",
+"k": "practical",
+"id": "663493d37b85",
+"x": "f3d7803ea0bb"
+},
+{
+"w": "8",
+"t": "Overloading Methods & Constructors",
+"k": "theoretical",
+"id": "c531a7afd26e",
+"x": "c6cfec5c9374"
+},
+{
+"w": "9",
+"t": "Lab 9: Exceptions & Errors Architecture Lab",
+"k": "practical",
+"id": "2193005c9376",
+"x": "f2438af4e16d"
+},
+{
+"w": "9",
+"t": "Reusing Existing Code with Inheritance",
+"k": "theoretical",
+"id": "76ad23ad0986",
+"x": "3693e8bdc517"
+},
+{
+"w": "10",
+"t": "Inheritance Models & Properties",
+"k": "theoretical",
+"id": "09b12e8da706",
+"x": "d1b86740b2d3"
+},
+{
+"w": "10",
+"t": "Lab 10: Final Comprehensive Practical Project",
+"k": "practical",
+"id": "a65844e58293",
+"x": "cb9f84e7072f"
+},
+{
+"w": "11",
+"t": "Advanced Inheritance Concepts",
+"k": "theoretical",
+"id": "8e693ec1307b",
+"x": "ed1ea0645a2a"
+},
+{
+"w": "12",
+"t": "Polymorphism & Interfaces",
+"k": "theoretical",
+"id": "4c7ad990f9e6",
+"x": "8066b587b459"
+},
+{
+"w": "13",
+"t": "Operator Overloading & Interfaces",
+"k": "theoretical",
+"id": "34c091752dd8",
+"x": "4fee61e8495c"
+},
+{
+"w": "14",
+"t": "Exceptions and Errors Handling",
+"k": "theoretical",
+"id": "0c4063dfc55f",
+"x": "7e14babd75ef"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "224949bec26d",
+"x": "aed1481f2095"
+}
+]
+},
+{
+"name": "المعالجات الدقيقة",
+"nameEn": "Microprocessors",
+"code": "AHU20123",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "37c1cb6d-7f75-57be-8735-7eb71e7061a5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgfibg3cnfn&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Arduino",
+"k": "practical",
+"id": "2564352b63c3",
+"x": "f8e3b9b5f96b"
+},
+{
+"w": "1",
+"t": "Introduction to the microprocessor",
+"k": "theoretical",
+"id": "a851bfd4dab1",
+"x": "e7842ec7e7f9"
+},
+{
+"w": "2",
+"t": "Introduction to Arduino IDE Programming",
+"k": "practical",
+"id": "1245483e62fd",
+"x": "2ddc8eb8da78"
+},
+{
+"w": "2",
+"t": "Basics of microprocessor",
+"k": "theoretical",
+"id": "312fcd94a05f",
+"x": "e228f2c90609"
+},
+{
+"w": "3",
+"t": "Experience oneLed Control",
+"k": "practical",
+"id": "2a30b9912184",
+"x": "c8189373aa5d"
+},
+{
+"w": "3",
+"t": "x86 Microprocessor architecture",
+"k": "theoretical",
+"id": "3670ab288ba4",
+"x": "76869ac0c88d"
+},
+{
+"w": "4",
+"t": "8086 Hardware specifications",
+"k": "theoretical",
+"id": "7bc69b003512",
+"x": "0ea81deaf984"
+},
+{
+"w": "4",
+"t": "Exp three Led Control (traffic light)",
+"k": "practical",
+"id": "99cce79efe7e",
+"x": "631384ea555a"
+},
+{
+"w": "5",
+"t": "Assembly Language Fundamentals: Defining Data, Symbolic Constants",
+"k": "theoretical",
+"id": "7ccbf80f7db1",
+"x": "900970fec439"
+},
+{
+"w": "5",
+"t": "Buzzer Control",
+"k": "practical",
+"id": "9f66612061bd",
+"x": "9ae3fa8636bf"
+},
+{
+"w": "6",
+"t": "push Buttons",
+"k": "practical",
+"id": "81b07022cde5",
+"x": "3220688181ef"
+},
+{
+"w": "6",
+"t": "x86 Memory Management: Addressing Modes",
+"k": "theoretical",
+"id": "ebdbd7eeec68",
+"x": "0d8db9db887b"
+},
+{
+"w": "7",
+"t": "RGB led",
+"k": "practical",
+"id": "1e82a7a88b71",
+"x": "91bf832f80b4"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "3d5e6d1b388a",
+"x": "987158540874"
+},
+{
+"w": "8",
+"t": "Servo Motor",
+"k": "practical",
+"id": "9fec66801b28",
+"x": "82c371453ea0"
+},
+{
+"w": "8",
+"t": "8086 Instruction set: Microprocessor Programming",
+"k": "theoretical",
+"id": "edc9d4db827d",
+"x": "c6c0974d1fd7"
+},
+{
+"w": "9",
+"t": "Mini Electronic Piano",
+"k": "practical",
+"id": "07f8a130e62a",
+"x": "00af504a1877"
+},
+{
+"w": "9",
+"t": "Data-Related Operators and Directives",
+"k": "theoretical",
+"id": "8bcf7eb47ce2",
+"x": "8280047206be"
+},
+{
+"w": "10",
+"t": "Data Transfers, Addressing, and Arithmetic",
+"k": "theoretical",
+"id": "8b5e22982b59",
+"x": "2eccd7b12fb5"
+},
+{
+"w": "10",
+"t": "DC Motor Control",
+"k": "practical",
+"id": "c2cfc7250909",
+"x": "920f1e1e2cfb"
+},
+{
+"w": "11",
+"t": "Memory and I/O interfacing",
+"k": "theoretical",
+"id": "cbd79902c561",
+"x": "fd2a442fadab"
+},
+{
+"w": "12",
+"t": "Stack Operations",
+"k": "theoretical",
+"id": "e38398d05d9b",
+"x": "b4d9727eb31b"
+},
+{
+"w": "13",
+"t": "Conditional Processing: Boolean and Comparison Instructions",
+"k": "theoretical",
+"id": "26432008caa1",
+"x": "f9da4cff2fcc"
+},
+{
+"w": "14",
+"t": "Procedures: Defining and Using Procedures",
+"k": "theoretical",
+"id": "3f0f5e969d97",
+"x": "6ddaf305efa8"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "1cbccd04c5e6",
+"x": "d3e417947b81"
+}
+]
+},
+{
+"name": "Computer Architecture",
+"nameEn": "Computer Architecture",
+"code": "AHU20132",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "c7b6185f-7fa4-5928-abcd-6396f5909f96",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwu2tjbjl3r7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Data Representation & Bitwise Operations in C++",
+"k": "practical",
+"id": "5081db4af115",
+"x": "fda68e3cb2f4"
+},
+{
+"w": "1",
+"t": "Introduction to Computer, Basic Concepts",
+"k": "theoretical",
+"id": "c64946360780",
+"x": "130adc979b6f"
+},
+{
+"w": "2",
+"t": "Computer Function and Structure",
+"k": "theoretical",
+"id": "633c08a9c028",
+"x": "39ab8cdd21b2"
+},
+{
+"w": "2",
+"t": "Simulating CPU Registers & ALU Operations",
+"k": "practical",
+"id": "6d5718fb1940",
+"x": "90a6100708cf"
+},
+{
+"w": "3",
+"t": "Von Neumann Architecture Simulator (Fetch-Decode-Execute)",
+"k": "practical",
+"id": "6de702a5740b",
+"x": "77d88d0ebb24"
+},
+{
+"w": "3",
+"t": "Von neuman machine",
+"k": "theoretical",
+"id": "afd153eb459b",
+"x": "fb5797c41d11"
+},
+{
+"w": "4",
+"t": "Memory Pointers & Dynamic Memory Allocation",
+"k": "practical",
+"id": "095660efd9f4",
+"x": "9867eed04fb0"
+},
+{
+"w": "4",
+"t": "Flynn computer architecture classification",
+"k": "theoretical",
+"id": "3902cc25a7d0",
+"x": "da2bf523fd77"
+},
+{
+"w": "5",
+"t": "Computer memory system",
+"k": "theoretical",
+"id": "1c4251ccddda",
+"x": "a9961692e156"
+},
+{
+"w": "5",
+"t": "Cache Memory Mapping & Hit/Miss Ratio Simulator",
+"k": "practical",
+"id": "640d84200f7a",
+"x": "905697cd73ec"
+},
+{
+"w": "6",
+"t": "Cache memory principles and structure",
+"k": "theoretical",
+"id": "78e026d2f0bc",
+"x": "0d0e23ed7c1d"
+},
+{
+"w": "6",
+"t": "Memory Interleaving & Performance Modeling",
+"k": "practical",
+"id": "b62d6577684e",
+"x": "39e15847b35c"
+},
+{
+"w": "7",
+"t": "Virtual Memory: Page Table & Address Translation",
+"k": "practical",
+"id": "6c8e0fc525a2",
+"x": "91b0e9e8c6b5"
+},
+{
+"w": "8",
+"t": "Microprogrammed Control Unit Simulation",
+"k": "practical",
+"id": "3807f2475084",
+"x": "d46e53f5c555"
+},
+{
+"w": "8",
+"t": "Interleaved memory",
+"k": "theoretical",
+"id": "3cbb0b01c599",
+"x": "c77ef33b55dc"
+},
+{
+"w": "9",
+"t": "Simulating Programmed I/O vs. Interrupt-Driven I/O",
+"k": "practical",
+"id": "3c48ccc988ee",
+"x": "3ce03fa4ae4f"
+},
+{
+"w": "9",
+"t": "Address interleaving and performance model",
+"k": "theoretical",
+"id": "45a6074b286d",
+"x": "acea5ad7aa4a"
+},
+{
+"w": "10",
+"t": "Virtual Memory Concept",
+"k": "theoretical",
+"id": "316e82d8aa4d",
+"x": "14e5d9d877cb"
+},
+{
+"w": "10",
+"t": "Instruction Pipelining & Parallel Execution (OpenMP)",
+"k": "practical",
+"id": "b104e6d1dde0",
+"x": "cab73e0f7053"
+},
+{
+"w": "11",
+"t": "Paging and Segmentation mechanism",
+"k": "theoretical",
+"id": "8e3faa12f9a0",
+"x": "73a3c0e254d7"
+},
+{
+"w": "12",
+"t": "CPU (Register, Hardware, Micro programmed and I/O) Organization",
+"k": "theoretical",
+"id": "0441bae5e35e",
+"x": "fa9fced8e553"
+},
+{
+"w": "13",
+"t": "Programmed and interrupt I/O",
+"k": "theoretical",
+"id": "5b1761db9ee4",
+"x": "52a84647884b"
+},
+{
+"w": "14",
+"t": "introduction to parallel processing (SISD,SIMD,MISD,MIMD)",
+"k": "theoretical",
+"id": "29ab3329b600",
+"x": "ff8fa8c21396"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "997facb39646",
+"x": "1485579c5889"
+}
+]
+},
+{
+"name": "Data Structures II",
+"nameEn": "Data Structures II",
+"code": "AHU20134",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "5da205fb-ff90-5ade-9d3a-ad5e0a1b9512",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwwegfm1abr8&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Data Structures: Overview, fundamental concepts, terminology, importance, and applications in programming.",
+"k": "theoretical",
+"id": "2e772df74998",
+"x": "ce217bc594ee"
+},
+{
+"w": "1",
+"t": "Introduction to Programming Data Structures: Implementing arrays, pointers, dynamic memory allocation, and basic array operations using C++.",
+"k": "practical",
+"id": "e6a1be40218e",
+"x": "d459e43dd632"
+},
+{
+"w": "2",
+"t": "Implementing Singly Linked Lists: Creating nodes, insertion, deletion, searching, and traversal operations.",
+"k": "practical",
+"id": "4fd743406667",
+"x": "1c43e1a96548"
+},
+{
+"w": "2",
+"t": "Arrays and Dynamic Memory Allocation: Memory representation, insertion, deletion, searching, and manipulation of arrays.",
+"k": "theoretical",
+"id": "7cbd925d0da4",
+"x": "668930242cde"
+},
+{
+"w": "3",
+"t": "Linked Lists: Structure, node representation, singly, doubly, and circular linked lists, and basic operations.",
+"k": "theoretical",
+"id": "3e4601a80fb0",
+"x": "1656d4a20107"
+},
+{
+"w": "3",
+"t": "Implementing Doubly and Circular Linked Lists: Node manipulation, forward and backward traversal, and basic operations.",
+"k": "practical",
+"id": "e98b1d53fcf5",
+"x": "9dc60b1ef433"
+},
+{
+"w": "4",
+"t": "Implementing Stacks: Push, pop, peek operations, and practical applications using arrays and linked lists.",
+"k": "practical",
+"id": "940bae48f5d4",
+"x": "d058bdb80b0f"
+},
+{
+"w": "4",
+"t": "Stacks and Queues: LIFO and FIFO concepts, operations (push, pop, peek, enqueue, dequeue), and applications.",
+"k": "theoretical",
+"id": "e523f05951a9",
+"x": "efa89b6678c0"
+},
+{
+"w": "5",
+"t": "Implementing Queues and Recursive Functions: Enqueue, dequeue, circular queues, and recursive programming exercises.",
+"k": "practical",
+"id": "d8465ea52e2a",
+"x": "daf25cd99045"
+},
+{
+"w": "5",
+"t": "Recursion: Recursive functions, implementation, factorial, Fibonacci sequence, and Tower of Hanoi.",
+"k": "theoretical",
+"id": "d91b869c71b3",
+"x": "fde14efaf9d6"
+},
+{
+"w": "6",
+"t": "Trees: Binary tree representation, tree traversals (in-order, pre-order, post-order), and binary search trees.",
+"k": "theoretical",
+"id": "117399474c93",
+"x": "dec7020a3810"
+},
+{
+"w": "6",
+"t": "Implementing Trees: Binary tree creation, binary search tree operations, tree insertion, deletion, searching, and traversal.",
+"k": "practical",
+"id": "4d7306844537",
+"x": "fa68e362ce7a"
+},
+{
+"w": "7",
+"t": "Implementing Heaps and Priority Queues: Heap insertion, deletion, heapify, and priority queue operations.",
+"k": "practical",
+"id": "1f72088ad2b0",
+"x": "ae3f9d6e4ad4"
+},
+{
+"w": "8",
+"t": "Balanced Trees: AVL trees, rotation operations, balancing, and Red-Black tree properties and operations.",
+"k": "theoretical",
+"id": "60b981a94f09",
+"x": "fd4ec3c3e7e8"
+},
+{
+"w": "8",
+"t": "Graph Implementation and Traversal: Adjacency matrix, adjacency list, Depth-First Search (DFS), and Breadth-First Search (BFS).",
+"k": "practical",
+"id": "6cc9933bb482",
+"x": "f6e3dae13c63"
+},
+{
+"w": "9",
+"t": "Heaps and Priority Queues: Heap representation, insertion, deletion, heapify, and applications.",
+"k": "theoretical",
+"id": "755e41474f19",
+"x": "13f7b1f3da1e"
+},
+{
+"w": "9",
+"t": "Implementing Hash Tables: Hash functions, hashing techniques, collision resolution using chaining and open addressing.",
+"k": "practical",
+"id": "f68304d5c43f",
+"x": "a6c8adc6d78e"
+},
+{
+"w": "10",
+"t": "Graphs (Part I): Graph components, vertices, edges, and graph representations (adjacency matrix and adjacency list).",
+"k": "theoretical",
+"id": "05b5c93c5ccf",
+"x": "9cf2792d8614"
+},
+{
+"w": "10",
+"t": "Searching and Sorting Algorithms: Implementing linear search, binary search, selection sort, insertion sort, merge sort, and quicksort.",
+"k": "practical",
+"id": "6bd95ebd07c8",
+"x": "8028cc7517a0"
+},
+{
+"w": "11",
+"t": "Graphs (Part II): DFS, BFS, connected components, topological sorting, and Minimum Spanning Trees (Prim's and Kruskal's algorithms).",
+"k": "theoretical",
+"id": "54644cd2fce2",
+"x": "1944112e7786"
+},
+{
+"w": "12",
+"t": "Hash Tables: Hashing techniques, hash functions (division and multiplication methods), collision resolution (chaining and open addressing).",
+"k": "theoretical",
+"id": "5b43180bf7ba",
+"x": "bcc97f41b5f1"
+},
+{
+"w": "13",
+"t": "Searching Algorithms: Linear search, binary search, implementation, and time complexity analysis.",
+"k": "theoretical",
+"id": "9e6322ef28cd",
+"x": "2983329213f9"
+},
+{
+"w": "14",
+"t": "Sorting Algorithms: Selection sort, insertion sort, merge sort, quicksort, and comparison of their time complexities.",
+"k": "theoretical",
+"id": "da8a77d13477",
+"x": "49e615499c83"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2ac85cad42fc",
+"x": "e543d001039a"
+}
+]
+},
+{
+"name": "Distributed Database",
+"nameEn": "Distributed Database",
+"code": "AHU20133",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "c9437531-190d-5efc-9980-7fbe3f6b6728",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwrq3ymc5n5v&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Distributed Database Systems: definitions, motivations, architectures (client-server, peer-to-peer, multi-database), and comparison with centralized DBMS",
+"k": "practical",
+"id": "38363bf31c97",
+"x": "3543a15ac975"
+},
+{
+"w": "1",
+"t": "Introduction to Distributed Database Systems: definitions, motivations, architectures (client-server, peer-to-peer, multi-database), and comparison with centralized DBMS",
+"k": "theoretical",
+"id": "c5db41cfc9a8",
+"x": "e92c43245143"
+},
+{
+"w": "2",
+"t": "Distributed Database Design Principles: top-down vs. bottom-up design approaches, design requirements, and distribution transparency",
+"k": "practical",
+"id": "02c8f236acee",
+"x": "df1ee2b1d36f"
+},
+{
+"w": "2",
+"t": "Distributed Database Design Principles: top-down vs. bottom-up design approaches, design requirements, and distribution transparency",
+"k": "theoretical",
+"id": "8ae21cb9777d",
+"x": "ff58e1b40e22"
+},
+{
+"w": "3",
+"t": "Data Fragmentation: horizontal fragmentation (primary and derived), vertical fragmentation, hybrid fragmentation, and correctness rules",
+"k": "practical",
+"id": "4d6f31bf790a",
+"x": "4c378291547c"
+},
+{
+"w": "3",
+"t": "Data Fragmentation: horizontal fragmentation (primary and derived), vertical fragmentation, hybrid fragmentation, and correctness rules",
+"k": "theoretical",
+"id": "d827096d1c8d",
+"x": "3b72c1155e5d"
+},
+{
+"w": "4",
+"t": "Data Allocation and Replication: allocation models, replication strategies (synchronous/eager vs. asynchronous/lazy), and trade-offs",
+"k": "practical",
+"id": "604f0ca54c3b",
+"x": "2e28ff48b72a"
+},
+{
+"w": "4",
+"t": "Data Allocation and Replication: allocation models, replication strategies (synchronous/eager vs. asynchronous/lazy), and trade-offs",
+"k": "theoretical",
+"id": "6c02d0181bf2",
+"x": "097e42404eb9"
+},
+{
+"w": "5",
+"t": "Distributed Database Architectures & Schema Integration: global conceptual schema, local schemas, schema matching, and heterogeneity handling",
+"k": "theoretical",
+"id": "43906e4db24a",
+"x": "7e5574c3b828"
+},
+{
+"w": "5",
+"t": "Distributed Database Architectures & Schema Integration: global conceptual schema, local schemas, schema matching, and heterogeneity handling",
+"k": "practical",
+"id": "c2b6478e2677",
+"x": "777723c02e6c"
+},
+{
+"w": "6",
+"t": "Distributed Query Processing Overview: query layers, cost models, data transfer costs, and execution strategies",
+"k": "practical",
+"id": "876dcc8b1c48",
+"x": "ed26a7f9494f"
+},
+{
+"w": "6",
+"t": "Distributed Query Processing Overview: query layers, cost models, data transfer costs, and execution strategies",
+"k": "theoretical",
+"id": "c6a015bd8466",
+"x": "a78b506a3a66"
+},
+{
+"w": "7",
+"t": "Comprehensive review and mid-semester assessment covering Weeks 1–6",
+"k": "practical",
+"id": "ffc0f1da6328",
+"x": "3f9571208fc3"
+},
+{
+"w": "8",
+"t": "Distributed Query Decomposition and Data Localization: calculus-to-algebra translation, simplification, and localization of fragmented queries",
+"k": "theoretical",
+"id": "7d1ff8510149",
+"x": "fac835697ac7"
+},
+{
+"w": "8",
+"t": "Distributed Query Decomposition and Data Localization: calculus-to-algebra translation, simplification, and localization of fragmented queries",
+"k": "practical",
+"id": "898e4655421c",
+"x": "2e4783934c3f"
+},
+{
+"w": "9",
+"t": "Distributed Query Decomposition and Data Localization: calculus-to-algebra translation, simplification, and localization of fragmented queries",
+"k": "practical",
+"id": "516a50246f61",
+"x": "5c1ea3ccdf31"
+},
+{
+"w": "9",
+"t": "Distributed Query Optimization: join ordering, semi-join strategies, cost-based optimization, and distributed execution plans",
+"k": "theoretical",
+"id": "7faadf703eae",
+"x": "b561d7369dff"
+},
+{
+"w": "10",
+"t": "Distributed Transaction Management: ACID properties in distributed environments, transaction models, and failure modes",
+"k": "theoretical",
+"id": "01e0616eae9c",
+"x": "8f83adf4bd1c"
+},
+{
+"w": "10",
+"t": "Distributed Transaction Management: ACID properties in distributed environments, transaction models, and failure modes",
+"k": "practical",
+"id": "b73561f92978",
+"x": "b21cc186eca6"
+},
+{
+"w": "11",
+"t": "Distributed Concurrency Control: distributed two-phase locking (2PL), deadlock handling, timestamp ordering, and optimistic protocols",
+"k": "theoretical",
+"id": "ea3e9c0b627e",
+"x": "68cb43eebbf0"
+},
+{
+"w": "12",
+"t": "Distributed Reliability & Commit Protocols: Two-Phase Commit (2PC), Three-Phase Commit (3PC), and recovery from site/network failures",
+"k": "theoretical",
+"id": "c563631e80ac",
+"x": "8527ed9a1b6e"
+},
+{
+"w": "13",
+"t": "Modern Distributed Databases, NoSQL & Consistency Models: CAP theorem, PACELC, BASE vs. ACID, eventual and causal consistency",
+"k": "theoretical",
+"id": "3379eef2f21a",
+"x": "633247fc87ab"
+},
+{
+"w": "14",
+"t": "Scaling, Partitioning & Performance Tuning in Distributed Systems: sharding, replication lag mitigation, and case studies",
+"k": "theoretical",
+"id": "0c3145af11d0",
+"x": "890dd99dfe12"
+},
+{
+"w": "15",
+"t": "Type Conversion and Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "35fbff599949",
+"x": "1ce0a94b03b0"
+}
+]
+},
+{
+"name": "Object Oriented Programming II",
+"nameEn": "Object Oriented Programming II",
+"code": "AHU20131",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "debf0ba3-1ca0-5b68-aa03-5ff1f0c5df66",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwnpljru73jy&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Getting Started with C#",
+"k": "theoretical",
+"id": "396d441f3ee4",
+"x": "8bb7f6054e7e"
+},
+{
+"w": "1",
+"t": "Lab 1: First experiment (Write first program in C#)",
+"k": "practical",
+"id": "6bc9d1871d3e",
+"x": "a5265249f882"
+},
+{
+"w": "2",
+"t": "Lab 2: Second experiment (Constructors)",
+"k": "practical",
+"id": "8ba045f66179",
+"x": "9f127e0012bc"
+},
+{
+"w": "2",
+"t": "Understanding C# Programs",
+"k": "theoretical",
+"id": "cb7806fcbf3e",
+"x": "6eb4c5ef716e"
+},
+{
+"w": "3",
+"t": "Lab 3: Third experiment (Overloading Methods & Constructors)",
+"k": "practical",
+"id": "97976adb8add",
+"x": "538f8666137f"
+},
+{
+"w": "3",
+"t": "Characteristics of Object-Oriented Programming",
+"k": "theoretical",
+"id": "cbf3a092b7f7",
+"x": "cb0342c7ba4b"
+},
+{
+"w": "4",
+"t": "Lab 4: Fourth experiment (Reusing Existing Code with Inheritance)",
+"k": "practical",
+"id": "0f7f42f26340",
+"x": "4664872744ec"
+},
+{
+"w": "4",
+"t": "Classes and Objects",
+"k": "theoretical",
+"id": "82b4b7809f95",
+"x": "295b32eabe01"
+},
+{
+"w": "5",
+"t": "Lab 5: Fifth experiment (Polymorphism, Interfaces and Operator Overloading)",
+"k": "practical",
+"id": "c1da9a8fa552",
+"x": "8a1fd9776919"
+},
+{
+"w": "5",
+"t": "Constructors",
+"k": "theoretical",
+"id": "d73feb2cd197",
+"x": "47139d05479d"
+},
+{
+"w": "6",
+"t": "Working with Data Members",
+"k": "theoretical",
+"id": "f64e4d32702a",
+"x": "99e33667bec5"
+},
+{
+"w": "6",
+"t": "Lab 6: Sixth experiment (Exceptions and Errors)",
+"k": "practical",
+"id": "fa481dc148db",
+"x": "b7f887590cd6"
+},
+{
+"w": "7",
+"t": "Lab 7: OOP Project — Inheritance, Polymorphism & Safe Exception Handling",
+"k": "practical",
+"id": "f87f7d994964",
+"x": "9c3f56452fd3"
+},
+{
+"w": "8",
+"t": "Overloading Methods & Constructors",
+"k": "theoretical",
+"id": "725aca88a884",
+"x": "c89ddbb4ab39"
+},
+{
+"w": "8",
+"t": "Lab 8: Interfaces and Abstract Classes in C#",
+"k": "practical",
+"id": "7e4abf948a76",
+"x": "bdc95aaa3efc"
+},
+{
+"w": "9",
+"t": "Reusing Existing Code with Inheritance",
+"k": "theoretical",
+"id": "d400e4b59095",
+"x": "28277c5d526d"
+},
+{
+"w": "9",
+"t": "Lab 9: Advanced Exception Handling (Custom Exceptions)",
+"k": "practical",
+"id": "e5ed9e55dd0f",
+"x": "7387874a1ed3"
+},
+{
+"w": "10",
+"t": "Lab 10: Final Integrated Project (Incorporates all laboratory skills)",
+"k": "practical",
+"id": "244c0f861476",
+"x": "a275beabfb63"
+},
+{
+"w": "10",
+"t": "Reusing Existing Code with Inheritance",
+"k": "theoretical",
+"id": "ef7661b96293",
+"x": "c4ce1444ede9"
+},
+{
+"w": "11",
+"t": "Reusing Existing Code with Inheritance",
+"k": "theoretical",
+"id": "dde1b556deb2",
+"x": "5039bd7e6e06"
+},
+{
+"w": "12",
+"t": "Polymorphism, Interfaces and Operator Overloading",
+"k": "theoretical",
+"id": "0f1b933a0319",
+"x": "e6c722774445"
+},
+{
+"w": "13",
+"t": "Polymorphism, Interfaces and Operator Overloading",
+"k": "theoretical",
+"id": "4ef4d5dce3ff",
+"x": "f2fbee0d2139"
+},
+{
+"w": "14",
+"t": "Exceptions and Errors",
+"k": "theoretical",
+"id": "ad893f46391c",
+"x": "57391379e47f"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "288f36c0e271",
+"x": "c2674bd20c7b"
+}
+]
+},
+{
+"name": "Software Engineering",
+"nameEn": "Software Engineering",
+"code": "AHU20135",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "94aeadeb-bbcd-52b4-afc3-8319129a809b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwu0zsum540c&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to UML",
+"k": "practical",
+"id": "5563986012ac",
+"x": "9bccc45ccba5"
+},
+{
+"w": "1",
+"t": "Introduction- Software definition, applications and problems,Software engineering definition.",
+"k": "theoretical",
+"id": "a665ff1e35e9",
+"x": "66786424ce61"
+},
+{
+"w": "2",
+"t": "Types of UML Diagrams",
+"k": "practical",
+"id": "3f8f214fb5af",
+"x": "4def35eedecd"
+},
+{
+"w": "2",
+"t": "Software Engineering Goals, The conflicting and complementary goals of SWE,Software Process models (Software lifecycle): Water fall Model.",
+"k": "theoretical",
+"id": "b5f144b732e5",
+"x": "555ae57f4a3c"
+},
+{
+"w": "3",
+"t": "Use Case Diagram, Examples of use case diagram",
+"k": "practical",
+"id": "63fdffaedf3b",
+"x": "de727c668f2e"
+},
+{
+"w": "3",
+"t": "Software Process models (continuous): Prototyping, Evolutionary development, Formal systems development.",
+"k": "theoretical",
+"id": "f3de44a69cbf",
+"x": "78a2bac430c1"
+},
+{
+"w": "4",
+"t": "Use Case Diagram Entities and Relations.",
+"k": "practical",
+"id": "51060dca04e2",
+"x": "21da7bbf1c9c"
+},
+{
+"w": "4",
+"t": "Software Requirements: Objectives, Requirements Engineering Process, Types of Requirements, Software Requirement Specification, Software Requirement Validation and verification.",
+"k": "theoretical",
+"id": "8e193f0ecbb9",
+"x": "2530786d4c68"
+},
+{
+"w": "5",
+"t": "Project (Use Case Diagram Entities and Relations.)",
+"k": "practical",
+"id": "1f89ea988991",
+"x": "2ae1485c7054"
+},
+{
+"w": "5",
+"t": "Analysis Model: Analysis Model Types and examples, Formal Specification, Formal methods, Formal Specification Languages.",
+"k": "theoretical",
+"id": "69d56c3ec765",
+"x": "d8e464fed66f"
+},
+{
+"w": "6",
+"t": "Class Diagram, Examples of Class Diagram.",
+"k": "practical",
+"id": "881a1c777e7a",
+"x": "14fe8b1ac2e2"
+},
+{
+"w": "6",
+"t": "Software Design: Design and Quality, Software Design Levels, Fundamental Design Concepts.",
+"k": "theoretical",
+"id": "e153253de198",
+"x": "4cee020175bc"
+},
+{
+"w": "7",
+"t": "Relations of Class Diagram",
+"k": "practical",
+"id": "273adb127b93",
+"x": "d6cdd50c27b9"
+},
+{
+"w": "8",
+"t": "Functional independence: Definition, Cohesion and its types, Coupling and its types, Effective Modular Design.",
+"k": "theoretical",
+"id": "a3363e52ad85",
+"x": "b6b6988a10ea"
+},
+{
+"w": "8",
+"t": "Project (Use Case Diagram Entities and Relations.)",
+"k": "practical",
+"id": "b925473773d4",
+"x": "bc2413b308c3"
+},
+{
+"w": "9",
+"t": "Design elements: Data, Architectural and procedural design, Top-Down and Bottom-Up Design, Structured Design, Transform and Transaction Mapping.",
+"k": "theoretical",
+"id": "2aaf3526b076",
+"x": "cf86bc38526d"
+},
+{
+"w": "9",
+"t": "Data Flow Diagram",
+"k": "practical",
+"id": "9c2d86fecd6f",
+"x": "ba253f646d1d"
+},
+{
+"w": "10",
+"t": "Software Testing: Definition and Objectives, Exhaustive Testing, Test case design, Software Testing Strategies.",
+"k": "theoretical",
+"id": "47cc4e9c7f71",
+"x": "c99837c686aa"
+},
+{
+"w": "10",
+"t": "Sequence Diagram",
+"k": "practical",
+"id": "ef67570d1fc5",
+"x": "d674d291f1b1"
+},
+{
+"w": "11",
+"t": "White Box Testing: Basis path testing,Basis path method with examples, Condition testing, Data flow testing, Loop testing.",
+"k": "theoretical",
+"id": "999e8484e59a",
+"x": "63fbe2e4c2aa"
+},
+{
+"w": "12",
+"t": "Black Box Testing: Black box testing techniques - Boundary Value Analysis, Equivalence Class Partitioning",
+"k": "theoretical",
+"id": "de4b0e7b6354",
+"x": "962aefdb1b57"
+},
+{
+"w": "13",
+"t": "Types of Testing: Unit (Module) Testing, Integration testing, Validation testing, System testing, Acceptance testing.",
+"k": "theoretical",
+"id": "28605aef93e5",
+"x": "1e5196b0f604"
+},
+{
+"w": "14",
+"t": "Software project management: definition and goals, Project Management Tools.",
+"k": "theoretical",
+"id": "40bdbee667ec",
+"x": "fa222416304a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "863fe038d6cb",
+"x": "3fb26e813e2f"
+}
+]
+}
+]
+}

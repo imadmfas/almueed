@@ -9,6 +9,2393 @@
 "year": "2026-2027",
 "courses": [
 {
+"name": "Computer",
+"nameEn": "Computer",
+"code": "MHE00005",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "6798bf66-42ed-5f67-bde3-4bb57076a1ce",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvfqawrvgfv4&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
+"k": "practical",
+"id": "6eea30b120bc",
+"x": "229188c2e374"
+},
+{
+"w": "1",
+"t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU.",
+"k": "theoretical",
+"id": "a57fb6d77069",
+"x": "4b44f117744c"
+},
+{
+"w": "2",
+"t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
+"k": "practical",
+"id": "309fd40c2cd1",
+"x": "474052de32a6"
+},
+{
+"w": "2",
+"t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
+"k": "theoretical",
+"id": "edc614648670",
+"x": "5c43d5d4ff04"
+},
+{
+"w": "3",
+"t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
+"k": "practical",
+"id": "145905427d4c",
+"x": "86f162f25b7a"
+},
+{
+"w": "3",
+"t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
+"k": "theoretical",
+"id": "98a0055b4505",
+"x": "3dc2b08aa2fe"
+},
+{
+"w": "4",
+"t": "Operating System and Graphical User Interface GUI: Operating System; Basics of Common Operating Systems; The User Interface; Using Mouse Techniques.",
+"k": "theoretical",
+"id": "82c93a65e08e",
+"x": "2544834220e4"
+},
+{
+"w": "4",
+"t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
+"k": "practical",
+"id": "f93e6e6237af",
+"x": "6d94ae3b0ec1"
+},
+{
+"w": "5",
+"t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
+"k": "practical",
+"id": "765a15a60929",
+"x": "83746efece2d"
+},
+{
+"w": "5",
+"t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
+"k": "theoretical",
+"id": "dcbd7791a1d4",
+"x": "e33d3031e980"
+},
+{
+"w": "6",
+"t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
+"k": "theoretical",
+"id": "b4c73967136c",
+"x": "15bf6bf92825"
+},
+{
+"w": "6",
+"t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
+"k": "practical",
+"id": "fc839034365a",
+"x": "250fe058647a"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "534c34fb7fbb",
+"x": "54cdc95c023c"
+},
+{
+"w": "7",
+"t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
+"k": "practical",
+"id": "536f8c98f4b2",
+"x": "57c1aabd519a"
+},
+{
+"w": "8",
+"t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
+"k": "theoretical",
+"id": "030b5ff09b95",
+"x": "6392f28cb8c4"
+},
+{
+"w": "8",
+"t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
+"k": "practical",
+"id": "093231306198",
+"x": "5d299b62ab8a"
+},
+{
+"w": "9",
+"t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
+"k": "practical",
+"id": "062a5d33165a",
+"x": "1719942dbb3c"
+},
+{
+"w": "9",
+"t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
+"k": "theoretical",
+"id": "f6f78dc94153",
+"x": "3245f43c54c7"
+},
+{
+"w": "10",
+"t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
+"k": "theoretical",
+"id": "33419df763f7",
+"x": "0f6f77563fe1"
+},
+{
+"w": "10",
+"t": "Google Forms: Creating online surveys and quizzes and collecting responses.",
+"k": "practical",
+"id": "a36c5ad60434",
+"x": "756b83edbd6b"
+},
+{
+"w": "11",
+"t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
+"k": "theoretical",
+"id": "5025e33a6b3e",
+"x": "eaba70a44977"
+},
+{
+"w": "12",
+"t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
+"k": "theoretical",
+"id": "0870d4003e20",
+"x": "8af17edce78f"
+},
+{
+"w": "13",
+"t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
+"k": "theoretical",
+"id": "4d75c63f4688",
+"x": "f169ba5d6665"
+},
+{
+"w": "14",
+"t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
+"k": "theoretical",
+"id": "5a4a7a5d4599",
+"x": "4191c279efbb"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "24acd989894a",
+"x": "259a475d45dc"
+}
+]
+},
+{
+"name": "General Biology",
+"nameEn": "General Biology",
+"code": "AHU15403",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "46aaa8ca-d567-5b37-b259-c7fc09ea93a3",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvibzkpw88tb&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General Biology",
+"k": "theoretical",
+"id": "0260dc88217a",
+"x": "770f94f7be7a"
+},
+{
+"w": "1",
+"t": "Microscope",
+"k": "practical",
+"id": "a6e66e3df55e",
+"x": "f5e41b882864"
+},
+{
+"w": "2",
+"t": "Biological Classification",
+"k": "practical",
+"id": "3da4df1df8c1",
+"x": "21970da9cee1"
+},
+{
+"w": "2",
+"t": "Kingdoms in Biology: Biological Classification (Species, Genus, Family, Order, Class, Phylum, Kingdom)",
+"k": "theoretical",
+"id": "f7ddbe33cd9c",
+"x": "f6970a4a111a"
+},
+{
+"w": "3",
+"t": "History of Kingdoms",
+"k": "theoretical",
+"id": "691e821eb721",
+"x": "1165ad8f43f0"
+},
+{
+"w": "3",
+"t": "Classification of Some Living Organisms",
+"k": "practical",
+"id": "f0e4e606caeb",
+"x": "768f1f898ce4"
+},
+{
+"w": "4",
+"t": "Characteristics of Living Kingdoms",
+"k": "theoretical",
+"id": "22f558539ac1",
+"x": "a637694ba5f2"
+},
+{
+"w": "4",
+"t": "Cell Structure and Types",
+"k": "practical",
+"id": "ba7cbd771b1b",
+"x": "8a30c11059fb"
+},
+{
+"w": "5",
+"t": "Classification of Kingdom Monera",
+"k": "theoretical",
+"id": "b35e17389bc3",
+"x": "0ca0057e7a29"
+},
+{
+"w": "5",
+"t": "Characteristics of Kingdom Monera",
+"k": "practical",
+"id": "c96ed8004707",
+"x": "9afa3f86ef4a"
+},
+{
+"w": "6",
+"t": "Characteristic Features of the Kingdom (Distinctive Characteristics of the Kingdom)",
+"k": "theoretical",
+"id": "c08017611f85",
+"x": "9028c231bc11"
+},
+{
+"w": "6",
+"t": "Protista (or Kingdom Protista)",
+"k": "practical",
+"id": "c1d536fc372f",
+"x": "de4220d1d174"
+},
+{
+"w": "7",
+"t": "Characteristics of Viruses",
+"k": "practical",
+"id": "28546a2b2ec6",
+"x": "f5b3c054156c"
+},
+{
+"w": "8",
+"t": "Distinctive Taxa in the Kingdom (Characteristic Taxonomic Groups of the Kingdom)",
+"k": "theoretical",
+"id": "34db6b12779c",
+"x": "90e162699272"
+},
+{
+"w": "8",
+"t": "Fungi",
+"k": "practical",
+"id": "86ab0effbaf1",
+"x": "13187c316e47"
+},
+{
+"w": "9",
+"t": "Classification and Characteristics of Kingdom Plantae",
+"k": "theoretical",
+"id": "b6c07f576c21",
+"x": "0f8ee388f514"
+},
+{
+"w": "9",
+"t": "Plant Cell (Preparatory / High School Level)",
+"k": "practical",
+"id": "e72d98d263a8",
+"x": "634b4e62e19a"
+},
+{
+"w": "10",
+"t": "Stages of Cell and Tissue Slide Preparation and Examination",
+"k": "practical",
+"id": "51824f83a216",
+"x": "944708ed52a4"
+},
+{
+"w": "10",
+"t": "Cell Division (Phases of the Cell Cycle and Characteristics of Mitosis)",
+"k": "theoretical",
+"id": "b7713e0def30",
+"x": "efc0c8d532f8"
+},
+{
+"w": "11",
+"t": "Characteristics of Meiosis and its Biological Purpose",
+"k": "theoretical",
+"id": "d28d9ef7ef5d",
+"x": "f0b9b73797a0"
+},
+{
+"w": "12",
+"t": "History of Cell Theory",
+"k": "theoretical",
+"id": "6e89003704bb",
+"x": "7ccf2be8ff7e"
+},
+{
+"w": "13",
+"t": "Cell Structure of Artificial Cells",
+"k": "theoretical",
+"id": "3f43ecdba2de",
+"x": "d95c27dbca7e"
+},
+{
+"w": "14",
+"t": "Euokaryotic Cell Characteristics Cell Structure Viruses Characteristic properties of Viruses Classification Nature and structure of viruses",
+"k": "theoretical",
+"id": "01612b3e6de3",
+"x": "bcd35e59d167"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "ec7e89a7c5a3",
+"x": "12fc5f03f468"
+}
+]
+},
+{
+"name": "General Chemistry",
+"nameEn": "General Chemistry",
+"code": "AHU15404",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "283ff4be-a4f6-5bd5-9283-b964ec8087e7",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvidz6ciq8h6&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Instructions, Safety Rules, and Equipment",
+"k": "practical",
+"id": "29c95d59ed60",
+"x": "a044112c2715"
+},
+{
+"w": "1",
+"t": "Introduction to Analytical Chemistry: Matter, atomic structure, periodic table, and bonds",
+"k": "theoretical",
+"id": "f4fe11c51b99",
+"x": "f9d0dda25d86"
+},
+{
+"w": "2",
+"t": "Methods of Analysis: Preparation of standard solutions, units of concentration, percentage, formal concentration, and molarity",
+"k": "theoretical",
+"id": "15097160e845",
+"x": "5e379b689bab"
+},
+{
+"w": "2",
+"t": "Using Balances and Preparation of Different Types of Solutions: Percentage Solutions (w/v%, v/v%, w/w%) and ppm",
+"k": "practical",
+"id": "b3aa5652ce60",
+"x": "a4b5b48c626d"
+},
+{
+"w": "3",
+"t": "Preparation of Normal and Molar Solutions; Dilution",
+"k": "practical",
+"id": "11734fdadc4c",
+"x": "56c445799320"
+},
+{
+"w": "3",
+"t": "Molar Solutions and Normal Solutions",
+"k": "theoretical",
+"id": "9b6b82c7eda0",
+"x": "b712ffee6e8a"
+},
+{
+"w": "4",
+"t": "Neutralization Reactions; Standardization of NaOH Against Standard HCl; Determination of Acetic Acid in Vinegar; Determination of a Mixture of Carbonate and Bicarbonate",
+"k": "practical",
+"id": "45ac66674838",
+"x": "d28168df548a"
+},
+{
+"w": "4",
+"t": "Statistical Treatment of Analytical Data: Accuracy, mean value, deviation, standard deviation, systematic errors, relative error, random error, and absolute error",
+"k": "theoretical",
+"id": "80e88aa3181e",
+"x": "885c57c4d7b5"
+},
+{
+"w": "5",
+"t": "Preparation of Buffer Solutions and pH Determination",
+"k": "practical",
+"id": "5e7189eaeb66",
+"x": "20dbd8952b43"
+},
+{
+"w": "5",
+"t": "Chemical Reactions: Equilibrium constant, reaction rate, catalyst, solubility, and ionization",
+"k": "theoretical",
+"id": "a8247de1f1ce",
+"x": "cf2117f4af8d"
+},
+{
+"w": "6",
+"t": "Determination of Melting Point and Boiling Point",
+"k": "practical",
+"id": "3b48d47b16df",
+"x": "dc5fa950a6c5"
+},
+{
+"w": "6",
+"t": "Neutralization: Acid-base theory, pH, buffer solutions, and redox equilibria",
+"k": "theoretical",
+"id": "44fbbb1ffcbd",
+"x": "ad412ad66c6c"
+},
+{
+"w": "7",
+"t": "Quantitative Estimation of Glucose Using Benedict’s Solution",
+"k": "practical",
+"id": "d1ef062d3ab2",
+"x": "effc65a2a387"
+},
+{
+"w": "8",
+"t": "Precipitation Methods: Gravimetry, formation of precipitates, types of precipitates, titration agents, and calculations",
+"k": "theoretical",
+"id": "8da6051a0913",
+"x": "2bdc7cbbcb09"
+},
+{
+"w": "8",
+"t": "Reactions of Organic Compounds: Aliphatic and Aromatic Alcohols, Phenols, Aldehydes, and Ketones",
+"k": "practical",
+"id": "f4db7fe20491",
+"x": "158bf20982db"
+},
+{
+"w": "9",
+"t": "Spectroscopy: Optical spectroscopy and Beer’s Law",
+"k": "theoretical",
+"id": "1d2489255460",
+"x": "f1c4773f8cd2"
+},
+{
+"w": "9",
+"t": "Precipitation Reactions and Determination of Halide Ions (Cl−)",
+"k": "practical",
+"id": "20bacce3c615",
+"x": "ada523fede11"
+},
+{
+"w": "10",
+"t": "Scheme for Identification of Solid Organic Compounds",
+"k": "practical",
+"id": "8bcd460d0ff7",
+"x": "67ef496cd705"
+},
+{
+"w": "10",
+"t": "Structure of Carbon Compounds: Alkanes, alkenes, alkynes, and halogen compounds",
+"k": "theoretical",
+"id": "b80b141f73d4",
+"x": "fbd859adc771"
+},
+{
+"w": "11",
+"t": "Alcohols: Classification, properties, and reactions",
+"k": "theoretical",
+"id": "f5bc98250dbe",
+"x": "611beba80981"
+},
+{
+"w": "12",
+"t": "Aldehydes and Ketones: Properties and reactions",
+"k": "theoretical",
+"id": "e8819a81fe63",
+"x": "b67a091b39e4"
+},
+{
+"w": "13",
+"t": "Carboxylic Acids, Amines, Aromatic Compounds, and Hydrocarbons",
+"k": "theoretical",
+"id": "39e7c2fab53d",
+"x": "64c7374d60d2"
+},
+{
+"w": "14",
+"t": "Nitro Compounds, Sulphonic Acids, Phenols, Aromatic Carboxylic Acids, and Polynuclear Hydrocarbons",
+"k": "theoretical",
+"id": "8dd896e1b909",
+"x": "cdc3191c6411"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "727d41490b9b",
+"x": "5fd4020b46d5"
+}
+]
+},
+{
+"name": "General Histology",
+"nameEn": "General Histology",
+"code": "AHU15405",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "bf3b94cb-d5cc-5890-8f52-66ac11a33572",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvl0xi96lwde&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General introduction and definitions",
+"k": "theoretical",
+"id": "744110790ab3",
+"x": "74b9d211f5df"
+},
+{
+"w": "1",
+"t": "Tissue processing",
+"k": "practical",
+"id": "c20866157005",
+"x": "a3f0644f3c06"
+},
+{
+"w": "2",
+"t": "The Microscope types and parts",
+"k": "practical",
+"id": "2d318b6c7eca",
+"x": "692bfff08646"
+},
+{
+"w": "2",
+"t": "Cell structure & types",
+"k": "theoretical",
+"id": "5567e7a30041",
+"x": "ea0a73060f7d"
+},
+{
+"w": "3",
+"t": "the glandular tissues (Glands)",
+"k": "theoretical",
+"id": "1d5cf3d77235",
+"x": "44fa8df33144"
+},
+{
+"w": "3",
+"t": "Epithelial tissue",
+"k": "practical",
+"id": "4b8b9ef19505",
+"x": "1e3a0d892f42"
+},
+{
+"w": "4",
+"t": "Classification of glands",
+"k": "practical",
+"id": "54e798c58484",
+"x": "0a123bfc62fa"
+},
+{
+"w": "4",
+"t": "General Connective tissue",
+"k": "theoretical",
+"id": "948f95fba057",
+"x": "a8f238ef7390"
+},
+{
+"w": "5",
+"t": "Epithelial tissue",
+"k": "theoretical",
+"id": "310dd18553db",
+"x": "0874ec7f4c9a"
+},
+{
+"w": "5",
+"t": "Connective tissue- Part 1",
+"k": "practical",
+"id": "e00ecaf26c60",
+"x": "adba8c53bbbe"
+},
+{
+"w": "6",
+"t": "Connective tissue-Part 2",
+"k": "practical",
+"id": "03747d6f6898",
+"x": "b6eae77f628c"
+},
+{
+"w": "6",
+"t": "Embryonic and Adult CT",
+"k": "theoretical",
+"id": "a24cb3d11f6e",
+"x": "87aa86c6740b"
+},
+{
+"w": "7",
+"t": "Cartilage",
+"k": "practical",
+"id": "6d8d9e57949b",
+"x": "37bc40d34406"
+},
+{
+"w": "8",
+"t": "The compact bone & cancellous bone",
+"k": "practical",
+"id": "dc0055cd0909",
+"x": "2f0b28ae4ba1"
+},
+{
+"w": "8",
+"t": "The Cartilage & The Bone & ossification",
+"k": "theoretical",
+"id": "f685a22f38cf",
+"x": "ad0f8b70ee81"
+},
+{
+"w": "9",
+"t": "Special connective tissue (Blood)",
+"k": "theoretical",
+"id": "6466a0bf132b",
+"x": "1641b79c4c74"
+},
+{
+"w": "9",
+"t": "Blood Cells &",
+"k": "practical",
+"id": "af2998004b77",
+"x": "e440da318e61"
+},
+{
+"w": "10",
+"t": "Blood smear& bone marrow",
+"k": "practical",
+"id": "1768cc56c684",
+"x": "bcbf3eff6448"
+},
+{
+"w": "10",
+"t": "Haemopoietic tissue (bone marrow)",
+"k": "theoretical",
+"id": "f076e9b9a1f2",
+"x": "a7be3b6ad79c"
+},
+{
+"w": "11",
+"t": "Muscular tissue",
+"k": "theoretical",
+"id": "1611f4382df9",
+"x": "ed9cc594506f"
+},
+{
+"w": "12",
+"t": "The nervous Tissue (general Terms)",
+"k": "theoretical",
+"id": "517478545a33",
+"x": "e575f59c0b59"
+},
+{
+"w": "13",
+"t": "The nerve Cells and supporting cells",
+"k": "theoretical",
+"id": "38b25d5500e1",
+"x": "ef072aa756a7"
+},
+{
+"w": "14",
+"t": "The Nervous System (CNS& PNS)",
+"k": "theoretical",
+"id": "5c4483905881",
+"x": "697ff9f0ef8a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "3c4f0dd61096",
+"x": "8020f39a9277"
+}
+]
+},
+{
+"name": "Human Physiology",
+"nameEn": "Human Physiology",
+"code": "AHU15402",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "dabd91c5-0228-55fe-9df7-6220cf957040",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvozshwk5f22&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the Physiology Laboratory, Safety Rules, and Basic Equipment",
+"k": "practical",
+"id": "88233686cb65",
+"x": "316462c3eb30"
+},
+{
+"w": "1",
+"t": "Introduction to Human Physiology and Pathophysiology",
+"k": "theoretical",
+"id": "c8f27bbb7048",
+"x": "6cc90fcc9892"
+},
+{
+"w": "2",
+"t": "Cell Theory, Cell Structure, and Functions",
+"k": "theoretical",
+"id": "03fdfb07604a",
+"x": "72c0406c2dbe"
+},
+{
+"w": "2",
+"t": "Identification of Cell Structures and Basic Anatomical Models",
+"k": "practical",
+"id": "effb92c8767a",
+"x": "2c8d6c8a9cb9"
+},
+{
+"w": "3",
+"t": "Cell Membrane and Transport Mechanisms",
+"k": "theoretical",
+"id": "5f7b39ba0e99",
+"x": "f7914e63a285"
+},
+{
+"w": "3",
+"t": "Measurement of Body Temperature and Study of Thermoregulation",
+"k": "practical",
+"id": "ff2498800125",
+"x": "c4e6d7de7abd"
+},
+{
+"w": "4",
+"t": "Measurement of Blood Pressure and Pulse Rate",
+"k": "practical",
+"id": "6182dbfb28e0",
+"x": "196a7eeca4d6"
+},
+{
+"w": "4",
+"t": "Unicellular and Multicellular Organisms; Cell Sizes and Shapes",
+"k": "theoretical",
+"id": "a19ca3a81f2c",
+"x": "c8c2bd586103"
+},
+{
+"w": "5",
+"t": "Prokaryotic and Eukaryotic Cells; Animal, Plant, and Bacterial Cells",
+"k": "theoretical",
+"id": "66b2d2fff45f",
+"x": "62ba6963a639"
+},
+{
+"w": "5",
+"t": "Measurement of Respiratory Rate and Basic Respiratory Assessment",
+"k": "practical",
+"id": "d192ae1c6056",
+"x": "63b8a69d64a3"
+},
+{
+"w": "6",
+"t": "Cellular Organelles: Nucleus, Cytoplasm, and Mitochondria",
+"k": "theoretical",
+"id": "3603012c1593",
+"x": "d9e765d54ae6"
+},
+{
+"w": "6",
+"t": "Electrocardiogram (ECG): Basic Recording and Interpretation",
+"k": "practical",
+"id": "3eaa55e107b2",
+"x": "b07b4a3da006"
+},
+{
+"w": "7",
+"t": "Urinalysis: Physical and Chemical Examination of Urine",
+"k": "practical",
+"id": "9b9631976f0e",
+"x": "9f2ff9e706dd"
+},
+{
+"w": "8",
+"t": "Basic Stool and Sputum Examination",
+"k": "practical",
+"id": "0a952a2c3e1d",
+"x": "6e56242f4ea6"
+},
+{
+"w": "8",
+"t": "Endoplasmic Reticulum, Golgi Apparatus, and Other Cell Components",
+"k": "theoretical",
+"id": "a82a4872e67c",
+"x": "6108c34c8a77"
+},
+{
+"w": "9",
+"t": "Semen Analysis and Basic Pregnancy Testing",
+"k": "practical",
+"id": "19a53beef274",
+"x": "eb8afc6700ef"
+},
+{
+"w": "9",
+"t": "Blood: Composition, Functions, and Physiological Properties",
+"k": "theoretical",
+"id": "84fb16ced88b",
+"x": "3485c3f21ac7"
+},
+{
+"w": "10",
+"t": "Blood Vessels, Circulation, and Blood Pressure Regulation",
+"k": "theoretical",
+"id": "390544cd4064",
+"x": "fb348612996b"
+},
+{
+"w": "10",
+"t": "Identification of the Nervous and Integumentary Systems and Review of Practical Physiological Measurements",
+"k": "practical",
+"id": "a92510971581",
+"x": "c129fa38c4b6"
+},
+{
+"w": "11",
+"t": "Homeostasis and Thermoregulation",
+"k": "theoretical",
+"id": "7fc436370970",
+"x": "11d61244e103"
+},
+{
+"w": "12",
+"t": "Endocrine System and Hormonal Functions",
+"k": "theoretical",
+"id": "490a107950d8",
+"x": "7ff107409254"
+},
+{
+"w": "13",
+"t": "Urinary System and Physiological Functions of the Kidneys",
+"k": "theoretical",
+"id": "d77ad8f976dd",
+"x": "8c335328026b"
+},
+{
+"w": "14",
+"t": "Nervous System and Regulation of Body Functions",
+"k": "theoretical",
+"id": "6bfc7ccd2487",
+"x": "f80844686bb0"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "185ba3c61352",
+"x": "173db08fdb2a"
+}
+]
+},
+{
+"name": "التشريح العام",
+"nameEn": "General Anatomy",
+"code": "AHU15401",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "ee409ff5-68b3-5697-a01e-374a4059edd6",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvo5snt246pm&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to anatomy and human body Level of organization Anatomical positions",
+"k": "theoretical",
+"id": "4dd1d5cb9672",
+"x": "1e30dc8f71c3"
+},
+{
+"w": "1",
+"t": "Introduction to anatomy and human body Level of organization Anatomical positions",
+"k": "practical",
+"id": "723008d64d77",
+"x": "4f9c92dcd2e9"
+},
+{
+"w": "2",
+"t": "Body regions and cavities Body planes and sections",
+"k": "practical",
+"id": "787369aa0af4",
+"x": "5269da4481f1"
+},
+{
+"w": "2",
+"t": "Body regions and cavities Body planes and sections",
+"k": "theoretical",
+"id": "e73a6eecf9c2",
+"x": "b83cb8738851"
+},
+{
+"w": "3",
+"t": "Directional terms, Tissues and membranes",
+"k": "theoretical",
+"id": "936250eabf6b",
+"x": "6a310a4800da"
+},
+{
+"w": "3",
+"t": "Directional terms, Tissues and membranes",
+"k": "practical",
+"id": "eeba77c664a5",
+"x": "93eb6417808a"
+},
+{
+"w": "4",
+"t": "Upper limb - Lower limb",
+"k": "practical",
+"id": "933834cb6cc0",
+"x": "97163d821e92"
+},
+{
+"w": "4",
+"t": "Upper limb",
+"k": "theoretical",
+"id": "f4da348c9920",
+"x": "bbae262c1f40"
+},
+{
+"w": "5",
+"t": "Lower limb",
+"k": "theoretical",
+"id": "4a1425418e70",
+"x": "1d987556b36e"
+},
+{
+"w": "5",
+"t": "Thorax - Respiratory system",
+"k": "practical",
+"id": "9432968e9418",
+"x": "dbe150b5f647"
+},
+{
+"w": "6",
+"t": "Thorax - Abdomen",
+"k": "theoretical",
+"id": "39693355ba86",
+"x": "e879b30a17be"
+},
+{
+"w": "6",
+"t": "Abdomen-Pelvis",
+"k": "practical",
+"id": "8de6325c651a",
+"x": "edc1dacc01ef"
+},
+{
+"w": "7",
+"t": "Head and neck -Musculoskeletal system: Bones, joints, and muscles",
+"k": "practical",
+"id": "e06b9fd328c8",
+"x": "218edc1c76a5"
+},
+{
+"w": "8",
+"t": "Pelvis",
+"k": "theoretical",
+"id": "64b85a7c636c",
+"x": "8ec04d30284f"
+},
+{
+"w": "8",
+"t": "Digestive system, Digestive tract",
+"k": "practical",
+"id": "c82ace80452c",
+"x": "9cea9ce937aa"
+},
+{
+"w": "9",
+"t": "Head and neck",
+"k": "theoretical",
+"id": "07954f879e3c",
+"x": "710772bb1033"
+},
+{
+"w": "9",
+"t": "Cardiovascular system: Heart and blood vessels",
+"k": "practical",
+"id": "7155a4701e71",
+"x": "4a852efe8b3f"
+},
+{
+"w": "10",
+"t": "Musculoskeletal system: Bones, joints, and muscles",
+"k": "theoretical",
+"id": "78577a102734",
+"x": "9fe0f5ab106e"
+},
+{
+"w": "10",
+"t": "Urinary system - Reproductive system",
+"k": "practical",
+"id": "d5848564a332",
+"x": "fcfa5851fde0"
+},
+{
+"w": "11",
+"t": "Digestive system, Digestive tract",
+"k": "theoretical",
+"id": "6f3afec003ff",
+"x": "a2403f51b1b8"
+},
+{
+"w": "12",
+"t": "Cardiovascular system: Heart and blood vessels",
+"k": "theoretical",
+"id": "2a87d46824cf",
+"x": "c2f55ddf4147"
+},
+{
+"w": "13",
+"t": "Respiratory system, Urinary system",
+"k": "theoretical",
+"id": "f4907358da47",
+"x": "7bfef249bdaf"
+},
+{
+"w": "14",
+"t": "Reproductive system",
+"k": "theoretical",
+"id": "833cd59fa114",
+"x": "0c664f7b705e"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "59f88116912d",
+"x": "110fe5752384"
+}
+]
+},
+{
+"name": "Biochemistry basics",
+"nameEn": "Biochemistry basics",
+"code": "AHU15414",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "c12c0696-b26e-5e08-a075-94a9b8db73e4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsdao89mcd5&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Carbohydrates (Monosaccharides): Molisch, Benedict, Barfoed, Bile, Seliwanoff and Osazone tests.",
+"k": "practical",
+"id": "02119f5d3e68",
+"x": "1478c38d067b"
+},
+{
+"w": "1",
+"t": "Cells: The Units of Life – Cells and membranes, prokaryotic and eukaryotic cells, subcellular organelles.",
+"k": "theoretical",
+"id": "1d31b471a63c",
+"x": "d48766ef270c"
+},
+{
+"w": "2",
+"t": "Carbohydrates – Definition, biological functions and classification.",
+"k": "theoretical",
+"id": "7acc03d1dcf9",
+"x": "74641dd5d4e5"
+},
+{
+"w": "2",
+"t": "Carbohydrates (Monosaccharides): Molisch, Benedict, Barfoed, Bile, Seliwanoff and Osazone tests.",
+"k": "practical",
+"id": "b0941f6c704e",
+"x": "52d493003c0a"
+},
+{
+"w": "3",
+"t": "Hydrolysis of Disaccharides by Acids.",
+"k": "practical",
+"id": "0be1efd7f4fa",
+"x": "6ef529eb66c0"
+},
+{
+"w": "3",
+"t": "Carbohydrates – Digestion and absorption.",
+"k": "theoretical",
+"id": "d139d996f590",
+"x": "3a817d7e3333"
+},
+{
+"w": "4",
+"t": "Hydrolysis of Polysaccharides by Acids and Saliva.",
+"k": "practical",
+"id": "1e1971dcdbc5",
+"x": "221429281854"
+},
+{
+"w": "4",
+"t": "Lipids – Definition, biological functions and classification.",
+"k": "theoretical",
+"id": "6b64ce75babb",
+"x": "38d0e2cb318b"
+},
+{
+"w": "5",
+"t": "Scheme for Identification of Unknown Carbohydrate Solution.",
+"k": "practical",
+"id": "984c26dfd6a9",
+"x": "eea986c816e4"
+},
+{
+"w": "5",
+"t": "Lipids – Digestion and absorption.",
+"k": "theoretical",
+"id": "f964cc816eb7",
+"x": "2e12d99e0fe0"
+},
+{
+"w": "6",
+"t": "Proteins: Biuret, Sakaguchi, Cysteine, Ninhydrin, Xanthoprotein and Molisch tests.",
+"k": "practical",
+"id": "0b88bbc9f68f",
+"x": "3f521882e4c8"
+},
+{
+"w": "6",
+"t": "Amino Acids and Proteins – Definition and classification.",
+"k": "theoretical",
+"id": "bec3381dd74b",
+"x": "0d2e24180926"
+},
+{
+"w": "7",
+"t": "Proteins: Biuret, Sakaguchi, Cysteine, Ninhydrin, Xanthoprotein and Molisch tests.",
+"k": "practical",
+"id": "565d31401069",
+"x": "3cb8dfc0b1b1"
+},
+{
+"w": "8",
+"t": "Amino Acids and Proteins – Biological functions, digestion and absorption.",
+"k": "theoretical",
+"id": "108f07d13cbd",
+"x": "72ee78b2442f"
+},
+{
+"w": "8",
+"t": "Precipitation of Proteins (Ionic Strength, pH, Temperature and Solvent).",
+"k": "practical",
+"id": "2ea4c607a7d6",
+"x": "dff9fb0cac6b"
+},
+{
+"w": "9",
+"t": "Hormones – Definition and classification according to their chemical nature.",
+"k": "theoretical",
+"id": "8837c0d4a48f",
+"x": "af42358824b6"
+},
+{
+"w": "9",
+"t": "Paper Chromatography Techniques.",
+"k": "practical",
+"id": "f0e8c0eceb28",
+"x": "bcb6f4cd53f2"
+},
+{
+"w": "10",
+"t": "Thin Layer Chromatography Techniques.",
+"k": "practical",
+"id": "0d70a4d28dd6",
+"x": "4fe2eba0d581"
+},
+{
+"w": "10",
+"t": "Enzymes – General properties, active sites, catalytic efficiency, specificity, cofactors, regulation and cellular location.",
+"k": "theoretical",
+"id": "3edd1f7c8959",
+"x": "b62ab76b66b7"
+},
+{
+"w": "11",
+"t": "Enzymes – Factors affecting reaction velocity: substrate concentration, temperature and pH.",
+"k": "theoretical",
+"id": "4186a266e8e2",
+"x": "60e2e23bfa5f"
+},
+{
+"w": "12",
+"t": "Enzymes – Factors affecting reaction velocity: substrate concentration, temperature and pH.",
+"k": "theoretical",
+"id": "ceb8eeba3986",
+"x": "53839faedd5c"
+},
+{
+"w": "13",
+"t": "Vitamins – Definition and classification (water-soluble and fat-soluble vitamins).",
+"k": "theoretical",
+"id": "8ae9ea3891b9",
+"x": "f231114d83be"
+},
+{
+"w": "14",
+"t": "Vitamins – Chemical nature, sources, daily requirements, biological functions, deficiency and toxicity.",
+"k": "theoretical",
+"id": "4c9546c3f918",
+"x": "debeab79c12d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d4b41d1fc34f",
+"x": "677b350d4db6"
+}
+]
+},
+{
+"name": "Clinical Physiology",
+"nameEn": "Clinical Physiology",
+"code": "AHU15412",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "6a3863b8-9e45-5789-b900-501f4d2a7e21",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwt2zpwd7q69&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to phsiology",
+"k": "theoretical",
+"id": "61ff9f51351b",
+"x": "39314f761186"
+},
+{
+"w": "1",
+"t": "General urine exam1",
+"k": "practical",
+"id": "740714450867",
+"x": "f5a9fc53dff0"
+},
+{
+"w": "2",
+"t": "Movement of mol;ecules across cell membrane",
+"k": "theoretical",
+"id": "4226d4cb0fef",
+"x": "4e894c2acad0"
+},
+{
+"w": "2",
+"t": "General urine exam2",
+"k": "practical",
+"id": "f5d94567804b",
+"x": "7c74aede2c48"
+},
+{
+"w": "3",
+"t": "Messurment of body tempreture",
+"k": "practical",
+"id": "6fadf9d00828",
+"x": "91e68593803d"
+},
+{
+"w": "3",
+"t": "Physiology of blood",
+"k": "theoretical",
+"id": "f914c728387b",
+"x": "ae3173b2e42d"
+},
+{
+"w": "4",
+"t": "Messurment of blood pressure",
+"k": "practical",
+"id": "99343f8b53ba",
+"x": "0ade8477d576"
+},
+{
+"w": "4",
+"t": "Thermologulation",
+"k": "theoretical",
+"id": "e3980f10a359",
+"x": "b9b0a1f07d92"
+},
+{
+"w": "5",
+"t": "Pulse rate",
+"k": "practical",
+"id": "134a2cd27b38",
+"x": "356d31f09755"
+},
+{
+"w": "5",
+"t": "Endocrine 1",
+"k": "theoretical",
+"id": "1690e670cf03",
+"x": "3430553c466c"
+},
+{
+"w": "6",
+"t": "Endocrine 2",
+"k": "theoretical",
+"id": "5f8db096ca91",
+"x": "a825f3ff3d0c"
+},
+{
+"w": "6",
+"t": "Respirotory rate",
+"k": "practical",
+"id": "96e385b57287",
+"x": "1d8f209a0528"
+},
+{
+"w": "7",
+"t": "Electrocardiography",
+"k": "practical",
+"id": "0e4a707368d9",
+"x": "1526a28f3b4d"
+},
+{
+"w": "8",
+"t": "Renal 1",
+"k": "theoretical",
+"id": "a285c995a459",
+"x": "476f03204a97"
+},
+{
+"w": "8",
+"t": "General stool exam",
+"k": "practical",
+"id": "d4caaed347fa",
+"x": "e65d55252be0"
+},
+{
+"w": "9",
+"t": "Sputum exam",
+"k": "practical",
+"id": "0d2fcbb85272",
+"x": "86bd25364894"
+},
+{
+"w": "9",
+"t": "renal 2",
+"k": "theoretical",
+"id": "91d6560ef51c",
+"x": "38c3c6933f4c"
+},
+{
+"w": "10",
+"t": "Semem exam",
+"k": "practical",
+"id": "545cbb0b874e",
+"x": "445e795925aa"
+},
+{
+"w": "10",
+"t": "Nervous 1",
+"k": "theoretical",
+"id": "dd621743bd5d",
+"x": "c1395541ec11"
+},
+{
+"w": "11",
+"t": "nervous2",
+"k": "theoretical",
+"id": "3a56c8ef064e",
+"x": "c3f424476286"
+},
+{
+"w": "12",
+"t": "Skin",
+"k": "theoretical",
+"id": "4199cded05fd",
+"x": "223a7b7cc1d1"
+},
+{
+"w": "13",
+"t": "Blood vesse;s",
+"k": "theoretical",
+"id": "181a44974602",
+"x": "c747630f2c32"
+},
+{
+"w": "14",
+"t": "Fluid dynamic",
+"k": "theoretical",
+"id": "fbba1eaae869",
+"x": "2d3951c3ae3d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "10dececf9033",
+"x": "f69dfde4b433"
+}
+]
+},
+{
+"name": "Human Biology",
+"nameEn": "Human Biology",
+"code": "AHU15413",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "d73e0739-41c5-586f-b975-af9c09dbae0e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsf7a4jis3t&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Human organ, tissue, cell",
+"k": "practical",
+"id": "b6e1702df6fe",
+"x": "122f3e085b9c"
+},
+{
+"w": "1",
+"t": "Introduction; levels of organization",
+"k": "theoretical",
+"id": "d7292b052712",
+"x": "57ebf87ad710"
+},
+{
+"w": "2",
+"t": "Pattern of reproduction in the organisms",
+"k": "practical",
+"id": "6595d5ecbb3a",
+"x": "a5d52d4d8dd8"
+},
+{
+"w": "2",
+"t": "Macromolecules",
+"k": "theoretical",
+"id": "88c534ef351b",
+"x": "3dbc81fdc6dc"
+},
+{
+"w": "3",
+"t": "Cellular organelles",
+"k": "theoretical",
+"id": "6b128e99d614",
+"x": "c26adabb6ff4"
+},
+{
+"w": "3",
+"t": "Human gametes",
+"k": "practical",
+"id": "a8e99be71504",
+"x": "ef0c2ff144cb"
+},
+{
+"w": "4",
+"t": "Cell types and functions",
+"k": "theoretical",
+"id": "2bc855c2e130",
+"x": "cf80f5b2bc1d"
+},
+{
+"w": "4",
+"t": "Human immunity system",
+"k": "practical",
+"id": "2de043c96987",
+"x": "92f0e0e600ed"
+},
+{
+"w": "5",
+"t": "Blood groups",
+"k": "practical",
+"id": "9f71235dd8cd",
+"x": "b0681aed535e"
+},
+{
+"w": "5",
+"t": "Tissues",
+"k": "theoretical",
+"id": "d3f207bbf7d0",
+"x": "f3ebc07f884e"
+},
+{
+"w": "6",
+"t": "Organs",
+"k": "theoretical",
+"id": "0c91117d48cb",
+"x": "96690e8d0456"
+},
+{
+"w": "6",
+"t": "Blood smear",
+"k": "practical",
+"id": "3ce6fb1bccd0",
+"x": "7d36fa7dab33"
+},
+{
+"w": "7",
+"t": "Pathogenic bacteria",
+"k": "practical",
+"id": "e2031ef3e577",
+"x": "17f9cb2677b3"
+},
+{
+"w": "8",
+"t": "Organ systems",
+"k": "theoretical",
+"id": "c98df9597bbe",
+"x": "5b8d4677205b"
+},
+{
+"w": "8",
+"t": "Bacteria classification",
+"k": "practical",
+"id": "eb1ca5950ffa",
+"x": "d68994ce6bdf"
+},
+{
+"w": "9",
+"t": "Body defense",
+"k": "theoretical",
+"id": "1312a6a9809c",
+"x": "ad72200d8e91"
+},
+{
+"w": "9",
+"t": "Bacteria staining",
+"k": "practical",
+"id": "830ef32d50bb",
+"x": "84a15029a26d"
+},
+{
+"w": "10",
+"t": "Fungal diseases",
+"k": "practical",
+"id": "aae9c7f0f93f",
+"x": "c7d0b80e9a81"
+},
+{
+"w": "10",
+"t": "Hormones and enzymes",
+"k": "theoretical",
+"id": "fe40706312d7",
+"x": "2ee6f12a4ff8"
+},
+{
+"w": "11",
+"t": "Reproduction",
+"k": "theoretical",
+"id": "74a949ca5203",
+"x": "69757ad76e12"
+},
+{
+"w": "12",
+"t": "Genes and gene action; DNA and RNA",
+"k": "theoretical",
+"id": "e8e64f299937",
+"x": "208705f53694"
+},
+{
+"w": "13",
+"t": "Genetic code, replication, transcription, translation,",
+"k": "theoretical",
+"id": "29130ee4f32c",
+"x": "a6cc2bd0f5d2"
+},
+{
+"w": "14",
+"t": "Human diseases",
+"k": "theoretical",
+"id": "5276b4878329",
+"x": "f56f1d6f9bb2"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "789e4d8dbbe1",
+"x": "14636a7b75e0"
+}
+]
+},
+{
+"name": "Principles of nursing",
+"nameEn": "Principles of nursing",
+"code": "AHU15411",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "ed9162a3-7eb4-54b5-9051-02d738ba21f1",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtavl9efoh0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Fundamental of Nursing definition (nursing, nurse, health, Hospital),",
+"k": "theoretical",
+"id": "54234b21a052",
+"x": "6c440ec771ea"
+},
+{
+"w": "1",
+"t": "Patient examination general",
+"k": "practical",
+"id": "a09d04807a6a",
+"x": "52264244a4c1"
+},
+{
+"w": "2",
+"t": "Patient examination general 2",
+"k": "practical",
+"id": "f2d55e79023c",
+"x": "09109adcbe69"
+},
+{
+"w": "2",
+"t": "Administration and discharge of patient from general 2 hospital, patient chart, oral report, written of report, Nursing process.",
+"k": "theoretical",
+"id": "ffe79ad72f4c",
+"x": "3328f9af833c"
+},
+{
+"w": "3",
+"t": "Measurement of plus respiration",
+"k": "practical",
+"id": "a59d8a5b1b95",
+"x": "56c567004f67"
+},
+{
+"w": "3",
+"t": "physical examination, prepare the patient to exam, Role of nurse in physical examination, collection of sample, prepare the equipment, three centesis, abdominal paracentesis. (Side note: Measurement of pulse, respiration)",
+"k": "theoretical",
+"id": "d5eed17ccc47",
+"x": "270ee20cefc6"
+},
+{
+"w": "4",
+"t": "Measurement of blood pressure",
+"k": "practical",
+"id": "31e11404efaa",
+"x": "def6a9ba3223"
+},
+{
+"w": "4",
+"t": "Body mechanics, Body position, principle of body mechanics, complications and uses. (Side note: Measurement of body blood pressure)",
+"k": "theoretical",
+"id": "e9598e60ed41",
+"x": "f5ce00eb58e1"
+},
+{
+"w": "5",
+"t": "The basic needs care of pt. unit, Bed making, causes of physical restless, Psychological health and support of mental and spiritual of pt. (Side note: Measurement of temperature)",
+"k": "theoretical",
+"id": "3174ef84ce08",
+"x": "6f0eafda0908"
+},
+{
+"w": "5",
+"t": "Measurement of temperature",
+"k": "practical",
+"id": "d91b0d2ab38d",
+"x": "cc6714cfde71"
+},
+{
+"w": "6",
+"t": "Hand washing",
+"k": "practical",
+"id": "87f9f6af8e7c",
+"x": "17bc2c5fa65b"
+},
+{
+"w": "6",
+"t": "Body hygiene - care of (tooth, skin, mouth), Bath of pt. kind of bath, bed sores, care of sores, causes and prevention of bed sores. (Side note: Hand washing)",
+"k": "theoretical",
+"id": "ab1f5fa0e17f",
+"x": "7c7048b5d5e3"
+},
+{
+"w": "7",
+"t": "patient position.",
+"k": "practical",
+"id": "e0bc44b9e205",
+"x": "f25702040b3f"
+},
+{
+"w": "8",
+"t": "types of fluids",
+"k": "practical",
+"id": "124007be0b23",
+"x": "100c8a1ed830"
+},
+{
+"w": "8",
+"t": "Fluid and nutrition, factors of faceting pt. nutrient, fluids during renal dialysis. (Side note: visit to hospital)",
+"k": "theoretical",
+"id": "1b202085ec2a",
+"x": "a06428d5b67c"
+},
+{
+"w": "9",
+"t": "Method of sterilization, sterilization, surgical sterilization, kind of disinfectant, Dressing the word, kind of sterilize of surgical equipment, principle of dressing and remove of stage. (Side note: Seminar discussion about the patient position)",
+"k": "theoretical",
+"id": "d422ead39796",
+"x": "3333ab499ad4"
+},
+{
+"w": "9",
+"t": "Types of catheterization.",
+"k": "practical",
+"id": "e5be4f58e6bb",
+"x": "26def2973925"
+},
+{
+"w": "10",
+"t": "Vital signs, Definition of temperature, check temperature, types of check Tem- (oral, axilla, rectal, vaginal. Definition of fever, causes signs and symptom, Nursing care of it, Definition the pulse factors affecting of pulse, site of taking pulse, nursing point in check pulse.",
+"k": "theoretical",
+"id": "019de5f2e9ce",
+"x": "49170b77ceba"
+},
+{
+"w": "10",
+"t": "personal protective equipment",
+"k": "practical",
+"id": "2b8deee6534a",
+"x": "2fd326183a50"
+},
+{
+"w": "11",
+"t": "Respiration, define of R, define of B.P, definition of diastolic and systolic pressure. The factors that affected.",
+"k": "theoretical",
+"id": "37fe7239be77",
+"x": "87bef3f53116"
+},
+{
+"w": "12",
+"t": "Administration of medication, define of drug, type of administration of medications, and injection (i.m, i.v, s.c, I.D) cold and hot compress",
+"k": "theoretical",
+"id": "60fc175ab955",
+"x": "618ac4240ba9"
+},
+{
+"w": "13",
+"t": "Renal dialysis unit, principles, functions",
+"k": "theoretical",
+"id": "bee129d43ead",
+"x": "97d35c70201d"
+},
+{
+"w": "14",
+"t": "Fluids used in renal dialysis unite, types, uses, side effect, principles of giving",
+"k": "theoretical",
+"id": "2ab12bd1001b",
+"x": "23241dcd182f"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "6e5090f05296",
+"x": "1b7bbd4535a1"
+}
+]
+},
+{
+"name": "Computer",
+"nameEn": "Computer",
+"code": "MHE00015",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "6702c05e-2067-572d-a5b8-3cc692bc60dd",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuykyu8uw3m7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Advanced Microsoft Word: Preparing academic research papers and reports, creating automatic tables of contents and indexes, and managing references and citations.",
+"k": "practical",
+"id": "2c610209f551",
+"x": "72e7a9b82d34"
+},
+{
+"w": "1",
+"t": "Security and Networking: What is a network? Types of networks. Basic network components.",
+"k": "theoretical",
+"id": "fbdfbee86216",
+"x": "8832fa6e8f0b"
+},
+{
+"w": "2",
+"t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
+"k": "theoretical",
+"id": "3264e3ce1145",
+"x": "62e58813d60b"
+},
+{
+"w": "2",
+"t": "Advanced Google Docs: Creating academic documents, collaborative editing, adding comments, and managing document sharing and permissions.",
+"k": "practical",
+"id": "63093ad0ecb7",
+"x": "e47f2c51c19a"
+},
+{
+"w": "3",
+"t": "E-Commerce: Concepts of Electronic banking services. This includes online banking, ATM and debit card services, Phone banking, SMS banking, electronic alert, Mobile banking.",
+"k": "theoretical",
+"id": "a6f136694eb0",
+"x": "b15fb09f102f"
+},
+{
+"w": "3",
+"t": "Advanced Microsoft Excel: Using advanced functions, sorting and filtering data, and performing data analysis.",
+"k": "practical",
+"id": "edef6347fe70",
+"x": "5e2826af4950"
+},
+{
+"w": "4",
+"t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter.",
+"k": "theoretical",
+"id": "32c3c45e79f3",
+"x": "935b58bf4473"
+},
+{
+"w": "4",
+"t": "Advanced Google Sheets: Using conditional functions, pivot tables, charts, and creating interactive dashboards.",
+"k": "practical",
+"id": "58894bdb2b7b",
+"x": "fd9afe5ccb84"
+},
+{
+"w": "5",
+"t": "Computer Troubleshooting (Cont.): Basic troubleshooting techniques and tools for diagnosing and resolving issues.",
+"k": "theoretical",
+"id": "4e941e982b0f",
+"x": "c59a288fd059"
+},
+{
+"w": "5",
+"t": "Advanced Microsoft PowerPoint: Designing professional presentations, inserting multimedia elements, and applying animations and transitions.",
+"k": "practical",
+"id": "e1bc81ac1c62",
+"x": "df91052cf696"
+},
+{
+"w": "6",
+"t": "Introduction to AI: Definition of AI, History of AI, AI Techniques and Approaches.",
+"k": "theoretical",
+"id": "eb86896e1f86",
+"x": "50ce8af4d48d"
+},
+{
+"w": "6",
+"t": "Advanced Google Slides: Creating interactive presentations and collaborating through real-time group editing.",
+"k": "practical",
+"id": "fe3978adf50b",
+"x": "b144bbb49ff9"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "6045f6948abb",
+"x": "e3bf6fd7752f"
+},
+{
+"w": "7",
+"t": "Advanced Google Forms: Creating online quizzes and surveys, linking responses to Google Sheets, and analyzing collected data.",
+"k": "practical",
+"id": "e74bea944895",
+"x": "23ebaf2a85d3"
+},
+{
+"w": "8",
+"t": "Microsoft Office and PDF Applications: Converting documents between different formats, managing PDF files, and integrating Microsoft Office applications.",
+"k": "practical",
+"id": "4924abe17038",
+"x": "7393025f2ba4"
+},
+{
+"w": "8",
+"t": "Introduction to AI (Cont.): Key Characteristics of AI, Benefits of AI, Challenges and Ethical considerations.",
+"k": "theoretical",
+"id": "e5bc49978321",
+"x": "3ad2e502c87e"
+},
+{
+"w": "9",
+"t": "Artificial Intelligence Applications: Using AI tools for academic research, writing assistance, summarization, and data analysis.",
+"k": "practical",
+"id": "04c6d8ba5bc7",
+"x": "38d6cd5e2782"
+},
+{
+"w": "9",
+"t": "The Role of AI in Modern Smartphones: AI-Driven Mobile Technologies, Virtual Assistants (Siri, Google Assistant, Alexa).",
+"k": "theoretical",
+"id": "77e1da99780b",
+"x": "b0769a3c2a75"
+},
+{
+"w": "10",
+"t": "The Role of AI in Modern Smartphones (Cont.): Adaptive Learning, Real-Time Translation Services.",
+"k": "theoretical",
+"id": "48cc0a2ad640",
+"x": "8416ab42fd07"
+},
+{
+"w": "10",
+"t": "Integrated Digital Project: Developing and presenting an integrated project using desktop office applications, cloud-based tools, and artificial intelligence applications.",
+"k": "practical",
+"id": "bf602d965b34",
+"x": "d3afb36c2f01"
+},
+{
+"w": "11",
+"t": "Applications and Tools of AI: Overview of AI Applications in Various Industries, Education and Healthcare.",
+"k": "theoretical",
+"id": "6eaa64876674",
+"x": "e5a6b693642c"
+},
+{
+"w": "12",
+"t": "Applications and Tools of AI (Cont.): Transportation, Marketing and Advertising.",
+"k": "theoretical",
+"id": "c49e3f426e65",
+"x": "88e3b753f483"
+},
+{
+"w": "13",
+"t": "Applications and Tools of AI (Cont.): Finance, Robotics and Automation Technologies.",
+"k": "theoretical",
+"id": "3a53527837cb",
+"x": "280758d873ee"
+},
+{
+"w": "14",
+"t": "AI and Society: How AI affects social, AI and international relations, AI and the future of humanity.",
+"k": "theoretical",
+"id": "f611b7ccc392",
+"x": "69f811d1254a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d1c110dc6e5c",
+"x": "b5d36f0a0c7d"
+}
+]
+},
+{
+"name": "General Pharmacology",
+"nameEn": "General Pharmacology",
+"code": "AHU15422",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "73479b91-934c-5799-b544-f561878dda61",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvfqdkqzfmis&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Pharmacology",
+"k": "theoretical",
+"id": "632e74a648d4",
+"x": "aa6f415a0c4c"
+},
+{
+"w": "1",
+"t": "Simple revision",
+"k": "practical",
+"id": "b7d46b9f38e6",
+"x": "1fc44385d8c8"
+},
+{
+"w": "2",
+"t": "Pharmacodynamics",
+"k": "theoretical",
+"id": "11e08607a4b5",
+"x": "4244750fcf38"
+},
+{
+"w": "2",
+"t": "Simple revision",
+"k": "practical",
+"id": "7214e3003c79",
+"x": "dd30d43a07c8"
+},
+{
+"w": "3",
+"t": "Renal dialysis unite",
+"k": "practical",
+"id": "7e7f86d75bb4",
+"x": "a80ad5f8f1d4"
+},
+{
+"w": "3",
+"t": "Pharmacokinetics",
+"k": "theoretical",
+"id": "b32c399a04c2",
+"x": "21432f0d12f8"
+},
+{
+"w": "4",
+"t": "Autonomic Nervous System Drugs",
+"k": "theoretical",
+"id": "94669ddc015d",
+"x": "500664c06658"
+},
+{
+"w": "4",
+"t": "Seminar",
+"k": "practical",
+"id": "bf478e418b45",
+"x": "d16036c7159a"
+},
+{
+"w": "5",
+"t": "Autonomic Nervous System Drugs",
+"k": "theoretical",
+"id": "335c347b2453",
+"x": "6a85e7b8aa8b"
+},
+{
+"w": "5",
+"t": "Renal dialysis unite",
+"k": "practical",
+"id": "5e6f370af624",
+"x": "82e6f9d459f2"
+},
+{
+"w": "6",
+"t": "Renal dialysis unite",
+"k": "practical",
+"id": "b969288e3936",
+"x": "7b4feb6dbbbc"
+},
+{
+"w": "6",
+"t": "Sedative and Narcotic Drugs",
+"k": "theoretical",
+"id": "f5088ebe0e36",
+"x": "7ae48c5ee22e"
+},
+{
+"w": "7",
+"t": "Seminar",
+"k": "practical",
+"id": "c980e7165109",
+"x": "3d47228178b3"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "dd4f75a2698c",
+"x": "ee6d43171fcb"
+},
+{
+"w": "8",
+"t": "Renal dialysis unite",
+"k": "practical",
+"id": "3e42ea494cb3",
+"x": "8eeccf99d8ef"
+},
+{
+"w": "8",
+"t": "Opioid and Antagonist Drugs",
+"k": "theoretical",
+"id": "488598568a55",
+"x": "344507887a4f"
+},
+{
+"w": "9",
+"t": "Anesthetic Drugs",
+"k": "theoretical",
+"id": "5ea233769d92",
+"x": "4e5c7e457bf3"
+},
+{
+"w": "9",
+"t": "Discussion",
+"k": "practical",
+"id": "8b88eb739f0b",
+"x": "d286c49242bc"
+},
+{
+"w": "10",
+"t": "Antiepileptic and Antipsychotic Drugs",
+"k": "theoretical",
+"id": "2e4df9815f40",
+"x": "a809fe502606"
+},
+{
+"w": "10",
+"t": "Seminar",
+"k": "practical",
+"id": "828f32ecf66f",
+"x": "8fddbb11f5ef"
+},
+{
+"w": "11",
+"t": "Antihistamines and Antiulcer Drugs",
+"k": "theoretical",
+"id": "6107fed33282",
+"x": "eac0970877de"
+},
+{
+"w": "12",
+"t": "Antidiabetic Drugs",
+"k": "theoretical",
+"id": "95d9e33aa404",
+"x": "6aeae95ae53c"
+},
+{
+"w": "13",
+"t": "Antibiotics",
+"k": "theoretical",
+"id": "eead96a5ab58",
+"x": "3ef0df62cfad"
+},
+{
+"w": "14",
+"t": "Antimicrobial Drugs",
+"k": "theoretical",
+"id": "d661aa023879",
+"x": "cf8023f3fe51"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c7add10e0c6c",
+"x": "2afbbf287155"
+}
+]
+},
+{
+"name": "General pathology",
+"nameEn": "General pathology",
+"code": "AHU15421",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "377a800d-5731-5ffa-bdff-68042a470191",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmxlu7a4yt79j&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Pathology and Laboratory Safety",
+"k": "practical",
+"id": "9a8a01069646",
+"x": "c80b32ce73b1"
+},
+{
+"w": "1",
+"t": "Introduction , Cell Types & Constitutions",
+"k": "theoretical",
+"id": "a281d2a953ce",
+"x": "44fccf2837ff"
+},
+{
+"w": "2",
+"t": "Introduction to Pathology and Laboratory Safety",
+"k": "practical",
+"id": "6dc008815092",
+"x": "f49dc78db39b"
+},
+{
+"w": "2",
+"t": "Inflammation, Acute Inflammation",
+"k": "theoretical",
+"id": "ea747e5389f1",
+"x": "da9ad47dd9e7"
+},
+{
+"w": "3",
+"t": "Inflammation, Chronic Inflammation",
+"k": "theoretical",
+"id": "9a9eb608bbbe",
+"x": "7f12bab05b93"
+},
+{
+"w": "3",
+"t": "Urinalysis and Renal Pathology",
+"k": "practical",
+"id": "f8ddd884a6ef",
+"x": "230447e5f675"
+},
+{
+"w": "4",
+"t": "Healing, repair & regeneration",
+"k": "theoretical",
+"id": "0607d2a7fd8e",
+"x": "7832cc888afe"
+},
+{
+"w": "4",
+"t": "Urinalysis and Renal Pathology",
+"k": "practical",
+"id": "cdfc19f6cf8a",
+"x": "e8d69dae51b8"
+},
+{
+"w": "5",
+"t": "Cell injury & reversible Cell injury.",
+"k": "theoretical",
+"id": "2bd0ce8e86c7",
+"x": "8d264d8ec86b"
+},
+{
+"w": "5",
+"t": "Laboratory Assessment of Renal Function",
+"k": "practical",
+"id": "8ed5367e86fd",
+"x": "d32e20d2f356"
+},
+{
+"w": "6",
+"t": "Laboratory Assessment of Renal Function",
+"k": "practical",
+"id": "3bdec738bf58",
+"x": "1ec21b81046d"
+},
+{
+"w": "6",
+"t": "Irreversible CelI injury& Cell death",
+"k": "theoretical",
+"id": "adcd40534371",
+"x": "e591f577564d"
+},
+{
+"w": "7",
+"t": "Electrolyte and Acid–Base Disorders",
+"k": "practical",
+"id": "b9e96de56af1",
+"x": "8698eea71e15"
+},
+{
+"w": "8",
+"t": "Electrolyte and Acid–Base Disorders",
+"k": "practical",
+"id": "4a27dbb8f6e2",
+"x": "9a28f7ced28d"
+},
+{
+"w": "8",
+"t": "Neoplasia ,Neoplasm ( tumor) & its nomenclature",
+"k": "theoretical",
+"id": "e52c28677169",
+"x": "e03001964c53"
+},
+{
+"w": "9",
+"t": "Characteristic of tumors",
+"k": "theoretical",
+"id": "689e74c2211b",
+"x": "acf3248b834e"
+},
+{
+"w": "9",
+"t": "Pathology of Acute Kidney Injury and Chronic Kidney Disease",
+"k": "practical",
+"id": "f3da9188a848",
+"x": "2756f56120b7"
+},
+{
+"w": "10",
+"t": "Pathology of Acute Kidney Injury and Chronic Kidney Disease",
+"k": "practical",
+"id": "03edf324edf7",
+"x": "201a6966fc3a"
+},
+{
+"w": "10",
+"t": "Grading & staging of cancers",
+"k": "theoretical",
+"id": "96dc459153a7",
+"x": "92d8341b75a3"
+},
+{
+"w": "11",
+"t": "Histopathological techniques :Sample & frxation",
+"k": "theoretical",
+"id": "b81d9142d9e9",
+"x": "9d175ba47942"
+},
+{
+"w": "12",
+"t": "Histopathological techniques: Tissue processing",
+"k": "theoretical",
+"id": "3e47c1a8fcfd",
+"x": "576b26f9f918"
+},
+{
+"w": "13",
+"t": "Histopathological techniques: blocking & sectioning",
+"k": "theoretical",
+"id": "d458454fcb94",
+"x": "9c7d12753b1c"
+},
+{
+"w": "14",
+"t": "Histopathological techniques: Staining Techniques",
+"k": "theoretical",
+"id": "346d30d2f976",
+"x": "d4481da3ec70"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "84dc0e287649",
+"x": "60ead5f949f3"
+}
+]
+},
+{
 "name": "Hematology",
 "nameEn": "Hematology",
 "code": "AHU15424",
@@ -194,6 +2581,2729 @@
 "k": "theoretical",
 "id": "41ae342d126c",
 "x": "82b6749b663b"
+}
+]
+},
+{
+"name": "Metabolism",
+"nameEn": "Metabolism",
+"code": "AHU15425",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "47ea629d-f057-59ca-9130-e4e7bd1eae09",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvhsg68cixe3&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Metabolism Introduction Clinical biochemistry",
+"k": "theoretical",
+"id": "bed6a3ba3006",
+"x": "86fad4c2a626"
+},
+{
+"w": "1",
+"t": "Introduction Clinical biochemistry + Elementary colorimetry spectrophotometry",
+"k": "practical",
+"id": "de2bd3e1be62",
+"x": "ef9ac919406f"
+},
+{
+"w": "2",
+"t": "Fasting & Postprandial blood sugar",
+"k": "practical",
+"id": "83a7e39f1ecb",
+"x": "3da52ebcc2c3"
+},
+{
+"w": "2",
+"t": "Enzymes Colorimetry spectrophotometry",
+"k": "theoretical",
+"id": "91e9a2d6e939",
+"x": "16d6fef994c4"
+},
+{
+"w": "3",
+"t": "Glucose tolerance test (GTT)",
+"k": "practical",
+"id": "507f68c0d537",
+"x": "1c4831b82ef9"
+},
+{
+"w": "3",
+"t": "Michaelis–Menten theory / Fasting & Postprandial blood sugar",
+"k": "theoretical",
+"id": "b4c24b11fab7",
+"x": "85a48b4a27f6"
+},
+{
+"w": "4",
+"t": "Estimation of serum total cholesterol + Determination of serum triglyceride",
+"k": "practical",
+"id": "1f9f9a55964f",
+"x": "80ddf68f6cb7"
+},
+{
+"w": "4",
+"t": "Carbohydrate Metabolism / GTT",
+"k": "theoretical",
+"id": "58bfe6e43756",
+"x": "9bc2b31d77cd"
+},
+{
+"w": "5",
+"t": "Lipoprotein-cholesterol fractionation",
+"k": "practical",
+"id": "33ba5be72267",
+"x": "6d1273d492db"
+},
+{
+"w": "5",
+"t": "Lactic Acid Fermentation / Serum total cholesterol",
+"k": "theoretical",
+"id": "d5ce05f97168",
+"x": "169ded40e78d"
+},
+{
+"w": "6",
+"t": "Estimation of ketone bodies in the urine",
+"k": "practical",
+"id": "b4d7cfc7c2b3",
+"x": "55c7526e3aeb"
+},
+{
+"w": "6",
+"t": "Citric acid (Krebs) cycle / Serum triglyceride",
+"k": "theoretical",
+"id": "dfa414cdd905",
+"x": "359ba288a5cb"
+},
+{
+"w": "7",
+"t": "Determination of serum total protein + Determination of serum Albumin",
+"k": "practical",
+"id": "01beb959aac2",
+"x": "e511343983ae"
+},
+{
+"w": "8",
+"t": "Electron transport chain / Lipoprotein-cholesterol fractionation",
+"k": "theoretical",
+"id": "16e967f32d70",
+"x": "620727c2ada5"
+},
+{
+"w": "8",
+"t": "Estimation of serum urea + Estimation of serum uric acid",
+"k": "practical",
+"id": "6c00a07bb8fb",
+"x": "b28490587446"
+},
+{
+"w": "9",
+"t": "Fructose Metabolism / Ketone bodies in urine",
+"k": "theoretical",
+"id": "9af3815cc010",
+"x": "5050186a89ee"
+},
+{
+"w": "9",
+"t": "Determination of serum amylase",
+"k": "practical",
+"id": "a1c2967301ae",
+"x": "06be97601053"
+},
+{
+"w": "10",
+"t": "Estimation of serum calcium + Estimation of serum phosphorus",
+"k": "practical",
+"id": "8d31bf5a81b8",
+"x": "6970875f004a"
+},
+{
+"w": "10",
+"t": "Galactose Metabolism / Serum total protein",
+"k": "theoretical",
+"id": "d4f80d72cb6a",
+"x": "f113836f2bb0"
+},
+{
+"w": "11",
+"t": "Glycogen metabolism",
+"k": "theoretical",
+"id": "3d151d44ceae",
+"x": "75d230c28c46"
+},
+{
+"w": "12",
+"t": "Protein metabolism / Serum urea",
+"k": "theoretical",
+"id": "1d3d4d93b7e7",
+"x": "10dc00deb740"
+},
+{
+"w": "13",
+"t": "Protein synthesis / Serum uric acid",
+"k": "theoretical",
+"id": "5a01f5c72bdf",
+"x": "d3759c2270c4"
+},
+{
+"w": "14",
+"t": "Nucleotide Metabolism / Serum phosphorus",
+"k": "theoretical",
+"id": "16ec3ca86752",
+"x": "b6e8d60c9c38"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "02f18aafd01d",
+"x": "51d86dc15deb"
+}
+]
+},
+{
+"name": "Specific Anatomy",
+"nameEn": "Specific Anatomy",
+"code": "AHU15423",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "14cb70a9-550a-5080-9583-f2c142d9ecf1",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuwvx5qt7rj7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Kidney External Anatomy",
+"k": "practical",
+"id": "0bf6f11d0dad",
+"x": "a36d826c6854"
+},
+{
+"w": "1",
+"t": "Introduction to the Urinary System",
+"k": "theoretical",
+"id": "5142421de917",
+"x": "43de40b8fa63"
+},
+{
+"w": "2",
+"t": "Renal Blood Vessels",
+"k": "practical",
+"id": "b87b3e097c3f",
+"x": "098bd12cd0f8"
+},
+{
+"w": "2",
+"t": "Gross Anatomy of the Kidneys",
+"k": "theoretical",
+"id": "c1b149ade8d0",
+"x": "6d2b0673305f"
+},
+{
+"w": "3",
+"t": "Internal Structure of the Kidney",
+"k": "theoretical",
+"id": "866fbd1d5b55",
+"x": "911aac0c8d19"
+},
+{
+"w": "3",
+"t": "Nephron Identification",
+"k": "practical",
+"id": "ec2ae9e5533e",
+"x": "a72fcf598a52"
+},
+{
+"w": "4",
+"t": "Renal Blood Supply",
+"k": "theoretical",
+"id": "6e94fe3df2e1",
+"x": "9c6c6ebb5b2d"
+},
+{
+"w": "4",
+"t": "Urine Formation Pathway",
+"k": "practical",
+"id": "d03280f4a2a3",
+"x": "ac966ccd0f4e"
+},
+{
+"w": "5",
+"t": "Ureter Anatomy",
+"k": "practical",
+"id": "597516b5e8a8",
+"x": "9787141603d6"
+},
+{
+"w": "5",
+"t": "NEPHRON",
+"k": "theoretical",
+"id": "8a6c1b412360",
+"x": "a74ca41d3932"
+},
+{
+"w": "6",
+"t": "Glomerulus and Bowman’s Capsule,Renal Tubules",
+"k": "theoretical",
+"id": "13ba47adb04c",
+"x": "d631e7553ec9"
+},
+{
+"w": "6",
+"t": "Urinary Bladder",
+"k": "practical",
+"id": "f103d87a4b13",
+"x": "9de93ea46b66"
+},
+{
+"w": "7",
+"t": "Urethra and Micturition",
+"k": "practical",
+"id": "589b42e233e1",
+"x": "810af562be09"
+},
+{
+"w": "7",
+"t": "MID TERM EXAM",
+"k": "theoretical",
+"id": "8ac0e17e2de5",
+"x": "6258a229694c"
+},
+{
+"w": "8",
+"t": "Anatomy of Renal Disease",
+"k": "practical",
+"id": "28a134372170",
+"x": "7e3aecd4704f"
+},
+{
+"w": "8",
+"t": "Ureters – Anatomy, course, structure",
+"k": "theoretical",
+"id": "dddacaa9e60b",
+"x": "b670634df9d1"
+},
+{
+"w": "9",
+"t": "Urinary Bladder",
+"k": "theoretical",
+"id": "1f519857f83d",
+"x": "df4f3df8225d"
+},
+{
+"w": "9",
+"t": "Dialysis-Related Anatomy",
+"k": "practical",
+"id": "f2a8a1e0a81d",
+"x": "b8836c9676fc"
+},
+{
+"w": "10",
+"t": "MALE AND FEMALE URETHRA",
+"k": "theoretical",
+"id": "51d2ba7ff9b6",
+"x": "e7e319717b13"
+},
+{
+"w": "10",
+"t": "Practical Revision & Assessment",
+"k": "practical",
+"id": "dd6f528da2a0",
+"x": "bb47ec75dd38"
+},
+{
+"w": "11",
+"t": "Kidney and Fluid–Electrolyte Balance",
+"k": "theoretical",
+"id": "acd7ed7b947b",
+"x": "755e9b69d0c9"
+},
+{
+"w": "12",
+"t": "Anatomical Changes in Renal Disease",
+"k": "theoretical",
+"id": "6b66e6cabd20",
+"x": "fef220943b63"
+},
+{
+"w": "13",
+"t": "Urinary Anatomy Related to Dialysis",
+"k": "theoretical",
+"id": "c2dd0ec063eb",
+"x": "b89e63c8313f"
+},
+{
+"w": "14",
+"t": "Integrated Review and Clinical Applications",
+"k": "theoretical",
+"id": "5711418a8f14",
+"x": "af620541163c"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "150760b81925",
+"x": "9877ff58e81a"
+}
+]
+},
+{
+"name": "Basic Immunology",
+"nameEn": "Basic Immunology",
+"code": "AHU15434",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "92d2dc27-5474-5b19-91f4-c71aedb914c7",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtqpbkbdsq1&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Immunology",
+"k": "theoretical",
+"id": "37f0578e21bf",
+"x": "37669d1b0e3f"
+},
+{
+"w": "1",
+"t": "Introduction to Serology",
+"k": "practical",
+"id": "fde5dcae32d2",
+"x": "d5589ebd49a3"
+},
+{
+"w": "2",
+"t": "Immunological Manipulations In Vivo",
+"k": "practical",
+"id": "5726ed4dd310",
+"x": "5bdf3e35f9fc"
+},
+{
+"w": "2",
+"t": "Cells of Immune System",
+"k": "theoretical",
+"id": "d93d3812172c",
+"x": "bad5be7024c2"
+},
+{
+"w": "3",
+"t": "Dilution of Serum",
+"k": "practical",
+"id": "66292ab24545",
+"x": "4c4eb62c8192"
+},
+{
+"w": "3",
+"t": "Organs of Immune System",
+"k": "theoretical",
+"id": "eac0da638fcb",
+"x": "34498f4b2aaa"
+},
+{
+"w": "4",
+"t": "Mechanisms of Innate and Adaptive Immunity",
+"k": "theoretical",
+"id": "81e904604232",
+"x": "786c1a6b511f"
+},
+{
+"w": "4",
+"t": "Hybridoma Technique",
+"k": "practical",
+"id": "e59399d07d68",
+"x": "85f20ff29385"
+},
+{
+"w": "5",
+"t": "Antigens: Definitions, Characteristics and Types",
+"k": "theoretical",
+"id": "1ac7040e408f",
+"x": "f4acf7c7de7b"
+},
+{
+"w": "5",
+"t": "C-Reactive Protein (CRP) Test",
+"k": "practical",
+"id": "c2df335a2b49",
+"x": "7c5d48c817ab"
+},
+{
+"w": "6",
+"t": "Immunoglobulins: Definitions, Characteristics and TypesAntigen-Antibody Interactions and Complexes",
+"k": "theoretical",
+"id": "270d367a8103",
+"x": "06360cf2d9a2"
+},
+{
+"w": "6",
+"t": "Preparation of Red Blood Cell Suspension",
+"k": "practical",
+"id": "c5a1ae43cf1a",
+"x": "fda1b4fcdc58"
+},
+{
+"w": "7",
+"t": "Preparation of Bacterial Antigens",
+"k": "practical",
+"id": "29dc8f9e7592",
+"x": "fe8c3a9b35aa"
+},
+{
+"w": "8",
+"t": "Hybridoma Technique",
+"k": "practical",
+"id": "3885b0ec2365",
+"x": "ea0957898fdb"
+},
+{
+"w": "8",
+"t": "Cytokines and Mediators",
+"k": "theoretical",
+"id": "531f639381fb",
+"x": "d2196b32faf7"
+},
+{
+"w": "9",
+"t": "Pregnancy Test",
+"k": "practical",
+"id": "c3b880dffaf7",
+"x": "cc8000e3a98f"
+},
+{
+"w": "9",
+"t": "Complement System: Definitions, Characteristics and Types",
+"k": "theoretical",
+"id": "f5cbcbd57516",
+"x": "9e3b9530117c"
+},
+{
+"w": "10",
+"t": "Complement Fixation Test",
+"k": "practical",
+"id": "6c80d136965d",
+"x": "ae7e36346b8f"
+},
+{
+"w": "10",
+"t": "Major Histocompatibility Complex (MHC)",
+"k": "theoretical",
+"id": "8044772579cb",
+"x": "f41a99019bff"
+},
+{
+"w": "11",
+"t": "Bacterial Immunity, Antiviral Immunity",
+"k": "theoretical",
+"id": "1d62ee6456e8",
+"x": "7c2ec0402a06"
+},
+{
+"w": "12",
+"t": "Antifungal Immunity, Antiparasitic Immunity",
+"k": "theoretical",
+"id": "8035102ec521",
+"x": "c7dad1076521"
+},
+{
+"w": "13",
+"t": "Anti-Tumor Immunity",
+"k": "theoretical",
+"id": "a659836e6cc8",
+"x": "c874f7ecc080"
+},
+{
+"w": "14",
+"t": "Autoimmunity and Autoimmune Diseases",
+"k": "theoretical",
+"id": "5b7a78923440",
+"x": "c66dbd0df98b"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "887ef2435219",
+"x": "f4a4b01cea87"
+}
+]
+},
+{
+"name": "Biostatistics",
+"nameEn": "Biostatistics",
+"code": "AHU15437",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "bf551ede-7413-597e-941e-aaaf21371419",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx0md5xls1sg&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Scope of biostatistics, its role in medicine and public health, and types of biological data.",
+"k": "theoretical",
+"id": "48f6274174a8",
+"x": "068b2e670677"
+},
+{
+"w": "1",
+"t": "Classification of Clinical Variables, Tabulation, and Graphical Representation of Hemodialysis Data",
+"k": "practical",
+"id": "4f33b73100d9",
+"x": "4b8d5fc05123"
+},
+{
+"w": "2",
+"t": "Summation notations, frequency distributions, and constructing clinical data tables.",
+"k": "theoretical",
+"id": "726a70f22d3f",
+"x": "3a0834e5e849"
+},
+{
+"w": "2",
+"t": "Measures of Central Tendency and Dispersion in Renal Function Tests",
+"k": "practical",
+"id": "80ba4ce262ba",
+"x": "419d176bcab7"
+},
+{
+"w": "3",
+"t": "Linear Correlation, Time-Series Analysis, and Diagnostic Test Probabilities",
+"k": "practical",
+"id": "8ecbbda5c668",
+"x": "8d747e61015d"
+},
+{
+"w": "3",
+"t": "Histograms, bar charts, pie charts, frequency polygons, and visual data interpretation.",
+"k": "theoretical",
+"id": "db632fa1c4eb",
+"x": "7aa0a0c1e203"
+},
+{
+"w": "4",
+"t": "Arithmetic mean, median, mode, and their applications to skewed versus normal medical data.",
+"k": "theoretical",
+"id": "32de1e35d5ca",
+"x": "432056c4eb9b"
+},
+{
+"w": "4",
+"t": "Design and Analysis of Clinical and Biological Experiments (CRD, RCBD, and Latin Square)",
+"k": "practical",
+"id": "b830b7e38f01",
+"x": "7e48f28c329e"
+},
+{
+"w": "5",
+"t": "Range, interquartile range, variance, and measuring variability in biological samples.",
+"k": "theoretical",
+"id": "0c567b36ab0d",
+"x": "4db822e85cfd"
+},
+{
+"w": "5",
+"t": "Mid-Term Practical Examination: Applied Biostatistics Assessment",
+"k": "practical",
+"id": "6a55444ea34a",
+"x": "0b0d2414e61f"
+},
+{
+"w": "6",
+"t": "Constructing and Interpreting Pie Charts, Bar Charts, and Frequency Polygons in Clinical Audits",
+"k": "practical",
+"id": "052f5e0f4d9a",
+"x": "2f64a896a585"
+},
+{
+"w": "6",
+"t": "Calculation and clinical interpretation of standard deviation in grouped and ungrouped data.",
+"k": "theoretical",
+"id": "354dd401bbd9",
+"x": "20e87de8b222"
+},
+{
+"w": "7",
+"t": "Mid-Term Examination (Theoretical and Practical assessment covering Weeks 1–6).",
+"k": "theoretical",
+"id": "2c1bb0578417",
+"x": "7c63d0146a66"
+},
+{
+"w": "7",
+"t": "Grouped Data Analysis – Mean, Median, Mode, and Standard Deviation",
+"k": "practical",
+"id": "509ba3c0c258",
+"x": "5dac69b43e69"
+},
+{
+"w": "8",
+"t": "Linear correlation, Pearson’s correlation coefficient, and assessing associations between clinical variables.",
+"k": "theoretical",
+"id": "847bfae03591",
+"x": "bd621aabe6a3"
+},
+{
+"w": "8",
+"t": "Longitudinal Time-Series Forecasting and Health Cost Index Construction",
+"k": "practical",
+"id": "fc2eb511ffa2",
+"x": "e44d8b458b4a"
+},
+{
+"w": "9",
+"t": "Analyzing longitudinal health data, disease trends over time, and seasonal variations.",
+"k": "theoretical",
+"id": "27f9dc7e7c89",
+"x": "b6b48cb9e32a"
+},
+{
+"w": "9",
+"t": "Applied Probability, Conditional Risk, and Diagnostic Test Evaluation",
+"k": "practical",
+"id": "75c7ca8a1791",
+"x": "8950476b2fb3"
+},
+{
+"w": "10",
+"t": "Construction and application of health, demographic, and medical cost indices.",
+"k": "theoretical",
+"id": "77e1a60115eb",
+"x": "5ee2b95b59f1"
+},
+{
+"w": "10",
+"t": "Comprehensive Capstone Case Study – End-to-End Biostatistics Workflow",
+"k": "practical",
+"id": "973abc0632bc",
+"x": "51fd930e1d2a"
+},
+{
+"w": "11",
+"t": "Basic probability rules, conditional probability, and diagnostic test sensitivity/specificity concepts.",
+"k": "theoretical",
+"id": "4058cd69b0bc",
+"x": "19df8a02aa87"
+},
+{
+"w": "12",
+"t": "Principles of single-factor experimental design, treatments, replication, and sources of experimental error.",
+"k": "theoretical",
+"id": "bdad91d9907c",
+"x": "bae6856c023d"
+},
+{
+"w": "13",
+"t": "Completely Randomized Design (CRD): layout, randomization procedures, and statistical analysis for homogeneous experimental units.",
+"k": "theoretical",
+"id": "7205e5fa2acf",
+"x": "03ac810f85c7"
+},
+{
+"w": "14",
+"t": "Randomized Complete Block Design (RCBD) and Latin Square Design: blocking principles to control nuisance variables in clinical trials.",
+"k": "theoretical",
+"id": "8c6a46d4e3ca",
+"x": "68f988637a2c"
+},
+{
+"w": "15",
+"t": "Comprehensive Review and Final Examination Preparation (Solving applied case studies and reviewing experimental designs).",
+"k": "theoretical",
+"id": "693b1adc808f",
+"x": "87292193f7ae"
+}
+]
+},
+{
+"name": "Clinical Pathology",
+"nameEn": "Clinical Pathology",
+"code": "AHU15431",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "868c9359-de54-58a7-b607-dd3554a481f4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwozv39ce5pw&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General aspects of kidney functions",
+"k": "theoretical",
+"id": "8410ad827f51",
+"x": "d911e1faa118"
+},
+{
+"w": "1",
+"t": "General aspects of kidney functions",
+"k": "practical",
+"id": "8a52b83dd9fb",
+"x": "f5d763062f31"
+},
+{
+"w": "2",
+"t": "Congenital abnormalities of urinary system",
+"k": "practical",
+"id": "4c1dac93edda",
+"x": "372f78c8baca"
+},
+{
+"w": "2",
+"t": "Congenital abnormalities of urinary system",
+"k": "theoretical",
+"id": "4eaef6afb5c7",
+"x": "d48136656c4d"
+},
+{
+"w": "3",
+"t": "Classification of renal diseases",
+"k": "practical",
+"id": "1aff50c0e44c",
+"x": "b37b460b5123"
+},
+{
+"w": "3",
+"t": "Classification of renal diseases",
+"k": "theoretical",
+"id": "6f66584ecddf",
+"x": "fe9434d1bd1e"
+},
+{
+"w": "4",
+"t": "Glomerular diseases",
+"k": "theoretical",
+"id": "a9cf214e8e09",
+"x": "d82d1e69de39"
+},
+{
+"w": "4",
+"t": "Glomerular diseases: causes, types, and pathology",
+"k": "practical",
+"id": "bfc5f13f7e2c",
+"x": "36b1bd860729"
+},
+{
+"w": "5",
+"t": "Tubular interstitial diseases",
+"k": "practical",
+"id": "d3796b2fa3c9",
+"x": "d1498ed1ff08"
+},
+{
+"w": "5",
+"t": "Seminar – Discussion Tubular interstitial diseases",
+"k": "theoretical",
+"id": "e758cc142640",
+"x": "7dbf4e71e402"
+},
+{
+"w": "6",
+"t": "Tubular interstitial diseasesRenal vascular diseases",
+"k": "theoretical",
+"id": "4af57caceb13",
+"x": "9bab704e0a40"
+},
+{
+"w": "6",
+"t": "Renal vascular diseases",
+"k": "practical",
+"id": "ca238b844bf6",
+"x": "ef69095b848b"
+},
+{
+"w": "7",
+"t": "Renal failure: causes, types, and pathology",
+"k": "practical",
+"id": "f28e4a9558e0",
+"x": "d1b81df01398"
+},
+{
+"w": "8",
+"t": "Renal vascular diseases",
+"k": "theoretical",
+"id": "4b205dd33b99",
+"x": "9267a2b2cbfc"
+},
+{
+"w": "8",
+"t": "End-stage renal failure: pathology",
+"k": "practical",
+"id": "bb8d5089c5f0",
+"x": "3c390997db11"
+},
+{
+"w": "9",
+"t": "Renal failure",
+"k": "theoretical",
+"id": "6f8615eddb34",
+"x": "b38ca7153462"
+},
+{
+"w": "9",
+"t": "Pathology of urinary tract infection",
+"k": "practical",
+"id": "9d01d0226372",
+"x": "d6cb817c0e7b"
+},
+{
+"w": "10",
+"t": "End-stage renal failure",
+"k": "theoretical",
+"id": "0521d555a640",
+"x": "6c93e33ea1f9"
+},
+{
+"w": "10",
+"t": "Pyelonephritis: causes, types, and pathology",
+"k": "practical",
+"id": "3b89e6f54a0a",
+"x": "8d8eca461788"
+},
+{
+"w": "11",
+"t": "Pathology of urinary tract infection",
+"k": "theoretical",
+"id": "6fa02c935d35",
+"x": "79db696d975c"
+},
+{
+"w": "12",
+"t": "Pyelonephritis Tuberculous",
+"k": "theoretical",
+"id": "2f7c2c11b7f6",
+"x": "58580f19b2a7"
+},
+{
+"w": "13",
+"t": "pyelonephritis",
+"k": "theoretical",
+"id": "fa1b8e248206",
+"x": "ea9ef3fb2ddb"
+},
+{
+"w": "14",
+"t": "Seminar – Revision",
+"k": "theoretical",
+"id": "b4f2b3723bc8",
+"x": "7a6295889206"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "4a39cc2f14fd",
+"x": "a17429064432"
+}
+]
+},
+{
+"name": "Medical Microbiology",
+"nameEn": "Medical Microbiology",
+"code": "AHU15435",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "d996a32e-90bf-5935-a5a2-7adfefa2f488",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsdcfsmjy2e&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Orientation microbiology 1",
+"k": "practical",
+"id": "30d8cab88b8b",
+"x": "00e4b0a029f8"
+},
+{
+"w": "1",
+"t": "General microbiology: introduction and classification",
+"k": "theoretical",
+"id": "59c9e0a436b4",
+"x": "2722e79b4ed7"
+},
+{
+"w": "2",
+"t": "Orientation microbiology2",
+"k": "practical",
+"id": "1d536f015393",
+"x": "a151dac76813"
+},
+{
+"w": "2",
+"t": "Bacterial classification, structure, and function",
+"k": "theoretical",
+"id": "886dc42d8d3a",
+"x": "8c0e1475f9d5"
+},
+{
+"w": "3",
+"t": "Sterilization and disinfection",
+"k": "practical",
+"id": "faaa0d321291",
+"x": "54d167a1b713"
+},
+{
+"w": "3",
+"t": "Microbial growth and metabolism",
+"k": "theoretical",
+"id": "fea61e60f398",
+"x": "b2a0e55927dc"
+},
+{
+"w": "4",
+"t": "Bacterial cultivation",
+"k": "theoretical",
+"id": "07230ed26d6c",
+"x": "4f6ea9dacf8d"
+},
+{
+"w": "4",
+"t": "The microscope",
+"k": "practical",
+"id": "9a1a47ff7bbc",
+"x": "ad1f91e001ee"
+},
+{
+"w": "5",
+"t": "Pathogenicity of bacteria",
+"k": "theoretical",
+"id": "114e03244eed",
+"x": "8b90a687b4a9"
+},
+{
+"w": "5",
+"t": "Media preparation",
+"k": "practical",
+"id": "d3371ca784f5",
+"x": "f5f44a9dd5ae"
+},
+{
+"w": "6",
+"t": "Aseptic technique, mixed culture",
+"k": "practical",
+"id": "c2541315a73d",
+"x": "2667f3a97336"
+},
+{
+"w": "6",
+"t": "Enterobacteria: classification, morphology, cultural characteristics, biochemical reactions, toxin production",
+"k": "theoretical",
+"id": "e92b4487ea74",
+"x": "ff15f0933b94"
+},
+{
+"w": "7",
+"t": "Streak plates of a single strain",
+"k": "practical",
+"id": "fbfc4459ba0d",
+"x": "0315d548803d"
+},
+{
+"w": "8",
+"t": "Growth on different media",
+"k": "practical",
+"id": "378e3c501861",
+"x": "b611df909289"
+},
+{
+"w": "8",
+"t": "Pseudomonas: morphology, cultural characteristics, biochemical reactions, toxin production",
+"k": "theoretical",
+"id": "cc4777c2beeb",
+"x": "926ca7ed41bb"
+},
+{
+"w": "9",
+"t": "Colonial morphology and staining",
+"k": "practical",
+"id": "10351f911651",
+"x": "8c46093c34f1"
+},
+{
+"w": "9",
+"t": "The role of bacterial biofilms",
+"k": "theoretical",
+"id": "661aa8f9de36",
+"x": "0a6a9cbc5901"
+},
+{
+"w": "10",
+"t": "Gram staining",
+"k": "practical",
+"id": "43e2e4305486",
+"x": "f8409e9876dc"
+},
+{
+"w": "10",
+"t": "Gram-positive bacteria",
+"k": "theoretical",
+"id": "ed8e247ad69b",
+"x": "3717a0e1e13d"
+},
+{
+"w": "11",
+"t": "Gram-negative bacteria",
+"k": "theoretical",
+"id": "3f61f1146733",
+"x": "30018270eee1"
+},
+{
+"w": "12",
+"t": "Bacterial spores: structure, types, sporulation, and germination",
+"k": "theoretical",
+"id": "fdbe446d7915",
+"x": "0beba0fef27b"
+},
+{
+"w": "13",
+"t": "Listeria pathogenesis",
+"k": "theoretical",
+"id": "b7750c1dd072",
+"x": "ebb8336ea5ba"
+},
+{
+"w": "14",
+"t": "Important human pathogens: Mycobacterium tuberculosis-General characteristics of viruses, structure, viral genome; bacterial vaccination",
+"k": "theoretical",
+"id": "c158bad25717",
+"x": "f2f2f803577f"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "cecf49da0693",
+"x": "c1d0b7fe5580"
+}
+]
+},
+{
+"name": "Metabolic Disorders",
+"nameEn": "Metabolic Disorders",
+"code": "AHU15433",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "9f086117-c027-5810-903b-28ddb89aa8b6",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwp1b9h8297s&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to metabolic disorders and classification of metabolic diseases.",
+"k": "theoretical",
+"id": "88130c149cf9",
+"x": "e39d595da98b"
+},
+{
+"w": "1",
+"t": "Estimation of Serum Albumin",
+"k": "practical",
+"id": "d16d005c4e09",
+"x": "9b2419efb285"
+},
+{
+"w": "2",
+"t": "Diabetes mellitus, disorders of fructose metabolism, disorders of galactose metabolism, and glycogen storage diseases.",
+"k": "theoretical",
+"id": "b002e402408e",
+"x": "6d2f5a5bb6fb"
+},
+{
+"w": "2",
+"t": "Estimation of Serum Urea (Enzymatic Method)",
+"k": "practical",
+"id": "d30687b666d7",
+"x": "34e3b83c43c0"
+},
+{
+"w": "3",
+"t": "Estimation of serum urea (Nessler's method).",
+"k": "practical",
+"id": "94c46350e10e",
+"x": "78b00eeb7102"
+},
+{
+"w": "3",
+"t": "Protein metabolism disorders and uremia.",
+"k": "theoretical",
+"id": "d340193b5315",
+"x": "b18219c7d353"
+},
+{
+"w": "4",
+"t": "Estimation of Serum Uric Acid",
+"k": "practical",
+"id": "3c46aa54de2c",
+"x": "52df44eb416e"
+},
+{
+"w": "4",
+"t": "Homocystinuria and cystinuria.",
+"k": "theoretical",
+"id": "4573c3d6e8d2",
+"x": "4f2782052cc4"
+},
+{
+"w": "5",
+"t": "Estimation of Serum Total Bilirubin and Direct Bilirubin",
+"k": "practical",
+"id": "33eb8119bd6f",
+"x": "d836ebb26267"
+},
+{
+"w": "5",
+"t": "Albinism and phenylketonuria (PKU).",
+"k": "theoretical",
+"id": "9a71821cc204",
+"x": "5541d9bbb326"
+},
+{
+"w": "6",
+"t": "Estimation of Serum Sodium",
+"k": "practical",
+"id": "ac540f98ee72",
+"x": "a519f2f80278"
+},
+{
+"w": "6",
+"t": "Classification of lipid metabolism disorders.",
+"k": "theoretical",
+"id": "c2daa95d0d3e",
+"x": "ba6f67ec70a2"
+},
+{
+"w": "7",
+"t": "Estimation of Serum Potassium",
+"k": "practical",
+"id": "1a2692de9d6a",
+"x": "da66c5866e7d"
+},
+{
+"w": "8",
+"t": "primary hyperlipidemias and normal lipid profile values.",
+"k": "theoretical",
+"id": "d6e833764832",
+"x": "12feaffcc126"
+},
+{
+"w": "8",
+"t": "Estimation of Serum Calcium",
+"k": "practical",
+"id": "f10e86d4a856",
+"x": "2cd9759eca31"
+},
+{
+"w": "9",
+"t": "Introduction to nucleotide metabolism disorders.",
+"k": "theoretical",
+"id": "5c530a4895b6",
+"x": "df5a70276574"
+},
+{
+"w": "9",
+"t": "Estimation of Serum Phosphorus",
+"k": "practical",
+"id": "fd133773fe27",
+"x": "de9c8c57ddb8"
+},
+{
+"w": "10",
+"t": "Estimation of Serum Iron",
+"k": "practical",
+"id": "10b81d6dee82",
+"x": "12af9420da36"
+},
+{
+"w": "10",
+"t": "Purine and pyrimidine metabolism disorders.",
+"k": "theoretical",
+"id": "b59ca1edbfb4",
+"x": "65b2393a8a53"
+},
+{
+"w": "11",
+"t": "Adenosine deaminase deficiency.",
+"k": "theoretical",
+"id": "649e8302290a",
+"x": "371027ade3a2"
+},
+{
+"w": "12",
+"t": "Xanthine oxidase deficiency.",
+"k": "theoretical",
+"id": "0fb8b3aed2b1",
+"x": "7c1dc8e32c33"
+},
+{
+"w": "13",
+"t": "Gout and hyperuricemia.",
+"k": "theoretical",
+"id": "50e2f50e40b9",
+"x": "44b7915a844f"
+},
+{
+"w": "14",
+"t": "Disorders of hemoglobin.",
+"k": "theoretical",
+"id": "440345b5ada8",
+"x": "a0784af7eb00"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "e8608beda07b",
+"x": "c23641e933f9"
+}
+]
+},
+{
+"name": "Specific Pharmacology related to Kidney",
+"nameEn": "Specific Pharmacology related to Kidney",
+"code": "AHU15432",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "ffae1b2a-de08-5815-af1a-b7b92239742a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtt0qy4tzhl&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Identification and Classification of Diuretics and Their Clinical Uses",
+"k": "practical",
+"id": "0b24d5cf8d72",
+"x": "0979340e8efa"
+},
+{
+"w": "1",
+"t": "Diuretics: Classification and Mechanisms of Action",
+"k": "theoretical",
+"id": "2fdefb07beec",
+"x": "b3869404a2a6"
+},
+{
+"w": "2",
+"t": "Diuretics: Therapeutic Uses, Dosages, Side Effects, and Contraindications",
+"k": "theoretical",
+"id": "141bd1efd2b7",
+"x": "5d5ff23f0707"
+},
+{
+"w": "2",
+"t": "Practical Calculations of Drug Dosages and Identification of Adverse Effects and Contraindications",
+"k": "practical",
+"id": "d2c73b850a8c",
+"x": "650ab973488c"
+},
+{
+"w": "3",
+"t": "Identification of Antihypertensive Drugs and Their Clinical Applications in Renal Patients",
+"k": "practical",
+"id": "39fdd663a19f",
+"x": "3510393d66f9"
+},
+{
+"w": "3",
+"t": "Antihypertensive Drugs: Classification, Mechanisms of Action, and Clinical Uses",
+"k": "theoretical",
+"id": "b15aed74c60b",
+"x": "b1d5ff819e52"
+},
+{
+"w": "4",
+"t": "Identification of Vasopressors and Inotropes and Their Clinical Uses",
+"k": "practical",
+"id": "03e56792f6ed",
+"x": "1b6a23b4f0b5"
+},
+{
+"w": "4",
+"t": "Vasopressors and Inotropes: Types, Mechanisms, and Therapeutic Uses",
+"k": "theoretical",
+"id": "6d882f02ad34",
+"x": "41e34c2b2562"
+},
+{
+"w": "5",
+"t": "Identification and Comparison of Colloids and Crystalloids",
+"k": "practical",
+"id": "1209482f03a0",
+"x": "fe11d9e2f8ab"
+},
+{
+"w": "5",
+"t": "Colloids and Crystalloids: Types, Composition, and Clinical Applications",
+"k": "theoretical",
+"id": "42900589064b",
+"x": "dc1ced89fc6e"
+},
+{
+"w": "6",
+"t": "Preparation and Administration Principles of Erythropoietin and Iron Preparations",
+"k": "practical",
+"id": "152725b91c71",
+"x": "8f890ce56f4c"
+},
+{
+"w": "6",
+"t": "Erythropoietin: Mechanism of Action and Therapeutic Uses",
+"k": "theoretical",
+"id": "e241e15ab836",
+"x": "0b0a13d4d36c"
+},
+{
+"w": "7",
+"t": "Supplements Used in Dialysis Patients",
+"k": "theoretical",
+"id": "4be1dbbb3267",
+"x": "070885fabcca"
+},
+{
+"w": "7",
+"t": "Identification of Supplements Used in Dialysis Patients",
+"k": "practical",
+"id": "c8e0a684e300",
+"x": "9232f20af5e2"
+},
+{
+"w": "8",
+"t": "Iron Supplementation: Types, Uses, and Adverse Effects",
+"k": "theoretical",
+"id": "6938720a6805",
+"x": "819c07e5f7d2"
+},
+{
+"w": "8",
+"t": "Demonstration of Anticoagulants and Protamine Sulfate in Dialysis",
+"k": "practical",
+"id": "d405250a4657",
+"x": "5289bf146f9d"
+},
+{
+"w": "9",
+"t": "Anticoagulants: Classification, Mechanisms, and Clinical Applications",
+"k": "theoretical",
+"id": "54509d259b61",
+"x": "3ede820c7ae3"
+},
+{
+"w": "9",
+"t": "Identification and Selection of Antibiotics for Dialysis Patients",
+"k": "practical",
+"id": "f3acf795a528",
+"x": "44e08df5e27d"
+},
+{
+"w": "10",
+"t": "Protamine Sulfate: Mechanism of Action and Clinical Applications",
+"k": "theoretical",
+"id": "9069403a88ca",
+"x": "fa7cad6f941c"
+},
+{
+"w": "10",
+"t": "Familiarization with CRRT Equipment, Hemodialysis Solutions, and Their Clinical Applications",
+"k": "practical",
+"id": "fd608249b6a0",
+"x": "c37e6f7a7464"
+},
+{
+"w": "11",
+"t": "Antibiotics in Dialysis: Selection, Dosages, and Clinical Uses",
+"k": "theoretical",
+"id": "1429b935e417",
+"x": "30f012055ff2"
+},
+{
+"w": "12",
+"t": "Continuous Renal Replacement Therapy (CRRT): Basic Principles and Types",
+"k": "theoretical",
+"id": "96cbc12f4e20",
+"x": "29a52b8b0de1"
+},
+{
+"w": "13",
+"t": "Continuous Renal Replacement Therapy (CRRT): Clinical Applications",
+"k": "theoretical",
+"id": "5442b0136923",
+"x": "992f00032edb"
+},
+{
+"w": "14",
+"t": "Hemodialysis Solutions: Composition and Types",
+"k": "theoretical",
+"id": "8c489a23f7a6",
+"x": "b281db1cf9db"
+},
+{
+"w": "15",
+"t": "Hemodialysis Solutions: Therapeutic Applications and Uses",
+"k": "theoretical",
+"id": "cfade16a321f",
+"x": "3c35a37ed879"
+}
+]
+},
+{
+"name": "Clinical Biochemistry",
+"nameEn": "Clinical Biochemistry",
+"code": "AHU15446",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "c59fd5ae-52d1-58ac-9ee1-7a8e78120e3f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmxmdwu0zwep9&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Estimation of serum Na, K",
+"k": "practical",
+"id": "312f6bdcfca3",
+"x": "87520b3c041f"
+},
+{
+"w": "1",
+"t": "Water homeostasis",
+"k": "theoretical",
+"id": "7d22bb9abcad",
+"x": "a6a96af6a635"
+},
+{
+"w": "2",
+"t": "Serum total Ca",
+"k": "practical",
+"id": "c4bd5afcd6bc",
+"x": "dc45d7913144"
+},
+{
+"w": "2",
+"t": "MINERAL METABOLISM: ft Electrolytes: Na, K, Cl",
+"k": "theoretical",
+"id": "ea2ec8f2a182",
+"x": "9a4af47ccf5b"
+},
+{
+"w": "3",
+"t": "Estimation of serum Fe, Ca",
+"k": "practical",
+"id": "230b168cdfb5",
+"x": "73e5d5a5e7ac"
+},
+{
+"w": "3",
+"t": "Mg, Ca, phosphate",
+"k": "theoretical",
+"id": "d778577ed8a8",
+"x": "fe210e77b310"
+},
+{
+"w": "4",
+"t": "Estimation of glycated hemoglobin (HbA1c)",
+"k": "practical",
+"id": "991c054ab653",
+"x": "605cd93e6ab9"
+},
+{
+"w": "4",
+"t": "Trace minerals: iron, copper, zinc",
+"k": "theoretical",
+"id": "bfadf74c2e69",
+"x": "0e94af0b1c36"
+},
+{
+"w": "5",
+"t": "Diabetes mellitus (types, diagnosis, insulin function)",
+"k": "theoretical",
+"id": "0a97aad4e4cf",
+"x": "a00ffb6ec1c1"
+},
+{
+"w": "5",
+"t": "Urinary glucose test; albuminuria",
+"k": "practical",
+"id": "847b216ef80f",
+"x": "a9a48531fde5"
+},
+{
+"w": "6",
+"t": "lipid profile Cholesterol , Triglyceride",
+"k": "practical",
+"id": "8d2aa637894d",
+"x": "bbb27fee6e71"
+},
+{
+"w": "6",
+"t": "Complications of diabetes mellitus; laboratory monitoring of diabetic patients",
+"k": "theoretical",
+"id": "b239410a8ee7",
+"x": "a789e37274e7"
+},
+{
+"w": "7",
+"t": "Estimation of Serum Total Protein",
+"k": "practical",
+"id": "9b8b1e5b4df5",
+"x": "2abafc97a910"
+},
+{
+"w": "8",
+"t": "BLOOD GASES, pH, blood buffers; respiratory regulation; renal regulation",
+"k": "theoretical",
+"id": "2a1a1f3ed478",
+"x": "aea207cb3d26"
+},
+{
+"w": "8",
+"t": "Estimation of Serum Creatinine",
+"k": "practical",
+"id": "91c8b6f44177",
+"x": "7c60277e9e9f"
+},
+{
+"w": "9",
+"t": "Types of acid–base imbalance",
+"k": "theoretical",
+"id": "375145ff0984",
+"x": "ef2b0444746a"
+},
+{
+"w": "9",
+"t": "Bilirubin: total, direct and indirect.",
+"k": "practical",
+"id": "46c894ddf7ac",
+"x": "5cc5c113dcaa"
+},
+{
+"w": "10",
+"t": "Alanine transaminase (ALT); aspartate transaminase (AST)",
+"k": "practical",
+"id": "5755b28a816a",
+"x": "5258dd61e53f"
+},
+{
+"w": "10",
+"t": "LIVER: ft Physiology and role in metabolism ft Bilirubin metabolism ft Liver function tests",
+"k": "theoretical",
+"id": "b0e08bf3e23b",
+"x": "0afbef16576f"
+},
+{
+"w": "11",
+"t": "KIDNEY: ft Functions ft Renal function tests",
+"k": "theoretical",
+"id": "16bec9b14ce8",
+"x": "af1f4c9edbe5"
+},
+{
+"w": "12",
+"t": "Proteinuria; renal failure (acute, chronic)",
+"k": "theoretical",
+"id": "a7f2d2271938",
+"x": "5358f1126511"
+},
+{
+"w": "13",
+"t": "Cholesterol, triglycerides (T.G.), phospholipids, lipoproteins",
+"k": "theoretical",
+"id": "af2a51d999be",
+"x": "2ec9dca7ea37"
+},
+{
+"w": "14",
+"t": "Disorders of lipid metabolism",
+"k": "theoretical",
+"id": "ecc636eaec3b",
+"x": "f4ab9026cb9e"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "e6f4cccd732a",
+"x": "4f8e713f8e0e"
+}
+]
+},
+{
+"name": "Communication skills",
+"nameEn": "Communication skills",
+"code": "AHU15444",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "da114f77-3e94-58b9-bec6-66c49e9fa692",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuwu8t9jkikk&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Healthcare Communication",
+"k": "theoretical",
+"id": "4ee4c56636e6",
+"x": "879c5d02953f"
+},
+{
+"w": "1",
+"t": "Introductions, professional language, verbal & non-verbal communication",
+"k": "practical",
+"id": "eff490013ee7",
+"x": "8454d3de923e"
+},
+{
+"w": "2",
+"t": "Verbal & Non-Verbal Communication",
+"k": "theoretical",
+"id": "02597d65f32f",
+"x": "b82bea77a098"
+},
+{
+"w": "2",
+"t": "Listening exercises, open/closed questions, clarification",
+"k": "practical",
+"id": "910e9d6d89b6",
+"x": "f7e65561d04f"
+},
+{
+"w": "3",
+"t": "COMMUNICATIONS BARRIERS",
+"k": "theoretical",
+"id": "cd8470f0736e",
+"x": "4efa1954ec1e"
+},
+{
+"w": "3",
+"t": "Greeting patients, introducing yourself, building trust and rapport",
+"k": "practical",
+"id": "f6aa85185b6c",
+"x": "ae3ec8c59577"
+},
+{
+"w": "4",
+"t": "Explaining dialysis procedures, preparation, and aftercare in simple language",
+"k": "practical",
+"id": "6937d67415c7",
+"x": "9d09987c637d"
+},
+{
+"w": "4",
+"t": "PRESENTATION SKILLS",
+"k": "theoretical",
+"id": "b3d54388d48c",
+"x": "bd02740b6896"
+},
+{
+"w": "5",
+"t": "lISTENING SKILLS",
+"k": "theoretical",
+"id": "2db13743a702",
+"x": "ba52696b614d"
+},
+{
+"w": "5",
+"t": "Communicating with anxious, fearful, elderly, and distressed patients",
+"k": "practical",
+"id": "c88408202612",
+"x": "bc8e052e7479"
+},
+{
+"w": "6",
+"t": "Managing anger, complaints, disagreement, and de-escalation",
+"k": "practical",
+"id": "a0a4ae1815b1",
+"x": "25be3a3209cf"
+},
+{
+"w": "6",
+"t": "SPEAKING SKILLS",
+"k": "theoretical",
+"id": "e518269a8916",
+"x": "77d8c3e770bd"
+},
+{
+"w": "7",
+"t": "MID TERM EXAM",
+"k": "theoretical",
+"id": "68a39f28ad89",
+"x": "5651438a44c8"
+},
+{
+"w": "7",
+"t": "Reporting symptoms, machine alarms, abnormal observations, and urgent situations",
+"k": "practical",
+"id": "d38b6794d7b3",
+"x": "a1011ba3c869"
+},
+{
+"w": "8",
+"t": "READING SKILLS",
+"k": "theoretical",
+"id": "0753795c06ff",
+"x": "f1d4aa130eea"
+},
+{
+"w": "8",
+"t": "SBAR, communicating with nurses/doctors, shift handover and escalation",
+"k": "practical",
+"id": "84f4cdf0e172",
+"x": "ee42f7bd7fd8"
+},
+{
+"w": "9",
+"t": "WRITING SKILLS",
+"k": "theoretical",
+"id": "1c7676d9a389",
+"x": "d0ce4e302097"
+},
+{
+"w": "9",
+"t": "Clinical documentation, incident reporting, privacy and confidentiality",
+"k": "practical",
+"id": "a6d825429261",
+"x": "0aeb0f1f9d77"
+},
+{
+"w": "10",
+"t": "Complete dialysis communication scenarios, role-play, OSCE and feedback",
+"k": "practical",
+"id": "86f241729fcc",
+"x": "0a2224ba7b06"
+},
+{
+"w": "10",
+"t": "Teamwork & Interprofessional Communication",
+"k": "theoretical",
+"id": "fff9fe1d368a",
+"x": "5b854e7926f4"
+},
+{
+"w": "11",
+"t": "Handover & Clinical Documentation",
+"k": "theoretical",
+"id": "a0ad3cdf3841",
+"x": "5220e5ad1974"
+},
+{
+"w": "12",
+"t": "Ethics & Confidentiality",
+"k": "theoretical",
+"id": "b24e132894c6",
+"x": "37287e0c3bc2"
+},
+{
+"w": "13",
+"t": "Patient-Centred Communication",
+"k": "theoretical",
+"id": "6a75cc3e707c",
+"x": "cfc83411bd46"
+},
+{
+"w": "14",
+"t": "Communication with Dialysis Patients",
+"k": "theoretical",
+"id": "fc6f1e70feb2",
+"x": "62e8b5e7432d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "651eb2d390eb",
+"x": "106cb134cddd"
+}
+]
+},
+{
+"name": "Fundimentals of Fluids administration and blood transfusion",
+"nameEn": "Fundimentals of Fluids administration and blood transfusion",
+"code": "AHU15441",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "9857a708-0c52-5449-8666-62e1ca218023",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwj04vh8oyv2&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to blood transfusion and fluid therapy: definitions, basic principles, essential elements, and clinical importance.",
+"k": "theoretical",
+"id": "025ed7826fa1",
+"x": "1a2e1b60b517"
+},
+{
+"w": "1",
+"t": "Introduction to blood components: identification of red blood cells, white blood cells, platelets, and plasma, with demonstration of their characteristics, physiological functions, and clinical importance.",
+"k": "practical",
+"id": "33711c9e7c8f",
+"x": "19d8ed525c2f"
+},
+{
+"w": "2",
+"t": "Main indications for blood transfusion and the historical background of blood transfusion practices",
+"k": "theoretical",
+"id": "3d444c078374",
+"x": "9011a280caf8"
+},
+{
+"w": "2",
+"t": "Seminar discussion on the main indications for blood transfusion, including clinical conditions requiring blood components, expected therapeutic benefits, potential risks, and patient safety considerations.",
+"k": "practical",
+"id": "4f790d712c43",
+"x": "6722667807ff"
+},
+{
+"w": "3",
+"t": "Seminar discussion on Rhesus (Rh) incompatibility, including Rh antigens, Rh-positive and Rh-negative blood groups, mechanisms of incompatibility, clinical consequences, and prevention.",
+"k": "practical",
+"id": "276542c48d07",
+"x": "7adb01a219d9"
+},
+{
+"w": "3",
+"t": "The main components of blood: red blood cells, white blood cells, platelets, plasma, and their functions.",
+"k": "theoretical",
+"id": "aad368e7964c",
+"x": "c52c77271d21"
+},
+{
+"w": "4",
+"t": "Educational video demonstration of blood matching procedures, including ABO and Rh blood grouping, compatibility testing, crossmatching principles, interpretation of simulated results, and prevention of incompatible transfusions.",
+"k": "practical",
+"id": "2688773003f0",
+"x": "9af4a2eecee4"
+},
+{
+"w": "4",
+"t": "Rhesus (Rh) factors: Rh blood group system, Rh antigens, and Rh incompatibility.",
+"k": "theoretical",
+"id": "b6e6fb8893b8",
+"x": "fb825d864f80"
+},
+{
+"w": "5",
+"t": "Supervised educational visit to a blood bank to observe blood collection, donor identification, blood grouping, compatibility testing, component processing, storage procedures, documentation, and quality control practices.",
+"k": "practical",
+"id": "219a9bd51267",
+"x": "807ecc7fa90b"
+},
+{
+"w": "5",
+"t": "ABO blood groups, crossmatching, and blood compatibility: principles and clinical importance",
+"k": "theoretical",
+"id": "7febccb99eef",
+"x": "15f6497badaa"
+},
+{
+"w": "6",
+"t": "Practical revision and group discussion covering blood components, transfusion indications, Rh incompatibility, blood matching principles, and observations from the blood bank visit.",
+"k": "practical",
+"id": "b7bea7c41d6a",
+"x": "f889c08a77cf"
+},
+{
+"w": "7",
+"t": "Seminar discussion on blood fractionation and component separation, including red blood cell concentrates, platelet components, plasma, and their clinical indications and therapeutic applications.",
+"k": "practical",
+"id": "1ec581b7b7e4",
+"x": "86e5ce3cff8c"
+},
+{
+"w": "8",
+"t": "Seminar discussion on blood storage principles, including component-specific storage requirements, preservation, transportation, labeling, traceability, quality assurance, and prevention of storage-related errors.",
+"k": "practical",
+"id": "3433875eb3f5",
+"x": "00a0229a88d8"
+},
+{
+"w": "8",
+"t": "Blood fractions and their clinical uses, including red blood cell concentrates, platelets, and plasma.",
+"k": "theoretical",
+"id": "b628c6c093cb",
+"x": "5f932ab8becb"
+},
+{
+"w": "9",
+"t": "Educational video presentation on blood transfusion guidelines and donor preparation, including donor eligibility, screening, identification, informed consent, infection prevention, donor safety, and documentation. 6,",
+"k": "practical",
+"id": "716493e8654c",
+"x": "53bb939350af"
+},
+{
+"w": "9",
+"t": "Blood donation and donor selection: eligibility criteria, donor screening, preparation, and safety.",
+"k": "theoretical",
+"id": "c7a5b15fb4d0",
+"x": "941d34c471a5"
+},
+{
+"w": "10",
+"t": "Seminar discussion on the different types of blood transfusion, including whole blood and component transfusion, clinical indications, product selection, compatibility considerations, and patient safety.",
+"k": "practical",
+"id": "533a46501646",
+"x": "b5e4009c3978"
+},
+{
+"w": "10",
+"t": "Blood storage: principles, guidelines, storage conditions, handling, and quality control.",
+"k": "theoretical",
+"id": "b78710ddbe6a",
+"x": "a427eb7a9df9"
+},
+{
+"w": "12",
+"t": "Blood transfusion orders: requests, patient identification, documentation, and communication with the blood bank.",
+"k": "theoretical",
+"id": "5a11c9330fef",
+"x": "f15be66dca2d"
+},
+{
+"w": "13",
+"t": "General instructions for administering blood to patients: pre-transfusion checks, monitoring, and patient safety.",
+"k": "theoretical",
+"id": "8a5bb7c13e09",
+"x": "8c1708264914"
+},
+{
+"w": "14",
+"t": "Major complications of blood transfusion: transfusion reactions, recognition, immediate response, and prevention.",
+"k": "theoretical",
+"id": "dabbe06543c8",
+"x": "6364d33f0ef4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "ed6f5b1c0a51",
+"x": "95d3ece5eecc"
+}
+]
+},
+{
+"name": "Fundimentals of Renal dialysis technique",
+"nameEn": "Fundimentals of Renal dialysis technique",
+"code": "AHU15443",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "194bdeba-3bfc-5ae0-a613-aee7b34e742f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmw0er9dhgufu&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Definition, principles, elements and importance of renal dialysis",
+"k": "theoretical",
+"id": "645af0473262",
+"x": "5850627a66b3"
+},
+{
+"w": "1",
+"t": "Haemodialysis approaches, diffusion, osmosis, ultrafiltration and solvent drag",
+"k": "practical",
+"id": "fe01047d9c02",
+"x": "4e8bd0ca58fb"
+},
+{
+"w": "2",
+"t": "Equipment used in dialysis, monitoring and safety checking",
+"k": "practical",
+"id": "3fe653890afb",
+"x": "fc6f656d24b0"
+},
+{
+"w": "2",
+"t": "Main indications for renal dialysis and dialysis circuit",
+"k": "theoretical",
+"id": "48a2bc81f621",
+"x": "8cb7353bd3ac"
+},
+{
+"w": "3",
+"t": "Main vascular access: arteriovenous fistula, graft and central venous catheter",
+"k": "theoretical",
+"id": "714c346e0548",
+"x": "f84250cc4327"
+},
+{
+"w": "3",
+"t": "Arteriovenous access monitoring, complications and infection prevention",
+"k": "practical",
+"id": "f6bdd04118a7",
+"x": "2f819c82e7cb"
+},
+{
+"w": "4",
+"t": "Dialyzer types, membranes, surface area, clearance and Kt/V",
+"k": "theoretical",
+"id": "35d60e18a3de",
+"x": "24d2069c808a"
+},
+{
+"w": "4",
+"t": "Haemodialysis machine preparation and settings",
+"k": "practical",
+"id": "4b5659e8a84f",
+"x": "b1889075089c"
+},
+{
+"w": "5",
+"t": "Dialysis solution composition, indications, purposes, quality and safety",
+"k": "theoretical",
+"id": "b62bd1856fb4",
+"x": "58f8630f810f"
+},
+{
+"w": "5",
+"t": "Blood circuit, blood temperature control module and blood volume monitor",
+"k": "practical",
+"id": "f9fc43aa3c0b",
+"x": "609c022e130d"
+},
+{
+"w": "6",
+"t": "Dialyzers and dialysis membranes",
+"k": "practical",
+"id": "abdf87be744a",
+"x": "fe9c5a55eac9"
+},
+{
+"w": "7",
+"t": "Dialysis solutions, fluid quality control and different mixing ratios",
+"k": "practical",
+"id": "b4860213e9cc",
+"x": "3d05d9c22f53"
+},
+{
+"w": "7",
+"t": "Pre-hemodialysis assessment and monitoring during dialysis",
+"k": "theoretical",
+"id": "bce68835e376",
+"x": "58429de103c6"
+},
+{
+"w": "8",
+"t": "Dialysis solutions, composition, bicarbonate concentration and distribution system",
+"k": "practical",
+"id": "84a93ffe74a3",
+"x": "c519cf99490a"
+},
+{
+"w": "8",
+"t": "Post-hemodialysis assessment and complications during dialysis",
+"k": "theoretical",
+"id": "a178aec0c34b",
+"x": "47e358541752"
+},
+{
+"w": "9",
+"t": "Final dialysis solution composition",
+"k": "practical",
+"id": "0450d200dee0",
+"x": "cdd3509cae3f"
+},
+{
+"w": "9",
+"t": "Anticoagulation: objectives, types and indications",
+"k": "theoretical",
+"id": "22424bacd471",
+"x": "7f53401813ce"
+},
+{
+"w": "10",
+"t": "Dialyzer reuse: indications and purposes",
+"k": "theoretical",
+"id": "338d2927f819",
+"x": "d3fc10549e7d"
+},
+{
+"w": "10",
+"t": "Disinfection of dialysis machines",
+"k": "practical",
+"id": "a00781af98f7",
+"x": "4bb80c37f0c8"
+},
+{
+"w": "12",
+"t": "Water treatment system: basics, disinfection and sterilization",
+"k": "theoretical",
+"id": "6f0414c831ca",
+"x": "33e0ac5ef8ec"
+},
+{
+"w": "13",
+"t": "Peritoneal dialysis: indications and principles",
+"k": "theoretical",
+"id": "1743793d0bd5",
+"x": "732202613ff0"
+},
+{
+"w": "14",
+"t": "Infection control practices and universal precautions",
+"k": "theoretical",
+"id": "a6bc9cad5493",
+"x": "0597b690a4b3"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "fa34a316ad0a",
+"x": "f3185a5a0903"
+}
+]
+},
+{
+"name": "Safety in Labratories",
+"nameEn": "Safety in Labratories",
+"code": "AHU15442",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "5d6ae6d5-f21a-578a-a4b4-a06689e0ebc5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv6zdiuas43l&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction and Administrative Controls",
+"k": "theoretical",
+"id": "9df544c97f88",
+"x": "605710193f2b"
+},
+{
+"w": "1",
+"t": "Introduction to Laboratory Safety Equipment and Administrative Controls",
+"k": "practical",
+"id": "df97bebd0171",
+"x": "f29ef74ed896"
+},
+{
+"w": "2",
+"t": "Identification of Biological Hazards and Infection Control Procedures",
+"k": "practical",
+"id": "59b3ceb499d2",
+"x": "b61a5d8a7de7"
+},
+{
+"w": "2",
+"t": "Biological Hazards",
+"k": "theoretical",
+"id": "b8f505f23edc",
+"x": "4c92ec7d5126"
+},
+{
+"w": "3",
+"t": "Chemical and Physical Hazards",
+"k": "theoretical",
+"id": "0dbc2a39d26f",
+"x": "432987542707"
+},
+{
+"w": "3",
+"t": "Identification and Safe Handling of Chemical and Physical Hazards",
+"k": "practical",
+"id": "964da0a86cb8",
+"x": "2aa354b790c7"
+},
+{
+"w": "4",
+"t": "First Aid Equipment and Basic First Aid Procedures",
+"k": "practical",
+"id": "1b0fbd896e78",
+"x": "fe547159b3e2"
+},
+{
+"w": "4",
+"t": "First Aid (Equipment and Procedures)",
+"k": "theoretical",
+"id": "8aa36d80cddf",
+"x": "253eff3f38a5"
+},
+{
+"w": "5",
+"t": "Fire Extinguishers, Fire Prevention, and Emergency Evacuation Procedures",
+"k": "practical",
+"id": "3cc1627b38a7",
+"x": "c51f573050b0"
+},
+{
+"w": "5",
+"t": "Fire Safety",
+"k": "theoretical",
+"id": "9c5d0f517dc8",
+"x": "31ea82f24969"
+},
+{
+"w": "6",
+"t": "Safe Work Practices",
+"k": "theoretical",
+"id": "881be852a492",
+"x": "6b451f943874"
+},
+{
+"w": "6",
+"t": "Application of Safe Work Practices and Prevention of Laboratory Accidents",
+"k": "practical",
+"id": "98535da5714d",
+"x": "8326c0235029"
+},
+{
+"w": "7",
+"t": "Medical Waste Segregation, Handling, and Disposal",
+"k": "practical",
+"id": "c669c2dcdf22",
+"x": "a9b06e886eaf"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "dea5b2195610",
+"x": "07bd8c562fb1"
+},
+{
+"w": "8",
+"t": "Medical Waste Management",
+"k": "theoretical",
+"id": "76317c79868f",
+"x": "9fef76f1af57"
+},
+{
+"w": "8",
+"t": "Proper Use of Personal Protective Equipment (PPE)",
+"k": "practical",
+"id": "d53eea58c24d",
+"x": "35d815feab97"
+},
+{
+"w": "9",
+"t": "Personal Protective Equipment (PPE)",
+"k": "theoretical",
+"id": "2233a16eee28",
+"x": "0523c7d13ae0"
+},
+{
+"w": "9",
+"t": "Dialysis Unit Safety Measures and Infection Control Procedures",
+"k": "practical",
+"id": "978e13220575",
+"x": "e9f8f02ddbfd"
+},
+{
+"w": "10",
+"t": "Dialysis Machine Safety Mechanisms and Pre-Operation Safety Checks",
+"k": "practical",
+"id": "1a7e62b01b47",
+"x": "ba710605b971"
+},
+{
+"w": "10",
+"t": "Dialysis Unit Safety Measures",
+"k": "theoretical",
+"id": "e8177b3dfe75",
+"x": "b158001fb0e1"
+},
+{
+"w": "11",
+"t": "PPE in Dialysis Units",
+"k": "theoretical",
+"id": "8f3a2dd1ea8c",
+"x": "d9300df4aebc"
+},
+{
+"w": "12",
+"t": "PPE in Dialysis Units",
+"k": "theoretical",
+"id": "be5cc34b6a18",
+"x": "a34fbe1642b5"
+},
+{
+"w": "13",
+"t": "Dialysis Machine Safety Mechanisms",
+"k": "theoretical",
+"id": "ae58f57306cb",
+"x": "775e326081ff"
+},
+{
+"w": "14",
+"t": "Dialysis Machine Safety Mechanisms",
+"k": "theoretical",
+"id": "9ac392b4fc17",
+"x": "1e986017c641"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "4cd765c6e01b",
+"x": "0e4dece82514"
+}
+]
+},
+{
+"name": "Theraputic Pharmacological nutrition",
+"nameEn": "Theraputic Pharmacological nutrition",
+"code": "AHU15445",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "dcfb92d1-379c-5c59-935b-62564a12d56e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvs2r4fcyrwb&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Report discussion on the aim and advantages of therapeutic nutrition",
+"k": "practical",
+"id": "2d5df5778507",
+"x": "9aa8f9ffd18d"
+},
+{
+"w": "1",
+"t": "Introduction to dietetics and therapeutic nutrition of the normal diet",
+"k": "theoretical",
+"id": "ba98ed691d35",
+"x": "cb0d88878b5b"
+},
+{
+"w": "2",
+"t": "Types of hospital diets",
+"k": "theoretical",
+"id": "5070d0771b04",
+"x": "b3413c7dd1e0"
+},
+{
+"w": "2",
+"t": "Video film on energy balance",
+"k": "practical",
+"id": "6979403ff681",
+"x": "5c6dae0746d0"
+},
+{
+"w": "3",
+"t": "Video film on the types of nutritional imbalance",
+"k": "practical",
+"id": "1d0bb0d8012d",
+"x": "89cb973a00db"
+},
+{
+"w": "3",
+"t": "Energy imbalance and obesity: types, etiology, assessment, complications, and management",
+"k": "theoretical",
+"id": "1d736ec3ec2b",
+"x": "296859f3c2e6"
+},
+{
+"w": "4",
+"t": "Underweight: etiology, complications, and dietary modifications",
+"k": "theoretical",
+"id": "5fde0e53326d",
+"x": "8f363ec53bf7"
+},
+{
+"w": "4",
+"t": "Open discussion on gastrointestinal nutritional disorders",
+"k": "practical",
+"id": "e3e9553d1036",
+"x": "761bdee1ff9e"
+},
+{
+"w": "5",
+"t": "Gastrointestinal disorders and diabetes mellitus: etiology, symptoms, diagnosis, and dietary treatment",
+"k": "theoretical",
+"id": "8921b04cd6dc",
+"x": "20d2dcf79596"
+},
+{
+"w": "6",
+"t": "Report discussion on the nutritional aspects of liver cirrhosis",
+"k": "practical",
+"id": "5dff0dcdfa17",
+"x": "08c7ca4b1c2e"
+},
+{
+"w": "7",
+"t": "Open discussion on previous subjects",
+"k": "practical",
+"id": "ce05b4479b4f",
+"x": "84298190600a"
+},
+{
+"w": "8",
+"t": "Video film on the nutritional aspects of cardiovascular diseases",
+"k": "practical",
+"id": "9d44bf8fc631",
+"x": "1c4170661514"
+},
+{
+"w": "8",
+"t": "Liver cirrhosis and hepatic coma: causes, symptoms, and dietary management",
+"k": "theoretical",
+"id": "c4e5bba16cb8",
+"x": "0a5ae50818d5"
+},
+{
+"w": "9",
+"t": "Video film on renal failure and its nutritional aspects",
+"k": "practical",
+"id": "380fad2dee69",
+"x": "60f639d898c7"
+},
+{
+"w": "9",
+"t": "Febrile conditions: metabolic changes in fever, types, and dietary management",
+"k": "theoretical",
+"id": "3b9871c164c3",
+"x": "dde7e4ff04c5"
+},
+{
+"w": "10",
+"t": "Cardiovascular diseases and hypertension: risk factors and dietary management",
+"k": "theoretical",
+"id": "446fd3fb6e9a",
+"x": "fac55442a8ba"
+},
+{
+"w": "10",
+"t": "Open discussion on cancer and its nutritional aspects",
+"k": "practical",
+"id": "54407fa872f2",
+"x": "ce736df5324b"
+},
+{
+"w": "11",
+"t": "Renal failure: causes, types, dialysis, and dietary managemen",
+"k": "theoretical",
+"id": "a3cfc3bd830d",
+"x": "cb0b14c7c8df"
+},
+{
+"w": "13",
+"t": "Renal failure (continued) and renal calculi: causes, types, dialysis, and dietary management",
+"k": "theoretical",
+"id": "5897c4177783",
+"x": "ef788a467a6c"
+},
+{
+"w": "14",
+"t": "Cancer: definition, etiology, symptoms, and therapeutic nutrition",
+"k": "theoretical",
+"id": "774c9fae247e",
+"x": "2e8edef07627"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "158f8eb9ff3e",
+"x": "7d5da64d8d18"
+}
+]
+},
+{
+"name": "Healthcare Management",
+"nameEn": "Healthcare Management",
+"code": "AHU15454",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "bbbb2424-cf19-5583-a248-3fa318f9fa4d",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsticm17zcf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Identifying hospital departments, organizational structure and administrative responsibilities",
+"k": "practical",
+"id": "2fb418a50e43",
+"x": "06620aa71452"
+},
+{
+"w": "1",
+"t": "Introduction to Healthcare Management: Concepts, principles and importance",
+"k": "theoretical",
+"id": "709a9d288c03",
+"x": "a2603e8eef8e"
+},
+{
+"w": "2",
+"t": "Healthcare Systems: Structure, levels and delivery of healthcare services",
+"k": "theoretical",
+"id": "c2ed721780c1",
+"x": "19aaccb236bd"
+},
+{
+"w": "2",
+"t": "Preparing a hospital organizational chart and identifying healthcare team roles",
+"k": "practical",
+"id": "c63814e6c741",
+"x": "a2b353cb3f09"
+},
+{
+"w": "3",
+"t": "Hospital Organization: Departments, functions and organizational structure",
+"k": "theoretical",
+"id": "2e9fc29bbc26",
+"x": "c16e8dc9c15a"
+},
+{
+"w": "3",
+"t": "Developing a daily work schedule and patient appointment system for a dialysis unit",
+"k": "practical",
+"id": "7875a3764c2e",
+"x": "2122fcefe83f"
+},
+{
+"w": "4",
+"t": "Principles of Hospital Administration: Planning, organizing, directing and controlling",
+"k": "theoretical",
+"id": "5ab9bf4113b9",
+"x": "55ba8831bbfb"
+},
+{
+"w": "4",
+"t": "Preparing staff duty rosters and allocating responsibilities in a haemodialysis unit",
+"k": "practical",
+"id": "ba92faecc69a",
+"x": "dc1192a7485c"
+},
+{
+"w": "5",
+"t": "Inventory management: Recording dialysis equipment, medical supplies and consumables",
+"k": "practical",
+"id": "a03ceb5719c0",
+"x": "a4efc35d71cb"
+},
+{
+"w": "5",
+"t": "Leadership and Decision-Making in Healthcare",
+"k": "theoretical",
+"id": "d3a750b1acc6",
+"x": "4296d48ab709"
+},
+{
+"w": "6",
+"t": "Medical records management: Completing patient files, dialysis records and daily reports",
+"k": "practical",
+"id": "4f208508993a",
+"x": "bba892923efb"
+},
+{
+"w": "6",
+"t": "Human Resource Management: Staffing, roles and responsibilities",
+"k": "theoretical",
+"id": "cbc86803ce7e",
+"x": "2f8d92a78ad2"
+},
+{
+"w": "7",
+"t": "Infection control audit: Hand hygiene, PPE use and dialysis unit safety checklist",
+"k": "practical",
+"id": "23c878d1386d",
+"x": "6c65b792bdcb"
+},
+{
+"w": "8",
+"t": "Patient safety assessment: Incident reporting, risk identification and prevention",
+"k": "practical",
+"id": "6452fa5c5122",
+"x": "8fae7ce89173"
+},
+{
+"w": "8",
+"t": "Management of Haemodialysis Units: Organization, workflow and patient scheduling",
+"k": "theoretical",
+"id": "e2d1c925f544",
+"x": "37f21b18d4f6"
+},
+{
+"w": "9",
+"t": "Quality assurance: Developing quality indicators and conducting a basic clinical audit",
+"k": "practical",
+"id": "01474955e2bd",
+"x": "ed0bf4483a9e"
+},
+{
+"w": "9",
+"t": "Healthcare Resource Management: Equipment, supplies, budget and maintenance",
+"k": "theoretical",
+"id": "9afcd7619898",
+"x": "80cafe4a9de7"
+},
+{
+"w": "10",
+"t": "Developing a comprehensive management plan for a haemodialysis unit and student presentations",
+"k": "practical",
+"id": "0900f9a6fcd9",
+"x": "478366157e8b"
+},
+{
+"w": "10",
+"t": "Communication Skills and Multidisciplinary Teamwork",
+"k": "theoretical",
+"id": "cb19ef2f81bc",
+"x": "4f50b5384c84"
+},
+{
+"w": "11",
+"t": "Medical Records, Documentation and Health Information Systems",
+"k": "theoretical",
+"id": "81ef817a943c",
+"x": "e44c1f537d17"
+},
+{
+"w": "12",
+"t": "Quality Management and Continuous Quality Improvement",
+"k": "theoretical",
+"id": "1fd518885e26",
+"x": "db343ac8cac8"
+},
+{
+"w": "13",
+"t": "Patient Safety and Clinical Risk Management",
+"k": "theoretical",
+"id": "298aea9a9593",
+"x": "fb572bb64009"
+},
+{
+"w": "14",
+"t": "Infection Prevention and Control in Hospitals and Dialysis Units",
+"k": "theoretical",
+"id": "bd503b11e08f",
+"x": "53aa8f4f69fa"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "9c0b3e8a2f59",
+"x": "746665375e8c"
 }
 ]
 }

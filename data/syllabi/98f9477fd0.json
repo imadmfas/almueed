@@ -198,6 +198,1259 @@
 ]
 },
 {
+"name": "General Chemistry",
+"nameEn": "General Chemistry",
+"code": "AHU15301",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "cbbe9e52-70ca-5a37-8011-77722384f902",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvids7zna7uu&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Safety, Laboratory Equipment, and Preparation of Cleaning Solutions.",
+"k": "practical",
+"id": "56b536f16383",
+"x": "ee7236f65f56"
+},
+{
+"w": "1",
+"t": "Scope of Biochemistry in Health and Disease; Cell and Cell Constituents.",
+"k": "theoretical",
+"id": "c52d5ea84042",
+"x": "7d56d621de5f"
+},
+{
+"w": "2",
+"t": "Physical Chemistry: Gas Laws, Boyle’s Law, Graham’s Law,",
+"k": "theoretical",
+"id": "5b53a0459829",
+"x": "30b8a640d763"
+},
+{
+"w": "2",
+"t": "Preparation of Solutions: Normality, Molarity, Parts Per Million (PPM), Dilution, and Percentage Concentrations (W/V and V/V).",
+"k": "practical",
+"id": "875b0edd73f6",
+"x": "2d393241e18e"
+},
+{
+"w": "3",
+"t": "Oxidation–Reduction Titration and Standardization of Potassium Permanganate Against Oxalic Acid.",
+"k": "practical",
+"id": "56ca9acaf4d4",
+"x": "5a6f2e929096"
+},
+{
+"w": "3",
+"t": "Dalton’s Law, General Gas Equation, SI Units and Radioactivity",
+"k": "theoretical",
+"id": "dc45cb62981e",
+"x": "1c4ca54c75d7"
+},
+{
+"w": "4",
+"t": "Solutions, Methods of Expressing Concentration, and Colloidal Solutions",
+"k": "theoretical",
+"id": "b816682c1097",
+"x": "077579b4047c"
+},
+{
+"w": "4",
+"t": "Determination of Serum Calcium, Sodium, and Potassium.",
+"k": "practical",
+"id": "ee0d784a9b77",
+"x": "3dbc37ac50c4"
+},
+{
+"w": "5",
+"t": "Qualitative Tests for Carbohydrates: Molisch’s, Fehling’s, Benedict’s, Barfoed’s, and Seliwanoff’s Tests.",
+"k": "practical",
+"id": "073d6d31fa10",
+"x": "06997fbfbc9d"
+},
+{
+"w": "5",
+"t": "The pH Concept, Acid–Base Balance, Chemical Equilibrium, and Common Ion Effect",
+"k": "theoretical",
+"id": "9b26f6e5cad4",
+"x": "7b433fd77ad7"
+},
+{
+"w": "6",
+"t": "Buffers and Buffer Systems of Physiological Importance",
+"k": "theoretical",
+"id": "7b24e7a11116",
+"x": "641eec854ee6"
+},
+{
+"w": "6",
+"t": "Paper Chromatography and Identification of Carbohydrates.",
+"k": "practical",
+"id": "b02770defc51",
+"x": "491abcc88c33"
+},
+{
+"w": "7",
+"t": "Qualitative Reactions of Disaccharides and Polysaccharides, Including Sucrose Hydrolysis and the Iodine Test.",
+"k": "practical",
+"id": "c306aed3a248",
+"x": "e3b1ffeb0d4c"
+},
+{
+"w": "8",
+"t": "Blood, Blood Constituents, Body Fluids, and Regulation of Blood and Body Fluid pH",
+"k": "theoretical",
+"id": "155355da6528",
+"x": "0891378dfe39"
+},
+{
+"w": "8",
+"t": "Colorimetric Analysis, Lambert–Beer’s Law, Spectrophotometry, and Calibration Curves.",
+"k": "practical",
+"id": "4b5a4bf26419",
+"x": "cedcc3f09736"
+},
+{
+"w": "9",
+"t": "Determination of Serum Cholesterol and Analysis of Lipids: Saponification Value and Iodine Number.",
+"k": "practical",
+"id": "2fdda6b95ef8",
+"x": "be01205cd6d7"
+},
+{
+"w": "9",
+"t": "Water and Electrolyte Balance, Osmotic Pressure, and Regulation of Body Fluids",
+"k": "theoretical",
+"id": "c6acd79947de",
+"x": "ef5502a1dfbb"
+},
+{
+"w": "10",
+"t": "Qualitative Tests for Proteins: Biuret, Ninhydrin, Millon’s, and Xanthoproteic Tests; Precipitation by Neutral Salts.",
+"k": "practical",
+"id": "2b0e952d6b58",
+"x": "e086ca3b5cb4"
+},
+{
+"w": "10",
+"t": "Classification and Reactions of Carbohydrates; Major Carbohydrates in the Human Body",
+"k": "theoretical",
+"id": "75a8765569c6",
+"x": "03ad3efd3cae"
+},
+{
+"w": "11",
+"t": "Carbohydrate Metabolism, Blood Glucose, and Factors Controlling Blood Glucose Levels",
+"k": "theoretical",
+"id": "989506da0b04",
+"x": "72afdefb7c69"
+},
+{
+"w": "12",
+"t": "Lipids: Classification, Simple Lipids, Compound Lipids, and Derived Lipids",
+"k": "theoretical",
+"id": "ff315424fdb2",
+"x": "430718997101"
+},
+{
+"w": "13",
+"t": "Proteins: Classification, Functions, Peptide Bonds, Amino Acids, and Chemical Reactions",
+"k": "theoretical",
+"id": "ceba9579b009",
+"x": "05d7c0459eb2"
+},
+{
+"w": "14",
+"t": "Nucleic Acids and Their Expression, DNA Replication, Mutation, and RNA Topology",
+"k": "theoretical",
+"id": "e121c1db17dc",
+"x": "3d00a289504a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "6ea6ceed023d",
+"x": "972d7b62eebe"
+}
+]
+},
+{
+"name": "Human Biology",
+"nameEn": "Human Biology",
+"code": "AHU15302",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "cf19e5ff-3893-5f83-bb22-3daf4357dea3",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv72nc644wj0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Biology: Prokaryotic and Eukaryotic Cells, Animal and Plant Cells",
+"k": "theoretical",
+"id": "8933bffcbbe7",
+"x": "7161f604338f"
+},
+{
+"w": "1",
+"t": "The Microscope: Components, Types, and Basic Operation",
+"k": "practical",
+"id": "c3dbc4a9a0fd",
+"x": "3a6140b91bce"
+},
+{
+"w": "2",
+"t": "Cell Structure: Cellular Components and Organelles",
+"k": "theoretical",
+"id": "4108ba0b9913",
+"x": "fe95a2c8bdf8"
+},
+{
+"w": "2",
+"t": "Microscopic Examination of Animal and Plant Cells",
+"k": "practical",
+"id": "f321bd8adc1a",
+"x": "496a92f57721"
+},
+{
+"w": "3",
+"t": "Cell Types, Shapes, Sizes, and Functions",
+"k": "theoretical",
+"id": "54eeaa4ab033",
+"x": "cf64eaf503df"
+},
+{
+"w": "3",
+"t": "Observation of Cell Types, Shapes, and Sizes",
+"k": "practical",
+"id": "b67a3670974a",
+"x": "493121cd9fd2"
+},
+{
+"w": "4",
+"t": "Practical Study of Diffusion and Osmosis",
+"k": "practical",
+"id": "017aa93e6bc6",
+"x": "3c1585d1c4ce"
+},
+{
+"w": "4",
+"t": "Movement into and out of Cells: Diffusion and Osmosis",
+"k": "theoretical",
+"id": "739208d70515",
+"x": "d3eef14716e8"
+},
+{
+"w": "5",
+"t": "Study of Active Transport Using Diagrams and Models",
+"k": "practical",
+"id": "1914f18b1a03",
+"x": "79d340a876ff"
+},
+{
+"w": "5",
+"t": "Movement into and out of Cells: Active Transport",
+"k": "theoretical",
+"id": "4b724fdfe484",
+"x": "6c607f5d3d24"
+},
+{
+"w": "6",
+"t": "Identification of Cell Division Stages: Amitosis, Mitosis, and Meiosis",
+"k": "practical",
+"id": "28e5cc7f4492",
+"x": "6b316cec534e"
+},
+{
+"w": "6",
+"t": "Cell Division: Amitosis, Mitosis, and Meiosis,Nucleic Acids: Structure and Functions of DNA and RNA",
+"k": "theoretical",
+"id": "eaf668de3ca5",
+"x": "9c9069cfefce"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "54e4f6a241a1",
+"x": "0928a9ea247e"
+},
+{
+"w": "7",
+"t": "Study of DNA and RNA Structures Using Models and Diagrams",
+"k": "practical",
+"id": "f17a4a5fa848",
+"x": "3c3557a103a9"
+},
+{
+"w": "8",
+"t": "DNA Replication",
+"k": "theoretical",
+"id": "2ef50075af2f",
+"x": "c71745ef1fd1"
+},
+{
+"w": "8",
+"t": "Demonstration of DNA Replication Using Models and Diagrams",
+"k": "practical",
+"id": "c8bb58d9aef8",
+"x": "6fc6edbcf4e2"
+},
+{
+"w": "9",
+"t": "Protein Biosynthesis: Transcription and Translation",
+"k": "theoretical",
+"id": "6a093d7f2e9c",
+"x": "b2d0d79044ac"
+},
+{
+"w": "9",
+"t": "Study of Protein Biosynthesis: Transcription and Translation",
+"k": "practical",
+"id": "a8af2716df6f",
+"x": "3cfa0d5d701f"
+},
+{
+"w": "10",
+"t": "Human Body Tissues: Introduction and Classification of Epithelial Tissues",
+"k": "theoretical",
+"id": "767431378ada",
+"x": "2fded77913db"
+},
+{
+"w": "10",
+"t": "Microscopic Identification of Epithelial Tissue Types",
+"k": "practical",
+"id": "f54c533f56c4",
+"x": "7aa9c9579757"
+},
+{
+"w": "11",
+"t": "Epithelial Tissues: Structural Features, Locations, and Functions",
+"k": "theoretical",
+"id": "1afbc345b3db",
+"x": "0823f0b0992e"
+},
+{
+"w": "12",
+"t": "Muscular Tissues: Types, Structure, and Functions",
+"k": "theoretical",
+"id": "3f07fe8bb2ef",
+"x": "496f78d23ba8"
+},
+{
+"w": "13",
+"t": "Nervous Tissue: Structure and Functions",
+"k": "theoretical",
+"id": "d0ff04c4ccf8",
+"x": "54c584b435f1"
+},
+{
+"w": "14",
+"t": "Connective Tissues: Bone and Cartilage,Blood: Red and White Blood Cells, and Lymph",
+"k": "theoretical",
+"id": "4748289f75b9",
+"x": "968955cf3500"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "3ceadbfd3de9",
+"x": "cb2ab9d7b298"
+}
+]
+},
+{
+"name": "Medical Physics",
+"nameEn": "Medical Physics",
+"code": "AHU15303",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "ab4bbdda-04da-5494-a973-3234ddebbdf8",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv9qkx9fq010&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Simple Pendulum: Gravity force measurements",
+"k": "practical",
+"id": "19346beacf72",
+"x": "3f94e7792258"
+},
+{
+"w": "1",
+"t": "Physics of Skeleton, Pressure.",
+"k": "theoretical",
+"id": "e7b8137168ad",
+"x": "46f9e49d2ba8"
+},
+{
+"w": "2",
+"t": "Physics of Skeleton, Pressure.",
+"k": "theoretical",
+"id": "1c0a32f3ea65",
+"x": "9a6f7a5bc72b"
+},
+{
+"w": "2",
+"t": "Hook's Law: Force constant of a spring and restoring force",
+"k": "practical",
+"id": "bf09f2344cef",
+"x": "153365c2932e"
+},
+{
+"w": "3",
+"t": "Energy, work, and power of the body.",
+"k": "theoretical",
+"id": "15e2aee97839",
+"x": "6d809ea00de1"
+},
+{
+"w": "3",
+"t": "Friction Force work done: Static friction coefficient",
+"k": "practical",
+"id": "eeb70148cce5",
+"x": "6ec32edc1f88"
+},
+{
+"w": "4",
+"t": "Viscosity coefficient of a liquid",
+"k": "practical",
+"id": "28ee0a851521",
+"x": "a472894d221c"
+},
+{
+"w": "4",
+"t": "Energy, work, and power of the body.",
+"k": "theoretical",
+"id": "9db734ad68ca",
+"x": "d76fa0e78049"
+},
+{
+"w": "5",
+"t": "Energy, work, and power of the body.",
+"k": "theoretical",
+"id": "064f399890f2",
+"x": "3fbb3e74b4ed"
+},
+{
+"w": "5",
+"t": "Joule Equivalent: Energy conservation and specific heat",
+"k": "practical",
+"id": "dc92d512e9a7",
+"x": "ec3620e3a55f"
+},
+{
+"w": "6",
+"t": "Heat and cold in medicine.",
+"k": "theoretical",
+"id": "07a81a53007e",
+"x": "24758c837bb9"
+},
+{
+"w": "6",
+"t": "Sound Velocity: sound velocity in air and the effect of temperature",
+"k": "practical",
+"id": "975b4fd63648",
+"x": "4a456f451f15"
+},
+{
+"w": "7",
+"t": "Ohms law: Measur Unknown electrical resistance",
+"k": "practical",
+"id": "0efdf29e94d7",
+"x": "aa7080942408"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "70d24f8f7660",
+"x": "d362be236352"
+},
+{
+"w": "8",
+"t": "laser divergence",
+"k": "practical",
+"id": "04f1ebc52646",
+"x": "44885e2674fc"
+},
+{
+"w": "8",
+"t": "Heat and cold in medicine.",
+"k": "theoretical",
+"id": "980146ef35f8",
+"x": "86af8608e679"
+},
+{
+"w": "9",
+"t": "Specific heat, heat capacity, Latent Heat, thermometer and its kinds,, heat transfer by conduction, convection , and radiation,, Regulation of heat through the human body.",
+"k": "theoretical",
+"id": "3f78c0d55f81",
+"x": "dadeff33db32"
+},
+{
+"w": "9",
+"t": "Wheatstone Electrical Bridge",
+"k": "practical",
+"id": "b0917889a3c0",
+"x": "8bf72be62b3d"
+},
+{
+"w": "10",
+"t": "Specific heat, heat capacity, Latent Heat, thermometer and its kinds,, heat transfer by conduction, convection , and radiation,, Regulation of heat through the human body.",
+"k": "theoretical",
+"id": "1a2d5a9e8bb7",
+"x": "48a5b7ca2d88"
+},
+{
+"w": "10",
+"t": "Boyle's law",
+"k": "practical",
+"id": "41137dc284fb",
+"x": "2def0f289bb7"
+},
+{
+"w": "11",
+"t": "Boyle;s law, diffusion and mixing of gases.",
+"k": "theoretical",
+"id": "3142c90edd90",
+"x": "6c22ba9bbc4e"
+},
+{
+"w": "12",
+"t": "Physics of lung and breathing.",
+"k": "theoretical",
+"id": "0d68160ac966",
+"x": "6ad4819a322d"
+},
+{
+"w": "13",
+"t": "Physics of lung and breathing.",
+"k": "theoretical",
+"id": "c622b9dd0ff9",
+"x": "25bba549d70f"
+},
+{
+"w": "14",
+"t": "Evaporation of liquid, vapor pressure and boiling point, humidity, laminar and turbulent flow in liquid.",
+"k": "theoretical",
+"id": "68c81e3c09a7",
+"x": "94073f4d55b6"
+}
+]
+},
+{
+"name": "Medical terminology I",
+"nameEn": "Medical terminology I",
+"code": "MHE00003",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "14a1cd1b-26cb-5ecd-9da0-5452edc0c245",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwufwbjvxf68&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to medical terminology",
+"k": "theoretical",
+"id": "274dacb23ff7",
+"x": "5f506151681d"
+},
+{
+"w": "2",
+"t": "Prefixes",
+"k": "theoretical",
+"id": "eee96032b736",
+"x": "df8d971f1757"
+},
+{
+"w": "3",
+"t": "Suffixes",
+"k": "theoretical",
+"id": "a74ad81b79d8",
+"x": "2fe3a0357647"
+},
+{
+"w": "4",
+"t": "Body organisation",
+"k": "theoretical",
+"id": "dd10c1b7f131",
+"x": "de8b41ec1513"
+},
+{
+"w": "5",
+"t": "Integumentary system",
+"k": "theoretical",
+"id": "f1507fb54196",
+"x": "8d5e26bab7af"
+},
+{
+"w": "6",
+"t": "Pigmentation and skin disorders",
+"k": "theoretical",
+"id": "0abad6433134",
+"x": "f955a6d9e5a2"
+},
+{
+"w": "8",
+"t": "Hair, scars and skin ageing",
+"k": "theoretical",
+"id": "388153c91661",
+"x": "88d34739aa2c"
+},
+{
+"w": "9",
+"t": "Aesthetic and cosmetic procedures",
+"k": "theoretical",
+"id": "1a1ed4f2a575",
+"x": "b3d07427bae5"
+},
+{
+"w": "10",
+"t": "Laser physics terms",
+"k": "theoretical",
+"id": "5158d8b88f53",
+"x": "cdac61901ed6"
+},
+{
+"w": "11",
+"t": "Laser–tissue interaction",
+"k": "theoretical",
+"id": "db277f2f06b2",
+"x": "1ac5a0e9fe5a"
+},
+{
+"w": "12",
+"t": "Laser and light devices",
+"k": "theoretical",
+"id": "328a3aa7cda2",
+"x": "ea08a8ac9b82"
+},
+{
+"w": "13",
+"t": "Laser safety and complications",
+"k": "theoretical",
+"id": "bc028137afcf",
+"x": "07cb1593a60f"
+},
+{
+"w": "14",
+"t": "Body systems relevant to cosmetic practice",
+"k": "theoretical",
+"id": "bc7590665292",
+"x": "9dd51e49dfc6"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f34c3bef86bb",
+"x": "22a5301a32b8"
+}
+]
+},
+{
+"name": "حقوق الانسان والديمقراطية",
+"nameEn": "",
+"code": "MHE00002",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "c8e343f0-8950-5cb3-82a4-3774ab8ed326",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh1t3zm0hby&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Recognizing human rights and the national and procedural mechanisms for their implementation",
+"k": "theoretical",
+"id": "9ad7f147f9ea",
+"x": "72aa161a79ec"
+},
+{
+"w": "2",
+"t": "The concept of international legitimacy for human rights, and the rights of women, minorities, and persons with disabilities in international conventions",
+"k": "theoretical",
+"id": "43bfe64814d0",
+"x": "e7d990c41465"
+},
+{
+"w": "3",
+"t": "National mechanisms and procedures for implementing specific or group rights and combating gross human rights violations",
+"k": "theoretical",
+"id": "a1bbf4660943",
+"x": "2075a6800d33"
+},
+{
+"w": "4",
+"t": "Combating gross human rights violations and protecting human rights in conflicts",
+"k": "theoretical",
+"id": "339f2d4fd4ba",
+"x": "a8d642ff983a"
+},
+{
+"w": "5",
+"t": "Developing students' understanding of human rights involves exploring the essence of human dignity and its legal and ethical dimensions. The journey begins with the universal principles established by international human rights law, then delves into the deep-rooted foundations of these rights within our great Islamic heritage, examining how they are enshrined in Islamic tradition.",
+"k": "theoretical",
+"id": "3263768e3a0d",
+"x": "eaafde03f327"
+},
+{
+"w": "6",
+"t": "International and regional mechanisms for the protection of human rights, means of accountability, and challenges facing human rights.",
+"k": "theoretical",
+"id": "39d4c2a0d365",
+"x": "43b864f8b3dd"
+},
+{
+"w": "7",
+"t": "Mid-term Exam + National and procedural mechanisms for promoting human rights",
+"k": "theoretical",
+"id": "caa9183695ad",
+"x": "812794086012"
+},
+{
+"w": "8",
+"t": "Historical concepts of the emergence and foundations of democracy, and the development of democracy in the modern era and its interrelationships.",
+"k": "theoretical",
+"id": "ea8378c15626",
+"x": "e7d79aabb746"
+},
+{
+"w": "9",
+"t": "Democracy in the 20th Century: Between Inclusiveness and Global Expansion Patterns of Democracy and Their Evolution in Contemporary Contexts",
+"k": "theoretical",
+"id": "945389ef814f",
+"x": "1c75b7bd53a0"
+},
+{
+"w": "10",
+"t": "Peace and democracy. Separation of powers and principles of democratic governance.",
+"k": "theoretical",
+"id": "9d6babce3477",
+"x": "371d0a9f7e6e"
+},
+{
+"w": "11",
+"t": "The relationship between democracy and public freedoms: Guarantees and regulation of rights and freedoms in a democratic system.",
+"k": "theoretical",
+"id": "492b887daf87",
+"x": "1aa3fdd6eec7"
+},
+{
+"w": "12",
+"t": "Media and Democracy: Comparative Democratic Systems",
+"k": "theoretical",
+"id": "cf4385b2d988",
+"x": "00216f21ecac"
+},
+{
+"w": "13",
+"t": "Democracy in the developing world: challenges and practical models",
+"k": "theoretical",
+"id": "0a11cf4b3052",
+"x": "2268e18e520e"
+},
+{
+"w": "14",
+"t": "Digital transformation in democratic practice (digital democracy): The democratic experience in Iraq after 2003.",
+"k": "theoretical",
+"id": "4d90ff45dbe0",
+"x": "2fefa06bff3b"
+},
+{
+"w": "15",
+"t": "Part One: The Concept of Human Rights and the International Legitimacy of Human Rights (10 hours)",
+"k": "theoretical",
+"id": "baf110cd1a74",
+"x": "c9a19cafc47d"
+}
+]
+},
+{
+"name": "Biology of Skin and Hair",
+"nameEn": "Biology of Skin and Hair",
+"code": "AHU15313",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "2689708d-77b2-5113-add9-b9613e49ce92",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwoyuekgbxaq&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Layers of the Skin: Epidermis, dermis, and hypodermis.",
+"k": "theoretical",
+"id": "0734a5ebdb30",
+"x": "d2f6e46c95ed"
+},
+{
+"w": "1",
+"t": "Skin Analysis Equipment: Wood's lamp, dermatoscope, and magnifying lamp.",
+"k": "practical",
+"id": "dbbd2a424b80",
+"x": "f91878515a39"
+},
+{
+"w": "2",
+"t": "Skin Analysis Factors: Hydration levels, sebum levels, and pore analysis.",
+"k": "practical",
+"id": "b3c57500db17",
+"x": "bf1e6d8a5b77"
+},
+{
+"w": "2",
+"t": "Skin Cells and Their Functions: Keratinocytes, melanocytes, and fibroblasts.",
+"k": "theoretical",
+"id": "f074d5916442",
+"x": "446051298a07"
+},
+{
+"w": "3",
+"t": "Skin Condition Identification: Texture, pigmentation, fine lines, and elasticity.",
+"k": "practical",
+"id": "337635102bd2",
+"x": "d9a3c1988ff1"
+},
+{
+"w": "3",
+"t": "Skin Proteins and Molecules: Collagen, elastin, and hyaluronic acid.",
+"k": "theoretical",
+"id": "d9a3343f2121",
+"x": "e362839eb830"
+},
+{
+"w": "4",
+"t": "Introduction to Exfoliation Techniques: Chemical peel, mechanical exfoliation, and enzyme exfoliation.",
+"k": "practical",
+"id": "6f090c7d7325",
+"x": "05def4e508cc"
+},
+{
+"w": "4",
+"t": "Introduction to Hair Structure: Hair follicle, sebaceous gland, and hair shaft.",
+"k": "theoretical",
+"id": "a614c2240310",
+"x": "f809d441cbe7"
+},
+{
+"w": "5",
+"t": "Components of the Hair Shaft: Cuticle, cortex, and medulla.",
+"k": "theoretical",
+"id": "794e7be2da1e",
+"x": "a2af5e9d6161"
+},
+{
+"w": "5",
+"t": "Chemical Exfoliation Types: Alpha hydroxy acids (AHAs) and beta hydroxy acids (BHAs).",
+"k": "practical",
+"id": "a743b62cfc2d",
+"x": "b48595b86ed5"
+},
+{
+"w": "6",
+"t": "Exfoliation Tools and Safety: Microdermabrasion, exfoliating brushes, and post-care.",
+"k": "practical",
+"id": "023a19bca80f",
+"x": "cf52eb4a3097"
+},
+{
+"w": "6",
+"t": "Hair Growth Cycle: Anagen, catagen, and telogen phases.",
+"k": "theoretical",
+"id": "cb31d9bc1944",
+"x": "26b1746c8e1a"
+},
+{
+"w": "7",
+"t": "Introduction to Hair Remotial Techniques: Waxing, threading, and depilatory creams.",
+"k": "practical",
+"id": "1ca200a3f3ca",
+"x": "87158edae713"
+},
+{
+"w": "8",
+"t": "Laser Hair Remotial: Diode laser, IPL, and photothermolysis.",
+"k": "practical",
+"id": "0c7e634ad693",
+"x": "d83cc7b51a03"
+},
+{
+"w": "8",
+"t": "Skin Barrier Function: Acid mantle, pH, and lipid matrix.",
+"k": "theoretical",
+"id": "43b6c7614b7d",
+"x": "02d073bcabbc"
+},
+{
+"w": "9",
+"t": "Skin Hydration and Transepidermal Water Loss: Hydration and TEWL.",
+"k": "theoretical",
+"id": "5cd7b23f3fd8",
+"x": "8ba1e8bf01d4"
+},
+{
+"w": "9",
+"t": "Hair Remotial Safety: Patch test, cooling gel, and post-care.",
+"k": "practical",
+"id": "9302f13bcc54",
+"x": "f25bd44ba077"
+},
+{
+"w": "10",
+"t": "Laser Therapy for Skin Rejuvenation: Collagen stimulation, fractional laser, and wavelength.",
+"k": "practical",
+"id": "324ecea6c6a4",
+"x": "562ffedf7627"
+},
+{
+"w": "10",
+"t": "Aging in Skin and Hair: Oxidative stress, free radicals, glycation, and photoaging.",
+"k": "theoretical",
+"id": "d5d02b1aa2c2",
+"x": "fd1ac1a5536b"
+},
+{
+"w": "11",
+"t": "Chronological Aging and Hormonal Effects on Hair: Hair thinning and graying.",
+"k": "theoretical",
+"id": "777b868b4a2b",
+"x": "213dd3a31ae0"
+},
+{
+"w": "12",
+"t": "Skin Types: Oily, dry, combination, sensitive, and normal skin.",
+"k": "theoretical",
+"id": "16e5d2fe5354",
+"x": "db2eba4e84d4"
+},
+{
+"w": "13",
+"t": "Common Skin Conditions: Acne, rosacea, eczema, psoriasis, and dermatitis.",
+"k": "theoretical",
+"id": "105fb4bcd6c9",
+"x": "05c9316b086e"
+},
+{
+"w": "14",
+"t": "Hair Conditions: Alopecia, dandruff, and seborrheic dermatitis.",
+"k": "theoretical",
+"id": "d85b70b5822c",
+"x": "156b4ac78069"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "7d27c3a20d92",
+"x": "cea77a9af7d3"
+}
+]
+},
+{
+"name": "Laser Physics",
+"nameEn": "Laser Physics",
+"code": "AHU15314",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "c75b4a01-380b-53bf-8e1f-74d4f58f3dac",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwox9wned9m5&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Refractive index of a glass",
+"k": "practical",
+"id": "62b053bb9aab",
+"x": "b9e29bee2d0b"
+},
+{
+"w": "1",
+"t": "Electromagnetic Radiation, Electromagnetic Radiation in Matter. Electromagnetic Radiation in vacuum",
+"k": "theoretical",
+"id": "81564208dea5",
+"x": "c38b5103c50a"
+},
+{
+"w": "2",
+"t": "Focal length of a convex lens",
+"k": "practical",
+"id": "69e540dcf370",
+"x": "da5da98d9073"
+},
+{
+"w": "2",
+"t": "Refraction of Light Beam - Snell Law.",
+"k": "theoretical",
+"id": "79c79120f05e",
+"x": "11da007df91c"
+},
+{
+"w": "3",
+"t": "Properties of Laser Radiation, Monochromatic. Directionality Coherence. Low divergent angle, brightness",
+"k": "theoretical",
+"id": "5e032d3d5cfe",
+"x": "24e46bdb7437"
+},
+{
+"w": "3",
+"t": "Focal length of a concave mirror",
+"k": "practical",
+"id": "6fb9d109a4ad",
+"x": "27e2658057d9"
+},
+{
+"w": "4",
+"t": "Diameter and divergence angle measurement of laser beam",
+"k": "practical",
+"id": "a30a1ae9799d",
+"x": "41312814f5f9"
+},
+{
+"w": "4",
+"t": "Lasing processes, Bohr model of the atom, Photons and the energy diagrams.",
+"k": "theoretical",
+"id": "ab19f87fd49e",
+"x": "c5f33fc97825"
+},
+{
+"w": "5",
+"t": "Absorption of electromagnetic Radiation Spontaneous emission of electromagnetic Radiation,",
+"k": "theoretical",
+"id": "354e9b9b5cdc",
+"x": "364136c3f1b3"
+},
+{
+"w": "5",
+"t": "Reflection and refraction of laser beam",
+"k": "practical",
+"id": "bcb3d982f8dc",
+"x": "e12d38d79afa"
+},
+{
+"w": "6",
+"t": "Decay Rate, Population at Thermodynamic Equilibrium Population Inversion, Stimulated Emission , Amplification",
+"k": "theoretical",
+"id": "6b736f250d85",
+"x": "d312d691477b"
+},
+{
+"w": "6",
+"t": "Laser diffraction from single slit [Fruanhofer diffraction]",
+"k": "practical",
+"id": "ee7a1f24df23",
+"x": "26dc0ed91852"
+},
+{
+"w": "7",
+"t": "Measurement of laser wavelengths using a diffraction grating",
+"k": "practical",
+"id": "9e4c51a1c443",
+"x": "bcadd17f9e86"
+},
+{
+"w": "8",
+"t": "Absorption effect of optical filters on a laser beam and determining optical density",
+"k": "practical",
+"id": "07344bc2899f",
+"x": "14c0ceffe9c9"
+},
+{
+"w": "8",
+"t": "Three Level Laser, Four Level Laser",
+"k": "theoretical",
+"id": "09f7d9c8946a",
+"x": "74fa3334c871"
+},
+{
+"w": "9",
+"t": "Measurement the diameter of hair using laser beam",
+"k": "practical",
+"id": "4794d0890bfb",
+"x": "bde5db1a9b4b"
+},
+{
+"w": "9",
+"t": "The Laser System, The laser active medium: The excitation mechanism , Collisions with atoms, Feedback Mechanism, Output Coupler",
+"k": "theoretical",
+"id": "9ec08df0a486",
+"x": "924516c4ef39"
+},
+{
+"w": "10",
+"t": "Operation of a Laser System - Interactive Applets: Laser Gain Fluorescence line shape of the laser, Fluorescence Line width,",
+"k": "theoretical",
+"id": "000d29eee11b",
+"x": "109817cbfef4"
+},
+{
+"w": "10",
+"t": "Measurement of fine particle diameters using laser diffraction rings",
+"k": "practical",
+"id": "79e827127c26",
+"x": "01d7083d6a1d"
+},
+{
+"w": "11",
+"t": "Laser Gain Curve Broadening the Fluorescence line, Loop Gain, Calculating Loop Gain (GL) Without Losses, Calculating Loop Gain (GL) With Losses,",
+"k": "theoretical",
+"id": "ea38595339e5",
+"x": "46d8ba15c4a9"
+},
+{
+"w": "12",
+"t": "Calculating Gain Threshold (GL)th, , Saturation Gain in a Continuous Wave Laser, Pulsed Laser",
+"k": "theoretical",
+"id": "9d11392e5887",
+"x": "bc836d5a8175"
+},
+{
+"w": "13",
+"t": "Different Laser Types and their Characteristics, Gas Lasers, Excitation of a gas laser , Groups of Gas Lasers, Controlling the laser radiation properties, Some Common Laser Resonators. Selective coating on the cavity mirrors",
+"k": "theoretical",
+"id": "4dc84579eaf3",
+"x": "43aab6881493"
+},
+{
+"w": "14",
+"t": "Controlling the laser radiation properties, Some Common Laser Resonators. Selective coating on the cavity mirrors",
+"k": "theoretical",
+"id": "a01022bc2c9f",
+"x": "6b569815de78"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "4e220ac6f02f",
+"x": "56d1285d52d9"
+}
+]
+},
+{
+"name": "Medical Terminology II",
+"nameEn": "Medical Terminology II",
+"code": "MHE00013",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "19b1f67d-a52d-5e6f-8680-f0fe164c3e3d",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwzih5kstw3a&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "2",
+"t": "Facial anatomy terms: facial bones, muscles of facial expression; terms used in botulinum toxin and filler treatments",
+"k": "theoretical",
+"id": "a887bde9f2f9",
+"x": "e96c2f081b59"
+},
+{
+"w": "3",
+"t": "Cardiovascular system and blood; vascular lesions (telangiectasia, spider naevus, port-wine stain, haemangioma)",
+"k": "theoretical",
+"id": "203386edd140",
+"x": "e29c8011f6ae"
+},
+{
+"w": "4",
+"t": "Lymphatic and immune systems: inflammation, allergy, hypersensitivity and anaphylaxis",
+"k": "theoretical",
+"id": "666226b9d6ae",
+"x": "56906ece3294"
+},
+{
+"w": "5",
+"t": "Respiratory system",
+"k": "theoretical",
+"id": "3a0a4b8ce5e7",
+"x": "4d31a0bd7d3b"
+},
+{
+"w": "6",
+"t": "Digestive system",
+"k": "theoretical",
+"id": "2213a6c49a7a",
+"x": "6133dd0837f6"
+},
+{
+"w": "8",
+"t": "Nervous system and special senses; eye injury and eye protection terms in laser practice",
+"k": "theoretical",
+"id": "cbc4a09bbc68",
+"x": "4bea70927f30"
+},
+{
+"w": "9",
+"t": "Endocrine system: hormones affecting skin and hair (androgens, PCOS, thyroid disorders)",
+"k": "theoretical",
+"id": "005abc59f1ba",
+"x": "59526225ec78"
+},
+{
+"w": "10",
+"t": "Urinary and reproductive systems; pregnancy-related terms and contraindications",
+"k": "theoretical",
+"id": "f50801e32d80",
+"x": "bfa5703dfe3c"
+},
+{
+"w": "11",
+"t": "Infection and infection control: microorganisms, skin infections, sterilisation, disinfection and asepsis",
+"k": "theoretical",
+"id": "3a9a6b495ce3",
+"x": "d7237e3b5633"
+},
+{
+"w": "12",
+"t": "Oncology and skin cancer: naevi, actinic keratosis, basal cell carcinoma, squamous cell carcinoma, melanoma",
+"k": "theoretical",
+"id": "733818ba3b65",
+"x": "9529b5102def"
+},
+{
+"w": "13",
+"t": "Pharmacology, laboratory and diagnostic terms: routes of administration, topical anaesthetics, photosensitising drugs, common tests and abbreviations",
+"k": "theoretical",
+"id": "84ede5df0823",
+"x": "c447206cc0f3"
+},
+{
+"w": "14",
+"t": "Clinical documentation: consultation, consent, treatment records and referral letters",
+"k": "theoretical",
+"id": "89311b558611",
+"x": "c8fd86e2eecc"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "1e66eb452a27",
+"x": "4927cfa6abb5"
+}
+]
+},
+{
 "name": "Organic Chemistry",
 "nameEn": "Organic Chemistry",
 "code": "AHU15311",
@@ -383,6 +1636,4829 @@
 "k": "theoretical",
 "id": "8fbec11d5cb6",
 "x": "cd2027b9e4bb"
+}
+]
+},
+{
+"name": "اللغة العربية I",
+"nameEn": "",
+"code": "MHE00004",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "c2839236-c830-5401-bc1b-12d8a3b1ed5b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwwj2ofsxgjw&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "سورة الحج",
+"k": "theoretical",
+"id": "5dac5bb4a965",
+"x": "4cfed268ecd3"
+},
+{
+"w": "2",
+"t": "الحديث النبوي الشريف ( خيركم من تعلم القران وتعلمه )",
+"k": "theoretical",
+"id": "9a4a5934faef",
+"x": "9dbb7f10b6c5"
+},
+{
+"w": "3",
+"t": "المعلقات الشعرية",
+"k": "theoretical",
+"id": "7327ee8313a3",
+"x": "dd17f4b9df06"
+},
+{
+"w": "4",
+"t": "اقسام الكلام",
+"k": "theoretical",
+"id": "b2a0dbf4e259",
+"x": "144f3c8deb1b"
+},
+{
+"w": "5",
+"t": "القيم الإنسانية في الشعر الجاهلي",
+"k": "theoretical",
+"id": "c3d3ce5b8af2",
+"x": "9708806bff6d"
+},
+{
+"w": "6",
+"t": "المبتدأ والخبر",
+"k": "theoretical",
+"id": "dcafc0691688",
+"x": "b494ff227080"
+},
+{
+"w": "8",
+"t": "علامات الترقيم",
+"k": "theoretical",
+"id": "5e881932a5de",
+"x": "a54cc5356c3f"
+},
+{
+"w": "9",
+"t": "كتابة الهمزة",
+"k": "theoretical",
+"id": "969abdf26c2c",
+"x": "e31e45d216fe"
+},
+{
+"w": "10",
+"t": "البلاغة العربية تعريفها وعلاقتها باللغة العربية",
+"k": "theoretical",
+"id": "b9e41f17e717",
+"x": "42b7d7ec6f44"
+},
+{
+"w": "11",
+"t": "الأخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "69ee30990f5a",
+"x": "458190ea5600"
+},
+{
+"w": "12",
+"t": "قصيدة ابن الرومي",
+"k": "theoretical",
+"id": "f8e642e46be3",
+"x": "f2c94fb308b7"
+},
+{
+"w": "13",
+"t": "إن واخواتها",
+"k": "theoretical",
+"id": "fe965d75b4ea",
+"x": "d645342e1d53"
+},
+{
+"w": "14",
+"t": "كان وأخواتها",
+"k": "theoretical",
+"id": "6edd6207019d",
+"x": "09bfda92acc1"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "e0de9a45f54a",
+"x": "a8b8810c088e"
+}
+]
+},
+{
+"name": "Basics and Techniques of Skin Care",
+"nameEn": "Basics and Techniques of Skin Care",
+"code": "AHU15324",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "1644a0af-6783-5204-aa03-b686b48e9746",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwj4o3j4q85u&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Identification of Skin Structures Using Models and Diagrams 1Week 1 Identification of Skin Structures Using Models and Diagrams",
+"k": "practical",
+"id": "818e70f3e113",
+"x": "6d4ac1f7fd85"
+},
+{
+"w": "1",
+"t": "Introduction to Dermatology: Skin Anatomy and Physiology",
+"k": "theoretical",
+"id": "bfcce78e52c3",
+"x": "f76516c0efa5"
+},
+{
+"w": "2",
+"t": "Basic Skincare Principles: Cleansing, Moisturizing, and Protection",
+"k": "theoretical",
+"id": "76f1decb4c6c",
+"x": "8c01163d4870"
+},
+{
+"w": "2",
+"t": "Facial Cleansing Steps and Product Selection",
+"k": "practical",
+"id": "e8e419a9e5b3",
+"x": "17dca9d5656a"
+},
+{
+"w": "3",
+"t": "Skin Assessment Techniques",
+"k": "theoretical",
+"id": "5c5afc36a23b",
+"x": "ad579338bc72"
+},
+{
+"w": "3",
+"t": "Skin Analysis Using a Wood’s Lamp and Magnifying Lamp",
+"k": "practical",
+"id": "6343338c6d3a",
+"x": "38498528ae41"
+},
+{
+"w": "4",
+"t": "Case-Based Discussion and Recognition of Common Skin Conditions",
+"k": "practical",
+"id": "472e247811dc",
+"x": "355ae05945a3"
+},
+{
+"w": "4",
+"t": "Common Dermatological Conditions: Acne, Pigmentation, and Dryness",
+"k": "theoretical",
+"id": "f516ead90ce5",
+"x": "5ddcfbdfa7c8"
+},
+{
+"w": "5",
+"t": "Product Label Interpretation and Basic Formulation Concepts",
+"k": "practical",
+"id": "b7011ed5f980",
+"x": "c0969e45fda8"
+},
+{
+"w": "5",
+"t": "Cosmetic Science: Active Ingredients in Skincare Products",
+"k": "theoretical",
+"id": "d2a53e066b8e",
+"x": "9116a186a7b2"
+},
+{
+"w": "6",
+"t": "Therapeutic Skincare Techniques I: Exfoliation and Peels",
+"k": "theoretical",
+"id": "504457ec7805",
+"x": "61e2e1d13393"
+},
+{
+"w": "6",
+"t": "Supervised Demonstration of Superficial Chemical Peeling",
+"k": "practical",
+"id": "e009f49a5474",
+"x": "eb3a1ee677ea"
+},
+{
+"w": "7",
+"t": "Supervised Facial Mask Application and Microdermabrasion Demonstration",
+"k": "practical",
+"id": "77202b548305",
+"x": "57ac66bd7704"
+},
+{
+"w": "8",
+"t": "Therapeutic Skincare Techniques II: Microdermabrasion and Masks",
+"k": "theoretical",
+"id": "21c95e0a8b4c",
+"x": "11018e0b87e1"
+},
+{
+"w": "8",
+"t": "Demonstration and Handling of Injection Tools and Materials Using Models",
+"k": "practical",
+"id": "8b0ba0a6a177",
+"x": "0d123216c491"
+},
+{
+"w": "9",
+"t": "Introduction to Medical Aesthetic Injection Techniques",
+"k": "theoretical",
+"id": "147698b56c8d",
+"x": "918e71c2e39b"
+},
+{
+"w": "9",
+"t": "Simulated Demonstration of PRP Preparation Stages",
+"k": "practical",
+"id": "e57f1c435763",
+"x": "5845d19a56a2"
+},
+{
+"w": "10",
+"t": "Platelet-Rich Plasma: Principles and Aesthetic Applications",
+"k": "theoretical",
+"id": "943eed2bedc2",
+"x": "c5a571d745bb"
+},
+{
+"w": "10",
+"t": "Practice of Aseptic Injection Technique on Training Models",
+"k": "practical",
+"id": "a9e14f5baf92",
+"x": "af337587eed5"
+},
+{
+"w": "11",
+"t": "Injection Materials: Overview of Dermal Fillers and Botulinum Toxin",
+"k": "theoretical",
+"id": "0850d5537d3d",
+"x": "6671cfa9e7fa"
+},
+{
+"w": "12",
+"t": "Advanced Skincare Devices: Overview of Laser, Radiofrequency, and Ultrasound",
+"k": "theoretical",
+"id": "5e9776ff3d99",
+"x": "51f204c03939"
+},
+{
+"w": "13",
+"t": "Ethics in Skincare Practice&Research in Dermatology: Basics of the Scientific Method",
+"k": "theoretical",
+"id": "1009d348755b",
+"x": "20df6361b84a"
+},
+{
+"w": "14",
+"t": "Business in Skincare: Client Interaction and Management Basics",
+"k": "theoretical",
+"id": "c95baa0b1fcd",
+"x": "516967039867"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "662381145432",
+"x": "a9444d7e2bf1"
+}
+]
+},
+{
+"name": "General Pathology",
+"nameEn": "General Pathology",
+"code": "AHU15322",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "a23bf860-0ee3-556f-b34d-6907c43dcb47",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvl9iz0vr9ys&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to General Pathology",
+"k": "theoretical",
+"id": "4e764362fb71",
+"x": "9302a68de857"
+},
+{
+"w": "1",
+"t": "Microscopic Examination of Normal Cells and Tissues",
+"k": "practical",
+"id": "eeea302a5983",
+"x": "5e2ab023160d"
+},
+{
+"w": "2",
+"t": "Cellular Adaptation",
+"k": "theoretical",
+"id": "872835ea36a6",
+"x": "f362e009b618"
+},
+{
+"w": "2",
+"t": "Cellular Adaptation: Atrophy, Hypertrophy and Hyperplasia",
+"k": "practical",
+"id": "96dd4a66ad4b",
+"x": "75a51d0af07e"
+},
+{
+"w": "3",
+"t": "Cell Injury and Cell Death",
+"k": "theoretical",
+"id": "4f8f7ea4a731",
+"x": "fccd143a33fc"
+},
+{
+"w": "3",
+"t": "Microscopic Features of Cell Injury",
+"k": "practical",
+"id": "f797cbf76793",
+"x": "8d689106788f"
+},
+{
+"w": "4",
+"t": "Necrosis and Apoptosis – Histological Features",
+"k": "practical",
+"id": "09f81344eefe",
+"x": "ba93356206fa"
+},
+{
+"w": "4",
+"t": "Necrosis and Apoptosis",
+"k": "theoretical",
+"id": "77203471af62",
+"x": "0ddb13c0709e"
+},
+{
+"w": "5",
+"t": "Acute Inflammation – Microscopic Examination",
+"k": "practical",
+"id": "1a1929c31240",
+"x": "5dc34b4e5ef3"
+},
+{
+"w": "5",
+"t": "Acute Inflammation",
+"k": "theoretical",
+"id": "4e477ab781fc",
+"x": "f811c65432d9"
+},
+{
+"w": "6",
+"t": "Chronic Inflammation and Granuloma Formation",
+"k": "practical",
+"id": "07d1dffb55ce",
+"x": "4ed9b43c1d41"
+},
+{
+"w": "6",
+"t": "Chronic Inflammation",
+"k": "theoretical",
+"id": "0fdeac1488ce",
+"x": "22cebb3c5e92"
+},
+{
+"w": "7",
+"t": "Tissue Repair and Wound Healing",
+"k": "theoretical",
+"id": "5fa14cb5fe6e",
+"x": "a526865f83fa"
+},
+{
+"w": "7",
+"t": "Tissue Repair and Wound Healing",
+"k": "practical",
+"id": "a807be571006",
+"x": "ab1245e4d954"
+},
+{
+"w": "8",
+"t": "Hemodynamic Disorders",
+"k": "theoretical",
+"id": "23613f892af2",
+"x": "37638e0f8445"
+},
+{
+"w": "8",
+"t": "Hemodynamic Disorders – Edema and Congestion",
+"k": "practical",
+"id": "9b225c58ad06",
+"x": "741c8ee91482"
+},
+{
+"w": "9",
+"t": "Thrombosis, Embolism and Infarction",
+"k": "theoretical",
+"id": "3fb82d429c85",
+"x": "7b650dd5c31c"
+},
+{
+"w": "9",
+"t": "Thrombosis and Embolism – Pathological Specimens",
+"k": "practical",
+"id": "b8f13a5cd9d0",
+"x": "2c73e5d54d0e"
+},
+{
+"w": "10",
+"t": "Shock and Circulatory Disturbances",
+"k": "theoretical",
+"id": "0ff4a0964037",
+"x": "6cb994d74837"
+},
+{
+"w": "10",
+"t": "Infarction and Shock – Practical Cases",
+"k": "practical",
+"id": "c75ee8831506",
+"x": "ef4a44930e57"
+},
+{
+"w": "11",
+"t": "Disorders of the Immune System",
+"k": "theoretical",
+"id": "2eb82aac0d5b",
+"x": "54e790cc0b43"
+},
+{
+"w": "12",
+"t": "Neoplasia",
+"k": "theoretical",
+"id": "c463227f3df7",
+"x": "490e8db5d528"
+},
+{
+"w": "13",
+"t": "Benign and Malignant Tumors",
+"k": "theoretical",
+"id": "64cd706027c3",
+"x": "58627c748408"
+},
+{
+"w": "14",
+"t": "Genetic and Environmental Diseases",
+"k": "theoretical",
+"id": "8c32d5649e36",
+"x": "ef04ea38231f"
+},
+{
+"w": "15",
+"t": "General Revision and Clinical Applications",
+"k": "theoretical",
+"id": "59b0a7cd2281",
+"x": "c9de0e95c0be"
+}
+]
+},
+{
+"name": "Laser Physics and Medical Applications",
+"nameEn": "Laser Physics and Medical Applications",
+"code": "AHU15323",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "68fcd12d-a1e2-5293-9d7d-a93eb658dce3",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgneywazeu2&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Laser Physics Topics - Historical development of lasers and the maser. - Definition of laser and basic operating principles. - Properties of laser light: coherence, directionality, monochromaticity, and intensity.",
+"k": "theoretical",
+"id": "5f53552bf3c7",
+"x": "e01a26a9ba40"
+},
+{
+"w": "1",
+"t": "Introduction to Laser Laboratory and Safety",
+"k": "practical",
+"id": "779c51c56cd1",
+"x": "d15f8ae9b4c9"
+},
+{
+"w": "2",
+"t": "Fundamental Properties of Light - Electromagnetic wave theory and the electromagnetic spectrum. - Wavelength, frequency, photon energy, and intensity. - Reflection, refraction, diffraction, interference, and polarization. - Photon energy equation",
+"k": "theoretical",
+"id": "470f0749e00b",
+"x": "cde0861c3aca"
+},
+{
+"w": "2",
+"t": "Properties of Laser Light",
+"k": "practical",
+"id": "e970c58b2b89",
+"x": "152bfc2c81b3"
+},
+{
+"w": "3",
+"t": "Atomic Energy Levels and Light–Matter Interaction - Atomic energy levels and electronic transitions. - Absorption, spontaneous emission, and stimulated emission. - Einstein coefficients and the relationship between radiation and matter. - Energy-level diagrams and photon emission.",
+"k": "theoretical",
+"id": "a53f3e66f31a",
+"x": "2f9e48005a34"
+},
+{
+"w": "3",
+"t": "Reflection and Refraction of Light",
+"k": "practical",
+"id": "f111661e5f82",
+"x": "9b8cd5e2c3de"
+},
+{
+"w": "4",
+"t": "Laser Action and Population Inversion - Active medium and energy pumping mechanisms. - Thermal equilibrium and population distribution. - Population inversion and optical amplification. - Three-level and four-level laser systems.",
+"k": "theoretical",
+"id": "2c154bd61fa3",
+"x": "079ff61ced60"
+},
+{
+"w": "4",
+"t": "Diffraction and Interference of Laser Light",
+"k": "practical",
+"id": "ebb0cfb31a12",
+"x": "1978355be150"
+},
+{
+"w": "5",
+"t": "Laser Resonators and Beam Characteristics - Optical cavity design and feedback. - Mirrors, resonant modes, and threshold conditions. - Longitudinal and transverse modes. - Gaussian beams, beam waist, divergence, and Rayleigh range.",
+"k": "theoretical",
+"id": "255b72591f5a",
+"x": "bca241926c6f"
+},
+{
+"w": "5",
+"t": "Midterm Practical Assessment",
+"k": "practical",
+"id": "8e442fe7beda",
+"x": "cd08fd7aeeee"
+},
+{
+"w": "6",
+"t": "Measurement of Laser Beam Divergence",
+"k": "practical",
+"id": "35460c549c1e",
+"x": "bc59490b7e35"
+},
+{
+"w": "6",
+"t": "Types of Lasers and Their Operating Principles - Solid-state lasers: Ruby and Nd:YAG. - Gas lasers: He–Ne and CO2. - Semiconductor and diode lasers. - Excimer and fiber lasers. - Comparison of wavelength, output power, and clinical relevance.",
+"k": "theoretical",
+"id": "e410f84e7243",
+"x": "ac73f26265e7"
+},
+{
+"w": "7",
+"t": "Measurement of Laser Beam Divergence",
+"k": "practical",
+"id": "8546a0a89804",
+"x": "a059d3aea7ba"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "f0d2290d25d8",
+"x": "95f0eb61ed9a"
+},
+{
+"w": "8",
+"t": "Measurement of Laser Beam Divergence",
+"k": "practical",
+"id": "0f654926a414",
+"x": "46593311bcd9"
+},
+{
+"w": "8",
+"t": "Laser Parameters and Measurement - Continuous-wave and pulsed lasers. - Pulse duration, repetition rate, energy, and peak power. - Fluence, irradiance, and energy density. - Laser beam delivery, optical fibers, and focusing systems.",
+"k": "theoretical",
+"id": "98f857d563e2",
+"x": "3618fc8f25e5"
+},
+{
+"w": "9",
+"t": "Measurement of Laser Beam Divergence",
+"k": "practical",
+"id": "03a7cd1ed10b",
+"x": "745c5ceb0b97"
+},
+{
+"w": "9",
+"t": "Laser–Tissue Interaction - Optical properties of biological tissues. - Absorption, scattering, reflection, and penetration depth. - Thermal, photochemical, and photomechanical effects. - Selective photothermolysis and tissue response.",
+"k": "theoretical",
+"id": "3203fb0b09e0",
+"x": "92e98d3eea03"
+},
+{
+"w": "10",
+"t": "Measurement of Laser Beam Divergence",
+"k": "practical",
+"id": "91dd9879ef55",
+"x": "ba96dc7295ba"
+},
+{
+"w": "10",
+"t": "Lasers in Ophthalmology - Excimer lasers in refractive surgery. - Femtosecond lasers in corneal procedures. - Nd:YAG lasers in selected ophthalmic treatments. - Retinal photocoagulation and laser-based retinal therapy. - Clinical benefits, limitations, and potential complications.",
+"k": "theoretical",
+"id": "b13f48bb805e",
+"x": "369901144923"
+},
+{
+"w": "11",
+"t": "Lasers in Dermatology and Aesthetic Medicine - Hair remotial using selected diode and alexandrite lasers. - Treatment of vascular and pigmented lesions. - Skin resurfacing using ablative and non-ablative systems. - Tattoo remotial and fractional laser techniques. - Selective photothermolysis and skin-type considerations.",
+"k": "theoretical",
+"id": "77ce523c2a2c",
+"x": "02ea3ff585da"
+},
+{
+"w": "12",
+"t": "Lasers in Surgery and Dentistry - CO2 and Nd:YAG lasers in selected surgical procedures. - Laser-assisted soft-tissue cutting and coagulation. - Dental hard-tissue and soft-tissue applications. - Endoscopic laser delivery and minimally invasive procedures. - Advantages, limitations, and clinical considerations.",
+"k": "theoretical",
+"id": "cee36c20fc29",
+"x": "84df82aae718"
+},
+{
+"w": "13",
+"t": "Lasers in Oncology and Therapeutic Medicine - Laser ablation and photothermal tissue destruction. - Photodynamic therapy and the role of photosensitizers. - Laser applications in tumor diagnosis and treatment. - Low-level light therapy and photobiomodulation. - Evidence, limitations, and clinical indications.",
+"k": "theoretical",
+"id": "b0ee6a2f4bb6",
+"x": "87c021dc202c"
+},
+{
+"w": "14",
+"t": "Medical Laser Safety and Diagnostic Applications - Laser hazard classifications and protective eyewear. - Nominal hazard zones, beam control, and skin and eye protection. - Safety standards, warning systems, and clinical protocols. - Laser-based diagnostic methods, including optical coherence tomography and selected spectroscopy techniques. - Emerging medical laser technologies.",
+"k": "theoretical",
+"id": "96f23d89e3d3",
+"x": "53f30bb8e28a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "938c7dd6f54b",
+"x": "03d94cd9380a"
+}
+]
+},
+{
+"name": "Nutrition I",
+"nameEn": "Nutrition I",
+"code": "AHU15326",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "565a999d-bf55-5269-ac89-6ced7d7f9ff5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv6gwy8i2rie&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Nutrition – Definition, objectives, importance in cosmetics and dermatology",
+"k": "theoretical",
+"id": "834b81409178",
+"x": "129c5386e80f"
+},
+{
+"w": "1",
+"t": "Introduction to food groups and nutrition labels",
+"k": "practical",
+"id": "a846e3c237ce",
+"x": "b693f281eb89"
+},
+{
+"w": "2",
+"t": "Identifying nutrients in common cosmetic foods/products",
+"k": "practical",
+"id": "d7fca7e82e0a",
+"x": "167aed9adc9f"
+},
+{
+"w": "2",
+"t": "Overview of Nutrients – Macronutrients and micronutrients",
+"k": "theoretical",
+"id": "dada6a3a603a",
+"x": "dec78c331e85"
+},
+{
+"w": "3",
+"t": "Carbohydrates – Types, digestion, metabolism, glycemic index",
+"k": "theoretical",
+"id": "3a65c19546e7",
+"x": "d6173fd8caee"
+},
+{
+"w": "3",
+"t": "Calculating daily carbohydrate needs",
+"k": "practical",
+"id": "4df711c77b24",
+"x": "b7a708d46aab"
+},
+{
+"w": "4",
+"t": "Proteins – Amino acids, synthesis, importance for skin and tissue repair",
+"k": "theoretical",
+"id": "a655e806434f",
+"x": "cb207854c5c1"
+},
+{
+"w": "4",
+"t": "Protein-rich food demonstration and evaluation",
+"k": "practical",
+"id": "f727ef5be887",
+"x": "dbf7c121cbbb"
+},
+{
+"w": "5",
+"t": "Identifying good vs. bad fats in dietary plans",
+"k": "practical",
+"id": "7bdea957e97a",
+"x": "115cfc4a23f1"
+},
+{
+"w": "5",
+"t": "Fats – Saturated, unsaturated, essential fatty acids, lipid metabolism",
+"k": "theoretical",
+"id": "ef99b31a1d26",
+"x": "661703a02d51"
+},
+{
+"w": "6",
+"t": "Vitamin content analysis of skin-care and oral supplements",
+"k": "practical",
+"id": "3acd41ecd9b6",
+"x": "11dd01c09b0b"
+},
+{
+"w": "6",
+"t": "Vitamins – Types, functions, deficiency symptoms, roles in skin and hair health",
+"k": "theoretical",
+"id": "99ea6a88e268",
+"x": "a3a28148ac0c"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "05a04b02083a",
+"x": "d435eddea345"
+},
+{
+"w": "7",
+"t": "Evaluation of mineral content in diet and supplements",
+"k": "practical",
+"id": "90e93982d1b0",
+"x": "91dfc17738af"
+},
+{
+"w": "8",
+"t": "Hydration levels and calculating daily water needs",
+"k": "practical",
+"id": "861e2c7ba2d8",
+"x": "4c50d7d1d610"
+},
+{
+"w": "8",
+"t": "Minerals – Calcium, zinc, iron, selenium, magnesium – cosmetic relevance",
+"k": "theoretical",
+"id": "eb51072c76a4",
+"x": "566413689430"
+},
+{
+"w": "9",
+"t": "Water and Electrolytes – Role in hydration, skin turgor, detoxification",
+"k": "theoretical",
+"id": "088516ce8d18",
+"x": "119c1b938a84"
+},
+{
+"w": "9",
+"t": "Diet assessment for a case study with skin concerns",
+"k": "practical",
+"id": "788fee1a2f74",
+"x": "e1acd4c595d9"
+},
+{
+"w": "10",
+"t": "Practical: Design a nutrient plan for healthy hair",
+"k": "practical",
+"id": "7136f99467df",
+"x": "6d01dff75755"
+},
+{
+"w": "10",
+"t": "Nutrition and Skin Health – Acne, aging, elasticity, pigmentation",
+"k": "theoretical",
+"id": "fc4faab719f1",
+"x": "42b9614fc1b4"
+},
+{
+"w": "11",
+"t": "Nutrition and Hair Health – Hair loss, brittleness, and shine",
+"k": "theoretical",
+"id": "ba09167e68c4",
+"x": "d47325707508"
+},
+{
+"w": "12",
+"t": "Special Diets – Vegan, keto, low-carb – impact on aesthetic outcomes",
+"k": "theoretical",
+"id": "3a136c84250b",
+"x": "477d43ffd699"
+},
+{
+"w": "13",
+"t": "Dietary Supplements – Common supplements used in cosmetics (collagen, biotin)",
+"k": "theoretical",
+"id": "14d9a6f5c66d",
+"x": "3c6d24de52f4"
+},
+{
+"w": "14",
+"t": "Malnutrition and Obesity – Cosmetic and dermatologic impacts",
+"k": "theoretical",
+"id": "323d84d2f420",
+"x": "f28643ad2bb9"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c42ebe3513db",
+"x": "700391dbd623"
+}
+]
+},
+{
+"name": "Pharmacology",
+"nameEn": "Pharmacology",
+"code": "AHU15325",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "116fd1b9-161b-5071-9b4e-fc3e6d0a7f24",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv9k2nhjw01x&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Pharmacology",
+"k": "theoretical",
+"id": "77ed3566ed07",
+"x": "5511a8cbee20"
+},
+{
+"w": "1",
+"t": "Familiarization with drug labels and prescription terminology",
+"k": "practical",
+"id": "c841254accbb",
+"x": "c3309776368d"
+},
+{
+"w": "2",
+"t": "Case analysis: drug timing and dosage in cosmetic procedures",
+"k": "practical",
+"id": "459d9b91e80c",
+"x": "f94a6471e0b3"
+},
+{
+"w": "2",
+"t": "Pharmacokinetics",
+"k": "theoretical",
+"id": "e4fc135ab0af",
+"x": "9cf04884ed3b"
+},
+{
+"w": "3",
+"t": "Pharmacodynamics",
+"k": "theoretical",
+"id": "1aa2d463631a",
+"x": "b6982b355967"
+},
+{
+"w": "3",
+"t": "Understanding how topical vs systemic drugs act",
+"k": "practical",
+"id": "d2dbcdbdc2f0",
+"x": "cf0854e6759c"
+},
+{
+"w": "4",
+"t": "Topical Agents",
+"k": "theoretical",
+"id": "59b7054ad74a",
+"x": "e7ec6579483c"
+},
+{
+"w": "4",
+"t": "Hands-on with topical formulations and patch testing",
+"k": "practical",
+"id": "70c367b3c142",
+"x": "b201ff901124"
+},
+{
+"w": "5",
+"t": "Safe application of topical antimicrobials and pre/posttreatment care",
+"k": "practical",
+"id": "990073b79c2b",
+"x": "17284b4c6efb"
+},
+{
+"w": "5",
+"t": "Antibiotics & Antiseptics",
+"k": "theoretical",
+"id": "b008cf0df9d7",
+"x": "ce49790f3050"
+},
+{
+"w": "6",
+"t": "Analgesics & Anesthetics",
+"k": "theoretical",
+"id": "10f0285708a4",
+"x": "249a1612675d"
+},
+{
+"w": "6",
+"t": "Safe application of topical antimicrobials and pre/posttreatment care",
+"k": "practical",
+"id": "a3ab66e7da82",
+"x": "dc3ec111d8a7"
+},
+{
+"w": "7",
+"t": "Demonstration: lidocaine use and application techniques",
+"k": "practical",
+"id": "2bc912b7a3cc",
+"x": "9186f7a8a4f7"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "56f494f856d1",
+"x": "4111edcfb332"
+},
+{
+"w": "8",
+"t": "Clinical case studies: selecting proper anti-inflammatory treatments",
+"k": "practical",
+"id": "216b1ded9b76",
+"x": "d55384f879c5"
+},
+{
+"w": "8",
+"t": "Anti-inflammatory & Immunomodulatory Drugs",
+"k": "theoretical",
+"id": "8f8ab3a18d28",
+"x": "7ae0bb116aa7"
+},
+{
+"w": "9",
+"t": "Discussion on hormonal acne and PCOS-related hair growth",
+"k": "practical",
+"id": "7c760a3ec227",
+"x": "e5040f5bccd3"
+},
+{
+"w": "9",
+"t": "Hormonal Therapy",
+"k": "theoretical",
+"id": "c0d70b75f89e",
+"x": "db9d3b66f16a"
+},
+{
+"w": "10",
+"t": "Drugs for Pigmentation and Hair Disorders",
+"k": "theoretical",
+"id": "1a3ba48b028d",
+"x": "f3d71c8b7a5f"
+},
+{
+"w": "10",
+"t": "Demo on application methods and results tracking",
+"k": "practical",
+"id": "ed175a8b44e5",
+"x": "440779ed4cbd"
+},
+{
+"w": "11",
+"t": "Botulinum Toxin and Fillers",
+"k": "theoretical",
+"id": "3c084324db1b",
+"x": "71c9b1b2f543"
+},
+{
+"w": "12",
+"t": "Adverse Drug Reactions",
+"k": "theoretical",
+"id": "d9d8d4cf6cfa",
+"x": "3f6d5d60ccce"
+},
+{
+"w": "13",
+"t": "Drug Interactions & Contraindications",
+"k": "theoretical",
+"id": "fd67bb5c3353",
+"x": "9750e0532075"
+},
+{
+"w": "14",
+"t": "Skin Lightening & Anti-aging Products",
+"k": "theoretical",
+"id": "e330779a7e92",
+"x": "1f74b008e415"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "0a7bb4c95a57",
+"x": "080ec074c789"
+}
+]
+},
+{
+"name": "Physiology",
+"nameEn": "Physiology",
+"code": "AHU15321",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "e1437670-a710-53b6-8c26-4c7a295f0358",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv11ujjd6i7r&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Safety, Introduction to Hematology Equipment, and Discussion of Hormonal Effects on Blood",
+"k": "practical",
+"id": "243a99525554",
+"x": "a50ff492a197"
+},
+{
+"w": "1",
+"t": "Introduction to Physiology: Homeostasis and Cell Functions",
+"k": "theoretical",
+"id": "60e5b5b7c1bc",
+"x": "acb17e53cb97"
+},
+{
+"w": "2",
+"t": "Membrane Transport, Resting Membrane Potential, and Endocrine Mechanisms",
+"k": "theoretical",
+"id": "ec2e64a805ba",
+"x": "9c07c64002d2"
+},
+{
+"w": "2",
+"t": "Blood Glucose Measurement and Case Discussion: Hormonal Disorders and Blood Tests",
+"k": "practical",
+"id": "f5b4d8143842",
+"x": "5073623e0ea1"
+},
+{
+"w": "3",
+"t": "Nerve Physiology: Action Potentials and Synapses",
+"k": "theoretical",
+"id": "481efbb03915",
+"x": "9e741d51714f"
+},
+{
+"w": "3",
+"t": "Capillary and Venous Blood Sampling: Manikin Demonstration",
+"k": "practical",
+"id": "ffe841f9aa25",
+"x": "a783ac1de3c2"
+},
+{
+"w": "4",
+"t": "Blood Smear Preparation and Staining",
+"k": "practical",
+"id": "90dcaa653a73",
+"x": "18e194315e21"
+},
+{
+"w": "4",
+"t": "Muscle Physiology: Muscle Types and Contraction Mechanisms",
+"k": "theoretical",
+"id": "d10c6a72bd1e",
+"x": "8f68257ace4b"
+},
+{
+"w": "5",
+"t": "Microscopic Examination of Normal Blood Smears and WBC and RBC Counting Using a Hemocytometer",
+"k": "practical",
+"id": "78fb838fb093",
+"x": "a9294084c91b"
+},
+{
+"w": "5",
+"t": "Blood Composition and Functions",
+"k": "theoretical",
+"id": "f0d40065c974",
+"x": "75bd2afae0bc"
+},
+{
+"w": "6",
+"t": "Blood Grouping and Rh Typing",
+"k": "practical",
+"id": "2609db3f4d55",
+"x": "958ccbba54fb"
+},
+{
+"w": "6",
+"t": "Hemostasis and Blood Groups",
+"k": "theoretical",
+"id": "78b34997504e",
+"x": "7a6b2d9ab739"
+},
+{
+"w": "7",
+"t": "Mid term",
+"k": "theoretical",
+"id": "62f3df3cc97d",
+"x": "5773793cae26"
+},
+{
+"w": "7",
+"t": "Hematocrit (PCV) Measurement and Hemoglobin Concentration Test",
+"k": "practical",
+"id": "8cec83388e25",
+"x": "34fd9e054262"
+},
+{
+"w": "8",
+"t": "Cardiovascular System: Heart Anatomy and Electrical Activity",
+"k": "theoretical",
+"id": "20cc956dcbb9",
+"x": "647fd3fd9f5a"
+},
+{
+"w": "8",
+"t": "Erythrocyte Sedimentation Rate (ESR) Test",
+"k": "practical",
+"id": "9dcadd62f15a",
+"x": "c7fc7e1140cd"
+},
+{
+"w": "9",
+"t": "Cardiac Cycle and Heart Sounds",
+"k": "theoretical",
+"id": "54cca88c71e2",
+"x": "137ead739b66"
+},
+{
+"w": "9",
+"t": "Reticulocyte Staining and Observation",
+"k": "practical",
+"id": "e1248e669e38",
+"x": "b6158835e194"
+},
+{
+"w": "10",
+"t": "Respiratory System: Mechanics, Gas Exchange, and Regulation of Breathing",
+"k": "theoretical",
+"id": "51644ec4f83f",
+"x": "bc64368af05e"
+},
+{
+"w": "10",
+"t": "Observation of Abnormal Blood Smears: Anemia and Infections",
+"k": "practical",
+"id": "b6d2d8b560ba",
+"x": "030df1c32821"
+},
+{
+"w": "11",
+"t": "Reproductive Physiology: Male and Female Systems, Pregnancy, and Lactation",
+"k": "theoretical",
+"id": "7f7ddd13b371",
+"x": "1968547a5ace"
+},
+{
+"w": "12",
+"t": "Digestive System: Anatomy, Absorption, and Liver and Pancreatic Functions",
+"k": "theoretical",
+"id": "50f5256d2dc6",
+"x": "921dcfb3f04a"
+},
+{
+"w": "13",
+"t": "Urinary System: Structure, Filtration, and Electrolyte Balance",
+"k": "theoretical",
+"id": "3f95c4a2c332",
+"x": "1bbae9941286"
+},
+{
+"w": "14",
+"t": "Thermoregulation and Integration of Body Systems",
+"k": "theoretical",
+"id": "f6eeb6337f9b",
+"x": "ce64bee7b829"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "185b7dcf73bf",
+"x": "52c8ca1e53a1"
+}
+]
+},
+{
+"name": "جرائم حزب البعث",
+"nameEn": "",
+"code": "MHE00001",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "b97bc54c-5e74-5214-bd8e-87cfb6d793dc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvht8t31i72g&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "موقف القانون من المحكمة الجنائية",
+"k": "theoretical",
+"id": "e1a65455cd7f",
+"x": "6354253dbd38"
+},
+{
+"w": "2",
+"t": "انواع الجرائم الدولية",
+"k": "theoretical",
+"id": "bd13809b250f",
+"x": "379265bebedf"
+},
+{
+"w": "3",
+"t": "دور نظام البعث في الانتهاكات النفسية",
+"k": "theoretical",
+"id": "0d285e9872ed",
+"x": "9d59e2351b20"
+},
+{
+"w": "4",
+"t": "دور نظام البعث في الانتهاكات الاجتماعية",
+"k": "theoretical",
+"id": "569f32a00f73",
+"x": "14fef002f589"
+},
+{
+"w": "5",
+"t": "موقف نظام البعث من الدين",
+"k": "theoretical",
+"id": "b3559b0eff06",
+"x": "d3ef8f9937d3"
+},
+{
+"w": "6",
+"t": "دور نظام البعث في الانتهاكات الاجتماعية وحقوق الانسان",
+"k": "theoretical",
+"id": "56c26681e1cf",
+"x": "e62e4cf4d3e1"
+},
+{
+"w": "8",
+"t": "انتهاكات نظام البعث القرارات السياسية والعسكرية",
+"k": "theoretical",
+"id": "a4fd8282ff9e",
+"x": "63b013c6b7e7"
+},
+{
+"w": "9",
+"t": "نتهاكات نظام البعث البيئية",
+"k": "theoretical",
+"id": "407bd353bcbd",
+"x": "a4ade06dfed7"
+},
+{
+"w": "10",
+"t": "انتهاكات نظام البعث وتجفيف الاهوار",
+"k": "theoretical",
+"id": "b74ef5180969",
+"x": "bb870ec22bb4"
+},
+{
+"w": "11",
+"t": "المقابر الجماعية لنظام البعث",
+"k": "theoretical",
+"id": "caf44374bc14",
+"x": "06c5c43e03ef"
+},
+{
+"w": "12",
+"t": "دور نظام البعث في المقابر الجماعية",
+"k": "theoretical",
+"id": "8ae74bb85abd",
+"x": "25dbee74c66b"
+},
+{
+"w": "13",
+"t": "التكييف القانوني للجرائم",
+"k": "theoretical",
+"id": "84244517ea05",
+"x": "20bd6540f8f4"
+},
+{
+"w": "14",
+"t": "انتهاكات نظام البعث في تجريف البساتين",
+"k": "theoretical",
+"id": "e7d17b88e757",
+"x": "b9dd1cb17b66"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "4aac0f10bc02",
+"x": "e0b8fab81cec"
+}
+]
+},
+{
+"name": "Computers and Artificial Intelligence II",
+"nameEn": "Computers and Artificial Intelligence II",
+"code": "MHE00015",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "ab90bdd8-b1bc-5363-a335-9e5bdaec607a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmws23otlwzmr&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Advanced Microsoft Word: Preparing academic research papers and reports, creating automatic tables of contents and indexes, and managing references and citations.",
+"k": "practical",
+"id": "080233959a70",
+"x": "ac97cf4a1a56"
+},
+{
+"w": "1",
+"t": "Security and Networking: What is a network? Types of networks. Basic network components.",
+"k": "theoretical",
+"id": "1a1fef3f63f6",
+"x": "5dbc85ce9973"
+},
+{
+"w": "2",
+"t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
+"k": "theoretical",
+"id": "00b076016530",
+"x": "fb0c5fb857cc"
+},
+{
+"w": "2",
+"t": "Advanced Google Docs: Creating academic documents, collaborative editing, adding comments, and managing document sharing and permissions.",
+"k": "practical",
+"id": "6e3d57ac1454",
+"x": "8e37455452b9"
+},
+{
+"w": "3",
+"t": "E-Commerce: Concepts of Electronic banking services. This includes online banking, ATM and debit card services, Phone banking, SMS banking, electronic alert, Mobile banking.",
+"k": "theoretical",
+"id": "2e4883d98eb1",
+"x": "f679228d985b"
+},
+{
+"w": "3",
+"t": "Advanced Microsoft Excel: Using advanced functions, sorting and filtering data, and performing data analysis.",
+"k": "practical",
+"id": "958eb35e8ef2",
+"x": "5be9c69b9e52"
+},
+{
+"w": "4",
+"t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter.",
+"k": "theoretical",
+"id": "38fb5776d7e4",
+"x": "321fba3507c1"
+},
+{
+"w": "4",
+"t": "Advanced Google Sheets: Using conditional functions, pivot tables, charts, and creating interactive dashboards.",
+"k": "practical",
+"id": "9149c20ff17e",
+"x": "42aa373f7570"
+},
+{
+"w": "5",
+"t": "Computer Troubleshooting (Cont.): Basic troubleshooting techniques and tools for diagnosing and resolving issues.",
+"k": "theoretical",
+"id": "98411489831b",
+"x": "3bd12701f0d1"
+},
+{
+"w": "5",
+"t": "Advanced Microsoft PowerPoint: Designing professional presentations, inserting multimedia elements, and applying animations and transitions.",
+"k": "practical",
+"id": "ed2b1cdba28b",
+"x": "8dd1db72df0f"
+},
+{
+"w": "6",
+"t": "Advanced Google Slides: Creating interactive presentations and collaborating through real-time group editing.",
+"k": "practical",
+"id": "091480055168",
+"x": "cbd7d0e85a85"
+},
+{
+"w": "6",
+"t": "Introduction to AI: Definition of AI, History of AI, AI Techniques and Approaches.",
+"k": "theoretical",
+"id": "6cf15ed51f0e",
+"x": "be7a96d3d567"
+},
+{
+"w": "7",
+"t": "Advanced Google Forms: Creating online quizzes and surveys, linking responses to Google Sheets, and analyzing collected data.",
+"k": "practical",
+"id": "f22305da383a",
+"x": "e5b0aafc4f7d"
+},
+{
+"w": "8",
+"t": "Introduction to AI (Cont.): Key Characteristics of AI, Benefits of AI, Challenges and Ethical considerations.",
+"k": "theoretical",
+"id": "4e14c5be82af",
+"x": "35a0b76b3dee"
+},
+{
+"w": "8",
+"t": "Microsoft Office and PDF Applications: Converting documents between different formats, managing PDF files, and integrating Microsoft Office applications.",
+"k": "practical",
+"id": "ec8fd5aeb8cd",
+"x": "79853cd638cc"
+},
+{
+"w": "9",
+"t": "Artificial Intelligence Applications: Using AI tools for academic research, writing assistance, summarization, and data analysis.",
+"k": "practical",
+"id": "295c02032956",
+"x": "3c2aca9e0d44"
+},
+{
+"w": "9",
+"t": "The Role of AI in Modern Smartphones: AI-Driven Mobile Technologies, Virtual Assistants (Siri, Google Assistant, Alexa).",
+"k": "theoretical",
+"id": "f44c49f8c5da",
+"x": "f28d6a6faf3b"
+},
+{
+"w": "10",
+"t": "AThe Role of AI in Modern Smartphones (Cont.): Adaptive Learning, Real-Time Translation Services.",
+"k": "theoretical",
+"id": "a87d4f81f350",
+"x": "6c5bd2943e4d"
+},
+{
+"w": "10",
+"t": "Integrated Digital Project: Developing and presenting an integrated project using desktop office applications, cloud-based tools, and artificial intelligence applications.",
+"k": "practical",
+"id": "bd6b612f808e",
+"x": "612f7a052a70"
+},
+{
+"w": "11",
+"t": "Applications and Tools of AI: Overview of AI Applications in Various Industries, Education and Healthcare.",
+"k": "theoretical",
+"id": "4364f2417e6d",
+"x": "092a025aa22b"
+},
+{
+"w": "12",
+"t": "Applications and Tools of AI (Cont.): Transportation, Marketing and Advertising.",
+"k": "theoretical",
+"id": "f2d526154ac0",
+"x": "a05a74538a20"
+},
+{
+"w": "13",
+"t": "Applications and Tools of AI (Cont.): Finance, Robotics and Automation Technologies.",
+"k": "theoretical",
+"id": "4f191af7c80b",
+"x": "83033db44c78"
+},
+{
+"w": "14",
+"t": "AI and Society: How AI affects social, AI and international relations, AI and the future of humanity.",
+"k": "theoretical",
+"id": "2f7de4165df4",
+"x": "7a505ca82a9a"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "df27f65d121b",
+"x": "9215b1f9f381"
+}
+]
+},
+{
+"name": "First Aid",
+"nameEn": "First Aid",
+"code": "AHU15337",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "987f0c2e-4bd4-5acc-b8f7-f52c367a2c46",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx0x7aei8gbf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Scene safety, PPE, hand hygiene and the first-aid kit",
+"k": "practical",
+"id": "736380bab6a1",
+"x": "31b9833fa19d"
+},
+{
+"w": "1",
+"t": "Introduction to first aid: aims, principles, legal and ethical aspects, consent; scene safety and personal protection",
+"k": "theoretical",
+"id": "e06e024e1caa",
+"x": "57109207ae78"
+},
+{
+"w": "2",
+"t": "Primary and secondary survey (DRABC/ABCDE); the recovery position",
+"k": "theoretical",
+"id": "2f17dc0fa7ea",
+"x": "f570e55b64a8"
+},
+{
+"w": "2",
+"t": "Primary survey and the recovery position",
+"k": "practical",
+"id": "e12c1adfb623",
+"x": "86969d35b405"
+},
+{
+"w": "3",
+"t": "Basic life support: adult CPR, AED and the chain of survitial",
+"k": "theoretical",
+"id": "2373d3592624",
+"x": "cb0468c3306b"
+},
+{
+"w": "3",
+"t": "Adult CPR on manikins",
+"k": "practical",
+"id": "5e62c5f0809f",
+"x": "1aa5bd401b66"
+},
+{
+"w": "4",
+"t": "AED training",
+"k": "practical",
+"id": "2166b52cd244",
+"x": "d41c56b0067f"
+},
+{
+"w": "4",
+"t": "Airway emergencies: choking in adults and children; asthma",
+"k": "theoretical",
+"id": "ada9852e7ef4",
+"x": "160d53d3e37f"
+},
+{
+"w": "5",
+"t": "Shock: types, recognition and first aid; external and internal bleeding",
+"k": "theoretical",
+"id": "03c6d6dffd1a",
+"x": "a16a8bc4f5ff"
+},
+{
+"w": "5",
+"t": "Choking: back blows and abdominal thrusts (adult and child manikins)",
+"k": "practical",
+"id": "594c5bd795ee",
+"x": "a4ed113bf1a4"
+},
+{
+"w": "6",
+"t": "Wounds and dressings; infection control in wound care",
+"k": "theoretical",
+"id": "0ee042c74b60",
+"x": "8bb4d6a54395"
+},
+{
+"w": "6",
+"t": "Bleeding control: direct pressure, wound dressing and bandaging",
+"k": "practical",
+"id": "23246d51ed93",
+"x": "03140ab2df7d"
+},
+{
+"w": "7",
+"t": "Burn first aid: cooling and covering; simulated laser and peel burns",
+"k": "practical",
+"id": "09b0c8c8cb71",
+"x": "29c11e99e22e"
+},
+{
+"w": "8",
+"t": "Splints, slings and immobilisation",
+"k": "practical",
+"id": "73d114d8470a",
+"x": "2f7438578e3a"
+},
+{
+"w": "8",
+"t": "Burns: thermal, chemical and electrical; laser and chemical-peel burns",
+"k": "theoretical",
+"id": "e0c9c2c01e9c",
+"x": "7875ad63b0b7"
+},
+{
+"w": "9",
+"t": "Anaphylaxis drill: adrenaline auto-injector trainer, positioning and monitoring",
+"k": "practical",
+"id": "979371fc84c4",
+"x": "767707d55870"
+},
+{
+"w": "9",
+"t": "Musculoskeletal injuries: fractures, sprains and dislocations; immobilisation",
+"k": "theoretical",
+"id": "e08efcd8cef2",
+"x": "bde51902df33"
+},
+{
+"w": "10",
+"t": "Head and spinal injuries; eye injuries, including laser eye injury",
+"k": "theoretical",
+"id": "004f3f00fa22",
+"x": "fe27b3742b9c"
+},
+{
+"w": "10",
+"t": "Simulated clinic emergency: fainting, anaphylaxis or laser eye injury; calling for help, handover and incident report",
+"k": "practical",
+"id": "2c6b90d0ddf8",
+"x": "0d669c3e8ebe"
+},
+{
+"w": "11",
+"t": "Fainting (vasovagal syncope), hypoglycaemia and seizures",
+"k": "theoretical",
+"id": "e7fab7e9f0aa",
+"x": "d564a6b90311"
+},
+{
+"w": "12",
+"t": "Allergy and anaphylaxis; adrenaline auto-injector; local anaesthetic toxicity",
+"k": "theoretical",
+"id": "846da392bd43",
+"x": "b2040113741b"
+},
+{
+"w": "13",
+"t": "Chest pain, heart attack and stroke (FAST)",
+"k": "theoretical",
+"id": "ca232f9063ad",
+"x": "626359622212"
+},
+{
+"w": "14",
+"t": "Emergencies in the cosmetic and laser clinic: filler vascular occlusion, adverse product reactions, emergency kit, handover and incident documentation",
+"k": "theoretical",
+"id": "4504a27a6b31",
+"x": "6da435ec93f2"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a861a4064e19",
+"x": "75422ae3e33b"
+}
+]
+},
+{
+"name": "Laser and Light-Based Aesthetic Technologies",
+"nameEn": "Laser and Light-Based Aesthetic Technologies",
+"code": "AHU15333",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "064a518a-7f48-5ecf-a4fd-74559400d006",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwt29sptlah2&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laser equipment demonstration",
+"k": "practical",
+"id": "680441939ac6",
+"x": "524f5b48cb28"
+},
+{
+"w": "1",
+"t": "Introduction to Laser Physics",
+"k": "theoretical",
+"id": "eac176c31187",
+"x": "9d026bf8c100"
+},
+{
+"w": "2",
+"t": "Skin typing and laser response",
+"k": "practical",
+"id": "9c1594edf963",
+"x": "02fe99f4d434"
+},
+{
+"w": "2",
+"t": "Skin Anatomy Related to Laser Applications",
+"k": "theoretical",
+"id": "c6d7a6670ca9",
+"x": "e6b31db18e4a"
+},
+{
+"w": "3",
+"t": "Laser-Tissue Interaction",
+"k": "theoretical",
+"id": "26f4c173b87d",
+"x": "35125d6cae94"
+},
+{
+"w": "3",
+"t": "Simulating tissue response on training models",
+"k": "practical",
+"id": "9ee1fcc7ff3d",
+"x": "f5a8bb96e9a0"
+},
+{
+"w": "4",
+"t": "Device handling and comparison",
+"k": "practical",
+"id": "b2c805d0fa35",
+"x": "d974f40c4256"
+},
+{
+"w": "4",
+"t": "Types of Lasers: Ablative and Non-Ablative",
+"k": "theoretical",
+"id": "bb32aa803b61",
+"x": "1174447dec4d"
+},
+{
+"w": "5",
+"t": "Safety gear, signage, room setup",
+"k": "practical",
+"id": "0f17dadbe714",
+"x": "ad42fc7a8b1b"
+},
+{
+"w": "5",
+"t": "Laser Safety Standards and Protocols",
+"k": "theoretical",
+"id": "9872eabd747b",
+"x": "f924fa4bdfcd"
+},
+{
+"w": "6",
+"t": "Hair Remotial with Laser",
+"k": "theoretical",
+"id": "6a36a07a5435",
+"x": "4715eef817c3"
+},
+{
+"w": "6",
+"t": "Performing test patches and simulated procedures",
+"k": "practical",
+"id": "d6f8763ac6c5",
+"x": "a5714d33c23c"
+},
+{
+"w": "7",
+"t": "Performing test patches and simulated procedures",
+"k": "practical",
+"id": "79e63a79768e",
+"x": "5bd8aec16a38"
+},
+{
+"w": "8",
+"t": "Performing test patches and simulated procedures",
+"k": "practical",
+"id": "847158c63502",
+"x": "5a179b79e580"
+},
+{
+"w": "8",
+"t": "Vascular and Pigmented Lesion Treatment",
+"k": "theoretical",
+"id": "98219ee4035d",
+"x": "71b6fc8e90b4"
+},
+{
+"w": "9",
+"t": "Fractional Laser Technology",
+"k": "theoretical",
+"id": "1b400ea8e364",
+"x": "302cfb1fa962"
+},
+{
+"w": "9",
+"t": "Performing test patches and simulated procedures",
+"k": "practical",
+"id": "2a3df3d27412",
+"x": "2176829e3c63"
+},
+{
+"w": "10",
+"t": "Performing test patches and simulated procedures",
+"k": "practical",
+"id": "54043d929876",
+"x": "255d44f51d50"
+},
+{
+"w": "10",
+"t": "Intense Pulsed Light (IPL) Technology",
+"k": "theoretical",
+"id": "d9befd06893a",
+"x": "bee011a24b0d"
+},
+{
+"w": "11",
+"t": "LED Light Therapy: Red, Blue, and Infrared",
+"k": "theoretical",
+"id": "51278c6e3b85",
+"x": "774fe57f8eb0"
+},
+{
+"w": "12",
+"t": "Complications and Risk Management",
+"k": "theoretical",
+"id": "9c2c64f5afff",
+"x": "3c51686f5339"
+},
+{
+"w": "13",
+"t": "Client Consultation and Skin Prep",
+"k": "theoretical",
+"id": "1d57d07386dd",
+"x": "32ceb6a86b03"
+},
+{
+"w": "14",
+"t": "Ethical and Legal Aspects in Laser Practice",
+"k": "theoretical",
+"id": "e6023f0c6a74",
+"x": "9376ef436f4c"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "b6e6b4ad1867",
+"x": "1595b62f8154"
+}
+]
+},
+{
+"name": "Nutrition II",
+"nameEn": "Nutrition II",
+"code": "AHU15336",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "e24b029f-de85-51a8-a264-8aa027f21e77",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsusi43ypc1&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Nutrient analysis of common cosmetic diets",
+"k": "practical",
+"id": "4baec36ec836",
+"x": "4f9e25a63c4a"
+},
+{
+"w": "2",
+"t": "Advanced Micronutrients – Trace elements and their role in skin, hair, and nails",
+"k": "theoretical",
+"id": "05ab89218090",
+"x": "537f3b651503"
+},
+{
+"w": "2",
+"t": "Laboratory testing of micronutrient content in supplements",
+"k": "practical",
+"id": "9d7187d254e3",
+"x": "635d55c26406"
+},
+{
+"w": "3",
+"t": "Identifying signs of deficiency in case studies",
+"k": "practical",
+"id": "bf0d297dda36",
+"x": "3e9b00571d65"
+},
+{
+"w": "3",
+"t": "Nutritional Deficiencies and Their Cosmetic Manifestations",
+"k": "theoretical",
+"id": "cdcc894bfd68",
+"x": "2668ccf17081"
+},
+{
+"w": "4",
+"t": "Designing nutrition plans for post-procedure recovery",
+"k": "practical",
+"id": "9f28a7c5ae3d",
+"x": "795b3e5eec94"
+},
+{
+"w": "4",
+"t": "Nutrition and Wound Healing – Role of vitamins, proteins, and minerals",
+"k": "theoretical",
+"id": "ebb0c5e3e38a",
+"x": "88964bfa7a31"
+},
+{
+"w": "5",
+"t": "Hydration and Skin/Nail Health – Importance of water and electrolytes",
+"k": "theoretical",
+"id": "07ce6afc1644",
+"x": "78cc8449fd50"
+},
+{
+"w": "5",
+"t": "Measurement of hydration status and effects on nails",
+"k": "practical",
+"id": "28e56ff7d1d9",
+"x": "89fa371f45e7"
+},
+{
+"w": "6",
+"t": "Nail Anatomy and Physiology – Structure, growth cycle",
+"k": "theoretical",
+"id": "697a0bc59d23",
+"x": "c29b84961599"
+},
+{
+"w": "6",
+"t": "Nail examination techniques and recording observations",
+"k": "practical",
+"id": "c031ead884f4",
+"x": "0b8d2e38bd04"
+},
+{
+"w": "7",
+"t": "Sample collection and microscopic examination",
+"k": "practical",
+"id": "dbab95176ad6",
+"x": "5372d002dabc"
+},
+{
+"w": "8",
+"t": "Dietary modifications for nail health improvement",
+"k": "practical",
+"id": "ef7385bf56bb",
+"x": "ff480f91fd67"
+},
+{
+"w": "8",
+"t": "Common Nail Disorders – Onychomycosis, brittle nails, paronychia",
+"k": "theoretical",
+"id": "f7a276c49f09",
+"x": "6d7a56c36acc"
+},
+{
+"w": "9",
+"t": "Practical: Testing and evaluating nail care products",
+"k": "practical",
+"id": "24bdd0525a45",
+"x": "51ad89fd8262"
+},
+{
+"w": "9",
+"t": "Nutritional Influence on Nail Disorders – Causes and prevention",
+"k": "theoretical",
+"id": "f2c4ed72d805",
+"x": "841802000a74"
+},
+{
+"w": "10",
+"t": "Cosmetic Nail Care Products – Ingredients and effects",
+"k": "theoretical",
+"id": "4647a7da4171",
+"x": "7216323a9e61"
+},
+{
+"w": "10",
+"t": "Hands-on practice of nail shaping, polishing, and care",
+"k": "practical",
+"id": "d66842d5264a",
+"x": "91cd0000408d"
+},
+{
+"w": "11",
+"t": "Nail Cosmetics and Enhancements – Application and safety",
+"k": "theoretical",
+"id": "20f04bdba095",
+"x": "0db049b28b9f"
+},
+{
+"w": "12",
+"t": "Nail Disorders in Systemic Diseases – Diabetes, psoriasis",
+"k": "theoretical",
+"id": "6c4f6a6890df",
+"x": "3225091e37fa"
+},
+{
+"w": "13",
+"t": "Effects of External Factors on Nails – Trauma, chemicals, environment",
+"k": "theoretical",
+"id": "d05a5402d039",
+"x": "e54636a56e30"
+},
+{
+"w": "14",
+"t": "Patient Education and Counseling on Nutrition and Nail Care",
+"k": "theoretical",
+"id": "c6220c064ff8",
+"x": "8478cbc2af4d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "e4d5951d3e4f",
+"x": "a9316199230e"
+}
+]
+},
+{
+"name": "Skin Care Pharmaceuticals",
+"nameEn": "Skin Care Pharmaceuticals",
+"code": "AHU15335",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "63454a26-c1d3-54eb-81a5-bf42653e05f8",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwumxcjtdhzj&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Overview of skin anatomy relevant to pharmaceuticals",
+"k": "practical",
+"id": "50b7880f5a85",
+"x": "d0524d96c2b3"
+},
+{
+"w": "1",
+"t": "Introduction to Skin Care Pharmaceuticals: Definitions, scope, and importance",
+"k": "theoretical",
+"id": "6cfdc862fb31",
+"x": "a9bdc4ccf847"
+},
+{
+"w": "2",
+"t": "Testing and analyzing product textures and absorption",
+"k": "practical",
+"id": "5464227b6fef",
+"x": "f898136c596e"
+},
+{
+"w": "2",
+"t": "Types of Skin Care Products: Emollients, moisturizers, cleansers, and sunscreens",
+"k": "theoretical",
+"id": "85491b3f2eee",
+"x": "b9fa333e28ef"
+},
+{
+"w": "3",
+"t": "Application techniques and safety measures for topical anti-inflammatory agents",
+"k": "practical",
+"id": "60f64cc519a1",
+"x": "89f36021ac15"
+},
+{
+"w": "3",
+"t": "Topical Anti-inflammatory Agents: Corticosteroids and non-steroidal agents",
+"k": "theoretical",
+"id": "9bf26c190771",
+"x": "fcf63bd4ace4"
+},
+{
+"w": "4",
+"t": "Preparation of keratolytic formulations and patch testing",
+"k": "practical",
+"id": "76ebfa4ec4c8",
+"x": "7c2f3c3cfd11"
+},
+{
+"w": "4",
+"t": "Keratolytic Agents: Salicylic acid, urea, alpha and beta hydroxy acids",
+"k": "theoretical",
+"id": "fd11830170d0",
+"x": "8c04a6a709c8"
+},
+{
+"w": "5",
+"t": "Evaluation of efficacy and side effects of skin-lightening agents through case studies",
+"k": "practical",
+"id": "25bac522e911",
+"x": "f34260900326"
+},
+{
+"w": "5",
+"t": "Skin Lightening Agents: Hydroquinone, kojic acid, and azelaic acid",
+"k": "theoretical",
+"id": "c35eea2ab0ae",
+"x": "5a78b3708bd2"
+},
+{
+"w": "6",
+"t": "Sunscreens: Chemical and physical types, SPF, and broad-spectrum protection",
+"k": "theoretical",
+"id": "43d306b548bf",
+"x": "91e666f17ae5"
+},
+{
+"w": "6",
+"t": "Demonstration of sunscreen application and SPF testing",
+"k": "practical",
+"id": "8122e1b4ad1a",
+"x": "3e0cbcd70846"
+},
+{
+"w": "7",
+"t": "Culture and sensitivity basics; practical wound care hygiene",
+"k": "practical",
+"id": "5d9d350cabf9",
+"x": "6bc16e09728f"
+},
+{
+"w": "7",
+"t": "Antimicrobial Agents in Skin Care: Antibiotics, antifungals, and antiseptics",
+"k": "theoretical",
+"id": "cfd0e354c9da",
+"x": "040643fa45bc"
+},
+{
+"w": "8",
+"t": "Formulation of vitamin-based serums and creams",
+"k": "practical",
+"id": "32b743bb8e26",
+"x": "bf090566ec1e"
+},
+{
+"w": "8",
+"t": "Vitamins in Skin Care: Vitamin A (retinoids), C, E, and other vitamins",
+"k": "theoretical",
+"id": "80ede041e880",
+"x": "d4f5846e98e7"
+},
+{
+"w": "9",
+"t": "Anti-aging Pharmaceuticals: Peptides, antioxidants, and growth factors",
+"k": "theoretical",
+"id": "5930d7f8460c",
+"x": "8f983e645627"
+},
+{
+"w": "9",
+"t": "Formulating and evaluating anti-aging products",
+"k": "practical",
+"id": "b889724a4edb",
+"x": "292897fb870b"
+},
+{
+"w": "10",
+"t": "Formulating and evaluating anti-aging products",
+"k": "practical",
+"id": "7d6d57eaf06d",
+"x": "b7b1465d814f"
+},
+{
+"w": "10",
+"t": "Acne Pharmaceuticals: Benzoyl peroxide, retinoids, and antibiotics",
+"k": "theoretical",
+"id": "e19583c853c8",
+"x": "4aa04d4c528e"
+},
+{
+"w": "11",
+"t": "Moisturizers and Barrier Repair Agents: Ceramides and lipids",
+"k": "theoretical",
+"id": "ce7a8fd66999",
+"x": "ddacf848413f"
+},
+{
+"w": "12",
+"t": "Cosmeceuticals vs. Pharmaceuticals: Regulatory and functional differences",
+"k": "theoretical",
+"id": "d66e630bafbd",
+"x": "c11be4283c97"
+},
+{
+"w": "13",
+"t": "Adverse Reactions and Safety: Allergies, irritations, and photosensitivity",
+"k": "theoretical",
+"id": "096712159a32",
+"x": "f6598375e38b"
+},
+{
+"w": "14",
+"t": "Prescription vs. Over-the-counter Skin Care Products",
+"k": "theoretical",
+"id": "c0ca35f7c636",
+"x": "71404d83f86a"
+}
+]
+},
+{
+"name": "Skin, Hair, and Nail Pathology Disorders",
+"nameEn": "Skin, Hair, and Nail Pathology Disorders",
+"code": "AHU15334",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "fa13858c-ede4-5bab-9e02-56835bc6717c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwnzeruy7nea&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Clinical examination techniques and patient history taking",
+"k": "practical",
+"id": "93bcb0133e63",
+"x": "a5ead3e97131"
+},
+{
+"w": "1",
+"t": "Introduction to Skin, Hair, and Nail Anatomy and Physiology",
+"k": "theoretical",
+"id": "a7154a12bff5",
+"x": "078f54871de4"
+},
+{
+"w": "2",
+"t": "Identification and assessment of skin lesions on models and patients",
+"k": "practical",
+"id": "10f4224d451b",
+"x": "414c3fc9d79c"
+},
+{
+"w": "2",
+"t": "Common Skin Disorders – Eczema, Psoriasis, Dermatitis",
+"k": "theoretical",
+"id": "700004844b35",
+"x": "9c8e5d518986"
+},
+{
+"w": "3",
+"t": "Microscopic identification and hygiene protocols",
+"k": "practical",
+"id": "2800c398c23e",
+"x": "12845b524157"
+},
+{
+"w": "3",
+"t": "Infectious Skin Diseases – Bacterial, Viral, Fungal infections",
+"k": "theoretical",
+"id": "a5ea3ad87efe",
+"x": "1304f7948ea1"
+},
+{
+"w": "4",
+"t": "Pigmentary Disorders – Vitiligo, Melasma, Hyperpigmentation",
+"k": "theoretical",
+"id": "d53b4cb09207",
+"x": "00328e7b7f1f"
+},
+{
+"w": "4",
+"t": "Diagnosis and documentation of pigment changes",
+"k": "practical",
+"id": "eaad7189be09",
+"x": "e447f79d9d19"
+},
+{
+"w": "5",
+"t": "Case studies and treatment planning",
+"k": "practical",
+"id": "7f7a394610a0",
+"x": "3c4df4339606"
+},
+{
+"w": "5",
+"t": "Acne Vulgaris – Pathogenesis, types, and clinical features",
+"k": "theoretical",
+"id": "9beaffb5295b",
+"x": "6577da9317ba"
+},
+{
+"w": "6",
+"t": "Hair Disorders I – Alopecia Areata, Androgenic Alopecia",
+"k": "theoretical",
+"id": "cef5e37fb304",
+"x": "cfbf24cf0a91"
+},
+{
+"w": "6",
+"t": "Scalp examination and hair pull test demonstration",
+"k": "practical",
+"id": "e18f88d2f894",
+"x": "807c4cf22795"
+},
+{
+"w": "7",
+"t": "Patient evaluation and treatment options",
+"k": "practical",
+"id": "db9538660071",
+"x": "b4b98717f0e1"
+},
+{
+"w": "8",
+"t": "Nail examination and sample collection techniques",
+"k": "practical",
+"id": "498fd55fa7ac",
+"x": "fdff9e3f0967"
+},
+{
+"w": "8",
+"t": "Hair Disorders II – Hirsutism, Telogen Effluvium",
+"k": "theoretical",
+"id": "9d44bc807b0a",
+"x": "d652626645d8"
+},
+{
+"w": "9",
+"t": "Dermoscopy basics and lesion documentation",
+"k": "practical",
+"id": "48dae33b567a",
+"x": "296c223f3288"
+},
+{
+"w": "9",
+"t": "Nail Disorders – Onychomycosis, Paronychia, Nail psoriasis",
+"k": "theoretical",
+"id": "7eb8187b3d41",
+"x": "4786f0e71dd0"
+},
+{
+"w": "10",
+"t": "Benign and Malignant Skin Lesions – Moles, Warts, Basal Cell Carcinoma",
+"k": "theoretical",
+"id": "1d262f7096b9",
+"x": "9c7de353e071"
+},
+{
+"w": "11",
+"t": "Photosensitivity and Photodermatos",
+"k": "theoretical",
+"id": "9c05b2a41e82",
+"x": "84130c66eb35"
+},
+{
+"w": "12",
+"t": "Cosmetic Implications of Skin Disorers",
+"k": "theoretical",
+"id": "09d338df01ec",
+"x": "ec4f48a0a45e"
+},
+{
+"w": "13",
+"t": "Laser Therapy in Skin, Hair, and Nail Disorders",
+"k": "theoretical",
+"id": "f41e691e8e0c",
+"x": "5f44344fce14"
+},
+{
+"w": "14",
+"t": "Complications and Side Effects of Treatments",
+"k": "theoretical",
+"id": "d861ec8c34ef",
+"x": "086c3446111d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "de46d67f7beb",
+"x": "7cc04c1391d0"
+}
+]
+},
+{
+"name": "Systemic Pathology",
+"nameEn": "Systemic Pathology",
+"code": "AHU15332",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "305e23ef-393e-5330-a313-ab3737089312",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwyw7aoch0wc&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Systemic Pathology and Atherosclerosis",
+"k": "theoretical",
+"id": "1964074f64a0",
+"x": "6389e133dcd8"
+},
+{
+"w": "1",
+"t": "Microscopic Examination of Cardiovascular Pathology: Atherosclerosis",
+"k": "practical",
+"id": "764039fa2214",
+"x": "4a2be36528b3"
+},
+{
+"w": "2",
+"t": "Pathological Specimens of Ischemic Heart Disease and Myocardial Infarction",
+"k": "practical",
+"id": "aa31f40a2c15",
+"x": "8a5d1df81957"
+},
+{
+"w": "2",
+"t": "Ischemic Heart Disease and Myocardial Infarction",
+"k": "theoretical",
+"id": "fd81110583cd",
+"x": "f6d0168fa79c"
+},
+{
+"w": "3",
+"t": "Pneumonia, Asthma, and COPD",
+"k": "theoretical",
+"id": "370ad08dbc91",
+"x": "62d6a3648f97"
+},
+{
+"w": "3",
+"t": "Microscopic Examination of Respiratory Diseases: Pneumonia and COPD",
+"k": "practical",
+"id": "e22608ceb12b",
+"x": "109ed6eec28d"
+},
+{
+"w": "4",
+"t": "Tuberculosis and Lung Tumors",
+"k": "theoretical",
+"id": "07ceed7faffd",
+"x": "6e6c588e4511"
+},
+{
+"w": "4",
+"t": "Histopathological Features of Tuberculosis and Lung Tumors",
+"k": "practical",
+"id": "6f8aea4a9fea",
+"x": "e58f77073764"
+},
+{
+"w": "5",
+"t": "Gastritis, Peptic Ulcer, and Appendicitis",
+"k": "theoretical",
+"id": "3195104b2c0e",
+"x": "5c60b02702a1"
+},
+{
+"w": "5",
+"t": "Pathological Specimens of Gastritis, Peptic Ulcer, and Appendicitis",
+"k": "practical",
+"id": "3bb76a7bb210",
+"x": "7d731ff68a7e"
+},
+{
+"w": "6",
+"t": "Hepatitis, Cirrhosis, and Pancreatitis",
+"k": "theoretical",
+"id": "12e6b98d55c8",
+"x": "d98531e5eb09"
+},
+{
+"w": "6",
+"t": "Histopathology of Liver Diseases: Hepatitis and Cirrhosis",
+"k": "practical",
+"id": "22f4b60f4e65",
+"x": "e7f9e6e0911d"
+},
+{
+"w": "7",
+"t": "Practical Review and Identification of Pathological Specimens",
+"k": "practical",
+"id": "716384f8cb23",
+"x": "a7819b935fab"
+},
+{
+"w": "8",
+"t": "Microscopic Examination of Renal and Urinary System Diseases",
+"k": "practical",
+"id": "c3eda869295e",
+"x": "a3aa4f8f4059"
+},
+{
+"w": "8",
+"t": "Renal and Urinary System Pathology",
+"k": "theoretical",
+"id": "e13587bd6eeb",
+"x": "4304e0c30843"
+},
+{
+"w": "9",
+"t": "Histopathology of Diabetes Mellitus and Thyroid Disorders",
+"k": "practical",
+"id": "5c0ca3053ca4",
+"x": "fddfdd707f58"
+},
+{
+"w": "9",
+"t": "Diabetes Mellitus and Thyroid Disorders",
+"k": "theoretical",
+"id": "b75392e972eb",
+"x": "7ee918364daf"
+},
+{
+"w": "10",
+"t": "Laboratory Identification of Anemia and Leukemia",
+"k": "practical",
+"id": "1f0d9831d160",
+"x": "15ac04483cb4"
+},
+{
+"w": "10",
+"t": "Anemia, Leukemia, and Lymphoma",
+"k": "theoretical",
+"id": "701d445a433f",
+"x": "7054396b4d92"
+},
+{
+"w": "11",
+"t": "Stroke, Meningitis, and Brain Tumors",
+"k": "theoretical",
+"id": "1bb5e14a9aa1",
+"x": "65c296a6f01e"
+},
+{
+"w": "12",
+"t": "Arthritis, Osteoporosis, and Osteomyelitis",
+"k": "theoretical",
+"id": "359aef5293da",
+"x": "54eddd992493"
+},
+{
+"w": "13",
+"t": "Male and Female Reproductive System Pathology",
+"k": "theoretical",
+"id": "11af0f136084",
+"x": "2f4270b76a18"
+},
+{
+"w": "14",
+"t": "Skin Pathology and Systemic Infectious Diseases",
+"k": "theoretical",
+"id": "8d485a98221c",
+"x": "db57c8acd91b"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2624c3b8eb04",
+"x": "ac36455f21fd"
+}
+]
+},
+{
+"name": "الأحياء المجهرية",
+"nameEn": "Microbiology",
+"code": "AHU15331",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "e4ecc5b3-b569-5eec-a75e-20a8e571f24f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv739eestyw9&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Microbiology: History, Scope, and Importance in Aesthetic Practice",
+"k": "theoretical",
+"id": "0e3201696354",
+"x": "c089dab892c5"
+},
+{
+"w": "1",
+"t": "Introduction to Microscopy and Laboratory Safety Protocols",
+"k": "practical",
+"id": "105ab3e3777d",
+"x": "1124f8d94f72"
+},
+{
+"w": "2",
+"t": "Microscopic Examination of Prepared Slides",
+"k": "practical",
+"id": "15b6ca034ca5",
+"x": "19f052485dc1"
+},
+{
+"w": "2",
+"t": "Structure and Classification of Microorganisms: Bacteria, Viruses, Fungi, and Parasites",
+"k": "theoretical",
+"id": "700c2ed97bfd",
+"x": "41bb7386257c"
+},
+{
+"w": "3",
+"t": "Staining Techniques: Gram Staining",
+"k": "practical",
+"id": "19e54409f4d5",
+"x": "fc7490ea58e8"
+},
+{
+"w": "3",
+"t": "Bacterial Morphology and Physiology",
+"k": "theoretical",
+"id": "2f741bfe9d21",
+"x": "b7bb73234f64"
+},
+{
+"w": "4",
+"t": "Growth and Nutrition of Microorganisms",
+"k": "theoretical",
+"id": "25a60d36d68b",
+"x": "61f3571e7a85"
+},
+{
+"w": "4",
+"t": "Culturing Methods: Streak Plate Technique",
+"k": "practical",
+"id": "94ee620590db",
+"x": "a321496f6695"
+},
+{
+"w": "5",
+"t": "Viruses: Structure, Replication, and Roles in Skin Infections",
+"k": "theoretical",
+"id": "32ca640daeea",
+"x": "182bb6b06a06"
+},
+{
+"w": "5",
+"t": "Viral Culture Basics and Identification",
+"k": "practical",
+"id": "79d067e0ae24",
+"x": "409ae9781a69"
+},
+{
+"w": "6",
+"t": "Fungi: Dermatophytes, Yeasts, and Molds Relevant to Skin Diseases Parasites and Their Roles in Skin Disorders",
+"k": "theoretical",
+"id": "8e82b1a263b3",
+"x": "f919f37f438f"
+},
+{
+"w": "6",
+"t": "Fungal Culture and KOH Preparation",
+"k": "practical",
+"id": "cd4ff2f43057",
+"x": "9019938ddc8e"
+},
+{
+"w": "7",
+"t": "Identification of Common Parasites Affecting the Skin",
+"k": "practical",
+"id": "a31bfe5b53eb",
+"x": "cab86c372d39"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "a658b4348139",
+"x": "67db8ac690c1"
+},
+{
+"w": "8",
+"t": "Antibiotic Susceptibility Testing: Kirby–Bauer Method",
+"k": "practical",
+"id": "224f20d7a121",
+"x": "398762620c79"
+},
+{
+"w": "8",
+"t": "Microbial Genetics and Antibiotic Resistance",
+"k": "theoretical",
+"id": "72f780ce2b0c",
+"x": "20272b7f8776"
+},
+{
+"w": "9",
+"t": "Infection and Immunity: Host Defenses and Microbial Pathogenicity",
+"k": "theoretical",
+"id": "070f71cc859c",
+"x": "efc5b010cef0"
+},
+{
+"w": "9",
+"t": "Basic Immunology and Serological Testing",
+"k": "practical",
+"id": "550c0b7f3ce2",
+"x": "f40124484066"
+},
+{
+"w": "10",
+"t": "Sampling Techniques and Identification of Microbial Flora",
+"k": "practical",
+"id": "67c9b279fb30",
+"x": "5324e3fefd37"
+},
+{
+"w": "10",
+"t": "Skin Microbiome: Normal Flora and Its Importance in Skin Health",
+"k": "theoretical",
+"id": "6f69b282726e",
+"x": "bcb9f5e66feb"
+},
+{
+"w": "11",
+"t": "Common Skin Infections: Bacterial, Viral, and Fungal",
+"k": "theoretical",
+"id": "07fb82b1cebd",
+"x": "22bc414f8918"
+},
+{
+"w": "12",
+"t": "Sterilization and Disinfection: Principles and Methods",
+"k": "theoretical",
+"id": "f6e831a21775",
+"x": "2cb2232691e8"
+},
+{
+"w": "13",
+"t": "Infection Control in Aesthetic and Laser Settings",
+"k": "theoretical",
+"id": "434158281228",
+"x": "81e6938d8c4c"
+},
+{
+"w": "14",
+"t": "Antibiotics and Antimicrobial Agents in Aesthetic Practice",
+"k": "theoretical",
+"id": "baba494f20e2",
+"x": "3ddc9338ef24"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "0fb879363e0a",
+"x": "0b6fc1ba0ac6"
+}
+]
+},
+{
+"name": "اللغة العربية II",
+"nameEn": "",
+"code": "MHE00014",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "afa00592-c13c-513f-a87e-e2426c2d7918",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwxev7wutfca&lang=ar",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "سورة يوسف",
+"k": "theoretical",
+"id": "479340f1bb0a",
+"x": "28ae3b6883c5"
+},
+{
+"w": "2",
+"t": "الحديث النبوي الشريف ( إتقان العمل )",
+"k": "theoretical",
+"id": "fda06588ebf3",
+"x": "d56d8c260549"
+},
+{
+"w": "3",
+"t": "بدر شاكر السياب ( انشودة المطر )",
+"k": "theoretical",
+"id": "5ae0c8a52b3e",
+"x": "e1aa7b9c3f3a"
+},
+{
+"w": "4",
+"t": "محمد مهدي الجواهري",
+"k": "theoretical",
+"id": "514a01bc50c2",
+"x": "7c49efc4af64"
+},
+{
+"w": "5",
+"t": "فنون النثر",
+"k": "theoretical",
+"id": "d2f5f6f1cd9f",
+"x": "74a1fd9e541c"
+},
+{
+"w": "6",
+"t": "كتابة التاء المربوطة والمبسوطة",
+"k": "theoretical",
+"id": "97f959a2686f",
+"x": "1db57f01eb73"
+},
+{
+"w": "8",
+"t": "الفعل المضارع نصبه وجزمه",
+"k": "theoretical",
+"id": "1b556c9f5a4c",
+"x": "a7e932cd9846"
+},
+{
+"w": "9",
+"t": "المنصوبات ( المفعول به / الحال )",
+"k": "theoretical",
+"id": "d1719311dfeb",
+"x": "18dc0baea1db"
+},
+{
+"w": "10",
+"t": "العدد",
+"k": "theoretical",
+"id": "01b512477361",
+"x": "e361d1b72ad7"
+},
+{
+"w": "11",
+"t": "كتابة الضاد والظاء",
+"k": "theoretical",
+"id": "f2664426804f",
+"x": "d7c560fa1561"
+},
+{
+"w": "12",
+"t": "علم البديع المحسنات اللفظية",
+"k": "theoretical",
+"id": "bdf0a1601d4b",
+"x": "2ffd5378461e"
+},
+{
+"w": "13",
+"t": "الألف المقصورة والممدودة",
+"k": "theoretical",
+"id": "6b7543b79b26",
+"x": "2a1173b4793c"
+},
+{
+"w": "14",
+"t": "الأخطاء اللغوية الشائعة",
+"k": "theoretical",
+"id": "5e46b0e29863",
+"x": "0cc53365b916"
+},
+{
+"w": "15",
+"t": "أسبوع الإعداد قبل الامتحان النهائي",
+"k": "theoretical",
+"id": "00ffb9e5ecc8",
+"x": "502558a95862"
+}
+]
+},
+{
+"name": "Medical Products for Hair and Nail Care",
+"nameEn": "Medical Products for Hair and Nail Care",
+"code": "AHU15342",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "c6712cff-ce72-591d-b59b-1acfe9713ac4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwjobpabff49&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Hair and Nail Care Products: Classification, Importance, Market Overview, and Cosmeceuticals",
+"k": "theoretical",
+"id": "4f090b465009",
+"x": "c7bf616af6e9"
+},
+{
+"w": "1",
+"t": "Laboratory Safety and Equipment: Safety Rules, Laboratory Instruments, and Personal Protective Equipment",
+"k": "practical",
+"id": "828d5bd28e70",
+"x": "5dd94ce83c65"
+},
+{
+"w": "2",
+"t": "Anatomy and Physiology of Hair: Hair Follicle Structure, Hair Shaft, and Hair Growth Cycle",
+"k": "theoretical",
+"id": "41af03f2baf3",
+"x": "2f1eae78d589"
+},
+{
+"w": "2",
+"t": "Hair Analysis Techniques: Hair Type Determination and Scalp Examination",
+"k": "practical",
+"id": "50190c8ef6aa",
+"x": "bbabfb1e1dc4"
+},
+{
+"w": "3",
+"t": "Anatomy and Physiology of Nails: Nail Plate, Nail Matrix, Nail Growth, and Function",
+"k": "theoretical",
+"id": "2cc06b86c848",
+"x": "a44093cee05f"
+},
+{
+"w": "3",
+"t": "Nail Examination Techniques: Nail Morphology and Condition Assessment",
+"k": "practical",
+"id": "94535ab85ceb",
+"x": "57650d61d873"
+},
+{
+"w": "4",
+"t": "Hair Types and Hair Assessment: Normal, Dry, Oily, and Damaged Hair; Assessment Methods",
+"k": "theoretical",
+"id": "04d5fb4a9d73",
+"x": "67cc37cf50e8"
+},
+{
+"w": "4",
+"t": "Preparation of Basic Shampoo: Formulation and Manufacturing Procedures",
+"k": "practical",
+"id": "c2c389826b2f",
+"x": "33b4b7de9982"
+},
+{
+"w": "5",
+"t": "Hair Cleansing Products: Shampoo Types, Surfactants, and Formulation Principles",
+"k": "theoretical",
+"id": "6693b330312d",
+"x": "d0ea2c08dfca"
+},
+{
+"w": "5",
+"t": "Preparation of Hair Conditioner: Emulsion Preparation and Evaluation",
+"k": "practical",
+"id": "9f4ddfc0d4b2",
+"x": "a8454df9c921"
+},
+{
+"w": "6",
+"t": "Determination of pH and Viscosity: Physicochemical Testing",
+"k": "practical",
+"id": "b74334c009c4",
+"x": "9bd3c60cb097"
+},
+{
+"w": "6",
+"t": "Hair Conditioning Products: Conditioners, Masks, Leave-in Products, and Active Ingredients",
+"k": "theoretical",
+"id": "ba358fe89a54",
+"x": "4570856ee595"
+},
+{
+"w": "7",
+"t": "Foam Stability and Detergency Tests: Shampoo Performance Evaluation",
+"k": "practical",
+"id": "1bd7fbb9a662",
+"x": "1a5be109f67e"
+},
+{
+"w": "8",
+"t": "Preparation of Anti-dandruff Shampoo: Incorporation of Active Ingredients",
+"k": "practical",
+"id": "dcf2d23bbc86",
+"x": "11859f7d3729"
+},
+{
+"w": "8",
+"t": "Hair Styling and Protective Products: Gels, Sprays, Mousses, and Heat Protectants",
+"k": "theoretical",
+"id": "ddfa5b548755",
+"x": "2afe8510d535"
+},
+{
+"w": "9",
+"t": "Hair Coloring Products: Permanent, Semi-permanent, and Temporary Dyes; Safety Considerations",
+"k": "theoretical",
+"id": "1e221a985934",
+"x": "063734b2f59a"
+},
+{
+"w": "9",
+"t": "Preparation of Hair Serum: Silicone- and Botanical-based Formulations",
+"k": "practical",
+"id": "33d45d054104",
+"x": "f84ea0ae3623"
+},
+{
+"w": "10",
+"t": "Preparation of Nail Polish: Formulation and Application Techniques",
+"k": "practical",
+"id": "9d36da10b4ac",
+"x": "8c79f980b81e"
+},
+{
+"w": "10",
+"t": "Hair Loss and Scalp Care Products: Anti-hair Loss Products, Anti-dandruff Preparations, and Scalp Care",
+"k": "theoretical",
+"id": "f293dbdf6904",
+"x": "6386ccddadfb"
+},
+{
+"w": "11",
+"t": "Nail Care Products: Nail Polish, Removers, and Strengthening Agents. Nail Disorders and Aesthetic Management: Brittle Nails, Fungal Infections",
+"k": "theoretical",
+"id": "a77786678797",
+"x": "3fbe621e7966"
+},
+{
+"w": "12",
+"t": "Active Ingredients in Hair and Nail Products: Keratin, Proteins, Vitamins, and Botanical Extracts",
+"k": "theoretical",
+"id": "90aac87d5331",
+"x": "d239ac2db3d4"
+},
+{
+"w": "13",
+"t": "Quality Control, Stability, and Preservation: Product Stability, Preservatives, and Packaging Systems",
+"k": "theoretical",
+"id": "a2274bfe05b9",
+"x": "a46d3a2de82e"
+},
+{
+"w": "14",
+"t": "Packaging Systems. Cosmetic Regulations and Final Review: Good Manufacturing Practices, Safety Requirements, and International Standards",
+"k": "theoretical",
+"id": "52630d29ebdd",
+"x": "09ebd1bfcb36"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "498869a2e653",
+"x": "67ac564a062a"
+}
+]
+},
+{
+"name": "Medical Products for Oral and Dental Care",
+"nameEn": "Medical Products for Oral and Dental Care",
+"code": "AHU15343",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "60261d83-d95d-5e65-943e-eff91f701a16",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvnh86oj3kxm&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Oral and Dental Care Products Definitions, classifications, aesthetic and therapeutic applications",
+"k": "theoretical",
+"id": "0430be9aaa6b",
+"x": "7b84a16f727b"
+},
+{
+"w": "1",
+"t": "Laboratory Safety and Equipment Safety procedures, laboratory organization",
+"k": "practical",
+"id": "2ea3ff5fb7fb",
+"x": "18e3d249f4f6"
+},
+{
+"w": "2",
+"t": "Examination of Oral and Dental Structures Identification of oral anatomy and tooth morphology",
+"k": "practical",
+"id": "680482d9c827",
+"x": "745b56d252d8"
+},
+{
+"w": "2",
+"t": "Anatomy of the Oral Cavity Lips, tongue, palate, salivary glands, oral mucosa",
+"k": "theoretical",
+"id": "b7cb390fa7ac",
+"x": "4a08909e63cd"
+},
+{
+"w": "3",
+"t": "Dental Anatomy and Physiology Tooth structure, enamel, dentin, pulp, cementum",
+"k": "theoretical",
+"id": "3d2a385f59b1",
+"x": "0d5b4026a04c"
+},
+{
+"w": "3",
+"t": "Preparation of Basic Toothpaste Formulation and manufacturing procedures",
+"k": "practical",
+"id": "76247a2f21f0",
+"x": "26aa4c706871"
+},
+{
+"w": "4",
+"t": "Oral Microbiology and Dental Plaque Oral flora, biofilm formation, plaque development",
+"k": "theoretical",
+"id": "c05eeecb466f",
+"x": "59cc59242998"
+},
+{
+"w": "4",
+"t": "Evaluation of Toothpaste Properties pH, consistency, abrasiveness, spreadability",
+"k": "practical",
+"id": "e25470df8bc3",
+"x": "a5ca38d1c331"
+},
+{
+"w": "5",
+"t": "Preparation of Mouthwash Formulations Antiseptic and aesthetic mouthwash preparation",
+"k": "practical",
+"id": "68ed56843632",
+"x": "fa38cfff07bb"
+},
+{
+"w": "5",
+"t": "Toothpaste Formulations Components, abrasives, humectants, detergents",
+"k": "theoretical",
+"id": "b474d0b80b49",
+"x": "278f9c6e6a26"
+},
+{
+"w": "6",
+"t": "Mouthwash and Oral Rinses Types, formulation principles, active ingredients",
+"k": "theoretical",
+"id": "251bd113b8f3",
+"x": "7c56eda92f5b"
+},
+{
+"w": "6",
+"t": "Determination of pH and Viscosity Physicochemical quality testing",
+"k": "practical",
+"id": "fbf8e23f5ef8",
+"x": "7a96f0dcd27a"
+},
+{
+"w": "7",
+"t": "Fluoride Analysis in Oral Products Determination of fluoride content",
+"k": "practical",
+"id": "a4d0a54f6642",
+"x": "9aab63105f8e"
+},
+{
+"w": "7",
+"t": "Fluoride-Based Products Mechanism of action, anti-caries effects, safety",
+"k": "theoretical",
+"id": "b62edddccb0b",
+"x": "8d67e9005df1"
+},
+{
+"w": "8",
+"t": "Mid-Term Practical Examination Practical assessment",
+"k": "practical",
+"id": "4ac6f0b42a38",
+"x": "21527e5f88a6"
+},
+{
+"w": "8",
+"t": "Mid-Term Examination and Review Theory assessment",
+"k": "theoretical",
+"id": "dff0ab753750",
+"x": "0aa33d23a832"
+},
+{
+"w": "9",
+"t": "Preparation of Whitening Toothpaste Incorporation of whitening agents",
+"k": "practical",
+"id": "770411a94334",
+"x": "56bf9bfd31fa"
+},
+{
+"w": "9",
+"t": "Dental Whitening Products Bleaching agents, whitening mechanisms, safety concerns",
+"k": "theoretical",
+"id": "81547cac05f3",
+"x": "126f2fe30c66"
+},
+{
+"w": "10",
+"t": "Anti-Plaque and Anti-Gingivitis Products Chlorhexidine, essential oils, antimicrobial agents",
+"k": "theoretical",
+"id": "533a4b4eadbf",
+"x": "8ed0eac5d582"
+},
+{
+"w": "10",
+"t": "Preparation of Herbal Mouthwash Natural extracts and essential oils",
+"k": "practical",
+"id": "536346454cb8",
+"x": "c3480d2f48b6"
+},
+{
+"w": "11",
+"t": "Products for Sensitive Teeth Desensitizing agents and mechanisms",
+"k": "theoretical",
+"id": "5d7ab2f58eba",
+"x": "0cf75ffb22af"
+},
+{
+"w": "12",
+"t": "Herbal and Natural Oral-Care Products Plant extracts, essential oils, natural formulations",
+"k": "theoretical",
+"id": "f8d5c96803f9",
+"x": "79843cf3bc14"
+},
+{
+"w": "13",
+"t": "Oral Aesthetic Safety and Toxicology Product safety evaluation and adverse effects",
+"k": "theoretical",
+"id": "10a0787ca715",
+"x": "e6c213a4d63d"
+},
+{
+"w": "14",
+"t": "Quality Control and Stability Testing Product evaluation, packaging, preservation",
+"k": "theoretical",
+"id": "84aa11210904",
+"x": "add40f4a8208"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "fb1e754c3138",
+"x": "c95f9ed73c8a"
+}
+]
+},
+{
+"name": "Medical Skincare Products (II)",
+"nameEn": "Medical Skincare Products (II)",
+"code": "AHU15341",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "591002ba-6101-5196-bc8b-c36fc424a0f9",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwjnjnbot4pi&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Safety and Equipment: Safety Procedures, Personal Protective Equipment, and Laboratory Organization 10",
+"k": "practical",
+"id": "09014a3ebe5b",
+"x": "3b70f840e0af"
+},
+{
+"w": "1",
+"t": "Introduction to Medical Skincare Products: Definition, Classification, Historical Development, and the Role of Cosmeceuticals 3",
+"k": "theoretical",
+"id": "646ebd735c33",
+"x": "cd3846b22dd2"
+},
+{
+"w": "2",
+"t": "Skin Anatomy and Physiology: Epidermis, Dermis, Hypodermis, and Skin Appendages",
+"k": "theoretical",
+"id": "23bbfcd15a30",
+"x": "2bcfe092eb3c"
+},
+{
+"w": "2",
+"t": "Skin Analysis Techniques: Assessment of Skin Moisture, Oil Content, and Elasticity",
+"k": "practical",
+"id": "2a5e44b38a4b",
+"x": "1e79d86d2d25"
+},
+{
+"w": "3",
+"t": "Skin Types and Skin Assessment: Normal, Dry, Oily, Combination, and Sensitive Skin",
+"k": "theoretical",
+"id": "693aa8b6d4c1",
+"x": "b09720f1281c"
+},
+{
+"w": "3",
+"t": "Preparation of Moisturizing Cream: Oil-in-Water Emulsion Formulation",
+"k": "practical",
+"id": "943d1bc79bc6",
+"x": "e75373524356"
+},
+{
+"w": "4",
+"t": "Preparation of Cleansing Lotion: Surfactant Selection and Formulation",
+"k": "practical",
+"id": "2dcac995d57f",
+"x": "a823e5e3d735"
+},
+{
+"w": "4",
+"t": "Skin Barrier Function: Stratum Corneum, Transepidermal Water Loss, and Hydration Mechanisms",
+"k": "theoretical",
+"id": "be85797fcb1a",
+"x": "789df6a3a42f"
+},
+{
+"w": "5",
+"t": "Moisturizers and Emollients: Classification, Mechanisms of Action, and Formulation Principles",
+"k": "theoretical",
+"id": "0205a964676b",
+"x": "93664c05f401"
+},
+{
+"w": "5",
+"t": "Preparation of Hydrating Gel: Gel Formulation Using Polymers",
+"k": "practical",
+"id": "c939b89765ce",
+"x": "5c7ffb03f8c4"
+},
+{
+"w": "6",
+"t": "Cleansing Products: Soaps, Syndets, Cleansers, and Micellar Solutions",
+"k": "theoretical",
+"id": "4a49533929aa",
+"x": "215babc1d5e3"
+},
+{
+"w": "6",
+"t": "Measurement of pH and Conductivity: Product Quality Evaluation",
+"k": "practical",
+"id": "784a59150858",
+"x": "78c81ace1ebb"
+},
+{
+"w": "7",
+"t": "Viscosity Determination: Applications of the Brookfield Viscometer",
+"k": "practical",
+"id": "be96e8c2683c",
+"x": "014ec794e38c"
+},
+{
+"w": "8",
+"t": "ExaExfoliating Agents: Physical and Chemical Exfoliants, AHAs, BHAs, and Enzymes",
+"k": "theoretical",
+"id": "4e0a6850f1b4",
+"x": "3e6aa127d0ba"
+},
+{
+"w": "8",
+"t": "Midterm Practical Examination",
+"k": "practical",
+"id": "779a301d4424",
+"x": "131194370fb3"
+},
+{
+"w": "9",
+"t": "Sunscreens and Photoprotection: UV Radiation, Principles of SPF Determination, and UVA/UVB Filters",
+"k": "theoretical",
+"id": "519bc7e606b2",
+"x": "4c1697847d75"
+},
+{
+"w": "9",
+"t": "Formulation of Sunscreen Cream: Incorporation of UV Filters",
+"k": "practical",
+"id": "b1f11e4bc285",
+"x": "3435b81dfa40"
+},
+{
+"w": "10",
+"t": "Preparation of Anti-Aging Serum: Incorporation of Antioxidants and Active Ingredients",
+"k": "practical",
+"id": "96c25ff8daeb",
+"x": "5d6b82d8325e"
+},
+{
+"w": "10",
+"t": "Anti-Aging Skincare Products: Retinoids, Peptides, Antioxidants, and Collagen-Stimulating Ingredients",
+"k": "theoretical",
+"id": "e24d6fb76132",
+"x": "0c93bd249b5d"
+},
+{
+"w": "11",
+"t": "Skin Brightening and Depigmenting Products: Melanogenesis, Hydroquinone Alternatives, Kojic Acid, and Arbutin",
+"k": "theoretical",
+"id": "764c71c409ce",
+"x": "5c01414bdd81"
+},
+{
+"w": "12",
+"t": "Products for Acne-Prone Skin: Sebum Control, Anti-inflammatory Agents, and Antimicrobial Ingredients",
+"k": "theoretical",
+"id": "fcb5ca5d0f15",
+"x": "9f9019b7209e"
+},
+{
+"w": "13",
+"t": "Products for Sensitive and Problematic Skin: Rosacea, Eczema-Prone Skin, and Hypoallergenic Products",
+"k": "theoretical",
+"id": "93f5a91a4691",
+"x": "467346f7d0ae"
+},
+{
+"w": "14",
+"t": "Stability, Packaging, and Preservation: Shelf-Life Studies, Preservatives, and Packaging Materials",
+"k": "theoretical",
+"id": "ed55f2f4c3c3",
+"x": "ddfd3dc8d3e2"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam Week 15 Quality Control, Regulatory Requirements, and Final Review: GMP, ISO Standards, and Cosmetic Regulations 9, 10",
+"k": "theoretical",
+"id": "be35c719fb22",
+"x": "1ef6d24dc4ed"
+}
+]
+},
+{
+"name": "Plant and Natural Ingredients in Aesthetic",
+"nameEn": "Plant and Natural Ingredients in Aesthetic",
+"code": "AHU15344",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "7bacb658-7598-55e8-a18e-3ac3fe889823",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvky2chj6bzf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Natural Aesthetics — History, definitions, importance of plant-based aesthetics",
+"k": "theoretical",
+"id": "5bf5b647bc5f",
+"x": "97e77bf0cb85"
+},
+{
+"w": "1",
+"t": "Laboratory Safety and Equipment — Safety procedures and laboratory organization",
+"k": "practical",
+"id": "fe04a75d02f1",
+"x": "f4bbca3ae357"
+},
+{
+"w": "2",
+"t": "Medicinal Plants Used in Aesthetics — Classification and applications of aesthetic plants",
+"k": "theoretical",
+"id": "26358c12e594",
+"x": "29f6af4e97e7"
+},
+{
+"w": "2",
+"t": "Identification of Medicinal Plants — Morphological and microscopic examination",
+"k": "practical",
+"id": "ff30e1794c9d",
+"x": "182df9de11b5"
+},
+{
+"w": "3",
+"t": "Phytochemistry of Aesthetic Plants — Alkaloids, flavonoids, tannins, saponins, terpenoids",
+"k": "theoretical",
+"id": "4cb92bc91159",
+"x": "0bf6c8178d2d"
+},
+{
+"w": "3",
+"t": "Preparation of Plant Powders — Drying, grinding, and storage techniques",
+"k": "practical",
+"id": "9e83890aceaf",
+"x": "902b58ddce49"
+},
+{
+"w": "4",
+"t": "Bioactive Plant Compounds — Antioxidants, anti-inflammatory and antimicrobial agents",
+"k": "theoretical",
+"id": "8c616d2aa691",
+"x": "bdae7b1863b2"
+},
+{
+"w": "4",
+"t": "Extraction of Plant Constituents — Maceration, infusion, decoction methods",
+"k": "practical",
+"id": "c3eac23b7574",
+"x": "c44d8346879f"
+},
+{
+"w": "5",
+"t": "Solvent Extraction Techniques — Alcoholic and aqueous extraction procedures",
+"k": "practical",
+"id": "162fe53194e4",
+"x": "f712b6d008e0"
+},
+{
+"w": "5",
+"t": "Plant Oils in Aesthetics — Fixed oils, vegetable oils, carrier oils",
+"k": "theoretical",
+"id": "96504a95701b",
+"x": "1dc8bd101771"
+},
+{
+"w": "6",
+"t": "Essential Oil Extraction — Steam distillation and hydrodistillation",
+"k": "practical",
+"id": "53aa625109a7",
+"x": "6a578c19924c"
+},
+{
+"w": "6",
+"t": "Essential Oils and Aromatherapy — Extraction methods, applications, safety considerations",
+"k": "theoretical",
+"id": "ee8007d633fc",
+"x": "183edb030a15"
+},
+{
+"w": "7",
+"t": "Phytochemical Screening Tests — Detection of flavonoids, tannins, alkaloids, and saponins",
+"k": "practical",
+"id": "73f7d31656f5",
+"x": "53332cc89d07"
+},
+{
+"w": "8",
+"t": "Herbal Extracts in Skin Care — Botanical extracts used for moisturizing, anti-aging, and skin protection",
+"k": "theoretical",
+"id": "1312d787eccd",
+"x": "9f800b57e03a"
+},
+{
+"w": "8",
+"t": "Preparation of Herbal Skin Cream — Formulation using plant extracts",
+"k": "practical",
+"id": "2908727bb8ca",
+"x": "8289fd3e772b"
+},
+{
+"w": "9",
+"t": "Natural Ingredients in Hair Care Products — Plant proteins, oils, herbal extracts",
+"k": "theoretical",
+"id": "33ce062ff4e8",
+"x": "e5a02d955c0a"
+},
+{
+"w": "9",
+"t": "Antioxidant Activity Evaluation — DPPH and related assays",
+"k": "practical",
+"id": "df7c8aaffbd3",
+"x": "39b8d58ef070"
+},
+{
+"w": "10",
+"t": "Natural Ingredients in Nail Care Products — Strengthening and protective plant-derived ingredients",
+"k": "theoretical",
+"id": "c4f96b92b62a",
+"x": "977d3888d006"
+},
+{
+"w": "10",
+"t": "Stability Testing of Herbal Aesthetics — Temperature, pH, and storage studies",
+"k": "practical",
+"id": "e83d9fa0bc3c",
+"x": "c6cce495795a"
+},
+{
+"w": "11",
+"t": "Natural Preservatives and Antioxidants — Preservation systems and shelf-life enhancement",
+"k": "theoretical",
+"id": "90e443843315",
+"x": "441e5fb3e411"
+},
+{
+"w": "12",
+"t": "Quality Control of Herbal Aesthetic Products — Standardization, authentication, contamination testing",
+"k": "theoretical",
+"id": "806e2dc738ff",
+"x": "447bd09e2612"
+},
+{
+"w": "13",
+"t": "Regulatory Aspects of Natural Aesthetics — International regulations, GMP requirements",
+"k": "theoretical",
+"id": "3094620ab9bc",
+"x": "4904ca032f7c"
+},
+{
+"w": "14",
+"t": "Recent Advances and Final Review — Innovations in botanical aesthetics and course review",
+"k": "theoretical",
+"id": "0462c1060c0b",
+"x": "c7d674d9bc5e"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "e37a16542ffc",
+"x": "7e705d1f9c90"
+}
+]
+},
+{
+"name": "Professional Ethics in Aesthetic",
+"nameEn": "Professional Ethics in Aesthetic",
+"code": "AHU15346",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "d2b8c8f6-e175-596d-acb4-82cc6b755aa3",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv9adb8p9sp0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Medical Ethics",
+"k": "theoretical",
+"id": "db4a375fbe2e",
+"x": "205a35cffc8e"
+},
+{
+"w": "2",
+"t": "Fundamental Ethical Principles",
+"k": "theoretical",
+"id": "250774c36f7e",
+"x": "083c372bc362"
+},
+{
+"w": "3",
+"t": "Patient Rights & Dignity",
+"k": "theoretical",
+"id": "d3cc29b0d978",
+"x": "ba010f183f9c"
+},
+{
+"w": "4",
+"t": "Confidentiality & Privacy",
+"k": "theoretical",
+"id": "5a55c50fcda1",
+"x": "58d133144783"
+},
+{
+"w": "5",
+"t": "Informed Consent",
+"k": "theoretical",
+"id": "4612cda78ace",
+"x": "a21ab93c3965"
+},
+{
+"w": "6",
+"t": "Professionalism & Accountability",
+"k": "theoretical",
+"id": "40c5a8f0461b",
+"x": "a48e9f451750"
+},
+{
+"w": "8",
+"t": "Ethical Communication",
+"k": "theoretical",
+"id": "b589dc528bc6",
+"x": "34a1e5f9c54a"
+},
+{
+"w": "9",
+"t": "Patient Safety & Ethical Practice",
+"k": "theoretical",
+"id": "a57e5bf250fd",
+"x": "3765580f53d4"
+},
+{
+"w": "10",
+"t": "Ethical Decision-Making",
+"k": "theoretical",
+"id": "dcada36c5196",
+"x": "eb180ae86c35"
+},
+{
+"w": "11",
+"t": "Ethical Issues in cosmetics and LASER",
+"k": "theoretical",
+"id": "4f85dae0be52",
+"x": "ef8784444b0e"
+},
+{
+"w": "12",
+"t": "Ethical Dilemmas & Case Studies",
+"k": "theoretical",
+"id": "843ae72a7272",
+"x": "abd4e3a6e46d"
+},
+{
+"w": "13",
+"t": "Professional Boundaries & Team Ethics",
+"k": "theoretical",
+"id": "3f9e7fa54acb",
+"x": "46d333a55499"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a9bb185dc8fb",
+"x": "72533e052e64"
+}
+]
+},
+{
+"name": "Safety and Effectiveness in Aesthetic",
+"nameEn": "Safety and Effectiveness in Aesthetic",
+"code": "AHU15345",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "f9b63735-d3b8-5002-b616-9fa0d2b5f5cc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvhp0flio12c&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Aesthetic Safety and Efficacy",
+"k": "theoretical",
+"id": "62cfdbdb756b",
+"x": "ee5e6cac3ad9"
+},
+{
+"w": "2",
+"t": "Principles of Toxicology",
+"k": "theoretical",
+"id": "855a6f3507b0",
+"x": "81294c48267e"
+},
+{
+"w": "3",
+"t": "Aesthetic Ingredient Safety Assessment",
+"k": "theoretical",
+"id": "095eed5c268c",
+"x": "e645d63aa5ce"
+},
+{
+"w": "4",
+"t": "Skin Absorption and Penetration",
+"k": "theoretical",
+"id": "93ef4fe72103",
+"x": "1082c492f19b"
+},
+{
+"w": "5",
+"t": "Skin Irritation and Sensitization",
+"k": "theoretical",
+"id": "59d1158e66e1",
+"x": "a686b89c68d9"
+},
+{
+"w": "6",
+"t": "Adverse Effects of Aesthetic Products",
+"k": "theoretical",
+"id": "7d6a0420aa4a",
+"x": "3fb3f9dc4d64"
+},
+{
+"w": "8",
+"t": "Risk Assessment Methodology",
+"k": "theoretical",
+"id": "b9007c602680",
+"x": "09efa83fb127"
+},
+{
+"w": "9",
+"t": "Principles of Aesthetic Efficacy Testing",
+"k": "theoretical",
+"id": "56e526abf7f8",
+"x": "8ec0db56cd7b"
+},
+{
+"w": "10",
+"t": "Clinical Evaluation of Aesthetic Products",
+"k": "theoretical",
+"id": "8cfdec52af00",
+"x": "cca2c2db83b7"
+},
+{
+"w": "11",
+"t": "Instrumental Methods for Efficacy Assessment",
+"k": "theoretical",
+"id": "11863f1803e4",
+"x": "49ba15319013"
+},
+{
+"w": "12",
+"t": "Stability and Compatibility Studies",
+"k": "theoretical",
+"id": "30d94a5c75f8",
+"x": "b25d9b0a52cd"
+},
+{
+"w": "13",
+"t": "Quality Assurance and Good Manufacturing Practice (GMP)",
+"k": "theoretical",
+"id": "8376d5061830",
+"x": "6e69e9bd1f07"
+},
+{
+"w": "14",
+"t": "Aesthetic Regulations and Product Claims",
+"k": "theoretical",
+"id": "dd0dbe134cb8",
+"x": "08a341d6f659"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "8f414441a406",
+"x": "e675dd07c78e"
+}
+]
+},
+{
+"name": "Biostatistics",
+"nameEn": "Biostatistics",
+"code": "AHU15356",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "4378d65c-61fd-5056-8558-4e05586d83f2",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwswhodubrd9&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Medical Laboratory Datasets and Statistical Data Collection",
+"k": "theoretical",
+"id": "df194acce507",
+"x": "c96e32d66347"
+},
+{
+"w": "2",
+"t": "Identifying Qualitative and Quantitative Variables in Laboratory Results",
+"k": "theoretical",
+"id": "e05761025d5d",
+"x": "ac130d17b2dd"
+},
+{
+"w": "3",
+"t": "Organizing Raw Data and Constructing Statistical Tables",
+"k": "theoretical",
+"id": "a3c501f72b8f",
+"x": "a0b5dd484531"
+},
+{
+"w": "4",
+"t": "Calculating Class Limits, Boundaries, Widths, and Midpoints",
+"k": "theoretical",
+"id": "649f13a30980",
+"x": "c2fed3048169"
+},
+{
+"w": "5",
+"t": "Constructing Histograms, Bar Charts, Pie Charts, and Frequency Polygons",
+"k": "theoretical",
+"id": "b719d695670d",
+"x": "da3b89f573f6"
+},
+{
+"w": "6",
+"t": "Calculating Mean, Median, and Mode for Ungrouped Laboratory Data",
+"k": "theoretical",
+"id": "df721d082f28",
+"x": "a967c491d365"
+},
+{
+"w": "8",
+"t": "Calculating Mean, Median, and Mode for Grouped Laboratory Data",
+"k": "theoretical",
+"id": "72d8c5f19599",
+"x": "d21d73d502d4"
+},
+{
+"w": "9",
+"t": "Calculating Range, Variance, and Standard Deviation",
+"k": "theoretical",
+"id": "371213d3028c",
+"x": "5c650df2ec14"
+},
+{
+"w": "10",
+"t": "Calculating the Coefficient of Variation and Comparing Laboratory Measurements",
+"k": "theoretical",
+"id": "ecc1f0cc3199",
+"x": "c0dc6886140a"
+},
+{
+"w": "11",
+"t": "Solving Probability Problems Using Medical Laboratory Examples",
+"k": "theoretical",
+"id": "6b0440bf2bd6",
+"x": "08a76951a908"
+},
+{
+"w": "12",
+"t": "Applying Normal Distribution to Laboratory Test Measurements",
+"k": "theoretical",
+"id": "f6b6b8e1b454",
+"x": "0af8fc71d1ac"
+},
+{
+"w": "13",
+"t": "Operator overloading fundamentals",
+"k": "theoretical",
+"id": "490024193fd3",
+"x": "e9b7a426fe65"
+},
+{
+"w": "14",
+"t": "One-dimensional arrays.",
+"k": "theoretical",
+"id": "4bbafab4ccb1",
+"x": "ad1b28ad6743"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "9511dee756b7",
+"x": "67dc448e8e78"
+}
+]
+},
+{
+"name": "Dermatology in Aesthetic",
+"nameEn": "Dermatology in Aesthetic",
+"code": "AHU15351",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "00a2a3b4-d85d-506f-a41a-dac2cb095458",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmxfwybswy0kk&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Safety",
+"k": "practical",
+"id": "058690c89121",
+"x": "af04e7a2d745"
+},
+{
+"w": "1",
+"t": "Introduction to Dermatology",
+"k": "theoretical",
+"id": "ced0e1ab58b8",
+"x": "4510b35ff8da"
+},
+{
+"w": "2",
+"t": "Laboratory Safety",
+"k": "practical",
+"id": "bc78933d651d",
+"x": "b71881be23da"
+},
+{
+"w": "2",
+"t": "Anatomy of the Skin",
+"k": "theoretical",
+"id": "ea6f9eda89ac",
+"x": "bb035d81247a"
+},
+{
+"w": "3",
+"t": "Physiology of the Skin",
+"k": "theoretical",
+"id": "7ddd53f50eaf",
+"x": "c157f6915dc7"
+},
+{
+"w": "3",
+"t": "Skin Examination Techniques",
+"k": "practical",
+"id": "b8c2930b0357",
+"x": "9be188a9ea97"
+},
+{
+"w": "4",
+"t": "Skin Types and Skin Assessment",
+"k": "theoretical",
+"id": "162c09b9cf00",
+"x": "e7bf6e271029"
+},
+{
+"w": "4",
+"t": "Skin Examination Techniques",
+"k": "practical",
+"id": "db404d6bc6c0",
+"x": "911ee13ded16"
+},
+{
+"w": "5",
+"t": "Identification of Skin Lesions",
+"k": "practical",
+"id": "4a0ed9739070",
+"x": "b0f94c2fa903"
+},
+{
+"w": "5",
+"t": "Dermatological Terminology and Lesions",
+"k": "theoretical",
+"id": "9e5a04e67dd6",
+"x": "b59f751dd0a6"
+},
+{
+"w": "6",
+"t": "Identification of Skin Lesions",
+"k": "practical",
+"id": "6d12d2de268e",
+"x": "3f752faf4404"
+},
+{
+"w": "6",
+"t": "Acne Vulgaris",
+"k": "theoretical",
+"id": "870940995df6",
+"x": "3cd9df8474c2"
+},
+{
+"w": "7",
+"t": "Acne Assessment Workshop",
+"k": "practical",
+"id": "ac59f702a531",
+"x": "420b40168728"
+},
+{
+"w": "8",
+"t": "Pigmentary Disorders",
+"k": "theoretical",
+"id": "a6ac580e63ef",
+"x": "a0c1f676bdfe"
+},
+{
+"w": "8",
+"t": "Acne Assessment Workshop",
+"k": "practical",
+"id": "e4c25cdce5c6",
+"x": "1db4f0a35a1a"
+},
+{
+"w": "9",
+"t": "Use of Diagnostic Devices",
+"k": "practical",
+"id": "18c1c8dbc32b",
+"x": "b8fdf4b071ad"
+},
+{
+"w": "9",
+"t": "Inflammatory Skin Disorders",
+"k": "theoretical",
+"id": "a17728cc2e13",
+"x": "02e9759aae2b"
+},
+{
+"w": "10",
+"t": "Skin Infections",
+"k": "theoretical",
+"id": "4a0697a4a0cd",
+"x": "9675f68507c4"
+},
+{
+"w": "10",
+"t": "Use of Diagnostic Devices",
+"k": "practical",
+"id": "c0f71219ce58",
+"x": "e6b74d876f84"
+},
+{
+"w": "11",
+"t": "Hair and Scalp Disorders",
+"k": "theoretical",
+"id": "c59afff87593",
+"x": "1af756c9115c"
+},
+{
+"w": "12",
+"t": "Nail Disorders",
+"k": "theoretical",
+"id": "3e3beae151b7",
+"x": "96b80297528b"
+},
+{
+"w": "13",
+"t": "Skin Aging and Photoaging",
+"k": "theoretical",
+"id": "1ffeb42354c3",
+"x": "b88cfa5801ab"
+},
+{
+"w": "14",
+"t": "Dermatological Procedures in Aesthetics",
+"k": "theoretical",
+"id": "75bbc00abc22",
+"x": "d7ec70781027"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "0489b6b04fd6",
+"x": "03aafc032b6c"
+}
+]
+},
+{
+"name": "Management of Aesthetic Centers",
+"nameEn": "Management of Aesthetic Centers",
+"code": "AHU15355",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "9a69d0bb-69eb-5462-926f-605443ef0551",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx52i5llmfhf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Aesthetic Center Management: Types of aesthetic centers, organizational structures, and scope of services.",
+"k": "theoretical",
+"id": "46e2189e0eb5",
+"x": "08da517a9a5a"
+},
+{
+"w": "2",
+"t": "Principles of Management, Organizational Structure and Administration: Planning, organizing, directing, and controlling; roles, responsibilities, and management hierarchy.",
+"k": "theoretical",
+"id": "e2e8d7c2b297",
+"x": "966422eb9b0a"
+},
+{
+"w": "3",
+"t": "Human Resource Management: Recruitment, training, motivation, and performance evaluation.",
+"k": "theoretical",
+"id": "b71380fd28b9",
+"x": "cd987fb4e611"
+},
+{
+"w": "4",
+"t": "Leadership and Team Management: Leadership styles, teamwork, and communication.",
+"k": "theoretical",
+"id": "8e5d7c9d1052",
+"x": "d7da46cd6400"
+},
+{
+"w": "5",
+"t": "Client Relations and Customer Service: Client satisfaction, communication, and complaint handling.",
+"k": "theoretical",
+"id": "87c97bd8aef8",
+"x": "a8aba3fb5aa6"
+},
+{
+"w": "6",
+"t": "Appointment and Record Management Systems: Scheduling, electronic records, and confidentiality.",
+"k": "theoretical",
+"id": "8db87bf000f9",
+"x": "397df6fe0536"
+},
+{
+"w": "8",
+"t": "Financial Management and Budgeting: Costs, revenue, pricing strategies, and budgeting.",
+"k": "theoretical",
+"id": "0e193e5eaff1",
+"x": "51a63a66eb02"
+},
+{
+"w": "9",
+"t": "Marketing and Promotion of Aesthetic Centers: Branding, advertising, and social media marketing.",
+"k": "theoretical",
+"id": "782101049e0c",
+"x": "41b6352da22a"
+},
+{
+"w": "10",
+"t": "Quality Management in Aesthetic Services: Service quality, standards, and continuous improvement.",
+"k": "theoretical",
+"id": "245aedd303ad",
+"x": "ab767d76f12c"
+},
+{
+"w": "11",
+"t": "Health, Safety, and Infection Control: Occupational safety, hygiene protocols, laser safety, and risk prevention.",
+"k": "theoretical",
+"id": "b338609871ca",
+"x": "e4c042cc3c77"
+},
+{
+"w": "12",
+"t": "Legal and Ethical Aspects of Aesthetic Practice: Regulations, licensing, informed consent, and liability.",
+"k": "theoretical",
+"id": "7d5514c84b9b",
+"x": "9fef37c9b51a"
+},
+{
+"w": "13",
+"t": "Risk Management and Crisis Handling: Incident reporting and emergency preparedness.",
+"k": "theoretical",
+"id": "ad43cbd04454",
+"x": "b312eed43794"
+},
+{
+"w": "14",
+"t": "Strategic Planning and Future Trends: Business growth, innovation, entrepreneurship, and course review.",
+"k": "theoretical",
+"id": "f671bf1f3ec4",
+"x": "b51ba8fa20ea"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam.",
+"k": "theoretical",
+"id": "ecfb02a145ea",
+"x": "df14726bc00b"
+}
+]
+},
+{
+"name": "Perfumes and Essential Oils in Aesthetic",
+"nameEn": "Perfumes and Essential Oils in Aesthetic",
+"code": "AHU15353",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "d22e9350-e2ee-56ec-bacb-3ffdca6e95ec",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsvzt730a8f&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Safety and Fragrance Equipment Safety procedures and laboratory orientation",
+"k": "practical",
+"id": "6f3aff45eb6e",
+"x": "69df6a5c68f9"
+},
+{
+"w": "1",
+"t": "Introduction to Perfumery and Essential Oils",
+"k": "theoretical",
+"id": "fe981a750f0f",
+"x": "25493bb19b27"
+},
+{
+"w": "2",
+"t": "Fragrance Chemistry",
+"k": "theoretical",
+"id": "403336d4f5ac",
+"x": "79ebfe0417cf"
+},
+{
+"w": "2",
+"t": "Identification of Aromatic Plants",
+"k": "practical",
+"id": "b8afb9fb5d3f",
+"x": "f538c1043673"
+},
+{
+"w": "3",
+"t": "Sources of Essential Oils",
+"k": "theoretical",
+"id": "2cdce39bb591",
+"x": "ab972937808b"
+},
+{
+"w": "3",
+"t": "Steam Distillation and Hydrodistillation Techniques",
+"k": "practical",
+"id": "f8178733877a",
+"x": "7197e24cd57a"
+},
+{
+"w": "4",
+"t": "Solvent Extraction Procedures",
+"k": "practical",
+"id": "8245fe260365",
+"x": "78c4050eb9d6"
+},
+{
+"w": "4",
+"t": "Extraction Methods",
+"k": "theoretical",
+"id": "cae76cafa83d",
+"x": "4c70e2c3e845"
+},
+{
+"w": "5",
+"t": "Classification of Perfumes",
+"k": "theoretical",
+"id": "bfa778e6c3bb",
+"x": "6d0b89bc240f"
+},
+{
+"w": "5",
+"t": "Organoleptic Evaluation of Essential Oils",
+"k": "practical",
+"id": "c44d1716e0ca",
+"x": "1b47b1ba8a17"
+},
+{
+"w": "6",
+"t": "Determination of Physical Properties",
+"k": "practical",
+"id": "87b4677b8a91",
+"x": "59ad5e0f773c"
+},
+{
+"w": "6",
+"t": "Perfume Composition",
+"k": "theoretical",
+"id": "ba1e56bc58ce",
+"x": "98d8dc35d816"
+},
+{
+"w": "7",
+"t": "Preparation of Simple Perfume Formulations",
+"k": "practical",
+"id": "daa4147aa9d6",
+"x": "bcf4d6719444"
+},
+{
+"w": "8",
+"t": "Essential Oils in Aesthetic Products",
+"k": "theoretical",
+"id": "2f73d7d34259",
+"x": "cc33a5380860"
+},
+{
+"w": "8",
+"t": "Development of Fragrance Blends",
+"k": "practical",
+"id": "c33772da7453",
+"x": "d715e3bc04a7"
+},
+{
+"w": "9",
+"t": "Stability Testing of Perfumes",
+"k": "practical",
+"id": "5587c9dac99b",
+"x": "4df4de4f169f"
+},
+{
+"w": "9",
+"t": "Aromatherapy and Aesthetic Applications",
+"k": "theoretical",
+"id": "9eca89e9feb4",
+"x": "3a8218f82cfb"
+},
+{
+"w": "10",
+"t": "Quality Control Testing",
+"k": "practical",
+"id": "3f12648a51f0",
+"x": "590a6a588907"
+},
+{
+"w": "10",
+"t": "Safety and Toxicology of Fragrances",
+"k": "theoretical",
+"id": "c78612e3c35e",
+"x": "d2f5b621cfab"
+},
+{
+"w": "11",
+"t": "Stability and Preservation of Perfumes",
+"k": "theoretical",
+"id": "3c4f082bacf6",
+"x": "abb6fd1398ed"
+},
+{
+"w": "12",
+"t": "Quality Control of Essential Oils and Perfumes",
+"k": "theoretical",
+"id": "1d62c2d746f1",
+"x": "f6fd2a750df2"
+},
+{
+"w": "13",
+"t": "Regulatory Requirements and International Standards",
+"k": "theoretical",
+"id": "a9b5de093dd3",
+"x": "aff88d3396a3"
+},
+{
+"w": "14",
+"t": "Modern Trends in Fragrance Technology",
+"k": "theoretical",
+"id": "17c9e7859845",
+"x": "4fb07a8e6ff5"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "484c5b324813",
+"x": "84dd7db80d6b"
+}
+]
+},
+{
+"name": "Skin Care and Methods of Regulating It",
+"nameEn": "Skin Care and Methods of Regulating It",
+"code": "AHU15352",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "c0eca010-252a-5320-8083-1d7543e93810",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx10anqc4351&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Skin Care Science",
+"k": "theoretical",
+"id": "05aab1337f6b",
+"x": "c70876333f76"
+},
+{
+"w": "1",
+"t": "Laboratory Safety and Skin Care Equipment",
+"k": "practical",
+"id": "c728429489e3",
+"x": "eb3f2d9f7c37"
+},
+{
+"w": "2",
+"t": "Skin Physiology and Homeostasis",
+"k": "theoretical",
+"id": "5eefe974c468",
+"x": "f418e9550a84"
+},
+{
+"w": "2",
+"t": "Skin Analysis Techniques",
+"k": "practical",
+"id": "61a1aece7362",
+"x": "44622eaf9ae5"
+},
+{
+"w": "3",
+"t": "Skin Hydration Measurement",
+"k": "practical",
+"id": "2821de96ca55",
+"x": "3e1bf169fa8d"
+},
+{
+"w": "3",
+"t": "Skin Barrier Function",
+"k": "theoretical",
+"id": "f73972c025d6",
+"x": "0a441cfe524d"
+},
+{
+"w": "4",
+"t": "Sebum Measurement and Skin Type Determination",
+"k": "practical",
+"id": "00547892ac30",
+"x": "f91fe5563dea"
+},
+{
+"w": "4",
+"t": "Skin Hydration Mechanisms",
+"k": "theoretical",
+"id": "2e6c3f8a3528",
+"x": "111c94cb7395"
+},
+{
+"w": "5",
+"t": "Facial Cleansing Procedures",
+"k": "practical",
+"id": "187b9c1f3ccf",
+"x": "3b034a08229b"
+},
+{
+"w": "5",
+"t": "Skin Types and Assessment",
+"k": "theoretical",
+"id": "32cd4ab9d839",
+"x": "59781aa3a680"
+},
+{
+"w": "6",
+"t": "Factors Affecting Skin Health",
+"k": "theoretical",
+"id": "6141950f29f2",
+"x": "52d5222bd54c"
+},
+{
+"w": "6",
+"t": "Exfoliation Techniques",
+"k": "practical",
+"id": "fc7aa91588ee",
+"x": "3680ccbafa82"
+},
+{
+"w": "7",
+"t": "Skin Cleansing and Exfoliation",
+"k": "theoretical",
+"id": "30d082497887",
+"x": "b1401a19fc7e"
+},
+{
+"w": "7",
+"t": "Application of Moisturizing Treatments",
+"k": "practical",
+"id": "b858cda0284b",
+"x": "09502f5d6266"
+},
+{
+"w": "8",
+"t": "Mid-Term Examination and Review",
+"k": "theoretical",
+"id": "d5c26bce8659",
+"x": "b0a04ebb897d"
+},
+{
+"w": "8",
+"t": "Mid-Term Practical Examination",
+"k": "practical",
+"id": "e2a03b3d48e0",
+"x": "80655ec06944"
+},
+{
+"w": "9",
+"t": "Moisturizing and Skin Protection Strategies",
+"k": "theoretical",
+"id": "363646cf2e1e",
+"x": "759ba1d33954"
+},
+{
+"w": "9",
+"t": "Oily Skin Management Procedures",
+"k": "practical",
+"id": "ee638fef9494",
+"x": "4022f50495bb"
+},
+{
+"w": "10",
+"t": "Treatment of Hyperpigmentation",
+"k": "practical",
+"id": "6b3be90a9d3a",
+"x": "cfc14d4a6376"
+},
+{
+"w": "10",
+"t": "Regulation of Sebum Production",
+"k": "theoretical",
+"id": "d794d7900122",
+"x": "37dde07e1629"
+},
+{
+"w": "11",
+"t": "Skin Pigmentation and Tone Regulation",
+"k": "theoretical",
+"id": "f86c9f3b013b",
+"x": "180c9463d332"
+},
+{
+"w": "12",
+"t": "Anti-Aging Skin Care",
+"k": "theoretical",
+"id": "ecde982de4f6",
+"x": "2fe426b209d9"
+},
+{
+"w": "13",
+"t": "Advanced Skin Care Technologies",
+"k": "theoretical",
+"id": "45165eb6df4f",
+"x": "6b3f4b5d69d9"
+},
+{
+"w": "14",
+"t": "Personalized Skin Care Programs",
+"k": "theoretical",
+"id": "94742693d8b4",
+"x": "3c1c83ce9dc8"
+}
+]
+},
+{
+"name": "The Aesthetic Industry and Principles of Good Manufacturing Practices (GMP)",
+"nameEn": "The Aesthetic Industry and Principles of Good Manufacturing Practices (GMP)",
+"code": "AHU15354",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "9d92eaad-654d-51b4-b03a-976ed6d8a850",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx1ge2yvwa14&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the Aesthetic Industry",
+"k": "theoretical",
+"id": "6930fdb4f709",
+"x": "f4ff6d03a1b2"
+},
+{
+"w": "1",
+"t": "Laboratory and Factory Safety Orientation",
+"k": "practical",
+"id": "ededdcee6083",
+"x": "4582358c326d"
+},
+{
+"w": "2",
+"t": "Aesthetic Manufacturing Facility Tour (Real or Simulated)",
+"k": "practical",
+"id": "40f426793915",
+"x": "a65d804f5217"
+},
+{
+"w": "2",
+"t": "Aesthetic Manufacturing Processes",
+"k": "theoretical",
+"id": "b751fbfa40ff",
+"x": "c95916657aae"
+},
+{
+"w": "3",
+"t": "Aesthetic Raw Materials",
+"k": "theoretical",
+"id": "4a37e9e7b80f",
+"x": "5507ccb24d0c"
+},
+{
+"w": "3",
+"t": "Raw Material Inspection",
+"k": "practical",
+"id": "57fca7963b6c",
+"x": "a40c035ed677"
+},
+{
+"w": "4",
+"t": "Storage and Inventory Management",
+"k": "practical",
+"id": "badc011c414d",
+"x": "0904dde5b705"
+},
+{
+"w": "4",
+"t": "Facility Design and Layout",
+"k": "theoretical",
+"id": "f5b83261ea22",
+"x": "31c16d7043a7"
+},
+{
+"w": "5",
+"t": "Preparation of Standard Operating Procedures (SOPs)",
+"k": "practical",
+"id": "22c530adfc9e",
+"x": "719189afb7f3"
+},
+{
+"w": "5",
+"t": "Introduction to Good Manufacturing Practices (GMP)",
+"k": "theoretical",
+"id": "fbd92dc19e24",
+"x": "aaba6a2b8b56"
+},
+{
+"w": "6",
+"t": "Batch Manufacturing Record Preparation",
+"k": "practical",
+"id": "779bf9e11b5f",
+"x": "e48b2fcf1f2a"
+},
+{
+"w": "6",
+"t": "Personnel and Hygiene Requirements",
+"k": "theoretical",
+"id": "9cfebbb9a377",
+"x": "3ef803f503c2"
+},
+{
+"w": "7",
+"t": "Documentation Systems and Record Keeping",
+"k": "theoretical",
+"id": "66922c319a84",
+"x": "24a813294ccc"
+},
+{
+"w": "7",
+"t": "Personal Hygiene and GMP Compliance Assessment",
+"k": "practical",
+"id": "76d9f7e2f53c",
+"x": "754724ae4439"
+},
+{
+"w": "8",
+"t": "Quality Control Testing of Aesthetic Products",
+"k": "practical",
+"id": "54f0194d6114",
+"x": "5348678d1337"
+},
+{
+"w": "8",
+"t": "Mid-Term Examination and Review",
+"k": "theoretical",
+"id": "de3576dd749f",
+"x": "dfc190670e7c"
+},
+{
+"w": "9",
+"t": "Quality Assurance Systems",
+"k": "theoretical",
+"id": "05ceeb2eec5b",
+"x": "8a51318e848c"
+},
+{
+"w": "9",
+"t": "Equipment Cleaning and Sanitization Procedures",
+"k": "practical",
+"id": "29ccc0403814",
+"x": "fd832f05854d"
+},
+{
+"w": "10",
+"t": "Quality Control in Aesthetic Manufacturing",
+"k": "theoretical",
+"id": "800de4970d91",
+"x": "8948265c31a1"
+},
+{
+"w": "10",
+"t": "Equipment Cleaning and Sanitization Procedures",
+"k": "practical",
+"id": "c4b6bbe719fd",
+"x": "42acb0390730"
+},
+{
+"w": "11",
+"t": "Equipment Qualification and Maintenance",
+"k": "theoretical",
+"id": "3e4705029dd6",
+"x": "414b77095c8f"
+},
+{
+"w": "12",
+"t": "Production Process Validation",
+"k": "theoretical",
+"id": "d2934dd461f0",
+"x": "d3b061f9cb18"
+},
+{
+"w": "13",
+"t": "Industrial Safety and Risk Management",
+"k": "theoretical",
+"id": "c4759386cbc1",
+"x": "73dc24988221"
+},
+{
+"w": "14",
+"t": "Aesthetic Regulations and International Standards",
+"k": "theoretical",
+"id": "2bc25cef1445",
+"x": "78b9d66be653"
+},
+{
+"w": "15",
+"t": "Modern Trends in Aesthetic Manufacturing and Final Review",
+"k": "theoretical",
+"id": "e70737fa8975",
+"x": "d7679862cb3f"
 }
 ]
 }

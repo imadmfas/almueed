@@ -1,0 +1,2581 @@
+{
+"id": "453d592166",
+"alias": [
+"cbc17d4b8b"
+],
+"university": "كلية الحدباء الجامعة",
+"college": "College of Engineering",
+"department": "Department of Architectural Engineering",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Architecture Design and Graphic I",
+"nameEn": "Architecture Design and Graphic I",
+"code": "AHU21101",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "69ec5ccd-ef10-5797-bf64-ae8c409e1e22",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzb8hmvgsym&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Explaining architectural tools that are needed in design and how students can use them.",
+"k": "theoretical",
+"id": "6a8c82b16477",
+"x": "7cfa09f024d2"
+},
+{
+"w": "1",
+"t": "Identification and supervised use of architectural drawing tools; introductory line exercises.",
+"k": "practical",
+"id": "cd3797302a45",
+"x": "00a0eb95f9d0"
+},
+{
+"w": "2",
+"t": "Explaining how to draw primary shapes",
+"k": "theoretical",
+"id": "04f797825036",
+"x": "a1b441e9f7f7"
+},
+{
+"w": "2",
+"t": "Drawing primary shapes; line quality, accuracy, layout, and submission of the primary-shapes exercise.",
+"k": "practical",
+"id": "716180abd150",
+"x": "974d3c4aea19"
+},
+{
+"w": "3",
+"t": "Primary shapes submission. Explaining how to draw combined shapes",
+"k": "theoretical",
+"id": "7a82a606153d",
+"x": "c7379864e468"
+},
+{
+"w": "3",
+"t": "Drawing combined shapes through repetition, overlap, and arrangement; development and submission of a two-dimensional composition.",
+"k": "practical",
+"id": "e11643405a72",
+"x": "11ea72403c42"
+},
+{
+"w": "4",
+"t": "Explaining how to draw combined shapes",
+"k": "theoretical",
+"id": "19a0b9266243",
+"x": "c58c81ddacfc"
+},
+{
+"w": "4",
+"t": "Application of colour and collage to combined shapes; cutting, arrangement, and mounting techniques.",
+"k": "practical",
+"id": "bc5756913d9f",
+"x": "d191ad077740"
+},
+{
+"w": "5",
+"t": "Practical midterm examination covering drawing tools, primary shapes, combined shapes, and colour/collage.",
+"k": "practical",
+"id": "deb1109c3e2a",
+"x": "46a4fee9b269"
+},
+{
+"w": "5",
+"t": "Combined shapes submission. Explaining how to color and cut the carton to do a collage for combined shapes",
+"k": "theoretical",
+"id": "fa296474342b",
+"x": "75aae652918a"
+},
+{
+"w": "6",
+"t": "Explaining how to color and cut the carton to do a collage for combined shapes",
+"k": "theoretical",
+"id": "3eb1518c3cbe",
+"x": "307531525146"
+},
+{
+"w": "6",
+"t": "Submission of the collage exercise; observation and graphic representation of textures",
+"k": "practical",
+"id": "713a055df50d",
+"x": "9e8164ff2afe"
+},
+{
+"w": "7",
+"t": "Scale conversion and scaled drawing exercises; submission and review of scale homework.",
+"k": "practical",
+"id": "c217ee4c8fbc",
+"x": "a183209e4214"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "e11042411062",
+"x": "25dcae1735e4"
+},
+{
+"w": "8",
+"t": "Development of a three-dimensional art-project concept; exploratory sketches and preliminary card models.",
+"k": "practical",
+"id": "1c548a270d12",
+"x": "b7569e9b1e14"
+},
+{
+"w": "8",
+"t": "Collage submission. Explaining how to feel the texture and draw it",
+"k": "theoretical",
+"id": "24904a6dfd79",
+"x": "66ff7441c218"
+},
+{
+"w": "9",
+"t": "Pre-final presentation, studio critique, and refinement of the project’s two-dimensional drawings and three-dimensional model.",
+"k": "practical",
+"id": "45795c69c7e4",
+"x": "e81da5317a74"
+},
+{
+"w": "9",
+"t": "Explaining scale and changing the scale of some drawings.",
+"k": "theoretical",
+"id": "d5856f97e7d9",
+"x": "ae79c4b36a0d"
+},
+{
+"w": "10",
+"t": "presentation and submission of the art project; practical revision and preparation for the final examination.",
+"k": "practical",
+"id": "274bd6ee653b",
+"x": "d80c275cce97"
+},
+{
+"w": "10",
+"t": "Homework submission. Starting to design the concept of a 3D art project.",
+"k": "theoretical",
+"id": "5ad1289c8c89",
+"x": "895c709d9046"
+},
+{
+"w": "11",
+"t": "Developing the concept of the art project, and using carton in the Model.",
+"k": "theoretical",
+"id": "5ae049e9e158",
+"x": "32d75669fe4f"
+},
+{
+"w": "12",
+"t": "Pre-Final submission and improving 2D & 3D design of the project",
+"k": "theoretical",
+"id": "22f11eb686ce",
+"x": "d6de5f43dee0"
+},
+{
+"w": "13",
+"t": "Improving 2D & 3D design of the project",
+"k": "theoretical",
+"id": "6fb0e76ae0fa",
+"x": "e0c9941297a1"
+},
+{
+"w": "14",
+"t": "Final Submission for the art project",
+"k": "theoretical",
+"id": "d8d64a57c30b",
+"x": "c8f234f21082"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2667dc600ac3",
+"x": "42f0a5e494cf"
+}
+]
+},
+{
+"name": "Descriptive Geometry & Engineering Drawing",
+"nameEn": "Descriptive Geometry & Engineering Drawing",
+"code": "AHU21102",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "1363bdf2-b81e-52f3-b3ec-9028d6b3f5b4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzcn4ga7kgf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Setting up the drawing board, fixing the drawing sheet, and using drawing instruments. Preparing title blocks and practising standard line types: visible, hidden, centre, dimension, and cutting-plane lines.",
+"k": "practical",
+"id": "759cb0b21c49",
+"x": "56d9032ead4c"
+},
+{
+"w": "1",
+"t": "Monge’s Orthographic Projection, Defining points for Monge’s descriptive geometry analysis",
+"k": "theoretical",
+"id": "ea0d1485e7e7",
+"x": "a35b494666c2"
+},
+{
+"w": "2",
+"t": "Applying drawing scales. Constructing parallel lines, perpendicular bisectors, and tangents.",
+"k": "practical",
+"id": "110e2514549e",
+"x": "17a0115df709"
+},
+{
+"w": "2",
+"t": "Defining lines for Monge’s descriptive geometry analysis",
+"k": "theoretical",
+"id": "ebd75252f7d3",
+"x": "a63195296c11"
+},
+{
+"w": "3",
+"t": "Solve for various projections (1) such as: True size and shape projections, True angles, Distances between points and lines.",
+"k": "theoretical",
+"id": "31965c327d56",
+"x": "a4305f28de43"
+},
+{
+"w": "3",
+"t": "Constructing tangent arcs between lines and circles, locating arc centres, and drawing reversed shapes.",
+"k": "practical",
+"id": "d76c48c51c56",
+"x": "13070fd3a4a5"
+},
+{
+"w": "4",
+"t": "Arranging and drawing front, top, and side orthographic views of three-dimensional objects.",
+"k": "practical",
+"id": "008bc2a31638",
+"x": "6ffd2280395a"
+},
+{
+"w": "4",
+"t": "Solve for various projections (2) such as: True size and shape projections, True angles, Distances between points and lines.",
+"k": "theoretical",
+"id": "c8b5e8f05691",
+"x": "089d62185011"
+},
+{
+"w": "5",
+"t": "Auxiliary Views. Defining principal views relative to spatial analysis and expanding the principles of basic views to auxiliary view application",
+"k": "theoretical",
+"id": "49024be2d487",
+"x": "7d53c7759b4c"
+},
+{
+"w": "5",
+"t": "Constructing isometric drawings from orthographic views. Establishing isometric axes and applying dimensions.",
+"k": "practical",
+"id": "d45b5d06e57c",
+"x": "1f6529ab7b0b"
+},
+{
+"w": "6",
+"t": "Deducing a missing third orthographic view from two given views, including objects with inclined surfaces. Practical revision of drawing conventions, geometric constructions, and projection techniques.",
+"k": "practical",
+"id": "aa8306d4c962",
+"x": "a1ca6df277f0"
+},
+{
+"w": "6",
+"t": "Introduction and definition of engineering drawing for students, including the following: Learn about engineering tools and how to use them. * Types of pens used in drawing geometric shapes. * Billboard layout and addresses field numbers. * How to deal with the engineering board and the engineering board and how to install it on the board. Types of lines in engineering drawing: visible lines, hidden lines, center lines, dimension lines, and cutting lines.",
+"k": "theoretical",
+"id": "e125aec82302",
+"x": "174171fb9447"
+},
+{
+"w": "7",
+"t": "Midterm Practical Examination: drawing conventions, scaled geometric constructions, orthographic views, dimensioned isometric drawings, and missing-view problems.",
+"k": "practical",
+"id": "38a17ba2988f",
+"x": "70d679992a2a"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "a16844c8510c",
+"x": "4e7ce97e73d2"
+},
+{
+"w": "8",
+"t": "Producing sectional views: selecting cutting planes, identifying cut surfaces, applying hatching, and distinguishing voids and uncut parts.",
+"k": "practical",
+"id": "09b667b616c8",
+"x": "a29f477226ed"
+},
+{
+"w": "8",
+"t": "Various engineering operations: * Introducing the drawing scale and its types: civil, mechanical, zoom-in, and zoom-out scales. Teach students how to apply and draw the following engineering operations: * Drawing a straight line parallel to a known straight line from a point outside it. * Drawing a perpendicular bisector of a known straight line Draw tangents and learn about tangent points and how to locate them.",
+"k": "theoretical",
+"id": "bba285b001a7",
+"x": "c20181c9dba8"
+},
+{
+"w": "9",
+"t": "Various engineering operations * Draw a known arc so that it touches two known lines between which there are angles: right, acute, and obtuse. * Finding the center of a known arc tangent to: a known straight line and a known circle arc, inner circle arcs, and outer circle arcs. * Finding the center of a known arc that touches the arc of a known circle and passes through a point outside it. Draw the inverted shape.",
+"k": "theoretical",
+"id": "5036cef75829",
+"x": "40a1040771d7"
+},
+{
+"w": "9",
+"t": "Applying sectional drawing conventions and exceptions for ribs, supports, and inclined or vertical appendages. Short practical quiz on sectional views.",
+"k": "practical",
+"id": "dba0f15f985a",
+"x": "5931e1f65760"
+},
+{
+"w": "10",
+"t": "Quiz Perpendicular projection theory of objects * Types of projection in drawing and their practical importance * Projections with vertical rays * Types of projections resulting from vertical projection and approved in the projection of various engineering objects, the front, vertical, right side, and left side views * How to arrange and draw the projections required for any object on the drawing board",
+"k": "theoretical",
+"id": "cd7f6639d17b",
+"x": "3cd3eda99f4b"
+},
+{
+"w": "10",
+"t": "Integrated drawing exercise combining scaled orthographic views, a dimensioned isometric drawing, and a sectional view. Final review, correction, and submission of the practical drawing portfolio.",
+"k": "practical",
+"id": "d4cd6a702c6e",
+"x": "1431263e8d1c"
+},
+{
+"w": "11",
+"t": "Drawing three-dimensional figures * Types of three-dimensional figures and their practical benefits * Isometric",
+"k": "theoretical",
+"id": "9af8fb832694",
+"x": "8b66e2a3a8b9"
+},
+{
+"w": "12",
+"t": "Linking the given projections with the process of imagining and drawing the analogous body * Drawing axes of measurement and how to put dimensions on them",
+"k": "theoretical",
+"id": "12ef2dc8f003",
+"x": "9c362875a4d8"
+},
+{
+"w": "13",
+"t": "Drawing the deleted third position of the body * How to deduce the omitted location from two known locations of the body Draw the omitted location of objects with inclined surfaces",
+"k": "theoretical",
+"id": "700928ede155",
+"x": "0eba74b52dca"
+},
+{
+"w": "14",
+"t": "Geometric Sections * Rules for cutting objects * Marking the cut areas and leaving blanks and uncut parts Abnormal areas during cutting that were not marked: the oblique and vertical supports and appendages in the body",
+"k": "theoretical",
+"id": "200a4f52eae0",
+"x": "a836bd443c75"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "8c70586472b0",
+"x": "254d78a1f12c"
+}
+]
+},
+{
+"name": "Architecture Design and Graphic II",
+"nameEn": "Architecture Design and Graphic II",
+"code": "AHU21111",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "e549f11a-fa22-5fa3-99d1-6caef9dfda4b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv6fwvzxco8t&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Geometric scale exercise",
+"k": "practical",
+"id": "18007514f3e5",
+"x": "0f6c333e9d71"
+},
+{
+"w": "1",
+"t": "Geometric and human scale; applications and differences between residential and public buildings.",
+"k": "theoretical",
+"id": "ab7bbcd879d7",
+"x": "eb15d75354c0"
+},
+{
+"w": "2",
+"t": "Exercise on the standard dimensions of furniture for basic human activities.",
+"k": "practical",
+"id": "b1da7212dcbd",
+"x": "c796976e2b4c"
+},
+{
+"w": "2",
+"t": "Geometric-scale exercise.",
+"k": "theoretical",
+"id": "c3d16527c76a",
+"x": "562301c2c6cf"
+},
+{
+"w": "3",
+"t": "Exercise on color, texture, furniture, and interior elements.",
+"k": "practical",
+"id": "08efa6c8bca9",
+"x": "7f84a90ff43f"
+},
+{
+"w": "3",
+"t": "Human-scale activity spaces and standard dimensions for sleeping, eating, living, and kitchens; furniture representations and sizes.",
+"k": "theoretical",
+"id": "a5240d9b60c6",
+"x": "81a849271fcc"
+},
+{
+"w": "4",
+"t": "Studio Apartment Design Project for a Single Occupant",
+"k": "practical",
+"id": "0bde07de51a7",
+"x": "8e542aa32b87"
+},
+{
+"w": "4",
+"t": "Exercise on standard furniture dimensions for basic human activities.",
+"k": "theoretical",
+"id": "89ee8a83fca9",
+"x": "e30905c347e0"
+},
+{
+"w": "5",
+"t": "Interior-space development: spatial, functional, and expressive requirements; colour, texture, furniture, and other elements.",
+"k": "theoretical",
+"id": "1e4eca75c248",
+"x": "0937307f3125"
+},
+{
+"w": "5",
+"t": "Multi-Functional Studio Apartment Model for a Single Occupant",
+"k": "practical",
+"id": "eb3dce836b6b",
+"x": "0d04acaa6489"
+},
+{
+"w": "6",
+"t": "Exercise on colour, texture, furniture, and interior elements.",
+"k": "theoretical",
+"id": "58f3c5c33031",
+"x": "404e789804bb"
+},
+{
+"w": "6",
+"t": "Drawing the Floor Plans of a Multi-Functional Studio Apartment for a Single Occupant",
+"k": "practical",
+"id": "7259ae4fa702",
+"x": "9dacf5dd7427"
+},
+{
+"w": "7",
+"t": "Drawing Sections for a Multi-Functional Studio Apartment for a Single Occupant",
+"k": "practical",
+"id": "00f89ab29336",
+"x": "dc77001d4f14"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "3acb796081ff",
+"x": "5f078e887a7c"
+},
+{
+"w": "8",
+"t": "Presentation of façades and sections; integrated architectural project, 3D volume and mass composition, and a studio apartment for one person.",
+"k": "theoretical",
+"id": "0348fc91259c",
+"x": "e932506bf735"
+},
+{
+"w": "8",
+"t": "Drawing Elevations for a Multi-Functional Studio Apartment for a Single Occupant",
+"k": "practical",
+"id": "df2886afdfb0",
+"x": "1f2f56f895f0"
+},
+{
+"w": "9",
+"t": "Studio housing unit for one person with multiple functions: model.",
+"k": "theoretical",
+"id": "1851923cd1ea",
+"x": "eb959141fe82"
+},
+{
+"w": "9",
+"t": "Architectural Presentation of a Multi-Functional Studio Apartment Project for a Single Occupant",
+"k": "practical",
+"id": "9e1f34697e8d",
+"x": "31df97621cc6"
+},
+{
+"w": "10",
+"t": "Studio project discussion: plans.",
+"k": "theoretical",
+"id": "30de97013925",
+"x": "0eaacd0a97fc"
+},
+{
+"w": "10",
+"t": "Final Presentation of a Multi-Functional Studio Apartment Project for a Single Occupant",
+"k": "practical",
+"id": "c7a25f42f3f1",
+"x": "889b5c570da9"
+},
+{
+"w": "11",
+"t": "Studio project discussion: sections.",
+"k": "theoretical",
+"id": "651f6bdb451f",
+"x": "fb534b9b2bee"
+},
+{
+"w": "12",
+"t": "Studio project discussion: elevations.",
+"k": "theoretical",
+"id": "d320d61bd45e",
+"x": "3a19451b7eb8"
+},
+{
+"w": "13",
+"t": "Pre-final submission of the studio project.",
+"k": "theoretical",
+"id": "3f28d9477351",
+"x": "19e13527835f"
+},
+{
+"w": "14",
+"t": "Final submission of the studio project.",
+"k": "theoretical",
+"id": "4ba847836dd9",
+"x": "34af73d952d3"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "36eaa3f79b2d",
+"x": "7e2017de2ad8"
+}
+]
+},
+{
+"name": "Construction and Building Materials",
+"nameEn": "Construction and Building Materials",
+"code": "AHU21113",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "adf9412f-a5a4-5d9a-9452-5ddd2a9b9ce6",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv11ihfm6cmw&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "An Introduction about building materials The Stages of the construction of the building, and the components of the building (foundations- roofs - Walls - floors)",
+"k": "theoretical",
+"id": "49c6ff95d959",
+"x": "967f8dbad2e3"
+},
+{
+"w": "1",
+"t": "Introduction to construction materials, lab safety regulations, and identification of basic structural components (Foundations, Walls, Roofs, Floors).",
+"k": "practical",
+"id": "90e65d82c213",
+"x": "599d15113c8d"
+},
+{
+"w": "2",
+"t": "Physical testing and quality inspection of building bricks (dimensions, efflorescence, water absorption test, and masonry bond types)",
+"k": "practical",
+"id": "57ec662a5a00",
+"x": "06a588f59458"
+},
+{
+"w": "2",
+"t": "Construction materials (Brick), building by Brick, constructional Symbols, (Homework)",
+"k": "theoretical",
+"id": "89d8a4371fb1",
+"x": "f94f938ab0ce"
+},
+{
+"w": "3",
+"t": "Stone, Types of stones, building by stone, Gypsum. (H.W.)",
+"k": "theoretical",
+"id": "da000387cf78",
+"x": "c11af080f566"
+},
+{
+"w": "4",
+"t": "Types of cement and Its properties. Concrete, Types of Concrete and Its Properties, Concrete Components. (Quiz1)",
+"k": "theoretical",
+"id": "e4a2944e739b",
+"x": "dcaf468608b4"
+},
+{
+"w": "4",
+"t": "Cement testing (fineness, standard consistency, setting time) and concrete mix components proportioning.",
+"k": "practical",
+"id": "f5d33e6c346f",
+"x": "8452ca465e73"
+},
+{
+"w": "5",
+"t": "Field visit to materials testing laboratory / construction site and preparation of initial site inspection report",
+"k": "practical",
+"id": "341447375563",
+"x": "a35f1954ba3e"
+},
+{
+"w": "5",
+"t": "A visit to laboratories and sites under construction, (Report)",
+"k": "theoretical",
+"id": "4c404ec7db45",
+"x": "cdccc5b63f12"
+},
+{
+"w": "6",
+"t": "Light and hollow Concrete and Thurstone, industry, components, properties, uses. (H.W.)",
+"k": "theoretical",
+"id": "140c94e1cebe",
+"x": "b62f972fd564"
+},
+{
+"w": "6",
+"t": "Laboratory testing of lightweight concrete, hollow block units, and Thermostone (density, thermal properties, compressive strength",
+"k": "practical",
+"id": "e6d676aeca69",
+"x": "19a1fa733b87"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "ee4cea071ee8",
+"x": "83252488ea5c"
+},
+{
+"w": "7",
+"t": "Practical examination of metallic materials (Steel reinforcement tensile testing, Aluminum profiles, and Structural Plastics)",
+"k": "practical",
+"id": "f4a8a6894e3b",
+"x": "b561a32c9fce"
+},
+{
+"w": "8",
+"t": "Steel, Aluminum, Plastic materials",
+"k": "theoretical",
+"id": "2d43f45790ba",
+"x": "a82472eaf94b"
+},
+{
+"w": "8",
+"t": "Hands-on workshop on structural detail reading and material specifications assessment",
+"k": "practical",
+"id": "5e42c2083e1a",
+"x": "fbe93ee5f780"
+},
+{
+"w": "9",
+"t": "Foundations, and walls (H.W.).",
+"k": "theoretical",
+"id": "cdcbeea76701",
+"x": "4a04c38ae331"
+},
+{
+"w": "9",
+"t": "Hands-on workshop: Reading, interpreting, and drafting construction details for foundations, load-bearing walls, and damp-proofing.",
+"k": "practical",
+"id": "db6fd65f98da",
+"x": "912bae3acc10"
+},
+{
+"w": "10",
+"t": "Roofs and Floors (H.W.)",
+"k": "theoretical",
+"id": "9a25a9549a53",
+"x": "fab4d47cb125"
+},
+{
+"w": "10",
+"t": "Laboratory testing of insulation materials (Thermal & Water-proofing) and finishing material application techniques)",
+"k": "practical",
+"id": "adc842d585e0",
+"x": "ce9a3e0dc508"
+},
+{
+"w": "11",
+"t": "Vertical circulation elements (Stairs, Ramps, Escalators, Lifts) (H.W.)",
+"k": "theoretical",
+"id": "cc489da51875",
+"x": "31775d4c7a70"
+},
+{
+"w": "12",
+"t": "Vertical circulation elements (Stairs, Ramps, Escalators, Lifts) (H.W.)",
+"k": "theoretical",
+"id": "975597ad0721",
+"x": "10901c0ac559"
+},
+{
+"w": "13",
+"t": "Openings (Doors and windows) (Quiz 2)",
+"k": "theoretical",
+"id": "85cd77d87d7f",
+"x": "cedf2ec58a75"
+},
+{
+"w": "14",
+"t": "Finishing and Insulation Materials",
+"k": "theoretical",
+"id": "6a8014dbf514",
+"x": "326088630d49"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "61bd4b9caeb8",
+"x": "e5b4d2648397"
+}
+]
+},
+{
+"name": "الحاسوب 1",
+"nameEn": "Computer I",
+"code": "MHE00005",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "9cf5f248-d151-5531-9698-71815882cc37",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmw5ey1hpw0kf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Computer components and peripheral use",
+"k": "practical",
+"id": "1f677d3eca2b",
+"x": "710df2ac3b74"
+},
+{
+"w": "1",
+"t": "Computing concepts and applications; hardware and software; diagnostic activity.",
+"k": "theoretical",
+"id": "d9565960dba9",
+"x": "bfd79c37c06a"
+},
+{
+"w": "2",
+"t": "Computer components: processing, memory, storage and peripherals.",
+"k": "theoretical",
+"id": "56030d4fdbaa",
+"x": "76124d5624ae"
+},
+{
+"w": "2",
+"t": "Operating systems and file management",
+"k": "practical",
+"id": "bc26994b21b4",
+"x": "edda8712a2d8"
+},
+{
+"w": "3",
+"t": "Word processing and document formatting",
+"k": "practical",
+"id": "3ea4fae877da",
+"x": "8f80d75512c9"
+},
+{
+"w": "3",
+"t": "Operating systems and GUI; file organisation, extensions and safe account use.",
+"k": "theoretical",
+"id": "f57fc381efeb",
+"x": "fcc663575a28"
+},
+{
+"w": "4",
+"t": "Word processing: text editing, paragraph formatting and document structure.",
+"k": "theoretical",
+"id": "2df67e8b2ec2",
+"x": "4ce62365fff3"
+},
+{
+"w": "4",
+"t": "Word documents with tables and images",
+"k": "practical",
+"id": "dca7be016d23",
+"x": "d86da82c6b68"
+},
+{
+"w": "5",
+"t": "Word processing: tables, images, page layout and PDF output; quiz.",
+"k": "theoretical",
+"id": "8676700e15e2",
+"x": "b8b164c6c527"
+},
+{
+"w": "5",
+"t": "Spreadsheets with formulas and functions",
+"k": "practical",
+"id": "d3de56bf8bb2",
+"x": "a85dc80126fb"
+},
+{
+"w": "6",
+"t": "Spreadsheets: data types, formulas, functions and cell references.",
+"k": "theoretical",
+"id": "c52e10e61eb0",
+"x": "6e68149699fc"
+},
+{
+"w": "6",
+"t": "Spreadsheet charts and print preparation",
+"k": "practical",
+"id": "f268db2a1e51",
+"x": "f8cc8dbcea43"
+},
+{
+"w": "7",
+"t": "Slide presentation creation and delivery",
+"k": "practical",
+"id": "0d1175a82727",
+"x": "b8f2a50d3107"
+},
+{
+"w": "8",
+"t": "Web searching and source evaluation",
+"k": "practical",
+"id": "21a1b8984d9c",
+"x": "632c0e8aa386"
+},
+{
+"w": "8",
+"t": "Spreadsheets: charts, data checking and print settings.",
+"k": "theoretical",
+"id": "9852f910adef",
+"x": "1d95614fdf79"
+},
+{
+"w": "9",
+"t": "Professional email and attachments",
+"k": "practical",
+"id": "006717078a90",
+"x": "255f12fdf1f8"
+},
+{
+"w": "9",
+"t": "Presentations: slide structure, layouts, text and images.",
+"k": "theoretical",
+"id": "0ea4dfcbefd2",
+"x": "79aee25dd7b3"
+},
+{
+"w": "10",
+"t": "Presentations: visual consistency, delivery and file preparation.",
+"k": "theoretical",
+"id": "5885c9f8bcb9",
+"x": "bea12858e37e"
+},
+{
+"w": "10",
+"t": "Cloud storage and collaborative editing",
+"k": "practical",
+"id": "d57dd0e399a0",
+"x": "3838ee257316"
+},
+{
+"w": "11",
+"t": "Internet and browsers: searching, navigation and downloads.",
+"k": "theoretical",
+"id": "dc9d876d95be",
+"x": "f391c120b01b"
+},
+{
+"w": "12",
+"t": "Web information: credibility, attribution and responsible use; report.",
+"k": "theoretical",
+"id": "9e92a3eebaa4",
+"x": "d1e845b877b2"
+},
+{
+"w": "13",
+"t": "Email: professional messages, attachments, recipient fields and security.",
+"k": "theoretical",
+"id": "c7f71e9dbfcc",
+"x": "0a38e91cd83c"
+},
+{
+"w": "14",
+"t": "Cloud services: organisation, sharing permissions and collaborative editing.",
+"k": "theoretical",
+"id": "dbecd3ed6ffc",
+"x": "558c375b5932"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "cd779d043f94",
+"x": "c9d3b81bd1c2"
+}
+]
+},
+{
+"name": "Architecture Design I",
+"nameEn": "Architecture Design I",
+"code": "AHU21121",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "a0222070-60d5-56be-8c19-e02a3a74cdb3",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuyy6plj97r6&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General Introduction.",
+"k": "theoretical",
+"id": "3f34086a403c",
+"x": "b9498e33008d"
+},
+{
+"w": "1",
+"t": "Introduction - Principles of Architectural Composition",
+"k": "practical",
+"id": "ef3e84bd0e37",
+"x": "d1be2e27c3fa"
+},
+{
+"w": "2",
+"t": "Definition and characteristics of the design process.",
+"k": "theoretical",
+"id": "99c930067f14",
+"x": "889f9fa84169"
+},
+{
+"w": "2",
+"t": "Day Sketch (Floor plans for a house or a small building)",
+"k": "practical",
+"id": "cbb01df1cc77",
+"x": "601344db49e4"
+},
+{
+"w": "3",
+"t": "Project Functional Program and Users- Analysis of Similar Case Studies- Project Site Selection Criteria- Site Analysis.",
+"k": "practical",
+"id": "82973a21cead",
+"x": "6b55e5b9bc48"
+},
+{
+"w": "3",
+"t": "The design problematic and how to define it using architectural graphics and drawings.",
+"k": "theoretical",
+"id": "d5b366ccadcc",
+"x": "f42c2f330a08"
+},
+{
+"w": "4",
+"t": "Study of Furniture Standards for the Design Project",
+"k": "practical",
+"id": "1cddf463fd1c",
+"x": "59727eec3bd9"
+},
+{
+"w": "4",
+"t": "Analysis as an interpreting tool clarifying the problem in relation to the composition.",
+"k": "theoretical",
+"id": "d9c0eda201b6",
+"x": "f30c6d999d29"
+},
+{
+"w": "5",
+"t": "Planning, Architectural, and Environmental Standards for the Design Project, and Bubble Diagrams.",
+"k": "practical",
+"id": "5c6cbcac279d",
+"x": "96e900fa60d2"
+},
+{
+"w": "5",
+"t": "Analysis using matrices .",
+"k": "theoretical",
+"id": "994b7a0bacc2",
+"x": "673c19f6791c"
+},
+{
+"w": "6",
+"t": "Architectural spaces adjacency criteria.",
+"k": "theoretical",
+"id": "96876775070f",
+"x": "2ac6ca49a4a7"
+},
+{
+"w": "6",
+"t": "Design Concept - Concept Generation Elements",
+"k": "practical",
+"id": "e43f276feea1",
+"x": "d1d1f9596839"
+},
+{
+"w": "7",
+"t": "Presentation of the Preliminary Design Concept for the Project",
+"k": "practical",
+"id": "2434ff6bc672",
+"x": "174151993304"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "fcc54df7b16b",
+"x": "7784b4fe607e"
+},
+{
+"w": "8",
+"t": "Drawing the Project Floor Plans with Furniture Layout - Drawing the Project Sections",
+"k": "practical",
+"id": "3794de19434e",
+"x": "83c841a23d08"
+},
+{
+"w": "8",
+"t": "Synthesis – representing matrices using geometrical shapes (the bubble diagram).",
+"k": "theoretical",
+"id": "9b32cd38fa0e",
+"x": "9198d97dcb45"
+},
+{
+"w": "9",
+"t": "Preliminary Project Presentation",
+"k": "practical",
+"id": "0de2e084545d",
+"x": "af3970b2a636"
+},
+{
+"w": "9",
+"t": "Synthesis – Zoning.",
+"k": "theoretical",
+"id": "ac72acbf377b",
+"x": "b97b151426e1"
+},
+{
+"w": "10",
+"t": "Architectural form and its types.",
+"k": "theoretical",
+"id": "73969feb826a",
+"x": "1abc68187102"
+},
+{
+"w": "10",
+"t": "Interpenetration of Architectural Forms, Architectural Form Development, and Daily Sketch Test (Drawing the Project Elevations).",
+"k": "practical",
+"id": "9a177ac8c44b",
+"x": "80cbec3d1731"
+},
+{
+"w": "11",
+"t": "Interlocking architectural forms.",
+"k": "theoretical",
+"id": "4b9f4563c516",
+"x": "99f3f3cdb463"
+},
+{
+"w": "12",
+"t": "Treatment of architectural form.",
+"k": "theoretical",
+"id": "1788ba3f0921",
+"x": "478fd5eb1a86"
+},
+{
+"w": "13",
+"t": "Solid and void.",
+"k": "theoretical",
+"id": "d5035abce7fd",
+"x": "4053686d3237"
+},
+{
+"w": "14",
+"t": "Horizontal and Vertical elements defining space.",
+"k": "theoretical",
+"id": "da757c7ecd15",
+"x": "7ceec1be49fb"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "167192a8f481",
+"x": "b91bdcedc937"
+}
+]
+},
+{
+"name": "Building Construction",
+"nameEn": "Building Construction",
+"code": "AHU21123",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "fbab532c-88ec-58fd-bbf6-eeeb32b40f70",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvl3v554utbq&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Determination of project dimensions, type and function, and design of its structural network (house project with a loaded wall system)",
+"k": "theoretical",
+"id": "42189bcd7d12",
+"x": "e6106fcf9462"
+},
+{
+"w": "1",
+"t": "Determination of project dimensions, type and function, and design of its structural network (house project with a loaded wall system)",
+"k": "practical",
+"id": "5ee36e23c61f",
+"x": "708e91f8febb"
+},
+{
+"w": "2",
+"t": "Draw the foundations in detail with reinforcement",
+"k": "theoretical",
+"id": "22358b8d4c33",
+"x": "94e1f54a271a"
+},
+{
+"w": "2",
+"t": "Draw the foundations in detail with reinforcement (house project with a loaded wall system)",
+"k": "practical",
+"id": "917170d63f0a",
+"x": "238371ca3547"
+},
+{
+"w": "3",
+"t": "Draw the load-bearing walls in the plan (house project with a loaded wall system)",
+"k": "practical",
+"id": "03eee265d2da",
+"x": "4fa4cddd49d8"
+},
+{
+"w": "3",
+"t": "Draw the load-bearing walls in the plan",
+"k": "theoretical",
+"id": "ed71cdc93d04",
+"x": "7f35bad368ac"
+},
+{
+"w": "4",
+"t": "Draw the service spaces, including the stairs and bathrooms",
+"k": "theoretical",
+"id": "96ffdb583d14",
+"x": "2875e66ce866"
+},
+{
+"w": "4",
+"t": "Draw the service spaces, including the stairs and bathrooms (house project with a loaded wall system)",
+"k": "practical",
+"id": "97936dddfe31",
+"x": "1669659c4f3e"
+},
+{
+"w": "5",
+"t": "Draw the ceilings with reinforcement (house project with a loaded wall system)",
+"k": "practical",
+"id": "8314e772c838",
+"x": "b4e002234a3b"
+},
+{
+"w": "5",
+"t": "Draw the ceilings with reinforcement",
+"k": "theoretical",
+"id": "e85592911d0f",
+"x": "7742d5782120"
+},
+{
+"w": "6",
+"t": "Draw the façade (house project with a loaded wall system)",
+"k": "practical",
+"id": "27863bafebf6",
+"x": "9fcbe7c62653"
+},
+{
+"w": "6",
+"t": "Draw the façade",
+"k": "theoretical",
+"id": "d70d72fbcdf5",
+"x": "03e54b279933"
+},
+{
+"w": "7",
+"t": "Determination of project dimensions, type, function and structural network design (commercial market project with pillar and bridge system)",
+"k": "practical",
+"id": "25f260549451",
+"x": "cadbbd2b1708"
+},
+{
+"w": "8",
+"t": "Determine the project dimensions, type, and function, and design its structural network (a shopping mall project with a column and bridge system)",
+"k": "theoretical",
+"id": "8e1892c5b057",
+"x": "9b6a2a304e67"
+},
+{
+"w": "8",
+"t": "Draw the foundations in detail with reinforcement (commercial market project with pillar and bridge system)",
+"k": "practical",
+"id": "f6600aeacd56",
+"x": "78cef1520e33"
+},
+{
+"w": "9",
+"t": "Draw the foundations in detail with reinforcement",
+"k": "theoretical",
+"id": "59001ca846d5",
+"x": "08a985379565"
+},
+{
+"w": "9",
+"t": "Draw the columns and partitions (commercial market project with pillar and bridge system)",
+"k": "practical",
+"id": "eec95f506cad",
+"x": "fefd4a5c91fc"
+},
+{
+"w": "10",
+"t": "Draw the columns and partitions",
+"k": "theoretical",
+"id": "141278bf5c60",
+"x": "c5a5888c2dc5"
+},
+{
+"w": "10",
+"t": "Draw the service spaces, including the stairs and bathrooms (commercial market project with pillar and bridge system)",
+"k": "practical",
+"id": "a0c84f35a83f",
+"x": "59446bfedf89"
+},
+{
+"w": "11",
+"t": "Project submission",
+"k": "theoretical",
+"id": "620b3777f8ed",
+"x": "9ec806a716ba"
+},
+{
+"w": "12",
+"t": "Draw the service spaces, including the stairs and bathrooms",
+"k": "theoretical",
+"id": "2b041e9cb6e5",
+"x": "d28ea10fb6ef"
+},
+{
+"w": "13",
+"t": "Draw the ceilings and partitions with reinforcement",
+"k": "theoretical",
+"id": "e9188dda186d",
+"x": "867984f5e42f"
+},
+{
+"w": "14",
+"t": "Draw the facade",
+"k": "theoretical",
+"id": "79a51c679b1f",
+"x": "01886f91f765"
+},
+{
+"w": "15",
+"t": "Day sketch exam",
+"k": "theoretical",
+"id": "8e30d50c9635",
+"x": "e279b4903452"
+}
+]
+},
+{
+"name": "Computer Architectural Drawing 2D",
+"nameEn": "Computer Architectural Drawing 2D",
+"code": "AHU21125",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "deca9ca9-a8ea-5514-9fbe-9045ae5436a4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv0tp52u99ty&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction, Drawing Settings, Elements, Coordinates, Grid, etc.",
+"k": "practical",
+"id": "3521a75a9d2d",
+"x": "29b5f10249c4"
+},
+{
+"w": "1",
+"t": "Introduction, Drawing Settings, Elements, Coordinates, Grid, etc.",
+"k": "theoretical",
+"id": "fa9d0fb32e41",
+"x": "07e35bd1c3f2"
+},
+{
+"w": "2",
+"t": "General Commands for Engineering Drawing",
+"k": "practical",
+"id": "5c612658a67e",
+"x": "7dd935134815"
+},
+{
+"w": "2",
+"t": "General Commands for Engineering Drawing",
+"k": "theoretical",
+"id": "69ffd2c11479",
+"x": "bf1c6245f90d"
+},
+{
+"w": "3",
+"t": "Commands Related to Lines and 2D Shapes",
+"k": "theoretical",
+"id": "0f79fc9a6a7b",
+"x": "956ec5b2e833"
+},
+{
+"w": "3",
+"t": "Commands Related to Lines and 2D Shapes",
+"k": "practical",
+"id": "5eeb9cbcbfc4",
+"x": "dc84270e653b"
+},
+{
+"w": "4",
+"t": "Commands Related to Lines and 2D Shapes",
+"k": "theoretical",
+"id": "87e3e8f30295",
+"x": "3737f3b6f045"
+},
+{
+"w": "4",
+"t": "Commands Related to Lines and 2D Shapes",
+"k": "practical",
+"id": "c7d08890f54c",
+"x": "1b08661b799a"
+},
+{
+"w": "5",
+"t": "Commands Related to Lines and 2D Shapes 1 +First Practical Exam",
+"k": "practical",
+"id": "2ce028c3e222",
+"x": "455f0b68c9e3"
+},
+{
+"w": "5",
+"t": "Commands Related to Lines and 2D Shapes 1 +First Practical Exam",
+"k": "theoretical",
+"id": "fc548353cd38",
+"x": "31f2c9687ce1"
+},
+{
+"w": "6",
+"t": "Commands Related to Lines and 2D Shapes 2",
+"k": "theoretical",
+"id": "4a07e14ea8ed",
+"x": "2b06badc8c04"
+},
+{
+"w": "6",
+"t": "Commands Related to Lines and 2D Shapes 2",
+"k": "practical",
+"id": "9685163caa8e",
+"x": "59b4fbf7d68e"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "practical",
+"id": "1f1cbf3001bb",
+"x": "16bba5623408"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "6a90e790ba1a",
+"x": "0fbf905baa34"
+},
+{
+"w": "8",
+"t": "Drawing Commands for Group",
+"k": "practical",
+"id": "92f3c2edfbab",
+"x": "065c39c38eb8"
+},
+{
+"w": "8",
+"t": "Drawing Commands for Group 2",
+"k": "theoretical",
+"id": "dfdc6272dd96",
+"x": "978f0053a464"
+},
+{
+"w": "9",
+"t": "Manipulating Ready-Made Shapes and Images and Layers and 2D Shape Settings and Dimensions and Measurements",
+"k": "practical",
+"id": "e71148c941d0",
+"x": "a53d647b20f8"
+},
+{
+"w": "9",
+"t": "Manipulating Ready-Made Shapes and Images",
+"k": "theoretical",
+"id": "fbec0cece52d",
+"x": "bc333a836ea1"
+},
+{
+"w": "10",
+"t": "Main Project Printing Final Output",
+"k": "practical",
+"id": "2237c0921e53",
+"x": "956a7ff7a72a"
+},
+{
+"w": "10",
+"t": "Layers and 2D Shape Settings 1",
+"k": "theoretical",
+"id": "ab2be7a050ed",
+"x": "8b29e3cefe06"
+},
+{
+"w": "11",
+"t": "Layers and 2D Shape Settings 2",
+"k": "theoretical",
+"id": "9ad544a4cc05",
+"x": "5edc8b3ac91f"
+},
+{
+"w": "12",
+"t": "Dimensions and Measurements",
+"k": "theoretical",
+"id": "f3a59fff83cf",
+"x": "346cde66e75c"
+},
+{
+"w": "13",
+"t": "Main Tools 2",
+"k": "theoretical",
+"id": "ab6b5fa84a40",
+"x": "6c3530703d34"
+},
+{
+"w": "14",
+"t": "Main Project Printing Final Output + Second Practical Exam",
+"k": "theoretical",
+"id": "7fcd6402e959",
+"x": "b23b2aa2c5c3"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "bcdc88c40bbd",
+"x": "f0696390cf24"
+}
+]
+},
+{
+"name": "Graphic and Architectural Presentation",
+"nameEn": "Graphic and Architectural Presentation",
+"code": "AHU21124",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "216f8600-eb34-5f0e-a48b-32a6c17734f6",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuz9sq2qlnqb&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "The definition of perspective drawing of cubical forms using rays method.",
+"k": "theoretical",
+"id": "94f7d5e07521",
+"x": "4e02ceb25e31"
+},
+{
+"w": "1",
+"t": "Drawing Perspective of Cubic Forms Using the Ray Method.",
+"k": "practical",
+"id": "aaec7c623681",
+"x": "acab30fd6da9"
+},
+{
+"w": "2",
+"t": "Drawing the Perspective of Stairs and Sloping Surfaces Using the Ray Method - Daily Quiz",
+"k": "practical",
+"id": "646acc0843c7",
+"x": "3811a0cfec74"
+},
+{
+"w": "2",
+"t": "Drawing perspective of stairs and sloping surfaces using rays method.",
+"k": "theoretical",
+"id": "a34875000227",
+"x": "169d4b2b6158"
+},
+{
+"w": "3",
+"t": "Drawing Perspective Using the Measuring Points Method.",
+"k": "practical",
+"id": "c47504c46e51",
+"x": "fdbd8b3928a6"
+},
+{
+"w": "3",
+"t": "The definition of perspective drawing using measuring points method.",
+"k": "theoretical",
+"id": "f6ec1965b2c6",
+"x": "1497715b1ce5"
+},
+{
+"w": "4",
+"t": "Perspective of circular and cylindrical shapes.",
+"k": "theoretical",
+"id": "06716e7f473d",
+"x": "6085b7ff93fb"
+},
+{
+"w": "4",
+"t": "Drawing the Perspective of Circular and Cylindrical Forms.",
+"k": "practical",
+"id": "c30bfd7d7c9c",
+"x": "2f827c08fa5e"
+},
+{
+"w": "5",
+"t": "Drawing the Perspective of Complex Architectural Compositions.",
+"k": "practical",
+"id": "0b06e577856b",
+"x": "3e6b6d8ec3d0"
+},
+{
+"w": "5",
+"t": "drawing Perspective of complex composition.",
+"k": "theoretical",
+"id": "dacaee43a9e6",
+"x": "8829fe4a217d"
+},
+{
+"w": "6",
+"t": "Drawing One-Point Perspective",
+"k": "practical",
+"id": "dc2b9547d531",
+"x": "c619bcb79845"
+},
+{
+"w": "6",
+"t": "The definition of one-point perspective drawing.",
+"k": "theoretical",
+"id": "de69e8a472c8",
+"x": "4453fbedb69a"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "3202751beff8",
+"x": "d1b6d46b955b"
+},
+{
+"w": "8",
+"t": "The definition of the principles of drawing shade and shadow for cubical forms- isometric and projections.",
+"k": "theoretical",
+"id": "0b23e3524156",
+"x": "1ec4fd721a6c"
+},
+{
+"w": "8",
+"t": "Drawing the Shade and Shadow of Cubic Forms",
+"k": "practical",
+"id": "16c06df0c6e6",
+"x": "f54026cbb63c"
+},
+{
+"w": "9",
+"t": "Drawing the Shade and Shadow of Stairs and Sloping Surfaces",
+"k": "practical",
+"id": "559e4a5bec10",
+"x": "baecbe9a1430"
+},
+{
+"w": "9",
+"t": "Drawing shade and shadow for stairs and inclined surfaces - isometric and projections.",
+"k": "theoretical",
+"id": "788903a088ce",
+"x": "69c3789b45ba"
+},
+{
+"w": "10",
+"t": "Drawing the Shade and Shadow of Circular and Cylindrical Forms - Daily Quiz",
+"k": "practical",
+"id": "02a91a10735b",
+"x": "119ceda91900"
+},
+{
+"w": "10",
+"t": "Drawing shade and shadow for balconies and openings.",
+"k": "theoretical",
+"id": "8f29968e78f6",
+"x": "7c9d7d8723b6"
+},
+{
+"w": "11",
+"t": "Drawing shade and shadow for circles and cylinders.",
+"k": "theoretical",
+"id": "9ff21d491e89",
+"x": "f598b4a3ec02"
+},
+{
+"w": "12",
+"t": "Drawing window and column shadows.",
+"k": "theoretical",
+"id": "ec9eff6eae30",
+"x": "11ea7ad45b70"
+},
+{
+"w": "13",
+"t": "Drawing shade and shadow for cubical perspectives.",
+"k": "theoretical",
+"id": "bf582416c404",
+"x": "0a230a5f2846"
+},
+{
+"w": "14",
+"t": "Drawing shade and shadow for design project perspectives.",
+"k": "theoretical",
+"id": "d1b2d25e88f5",
+"x": "90aa00d2a95b"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "af72bb1e3d72",
+"x": "4b538b52deba"
+}
+]
+},
+{
+"name": "Architecture Design II",
+"nameEn": "Architecture Design II",
+"code": "AHU21131",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "0be38f4b-b95f-5fb1-9e80-f3764d6467da",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv3pb5vo07xb&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Design process and healthcare-centre brief - Project launch and user analysis.",
+"k": "theoretical",
+"id": "17b98de48002",
+"x": "bfe4aec41f9c"
+},
+{
+"w": "2",
+"t": "Analyse the site and healthcare-building precedents; prepare diagrams of site conditions, spatial organisation, and circulation.",
+"k": "practical",
+"id": "05f6d338c12e",
+"x": "5f8ad8a0c0cb"
+},
+{
+"w": "2",
+"t": "Site response and healthcare precedents - Site and case-study diagrams; studio check.",
+"k": "theoretical",
+"id": "7a6fabe3ff81",
+"x": "17089f7bc239"
+},
+{
+"w": "3",
+"t": "Prepare the functional programme, area schedule, and adjacency diagrams; submit the report and complete Quiz 1.",
+"k": "practical",
+"id": "74978f7e11e5",
+"x": "a1c7b2773588"
+},
+{
+"w": "3",
+"t": "Healthcare programme and spatial adjacencies - Area schedule and relationship diagrams; Quiz 1, Report submission.",
+"k": "theoretical",
+"id": "d3f5f9a8b9d7",
+"x": "0694a4cf148e"
+},
+{
+"w": "4",
+"t": "Concepts, ordering and functional zoning - Design alternatives; Assignment 1 and studio check.",
+"k": "theoretical",
+"id": "87086130ca0f",
+"x": "fa8f7ba0b4b4"
+},
+{
+"w": "4",
+"t": "Generate and evaluate concept and zoning alternatives; develop schematic clinical layouts and a study model; submit Assignment 1.",
+"k": "practical",
+"id": "b69ba4f4c4a9",
+"x": "4862cf550d97"
+},
+{
+"w": "5",
+"t": "Develop preliminary plans and sections addressing circulation, access, and privacy; undertake the midterm examination and individual project review.",
+"k": "practical",
+"id": "68e5a2cd5ff6",
+"x": "5e728281372f"
+},
+{
+"w": "5",
+"t": "Scale, proportion and clinical room planning - Schematic plans and study model; studio check.",
+"k": "theoretical",
+"id": "9f2d80ee17df",
+"x": "0d10c93ca565"
+},
+{
+"w": "6",
+"t": "Evaluate and revise zoning and circulation with attention to basic hygiene considerations and critique; complete Quiz 2.",
+"k": "practical",
+"id": "9b5ccf872f9e",
+"x": "509002ff0a9a"
+},
+{
+"w": "6",
+"t": "Circulation, access and privacy - Preliminary plans and sections; studio check and exam review.",
+"k": "theoretical",
+"id": "a5c5d508ce74",
+"x": "973c6f5364b2"
+},
+{
+"w": "7",
+"t": "Coordinate plans, sections, elevations, and the building envelope; integrate passive environmental strategies and review universal access.",
+"k": "practical",
+"id": "22bd6e651ef5",
+"x": "74e7614f842b"
+},
+{
+"w": "8",
+"t": "Design evaluation and healthcare hygiene - Revise zoning and circulation; Quiz 2 and studio check.",
+"k": "theoretical",
+"id": "91bbf7b99956",
+"x": "4256dc94cbdb"
+},
+{
+"w": "8",
+"t": "Develop basic structural and material proposals; refine arritial, landscape, service access, and user experience; submit Assignment 2.",
+"k": "practical",
+"id": "f376a3937b3c",
+"x": "c65d94b95ebd"
+},
+{
+"w": "9",
+"t": "Evaluate and refine the complete design; coordinate drawings, model, and presentation boards; complete the design-process log.",
+"k": "practical",
+"id": "1681091ba65c",
+"x": "2b6880a37009"
+},
+{
+"w": "9",
+"t": "Section design and passive environmental strategies - Coordinate plans, sections and climate response.",
+"k": "theoretical",
+"id": "ee0277f58336",
+"x": "278b517c4bb8"
+},
+{
+"w": "10",
+"t": "Envelope, accessibility and building coordination - Developed drawings and access review; studio check.",
+"k": "theoretical",
+"id": "85ddf37df228",
+"x": "eedb8e49bf5b"
+},
+{
+"w": "11",
+"t": "Basic structure and healthcare materials - Resolve structural logic and finishes; studio check.",
+"k": "theoretical",
+"id": "07deba8c420c",
+"x": "b56ce87ce28f"
+},
+{
+"w": "12",
+"t": "Site integration and user experience - Refine arritial, landscape and service access; Assignment 2.",
+"k": "theoretical",
+"id": "3938d6006078",
+"x": "3ea068ec2330"
+},
+{
+"w": "13",
+"t": "Architectural representation - Coordinated drawings, model and presentation; studio check.",
+"k": "theoretical",
+"id": "b500d3b392de",
+"x": "8745bb9465cf"
+},
+{
+"w": "14",
+"t": "Design synthesis and critical reflection - Complete project package and process log.",
+"k": "theoretical",
+"id": "15be11654c1e",
+"x": "e111e9058014"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "3706860213a4",
+"x": "aeee67741655"
+}
+]
+},
+{
+"name": "Computer Architectural Drawing 3D",
+"nameEn": "Computer Architectural Drawing 3D",
+"code": "AHU21134",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "5453804b-8a63-596d-8bcd-c0b4200e7cfa",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv0xd4yfa884&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "2",
+"t": "General commands for 3D engineering drawing",
+"k": "theoretical",
+"id": "53706489bd11",
+"x": "9afce7827753"
+},
+{
+"w": "2",
+"t": "General commands for 3D engineering drawing",
+"k": "practical",
+"id": "c28b51a58bca",
+"x": "c411ffe4e789"
+},
+{
+"w": "3",
+"t": "Commands related to primary 3D shapes",
+"k": "practical",
+"id": "043ab804f5e8",
+"x": "7fef28f3ac7a"
+},
+{
+"w": "3",
+"t": "Commands related to primary 3D shapes",
+"k": "theoretical",
+"id": "43e842b69cab",
+"x": "a637efb59aea"
+},
+{
+"w": "4",
+"t": "Modification commands for the first group",
+"k": "practical",
+"id": "38277b2ef9ef",
+"x": "7ca92300796f"
+},
+{
+"w": "4",
+"t": "Modification commands for the first group",
+"k": "theoretical",
+"id": "f7ea4750c5fd",
+"x": "d7aa21f14d7b"
+},
+{
+"w": "5",
+"t": "Modification commands for the first group",
+"k": "theoretical",
+"id": "147312239f08",
+"x": "9e5935b241b5"
+},
+{
+"w": "5",
+"t": "Modification commands for the first group",
+"k": "practical",
+"id": "59a89298125e",
+"x": "9b809438be2f"
+},
+{
+"w": "6",
+"t": "Modification commands for the second group",
+"k": "practical",
+"id": "3fb9efe46099",
+"x": "e0675a1877b4"
+},
+{
+"w": "6",
+"t": "Modification commands for the second group",
+"k": "theoretical",
+"id": "755a07cd17c0",
+"x": "271098430534"
+},
+{
+"w": "7",
+"t": "Modification of 3D models",
+"k": "practical",
+"id": "4bb8b7c6c9f8",
+"x": "7ce6eb1e33ed"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "a01016f18a4f",
+"x": "752fe1a6bfb8"
+},
+{
+"w": "8",
+"t": "Modification of 3D models",
+"k": "practical",
+"id": "13f1a9ea367a",
+"x": "ea67bb54bdbe"
+},
+{
+"w": "8",
+"t": "Modification of 3D models",
+"k": "theoretical",
+"id": "668ab301835b",
+"x": "5f1e09c60081"
+},
+{
+"w": "9",
+"t": "Shaping 3D surfaces (with application)",
+"k": "practical",
+"id": "0d47593f38c9",
+"x": "681958aa1f5f"
+},
+{
+"w": "9",
+"t": "Shaping 3D surfaces (with application)",
+"k": "theoretical",
+"id": "4c1417765450",
+"x": "68b7e62e3270"
+},
+{
+"w": "10",
+"t": "Operations on 3D models",
+"k": "theoretical",
+"id": "24933182adf2",
+"x": "6abfc0b8f6cf"
+},
+{
+"w": "10",
+"t": "Operations on 3D models",
+"k": "practical",
+"id": "a2591f5577fb",
+"x": "21912da0be7b"
+},
+{
+"w": "11",
+"t": "Operations on 3D models",
+"k": "theoretical",
+"id": "0ff90719c1aa",
+"x": "7d0966e692b6"
+},
+{
+"w": "12",
+"t": "Architectural rendering",
+"k": "theoretical",
+"id": "4334921bbad2",
+"x": "1bf64de3e393"
+},
+{
+"w": "13",
+"t": "Materials and modifications",
+"k": "theoretical",
+"id": "1bf53daf9722",
+"x": "513ec89c341c"
+},
+{
+"w": "14",
+"t": "Lighting and scenery +Final rendering",
+"k": "theoretical",
+"id": "1c06429b9e4d",
+"x": "0f219387aea5"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "caa48f9dd85f",
+"x": "9fe02206c8c5"
+}
+]
+},
+{
+"name": "Free Hand Drawing II",
+"nameEn": "Free Hand Drawing II",
+"code": "AHU21132",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "2317e6cf-e81d-57cf-8d50-b385996098d1",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmw59x5yxhdvf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Still-life layouts: proportion, perspective and vanishing directions.",
+"k": "practical",
+"id": "8b1cd99eb5d7",
+"x": "1f020fff985f"
+},
+{
+"w": "1",
+"t": "Perspective review: proportion, drawing angles and vanishing directions.",
+"k": "theoretical",
+"id": "f47727a224f1",
+"x": "db3166bf37c4"
+},
+{
+"w": "2",
+"t": "Line weight and direction: visual hierarchy and depth.",
+"k": "practical",
+"id": "bde4a98b4bf8",
+"x": "3bea3dc11524"
+},
+{
+"w": "2",
+"t": "Diagnostic still-life drawing; preliminary layout and measurement.",
+"k": "theoretical",
+"id": "be5d8f09eee9",
+"x": "cb19893927e4"
+},
+{
+"w": "3",
+"t": "Cubic compositions: perspective and spatial relationships.",
+"k": "practical",
+"id": "60dec8a118b9",
+"x": "c24874e1b881"
+},
+{
+"w": "3",
+"t": "Line control and visual hierarchy; report on perspective analysis.",
+"k": "theoretical",
+"id": "fc9341f9500b",
+"x": "603d450b52a9"
+},
+{
+"w": "4",
+"t": "Simple cubic compositions: construction and spatial relationships.",
+"k": "theoretical",
+"id": "132685b21d6e",
+"x": "267044154d88"
+},
+{
+"w": "4",
+"t": "Advanced cubic compositions: pencil tones and tonal modelling.",
+"k": "practical",
+"id": "e985ce522555",
+"x": "3b3b95178821"
+},
+{
+"w": "5",
+"t": "Advanced cubic compositions: perspective, proportion and tonal modelling.",
+"k": "theoretical",
+"id": "d4cbfe4fa31c",
+"x": "4975300ef232"
+},
+{
+"w": "5",
+"t": "Groups of circles and cylinders: ellipses and proportion.",
+"k": "practical",
+"id": "e15e0bc1a9ad",
+"x": "02ba153f896a"
+},
+{
+"w": "6",
+"t": "Cylindrical compositions: overlap, depth and tonal rendering.",
+"k": "practical",
+"id": "11f1e63d68b8",
+"x": "f52028976e79"
+},
+{
+"w": "6",
+"t": "Drawing critique; pencil tones, colouring and compositional refinement.",
+"k": "theoretical",
+"id": "a010b571d6ba",
+"x": "68f824253149"
+},
+{
+"w": "7",
+"t": "Inclined cubes: foreshortening and perspective construction.",
+"k": "practical",
+"id": "13f0e0c81f7c",
+"x": "8137a27a1d40"
+},
+{
+"w": "8",
+"t": "Pottery studies: contour, tone and texture.",
+"k": "practical",
+"id": "1d029db19715",
+"x": "fc1b97912624"
+},
+{
+"w": "8",
+"t": "Circles and cylinders: ellipse construction and grouped forms.",
+"k": "theoretical",
+"id": "e7951b0cad4e",
+"x": "3f5d32819d57"
+},
+{
+"w": "9",
+"t": "Cylindrical compositions: proportion, overlap and spatial depth.",
+"k": "theoretical",
+"id": "03c16fc5f7e1",
+"x": "739688b55e8c"
+},
+{
+"w": "9",
+"t": "Complex irregular forms: simplification and balanced composition.",
+"k": "practical",
+"id": "6566538fe001",
+"x": "2535c3c59338"
+},
+{
+"w": "10",
+"t": "Architectural idea sketch: integrated freehand presentation.",
+"k": "practical",
+"id": "008a0a2ea1e6",
+"x": "955c36935991"
+},
+{
+"w": "10",
+"t": "Cylindrical compositions: tonal modelling and surface treatment.",
+"k": "theoretical",
+"id": "a5ef276d557b",
+"x": "217ead3e0c68"
+},
+{
+"w": "11",
+"t": "Inclined cubes: foreshortening and preliminary construction.",
+"k": "theoretical",
+"id": "54b023bb5ee4",
+"x": "28ec0a17e66c"
+},
+{
+"w": "12",
+"t": "Inclined cubes: resolved perspective and tonal rendering.",
+"k": "theoretical",
+"id": "51d4f54448e2",
+"x": "ab6434d44cea"
+},
+{
+"w": "13",
+"t": "Pottery studies; irregular forms introduced through geometric simplification.",
+"k": "theoretical",
+"id": "b0d82a151654",
+"x": "9276f08fa674"
+},
+{
+"w": "14",
+"t": "Complex irregular forms; architectural sketch project presentation and critique.",
+"k": "theoretical",
+"id": "c2dd61a2269b",
+"x": "24bdf33646c1"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "b657a0172633",
+"x": "a9729390dd03"
+}
+]
+},
+{
+"name": "Physics",
+"nameEn": "Physics",
+"code": "AHU21133",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "de9d45e5-d743-5ac7-b25c-a80aa211d588",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv0weeesgxnj&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Physics – Physical Quantities and Units.",
+"k": "theoretical",
+"id": "7ef670fe82cc",
+"x": "bfd94b2dd062"
+},
+{
+"w": "1",
+"t": "Physical Measurements and SI Units",
+"k": "practical",
+"id": "b01477758e47",
+"x": "b6fb26854257"
+},
+{
+"w": "2",
+"t": "Physical Measurements and SI Units",
+"k": "practical",
+"id": "087839aad0f9",
+"x": "28be2112181d"
+},
+{
+"w": "2",
+"t": "Scalar and Vector Quantities – Vectors in Physics.",
+"k": "theoretical",
+"id": "54a670df3e3e",
+"x": "ad9df38b31be"
+},
+{
+"w": "3",
+"t": "One-Dimensional Motion – Velocity and Acceleration",
+"k": "theoretical",
+"id": "2505c2d12c94",
+"x": "6e49ad93c785"
+},
+{
+"w": "3",
+"t": "Hooke's Law and Elasticity of Materials",
+"k": "practical",
+"id": "e41d0c13f5d9",
+"x": "085de2aa9ee3"
+},
+{
+"w": "4",
+"t": "Hooke's Law and Elasticity of Materials",
+"k": "practical",
+"id": "9c3213ef75e3",
+"x": "e552132171fc"
+},
+{
+"w": "4",
+"t": "Newton’s Laws of Motion.",
+"k": "theoretical",
+"id": "d049d565bcbc",
+"x": "2004dd92390e"
+},
+{
+"w": "5",
+"t": "Spring Forces and Friction – Hooke’s Law.",
+"k": "theoretical",
+"id": "cb13a6cd3857",
+"x": "e805162ce9aa"
+},
+{
+"w": "5",
+"t": "Friction Forces and Coefficient of Friction",
+"k": "practical",
+"id": "cf6adc0adb14",
+"x": "7e2a74b3343b"
+},
+{
+"w": "6",
+"t": "Friction Forces and Coefficient of Friction",
+"k": "practical",
+"id": "68f9fc1469c4",
+"x": "b200b3fffb9b"
+},
+{
+"w": "6",
+"t": "Uniform Circular Motion – Centripetal Force.",
+"k": "theoretical",
+"id": "f8c2a8930f81",
+"x": "62b04365bb53"
+},
+{
+"w": "7",
+"t": "Friction Forces and Coefficient of Friction",
+"k": "practical",
+"id": "383b77b9e7e1",
+"x": "e812dc17519f"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "6343413bdedb",
+"x": "4c32a8fd6e42"
+},
+{
+"w": "8",
+"t": "Work and Energy – Kinetic and Potential Energy.",
+"k": "theoretical",
+"id": "14339629e9db",
+"x": "cfdfc0c68286"
+},
+{
+"w": "8",
+"t": "Fluid Density and Hydrostatic Pressure",
+"k": "practical",
+"id": "826117f62d57",
+"x": "e9808454e465"
+},
+{
+"w": "9",
+"t": "Pascal's and Archimedes' Principles",
+"k": "practical",
+"id": "1633f943eeff",
+"x": "3f2798ad3056"
+},
+{
+"w": "9",
+"t": "Linear Momentum and Collisions – The Principle of Conservation of Momentum.",
+"k": "theoretical",
+"id": "71348c5e0851",
+"x": "5b816b9955b1"
+},
+{
+"w": "10",
+"t": "Heat Transfer and Thermal Insulation of Building Materials",
+"k": "practical",
+"id": "63431e44dfee",
+"x": "d47f68ca4dae"
+},
+{
+"w": "10",
+"t": "Universal Law of Gravitation – Free-Fall Acceleration.",
+"k": "theoretical",
+"id": "65f82e235d36",
+"x": "fe33315dc290"
+},
+{
+"w": "11",
+"t": "Fluid Mechanics – Density and Pressure.",
+"k": "theoretical",
+"id": "dc96ce2e5973",
+"x": "5470eb9e5361"
+},
+{
+"w": "12",
+"t": "Pascal’s and Archimedes’ Principles – Buoyancy and Hydraulic Systems.",
+"k": "theoretical",
+"id": "2bbbc6cca11e",
+"x": "513b9f9e0112"
+},
+{
+"w": "13",
+"t": "Heat and Temperature – Fundamentals of Thermodynamics.",
+"k": "theoretical",
+"id": "43cf30ff2cef",
+"x": "4d8218999c7f"
+},
+{
+"w": "14",
+"t": "Heat Transfer – Conduction, Convection, and Radiation.",
+"k": "theoretical",
+"id": "02ff8679b8cd",
+"x": "07d0d58ac2c7"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "2fb3fb55d946",
+"x": "d9c663e0f895"
+}
+]
+},
+{
+"name": "الحاسوب 2",
+"nameEn": "Computer II",
+"code": "MHE00015",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "a8d3ae9b-8337-5638-946f-0467bd0bd64c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmw5gn5zk4jzu&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Network identification and connectivity checks",
+"k": "practical",
+"id": "24c7a5947f32",
+"x": "50bb119c242e"
+},
+{
+"w": "1",
+"t": "Computer networks: types, components and connections; baseline skills check.",
+"k": "theoretical",
+"id": "368c6d9d25c0",
+"x": "4155af47d3ac"
+},
+{
+"w": "2",
+"t": "Network security: threats, authentication, updates and secure use.",
+"k": "theoretical",
+"id": "9a14bf79337e",
+"x": "85694625eeed"
+},
+{
+"w": "2",
+"t": "Computer and network security review",
+"k": "practical",
+"id": "f2e7ab065c33",
+"x": "9044e0ce1f42"
+},
+{
+"w": "3",
+"t": "Simulated e-commerce and electronic banking",
+"k": "practical",
+"id": "52f7cf6e7f05",
+"x": "f74e8a31a0b7"
+},
+{
+"w": "3",
+"t": "E-commerce and electronic banking: services, transaction stages and fraud awareness.",
+"k": "theoretical",
+"id": "64459272abe1",
+"x": "cdaaaebe0a98"
+},
+{
+"w": "4",
+"t": "Computer troubleshooting: symptoms, causes, evidence and low-risk diagnostic steps.",
+"k": "theoretical",
+"id": "5ee24d0e0a81",
+"x": "cfc83268fef3"
+},
+{
+"w": "4",
+"t": "Computer troubleshooting and diagnostic records",
+"k": "practical",
+"id": "8e85b4ac5d19",
+"x": "6e63ca70043c"
+},
+{
+"w": "5",
+"t": "Comparing rule-based and data-driven AI",
+"k": "practical",
+"id": "4d08e9a1aee3",
+"x": "66c20b742e57"
+},
+{
+"w": "5",
+"t": "AI foundations: definitions, development, capabilities and limitations; quiz 1.",
+"k": "theoretical",
+"id": "6c1d288d0ac9",
+"x": "66322cc8d817"
+},
+{
+"w": "6",
+"t": "AI approaches: rules, machine learning, generative systems and introductory tool evaluation.",
+"k": "theoretical",
+"id": "5238990d5c53",
+"x": "0e999e76d5d6"
+},
+{
+"w": "6",
+"t": "AI assistants and output verification",
+"k": "practical",
+"id": "c9c89e81edb5",
+"x": "0e71d8beaa1b"
+},
+{
+"w": "7",
+"t": "AI application case comparison",
+"k": "practical",
+"id": "59f9e24c3abf",
+"x": "1a471638950c"
+},
+{
+"w": "8",
+"t": "An evaluated AI task for architectural communication",
+"k": "practical",
+"id": "ce203b75f325",
+"x": "c855e7801ade"
+},
+{
+"w": "8",
+"t": "AI in everyday life: assistants, recommendations and documented tool use.",
+"k": "theoretical",
+"id": "e145106d806b",
+"x": "9c90297fafa8"
+},
+{
+"w": "9",
+"t": "AI applications in education and healthcare: benefits, verification and limitations.",
+"k": "theoretical",
+"id": "0fcd6266149f",
+"x": "c3c18b9c7491"
+},
+{
+"w": "9",
+"t": "AI ethics and privacy audit",
+"k": "practical",
+"id": "d1c59cd765dc",
+"x": "dfa9f7b02a84"
+},
+{
+"w": "10",
+"t": "AI applications in finance, transport and marketing; quiz 2.",
+"k": "theoretical",
+"id": "2a8105771c10",
+"x": "33922bb3af1c"
+},
+{
+"w": "10",
+"t": "Emerging AI application mini project",
+"k": "practical",
+"id": "ffa051eb8561",
+"x": "48ab57f736eb"
+},
+{
+"w": "11",
+"t": "AI in architecture and built-environment communication: an introductory evaluated task.",
+"k": "theoretical",
+"id": "f86323ab303f",
+"x": "a539205c5e8b"
+},
+{
+"w": "12",
+"t": "AI and society: information systems, employment and international implications; report.",
+"k": "theoretical",
+"id": "1f3a48d5e01a",
+"x": "aa16cf6d7186"
+},
+{
+"w": "13",
+"t": "AI ethics: privacy, bias, attribution, accountability and human oversight.",
+"k": "theoretical",
+"id": "0853a5602a2f",
+"x": "67c3c2b0a14c"
+},
+{
+"w": "14",
+"t": "Emerging AI applications: evidence-based appraisal; group project presentation.",
+"k": "theoretical",
+"id": "e0d2697ddcd6",
+"x": "dc26d888a0f4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "4ca7fdefeda2",
+"x": "0e2c80bca5d5"
+}
+]
+}
+]
+}

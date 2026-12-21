@@ -1,0 +1,376 @@
+{
+"id": "851c04a605",
+"alias": [
+"40f9180cf5"
+],
+"university": "كلية الحدباء الجامعة",
+"college": "College of Administration and Economics",
+"department": "Department of Business Administration",
+"year": "2026-2027",
+"courses": [
+{
+"name": "Computer Science II",
+"nameEn": "Computer Science II",
+"code": "MHE00015",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "1ccb20de-7a7a-5f3a-8141-2c3d3e42496b",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv691lojp4jf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Advanced Excel in Business: Review of basic functions, data structures, and introduction to complex logical functions (IFS, AND, OR).",
+"k": "theoretical",
+"id": "03bcc710d88e",
+"x": "e5b368bf7fee"
+},
+{
+"w": "1",
+"t": "Introduction to Advanced Excel in Business: Review of basic functions, data structures, and advanced logical functions (IFS, AND, OR).",
+"k": "practical",
+"id": "9d8ca77c5ce4",
+"x": "0a0b79c4ebec"
+},
+{
+"w": "2",
+"t": "Advanced Logical & Statistical Functions: Nested functions and data processing formulas for administrative decision-making.",
+"k": "practical",
+"id": "74f648e8432a",
+"x": "29ed57f4b8bc"
+},
+{
+"w": "2",
+"t": "Advanced Logical & Statistical Functions: Nested functions and data processing formulas for administrative decision-making.",
+"k": "theoretical",
+"id": "a951404a2280",
+"x": "69136ac65028"
+},
+{
+"w": "3",
+"t": "Advanced Lookup & Reference Tools: Mastering XLOOKUP, INDEX, and MATCH for efficient data retrietial.",
+"k": "theoretical",
+"id": "50c10d21c385",
+"x": "5d699ca21620"
+},
+{
+"w": "3",
+"t": "Advanced Lookup & Reference Tools: Mastering XLOOKUP, INDEX, and MATCH for efficient data retrietial.",
+"k": "practical",
+"id": "7f327260a8b0",
+"x": "c925ccd5d2d2"
+},
+{
+"w": "4",
+"t": "Data Integrity & Control: Implementing Data Validation tools, input restrictions, and dynamic drop-down lists.",
+"k": "theoretical",
+"id": "39e57d321308",
+"x": "e454f1da0789"
+},
+{
+"w": "4",
+"t": "Data Integrity & Control: Implementing Data Validation tools, input restrictions, and dynamic drop-down lists.",
+"k": "practical",
+"id": "eea1c38ce23d",
+"x": "f92e2f471938"
+},
+{
+"w": "5",
+"t": "Financial Modeling Basics: Constructing operational budgets and financial sheets in Excel.",
+"k": "theoretical",
+"id": "8a41943510b2",
+"x": "cfd38ee02d3a"
+},
+{
+"w": "5",
+"t": "Financial Modeling Basics: Constructing operational budgets and financial sheets in Excel.",
+"k": "practical",
+"id": "968c53b79956",
+"x": "fa9e16bf47cd"
+},
+{
+"w": "6",
+"t": "Advanced Excel Analytics: Using Goal Seek and Scenario Manager for sensitivity analysis and planning.",
+"k": "theoretical",
+"id": "549223e2ac13",
+"x": "9e2321afdf98"
+},
+{
+"w": "6",
+"t": "Advanced Excel Analytics: Using Goal Seek and Scenario Manager for sensitivity analysis and planning.",
+"k": "practical",
+"id": "952deae6bd4e",
+"x": "f7a411a8dfad"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "34e48e6cc6f1",
+"x": "4c06154b3317"
+},
+{
+"w": "8",
+"t": "Data Summarization: Creating and configuring Pivot Tables to analyze large organizational datasets.",
+"k": "theoretical",
+"id": "688f08b3fadc",
+"x": "60aade955566"
+},
+{
+"w": "8",
+"t": "Data Summarization: Creating and configuring Pivot Tables to analyze large organizational datasets.",
+"k": "practical",
+"id": "9f3d106d858c",
+"x": "836217485fa3"
+},
+{
+"w": "9",
+"t": "Business Dashboards: Designing Pivot Charts and visual summaries for executive reports.",
+"k": "practical",
+"id": "855fb60fc10b",
+"x": "5717a00a6429"
+},
+{
+"w": "9",
+"t": "Business Dashboards: Designing Pivot Charts and visual summaries for executive reports.",
+"k": "theoretical",
+"id": "fcd9d4af31f2",
+"x": "5e57db0ff54d"
+},
+{
+"w": "10",
+"t": "Introduction to Professional PowerPoint: Modern visual design principles, slide hierarchy, and minimalist corporate layouts.",
+"k": "practical",
+"id": "3483f002dbd6",
+"x": "4a2b6b307eb0"
+},
+{
+"w": "10",
+"t": "Introduction to Professional PowerPoint: Modern visual design principles, slide hierarchy, and minimalist corporate layouts.",
+"k": "theoretical",
+"id": "8f2806324acf",
+"x": "821090097b46"
+},
+{
+"w": "11",
+"t": "Advanced Presentation Features: Utilizing dynamic transitions and presentation tools like Morph and Zoom.",
+"k": "theoretical",
+"id": "f764817a442d",
+"x": "e65b9945bc29"
+},
+{
+"w": "12",
+"t": "Cross-Application Integration: Linking and embedding Excel charts, tables, and data models directly into PowerPoint.",
+"k": "theoretical",
+"id": "8c4080754149",
+"x": "461e0ec00027"
+},
+{
+"w": "13",
+"t": "Practical Lab Project: Building an integrated management report combining advanced Excel analysis and a professional PowerPoint presentation.",
+"k": "theoretical",
+"id": "21f37becb804",
+"x": "7c033047acaf"
+},
+{
+"w": "14",
+"t": "Strategic Business Reporting: Translating quantitative data into actionable digital insights to streamline administrative workflows.",
+"k": "theoretical",
+"id": "a28c3ba2de8c",
+"x": "5ed7194f13e2"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "e52f911f042b",
+"x": "d1865e83b073"
+}
+]
+},
+{
+"name": "Quantitative Methods and SPSS Applications",
+"nameEn": "Quantitative Methods and SPSS Applications",
+"code": "AHU11246",
+"stage": "3",
+"semester": "5",
+"system": "bologna",
+"oid": "1f0b9748-3061-518b-87f4-9aa642e7704c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmxvo7vovo0h3&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Types of accident, exchange, convenience, definition of probabilities.",
+"k": "practical",
+"id": "28ea386f631a",
+"x": "31b07f359882"
+},
+{
+"w": "1",
+"t": "Potential and applications: some concepts of probability.",
+"k": "theoretical",
+"id": "b17934740cd6",
+"x": "4f2f00db74bd"
+},
+{
+"w": "2",
+"t": "Laws on probabilities include collecting and beating possibilities.",
+"k": "practical",
+"id": "d17972b4bad1",
+"x": "ab58de571d3e"
+},
+{
+"w": "2",
+"t": "Types of accident, exchange, convenience, definition of probabilities.",
+"k": "theoretical",
+"id": "e7c341c8c82d",
+"x": "02d04d53a742"
+},
+{
+"w": "3",
+"t": "Some rules of probability include collecting and beating possibilities.",
+"k": "theoretical",
+"id": "9990bb1fb50b",
+"x": "ceadd681f2cc"
+},
+{
+"w": "3",
+"t": "Police probability, Baze rule, applied case study.",
+"k": "practical",
+"id": "c4bf0c55577b",
+"x": "fe6ddb838c3b"
+},
+{
+"w": "4",
+"t": "Police probability, Baze rule, applied case study.",
+"k": "theoretical",
+"id": "b1641baaadef",
+"x": "c7d21ab49241"
+},
+{
+"w": "4",
+"t": "Continuing random variables: composite evidence of persistent indiscriminate variables",
+"k": "practical",
+"id": "b2dcafeff9ce",
+"x": "005245351503"
+},
+{
+"w": "5",
+"t": "POTENTIAL INTENSITY OF PERSISTENT RANDOM VARIABLES, SPSS APPLICATION.",
+"k": "practical",
+"id": "3074593e2664",
+"x": "3749e58be95d"
+},
+{
+"w": "5",
+"t": "Continuing random variables: composite evidence of persistent indiscriminate variables",
+"k": "theoretical",
+"id": "3834cecb307e",
+"x": "00e0cedf05b9"
+},
+{
+"w": "6",
+"t": "COMPILATION MODEL, STRIKE MODEL, SPSS APPLICATION.",
+"k": "practical",
+"id": "8b0c32b96938",
+"x": "4785933e659b"
+},
+{
+"w": "6",
+"t": "POTENTIAL INTENSITY OF PERSISTENT RANDOM VARIABLES, SPSS APPLICATION.",
+"k": "theoretical",
+"id": "df7165d07092",
+"x": "182a210dbffa"
+},
+{
+"w": "7",
+"t": "PAINTING METHOD, MEDIUM HALF-CHAIN METHOD, SSPSS APPLICATION.",
+"k": "practical",
+"id": "a1e224fd9587",
+"x": "9a7833043dd2"
+},
+{
+"w": "8",
+"t": "TIME SERIES ANALYSIS, GENERAL DIRECTION VEHICLE, GENERAL DIRECTION METHODS, SSPSS APPLICATION.",
+"k": "practical",
+"id": "8a2d8979e89e",
+"x": "999134c4fdbe"
+},
+{
+"w": "8",
+"t": "Time series: general concept, definition of time series, target of time series.",
+"k": "theoretical",
+"id": "ef3d949a7b01",
+"x": "c04c44e82004"
+},
+{
+"w": "9",
+"t": "MODE OF MOBILE AVERAGES, MICROBOX MODALITY, SSPSS APPLICATION.",
+"k": "practical",
+"id": "44926996dc61",
+"x": "0036933fbadb"
+},
+{
+"w": "9",
+"t": "Time series elements, time series models.",
+"k": "theoretical",
+"id": "ee79f67c5a76",
+"x": "6703190922e6"
+},
+{
+"w": "10",
+"t": "The importance of studying the general trend, excluding the impact of the general trend",
+"k": "practical",
+"id": "8f134f194682",
+"x": "0b7e05b530b4"
+},
+{
+"w": "10",
+"t": "COMPILATION MODEL, STRIKE MODEL, SPSS APPLICATION.",
+"k": "theoretical",
+"id": "9b63db270c5a",
+"x": "87c69eb25d25"
+},
+{
+"w": "11",
+"t": "PAINTING METHOD, MEDIUM HALF-CHAIN METHOD, SSPSS APPLICATION.",
+"k": "theoretical",
+"id": "d1fbc908fbf3",
+"x": "0934a9bd9c25"
+},
+{
+"w": "12",
+"t": "TIME SERIES ANALYSIS, GENERAL DIRECTION VEHICLE, GENERAL DIRECTION METHODS, SSPSS APPLICATION.",
+"k": "theoretical",
+"id": "8388ab2c6677",
+"x": "e0682a55e51f"
+},
+{
+"w": "13",
+"t": "MODE OF MOBILE AVERAGES, MICROBOX MODALITY, SSPSS APPLICATION.",
+"k": "theoretical",
+"id": "2972dc565858",
+"x": "5093d4d61321"
+},
+{
+"w": "14",
+"t": "The importance of studying the general trend, excluding the impact of the general trend",
+"k": "theoretical",
+"id": "6f52eab24fcb",
+"x": "306c3b2f35aa"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "47dca928a9bb",
+"x": "def1776f9535"
+}
+]
+}
+]
+}

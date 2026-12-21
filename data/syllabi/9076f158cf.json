@@ -9,6 +9,5466 @@
 "year": "2026-2027",
 "courses": [
 {
+"name": "Biology",
+"nameEn": "Biology",
+"code": "AHU16102",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "2bf2dd68-306b-5cdf-9e14-8ec00343dd36",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmxp4eilfchnq&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory safety",
+"k": "practical",
+"id": "09fe7db2262c",
+"x": "61b67aa7bd49"
+},
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "79837fdbf858",
+"x": "c3d3b2760317"
+},
+{
+"w": "2",
+"t": "Parts of the microscope",
+"k": "practical",
+"id": "53294aea93cb",
+"x": "c6e5db70835c"
+},
+{
+"w": "2",
+"t": "Types of cells",
+"k": "theoretical",
+"id": "af2772468cdc",
+"x": "8ad297e78c46"
+},
+{
+"w": "3",
+"t": "Immunity",
+"k": "theoretical",
+"id": "554bb1f0f26f",
+"x": "61c47102bc5c"
+},
+{
+"w": "3",
+"t": "Types of cells",
+"k": "practical",
+"id": "db375ba88fe6",
+"x": "c34beac343b2"
+},
+{
+"w": "4",
+"t": "Parts of the microscope",
+"k": "practical",
+"id": "56e7e0915977",
+"x": "5ccacf4ff6f6"
+},
+{
+"w": "4",
+"t": "Bacteria",
+"k": "theoretical",
+"id": "d47bef41bc6b",
+"x": "7f0638a31e07"
+},
+{
+"w": "5",
+"t": "Generation",
+"k": "theoretical",
+"id": "5bc563edbb91",
+"x": "97f93db7352b"
+},
+{
+"w": "5",
+"t": "Solid epidemiological tissue",
+"k": "practical",
+"id": "f5afbc622ba3",
+"x": "e0163e12df33"
+},
+{
+"w": "6",
+"t": "Land epidemiological tissue",
+"k": "practical",
+"id": "522a5069aeca",
+"x": "46010b52337b"
+},
+{
+"w": "6",
+"t": "Side cells",
+"k": "theoretical",
+"id": "98eef36960c6",
+"x": "13147312a0df"
+},
+{
+"w": "7",
+"t": "Fake land, rabid",
+"k": "practical",
+"id": "66bceaecd6bc",
+"x": "b6cc72a4dc5d"
+},
+{
+"w": "7",
+"t": "Side cells",
+"k": "theoretical",
+"id": "b1ca6701b6e3",
+"x": "d0231793a364"
+},
+{
+"w": "8",
+"t": "Side cells",
+"k": "theoretical",
+"id": "6462f6f11dec",
+"x": "a0aa804d16b5"
+},
+{
+"w": "8",
+"t": "Good textile, Laos",
+"k": "practical",
+"id": "b69e12c54121",
+"x": "f98bb0b7e0f4"
+},
+{
+"w": "9",
+"t": "Negative, healthy, dense",
+"k": "practical",
+"id": "8bb1f15003e1",
+"x": "22749dcba76e"
+},
+{
+"w": "9",
+"t": "A connected penis",
+"k": "theoretical",
+"id": "97e0b009673a",
+"x": "320824958e16"
+},
+{
+"w": "10",
+"t": "Special contact tissue, type of cells",
+"k": "practical",
+"id": "4a4fb07ca589",
+"x": "384254c5f18c"
+},
+{
+"w": "10",
+"t": "A connected penis",
+"k": "theoretical",
+"id": "c58273989f5e",
+"x": "db0090140fb9"
+},
+{
+"w": "11",
+"t": "Cartelge, Helen, Elsie, Fibro",
+"k": "practical",
+"id": "7a49f216af33",
+"x": "afaa8f736635"
+},
+{
+"w": "11",
+"t": "A connected penis",
+"k": "theoretical",
+"id": "7c83a40fa595",
+"x": "faf369bc6763"
+},
+{
+"w": "12",
+"t": "Cell structure",
+"k": "theoretical",
+"id": "49c67d0e6ce7",
+"x": "d6af1b5150b6"
+},
+{
+"w": "12",
+"t": "The covenant and the blue bone",
+"k": "practical",
+"id": "a3c00b1d6ed9",
+"x": "9231a59debd4"
+},
+{
+"w": "13",
+"t": "HUMAN BLOOD, WBC, R.B.C. AND FROG",
+"k": "practical",
+"id": "1b089967ac77",
+"x": "171396c403ce"
+},
+{
+"w": "13",
+"t": "Cell structure",
+"k": "theoretical",
+"id": "9e7ff1d1d179",
+"x": "9cdd5f4902da"
+},
+{
+"w": "14",
+"t": "Cell structure",
+"k": "theoretical",
+"id": "2b8fa42100af",
+"x": "9186d627a210"
+},
+{
+"w": "14",
+"t": "Synthetic tissue: skeleton, heart, smooth muscles",
+"k": "practical",
+"id": "7b3ad43b1828",
+"x": "ffe6c10aba0b"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "07bb19d3a582",
+"x": "1f82411d480b"
+},
+{
+"w": "15",
+"t": "A cell",
+"k": "practical",
+"id": "ad4c5b8e32a1",
+"x": "58f797e80c4c"
+},
+{
+"w": "16",
+"t": "Central and severe nerve system",
+"k": "practical",
+"id": "0e4b1ed4c364",
+"x": "b4a49256042f"
+},
+{
+"w": "16",
+"t": "Cell structure",
+"k": "theoretical",
+"id": "bdfeaff8904d",
+"x": "a50406859d86"
+},
+{
+"w": "17",
+"t": "Cell structure",
+"k": "theoretical",
+"id": "77a08257709e",
+"x": "0764145f1dfd"
+},
+{
+"w": "17",
+"t": "Spider rope",
+"k": "practical",
+"id": "8bfe74757767",
+"x": "86d0eac917fd"
+},
+{
+"w": "18",
+"t": "Cell structure",
+"k": "theoretical",
+"id": "3c0ba2e9e3d0",
+"x": "930e13249559"
+},
+{
+"w": "18",
+"t": "Intamoba Hotultica, Intamoba Coly",
+"k": "practical",
+"id": "7a37557a0444",
+"x": "bf1d30d53631"
+},
+{
+"w": "19",
+"t": "Psychology",
+"k": "theoretical",
+"id": "c0621d9ecaee",
+"x": "12f9ee932303"
+},
+{
+"w": "19",
+"t": "Julia Lambella, Trichomonas Vaginaly, Trichomonan tenax",
+"k": "practical",
+"id": "d9be1ffa0609",
+"x": "6d60fd2fe515"
+},
+{
+"w": "20",
+"t": "Psychology",
+"k": "theoretical",
+"id": "14d55408b418",
+"x": "e5b01a90176c"
+},
+{
+"w": "20",
+"t": "Leishmania Tropica, Leshmania donovani",
+"k": "practical",
+"id": "d0ad6cf9bc1b",
+"x": "ddd6a724b1c1"
+},
+{
+"w": "21",
+"t": "Psychology",
+"k": "theoretical",
+"id": "271a9b1028e3",
+"x": "d7c6082f4338"
+},
+{
+"w": "22",
+"t": "Psychology",
+"k": "theoretical",
+"id": "b01bd1313779",
+"x": "f0c32b22ea3d"
+},
+{
+"w": "23",
+"t": "Psychology",
+"k": "theoretical",
+"id": "132b7c282ba2",
+"x": "cc823be25467"
+},
+{
+"w": "24",
+"t": "Psychology",
+"k": "theoretical",
+"id": "99879efd8d49",
+"x": "f55bda92f5ba"
+},
+{
+"w": "25",
+"t": "Psychology",
+"k": "theoretical",
+"id": "5c2e1515a813",
+"x": "80210461e302"
+},
+{
+"w": "26",
+"t": "Psychology",
+"k": "theoretical",
+"id": "c468ac17a689",
+"x": "597c9b401de7"
+},
+{
+"w": "27",
+"t": "Worms",
+"k": "theoretical",
+"id": "5e7eb18b67af",
+"x": "de2069f0b3a9"
+},
+{
+"w": "28",
+"t": "Biosafety",
+"k": "theoretical",
+"id": "04de91623da4",
+"x": "498765eeaafe"
+},
+{
+"w": "29",
+"t": "Biosecurity",
+"k": "theoretical",
+"id": "66550d07260e",
+"x": "2257e58b98e9"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "5e3a0743cec3",
+"x": "468f647632b4"
+}
+]
+},
+{
+"name": "Computer Sciences",
+"nameEn": "Computer Sciences",
+"code": "MHE00005",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "d3ad7e58-3db0-591c-a7b4-ce841098f859",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgear65az2m&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Computers, Security and Networking: Concepts of hardware and software with their components; concepts of computing, data, and information; connecting input/output devices and peripherals to the CPU.",
+"k": "theoretical",
+"id": "4bb303a989c5",
+"x": "f96884555e6c"
+},
+{
+"w": "1",
+"t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
+"k": "practical",
+"id": "5ba1f8c6432b",
+"x": "0738c758c7a7"
+},
+{
+"w": "2",
+"t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
+"k": "practical",
+"id": "1dd7deaaae34",
+"x": "568726ee9054"
+},
+{
+"w": "2",
+"t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
+"k": "theoretical",
+"id": "8d03a7bf215b",
+"x": "3d12aa83f22e"
+},
+{
+"w": "3",
+"t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
+"k": "practical",
+"id": "31164d2c3690",
+"x": "9a02ae554cd2"
+},
+{
+"w": "3",
+"t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
+"k": "theoretical",
+"id": "44401101f5dc",
+"x": "65e16c53524c"
+},
+{
+"w": "4",
+"t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
+"k": "practical",
+"id": "d83f942c9e45",
+"x": "77ab74593407"
+},
+{
+"w": "4",
+"t": "Operating System and Graphical User Interface GUI: Operating System; Basics of Common Operating Systems; The User Interface; Using Mouse Techniques.",
+"k": "theoretical",
+"id": "da1d47d8006c",
+"x": "99e26d7a5aa8"
+},
+{
+"w": "5",
+"t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
+"k": "theoretical",
+"id": "cb87b489cedd",
+"x": "8897220e32df"
+},
+{
+"w": "5",
+"t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
+"k": "practical",
+"id": "d01a86e4ce89",
+"x": "63147a3bcd8a"
+},
+{
+"w": "6",
+"t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
+"k": "theoretical",
+"id": "579dd1a39ad4",
+"x": "453e0c16364d"
+},
+{
+"w": "6",
+"t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
+"k": "practical",
+"id": "f9fb261f3efb",
+"x": "a2e43876f3cd"
+},
+{
+"w": "7",
+"t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
+"k": "practical",
+"id": "05461bb8518e",
+"x": "668877217916"
+},
+{
+"w": "7",
+"t": "Mid Exam",
+"k": "theoretical",
+"id": "85cf0b548ae9",
+"x": "8fed6ca155a1"
+},
+{
+"w": "8",
+"t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
+"k": "theoretical",
+"id": "913045b82964",
+"x": "fba2ddaa4623"
+},
+{
+"w": "8",
+"t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
+"k": "practical",
+"id": "e5a6a162969b",
+"x": "c070e2cee944"
+},
+{
+"w": "9",
+"t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
+"k": "theoretical",
+"id": "2b619bc4e5ca",
+"x": "fd6e9e579cbc"
+},
+{
+"w": "9",
+"t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
+"k": "practical",
+"id": "96ec976648d8",
+"x": "ed9f3f0e0b62"
+},
+{
+"w": "10",
+"t": "Google Forms: Creating online surveys and quizzes and collecting responses.",
+"k": "practical",
+"id": "39fef48fabc4",
+"x": "17f291836a97"
+},
+{
+"w": "10",
+"t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
+"k": "theoretical",
+"id": "ff86f1bea34d",
+"x": "c5107c3faa2f"
+},
+{
+"w": "11",
+"t": "Advanced Microsoft Word: Preparing academic research papers and reports, creating automatic tables of contents and indexes, and managing references and citations.",
+"k": "practical",
+"id": "5518c7dca601",
+"x": "530abf8a1ea3"
+},
+{
+"w": "11",
+"t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
+"k": "theoretical",
+"id": "86e2ffbdc272",
+"x": "d03e67983258"
+},
+{
+"w": "12",
+"t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
+"k": "theoretical",
+"id": "d712ce8560f7",
+"x": "c45e5bac8512"
+},
+{
+"w": "12",
+"t": "Advanced Google Docs: Creating academic documents, collaborative editing, adding comments, and managing document sharing and permissions.",
+"k": "practical",
+"id": "dd5fb07f4040",
+"x": "895da24bfccf"
+},
+{
+"w": "13",
+"t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
+"k": "theoretical",
+"id": "2ff8d93ceade",
+"x": "59dca00fdfda"
+},
+{
+"w": "13",
+"t": "Advanced Microsoft Excel: Using advanced functions, sorting and filtering data, and performing data analysis.",
+"k": "practical",
+"id": "3ab2c00e160c",
+"x": "46315a348fcd"
+},
+{
+"w": "14",
+"t": "Advanced Google Sheets: Using conditional functions, pivot tables, charts, and creating interactive dashboards.",
+"k": "practical",
+"id": "330fcfd1bfc9",
+"x": "e352677e51ec"
+},
+{
+"w": "14",
+"t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
+"k": "theoretical",
+"id": "b7c1efee5b61",
+"x": "8ba76ef2c53b"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam.",
+"k": "theoretical",
+"id": "38b73d60aeb9",
+"x": "e8dd8623e62e"
+},
+{
+"w": "15",
+"t": "Advanced Microsoft PowerPoint: Designing professional presentations, inserting multimedia elements, and applying animations and transitions.",
+"k": "practical",
+"id": "8669c70f0209",
+"x": "724b3ccb84b6"
+},
+{
+"w": "16",
+"t": "Security and Networking: What is a network? Types of networks. Basic network components.",
+"k": "theoretical",
+"id": "25681b41eb86",
+"x": "e7a191afc374"
+},
+{
+"w": "16",
+"t": "Advanced Google Slides: Creating interactive presentations and collaborating through real-time group editing.",
+"k": "practical",
+"id": "75c4629c02ee",
+"x": "3bf89e8f4963"
+},
+{
+"w": "17",
+"t": "Advanced Google Forms: Creating online quizzes and surveys, linking responses to Google Sheets, and analyzing collected data.",
+"k": "practical",
+"id": "b040230b9ac5",
+"x": "1952f2e89f8b"
+},
+{
+"w": "17",
+"t": "Security and Networking (Cont.): Network Security Basics. Understanding network threats.",
+"k": "theoretical",
+"id": "c17d68fd0d7c",
+"x": "21c36e295685"
+},
+{
+"w": "18",
+"t": "Microsoft Office and PDF Applications: Converting documents between different formats, managing PDF files, and integrating Microsoft Office applications.",
+"k": "practical",
+"id": "2b799b766178",
+"x": "bb8de46a7f1f"
+},
+{
+"w": "18",
+"t": "E-Commerce: Concepts of Electronic banking services. This includes online banking, ATM and debit card services, Phone banking, SMS banking, electronic alert, Mobile banking.",
+"k": "theoretical",
+"id": "cc5237e866ab",
+"x": "72bf9d558649"
+},
+{
+"w": "19",
+"t": "Computer Troubleshooting: Identifying and solving common hardware and software problems that computer users encounter.",
+"k": "theoretical",
+"id": "70c7634dd256",
+"x": "9ef6acc5a3c6"
+},
+{
+"w": "19",
+"t": "Artificial Intelligence Applications: Using AI tools for academic research, writing assistance, summarization, and data analysis.",
+"k": "practical",
+"id": "b690ad4ac7e7",
+"x": "8ee5eaaf9d6a"
+},
+{
+"w": "20",
+"t": "Computer Troubleshooting (Cont.): Basic troubleshooting techniques and tools for diagnosing and resolving issues.",
+"k": "theoretical",
+"id": "1fb25a7354e2",
+"x": "dd0327dfef7b"
+},
+{
+"w": "20",
+"t": "Integrated Digital Project: Developing and presenting an integrated project using desktop office applications, cloud-based tools, and artificial intelligence applications.",
+"k": "practical",
+"id": "f7ec05157de0",
+"x": "edf24b99b7d4"
+},
+{
+"w": "21",
+"t": "Introduction to AI: Definition of AI, History of AI, AI Techniques and Approaches.",
+"k": "theoretical",
+"id": "c47c635bd8d9",
+"x": "abb6781be984"
+},
+{
+"w": "22",
+"t": "Applications and Tools of AI (Cont.): Transportation, Marketing and Advertising.",
+"k": "theoretical",
+"id": "a7b0dadacabc",
+"x": "4ccac5ffffd0"
+},
+{
+"w": "23",
+"t": "Introduction to AI (Cont.): Key Characteristics of AI, Benefits of AI, Challenges and Ethical considerations.",
+"k": "theoretical",
+"id": "63995a0f6f65",
+"x": "1ea850d7b992"
+},
+{
+"w": "24",
+"t": "Mid Exam",
+"k": "theoretical",
+"id": "705e4e31ced3",
+"x": "9a27a55ff538"
+},
+{
+"w": "25",
+"t": "Introduction to AI (Cont.): Key Characteristics of AI, Benefits of AI, Challenges and Ethical considerations.",
+"k": "theoretical",
+"id": "a8634e3637d1",
+"x": "abdb137f02f6"
+},
+{
+"w": "26",
+"t": "The Role of AI in Modern Smartphones: AI-Driven Mobile Technologies, Virtual Assistants (Siri, Google Assistant, Alexa).",
+"k": "theoretical",
+"id": "64abb6f2b522",
+"x": "7ba26e32aff2"
+},
+{
+"w": "27",
+"t": "Applications and Tools of AI: Overview of AI Applications in Various Industries, Education and Healthcare.",
+"k": "theoretical",
+"id": "29a95eaa8020",
+"x": "7332933ed5f7"
+},
+{
+"w": "28",
+"t": "Applications and Tools of AI (Cont.): Finance, Robotics and Automation Technologies.",
+"k": "theoretical",
+"id": "1161695e02e5",
+"x": "f183f84c0562"
+},
+{
+"w": "29",
+"t": "AI and Society: How AI affects social, AI and international relations, AI and the future of humanity.",
+"k": "theoretical",
+"id": "92810d5b4e0d",
+"x": "d56db159df9a"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "e342951134ea",
+"x": "0e162e14a6e5"
+}
+]
+},
+{
+"name": "Medical Physics",
+"nameEn": "Medical Physics",
+"code": "AHU16103",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "508d51c2-ed6a-597b-b06d-a00e6957c0f9",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvfffmbesuy7&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Simple Pendulum",
+"k": "practical",
+"id": "425414f37bc8",
+"x": "82c2f7c3d4f3"
+},
+{
+"w": "1",
+"t": "Terminology Terms: Medical Physics, physical medicine, physical therapy, Health Physics, Radiological Physics, clinical physics.",
+"k": "theoretical",
+"id": "a96c5bb65282",
+"x": "b2383a232c56"
+},
+{
+"w": "2",
+"t": "Verify Hooke's law(Force constant Determination)",
+"k": "practical",
+"id": "b5806af5f499",
+"x": "77d769e7b6d2"
+},
+{
+"w": "2",
+"t": "Terminology Terms: Modeling, Acoustics, Precision, False Positive, False Negative.",
+"k": "theoretical",
+"id": "de4c4461bedf",
+"x": "ac7d5c0aaafd"
+},
+{
+"w": "3",
+"t": "Force on & in body: Static forces (type of levers with medical examples).",
+"k": "theoretical",
+"id": "1e09422365a5",
+"x": "1b5d16a4edad"
+},
+{
+"w": "3",
+"t": "Coefficient of Static Friction",
+"k": "practical",
+"id": "dd4b6e7ac971",
+"x": "97024aaa47d4"
+},
+{
+"w": "4",
+"t": "Coefficient of Kinetic Friction",
+"k": "practical",
+"id": "6915aa35d5d0",
+"x": "f6b201b4e849"
+},
+{
+"w": "4",
+"t": "Force on & in body: Dynamic forces (Centrifuge).",
+"k": "theoretical",
+"id": "8182a8c43db4",
+"x": "85e89b63dfba"
+},
+{
+"w": "5",
+"t": "Physics of the skeleton: Bones: (Function of bones, Composition of bone, bone remodeling, compact and trabecular bone)",
+"k": "theoretical",
+"id": "3db9fefa098d",
+"x": "56999c9a7476"
+},
+{
+"w": "5",
+"t": "Joule Equivalent",
+"k": "practical",
+"id": "aa9003928688",
+"x": "8616cd6a979d"
+},
+{
+"w": "6",
+"t": "Physics of the skeleton: Stress-strain curve: (compressive and tensile stress, young modulus). Bone joints: (Synovial fluid, coefficient of a joint).",
+"k": "theoretical",
+"id": "61918cb5ab8a",
+"x": "b0bae5047a33"
+},
+{
+"w": "6",
+"t": "Refractive Index of a Glass",
+"k": "practical",
+"id": "c6abf17c57c1",
+"x": "409f2966a4cf"
+},
+{
+"w": "7",
+"t": "Approximation Method for determining the Focal Length of the Convex Lens",
+"k": "practical",
+"id": "13cb44be77db",
+"x": "3d9a38bd594e"
+},
+{
+"w": "7",
+"t": "Heat and cold in medicine: Physical basis of heat and temperature, Temperature scales, Converting Temperatures, Temperature in Dentistry, Thermal expansion, (Linear, Area, Volume Thermal Expansion),",
+"k": "theoretical",
+"id": "a56e79fbb0bc",
+"x": "e71b2f98c6bb"
+},
+{
+"w": "8",
+"t": "Graphical Method for determining the Focal Length of the Convex Lens",
+"k": "practical",
+"id": "8d6236218a6e",
+"x": "ab590b41d114"
+},
+{
+"w": "8",
+"t": "Heat and cold in medicine: Thermometry, Heat therapy, Thermography, Cold in medicine and cryosurgery. Thermal conductivity.",
+"k": "theoretical",
+"id": "ab1115d65e29",
+"x": "b92e0978fbcb"
+},
+{
+"w": "9",
+"t": "Ohme\"s Law",
+"k": "practical",
+"id": "25242b1a8306",
+"x": "32308e8821dc"
+},
+{
+"w": "9",
+"t": "Energy, work and power of the body: First law of thermodynamics. Energy change in the body (Met, Basal metabolic rate (BMR). Work and power. Efficiency heat losses from the body.",
+"k": "theoretical",
+"id": "b448f0842601",
+"x": "beda768213a3"
+},
+{
+"w": "10",
+"t": "Energy, work and power of the body: Anaerobic phase and aerobic phase. Hypothalamus (body's thermostat). Heat lost by radiation, convection, evaporation of sweat and respiration).",
+"k": "theoretical",
+"id": "7f0d1e575c5c",
+"x": "1b40633f8564"
+},
+{
+"w": "10",
+"t": "Wheatstone Electrical Bridge",
+"k": "practical",
+"id": "fd8e64b8a46a",
+"x": "208d50cc2919"
+},
+{
+"w": "11",
+"t": "Pressure: Definition, absolute pressure, gauge pressure, negative pressure, unit of pressure. Measurement of pressure in the body (Manometer).",
+"k": "theoretical",
+"id": "2f349ae01c28",
+"x": "edc529585236"
+},
+{
+"w": "11",
+"t": "Divergence Angle of Laser Beam",
+"k": "practical",
+"id": "b65c09c6f0aa",
+"x": "2dea8a460f7e"
+},
+{
+"w": "12",
+"t": "Pressure: Pressure inside the skull. Eye pressure in the skeleton. Pressure in the urinary bladder. Boyle's law: (pressure while diving). HOT (hyperbaric oxygen therapy).",
+"k": "theoretical",
+"id": "c83c6264952e",
+"x": "1b6c56c4fe90"
+},
+{
+"w": "12",
+"t": "Laser (Fruanhofer) Diffraction from Single Slit Objective(slit width Determination)",
+"k": "practical",
+"id": "e62bb863e915",
+"x": "e6588a117c09"
+},
+{
+"w": "13",
+"t": "Laser (Fruanhofer) Diffraction from Single Slit Objective(wavelength Determintaion)",
+"k": "practical",
+"id": "8eba9412032d",
+"x": "b31d3d54a396"
+},
+{
+"w": "13",
+"t": "Light nature, Planck Equation, (Reflection, Refraction and Absorption of Light, Properties of light), Diffuse reflection, Specular reflection, Phototherapy,",
+"k": "theoretical",
+"id": "bf7e5b4ebee2",
+"x": "335a9aa9e66b"
+},
+{
+"w": "14",
+"t": "Temperature Effect on the Resistence",
+"k": "practical",
+"id": "5b784e719224",
+"x": "0335724544d3"
+},
+{
+"w": "14",
+"t": "Light in medicine: Application of ultraviolet and infrared light in medicine, Tanning and Skin Cancer.",
+"k": "theoretical",
+"id": "6d595eb75f9a",
+"x": "66e986895342"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "1b0acd2ab66b",
+"x": "83388e018fe8"
+},
+{
+"w": "15",
+"t": "Viscosity of a liquid by Stokes' law",
+"k": "practical",
+"id": "83e4af5a6559",
+"x": "cfcdc1db5ae2"
+},
+{
+"w": "16",
+"t": "Speed of Sound using resonance tube(Determination sound speed)",
+"k": "practical",
+"id": "9de36eccdbd6",
+"x": "c8986badc8e0"
+},
+{
+"w": "16",
+"t": "Laser in medicine: What is laser? Application of laser in medicine. Atomic Transitions, Population inversion, Laser Typical Characteristics, General Applications of Laser,",
+"k": "theoretical",
+"id": "afad8a64d014",
+"x": "0ae3e2d17276"
+},
+{
+"w": "17",
+"t": "Speed of Sound (Determination the frequency of anon tune)",
+"k": "practical",
+"id": "1c92fd86c910",
+"x": "c041f9ab22ad"
+},
+{
+"w": "17",
+"t": "Laser in medicine: Laser Dental Applications, Reshape gum tissue, Laser aided teeth whitening, Laser Drill.",
+"k": "theoretical",
+"id": "96e79d53e255",
+"x": "7d984c2a80cb"
+},
+{
+"w": "18",
+"t": "Boyle's law(Atmospheric pressure Determination)",
+"k": "practical",
+"id": "1998f73e4219",
+"x": "6d5e8791a31f"
+},
+{
+"w": "18",
+"t": "Sound in medicine: Properties of sound. Stethoscope (including heart sound). Mechanism of hearing. Mechanism of hearing.",
+"k": "theoretical",
+"id": "60124cd91ab6",
+"x": "559ee6d172fc"
+},
+{
+"w": "19",
+"t": "Ultrasound (A-scan, B-scan, M-scan and Doppler effect). Physiological effect of ultrasound in therapy.",
+"k": "theoretical",
+"id": "66770266e64e",
+"x": "05392d77edcb"
+},
+{
+"w": "19",
+"t": "Boyle's law (Gas pressure Determination)",
+"k": "practical",
+"id": "de0bec708d4c",
+"x": "788505bb77e5"
+},
+{
+"w": "20",
+"t": "Verify Hooke's law (Earth Gravity Determination)",
+"k": "practical",
+"id": "a30da3b01c54",
+"x": "55c7983d84cb"
+},
+{
+"w": "20",
+"t": "Physics of diagnostic X-ray: Properties of X-ray, production of X-ray, Absorption of X-ray,",
+"k": "theoretical",
+"id": "f854ec5e0014",
+"x": "b590aa6c91a7"
+},
+{
+"w": "21",
+"t": "Physics of diagnostic X-ray: contrast media-ray image (penumbra, grid, and intensifying screens). Radiation to patients from X-ray (filters).",
+"k": "theoretical",
+"id": "adabce91663d",
+"x": "34f4fe3ef7cb"
+},
+{
+"w": "22",
+"t": "Physics of nuclear medicine: Radioactivity decay, half-life, units. Basic instrumentation and its medical application (GM-tube,",
+"k": "theoretical",
+"id": "1f5dda7e98ac",
+"x": "bc60183b40a2"
+},
+{
+"w": "23",
+"t": "Physics of nuclear medicine: Photomultiplier tube, scintillation detector, solid state detector). Therapy with radioactivity. Radiation doses in nuclear medicine.",
+"k": "theoretical",
+"id": "6b4c668d9952",
+"x": "49df97419bf0"
+},
+{
+"w": "24",
+"t": "Physics of radiation therapy: The dose units (Rad and Gray).",
+"k": "theoretical",
+"id": "d2efd0691ef7",
+"x": "2a3196437cd2"
+},
+{
+"w": "25",
+"t": "Physics of radiation therapy: Principles of radiation therapy. Brach therapy, quality factor (QF).",
+"k": "theoretical",
+"id": "4de396812a53",
+"x": "c98cb46fc431"
+},
+{
+"w": "26",
+"t": "Physics of eye and vision: Focusing element of the eye (cornea, lens). Element of the eye (pupil, aqueous humor, vitreous humor, sclera).",
+"k": "theoretical",
+"id": "6eb7e3fd92b0",
+"x": "17071ecde3bb"
+},
+{
+"w": "27",
+"t": "Physics of eye and vision: Visual acuity, Chen color, optical density.",
+"k": "theoretical",
+"id": "1b550e4a5c6f",
+"x": "5dfd36886255"
+},
+{
+"w": "28",
+"t": "Electricity within the body: Electrical potential of nerves (resting potential, action potential in myelinated and unmyelinated nerves).",
+"k": "theoretical",
+"id": "67a82e389659",
+"x": "ac70e794ffc1"
+},
+{
+"w": "29",
+"t": "Electricity within the body: Electro-myogram (EMG). Electrical potential in the heart (electrocardiogram ECG). Electroencephalogram (EEG).",
+"k": "theoretical",
+"id": "07ea4c5578dc",
+"x": "76a211d6137e"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "55298c6703b6",
+"x": "fe31756fa78f"
+}
+]
+},
+{
+"name": "التشريح العام",
+"nameEn": "General Anatomy",
+"code": "AHU16101",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "4161f08b-472e-5a0b-8b9a-60e0346d4ce8",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvt8ne9ht06e&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to anatomy",
+"k": "practical",
+"id": "1723e6ed8b39",
+"x": "a2d9828cd420"
+},
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "3a87ad1b8009",
+"x": "39128a121b84"
+},
+{
+"w": "2",
+"t": "Basic Structures",
+"k": "theoretical",
+"id": "62af60ed6921",
+"x": "c8bece850d68"
+},
+{
+"w": "2",
+"t": "Basic structure’s part 1 (Skin, Fasciae, Muscle, Joints, Ligament, Bursae)",
+"k": "practical",
+"id": "716b81ecd8a6",
+"x": "9840d6631536"
+},
+{
+"w": "3",
+"t": "Basic Structures",
+"k": "theoretical",
+"id": "78e688e2d112",
+"x": "9c9ccc35b875"
+},
+{
+"w": "3",
+"t": "Basic structure’s part 2 (bone, Cartilage, Blood Vessels, Lymphatic System) and classification of human skeleton",
+"k": "practical",
+"id": "91983bd90edd",
+"x": "79c2c29e96f5"
+},
+{
+"w": "4",
+"t": "Basic structure’s part 3(Nervous System, Mucous Membranes, Serous Membranes)",
+"k": "practical",
+"id": "0b594764fda4",
+"x": "a45bc0abd08e"
+},
+{
+"w": "4",
+"t": "Basic Structures",
+"k": "theoretical",
+"id": "6d2468d024d1",
+"x": "f7db0408469a"
+},
+{
+"w": "5",
+"t": "Anatomy of the Cranial Bones: Frontal, Parietal, Occipital, Temporal, Sphenoid and Ethmoid Bones",
+"k": "practical",
+"id": "9f54bfb34939",
+"x": "52cefa196cc4"
+},
+{
+"w": "5",
+"t": "Skull",
+"k": "theoretical",
+"id": "c115fbc2fdd6",
+"x": "190881d8b868"
+},
+{
+"w": "6",
+"t": "Anatomy of the Zygomatic Bones and Maxillae",
+"k": "practical",
+"id": "7dd9887cd01a",
+"x": "2716aad20270"
+},
+{
+"w": "6",
+"t": "Skull",
+"k": "theoretical",
+"id": "9fc8e6f71b50",
+"x": "1ab309cbf938"
+},
+{
+"w": "7",
+"t": "Skull",
+"k": "theoretical",
+"id": "416043c4e10a",
+"x": "76183fccdb6d"
+},
+{
+"w": "7",
+"t": "Anatomy of the Nasal Bones, Lacrimal Bones, Vomer, Palatine Bones, and Inferior Nasal Conchae",
+"k": "practical",
+"id": "fef5bae937c2",
+"x": "aadddfa15ce8"
+},
+{
+"w": "8",
+"t": "Skull",
+"k": "theoretical",
+"id": "b8d9d9df7c1d",
+"x": "0c758a7b596a"
+},
+{
+"w": "8",
+"t": "Mandible",
+"k": "practical",
+"id": "efbb685cf1b7",
+"x": "98f75957fedb"
+},
+{
+"w": "9",
+"t": "External Views of the Skull",
+"k": "practical",
+"id": "8612191839e1",
+"x": "6dde7eb02e28"
+},
+{
+"w": "9",
+"t": "Skull",
+"k": "theoretical",
+"id": "c917c33391d4",
+"x": "fbb837d3822f"
+},
+{
+"w": "10",
+"t": "Anatomy of the Cranial Cavity: Major Foramina and Fissures",
+"k": "practical",
+"id": "3f3a0d76d77a",
+"x": "fd9fece190b9"
+},
+{
+"w": "10",
+"t": "The Cranial Cavity",
+"k": "theoretical",
+"id": "77f800ea1ce6",
+"x": "a8584f11af96"
+},
+{
+"w": "11",
+"t": "Orbit",
+"k": "practical",
+"id": "2a54971d2e12",
+"x": "6f6702ec7340"
+},
+{
+"w": "11",
+"t": "The Cranial Cavity",
+"k": "theoretical",
+"id": "69be2c0626dd",
+"x": "4acf820e5c3d"
+},
+{
+"w": "12",
+"t": "Skeleton of the Orbital Region.",
+"k": "theoretical",
+"id": "3688af7e65df",
+"x": "fbbf5060a3a1"
+},
+{
+"w": "12",
+"t": "Nasal cavity",
+"k": "practical",
+"id": "75da44aa123e",
+"x": "f943cc7e9a32"
+},
+{
+"w": "13",
+"t": "Auditory ossicles, Hyoid bone",
+"k": "practical",
+"id": "2526cd89fe13",
+"x": "b0539c636d1d"
+},
+{
+"w": "13",
+"t": "Skeleton of the Orbital Region.",
+"k": "theoretical",
+"id": "e8a0bb84cb88",
+"x": "ae2995964c65"
+},
+{
+"w": "14",
+"t": "General Characteristics of a Vertebra and Anatomy of the Vertebral Column",
+"k": "practical",
+"id": "e2590572adcd",
+"x": "3f74641bd2d6"
+},
+{
+"w": "14",
+"t": "Vertebral Column",
+"k": "theoretical",
+"id": "f550cec8ce25",
+"x": "849172413279"
+},
+{
+"w": "15",
+"t": "Anatomy of the Thoracic Cage and Thoracic Cavity",
+"k": "practical",
+"id": "1dfe697ac353",
+"x": "a05566be74fd"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "96c6b91d14d4",
+"x": "c88b0ad6af5e"
+},
+{
+"w": "16",
+"t": "Vertebral Column",
+"k": "theoretical",
+"id": "72682ecb48cc",
+"x": "e02002914306"
+},
+{
+"w": "16",
+"t": "Anatomy of the Lungs and Heart",
+"k": "practical",
+"id": "b915b7ab7291",
+"x": "d89548dbbb6b"
+},
+{
+"w": "17",
+"t": "Anatomy of the Major Arteries, Veins and Nerves of the Thorax",
+"k": "practical",
+"id": "37c860c5521d",
+"x": "84486db8afd6"
+},
+{
+"w": "17",
+"t": "Thoracic cavity.",
+"k": "theoretical",
+"id": "bd21bdf2264c",
+"x": "47441949b1b2"
+},
+{
+"w": "18",
+"t": "Anatomy of the Pectoral Girdle and Upper Extremities",
+"k": "practical",
+"id": "857b6c7023e7",
+"x": "a37a641d11bc"
+},
+{
+"w": "18",
+"t": "Thoracic cavity.",
+"k": "theoretical",
+"id": "b1b892c6be39",
+"x": "3cb2e74ccb2e"
+},
+{
+"w": "19",
+"t": "Anatomy of the Pelvic Girdle and Lower Extremities",
+"k": "practical",
+"id": "414a3e46981c",
+"x": "dc1b8b33f7f4"
+},
+{
+"w": "19",
+"t": "Thoracic cavity.",
+"k": "theoretical",
+"id": "72f69262e44c",
+"x": "0a5433a7c382"
+},
+{
+"w": "20",
+"t": "Thoracic cavity.",
+"k": "theoretical",
+"id": "0dee092d02e3",
+"x": "a409111cf878"
+},
+{
+"w": "20",
+"t": "Anatomy of the Abdominal Cavity and Organs",
+"k": "practical",
+"id": "ea0d5d477533",
+"x": "985ab154768e"
+},
+{
+"w": "21",
+"t": "Thoracic cavity.",
+"k": "theoretical",
+"id": "d12b76d8af84",
+"x": "85cbc18ce6ec"
+},
+{
+"w": "22",
+"t": "Thoracic cavity.",
+"k": "theoretical",
+"id": "878e56cb75a7",
+"x": "f05dbfa670fa"
+},
+{
+"w": "23",
+"t": "Thoracic cavity.",
+"k": "theoretical",
+"id": "532b6c9716e0",
+"x": "2619f15872a8"
+},
+{
+"w": "24",
+"t": "Upper Extremities",
+"k": "theoretical",
+"id": "b7402c86ab7f",
+"x": "3b73e3cab09b"
+},
+{
+"w": "25",
+"t": "Upper Extremities",
+"k": "theoretical",
+"id": "7aabfbf74377",
+"x": "765be920a087"
+},
+{
+"w": "26",
+"t": "Lower extremities",
+"k": "theoretical",
+"id": "7c31c2356bc8",
+"x": "260eac79c07f"
+},
+{
+"w": "27",
+"t": "Lower extremities",
+"k": "theoretical",
+"id": "bf61d06b2a66",
+"x": "d5fd205bee60"
+},
+{
+"w": "28",
+"t": "Abdominal cavity",
+"k": "theoretical",
+"id": "c9efbad46acb",
+"x": "aa6048528575"
+},
+{
+"w": "29",
+"t": "Abdominal cavity",
+"k": "theoretical",
+"id": "c0893c0325ce",
+"x": "210ad45f758d"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "fc36e22fccb6",
+"x": "150ae7219dc3"
+}
+]
+},
+{
+"name": "الكيمياء الطبية",
+"nameEn": "Medical Chemistry",
+"code": "AHU16106",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "666d8c93-af66-5d49-bcb8-e352400b809e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvfpm565nkng&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Medical Chemistry, Basic Laboratory Safety & Guidelines",
+"k": "theoretical",
+"id": "9502c04065b6",
+"x": "887fcea03717"
+},
+{
+"w": "1",
+"t": "Laboratory safety, biosafety rules, and general orientation",
+"k": "practical",
+"id": "a42978c6df94",
+"x": "2022a5dd2fc0"
+},
+{
+"w": "2",
+"t": "Acids, Bases, Salts, and Preparation of Salts",
+"k": "theoretical",
+"id": "b2542a17b31d",
+"x": "f35537fd1b6c"
+},
+{
+"w": "2",
+"t": "Action of Strong Base and Acids",
+"k": "practical",
+"id": "f2ad96fd0070",
+"x": "69e9a1d6e71c"
+},
+{
+"w": "3",
+"t": "Fluid and Electrolytes; Buffers, pH, and Acid-Base Balance",
+"k": "theoretical",
+"id": "33744e36bbe0",
+"x": "9104e248117b"
+},
+{
+"w": "3",
+"t": "Solubility rules and Applications (Solubility rules of salts)",
+"k": "practical",
+"id": "e612d44b4391",
+"x": "4b4ca034151c"
+},
+{
+"w": "4",
+"t": "Acid-Base Balance and Blood pH Regulation",
+"k": "theoretical",
+"id": "7ecc0f19a6fa",
+"x": "d63e029985bf"
+},
+{
+"w": "4",
+"t": "Test for negative ions (Anions) - Part 1",
+"k": "practical",
+"id": "dfbc041597f5",
+"x": "c0d268ea6045"
+},
+{
+"w": "5",
+"t": "Test for negative ions (Anions) - Part 2",
+"k": "practical",
+"id": "5231da8b008c",
+"x": "5f22872abf41"
+},
+{
+"w": "5",
+"t": "Colloids and Colloidal Dispersions in Biological Systems",
+"k": "theoretical",
+"id": "7545453d1e65",
+"x": "fa3793cc2066"
+},
+{
+"w": "6",
+"t": "Chirality in Biological Systems and Stereochemistry",
+"k": "theoretical",
+"id": "745a7f4ab878",
+"x": "db2683ab32c7"
+},
+{
+"w": "6",
+"t": "pH meter measurements and calibration",
+"k": "practical",
+"id": "ca902413b7d5",
+"x": "76dfce1775a4"
+},
+{
+"w": "7",
+"t": "Concentration Units and Preparation of Solutions",
+"k": "theoretical",
+"id": "4ed5ace403d2",
+"x": "20c47e592c00"
+},
+{
+"w": "7",
+"t": "Test for positive ions (Cations) - Part 1",
+"k": "practical",
+"id": "d14e48095435",
+"x": "537ea07b130a"
+},
+{
+"w": "8",
+"t": "Environmental Pollution and Chemical Toxicity",
+"k": "theoretical",
+"id": "1f632897f93d",
+"x": "172a919c2a4f"
+},
+{
+"w": "8",
+"t": "Test for positive ions (Cations) - Part 2",
+"k": "practical",
+"id": "bef76cf933f7",
+"x": "ce1a7c64763e"
+},
+{
+"w": "9",
+"t": "Mid-term Practical Exam & Acid-Base Titration Techniques",
+"k": "practical",
+"id": "029ec908a168",
+"x": "dc6f01b32810"
+},
+{
+"w": "9",
+"t": "Radiochemistry and Radioactive Isotopes in Medicine",
+"k": "theoretical",
+"id": "a6bdebf3ea0d",
+"x": "7e84c0242172"
+},
+{
+"w": "10",
+"t": "Safety of chemicals - Part 1 & 2",
+"k": "practical",
+"id": "1e26b2dab2f1",
+"x": "f030a8ff6b59"
+},
+{
+"w": "10",
+"t": "Alkanes and Cycloalkanes: Structures and Properties",
+"k": "theoretical",
+"id": "fab3a55a8b16",
+"x": "7f934c0d5f82"
+},
+{
+"w": "11",
+"t": "Alkenes and Alkynes: Chemical Reactivity",
+"k": "theoretical",
+"id": "1b94c1a3f5dc",
+"x": "0025fd90c22c"
+},
+{
+"w": "11",
+"t": "Hydrocarbons and Aliphatic Hydrocarbons qualitative tests",
+"k": "practical",
+"id": "3a884a5a669f",
+"x": "d9aac97343bd"
+},
+{
+"w": "12",
+"t": "Aromatic Compounds: Structure and Stability",
+"k": "theoretical",
+"id": "1a09d2b389f1",
+"x": "b4ac19625550"
+},
+{
+"w": "12",
+"t": "Aromatic hydrocarbons - Part 1 & 2",
+"k": "practical",
+"id": "91362bce95a3",
+"x": "a5d3169d0773"
+},
+{
+"w": "13",
+"t": "Preparation of aspirin (laboratory synthesis)",
+"k": "practical",
+"id": "1048d23462e4",
+"x": "7198c56d0268"
+},
+{
+"w": "13",
+"t": "Aromatic Compounds in Nature and Pharmacology",
+"k": "theoretical",
+"id": "b5fc56bcaad7",
+"x": "3b7859f5a978"
+},
+{
+"w": "14",
+"t": "Alcohols and Phenol's reactions",
+"k": "practical",
+"id": "a504d0bbda04",
+"x": "76b144bd72dc"
+},
+{
+"w": "14",
+"t": "Stereoisomers of Carbon and Optical Activity",
+"k": "theoretical",
+"id": "bd91aa3f9518",
+"x": "8fb391f82b97"
+},
+{
+"w": "15",
+"t": "Mid-year Practical Examination",
+"k": "practical",
+"id": "0ca6fd51e2a0",
+"x": "3a2778a60821"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "fe9bceb8e833",
+"x": "ef35a32a5c4a"
+},
+{
+"w": "16",
+"t": "Carboxylic Acids reactions - Part 1 & 2",
+"k": "practical",
+"id": "a2dd8991c3d9",
+"x": "7baae4c569c0"
+},
+{
+"w": "16",
+"t": "Diastereomers and Biological Importance",
+"k": "theoretical",
+"id": "cf1f8d6351d4",
+"x": "ddea51ba7be4"
+},
+{
+"w": "17",
+"t": "Alcohols, Phenols, Ethers, and Thiols (Preparation & Reactions)",
+"k": "theoretical",
+"id": "65500f5bf57a",
+"x": "f1ff4bffb361"
+},
+{
+"w": "17",
+"t": "Aldehydes and Ketones qualitative tests",
+"k": "practical",
+"id": "8d398dc72308",
+"x": "a1997fbef75b"
+},
+{
+"w": "18",
+"t": "Carboxylic Acids and Their Derivatives (Part 1)",
+"k": "theoretical",
+"id": "b897239aba79",
+"x": "3d988a6a5f16"
+},
+{
+"w": "18",
+"t": "Carbohydrates and Monosaccharides reactions",
+"k": "practical",
+"id": "db49d29cb666",
+"x": "92cecf8dcfc2"
+},
+{
+"w": "19",
+"t": "Carboxylic Acids and Their Derivatives (Part 2)",
+"k": "theoretical",
+"id": "1abd2760b221",
+"x": "b53c798979a4"
+},
+{
+"w": "19",
+"t": "Disaccharides and Lipids reactions",
+"k": "practical",
+"id": "46255d56c531",
+"x": "b2f87a8b2532"
+},
+{
+"w": "20",
+"t": "Aldehydes and Ketones: Chemical Properties",
+"k": "theoretical",
+"id": "aae7d38652c8",
+"x": "342cdf18e277"
+},
+{
+"w": "20",
+"t": "Proteins, Amino acids reactions, and Paper chromatography",
+"k": "practical",
+"id": "c87bc5cda247",
+"x": "846614776022"
+},
+{
+"w": "21",
+"t": "Carbohydrates: Introduction and General Classification",
+"k": "theoretical",
+"id": "7734ba6c4a42",
+"x": "cd7d3f6a6932"
+},
+{
+"w": "22",
+"t": "Monosaccharides: Structure and Reactions",
+"k": "theoretical",
+"id": "0f803b1c2222",
+"x": "4d875b9cce39"
+},
+{
+"w": "23",
+"t": "Disaccharides and Oligosaccharides",
+"k": "theoretical",
+"id": "233ad592cf49",
+"x": "89818ccaff39"
+},
+{
+"w": "24",
+"t": "Carbohydrates and Oral Health (Cariogenicity of Sugars)",
+"k": "theoretical",
+"id": "30d1dd8ed493",
+"x": "ae6aa49a518e"
+},
+{
+"w": "25",
+"t": "Lipids: Definition, Classification, and Properties",
+"k": "theoretical",
+"id": "077b255a4251",
+"x": "1529a523ad8b"
+},
+{
+"w": "26",
+"t": "Derived Lipids and The Role of Lipids in Dental Diseases",
+"k": "theoretical",
+"id": "71d6db4b1849",
+"x": "ee8a47fa0c52"
+},
+{
+"w": "27",
+"t": "Proteins: Amino Acids and Peptide Bond Formation",
+"k": "theoretical",
+"id": "936150b293ce",
+"x": "d7bd2ff709a7"
+},
+{
+"w": "28",
+"t": "Effects of Protein and Amino Acids on Oral Health",
+"k": "theoretical",
+"id": "81ccc78e0309",
+"x": "6749fc69bd9e"
+},
+{
+"w": "29",
+"t": "Nucleic Acids: Introduction to Nucleosides, Nucleotides, DNA & RNA",
+"k": "theoretical",
+"id": "b163a20b3169",
+"x": "043622f9a6da"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "6b9297d7b8cc",
+"x": "54960980e589"
+}
+]
+},
+{
+"name": "تشريح الأسنان",
+"nameEn": "Dental Anatomy",
+"code": "AHU16104",
+"stage": "1",
+"semester": "",
+"system": "annual",
+"oid": "1b944486-ff7e-5d5b-986d-0dcaa3aacac3",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgm5mvzmnmf&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "introduction",
+"k": "theoretical",
+"id": "5e0039a3109f",
+"x": "f2fc8a14ac35"
+},
+{
+"w": "1",
+"t": "introduction",
+"k": "practical",
+"id": "b49029b8e3c9",
+"x": "00c9a0370cd8"
+},
+{
+"w": "2",
+"t": "numbering system",
+"k": "practical",
+"id": "174559c4d6fb",
+"x": "37551e6ddad2"
+},
+{
+"w": "2",
+"t": "introduction",
+"k": "theoretical",
+"id": "c58b3b2d3956",
+"x": "35d484aeda8f"
+},
+{
+"w": "3",
+"t": "practical demonstration of carving a cube",
+"k": "practical",
+"id": "8932944e769d",
+"x": "041cded141df"
+},
+{
+"w": "3",
+"t": "numbering system",
+"k": "theoretical",
+"id": "a8a0c2d8821e",
+"x": "70c4ec33c0b1"
+},
+{
+"w": "4",
+"t": "max right central incisor",
+"k": "practical",
+"id": "1abc4bda49b4",
+"x": "a9dedff106eb"
+},
+{
+"w": "4",
+"t": "numbering system",
+"k": "theoretical",
+"id": "3d410ce5aa4f",
+"x": "a78911fb59f7"
+},
+{
+"w": "5",
+"t": "max right central incisor",
+"k": "practical",
+"id": "430a9d6414ad",
+"x": "c5e869161856"
+},
+{
+"w": "5",
+"t": "anatomical land marks",
+"k": "theoretical",
+"id": "b711935f43dd",
+"x": "9c8696292ec0"
+},
+{
+"w": "6",
+"t": "max right central incisor",
+"k": "practical",
+"id": "aa47ba0b2fb5",
+"x": "a21964964a29"
+},
+{
+"w": "6",
+"t": "anatomical land marks",
+"k": "theoretical",
+"id": "b5b7f952a7e6",
+"x": "855566917002"
+},
+{
+"w": "7",
+"t": "max right canine",
+"k": "practical",
+"id": "3710b1f01464",
+"x": "9feb81d6cd3e"
+},
+{
+"w": "7",
+"t": "permanent max. central incisors",
+"k": "theoretical",
+"id": "ea9fa7664083",
+"x": "050b5cdaffa1"
+},
+{
+"w": "8",
+"t": "max right canine",
+"k": "practical",
+"id": "151e29076f8d",
+"x": "7a69ce4611f8"
+},
+{
+"w": "8",
+"t": "permanent max. central incisors",
+"k": "theoretical",
+"id": "aea7878ae96c",
+"x": "f9ab3316eda2"
+},
+{
+"w": "9",
+"t": "permanent max. lateral incisors",
+"k": "theoretical",
+"id": "18ef751265c4",
+"x": "a4876c055859"
+},
+{
+"w": "9",
+"t": "max right canine",
+"k": "practical",
+"id": "f5ef014fe119",
+"x": "534011fe7399"
+},
+{
+"w": "10",
+"t": "max right 1st premolar",
+"k": "practical",
+"id": "79321811e0b3",
+"x": "f53609b2ae14"
+},
+{
+"w": "10",
+"t": "permanent max. lateral incisors",
+"k": "theoretical",
+"id": "a4eb6dec935f",
+"x": "574f0344c6da"
+},
+{
+"w": "11",
+"t": "permanent mand. incisors",
+"k": "theoretical",
+"id": "8b961888f9e8",
+"x": "f97899db39ea"
+},
+{
+"w": "11",
+"t": "max right 1st premolar",
+"k": "practical",
+"id": "9abd69889076",
+"x": "f3ed35910979"
+},
+{
+"w": "12",
+"t": "permanent max. lateral incisors",
+"k": "theoretical",
+"id": "6910205d3f1a",
+"x": "f108221e8251"
+},
+{
+"w": "12",
+"t": "max right 1st premolar",
+"k": "practical",
+"id": "981c20702c0b",
+"x": "8c64587cdf30"
+},
+{
+"w": "13",
+"t": "max right 1st premolar",
+"k": "practical",
+"id": "7071e6ab9bb7",
+"x": "97369079c541"
+},
+{
+"w": "13",
+"t": "permanent max. lateral incisors",
+"k": "theoretical",
+"id": "f3dc446eb4a9",
+"x": "faed15171021"
+},
+{
+"w": "14",
+"t": "max right 1st molar",
+"k": "practical",
+"id": "102a295c6645",
+"x": "c67ece7ed740"
+},
+{
+"w": "14",
+"t": "permanent canine",
+"k": "theoretical",
+"id": "49fd56e211fa",
+"x": "bd8689645537"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "259cf12530ab",
+"x": "7e4d9f08ce45"
+},
+{
+"w": "15",
+"t": "max right 1st molar",
+"k": "practical",
+"id": "e9dfc47c5a55",
+"x": "d21105e289ab"
+},
+{
+"w": "16",
+"t": "permanent max. premolars",
+"k": "theoretical",
+"id": "077cf3692033",
+"x": "eabfbacab190"
+},
+{
+"w": "16",
+"t": "max right 1st molar",
+"k": "practical",
+"id": "d25e5bcf2f9e",
+"x": "0d478e35440c"
+},
+{
+"w": "17",
+"t": "mand right 1st molar",
+"k": "practical",
+"id": "36f89dd3a0c4",
+"x": "33a0ee61db36"
+},
+{
+"w": "17",
+"t": "permanent max. lateral incisors",
+"k": "theoretical",
+"id": "e1281865f614",
+"x": "aa2a93278be0"
+},
+{
+"w": "18",
+"t": "permanent mand. 1st premolars",
+"k": "theoretical",
+"id": "56e7ae4bfc0f",
+"x": "d3e6eae9977d"
+},
+{
+"w": "18",
+"t": "mand right 1st molar",
+"k": "practical",
+"id": "7df7b097553a",
+"x": "397c80897ecb"
+},
+{
+"w": "19",
+"t": "permanent mand. 1st premolars",
+"k": "theoretical",
+"id": "40e11f1e8129",
+"x": "9e773e5bc70e"
+},
+{
+"w": "19",
+"t": "mand right 1st molar",
+"k": "practical",
+"id": "cac553eecf59",
+"x": "536d439b14b4"
+},
+{
+"w": "20",
+"t": "mand right 1st molar",
+"k": "practical",
+"id": "1029ccae79fd",
+"x": "96920cdad1aa"
+},
+{
+"w": "20",
+"t": "permanent mand. 2nd premolars",
+"k": "theoretical",
+"id": "1c0288f36270",
+"x": "39d7e061ee45"
+},
+{
+"w": "21",
+"t": "permanent max. 1st, 2nd and 3rd molars",
+"k": "theoretical",
+"id": "7baace777cf1",
+"x": "7f9a4f206d0c"
+},
+{
+"w": "22",
+"t": "permanent max. 1st, 2nd and 3rd molars",
+"k": "theoretical",
+"id": "faf263901a78",
+"x": "24e5316301aa"
+},
+{
+"w": "23",
+"t": "permanent mand. 1st molar",
+"k": "theoretical",
+"id": "0934a28b6ad6",
+"x": "bb5aa528db82"
+},
+{
+"w": "24",
+"t": "permanent mand. 2nd and 3rd molar",
+"k": "theoretical",
+"id": "2d8f1e9b0116",
+"x": "8192f8eda5f9"
+},
+{
+"w": "25",
+"t": "tooth development",
+"k": "theoretical",
+"id": "13f231d18473",
+"x": "1737b377201c"
+},
+{
+"w": "26",
+"t": "tooth development",
+"k": "theoretical",
+"id": "8285114e8935",
+"x": "5babfc7e8e67"
+},
+{
+"w": "27",
+"t": "pulp cavities",
+"k": "theoretical",
+"id": "383326a2cf37",
+"x": "1eb24ed3cdc4"
+},
+{
+"w": "28",
+"t": "pulp cavities",
+"k": "theoretical",
+"id": "ff3d9611c410",
+"x": "4f4a85cce662"
+},
+{
+"w": "29",
+"t": "Occlusion and physiologic form of teeth and periodontium",
+"k": "theoretical",
+"id": "57d3ed58b6b3",
+"x": "72252806ac17"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "a7c3c0ffd3a2",
+"x": "de5c16bc7abf"
+}
+]
+},
+{
+"name": "Biochemistry",
+"nameEn": "Biochemistry",
+"code": "AHU16121",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "32e498e3-c040-5715-b7b8-8a7ab4f42bbe",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzcvhor6rvx&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Enzymes",
+"k": "theoretical",
+"id": "76da96de4008",
+"x": "0bdbe1936208"
+},
+{
+"w": "1",
+"t": "Lab safety",
+"k": "practical",
+"id": "e22833a379a0",
+"x": "47a16af5e573"
+},
+{
+"w": "2",
+"t": "Sample collection- Part 1",
+"k": "practical",
+"id": "4f2f75a0bd4f",
+"x": "aca98e8bedf3"
+},
+{
+"w": "2",
+"t": "Enzymes",
+"k": "theoretical",
+"id": "7be985ef1b74",
+"x": "76100abf7d83"
+},
+{
+"w": "3",
+"t": "Enzymes",
+"k": "theoretical",
+"id": "52820181d20f",
+"x": "a18c7b7c9b06"
+},
+{
+"w": "3",
+"t": "Sample collection- Part 2",
+"k": "practical",
+"id": "d843b9b1a777",
+"x": "7e35503dc673"
+},
+{
+"w": "4",
+"t": "Enzymes",
+"k": "theoretical",
+"id": "b21ec44b7f84",
+"x": "b63ac9172d2f"
+},
+{
+"w": "4",
+"t": "Spectrophotometer",
+"k": "practical",
+"id": "db5262e8b66b",
+"x": "122fa67b01c8"
+},
+{
+"w": "5",
+"t": "Vitamins",
+"k": "theoretical",
+"id": "6cb241e1d0c3",
+"x": "d912b63a53ab"
+},
+{
+"w": "5",
+"t": "Standard Curve",
+"k": "practical",
+"id": "891c9c4d9aeb",
+"x": "1cabcd5f2869"
+},
+{
+"w": "6",
+"t": "Blood glucose+ HbA1c",
+"k": "practical",
+"id": "8184b8d9e99d",
+"x": "4914bc154dcc"
+},
+{
+"w": "6",
+"t": "Carbohydrates",
+"k": "theoretical",
+"id": "e6c17069f9e2",
+"x": "7f6c6c899a85"
+},
+{
+"w": "7",
+"t": "Carbohydrates",
+"k": "theoretical",
+"id": "05226ee1e6e8",
+"x": "3793c116f453"
+},
+{
+"w": "7",
+"t": "Total Protein",
+"k": "practical",
+"id": "8d54ddd27d5d",
+"x": "a5a297b0b8a8"
+},
+{
+"w": "8",
+"t": "Carbohydrates",
+"k": "theoretical",
+"id": "011c43c32b8a",
+"x": "d580d99f8914"
+},
+{
+"w": "8",
+"t": "Albumin+ Globulin",
+"k": "practical",
+"id": "c1a795599fb4",
+"x": "e5298576da06"
+},
+{
+"w": "9",
+"t": "Troponin",
+"k": "practical",
+"id": "2030bb53a486",
+"x": "3decd842d51e"
+},
+{
+"w": "9",
+"t": "Carbohydrates",
+"k": "theoretical",
+"id": "9ddb9cbfc259",
+"x": "59d050deb356"
+},
+{
+"w": "10",
+"t": "Carbohydrates",
+"k": "theoretical",
+"id": "38a929887734",
+"x": "7ff90200e55e"
+},
+{
+"w": "10",
+"t": "Liver function test (Bilirubin)",
+"k": "practical",
+"id": "e580df7cad1d",
+"x": "655c9e47092e"
+},
+{
+"w": "11",
+"t": "Alkaline Phosphatase",
+"k": "practical",
+"id": "706e7b44776d",
+"x": "600997c531c8"
+},
+{
+"w": "11",
+"t": "Proteins",
+"k": "theoretical",
+"id": "f67f4d5e6ff6",
+"x": "83b45d17ad33"
+},
+{
+"w": "12",
+"t": "Transaminases (ALT&AST)",
+"k": "practical",
+"id": "650e03c99b92",
+"x": "9c7064f7b37e"
+},
+{
+"w": "12",
+"t": "Proteins",
+"k": "theoretical",
+"id": "d29ff8ac9f55",
+"x": "917ae223e85a"
+},
+{
+"w": "13",
+"t": "Lipid in blood (cholesterol & lipoprotein)",
+"k": "practical",
+"id": "1648dc8cf401",
+"x": "55ba9bb4738d"
+},
+{
+"w": "13",
+"t": "Proteins",
+"k": "theoretical",
+"id": "84fdf69af912",
+"x": "168b52948613"
+},
+{
+"w": "14",
+"t": "Proteins",
+"k": "theoretical",
+"id": "be89735faed9",
+"x": "8c0b4194b4d0"
+},
+{
+"w": "14",
+"t": "Triglyceride",
+"k": "practical",
+"id": "e7c673ab4ac5",
+"x": "66bd61fa2183"
+},
+{
+"w": "15",
+"t": "Kidney function Test (urea)",
+"k": "practical",
+"id": "08aa688c55c6",
+"x": "e32dd5e554e2"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "77f7a0112f59",
+"x": "d94473975ddd"
+},
+{
+"w": "16",
+"t": "Lipids",
+"k": "theoretical",
+"id": "086a2a77169e",
+"x": "c00cfba4ea71"
+},
+{
+"w": "16",
+"t": "Serum creatinine & creatinine clearness",
+"k": "practical",
+"id": "42aad5a8cd48",
+"x": "8f1f385a2bff"
+},
+{
+"w": "17",
+"t": "General Urine Analysis- Part 1",
+"k": "practical",
+"id": "cd6222843088",
+"x": "318206b4511f"
+},
+{
+"w": "17",
+"t": "Lipids",
+"k": "theoretical",
+"id": "db1ccd747e8d",
+"x": "cb68f881cdb4"
+},
+{
+"w": "18",
+"t": "Lipids",
+"k": "theoretical",
+"id": "64d3ce07ae42",
+"x": "63c04ccd2964"
+},
+{
+"w": "18",
+"t": "General Urine Analysis-Part 2",
+"k": "practical",
+"id": "75b00b10d2d1",
+"x": "192617314990"
+},
+{
+"w": "19",
+"t": "Uric acid",
+"k": "practical",
+"id": "0137b4dc3d1a",
+"x": "48213545d20d"
+},
+{
+"w": "19",
+"t": "Integration",
+"k": "theoretical",
+"id": "cf02fa29501f",
+"x": "22ed04aa6ab1"
+},
+{
+"w": "20",
+"t": "Amylase in serum+ saliva",
+"k": "practical",
+"id": "5ef680038fe3",
+"x": "da72c04b993d"
+},
+{
+"w": "20",
+"t": "purines and pyrimidines",
+"k": "theoretical",
+"id": "bd6a8a18955f",
+"x": "63d9c4c9fc19"
+},
+{
+"w": "21",
+"t": "Nucleic acids",
+"k": "theoretical",
+"id": "fddb41b38548",
+"x": "73b28448e9db"
+},
+{
+"w": "22",
+"t": "Hormones",
+"k": "theoretical",
+"id": "c258c630b92c",
+"x": "ed848c752f82"
+},
+{
+"w": "23",
+"t": "Hormones",
+"k": "theoretical",
+"id": "8190b6f22ea0",
+"x": "1b2421dfa309"
+},
+{
+"w": "24",
+"t": "Acid-base balance",
+"k": "theoretical",
+"id": "772a09d351ca",
+"x": "91862cd913c0"
+},
+{
+"w": "25",
+"t": "Trace elements",
+"k": "theoretical",
+"id": "6fbb76825ba1",
+"x": "be02065e664c"
+},
+{
+"w": "26",
+"t": "Secretions",
+"k": "theoretical",
+"id": "53489a59f2c9",
+"x": "4782724d9a46"
+},
+{
+"w": "27",
+"t": "Electrolytes",
+"k": "theoretical",
+"id": "cc161387c263",
+"x": "caed318ce816"
+},
+{
+"w": "28",
+"t": "Liver Function Tests",
+"k": "theoretical",
+"id": "cf37d6402aef",
+"x": "1c4dd979b48d"
+},
+{
+"w": "29",
+"t": "Kidney Function Tests",
+"k": "theoretical",
+"id": "9ea7ec9e0077",
+"x": "8aa67c43723f"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "8bc2da7d75df",
+"x": "3597de91f92a"
+}
+]
+},
+{
+"name": "Dental Materials",
+"nameEn": "Dental Materials",
+"code": "AHU16124",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "8788a599-dfce-564f-97ec-c27a2f7b86b5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh1cohz5xys&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction and physical properties of dental material: Physical, chemical and biological properties of dental materials",
+"k": "theoretical",
+"id": "8eec57338457",
+"x": "826e43571d2e"
+},
+{
+"w": "1",
+"t": "Introduction and physical properties of dental material",
+"k": "practical",
+"id": "aedcda792117",
+"x": "aad4ad39e7d1"
+},
+{
+"w": "2",
+"t": "Mechanical properties (stress strain curve)",
+"k": "practical",
+"id": "6ba36f26b739",
+"x": "39cc9b6642a9"
+},
+{
+"w": "2",
+"t": "Mechanical properties",
+"k": "theoretical",
+"id": "7faa9f184224",
+"x": "1d3f8276fda4"
+},
+{
+"w": "3",
+"t": "Showing different types of gypsum materials (plaster and stone)",
+"k": "practical",
+"id": "778b3cee2906",
+"x": "d84cd428e957"
+},
+{
+"w": "3",
+"t": "Gypsum materials: Definition, requirement, types, gypsum bonded investment",
+"k": "theoretical",
+"id": "da2aa8bd3a92",
+"x": "c6980593dbb3"
+},
+{
+"w": "4",
+"t": "Steps of mixing plaster and demonstrate the steps of setting",
+"k": "practical",
+"id": "a389c4506d65",
+"x": "24eacb602891"
+},
+{
+"w": "4",
+"t": "Gypsum materials: Phosphate bonded investment, ethyl silicate bonded",
+"k": "theoretical",
+"id": "f7602e8f0927",
+"x": "605f9e124c1c"
+},
+{
+"w": "5",
+"t": "Impression plaster, demonstrate the manipulation of impression compound",
+"k": "practical",
+"id": "4102b2065350",
+"x": "6c66fed1977e"
+},
+{
+"w": "5",
+"t": "Impression materials: Definition, Ideal properties of impression materials",
+"k": "theoretical",
+"id": "f4dca2522d93",
+"x": "510a39e917bc"
+},
+{
+"w": "6",
+"t": "Zinc oxide impression material and agar impression",
+"k": "practical",
+"id": "69703ceaa982",
+"x": "90a9f8034297"
+},
+{
+"w": "6",
+"t": "Impression materials: Classification of impression materials, non-elastic impression materials Digital impression technology",
+"k": "theoretical",
+"id": "720ff97cb091",
+"x": "0d88a5ac752d"
+},
+{
+"w": "7",
+"t": "Impression materials: Impression plaster, Impression compound",
+"k": "theoretical",
+"id": "5a497a0fdfd9",
+"x": "144951fde2f7"
+},
+{
+"w": "7",
+"t": "Alginate impression (elastic impression): trays and mixing of alginate and water",
+"k": "practical",
+"id": "836893f88622",
+"x": "61322736ee72"
+},
+{
+"w": "8",
+"t": "Impression materials: Zinc oxide – eugenol",
+"k": "theoretical",
+"id": "022a602b0e7a",
+"x": "00c21a566c6b"
+},
+{
+"w": "8",
+"t": "Polysulphide, condensation and addition silicon: mixing of heavy body and light body",
+"k": "practical",
+"id": "eb669e4cba28",
+"x": "e613578e38ba"
+},
+{
+"w": "9",
+"t": "Impression materials: Elastomeric impression material",
+"k": "theoretical",
+"id": "5943c5346b96",
+"x": "cd8da0d123c4"
+},
+{
+"w": "9",
+"t": "Polyether, hybrid impression, digital impression",
+"k": "practical",
+"id": "b1d79fbfbcb8",
+"x": "2c949751b525"
+},
+{
+"w": "10",
+"t": "Waxes: Definition, Requirements, classification of wax according to origin & melting point.",
+"k": "theoretical",
+"id": "c2ccd7d4bfd0",
+"x": "259a79ddc921"
+},
+{
+"w": "10",
+"t": "Different types of wax and wax manipulation",
+"k": "practical",
+"id": "f2bb4d9b4a95",
+"x": "7753d8335676"
+},
+{
+"w": "11",
+"t": "Introduction to polymers; denture base materials (heat, cold and light activated) and mixing of polymer and monomer",
+"k": "practical",
+"id": "886419961f37",
+"x": "8104c91a429e"
+},
+{
+"w": "11",
+"t": "Waxes: Classification of wax according to uses, properties of dental waxes.",
+"k": "theoretical",
+"id": "a7628bd42ceb",
+"x": "801d7b544401"
+},
+{
+"w": "12",
+"t": "Polymers: Polymers and polymerization Definition of polymer, co-polymer, cross-link polymer and Degree of polymerization Factors which control structure and properties of polymer Types of polymerizations, Heat activated...",
+"k": "theoretical",
+"id": "33bc7328c076",
+"x": "c0ce0d13c4fe"
+},
+{
+"w": "12",
+"t": "Thermoplastic polymers (flexible denture base material)",
+"k": "practical",
+"id": "dc1802a2678d",
+"x": "538db1987339"
+},
+{
+"w": "13",
+"t": "Investment materials (showing the method of the investment)",
+"k": "practical",
+"id": "24448c645e28",
+"x": "6b674bc2674a"
+},
+{
+"w": "13",
+"t": "Polymers: Light activated resin, Composition, Properties Chemically activated resin compared to heat activated resins Polymers used in dentistry Processing errors",
+"k": "theoretical",
+"id": "63c8dd071943",
+"x": "81fc8fa24942"
+},
+{
+"w": "14",
+"t": "Cement materials: types and method of mixing",
+"k": "practical",
+"id": "68a6f65b0f53",
+"x": "90ff7bdcb7e8"
+},
+{
+"w": "14",
+"t": "Investment materials: Factors affecting setting time, setting expansion, strength, storage and manipulation of gypsum products, and hygroscopic expansion",
+"k": "theoretical",
+"id": "ffb8cb892adb",
+"x": "ab5b5affc0fb"
+},
+{
+"w": "15",
+"t": "Cement materials: Classification of dental cements, Definition, Requirements",
+"k": "theoretical",
+"id": "78dab221a9b2",
+"x": "dfbb50bb0c66"
+},
+{
+"w": "15",
+"t": "Temporary filling (use and manipulation)",
+"k": "practical",
+"id": "87e47f7db7df",
+"x": "def3a364ce98"
+},
+{
+"w": "16",
+"t": "Metal and metal alloy: introduction and types",
+"k": "practical",
+"id": "410211528a66",
+"x": "e9391e4f9776"
+},
+{
+"w": "16",
+"t": "Temporary filling: Definition, indication, Types, Requirements",
+"k": "theoretical",
+"id": "b2c8c752c735",
+"x": "67451d75fb9e"
+},
+{
+"w": "17",
+"t": "Metal and metal alloy: Metallic denture base materials, Types of metal and metal alloys, Definition of alloy, Requirement of casting alloy, Application of dental alloy",
+"k": "theoretical",
+"id": "431da17fd911",
+"x": "c2718de931c3"
+},
+{
+"w": "17",
+"t": "Introduction to crown and bridge material and filling material",
+"k": "practical",
+"id": "99df27e147c9",
+"x": "4e3e0e7f6a27"
+},
+{
+"w": "18",
+"t": "Amalgam filling: amalgam capsules and mixing of amalgam",
+"k": "practical",
+"id": "21852c1a52fc",
+"x": "74acee6c78cb"
+},
+{
+"w": "18",
+"t": "Metal and metal alloy: Classification of metal, classification of dental alloy, gold foil (advantage, disadvantages), gold alloys, Composition, Properties",
+"k": "theoretical",
+"id": "c973d882955b",
+"x": "2416a0b2d9d4"
+},
+{
+"w": "19",
+"t": "Metal and metal alloy: Alternative of gold alloys Metal ceramic alloys, Requirement, Types Removable denture base alloys, Requirements, Types Co-Cr alloy, Application, Composition, properties, Advantages, Disadvantages",
+"k": "theoretical",
+"id": "680e23437b66",
+"x": "a2513e24a5a9"
+},
+{
+"w": "19",
+"t": "Composite filling (chemical and light activated; micro filled, hybrid and nano-composite) and its setting",
+"k": "practical",
+"id": "d4a311ad3e6c",
+"x": "85d8b64b57fb"
+},
+{
+"w": "20",
+"t": "Metal and metal alloy: Titanium and Titanium alloys, Applications, Properties, Ni/Cr alloys, Composition, Indications, Wrought stainless steel alloy",
+"k": "theoretical",
+"id": "90eef66cd04b",
+"x": "475387566ff8"
+},
+{
+"w": "20",
+"t": "Preventive materials, obturating materials, finishing and polishing materials, esthetic dental materials",
+"k": "practical",
+"id": "f1ea0ca0552b",
+"x": "d9e6938469d6"
+},
+{
+"w": "21",
+"t": "Filling materials: Direct filling material, Definition, Factors causing loss of tooth substance",
+"k": "theoretical",
+"id": "e20ce5b2b885",
+"x": "07a1c999fe3d"
+},
+{
+"w": "22",
+"t": "Filling materials: Requirement of an ideal filling material. Classification of filling material Anterior filling materials, Disadvantages",
+"k": "theoretical",
+"id": "1fa5c161be29",
+"x": "c5b7911f11bf"
+},
+{
+"w": "23",
+"t": "Filling materials: Composite filling materials composition and structure, Types of composites",
+"k": "theoretical",
+"id": "b745f8c2dbf5",
+"x": "5ade169e9b0c"
+},
+{
+"w": "24",
+"t": "Filling materials: Posterior filling materials Dental amalgam Classification of amalgam alloys Properties of set amalgam Shaping and finishing Mercury toxicity",
+"k": "theoretical",
+"id": "4eb249a3c7a0",
+"x": "f23afc1fe91f"
+},
+{
+"w": "25",
+"t": "Preventive materials",
+"k": "theoretical",
+"id": "4e14c29ed8ae",
+"x": "5fcee13f1365"
+},
+{
+"w": "26",
+"t": "Root canal filling materials (obturating materials)",
+"k": "theoretical",
+"id": "8614abeadd9a",
+"x": "68b65595b980"
+},
+{
+"w": "27",
+"t": "Finishing and polishing material",
+"k": "theoretical",
+"id": "2fc119c8f08e",
+"x": "e4f8c9e496eb"
+},
+{
+"w": "28",
+"t": "Relining material: Esthetic material Definition, types, requirements, properties, veneer, Lumineers, bleaching materials",
+"k": "theoretical",
+"id": "2bcac4eece2d",
+"x": "b45bb3a33ab4"
+},
+{
+"w": "29",
+"t": "Implant materials",
+"k": "theoretical",
+"id": "30672a50aeff",
+"x": "3c6850e44c25"
+},
+{
+"w": "30",
+"t": "Maxillofacial materials",
+"k": "theoretical",
+"id": "2ba1c8fa50e4",
+"x": "33aed247faa4"
+}
+]
+},
+{
+"name": "General Physiology",
+"nameEn": "General Physiology",
+"code": "AHU16126",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "370c452f-cad7-5be5-8790-dd5bcba767e4",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmve5d0g82s8z&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Microscope",
+"k": "practical",
+"id": "0c9174949d5a",
+"x": "2cda13788836"
+},
+{
+"w": "1",
+"t": "Introduction to General Physiology",
+"k": "theoretical",
+"id": "7f933faa92f6",
+"x": "f1322cc0e858"
+},
+{
+"w": "2",
+"t": "Collection of Blood Samples",
+"k": "practical",
+"id": "eb58d940dad6",
+"x": "a61809aea566"
+},
+{
+"w": "2",
+"t": "Body Fluids",
+"k": "theoretical",
+"id": "f4855736798a",
+"x": "00ada4dc1832"
+},
+{
+"w": "3",
+"t": "Homeostasis",
+"k": "theoretical",
+"id": "6884835392f2",
+"x": "ed41f124f3cf"
+},
+{
+"w": "3",
+"t": "Blood Smears",
+"k": "practical",
+"id": "e78f0d4cf15e",
+"x": "1816b3b14b14"
+},
+{
+"w": "4",
+"t": "Functions of Saliva & Taste Sensation",
+"k": "practical",
+"id": "d6d177ecd531",
+"x": "f90e77ca11c8"
+},
+{
+"w": "4",
+"t": "ORAL CAVITY and Salivary Glands",
+"k": "theoretical",
+"id": "dbaaf20c2d6f",
+"x": "27cef042adbe"
+},
+{
+"w": "5",
+"t": "Salivary functions and Regulation of Salivary Secretion",
+"k": "theoretical",
+"id": "390f129287cf",
+"x": "e4e2367b264f"
+},
+{
+"w": "5",
+"t": "Stimulation and collection of salivary secretion",
+"k": "practical",
+"id": "d9e636137d38",
+"x": "2a3bff3cc803"
+},
+{
+"w": "6",
+"t": "Blood",
+"k": "theoretical",
+"id": "989efb10bd14",
+"x": "751cb89dae60"
+},
+{
+"w": "6",
+"t": "Separation of blood samples",
+"k": "practical",
+"id": "b234e4f2e1c2",
+"x": "fd1949c4ef7b"
+},
+{
+"w": "7",
+"t": "Differential WBCs",
+"k": "practical",
+"id": "2dfe08a826e0",
+"x": "0de36a89ce79"
+},
+{
+"w": "7",
+"t": "Mid Term",
+"k": "theoretical",
+"id": "6c0ec63f981b",
+"x": "656e7679e7ba"
+},
+{
+"w": "8",
+"t": "Total Count of WBCs",
+"k": "practical",
+"id": "8da666d87b7f",
+"x": "ec67f95beaee"
+},
+{
+"w": "8",
+"t": "White Blood Cells",
+"k": "theoretical",
+"id": "dc2fa2ff4c36",
+"x": "ae6acb7c2e01"
+},
+{
+"w": "9",
+"t": "Total Count of RBCs",
+"k": "practical",
+"id": "625ee0e3f9e2",
+"x": "818f7a68cd55"
+},
+{
+"w": "9",
+"t": "Hemoglobin",
+"k": "theoretical",
+"id": "839cac1a101d",
+"x": "ac240c9eb8de"
+},
+{
+"w": "10",
+"t": "Blood groups",
+"k": "practical",
+"id": "111d619ff41b",
+"x": "680eaa8dca00"
+},
+{
+"w": "10",
+"t": "Blood groups",
+"k": "theoretical",
+"id": "281ce43dabab",
+"x": "cab713e6262e"
+},
+{
+"w": "11",
+"t": "Estimation of Hemoglobin",
+"k": "practical",
+"id": "201d42b28495",
+"x": "6422a2df80c9"
+},
+{
+"w": "11",
+"t": "Hemostasis and blood coagulation",
+"k": "theoretical",
+"id": "d7418fbc3581",
+"x": "92ec481a0162"
+},
+{
+"w": "12",
+"t": "Bleeding and clotting time",
+"k": "practical",
+"id": "bbc8e8be49f5",
+"x": "f30f3c5babb7"
+},
+{
+"w": "12",
+"t": "Cardiovascular system: Blood vessels",
+"k": "theoretical",
+"id": "f57340b3e918",
+"x": "d7ead0d03d84"
+},
+{
+"w": "13",
+"t": "Cardiovascular system: Blood pressure",
+"k": "theoretical",
+"id": "276d1cbab674",
+"x": "49022229d9bf"
+},
+{
+"w": "13",
+"t": "Self-Monitoring of blood glucose test",
+"k": "practical",
+"id": "cbee1d1c6967",
+"x": "9a9580d59263"
+},
+{
+"w": "14",
+"t": "Cardiovascular system",
+"k": "theoretical",
+"id": "3f038efed710",
+"x": "192b3534e57f"
+},
+{
+"w": "14",
+"t": "Measurement of blood pressure &pulse rate",
+"k": "practical",
+"id": "633fb55d1c34",
+"x": "39bb9bbd3e63"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "77672a15522c",
+"x": "9f262b8ec1ea"
+},
+{
+"w": "15",
+"t": "Effect of exercise on blood pressure and respiratory rate",
+"k": "practical",
+"id": "a98318f7e9a9",
+"x": "e9293639d8c6"
+},
+{
+"w": "16",
+"t": "Respiratory system",
+"k": "theoretical",
+"id": "674a7356917d",
+"x": "d38879f9e017"
+},
+{
+"w": "16",
+"t": "Physiology of vision test",
+"k": "practical",
+"id": "b67dd8887c05",
+"x": "68e93c7b58d0"
+},
+{
+"w": "17",
+"t": "Physiology of hearing test",
+"k": "practical",
+"id": "6b2efd205f45",
+"x": "0ea587f705a5"
+},
+{
+"w": "17",
+"t": "Respiratory system: Lung volumes and capacities",
+"k": "theoretical",
+"id": "fe1c2bacfbd3",
+"x": "82a70ce741ed"
+},
+{
+"w": "18",
+"t": "SPECIAL SENSATION: Vision, Hearing, taste & smell",
+"k": "theoretical",
+"id": "4010956b1932",
+"x": "4efc82eeec1e"
+},
+{
+"w": "18",
+"t": "Physiology of Smell sensation",
+"k": "practical",
+"id": "711e8ad6d2ac",
+"x": "5d8bdcf14de4"
+},
+{
+"w": "19",
+"t": "Temperature of the Body",
+"k": "theoretical",
+"id": "6f38e68e54e6",
+"x": "ff3e780b4496"
+},
+{
+"w": "19",
+"t": "Measurement of body temperature",
+"k": "practical",
+"id": "c4a8cbd24e07",
+"x": "200966b8ca37"
+},
+{
+"w": "20",
+"t": "Urinary system",
+"k": "theoretical",
+"id": "3e651baf68cb",
+"x": "ea6ffa1f5a13"
+},
+{
+"w": "20",
+"t": "Thyroid function (Body mass index)",
+"k": "practical",
+"id": "9744af51d455",
+"x": "e0127bad0a4a"
+},
+{
+"w": "21",
+"t": "Urinary system: Urine formation",
+"k": "theoretical",
+"id": "0e6c52430ee4",
+"x": "a7df5d030c3e"
+},
+{
+"w": "22",
+"t": "Endocrine System",
+"k": "theoretical",
+"id": "e608bccf1686",
+"x": "161a4886acf5"
+},
+{
+"w": "23",
+"t": "Major Endocrine Glands",
+"k": "theoretical",
+"id": "e8e5f2db7c6b",
+"x": "d1976b766ede"
+},
+{
+"w": "24",
+"t": "Digestive system",
+"k": "theoretical",
+"id": "9585de6b38ce",
+"x": "72bde8349852"
+},
+{
+"w": "25",
+"t": "Digestive system",
+"k": "theoretical",
+"id": "5ea2c841109c",
+"x": "e949517739ec"
+},
+{
+"w": "26",
+"t": "Muscular system: Muscle structure",
+"k": "theoretical",
+"id": "cfecc415774f",
+"x": "f6bfdbe4bf09"
+},
+{
+"w": "27",
+"t": "Muscular system: Tone , contraction",
+"k": "theoretical",
+"id": "05d3546013a7",
+"x": "6cfb3dfabeac"
+},
+{
+"w": "28",
+"t": "Nervous System: Nerve impulse, synapses",
+"k": "theoretical",
+"id": "02bbba0c8a74",
+"x": "37b501a54f9a"
+},
+{
+"w": "29",
+"t": "reproductive system",
+"k": "theoretical",
+"id": "791b1c1fd575",
+"x": "ada56de9c264"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "71012060ee32",
+"x": "929c77a320db"
+}
+]
+},
+{
+"name": "Oral histology and Embryology",
+"nameEn": "Oral histology and Embryology",
+"code": "AHU16122",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "11cf0817-0f81-50a9-a64e-5b0f6936590c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvmeg0geicbb&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Embryogenesis first week",
+"k": "theoretical",
+"id": "801a6c132210",
+"x": "fae069c90f57"
+},
+{
+"w": "1",
+"t": "First,second and third week of development ovulation",
+"k": "practical",
+"id": "ace48b128c45",
+"x": "f49c682f07ed"
+},
+{
+"w": "2",
+"t": "Development of prechodral placate",
+"k": "practical",
+"id": "102aa3cb43ce",
+"x": "4f4556ddf9dc"
+},
+{
+"w": "2",
+"t": "Second week bilaminar germ layer",
+"k": "theoretical",
+"id": "5aa26826fecb",
+"x": "c118b9454ec1"
+},
+{
+"w": "3",
+"t": "Pharyngeal arch,pouch and cleft",
+"k": "practical",
+"id": "481b7919f8a1",
+"x": "ed17d18e4e7b"
+},
+{
+"w": "3",
+"t": "Third week triaminar",
+"k": "theoretical",
+"id": "eff98ee5e309",
+"x": "ef24bf5b3dbd"
+},
+{
+"w": "4",
+"t": "Development face,tongue and palate",
+"k": "practical",
+"id": "e632ddee8dff",
+"x": "26a453041349"
+},
+{
+"w": "4",
+"t": "Development of head and neck",
+"k": "theoretical",
+"id": "e879291b1c32",
+"x": "90d84a59ca40"
+},
+{
+"w": "5",
+"t": "Development of face anomalies",
+"k": "theoretical",
+"id": "4e4b656db688",
+"x": "99055a08107f"
+},
+{
+"w": "5",
+"t": "Slide preparation",
+"k": "practical",
+"id": "8c07ff7da097",
+"x": "deac47032725"
+},
+{
+"w": "6",
+"t": "Teeth development and growth",
+"k": "practical",
+"id": "a3e331e55d69",
+"x": "95cd4ecb002a"
+},
+{
+"w": "6",
+"t": "Development of tongue anomalies",
+"k": "theoretical",
+"id": "ba70a6153043",
+"x": "fea35d52d3fc"
+},
+{
+"w": "7",
+"t": "Dentinogenesis",
+"k": "practical",
+"id": "1810237ffd1c",
+"x": "07d2ffcb3eaf"
+},
+{
+"w": "7",
+"t": "Development of palate anomalies",
+"k": "theoretical",
+"id": "2f7661638dcc",
+"x": "7cc882e18500"
+},
+{
+"w": "8",
+"t": "Amelogenesis",
+"k": "practical",
+"id": "900677f75cea",
+"x": "e40f8d7bc9a5"
+},
+{
+"w": "8",
+"t": "Slide preparation",
+"k": "theoretical",
+"id": "dea2a684c4df",
+"x": "97e6d49416e9"
+},
+{
+"w": "9",
+"t": "Pulp development",
+"k": "practical",
+"id": "0943621d4466",
+"x": "2c1a019dd446"
+},
+{
+"w": "9",
+"t": "Tooth development",
+"k": "theoretical",
+"id": "b230db85c921",
+"x": "42738a312178"
+},
+{
+"w": "10",
+"t": "Root formation cementogenesis",
+"k": "practical",
+"id": "02a8cec72628",
+"x": "89ea99dab756"
+},
+{
+"w": "10",
+"t": "Dentinogenesis",
+"k": "theoretical",
+"id": "7f0622a53b0e",
+"x": "e57464f639cc"
+},
+{
+"w": "11",
+"t": "Amelogenesis",
+"k": "theoretical",
+"id": "69003c9c8d46",
+"x": "40811727fa17"
+},
+{
+"w": "11",
+"t": "Periodontium pdl",
+"k": "practical",
+"id": "8fc2fff7ad03",
+"x": "54251c596f40"
+},
+{
+"w": "12",
+"t": "Clinical consideration for dentin and enamel",
+"k": "theoretical",
+"id": "0517c8c02a3c",
+"x": "fcba1dc6a47a"
+},
+{
+"w": "12",
+"t": "Bone maxilla,mandible",
+"k": "practical",
+"id": "e85bc807b494",
+"x": "5ca98bb717ba"
+},
+{
+"w": "13",
+"t": "Oral mucosa types",
+"k": "practical",
+"id": "5fb015d4144b",
+"x": "0790c37f7e94"
+},
+{
+"w": "13",
+"t": "Dental pulp",
+"k": "theoretical",
+"id": "9249595d8e24",
+"x": "62a04206278f"
+},
+{
+"w": "14",
+"t": "Eruption and shedding of teeth",
+"k": "practical",
+"id": "3a67e5bb8c68",
+"x": "8fcb4c9087c4"
+},
+{
+"w": "14",
+"t": "Cementum and clinical consideration",
+"k": "theoretical",
+"id": "613f5f653589",
+"x": "3a9ccebadd8c"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "8aecad3453e3",
+"x": "da57a09e0c0b"
+},
+{
+"w": "15",
+"t": "T.M.j",
+"k": "practical",
+"id": "bd66c3ab1026",
+"x": "6e6f0893962c"
+},
+{
+"w": "16",
+"t": "Root formation and cementogenesis",
+"k": "theoretical",
+"id": "7c72317ca11c",
+"x": "c2aa5c9ba69e"
+},
+{
+"w": "16",
+"t": "Maxillary sinus",
+"k": "practical",
+"id": "ec2f91d955ba",
+"x": "44a8b7cfc341"
+},
+{
+"w": "17",
+"t": "Periodontal ligaments",
+"k": "theoretical",
+"id": "30051b2857c8",
+"x": "f818cc935ffb"
+},
+{
+"w": "17",
+"t": "Facial anomalies",
+"k": "practical",
+"id": "61cb07637dd7",
+"x": "8d73ea343ed1"
+},
+{
+"w": "18",
+"t": "Development of diagestive system",
+"k": "practical",
+"id": "044a0ef0bfd8",
+"x": "8d02da63c0a9"
+},
+{
+"w": "18",
+"t": "Principle fibers of pdl",
+"k": "theoretical",
+"id": "22d4b992686d",
+"x": "6b197a4e2721"
+},
+{
+"w": "19",
+"t": "Bone formation and resorption",
+"k": "practical",
+"id": "7057fec4dbcc",
+"x": "cbfb7b810ca8"
+},
+{
+"w": "19",
+"t": "Alveolar bone",
+"k": "theoretical",
+"id": "b3a72a2ab1e8",
+"x": "2eb869b591d5"
+},
+{
+"w": "20",
+"t": "Salivary glands and proteins",
+"k": "practical",
+"id": "0a0154bd38e4",
+"x": "ecd0cd195b80"
+},
+{
+"w": "20",
+"t": "Bone formation and resorption",
+"k": "theoretical",
+"id": "4b6d781b6ff1",
+"x": "5cbbf75b97ad"
+},
+{
+"w": "21",
+"t": "Oral mucosa and types",
+"k": "theoretical",
+"id": "f95094caf2a4",
+"x": "906bd594a725"
+},
+{
+"w": "22",
+"t": "Gingiva and D.G.j",
+"k": "theoretical",
+"id": "6f6eb7bcf9d4",
+"x": "449d3172b61f"
+},
+{
+"w": "23",
+"t": "Eruption and shedding of teeth",
+"k": "theoretical",
+"id": "59b4c96f05d5",
+"x": "83b01038e208"
+},
+{
+"w": "24",
+"t": "Salivary glands",
+"k": "theoretical",
+"id": "7504d0c8dbb4",
+"x": "d003fab695aa"
+},
+{
+"w": "25",
+"t": "T.M.j",
+"k": "theoretical",
+"id": "2041bd6f22e1",
+"x": "af1d7a30b00a"
+},
+{
+"w": "26",
+"t": "Disorders of T.M.j",
+"k": "theoretical",
+"id": "9ef15a50ec3a",
+"x": "982bcab9ca5e"
+},
+{
+"w": "27",
+"t": "Maxillary sinus",
+"k": "theoretical",
+"id": "e2e5ac8dcb31",
+"x": "16f65f1de571"
+},
+{
+"w": "28",
+"t": "Histochemistry",
+"k": "theoretical",
+"id": "2d63c85f0ece",
+"x": "edff5f1764dd"
+},
+{
+"w": "29",
+"t": "Age changes of soft and hard tissues",
+"k": "theoretical",
+"id": "c11141c2cb37",
+"x": "10bbe5792be6"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "1b3ec5ba45da",
+"x": "7ea21b26218e"
+}
+]
+},
+{
+"name": "Prosthodontics",
+"nameEn": "Prosthodontics",
+"code": "AHU16125",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "ebc39d82-ea7b-5115-b150-e6bd8e49815c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgy03v8j8c0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Anatomical landmarks upper",
+"k": "practical",
+"id": "0dc193a9bb58",
+"x": "1868fc616bab"
+},
+{
+"w": "1",
+"t": "Introduction: Complete denture, Objective of complete denture, General consideration in complete denture construction, Complete denture component parts",
+"k": "theoretical",
+"id": "670b7f640100",
+"x": "f1c8c31b02a1"
+},
+{
+"w": "2",
+"t": "Anatomical land marks: Anatomical landmarks, Maxillary arch anatomical landmarks, Supporting structures, Limiting structures, Relief areas",
+"k": "theoretical",
+"id": "0bf34ba6db6f",
+"x": "18af807a976a"
+},
+{
+"w": "2",
+"t": "Anatomical landmarks lower",
+"k": "practical",
+"id": "fb1027326e8e",
+"x": "488ec3f8a4a3"
+},
+{
+"w": "3",
+"t": "Pouring edentulous model",
+"k": "practical",
+"id": "641be8b3c881",
+"x": "ebc2aeb00ffc"
+},
+{
+"w": "3",
+"t": "Anatomical land marks: Anatomical landmarks, Mandibular arch anatomical landmarks, Supporting structures, Limiting structures, Relief areas",
+"k": "theoretical",
+"id": "af7a21171737",
+"x": "837e632aa44c"
+},
+{
+"w": "4",
+"t": "Primary impression",
+"k": "practical",
+"id": "8837f685fc10",
+"x": "9d84f1830070"
+},
+{
+"w": "4",
+"t": "Complete denture Impression: Impression tray - Definition, Parts of the impression tray, Types of trays, Stock tray – Definition, Types of stock trays, Factors effect in selection of stock tray",
+"k": "theoretical",
+"id": "e8de6491c57e",
+"x": "48e123881407"
+},
+{
+"w": "5",
+"t": "Complete denture Impression: Special tray, Advantages of special tray, Materials used for construction of special tray, Types of special tray Techniques or methods for construction of special tray, Criteria for special...",
+"k": "theoretical",
+"id": "9806b7d624af",
+"x": "986d8fc5dbc6"
+},
+{
+"w": "5",
+"t": "Pouring Primary impression",
+"k": "practical",
+"id": "a81039a8ee5a",
+"x": "81b671ede332"
+},
+{
+"w": "6",
+"t": "Special tray",
+"k": "practical",
+"id": "7493b6b54e5a",
+"x": "27c10d259462"
+},
+{
+"w": "6",
+"t": "Complete denture Impression: Dental impression - Definition, Complete denture impression - Definition, Objective of impression making, Primary impression - Definition, Materials used for making primary impression, ...",
+"k": "theoretical",
+"id": "ed2e3268a389",
+"x": "4ada20c8505b"
+},
+{
+"w": "7",
+"t": "Record base: Definition, Requirements of record base, Types of materials used in construction of record base",
+"k": "theoretical",
+"id": "66ed1590a8a2",
+"x": "dda27782d6b5"
+},
+{
+"w": "7",
+"t": "Final impression",
+"k": "practical",
+"id": "9ada38845292",
+"x": "e060dc725362"
+},
+{
+"w": "8",
+"t": "Record base and bite rim",
+"k": "practical",
+"id": "132a703292b5",
+"x": "c353872bda17"
+},
+{
+"w": "8",
+"t": "Occlusal rim: Definition, Requirements of occlusion rim, Materials used in construction of occlusion rim, Measurements of maxillary occlusion rim, Measurements of mandibular occlusion rim, Uses of occlusion rim, Occlusal...",
+"k": "theoretical",
+"id": "face1ed46263",
+"x": "3cc6eed4426c"
+},
+{
+"w": "9",
+"t": "Anatomy and physiology of temporomandibular joint: Definition, Ligaments, Muscles",
+"k": "theoretical",
+"id": "66ea72069278",
+"x": "3d8dea430958"
+},
+{
+"w": "9",
+"t": "Sealing and Mounting",
+"k": "practical",
+"id": "8698c3a8f27d",
+"x": "f19d2f4d72ad"
+},
+{
+"w": "10",
+"t": "Arrangement upper anterior teeth",
+"k": "practical",
+"id": "47e0eda4e160",
+"x": "5c7f2170d4d5"
+},
+{
+"w": "10",
+"t": "Anatomy and physiology of temporomandibular joint: Mandibular axes and mandibular movements, Knowledge of mandibular movements, Mandibular movements",
+"k": "theoretical",
+"id": "83cd177e512f",
+"x": "92743e44996c"
+},
+{
+"w": "11",
+"t": "Maxillomandibular relation ship: Types of jaw relation, Vertical jaw relation, Rest position, Inter – occlusal distance, Importance of vertical dimension, Increased vertical dimension, Decreased vertical dimension",
+"k": "theoretical",
+"id": "23b478a0fd3d",
+"x": "9ac491ec7159"
+},
+{
+"w": "11",
+"t": "Arrangement lower anterior teeth",
+"k": "practical",
+"id": "c8d78522def4",
+"x": "110e24e2d6b1"
+},
+{
+"w": "12",
+"t": "Arrangement upper posterior",
+"k": "practical",
+"id": "03ccd317592a",
+"x": "899842a68913"
+},
+{
+"w": "12",
+"t": "Methods of recording vertical relation: Method of recording rest vertical dimension, Method of recording occlusal vertical dimension, Pre – extraction records, Methods without pre – extraction record",
+"k": "theoretical",
+"id": "9b4dc751edcd",
+"x": "c9e3d3a480f3"
+},
+{
+"w": "13",
+"t": "Horizontal jaw relation: Centric jaw relation, Importance of centric jaw relation, Methods of recording jaw relation, Factors that complicates centric jaw relation, Methods of recording eccentric jaw relation",
+"k": "theoretical",
+"id": "5a5e608fbaf7",
+"x": "664ffdc2f7e4"
+},
+{
+"w": "13",
+"t": "Arrangement lower posterior",
+"k": "practical",
+"id": "c477a146a062",
+"x": "d749b74cfa87"
+},
+{
+"w": "14",
+"t": "Dental Articulators (Classification & Digital computerized articulator programming): Definition, Functions of articulator, Requirements of articulator, Types of articulators",
+"k": "theoretical",
+"id": "9c74db2ebb7b",
+"x": "f0cc3fe8b213"
+},
+{
+"w": "14",
+"t": "Festooning",
+"k": "practical",
+"id": "e34aaaf045a4",
+"x": "3a5bc2f932a2"
+},
+{
+"w": "15",
+"t": "Face bow: Definition, Parts of face – bow, Types of face – bow, Importance of face bow",
+"k": "theoretical",
+"id": "5e59e34d7b24",
+"x": "b68ee428f016"
+},
+{
+"w": "15",
+"t": "Flasking and Wax elimination",
+"k": "practical",
+"id": "7c53c9c10946",
+"x": "0b11c6e4fd8f"
+},
+{
+"w": "16",
+"t": "Mounting: Definition, Preparation of articulator, Preparation of the casts and mounting the upper cast on CL II articulator, Mounting the lower cast, Errors occurred during mounting",
+"k": "theoretical",
+"id": "78438effcb98",
+"x": "9fe967f86a4b"
+},
+{
+"w": "16",
+"t": "Packing",
+"k": "practical",
+"id": "ae023ea57567",
+"x": "228d9be66eb2"
+},
+{
+"w": "17",
+"t": "Curing",
+"k": "practical",
+"id": "02fe22bbf951",
+"x": "a609cf1989ec"
+},
+{
+"w": "17",
+"t": "Selection of artificial teeth: Selection of anterior teeth, The factors of shade selection, Size selection a. Length b. Width, Form selection, Materials of anterior teeth, Difference between acrylic and porcelain teeth",
+"k": "theoretical",
+"id": "4b30afc27f3e",
+"x": "99cdbb995147"
+},
+{
+"w": "18",
+"t": "Finishing",
+"k": "practical",
+"id": "5ab8c246324a",
+"x": "5fd9d64079e3"
+},
+{
+"w": "18",
+"t": "Selection of posterior teeth: Shade, Bucco-lingual width, Mesio-distal length, Occluso-gingitial height, Occlusal form, Advantages of casp form teeth, Advantages of non- cusp form teeth",
+"k": "theoretical",
+"id": "957f657a4c8f",
+"x": "557a1b53eaa2"
+},
+{
+"w": "19",
+"t": "Arrangement of artificial teeth: Guideline of artificial teeth arrangement, Arrangement of anterior teeth, Arrangement of upper anterior teeth",
+"k": "theoretical",
+"id": "e1edf1c28289",
+"x": "3a9d0a9231bc"
+},
+{
+"w": "19",
+"t": "Polishing",
+"k": "practical",
+"id": "f39eb3f618d6",
+"x": "142bcbc39662"
+},
+{
+"w": "20",
+"t": "Repair",
+"k": "practical",
+"id": "ccbcf9887bc7",
+"x": "e89084f1f107"
+},
+{
+"w": "20",
+"t": "Arrangement of posterior teeth: Curve of Spee, Compensatory curves, Arrangement of lower posterior teeth, Arrangement of upper posterior teeth, Common errors in arrangement of teeth",
+"k": "theoretical",
+"id": "fc2d146576fa",
+"x": "8f66d13b214f"
+},
+{
+"w": "21",
+"t": "Waxing, and Carving: Waxing, Definition, Requirements of waxing the polish surfaces, The procedure of waxing, Establishing the posterior palatal seal area, Procedure for carving of posterior palatal seal area, ...",
+"k": "theoretical",
+"id": "5b9195d863c1",
+"x": "17719bb1acd4"
+},
+{
+"w": "22",
+"t": "Complete denture occlusion: Occlusion of complete denture, Centric occlusion, Centric relation",
+"k": "theoretical",
+"id": "6b0fb898b170",
+"x": "9e2c9a3b8630"
+},
+{
+"w": "23",
+"t": "Complete denture occlusion: Eccentric occlusion, Concepts of complete denture occlusion, Try-in appointment",
+"k": "theoretical",
+"id": "3ae5bd8db048",
+"x": "c48dafd4c232"
+},
+{
+"w": "24",
+"t": "Processing of complete denture (Flasking): Flasking of the denture, Flasking techniques",
+"k": "theoretical",
+"id": "064cf8857cd5",
+"x": "0bb1c0b4f075"
+},
+{
+"w": "25",
+"t": "Occlusal correction: Causes of errors in occlusion, Selective grinding, Correction of occlusal errors, Disadvantages of intra – oral correction, Advantages of extra – oral correction, Rules for selective grinding",
+"k": "theoretical",
+"id": "89c6d7d39dfc",
+"x": "26d23d8a02a5"
+},
+{
+"w": "26",
+"t": "Finishing, and polishing of complete denture: Procedure of finishing, Grinding and cutting instruments, Polishing of complete denture, Principles of polishing, Procedures of polishing",
+"k": "theoretical",
+"id": "89c4aef791ea",
+"x": "38daeb74ce70"
+},
+{
+"w": "27",
+"t": "Repair of complete denture: Types of material used in repair, Causes of denture fracture, Types of repairs, Laboratory procedure for repairing fractured denture base",
+"k": "theoretical",
+"id": "af31a9f07c4a",
+"x": "72968ee85dcb"
+},
+{
+"w": "28",
+"t": "Repair of complete denture: Replacement of broken or missing tooth, Replacement of missing or lost part, Requirement of repair",
+"k": "theoretical",
+"id": "57d2231bc38b",
+"x": "dde298d76196"
+},
+{
+"w": "29",
+"t": "Relining and Rebasing: Indication for relining or rebasing, Relining, Contraindications of relining and rebasing, The impression techniques for relining and rebasing",
+"k": "theoretical",
+"id": "f472c9879dac",
+"x": "fc249e633212"
+},
+{
+"w": "30",
+"t": "Relining and Rebasing: Laboratory procedures for relining, Rebasing, The chair – side reline technique",
+"k": "theoretical",
+"id": "17ad289a9e8c",
+"x": "10f3b98ca99b"
+}
+]
+},
+{
+"name": "التشريح العام",
+"nameEn": "General Anatomy",
+"code": "AHU16127",
+"stage": "2",
+"semester": "",
+"system": "annual",
+"oid": "94d32b67-93a7-5bec-94eb-27790a850cb1",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuyex12ffb11&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Scalp",
+"k": "theoretical",
+"id": "c91d66cf49f4",
+"x": "02455f78ae77"
+},
+{
+"w": "1",
+"t": "Scalp",
+"k": "practical",
+"id": "ddc6748f5fc2",
+"x": "888fa6fb77f0"
+},
+{
+"w": "2",
+"t": "The orbital region",
+"k": "practical",
+"id": "2021de20f96b",
+"x": "483bed9fa431"
+},
+{
+"w": "2",
+"t": "Scalp",
+"k": "theoretical",
+"id": "6f2aceab9f80",
+"x": "d7fd1dea8b7f"
+},
+{
+"w": "3",
+"t": "The Nasal region",
+"k": "practical",
+"id": "d830b096e963",
+"x": "e86adb7d163e"
+},
+{
+"w": "3",
+"t": "The orbital region",
+"k": "theoretical",
+"id": "da42c1ca03ee",
+"x": "cccb430e1fbe"
+},
+{
+"w": "4",
+"t": "The orbital region",
+"k": "theoretical",
+"id": "ea4d94359fc5",
+"x": "86c5c566233a"
+},
+{
+"w": "4",
+"t": "Mandibular nerve",
+"k": "practical",
+"id": "f7c4dfa87dbc",
+"x": "8f50a307f6f6"
+},
+{
+"w": "5",
+"t": "The Nasal region",
+"k": "theoretical",
+"id": "035c2155617f",
+"x": "54064d94cd9b"
+},
+{
+"w": "5",
+"t": "Face",
+"k": "practical",
+"id": "d8299f39352c",
+"x": "e4ae8e8f3698"
+},
+{
+"w": "6",
+"t": "Oral cavity",
+"k": "practical",
+"id": "cbdb1e6baa69",
+"x": "0f901f75320f"
+},
+{
+"w": "6",
+"t": "Mandibular nerve",
+"k": "theoretical",
+"id": "e5b7c42ca491",
+"x": "0e6c06d2dac4"
+},
+{
+"w": "7",
+"t": "Tongue",
+"k": "practical",
+"id": "843129ae1988",
+"x": "b8194dc4e4e5"
+},
+{
+"w": "7",
+"t": "Face",
+"k": "theoretical",
+"id": "c9060efcd7c3",
+"x": "f82f0ac1956c"
+},
+{
+"w": "8",
+"t": "Face",
+"k": "theoretical",
+"id": "7450a1f816a8",
+"x": "81b010a7e295"
+},
+{
+"w": "8",
+"t": "Temporal region",
+"k": "practical",
+"id": "a983f46e0226",
+"x": "69f04e633ba6"
+},
+{
+"w": "9",
+"t": "Oral cavity",
+"k": "theoretical",
+"id": "76459a000d62",
+"x": "427d9ed79180"
+},
+{
+"w": "9",
+"t": "Parotid gland",
+"k": "practical",
+"id": "c9f70b6eed93",
+"x": "3bd7e42ac153"
+},
+{
+"w": "10",
+"t": "The Pterygopalatine fossa",
+"k": "practical",
+"id": "821274c201cd",
+"x": "a419ad5c7ace"
+},
+{
+"w": "10",
+"t": "Oral cavity",
+"k": "theoretical",
+"id": "de7db56bda7e",
+"x": "6293b5420d25"
+},
+{
+"w": "11",
+"t": "T.M.J",
+"k": "practical",
+"id": "6ccc6e3afabd",
+"x": "7917e5ad0e2a"
+},
+{
+"w": "11",
+"t": "Tongue",
+"k": "theoretical",
+"id": "8d7cc6346eb5",
+"x": "8fcd2481d4c5"
+},
+{
+"w": "12",
+"t": "The neck",
+"k": "practical",
+"id": "2887bfd1e35d",
+"x": "bbc22b34134e"
+},
+{
+"w": "12",
+"t": "Temporal region",
+"k": "theoretical",
+"id": "d85b838e070d",
+"x": "89ed4461ddc1"
+},
+{
+"w": "13",
+"t": "Triangles of the neck",
+"k": "practical",
+"id": "56b8f2568c4a",
+"x": "f4c0a4c3468a"
+},
+{
+"w": "13",
+"t": "Parotid gland",
+"k": "theoretical",
+"id": "d37df89f7391",
+"x": "c4e9881b89c9"
+},
+{
+"w": "14",
+"t": "Parotid gland",
+"k": "theoretical",
+"id": "8039ad548d60",
+"x": "0b221ea69131"
+},
+{
+"w": "14",
+"t": "Submandibular region",
+"k": "practical",
+"id": "bda5595a262b",
+"x": "c1d7ceac3116"
+},
+{
+"w": "15",
+"t": "Root of the neck",
+"k": "practical",
+"id": "8269a746dd6b",
+"x": "c1d218d975a4"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "c349fd97970b",
+"x": "1f380c5c219d"
+},
+{
+"w": "16",
+"t": "The Pterygopalatine fossa",
+"k": "theoretical",
+"id": "c2dbcbcac695",
+"x": "bdb1e1d3680a"
+},
+{
+"w": "16",
+"t": "Arteries of the neck",
+"k": "practical",
+"id": "e5628a4f6ca5",
+"x": "fd34b5c618e2"
+},
+{
+"w": "17",
+"t": "Brain",
+"k": "practical",
+"id": "232e44459426",
+"x": "d3fd1c8ebaf5"
+},
+{
+"w": "17",
+"t": "T.M.J",
+"k": "theoretical",
+"id": "2d6cb36fe35f",
+"x": "78d3884165bb"
+},
+{
+"w": "18",
+"t": "T.M.J",
+"k": "theoretical",
+"id": "1c45f44699a5",
+"x": "a0f6994a0007"
+},
+{
+"w": "18",
+"t": "Cranial nerves",
+"k": "practical",
+"id": "41e1c8e56aa0",
+"x": "bc8262429aa8"
+},
+{
+"w": "19",
+"t": "Pharynx",
+"k": "practical",
+"id": "22f299f55916",
+"x": "dfd96cf8219c"
+},
+{
+"w": "19",
+"t": "The neck",
+"k": "theoretical",
+"id": "73f1a2713a18",
+"x": "55b888f26924"
+},
+{
+"w": "20",
+"t": "The neck",
+"k": "theoretical",
+"id": "5e06c674d3c6",
+"x": "70d4db3b5771"
+},
+{
+"w": "20",
+"t": "Larynx",
+"k": "practical",
+"id": "9f98aed78821",
+"x": "9c578984f6b2"
+},
+{
+"w": "21",
+"t": "Triangles of the neck",
+"k": "theoretical",
+"id": "a346cf46e55d",
+"x": "924c80fea0b6"
+},
+{
+"w": "22",
+"t": "Triangles of the neck",
+"k": "theoretical",
+"id": "3bf77fedcd61",
+"x": "a4f82ed6287c"
+},
+{
+"w": "23",
+"t": "Submandibular region",
+"k": "theoretical",
+"id": "0a000bba40f6",
+"x": "19050e88257b"
+},
+{
+"w": "24",
+"t": "Root of the neck",
+"k": "theoretical",
+"id": "e34d632b52ff",
+"x": "ebf7b0bda905"
+},
+{
+"w": "25",
+"t": "Arteries of the neck",
+"k": "theoretical",
+"id": "e2aad770318e",
+"x": "0ea4a851732a"
+},
+{
+"w": "26",
+"t": "Brain",
+"k": "theoretical",
+"id": "b346419e5833",
+"x": "3d2760970130"
+},
+{
+"w": "27",
+"t": "Cranial nerves",
+"k": "theoretical",
+"id": "3a087b58c892",
+"x": "5474b057280f"
+},
+{
+"w": "28",
+"t": "Pharynx",
+"k": "theoretical",
+"id": "25a49f409b49",
+"x": "ddc8dbfa8b82"
+},
+{
+"w": "29",
+"t": "Larynx",
+"k": "theoretical",
+"id": "69b099e00243",
+"x": "25e319e25404"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "e96b0f3dd11d",
+"x": "5064cd4fb28f"
+}
+]
+},
+{
+"name": "Community Dentistry",
+"nameEn": "Community Dentistry",
+"code": "AHU16147",
+"stage": "3",
+"semester": "",
+"system": "annual",
+"oid": "f4cdecd9-374b-5d86-ba44-b8c8e8fb904f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvmg8er21pd0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Patients examinations and case sheet",
+"k": "practical",
+"id": "884e2ef50007",
+"x": "a6e33d3c7bd7"
+},
+{
+"w": "1",
+"t": "Dental public health",
+"k": "theoretical",
+"id": "b970f4449ec8",
+"x": "a3d8b9db59bd"
+},
+{
+"w": "2",
+"t": "Dental public health care",
+"k": "theoretical",
+"id": "10e1bb610b2d",
+"x": "3b6ccdb81e7f"
+},
+{
+"w": "2",
+"t": "Patients and operators positions in dentistry",
+"k": "practical",
+"id": "d73b3c61487d",
+"x": "262a2fe8ed57"
+},
+{
+"w": "3",
+"t": "Epidemiology",
+"k": "theoretical",
+"id": "62e765c34bf2",
+"x": "1d5bf8520691"
+},
+{
+"w": "3",
+"t": "Clinical examination",
+"k": "practical",
+"id": "8784892d396c",
+"x": "16cab6234831"
+},
+{
+"w": "4",
+"t": "Epidemiology studies",
+"k": "theoretical",
+"id": "76d2ab86ccce",
+"x": "1bca34346a9c"
+},
+{
+"w": "4",
+"t": "Basic teeth numbering",
+"k": "practical",
+"id": "e369c11055d5",
+"x": "91fbd9725098"
+},
+{
+"w": "5",
+"t": "Epidemiology of dental caries",
+"k": "theoretical",
+"id": "acb2cd199843",
+"x": "041c7a8abec6"
+},
+{
+"w": "5",
+"t": "Clinical examinations in dental clinics",
+"k": "practical",
+"id": "f2cdf43e6c81",
+"x": "1b8152c03739"
+},
+{
+"w": "6",
+"t": "Examinations of dental caries",
+"k": "practical",
+"id": "56f0b12ed5c8",
+"x": "9f50a279234e"
+},
+{
+"w": "6",
+"t": "Epidemiology of periodontal disease",
+"k": "theoretical",
+"id": "ff48f16bab02",
+"x": "e6b9a2f5b199"
+},
+{
+"w": "7",
+"t": "Dental caries indices",
+"k": "practical",
+"id": "0fde3ddcc079",
+"x": "bd67de27ab91"
+},
+{
+"w": "7",
+"t": "Epidemiology of oral cancer",
+"k": "theoretical",
+"id": "89370314f154",
+"x": "ab6298fc80db"
+},
+{
+"w": "8",
+"t": "Dental indices",
+"k": "theoretical",
+"id": "12310ee91af4",
+"x": "f0d73831adf7"
+},
+{
+"w": "8",
+"t": "Clinical examinations of oral health",
+"k": "practical",
+"id": "3bd44bf5d2f2",
+"x": "dd36b19e52dc"
+},
+{
+"w": "9",
+"t": "Indices for assessment of dental caries",
+"k": "theoretical",
+"id": "0466816c2d06",
+"x": "d9c7d1fb5c67"
+},
+{
+"w": "9",
+"t": "Primary teeth",
+"k": "practical",
+"id": "db89f1d6b288",
+"x": "ac465f6a922c"
+},
+{
+"w": "10",
+"t": "Clinical examination of primary teeth",
+"k": "practical",
+"id": "52ad26112b60",
+"x": "8e52cf715b1a"
+},
+{
+"w": "10",
+"t": "Indices for assessment of periodontal disease",
+"k": "theoretical",
+"id": "f4203bf9fcee",
+"x": "ea4d6ca775fb"
+},
+{
+"w": "11",
+"t": "Dental fluorosis",
+"k": "theoretical",
+"id": "3ce2ac855892",
+"x": "45651a570fe9"
+},
+{
+"w": "11",
+"t": "Prevention of dental caries in dental clinic",
+"k": "practical",
+"id": "ba832445832f",
+"x": "f3ee79a0361b"
+},
+{
+"w": "12",
+"t": "Biostatistics data",
+"k": "theoretical",
+"id": "636c5e1319aa",
+"x": "f2cf72edffa4"
+},
+{
+"w": "12",
+"t": "Prevention of dental caries byfissure sealanrs",
+"k": "practical",
+"id": "d93d1b8e49df",
+"x": "aa35275b21da"
+},
+{
+"w": "13",
+"t": "Data presentation",
+"k": "theoretical",
+"id": "92fa91c22e87",
+"x": "8f0b89424e19"
+},
+{
+"w": "13",
+"t": "Periodontal diseases",
+"k": "practical",
+"id": "eea4561c332d",
+"x": "288c316c2cd1"
+},
+{
+"w": "14",
+"t": "Index for gingitial diseases",
+"k": "practical",
+"id": "76c09ac18d34",
+"x": "fcd2eab63dad"
+},
+{
+"w": "14",
+"t": "Measure of central tendency and dispresion",
+"k": "theoretical",
+"id": "b7ce05405268",
+"x": "834176006a0a"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "772f4b0ef92a",
+"x": "af3913fdb0e8"
+},
+{
+"w": "15",
+"t": "Indices for plaque assessment",
+"k": "practical",
+"id": "af3bc8c1b014",
+"x": "441a510f64d5"
+},
+{
+"w": "16",
+"t": "Fluoridation as public health measure",
+"k": "theoretical",
+"id": "6f4c9c567642",
+"x": "b4350ff66c9b"
+},
+{
+"w": "16",
+"t": "Indices for calculus",
+"k": "practical",
+"id": "eb0907cc159a",
+"x": "f071944ac574"
+},
+{
+"w": "17",
+"t": "Fluoridation mechanism and effects",
+"k": "theoretical",
+"id": "069811d5fb2e",
+"x": "d806309b7334"
+},
+{
+"w": "17",
+"t": "Mixed dentition",
+"k": "practical",
+"id": "566e4cd4d544",
+"x": "d9d3812cc434"
+},
+{
+"w": "18",
+"t": "Measures prevalences of oral diseases",
+"k": "practical",
+"id": "11b772b4a312",
+"x": "ae5209bf23a0"
+},
+{
+"w": "18",
+"t": "Occupational hazards in dentistry",
+"k": "theoretical",
+"id": "ce59aa47ab29",
+"x": "db958a88261e"
+},
+{
+"w": "19",
+"t": "Environment and health environment",
+"k": "theoretical",
+"id": "344b42b0bb87",
+"x": "58836cf4a678"
+},
+{
+"w": "19",
+"t": "Preventions of periodontal diseases",
+"k": "practical",
+"id": "656b806c5e3f",
+"x": "e85590061c54"
+},
+{
+"w": "20",
+"t": "Effect of pollution on health",
+"k": "theoretical",
+"id": "2638d4a2bce4",
+"x": "936bed6113fd"
+},
+{
+"w": "20",
+"t": "Methods of teeth brushing",
+"k": "practical",
+"id": "548e8a0d97e9",
+"x": "4e17319e9eb7"
+},
+{
+"w": "21",
+"t": "School dental health",
+"k": "theoretical",
+"id": "b73cab60e581",
+"x": "99e0e66fc580"
+},
+{
+"w": "22",
+"t": "Treatment needs and demands needs",
+"k": "theoretical",
+"id": "9d7e112e3e5f",
+"x": "a1df19276186"
+},
+{
+"w": "23",
+"t": "Dental manpower",
+"k": "theoretical",
+"id": "886d04d80a19",
+"x": "488322d2f8ba"
+},
+{
+"w": "24",
+"t": "Ethics in dentistry",
+"k": "theoretical",
+"id": "55fd467611d3",
+"x": "e5a961497b7c"
+},
+{
+"w": "25",
+"t": "Oral health for special populations",
+"k": "theoretical",
+"id": "42d501730dc5",
+"x": "a5da1a716cf6"
+},
+{
+"w": "26",
+"t": "Forensic dentistry",
+"k": "theoretical",
+"id": "96edbfd4a2eb",
+"x": "57571a74b1dc"
+},
+{
+"w": "27",
+"t": "Dental auxiliary",
+"k": "theoretical",
+"id": "aaca5c482541",
+"x": "470177de6839"
+},
+{
+"w": "28",
+"t": "Primary health care",
+"k": "theoretical",
+"id": "1134a8e88e05",
+"x": "11ac6457dba5"
+},
+{
+"w": "29",
+"t": "Infection control and dental health education",
+"k": "theoretical",
+"id": "b9a28d1f8c1b",
+"x": "2a45d8ecac26"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "a4262ff6ad22",
+"x": "7e86c9760445"
+}
+]
+},
+{
+"name": "General Pathology",
+"nameEn": "General Pathology",
+"code": "AHU16149",
+"stage": "3",
+"semester": "",
+"system": "annual",
+"oid": "a82bebd8-52c7-508c-ad80-e0472f2dde10",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh20tsf2qe1&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to General Pathology and Laboratory Safety",
+"k": "practical",
+"id": "0d110cd8bf07",
+"x": "69e6cf9463f9"
+},
+{
+"w": "1",
+"t": "Fundamental concepts and principles related to the course.",
+"k": "theoretical",
+"id": "f62917bd3c87",
+"x": "3b853b008853"
+},
+{
+"w": "2",
+"t": "Basic biomedical sciences relevant to dental practice.",
+"k": "theoretical",
+"id": "bbc6294b21ff",
+"x": "7d0b97c1e4a1"
+},
+{
+"w": "2",
+"t": "Histopathological Techniques and Specimen Preparation",
+"k": "practical",
+"id": "e79082dacc15",
+"x": "db6c1ffe0b28"
+},
+{
+"w": "3",
+"t": "Normal Cells and Tissues Under the Microscope",
+"k": "practical",
+"id": "1ee2d8f350cf",
+"x": "e7a57d557a2a"
+},
+{
+"w": "3",
+"t": "Structure and function of oral tissues and dental structures.",
+"k": "theoretical",
+"id": "2b153bc18a63",
+"x": "cb6820605903"
+},
+{
+"w": "4",
+"t": "Common dental and oral health conditions.",
+"k": "theoretical",
+"id": "b32e7014a20e",
+"x": "cbfb9e6c5f57"
+},
+{
+"w": "4",
+"t": "Cellular Adaptations: Atrophy, Hypertrophy, Hyperplasia, and Metaplasia",
+"k": "practical",
+"id": "b7165ccc4152",
+"x": "c89efe288b74"
+},
+{
+"w": "5",
+"t": "Reversible and Irreversible Cell Injury",
+"k": "practical",
+"id": "2fb89504de8b",
+"x": "08f1c23a7083"
+},
+{
+"w": "5",
+"t": "Basic diagnostic methods and interpretation of findings.",
+"k": "theoretical",
+"id": "f060a1708caf",
+"x": "f21155c19650"
+},
+{
+"w": "6",
+"t": "Necrosis and Apoptosis",
+"k": "practical",
+"id": "21da2d8cd262",
+"x": "4bf19d899f4e"
+},
+{
+"w": "6",
+"t": "Practical and laboratory techniques relevant to dentistry.",
+"k": "theoretical",
+"id": "bbc29c791213",
+"x": "9e56c9f0759b"
+},
+{
+"w": "7",
+"t": "Acute Inflammation and Its Microscopic Features",
+"k": "practical",
+"id": "331970e086af",
+"x": "e73c9f73e5e8"
+},
+{
+"w": "7",
+"t": "Dental instruments, materials, and equipment.",
+"k": "theoretical",
+"id": "7f5bddfb2de9",
+"x": "a71353a33cd5"
+},
+{
+"w": "8",
+"t": "Chronic and Granulomatous Inflammation",
+"k": "practical",
+"id": "8879cdf7d595",
+"x": "4ec27faf4920"
+},
+{
+"w": "8",
+"t": "Infection control, sterilization, and laboratory safety.",
+"k": "theoretical",
+"id": "d14b111aff12",
+"x": "7b8c9f78ee0b"
+},
+{
+"w": "9",
+"t": "Tissue Repair and Wound Healing",
+"k": "practical",
+"id": "5bc40325afda",
+"x": "c6bcd5c17079"
+},
+{
+"w": "9",
+"t": "Clinical applications of theoretical knowledge.",
+"k": "theoretical",
+"id": "6f7eede45be0",
+"x": "6473187751e6"
+},
+{
+"w": "10",
+"t": "Professional ethics and patient safety.",
+"k": "theoretical",
+"id": "2662632e7ecd",
+"x": "530fa4fb0097"
+},
+{
+"w": "10",
+"t": "Edema, Congestion, and Hemorrhage",
+"k": "practical",
+"id": "536db6830b40",
+"x": "abd43985f44c"
+},
+{
+"w": "11",
+"t": "Thrombosis and Embolism",
+"k": "practical",
+"id": "6a008d596759",
+"x": "ee132a3ca2d8"
+},
+{
+"w": "11",
+"t": "Basic principles of oral anatomy and morphology.",
+"k": "theoretical",
+"id": "850fd95a9870",
+"x": "70ee8f7a3a10"
+},
+{
+"w": "12",
+"t": "Infarction and Shock",
+"k": "practical",
+"id": "a8d70cd60403",
+"x": "47b959777e09"
+},
+{
+"w": "12",
+"t": "Development and eruption of teeth.",
+"k": "theoretical",
+"id": "ce449c352fc3",
+"x": "27adffd255f2"
+},
+{
+"w": "13",
+"t": "Classification and properties of dental tissues.",
+"k": "theoretical",
+"id": "00c031649910",
+"x": "00a8a5bd6bad"
+},
+{
+"w": "13",
+"t": "Introduction to Neoplasia and Tumor Classification",
+"k": "practical",
+"id": "904e6b237800",
+"x": "e6bf49a455b7"
+},
+{
+"w": "14",
+"t": "Classification and properties of dental tissues.",
+"k": "theoretical",
+"id": "b11cb9389806",
+"x": "1472c56b034b"
+},
+{
+"w": "14",
+"t": "Benign and Malignant Tumors",
+"k": "practical",
+"id": "c8806f6ebe9e",
+"x": "627d5ea8ff61"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "58c789f83c3a",
+"x": "2485ff0e3f59"
+},
+{
+"w": "15",
+"t": "Histopathological Examination and Practical Revision",
+"k": "practical",
+"id": "e513ba31304a",
+"x": "a30ea5197ad8"
+},
+{
+"w": "16",
+"t": "Fatty Change and Intracellular Accumulations",
+"k": "practical",
+"id": "1125d5c78b45",
+"x": "66899d5146dc"
+},
+{
+"w": "16",
+"t": "Periodontal tissues and common periodontal diseases.",
+"k": "theoretical",
+"id": "727112669f83",
+"x": "7a6cddb3fd26"
+},
+{
+"w": "17",
+"t": "Principles of oral inflammation and tissue repair.",
+"k": "theoretical",
+"id": "7addbf4c0613",
+"x": "48b376cfe026"
+},
+{
+"w": "17",
+"t": "Pathological Calcification",
+"k": "practical",
+"id": "e3baf93b98f6",
+"x": "38286cf5885b"
+},
+{
+"w": "18",
+"t": "Laboratory Diagnosis of Inflammatory Disorders",
+"k": "practical",
+"id": "740a3faa30bb",
+"x": "b10b2c451c52"
+},
+{
+"w": "18",
+"t": "Basic immunology related to oral health.",
+"k": "theoretical",
+"id": "81f8c6cc6a0b",
+"x": "c4c906f7a3fe"
+},
+{
+"w": "19",
+"t": "Microscopic Features of Granulomas",
+"k": "practical",
+"id": "63e09b050cdc",
+"x": "02a20456a30c"
+},
+{
+"w": "19",
+"t": "Pharmacological principles relevant to dental treatment.",
+"k": "theoretical",
+"id": "b4ea815f4640",
+"x": "3a5adab12a9b"
+},
+{
+"w": "20",
+"t": "Practical Identification of Tumors and Histopathological Specimens",
+"k": "practical",
+"id": "4a7490af690f",
+"x": "12e740d4b461"
+},
+{
+"w": "20",
+"t": "Local anesthetics and their basic mechanisms of action.",
+"k": "theoretical",
+"id": "6ac56fca5706",
+"x": "f1662f997092"
+},
+{
+"w": "21",
+"t": "Dental materials: composition, properties, and applications.",
+"k": "theoretical",
+"id": "97adbc10e5f6",
+"x": "73dfc7a04d77"
+},
+{
+"w": "22",
+"t": "Principles of restorative dentistry.",
+"k": "theoretical",
+"id": "a2f4b324bc16",
+"x": "db1b345cf73e"
+},
+{
+"w": "23",
+"t": "Basic radiographic techniques and interpretation.",
+"k": "theoretical",
+"id": "407bf494ad2a",
+"x": "c7201785f6de"
+},
+{
+"w": "24",
+"t": "Oral pathology and recognition of common lesions.",
+"k": "theoretical",
+"id": "71a0c2c8275e",
+"x": "c8fd8fff7a27"
+},
+{
+"w": "25",
+"t": "Principles of pain assessment and management in dentistry.",
+"k": "theoretical",
+"id": "fb7cc6d8fe2f",
+"x": "fae60213998b"
+},
+{
+"w": "26",
+"t": "Medical history taking and identification of relevant risk factors.",
+"k": "theoretical",
+"id": "ae63e75a93c0",
+"x": "11f401ca74d3"
+},
+{
+"w": "27",
+"t": "Principles of cross-infection prevention in dental clinics.",
+"k": "theoretical",
+"id": "b3c1093cc707",
+"x": "a911d91f1945"
+},
+{
+"w": "28",
+"t": "Dental emergencies and basic emergency management principles.",
+"k": "theoretical",
+"id": "1ba5caf15f16",
+"x": "082a953b15b6"
+},
+{
+"w": "29",
+"t": "Oral health promotion and preventive dentistry.",
+"k": "theoretical",
+"id": "7e644421b0ba",
+"x": "03dfa7e15e07"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "f40d6041f624",
+"x": "b9c58fe00358"
+}
+]
+},
+{
+"name": "Pharmacology",
+"nameEn": "Pharmacology",
+"code": "AHU16142",
+"stage": "3",
+"semester": "",
+"system": "annual",
+"oid": "8d2f9dd1-2d11-5114-8bf8-ca92ffe2794c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvia5p4vid6e&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General Pharmacology concepts",
+"k": "theoretical",
+"id": "3f6d249a2f37",
+"x": "6be12979f446"
+},
+{
+"w": "1",
+"t": "Introduction to pharmacology",
+"k": "practical",
+"id": "9292adeacae1",
+"x": "b5a7a8d5ef5a"
+},
+{
+"w": "2",
+"t": "Routes of drug administration, Part 1",
+"k": "practical",
+"id": "ce7431bb6115",
+"x": "10da8073b5fd"
+},
+{
+"w": "2",
+"t": "Pharmacokinetics and pharmacodynamics",
+"k": "theoretical",
+"id": "dbff20a7f178",
+"x": "f95d1cf8eddb"
+},
+{
+"w": "3",
+"t": "Routes of drug administration, Part 2",
+"k": "practical",
+"id": "9f8c7dd13d4e",
+"x": "8eddc78e67d6"
+},
+{
+"w": "3",
+"t": "Autonomic nervous system, including cholinergic agonists and antagonists",
+"k": "theoretical",
+"id": "d7372fd3ac21",
+"x": "6a8a1c57d5bf"
+},
+{
+"w": "4",
+"t": "Adrenergic agonists and antagonists",
+"k": "theoretical",
+"id": "a4753a88451c",
+"x": "ec848aed28f1"
+},
+{
+"w": "4",
+"t": "Clinical parameters in drug pharmacokinetics, Part 1",
+"k": "practical",
+"id": "a61871408ef6",
+"x": "5bdbe6915b8c"
+},
+{
+"w": "5",
+"t": "Clinical parameters in drug pharmacokinetics, Part 2",
+"k": "practical",
+"id": "7231390ded84",
+"x": "7ed224a587bb"
+},
+{
+"w": "5",
+"t": "Antihypertensive drugs",
+"k": "theoretical",
+"id": "d6ef242c8151",
+"x": "2fb91b41e559"
+},
+{
+"w": "6",
+"t": "Demonstration of common dosage forms used in clinical practice",
+"k": "practical",
+"id": "6a680f09666a",
+"x": "b2a4691cb64d"
+},
+{
+"w": "6",
+"t": "Management of angina and heart failure",
+"k": "theoretical",
+"id": "e5a41853a2c4",
+"x": "93fd02d14ecf"
+},
+{
+"w": "7",
+"t": "Effects of drugs on human blood pressure, beta-blocker",
+"k": "practical",
+"id": "030408032495",
+"x": "050c35071bde"
+},
+{
+"w": "7",
+"t": "Management of arrhythmias",
+"k": "theoretical",
+"id": "bbe9f90b7537",
+"x": "63d30a0eec7b"
+},
+{
+"w": "8",
+"t": "Anticoagulants, antiplatelet drugs, and antihyperlipidemic drugs",
+"k": "theoretical",
+"id": "bc1817364c73",
+"x": "cf1a40c0e562"
+},
+{
+"w": "8",
+"t": "Effects of drugs and light on eyes",
+"k": "practical",
+"id": "f18ddb5d1bfc",
+"x": "cc8e4d200986"
+},
+{
+"w": "9",
+"t": "Local hemostatic agents in dentistry",
+"k": "theoretical",
+"id": "455e9cd131b4",
+"x": "d8ea24e10873"
+},
+{
+"w": "9",
+"t": "Effects of parasympathomimetic drugs on glandular secretions",
+"k": "practical",
+"id": "df832e2dc12c",
+"x": "6dba4e92c71f"
+},
+{
+"w": "10",
+"t": "Introduction to CNS pharmacology, sedatives, hypnotics, and antiseizure drugs",
+"k": "theoretical",
+"id": "350620145b7e",
+"x": "4dfb30290f5e"
+},
+{
+"w": "10",
+"t": "Responses of human skin to histamine and adrenaline",
+"k": "practical",
+"id": "dfb22b76c704",
+"x": "c14a4b2739f3"
+},
+{
+"w": "11",
+"t": "Evaluation of analgesics",
+"k": "practical",
+"id": "a84b04f3552f",
+"x": "3aee8aed4d31"
+},
+{
+"w": "11",
+"t": "Antipsychotic and antidepressant drugs",
+"k": "theoretical",
+"id": "fc6c4d1a1dd0",
+"x": "6f12bd675fd5"
+},
+{
+"w": "12",
+"t": "Local and general anesthetics",
+"k": "theoretical",
+"id": "6d8984192477",
+"x": "6a3b29d47c46"
+},
+{
+"w": "12",
+"t": "Evaluation of opioid analgesics",
+"k": "practical",
+"id": "e3fbdf3be4eb",
+"x": "d6fcdcbc9618"
+},
+{
+"w": "13",
+"t": "Drugs of abuse and opioid analgesics",
+"k": "theoretical",
+"id": "2cd8a12b18ba",
+"x": "c84516ee77d3"
+},
+{
+"w": "13",
+"t": "Effects of drugs on human blood pressure, nitrate effects on human volunteer",
+"k": "practical",
+"id": "b9444e3bd15f",
+"x": "ebb381dbb64c"
+},
+{
+"w": "14",
+"t": "Management of diabetes mellitus",
+"k": "theoretical",
+"id": "338b8a74203c",
+"x": "e5794a256c83"
+},
+{
+"w": "14",
+"t": "Local anaesthesia",
+"k": "practical",
+"id": "efde3852cc0f",
+"x": "222d3b6cb848"
+},
+{
+"w": "15",
+"t": "General anaesthesia",
+"k": "practical",
+"id": "6a6c21e3cb1c",
+"x": "a4edb79c338e"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "9bfa94f72cc3",
+"x": "10525891c030"
+},
+{
+"w": "16",
+"t": "Drugs affecting the gastrointestinal tract",
+"k": "theoretical",
+"id": "82574fd3bf0c",
+"x": "3f5bb9c41e69"
+},
+{
+"w": "16",
+"t": "Prescription writing",
+"k": "practical",
+"id": "d16beafa4271",
+"x": "9e52576658cd"
+},
+{
+"w": "17",
+"t": "Drugs acting on the respiratory system, including antihistamines and corticosteroids",
+"k": "theoretical",
+"id": "590a3543b9db",
+"x": "b1b1804c85f1"
+},
+{
+"w": "17",
+"t": "Oral conditions and their treatment",
+"k": "practical",
+"id": "d8cc49a4350c",
+"x": "00b50145b7dc"
+},
+{
+"w": "18",
+"t": "Non-steroidal anti-inflammatory drugs (NSAIDs), Part 1",
+"k": "theoretical",
+"id": "414efd4b6f6b",
+"x": "c9d192c27d10"
+},
+{
+"w": "18",
+"t": "Orodental preparations, Parts 1 and 2",
+"k": "practical",
+"id": "febf726e4219",
+"x": "fe13a7ad8b0e"
+},
+{
+"w": "19",
+"t": "Dental health and prevention of endocarditis",
+"k": "practical",
+"id": "928743beb5e8",
+"x": "8e690bc0693b"
+},
+{
+"w": "19",
+"t": "NSAIDs, Part 2, and steroids in dentistry",
+"k": "theoretical",
+"id": "9fed290cb38f",
+"x": "cbf26f07b5bf"
+},
+{
+"w": "20",
+"t": "Final assessment",
+"k": "practical",
+"id": "34e479929695",
+"x": "34dc496d01ce"
+},
+{
+"w": "20",
+"t": "Chemotherapeutic drugs and principles of antimicrobial therapy",
+"k": "theoretical",
+"id": "9241842070aa",
+"x": "ce4fcb57bba1"
+},
+{
+"w": "21",
+"t": "Cell wall inhibitors, Part 1",
+"k": "theoretical",
+"id": "12157b8b7a43",
+"x": "d9f17db112fd"
+},
+{
+"w": "22",
+"t": "Cell wall inhibitors, Part 2",
+"k": "theoretical",
+"id": "b1865532c865",
+"x": "f6d15c2885cb"
+},
+{
+"w": "23",
+"t": "Protein synthesis inhibitors",
+"k": "theoretical",
+"id": "9b2e7c11fb57",
+"x": "2dc9badeb639"
+},
+{
+"w": "24",
+"t": "Quinolones, folic acid antagonists, and antimycobacterial drugs",
+"k": "theoretical",
+"id": "703fa4daa574",
+"x": "7be44ce7f431"
+},
+{
+"w": "25",
+"t": "Antifungal, antiviral, and antiprotozoal drugs",
+"k": "theoretical",
+"id": "3922062af236",
+"x": "b6a6e4063690"
+},
+{
+"w": "26",
+"t": "Sex hormones and contraceptives",
+"k": "theoretical",
+"id": "cbda4906c86e",
+"x": "25a77c007cea"
+},
+{
+"w": "27",
+"t": "Thyroid hormones and antithyroid drugs",
+"k": "theoretical",
+"id": "07b5a02d567d",
+"x": "1a38b3ddf0ee"
+},
+{
+"w": "28",
+"t": "Anticancer drugs",
+"k": "theoretical",
+"id": "eb11d7b50d39",
+"x": "3b0f66a3ce69"
+},
+{
+"w": "29",
+"t": "Dental pharmacology, including drugs and chemicals used in the dental clinic,Anticaries drugs and drugs used in dental plaque prevention",
+"k": "theoretical",
+"id": "b24fef2ab80a",
+"x": "57f02b1852f1"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "6730b62af8c4",
+"x": "7378813e0b64"
+}
+]
+},
+{
 "name": "Preclinical Fixed Prosthodontics",
 "nameEn": "Preclinical Fixed Prosthodontics",
 "code": "AHU16145",
@@ -369,6 +5829,2190 @@
 "k": "theoretical",
 "id": "3c9784672e0f",
 "x": "ff15439d2cdd"
+}
+]
+},
+{
+"name": "Preclinical Operative Dentistry",
+"nameEn": "Preclinical Operative Dentistry",
+"code": "AHU16144",
+"stage": "3",
+"semester": "",
+"system": "annual",
+"oid": "cbdc3ccb-66ec-58a1-834e-cdf61d56a3aa",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgmb5u7xksz&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to the Phantom Lab and working position",
+"k": "practical",
+"id": "92723fdfed0e",
+"x": "65bcd41cf978"
+},
+{
+"w": "1",
+"t": "Introduction to Operative Dentistry",
+"k": "theoretical",
+"id": "c0dce176ca32",
+"x": "4225ea477bba"
+},
+{
+"w": "2",
+"t": "Dental Caries",
+"k": "theoretical",
+"id": "3538bca09234",
+"x": "be5f44dad775"
+},
+{
+"w": "2",
+"t": "DEMO of hand and drilling instruments",
+"k": "practical",
+"id": "d6c4ac9a9c55",
+"x": "b2558a55c398"
+},
+{
+"w": "3",
+"t": "Instruments",
+"k": "theoretical",
+"id": "38478c4fd096",
+"x": "162521aea482"
+},
+{
+"w": "3",
+"t": "DEMO of CL I cavity preparations of buccal pit on lower 6 and palatal pit on upper 2",
+"k": "practical",
+"id": "cfae5288c5f1",
+"x": "ffc2980c86a4"
+},
+{
+"w": "4",
+"t": "Cavity Preparation",
+"k": "theoretical",
+"id": "9ada6f1b9ae2",
+"x": "671e27aaffc4"
+},
+{
+"w": "4",
+"t": "Exercise and Evaluation of CL I cavity preparations of the buccal pit on the lower 6 and the palatal pit on the upper 2",
+"k": "practical",
+"id": "ad7016f86973",
+"x": "68bd5099b446"
+},
+{
+"w": "5",
+"t": "DEMO of CL I cavity preparations for the lower 5 and 2 CL 1 on the lower 4",
+"k": "practical",
+"id": "3725c05c099a",
+"x": "68ad8eefc236"
+},
+{
+"w": "5",
+"t": "Cavity Preparation",
+"k": "theoretical",
+"id": "828b5b0944be",
+"x": "5e5b804b5531"
+},
+{
+"w": "6",
+"t": "Exercise of CL I cavity preparations for the lower 5 and 2 CL 1 on the lower 4",
+"k": "practical",
+"id": "1539582fd9b0",
+"x": "88a7dd1697a8"
+},
+{
+"w": "6",
+"t": "Cavity Preparation",
+"k": "theoretical",
+"id": "4cd6ccdb62c4",
+"x": "8763f66c42c5"
+},
+{
+"w": "7",
+"t": "DEMO of 2 CL I cavity preparations + P extension on the upper 6",
+"k": "practical",
+"id": "9211b413cc5e",
+"x": "1e4c0718e01e"
+},
+{
+"w": "7",
+"t": "Cavity Preparation",
+"k": "theoretical",
+"id": "9e51747f54cc",
+"x": "fe05eb303d33"
+},
+{
+"w": "8",
+"t": "Exercise and evaluation of 2 CL I cavity preparations + P extension on the upper 6",
+"k": "practical",
+"id": "21201bc9dabd",
+"x": "c785dc3efeed"
+},
+{
+"w": "8",
+"t": "Cavity Preparation",
+"k": "theoretical",
+"id": "ae8db50ef6c9",
+"x": "b0a5d6ea586e"
+},
+{
+"w": "9",
+"t": "DEMO of CL II M and D only cavity preparations on the lower 6",
+"k": "practical",
+"id": "090ca7076dfc",
+"x": "63fa1a1141ec"
+},
+{
+"w": "9",
+"t": "Tooth colored restorations",
+"k": "theoretical",
+"id": "de49658aa6c6",
+"x": "3891c540f82f"
+},
+{
+"w": "10",
+"t": "Dental composite resins",
+"k": "theoretical",
+"id": "cf56416b3abf",
+"x": "a054dc9146b5"
+},
+{
+"w": "10",
+"t": "Exercise and evaluation of CL II M and D only cavity preparations on the lower 6",
+"k": "practical",
+"id": "e356e64c56bc",
+"x": "d8cb14d22ed8"
+},
+{
+"w": "11",
+"t": "DEMO of CL II MO cavity preparations + palatal extension on the upper 6",
+"k": "practical",
+"id": "32db846a114a",
+"x": "3c43fffcabea"
+},
+{
+"w": "11",
+"t": "Adhesive systems",
+"k": "theoretical",
+"id": "c421efb53819",
+"x": "7d356b4fb821"
+},
+{
+"w": "12",
+"t": "Rubber Dam",
+"k": "theoretical",
+"id": "b58284da430e",
+"x": "0e20f901109c"
+},
+{
+"w": "12",
+"t": "Exercise and evaluation of CL II MO cavity preparations + palatal extension on the upper 6.",
+"k": "practical",
+"id": "fc4d1057dd00",
+"x": "7c7a9dee3ee4"
+},
+{
+"w": "13",
+"t": "DEMO and exercise of CL I composite filling of the lower 4",
+"k": "practical",
+"id": "7b932a2e8e9f",
+"x": "8d419e8a0216"
+},
+{
+"w": "13",
+"t": "Direct composite resin",
+"k": "theoretical",
+"id": "efe7cac907d8",
+"x": "9317626dda04"
+},
+{
+"w": "14",
+"t": "DEMO and exercise of Composite restoration of lower 5 (DO cavity)",
+"k": "practical",
+"id": "94fd738699c2",
+"x": "2f333b0c7e79"
+},
+{
+"w": "14",
+"t": "Direct composite resin",
+"k": "theoretical",
+"id": "f76ec7ee1191",
+"x": "199f4d295954"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "21e549c20a73",
+"x": "37522cc09045"
+},
+{
+"w": "15",
+"t": "DEMO and exercise of Composite restoration of the lower 6",
+"k": "practical",
+"id": "d2520433acac",
+"x": "1111e277135b"
+},
+{
+"w": "16",
+"t": "DEMO and exercise of Composite restoration of the upper 6",
+"k": "practical",
+"id": "11e97cfa1f1d",
+"x": "2b43c3908998"
+},
+{
+"w": "16",
+"t": "Complex composite restoration",
+"k": "theoretical",
+"id": "fb6e8da298fc",
+"x": "77a4d6d5e782"
+},
+{
+"w": "17",
+"t": "Complex composite restoration",
+"k": "theoretical",
+"id": "562fe377ee1c",
+"x": "11a53437aeed"
+},
+{
+"w": "17",
+"t": "CL V cavity preparation of lower 3 + Glass ionomer restoration",
+"k": "practical",
+"id": "bd864bbb784f",
+"x": "1a315497633d"
+},
+{
+"w": "18",
+"t": "Direct composite veneers",
+"k": "theoretical",
+"id": "1f6e3d4e8c30",
+"x": "176fbdb3578e"
+},
+{
+"w": "18",
+"t": "DEMO and Exercise on Rubber Dam Applications",
+"k": "practical",
+"id": "ff99a2c26c95",
+"x": "4ad69751c3c6"
+},
+{
+"w": "19",
+"t": "DEMO of cavity liners and base material",
+"k": "practical",
+"id": "340431565d7a",
+"x": "4624fa933299"
+},
+{
+"w": "19",
+"t": "Direct composite veneers",
+"k": "theoretical",
+"id": "a38458c9388f",
+"x": "6c2bce4f77f3"
+},
+{
+"w": "20",
+"t": "Color Matching and Composite Shade Selection",
+"k": "theoretical",
+"id": "1e4c2b4d0901",
+"x": "f998fd217075"
+},
+{
+"w": "20",
+"t": "Final practical examination CL II MO cavity preparation + composite restoration on lower 6",
+"k": "practical",
+"id": "d18706cbd184",
+"x": "93ad0ae10096"
+},
+{
+"w": "21",
+"t": "Light Curing",
+"k": "theoretical",
+"id": "d6fed682114c",
+"x": "626194a548a3"
+},
+{
+"w": "22",
+"t": "Glass Ionomer restorations",
+"k": "theoretical",
+"id": "f0b843ae11b3",
+"x": "5d899f7aec78"
+},
+{
+"w": "23",
+"t": "Failures in composite restoration",
+"k": "theoretical",
+"id": "4cfc3ffa6d36",
+"x": "d8a3a62bd91f"
+},
+{
+"w": "24",
+"t": "Remineralization and resin infiltration techniques",
+"k": "theoretical",
+"id": "38e9bf699c53",
+"x": "b8696b316fac"
+},
+{
+"w": "25",
+"t": "Amalgam Restorations",
+"k": "theoretical",
+"id": "c9abbe8af242",
+"x": "4f07abe7f770"
+},
+{
+"w": "26",
+"t": "Remotial of amalgam",
+"k": "theoretical",
+"id": "7f4a15a324aa",
+"x": "cd1e3665b76d"
+},
+{
+"w": "27",
+"t": "Pulp protection",
+"k": "theoretical",
+"id": "430ba87e7930",
+"x": "b02255b14869"
+},
+{
+"w": "28",
+"t": "Liners and base materials",
+"k": "theoretical",
+"id": "14789fb77107",
+"x": "7ca98dd9deee"
+},
+{
+"w": "29",
+"t": "Sterilization of operative instruments",
+"k": "theoretical",
+"id": "9bef4211dd97",
+"x": "15a78530b4cd"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "796c2afe8931",
+"x": "cc4356fd716c"
+}
+]
+},
+{
+"name": "Prosthodontics",
+"nameEn": "Prosthodontics",
+"code": "AHU16150",
+"stage": "3",
+"semester": "",
+"system": "annual",
+"oid": "0ea0bb01-9f39-503b-b835-ba18ef9203c6",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh0u0xco3gs&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Removable Partial Dentures: Partial dentures, Removable partial denture (RPD), Objectives for RPD construction, Causes of teeth loss, Indications of removable partial dentures, Fixed partial denture, ...",
+"k": "theoretical",
+"id": "900081d5dfd8",
+"x": "4765920b8f82"
+},
+{
+"w": "1",
+"t": "Introduction to Removable Partial Dentures",
+"k": "practical",
+"id": "a177413c7fd6",
+"x": "a44e46f88841"
+},
+{
+"w": "2",
+"t": "Classification of Partially Edentulous Arches: Need for classification., Requirements of an acceptable method of classification, Removable partial dentures may be classified according to the type of support, Removable...",
+"k": "theoretical",
+"id": "444ad71a427c",
+"x": "02bae3a79aa6"
+},
+{
+"w": "2",
+"t": "Kennedy Classification",
+"k": "practical",
+"id": "8903c945b5a6",
+"x": "fdf0540ed548"
+},
+{
+"w": "3",
+"t": "Cast Trimming",
+"k": "practical",
+"id": "015b097696cf",
+"x": "b8d29e8a6309"
+},
+{
+"w": "3",
+"t": "Surveying: The ideal requirements for successful removable partial denture, Purposes (Objective) of Surveying the Diagnostic Cast, Advantages of single path of placement (insertion), Guiding planes, Dental surveyor, ...",
+"k": "theoretical",
+"id": "149f91ff8730",
+"x": "ee02dc934bf3"
+},
+{
+"w": "4",
+"t": "Surveying (continue): Principles of surveying, Types of undercuts established by surveying, Factors that determine and affect the path of placement (insertion) and remotial of the RPD Rules of surveying-",
+"k": "theoretical",
+"id": "7688cf7ea266",
+"x": "2b689fb95d3c"
+},
+{
+"w": "4",
+"t": "Surveying",
+"k": "practical",
+"id": "c32904e20bcb",
+"x": "6e5a8eb506f3"
+},
+{
+"w": "5",
+"t": "Component Parts of a Removable Partial Denture: Main components of RPD, Major connectors, Requirements of major connectors, Guidelines for design and location of major connectors, Characteristics of major connectors",
+"k": "theoretical",
+"id": "61db1b263937",
+"x": "9aa2ffe26d56"
+},
+{
+"w": "5",
+"t": "Wire Bending",
+"k": "practical",
+"id": "791dde985751",
+"x": "1284c66721a2"
+},
+{
+"w": "6",
+"t": "Acrylic Removable Partial Denture Design",
+"k": "practical",
+"id": "7329c4ee763e",
+"x": "213fa9ce48c3"
+},
+{
+"w": "6",
+"t": "Maxillary Major Connectors: Special Structural Requirements for Maxillary Major Connectors, Types of Maxillary Major Connector, Single palatal bar, Single palatal strap, Anterior-posterior palatal bars, Combination...",
+"k": "theoretical",
+"id": "e8a43a420634",
+"x": "226b8394e076"
+},
+{
+"w": "7",
+"t": "Mandibular Major Connectors: Special structural requirements, Types of mandibular major connectors, Lingual bar, Methods that may be used to determine the relative height of the floor of the mouth, Lingual plate...",
+"k": "theoretical",
+"id": "ada5687db69f",
+"x": "ad739b714803"
+},
+{
+"w": "7",
+"t": "Acrylic Removable Partial Denture Laboratory Procedures",
+"k": "practical",
+"id": "d29672516b5c",
+"x": "6e0fdbeee19c"
+},
+{
+"w": "8",
+"t": "Flexible Partial Denture Design",
+"k": "practical",
+"id": "187a92144f67",
+"x": "e234835a8a19"
+},
+{
+"w": "8",
+"t": "Minor Connectors: Definition, Functions, Form & location, Basic types of minor connectors, Tissue stops, Finishing lines, Reaction of Tissue to Metallic Coverage",
+"k": "theoretical",
+"id": "dbf10bb53004",
+"x": "c07d4629ae8b"
+},
+{
+"w": "9",
+"t": "Flexible Partial Denture Laboratory Procedures",
+"k": "practical",
+"id": "a0da12bb2aa0",
+"x": "65bff600e68d"
+},
+{
+"w": "9",
+"t": "Rests and Rest Seats: The purposes of the rest in general, Occlusal Rest, Extended Occlusal Rest, Interproximal Occlusal Rest, Internal Occlusal Rests, Occlusal Rest Seat Preparation, Occlusal Rests on Amalgam...",
+"k": "theoretical",
+"id": "fed4850afed6",
+"x": "5f72179f148c"
+},
+{
+"w": "10",
+"t": "Principles of 2D Design for the Removable Partial Dentures",
+"k": "practical",
+"id": "aba347d35ce8",
+"x": "0a5c9a899963"
+},
+{
+"w": "10",
+"t": "Retention and Removable Partial Denture Retainers: Direct retainers, Indirect retainers, The extra coronal retainer Clasp type: Component parts, Function, and position of clasp assembly parts, Factors affecting the...",
+"k": "theoretical",
+"id": "e31910d652b7",
+"x": "f7cdb84cad41"
+},
+{
+"w": "11",
+"t": "Principles of Drawing 2D Design for the Removable Partial Dentures",
+"k": "practical",
+"id": "63a5add7a770",
+"x": "854d33e5681f"
+},
+{
+"w": "11",
+"t": "Extra Coronal Direct Retainers (Types of clasp assemblies): Clasps designed without movement accommodation., Circumferential (Circle or Akers) clasp, Ring-type clasp, Embrasure (double Akers) clasp, Back action clasp, ...",
+"k": "theoretical",
+"id": "7670380a1c40",
+"x": "600ae1c68827"
+},
+{
+"w": "12",
+"t": "Intracoronal Direct Retainers (Internal Attachments, Precision Attachments: Internal attachments, Precision Attachments, Some indications for precision attachments, Some of the contraindications for precision attachments, ...",
+"k": "theoretical",
+"id": "6a1d4a9d06b1",
+"x": "958396c58381"
+},
+{
+"w": "12",
+"t": "2D Design for Mandibular & Maxillary Arches (Kennedy Class I & II)",
+"k": "practical",
+"id": "769d12ff6628",
+"x": "37dca12acab1"
+},
+{
+"w": "13",
+"t": "Stress-Breakers (Stress Equalizers): Stress breakers, Types of stress breakers",
+"k": "theoretical",
+"id": "72bd6d01e9f6",
+"x": "17462472dcac"
+},
+{
+"w": "13",
+"t": "2D Design for Mandibular & Maxillary Arches (Kennedy Class III & IV)",
+"k": "practical",
+"id": "f34300b66cd9",
+"x": "4760c085fc9a"
+},
+{
+"w": "14",
+"t": "Indirect Retainers: The main factors influencing the effectiveness of an indirect retainer, The auxiliary functions of indirect retainers, Forms of Indirect Retainers",
+"k": "theoretical",
+"id": "1a711f5c3a77",
+"x": "4b8e302c8982"
+},
+{
+"w": "14",
+"t": "Drawing Removable Partial Denture 3D Design & CAD/CAM",
+"k": "practical",
+"id": "c962553e6815",
+"x": "914e06ca81b2"
+},
+{
+"w": "15",
+"t": "Indirect Retainers (continue): Auxiliary occlusal rest, Lingual rest, Incisal rest, Canine extensions from occlusal rests, Cingulum bars (continuous bars) and linguo-plates, Modification areas, Rugae support",
+"k": "theoretical",
+"id": "da0ce90b4b7b",
+"x": "c36f97030688"
+},
+{
+"w": "15",
+"t": "Types of Rests",
+"k": "practical",
+"id": "e582dd72e0c5",
+"x": "b780556d74e4"
+},
+{
+"w": "16",
+"t": "Laboratory procedures in RPD construction: Blockout and Relief: Blockout and relief, Cast preparation, Types of blockout of master cast, Parallel blockout, Shaped blockout, Arbitrary blockout, Relieving the master cast...",
+"k": "theoretical",
+"id": "4171509829f7",
+"x": "a81c23cc58c1"
+},
+{
+"w": "16",
+"t": "Rest Seat Preparation",
+"k": "practical",
+"id": "9136e734bc9c",
+"x": "3509cf14abb5"
+},
+{
+"w": "17",
+"t": "Laboratory procedures in RPD construction: Duplication and Refractory Cast Construction: Duplicating a stone cast, Duplicating material and flask, Impression, Refractory cast",
+"k": "theoretical",
+"id": "98bf1d1b6c26",
+"x": "27d548c7b73c"
+},
+{
+"w": "17",
+"t": "Block Out and Relief",
+"k": "practical",
+"id": "b225bfd9e713",
+"x": "02b5e9f74c6d"
+},
+{
+"w": "18",
+"t": "Duplication Of the Master Cast",
+"k": "practical",
+"id": "7a8155c11f61",
+"x": "28e99a6bae37"
+},
+{
+"w": "18",
+"t": "Laboratory procedures in RPD construction: Wax Pattern: Waxing the framework, Spruing, General rules for spruing, Investing the sprued pattern, Purpose of investment, Burnout",
+"k": "theoretical",
+"id": "fb5aaa23ea78",
+"x": "6b30aaf2fb33"
+},
+{
+"w": "19",
+"t": "Wax Pattern for the Removable Partial Denture Framework",
+"k": "practical",
+"id": "5632bd1765b0",
+"x": "590b6a58208b"
+},
+{
+"w": "19",
+"t": "Laboratory procedures in RPD construction: Casting and Finishing: Casting, Casting recovery, Finishing the framework, Sprue remotial",
+"k": "theoretical",
+"id": "e7ab276e9a0c",
+"x": "c49b2902c3e0"
+},
+{
+"w": "20",
+"t": "Framework Fabrication",
+"k": "practical",
+"id": "b0e57e6e1391",
+"x": "cf6770e6a9d2"
+},
+{
+"w": "20",
+"t": "Denture Base in RPD: The primary function of denture base, Types of denture base according to support, Types of the denture base according to materials, Advantages of metal denture base, Disadvantages of metal denture...",
+"k": "theoretical",
+"id": "e6f3c5db89bd",
+"x": "04cb40f2b250"
+},
+{
+"w": "21",
+"t": "Record Bases, Occlusion Rims, Mounting and Arrangement of Teeth: Record bases, Types of record bases according to materials constructed from it, Occlusion rims, Occlusion rims for static jaw relation records, Occlusion...",
+"k": "theoretical",
+"id": "62efee22cb0e",
+"x": "ce14d5d38ea8"
+},
+{
+"w": "22",
+"t": "Biomechanics of Removable Partial Dentures: Biomechanical considerations, Possible movements of partial dentures, Tooth-tissue–supported prosthesis",
+"k": "theoretical",
+"id": "fc6e15a5095a",
+"x": "f34533f55709"
+},
+{
+"w": "23",
+"t": "Biomechanics of Removable Partial Dentures (continue): Tooth-supported partial denture, Occlusal Rest Seat Preparation and Denture Movement, Impact of Implants on Movements of Partial Dentures",
+"k": "theoretical",
+"id": "240aa11be113",
+"x": "433674978abf"
+},
+{
+"w": "24",
+"t": "Principles of Removable Partial Denture Design: Difference in Prosthesis Support and Influence on Design, Differentiation Between Two Main Types of Removable Partial Dentures",
+"k": "theoretical",
+"id": "db96c1e05e45",
+"x": "3597eb947574"
+},
+{
+"w": "25",
+"t": "Principles of Removable Partial Denture Design (continue): Components of Partial Denture Design, Implant Considerations in Design",
+"k": "theoretical",
+"id": "cc659e256d39",
+"x": "e44b0605db73"
+},
+{
+"w": "26",
+"t": "Clinical Phases of Removable Partial Denture Construction.: 1st Phase: Education of patient, 2nd Phase: Diagnosis, Treatment Planning, Design, Treatment Sequencing, and Mouth Preparation, 3rd Phase: Support for Distal...",
+"k": "theoretical",
+"id": "5567b0cea162",
+"x": "99d61e4bf589"
+},
+{
+"w": "27",
+"t": "Acrylic Removable Partial Dentures: Acrylic removable partial dentures, Appearance, Maintenance of space, Reestablishment of occlusal relationships, Conditioning of teeth and residual ridges, Interim restoration during...",
+"k": "theoretical",
+"id": "da6b6d59c1ff",
+"x": "aef096b734b1"
+},
+{
+"w": "28",
+"t": "Flexible Removable Partial Dentures: Flexible removable partial dentures, Type of material used for the flexible denture, Support, Retention",
+"k": "theoretical",
+"id": "8f58e6416945",
+"x": "105a223a45fc"
+},
+{
+"w": "29",
+"t": "Repairs and Additions to Removable Partial Dentures: Broken clasp arms, Several reasons for breakage of clasp arms, Fractured occlusal rests, Distortion or breakage of other components – major and minor connectors, ...",
+"k": "theoretical",
+"id": "9ca9a6a3d838",
+"x": "b73a6cb59fba"
+},
+{
+"w": "30",
+"t": "Digitally Designed & Fabrication Process of RPD Framework Using CAD/CAM System: Components of CAD/CAM system, Types of Digital Scanner, Digital RPD Framework Design (step by step), Digital Fabrication Process",
+"k": "theoretical",
+"id": "9c767c3a3fdb",
+"x": "013d863e03fa"
+}
+]
+},
+{
+"name": "الأحياء المجهرية",
+"nameEn": "Microbiology",
+"code": "AHU16143",
+"stage": "3",
+"semester": "",
+"system": "annual",
+"oid": "53aca695-2c49-53d5-ad26-f3bf2c4e476e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmve5z0a757hh&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Orientation to the Microbiology laboratory",
+"k": "practical",
+"id": "1690b8dfdccd",
+"x": "a80e12e1dbb9"
+},
+{
+"w": "1",
+"t": "Morphology, Ultra structures, physiology and metabolism of microorganisms",
+"k": "theoretical",
+"id": "ce3833d6114a",
+"x": "0f78e2abac60"
+},
+{
+"w": "2",
+"t": "Microbial growth, growth curve",
+"k": "theoretical",
+"id": "2259870161a0",
+"x": "61d53baf853d"
+},
+{
+"w": "2",
+"t": "The microscope",
+"k": "practical",
+"id": "5937e89bdf66",
+"x": "e0ec4149ef0d"
+},
+{
+"w": "3",
+"t": "Sterilisation and disinfection:",
+"k": "practical",
+"id": "25216aa70574",
+"x": "721426fdb812"
+},
+{
+"w": "3",
+"t": "Sterilization and Disinfection",
+"k": "theoretical",
+"id": "6a0d8661537a",
+"x": "e197a51706e6"
+},
+{
+"w": "4",
+"t": "Bacterial growth",
+"k": "practical",
+"id": "068875459b84",
+"x": "4465098ba747"
+},
+{
+"w": "4",
+"t": "Antibiotic and chemotherapy",
+"k": "theoretical",
+"id": "ebd121d8ae28",
+"x": "9714447e11f0"
+},
+{
+"w": "5",
+"t": "Introduction to general immunology and oral immunology",
+"k": "theoretical",
+"id": "75b68105bd6b",
+"x": "6271565dc64e"
+},
+{
+"w": "5",
+"t": "Types of culture media",
+"k": "practical",
+"id": "99da2baab240",
+"x": "10da42d70100"
+},
+{
+"w": "6",
+"t": "Sampling and transport of test material",
+"k": "practical",
+"id": "71b18fd9f7fd",
+"x": "1a9969d7ccdc"
+},
+{
+"w": "6",
+"t": "Cells and organs of the immune system",
+"k": "theoretical",
+"id": "fdabcd87cfbd",
+"x": "34e86a04a1ea"
+},
+{
+"w": "7",
+"t": "Mid tearm",
+"k": "theoretical",
+"id": "189cd4b52ec8",
+"x": "1243c8bf9110"
+},
+{
+"w": "7",
+"t": "Laboratory cultivation of microorganisms",
+"k": "practical",
+"id": "3d8898c7b2c8",
+"x": "8e654f1d9340"
+},
+{
+"w": "8",
+"t": "Bacterial identification:1-Macroscopical characteristics (colonial morphology and cultural characteristics).",
+"k": "practical",
+"id": "7166481db847",
+"x": "cf0f6d914e22"
+},
+{
+"w": "8",
+"t": "Oral and mucosal immunity",
+"k": "theoretical",
+"id": "d4564b2456c3",
+"x": "41fac2c67c3d"
+},
+{
+"w": "9",
+"t": "Hypersensitivity reactions",
+"k": "theoretical",
+"id": "46410e409d16",
+"x": "579d36c4f136"
+},
+{
+"w": "9",
+"t": "Microscopical examination (morphology of bacterial cells).",
+"k": "practical",
+"id": "ef26174b83f6",
+"x": "8719cd8cc9c8"
+},
+{
+"w": "10",
+"t": "Staining",
+"k": "practical",
+"id": "466c2b8a709e",
+"x": "0398cda27406"
+},
+{
+"w": "10",
+"t": "Host-parasite relationship & Nosocomial infection",
+"k": "theoretical",
+"id": "afdf478cc2b7",
+"x": "1cb77aac8581"
+},
+{
+"w": "11",
+"t": "Biochemical tests (part 1).",
+"k": "practical",
+"id": "72dda0e88bf1",
+"x": "6ac55d54950b"
+},
+{
+"w": "11",
+"t": "Streptococci",
+"k": "theoretical",
+"id": "de35c4c76901",
+"x": "6ed864308f0f"
+},
+{
+"w": "12",
+"t": "Staphylococci",
+"k": "theoretical",
+"id": "77d705f44f75",
+"x": "49ff7f82af57"
+},
+{
+"w": "12",
+"t": "Biochemical tests( part2).",
+"k": "practical",
+"id": "adc70773ad7a",
+"x": "fcbe04a5b574"
+},
+{
+"w": "13",
+"t": "G- negative diplococcic , Vellionella and Moraxella Neisseria gonorrhea, N. meningitidis",
+"k": "theoretical",
+"id": "42456f0d4325",
+"x": "5d8d9cfe2917"
+},
+{
+"w": "13",
+"t": "Biochemical tests( part3).",
+"k": "practical",
+"id": "9c4b8aad42f1",
+"x": "bfdb6a6ee91b"
+},
+{
+"w": "14",
+"t": "Lactobacilli, Actinomyces and Corynebacterium diphtheriae & Diphtheroids",
+"k": "theoretical",
+"id": "8708aad8f4c8",
+"x": "7a7ea3ce19d5"
+},
+{
+"w": "14",
+"t": "Antibiotic sensitivity test( part 1).",
+"k": "practical",
+"id": "c731212b5791",
+"x": "50652c4dd721"
+},
+{
+"w": "15",
+"t": "Antibiotic sensitivity test( part 2).",
+"k": "practical",
+"id": "733edff234fc",
+"x": "40eac127d5d0"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "9786a561eb39",
+"x": "57b619b8022f"
+},
+{
+"w": "16",
+"t": "Serological tests (antigen and antibody detection tests) (part 1).",
+"k": "practical",
+"id": "4f18816a623e",
+"x": "3d33176539d7"
+},
+{
+"w": "16",
+"t": "Bacillus: B. subtilis, B. anthracis and B.ceres",
+"k": "theoretical",
+"id": "fe3703c00a19",
+"x": "dde5fdd09866"
+},
+{
+"w": "17",
+"t": "Serological tests (antigen and antibody detection tests) (part 2).",
+"k": "practical",
+"id": "0b2c21bc1be9",
+"x": "32b72e342d82"
+},
+{
+"w": "17",
+"t": "Clostridium : C. perfringenis , C. tetani, C. botulinum, and difficile",
+"k": "theoretical",
+"id": "9d881125f6d5",
+"x": "bc36dead1453"
+},
+{
+"w": "18",
+"t": "Enterobacteriaceae",
+"k": "theoretical",
+"id": "1e543e0d69dc",
+"x": "9ed9e41e2976"
+},
+{
+"w": "18",
+"t": "Nucleic acid assays, Animal pathogenicity test",
+"k": "practical",
+"id": "538a5ab836b5",
+"x": "c0a411362740"
+},
+{
+"w": "19",
+"t": "Staphylococci",
+"k": "practical",
+"id": "0e6b9ac23e45",
+"x": "cb5827f9fbb4"
+},
+{
+"w": "19",
+"t": "Enterobacter, Klebsiella, proteus, Yersinia",
+"k": "theoretical",
+"id": "f42ad37979c5",
+"x": "a686d550babd"
+},
+{
+"w": "20",
+"t": "Mycobacteruim",
+"k": "theoretical",
+"id": "1ea1e7aac18f",
+"x": "1546de2a37a9"
+},
+{
+"w": "20",
+"t": "Streptococci",
+"k": "practical",
+"id": "f7a4fa252b45",
+"x": "72f06a417f18"
+},
+{
+"w": "21",
+"t": "Brucella, Haemophilus, Vibirio",
+"k": "theoretical",
+"id": "b24f31f42302",
+"x": "575883109b22"
+},
+{
+"w": "22",
+"t": "Aggregatibacter, porphyromonas, prevotella, Bacteroids",
+"k": "theoretical",
+"id": "415ff2c763e6",
+"x": "55411406a6a6"
+},
+{
+"w": "23",
+"t": "Fusiforms and Spirochaetes",
+"k": "theoretical",
+"id": "1c46cee873a5",
+"x": "6c69fe4c6bde"
+},
+{
+"w": "24",
+"t": "Treponema and oral Treponema",
+"k": "theoretical",
+"id": "12d6872b1135",
+"x": "827dfe71535e"
+},
+{
+"w": "25",
+"t": "Mycoplasma, Chlamydia and Rickittsiae",
+"k": "theoretical",
+"id": "1e364453e908",
+"x": "3e0f731d1327"
+},
+{
+"w": "26",
+"t": "Ecology of oral flora",
+"k": "theoretical",
+"id": "5f5157c5f409",
+"x": "bbccb32b430d"
+},
+{
+"w": "27",
+"t": "Microbiology of dental caries",
+"k": "theoretical",
+"id": "65aae846e46d",
+"x": "6649c76db096"
+},
+{
+"w": "28",
+"t": "Microbial colonization-",
+"k": "theoretical",
+"id": "8e563af74350",
+"x": "a27f51ed5225"
+},
+{
+"w": "29",
+"t": "Microbiology of periodontal disease and Endodontics",
+"k": "theoretical",
+"id": "77709bab995d",
+"x": "4c7280ced4e1"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "216cccd10f73",
+"x": "417b29dc627e"
+}
+]
+},
+{
+"name": "Orthodontics",
+"nameEn": "Orthodontics",
+"code": "AHU16161",
+"stage": "4",
+"semester": "",
+"system": "annual",
+"oid": "e1d2eb1d-9a8b-564c-91d7-e05d936d651c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgzv355w0or&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "5bc66409dc70",
+"x": "e13651344c12"
+},
+{
+"w": "1",
+"t": "simple finger spring",
+"k": "practical",
+"id": "c788f52872c0",
+"x": "000cb02d59a6"
+},
+{
+"w": "2",
+"t": "Definitions (Overjet, overbite, crossbite, spacing, crowding, midline deviation, rotation, displacement, proclination, retroclination, protrusion, retrusion, imbrication, overlap, impaction) – including types",
+"k": "theoretical",
+"id": "13eaac728cb4",
+"x": "01cf470ef79c"
+},
+{
+"w": "2",
+"t": "modified finger spring",
+"k": "practical",
+"id": "d038d879ccad",
+"x": "f8a64b81378a"
+},
+{
+"w": "3",
+"t": "z spring",
+"k": "practical",
+"id": "cdfcf8bc640c",
+"x": "c7d4a1547c1f"
+},
+{
+"w": "3",
+"t": "Classification of malocclusion",
+"k": "theoretical",
+"id": "ed25606d8bc9",
+"x": "fd445e8163cd"
+},
+{
+"w": "4",
+"t": "Classification of malocclusion",
+"k": "theoretical",
+"id": "58fa7c9253a4",
+"x": "80988bae014a"
+},
+{
+"w": "4",
+"t": "double z spring",
+"k": "practical",
+"id": "dc426198177e",
+"x": "fa6c29b4fa1c"
+},
+{
+"w": "5",
+"t": "buccal canine retractor",
+"k": "practical",
+"id": "afcd8bafd3e2",
+"x": "124c2a59ea4e"
+},
+{
+"w": "5",
+"t": "Growth and development",
+"k": "theoretical",
+"id": "f7cf08ef76a2",
+"x": "4845bcb5c2f3"
+},
+{
+"w": "6",
+"t": "modified canine retractor",
+"k": "practical",
+"id": "538283417554",
+"x": "a58bd85ae579"
+},
+{
+"w": "6",
+"t": "Growth and development",
+"k": "theoretical",
+"id": "676c84fd8807",
+"x": "3e4559cb7873"
+},
+{
+"w": "7",
+"t": "Growth and development",
+"k": "theoretical",
+"id": "7df8d0d98d74",
+"x": "4ebc57cfa321"
+},
+{
+"w": "7",
+"t": "labial arch",
+"k": "practical",
+"id": "be652d0fa905",
+"x": "1eff02252c15"
+},
+{
+"w": "8",
+"t": "Growth and development",
+"k": "theoretical",
+"id": "54709f8f25db",
+"x": "c4aed9f6cc77"
+},
+{
+"w": "8",
+"t": "adam clasp",
+"k": "practical",
+"id": "8308090a3440",
+"x": "6597caec79d1"
+},
+{
+"w": "9",
+"t": "acrylic base plate",
+"k": "practical",
+"id": "250f536163c8",
+"x": "7c2d5f563395"
+},
+{
+"w": "9",
+"t": "Deciduous and permanent dentition",
+"k": "theoretical",
+"id": "4cdf0c5dd500",
+"x": "a5056a16aaa5"
+},
+{
+"w": "10",
+"t": "robert retactor",
+"k": "practical",
+"id": "5ba6581020e4",
+"x": "6333212ed69f"
+},
+{
+"w": "10",
+"t": "Deciduous and permanent dentition",
+"k": "theoretical",
+"id": "8e8633f40499",
+"x": "b92afdcb7df6"
+},
+{
+"w": "11",
+"t": "Introduction to orthodontic (Seminar)",
+"k": "practical",
+"id": "aa77eb4a1e8f",
+"x": "950efea0cbc8"
+},
+{
+"w": "11",
+"t": "Development of occlusion",
+"k": "theoretical",
+"id": "dbd225d22b33",
+"x": "2e62bc7dcb5e"
+},
+{
+"w": "12",
+"t": "Types of orthodontic appliance (Seminar)",
+"k": "practical",
+"id": "16cc52441690",
+"x": "32968f726ee0"
+},
+{
+"w": "12",
+"t": "Development of occlusion",
+"k": "theoretical",
+"id": "2032aa986405",
+"x": "b607cf3b5a4f"
+},
+{
+"w": "13",
+"t": "Etiology of malocclusion",
+"k": "theoretical",
+"id": "205d409369b3",
+"x": "ad573e9844f8"
+},
+{
+"w": "13",
+"t": "Orthodontic pliers (Seminar)",
+"k": "practical",
+"id": "621eeea540ba",
+"x": "23a57c9669bc"
+},
+{
+"w": "14",
+"t": "Etiology of malocclusion",
+"k": "theoretical",
+"id": "9774c674f102",
+"x": "116e24cd9904"
+},
+{
+"w": "14",
+"t": "Stainless steel properties (Seminar)",
+"k": "practical",
+"id": "b98e78867bd2",
+"x": "1a552c3b0b31"
+},
+{
+"w": "15",
+"t": "Palatal finger spring (Seminar)",
+"k": "practical",
+"id": "ad32201a7e45",
+"x": "342fb3f60337"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "ada220e64739",
+"x": "27aceae3dcda"
+},
+{
+"w": "16",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "58a33230967d",
+"x": "6b2c569fde59"
+},
+{
+"w": "16",
+"t": "Modified finger spring (Seminar)",
+"k": "practical",
+"id": "fbeaa93aac3c",
+"x": "f1b7837109dc"
+},
+{
+"w": "17",
+"t": "Z spring (Seminar)",
+"k": "practical",
+"id": "99c7805ead39",
+"x": "c8fecd442ee9"
+},
+{
+"w": "17",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "d27a69fa200f",
+"x": "92361a7490a9"
+},
+{
+"w": "18",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "063e0830d6dc",
+"x": "4719d4978f49"
+},
+{
+"w": "18",
+"t": "Acrylic base plate (Seminar)",
+"k": "practical",
+"id": "2c6bda336754",
+"x": "a8d46bd61b35"
+},
+{
+"w": "19",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "b9a55af69b70",
+"x": "671364672dbc"
+},
+{
+"w": "19",
+"t": "Soldering and welding (Seminar)",
+"k": "practical",
+"id": "ec2ce521dc4f",
+"x": "feec5161ef08"
+},
+{
+"w": "20",
+"t": "Expander screw (Seminar)",
+"k": "practical",
+"id": "50972333701c",
+"x": "d8b85498ba89"
+},
+{
+"w": "20",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "d80988123a29",
+"x": "1bd1c791ed61"
+},
+{
+"w": "21",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "2ccd8a7471fc",
+"x": "872642119193"
+},
+{
+"w": "22",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "39feebd1a537",
+"x": "5eb5bb341af5"
+},
+{
+"w": "23",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "a3d9d7e0d273",
+"x": "18164a248877"
+},
+{
+"w": "24",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "c8699a0e2119",
+"x": "fed79193a69f"
+},
+{
+"w": "25",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "ec5911ce3501",
+"x": "5aa6d7dbfcf3"
+},
+{
+"w": "26",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "9fde9493a6de",
+"x": "d25ad4ef84d1"
+},
+{
+"w": "27",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "6a1fe2e0c2df",
+"x": "3c2eef528e8d"
+},
+{
+"w": "28",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "a3f3379b8fff",
+"x": "d3bac99b1338"
+},
+{
+"w": "29",
+"t": "Removable appliance",
+"k": "theoretical",
+"id": "7ba24dfa18c8",
+"x": "4dbf5d0cde95"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "d479936f1a9f",
+"x": "72c0f8f7406c"
+}
+]
+},
+{
+"name": "Prosthodontics",
+"nameEn": "Prosthodontics",
+"code": "AHU16164",
+"stage": "4",
+"semester": "",
+"system": "annual",
+"oid": "8e989fd1-1115-5438-a41f-495feb1bc3a3",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgmjt7zaygs&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Anatomy and physiology as related to dental prosthesis (Osteology)",
+"k": "theoretical",
+"id": "7b9399736945",
+"x": "2bb51d413653"
+},
+{
+"w": "1",
+"t": "Introduction to clinical prosthodontics, infection control, and patient management",
+"k": "practical",
+"id": "c13364f69a73",
+"x": "63a4d9eedafa"
+},
+{
+"w": "2",
+"t": "Diagnosis, treatment planning, and primary impression for completely edentulous patients (Clinical)",
+"k": "practical",
+"id": "0dfecb075fbb",
+"x": "6640dc259a0d"
+},
+{
+"w": "2",
+"t": "Anatomy and physiology as related to dental prosthesis (Myology)",
+"k": "theoretical",
+"id": "e000538407ce",
+"x": "6d885ae5145d"
+},
+{
+"w": "3",
+"t": "Diagnosis and treatment plan for RPD",
+"k": "theoretical",
+"id": "0527aa02504a",
+"x": "835f80a9a53d"
+},
+{
+"w": "3",
+"t": "Custom tray fabrication and border molding techniques (Lab/Clinical)",
+"k": "practical",
+"id": "be4be57ea66d",
+"x": "36b3bfffd7a7"
+},
+{
+"w": "4",
+"t": "Diagnosis and treatment plan for RPD To be continued Diagnosis and treatment",
+"k": "theoretical",
+"id": "853de1d912b3",
+"x": "c699aad432e8"
+},
+{
+"w": "4",
+"t": "Final impression techniques and master cast pouring for Complete Dentures (Clinical/Lab)",
+"k": "practical",
+"id": "f9fc977dc194",
+"x": "3a8d9d30ba62"
+},
+{
+"w": "5",
+"t": "Preparation of the mouth to receive an RPD",
+"k": "theoretical",
+"id": "246e16c191a1",
+"x": "c8ac52db1717"
+},
+{
+"w": "5",
+"t": "Maxillomandibular relation (Bite registration) and face-bow transfer (Clinical) LO Number: 3, 5",
+"k": "practical",
+"id": "8e91123c82c7",
+"x": "0771d55efcba"
+},
+{
+"w": "6",
+"t": "Preparation of the mouth to receive an RPD (Continued).",
+"k": "theoretical",
+"id": "73d64ef0bff6",
+"x": "53a40c8706be"
+},
+{
+"w": "6",
+"t": "Articulator mounting and anterior/posterior teeth selection (Lab/Clinical)",
+"k": "practical",
+"id": "d7fb20e0cefa",
+"x": "8e6cccd6e402"
+},
+{
+"w": "7",
+"t": "Wax try-in for Complete Dentures: Checking esthetics, phonetics, and VDO (Clinical)",
+"k": "practical",
+"id": "395868905b73",
+"x": "86984ee188bc"
+},
+{
+"w": "7",
+"t": "Classification of impression technique",
+"k": "theoretical",
+"id": "978f87a100df",
+"x": "e51ffbe2995e"
+},
+{
+"w": "8",
+"t": "Denture insertion, delivery, and post-insertion instructions (Clinical)",
+"k": "practical",
+"id": "4b3dfb9f7ba4",
+"x": "c8ee3e66ffc1"
+},
+{
+"w": "8",
+"t": "Classification of impression technique (Continued)",
+"k": "theoretical",
+"id": "8bcdea636fcc",
+"x": "235743b0b2a7"
+},
+{
+"w": "9",
+"t": "Follow-up, adjustments, and management of patient complaints (Clinical)",
+"k": "practical",
+"id": "754903858acc",
+"x": "2395a9e20165"
+},
+{
+"w": "9",
+"t": "Designing Support",
+"k": "theoretical",
+"id": "79ed718622c3",
+"x": "9e839ee36cdd"
+},
+{
+"w": "10",
+"t": "Arrangement upper anterior teeth",
+"k": "practical",
+"id": "373d79346432",
+"x": "b54d9da78244"
+},
+{
+"w": "10",
+"t": "Fitting the removable partial denture framework",
+"k": "theoretical",
+"id": "bc8b89224026",
+"x": "7b44154d4c15"
+},
+{
+"w": "11",
+"t": "ntroduction to Removable Partial Dentures (RPD) and dental surveyor components (Lab)",
+"k": "practical",
+"id": "2d36c3e992b7",
+"x": "33e6a62d6435"
+},
+{
+"w": "11",
+"t": "Occlusal Relationship for Removable Partial Denture",
+"k": "theoretical",
+"id": "f060231482d8",
+"x": "e1a929581637"
+},
+{
+"w": "12",
+"t": "Jaw relation in RPD",
+"k": "theoretical",
+"id": "4f2a2964b3e2",
+"x": "4bd7e13400c5"
+},
+{
+"w": "12",
+"t": "Principles of surveying and RPD design for Kennedy Class I and II (Lab)",
+"k": "practical",
+"id": "db277a64d2b9",
+"x": "69110d6c5ecb"
+},
+{
+"w": "13",
+"t": "Principles of surveying and RPD design for Kennedy Class III and IV (Lab)",
+"k": "practical",
+"id": "c0bcaa0e4c97",
+"x": "866531b6b459"
+},
+{
+"w": "13",
+"t": "Trial RPD",
+"k": "theoretical",
+"id": "d90f4db2f9da",
+"x": "c14829876e0f"
+},
+{
+"w": "14",
+"t": "Initial placement and adjustment of RPD",
+"k": "theoretical",
+"id": "58a06a4ae9c9",
+"x": "bffcf9d32711"
+},
+{
+"w": "14",
+"t": "Diagnosis, treatment planning, and surveying of diagnostic casts for RPD patients (Clinical)",
+"k": "practical",
+"id": "824751d50021",
+"x": "a4ee04cdc9cf"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "5c84f92b14c4",
+"x": "2573020af917"
+},
+{
+"w": "15",
+"t": "Mouth preparation: Guiding planes and rest seat preparation (Clinical)",
+"k": "practical",
+"id": "8b8daec0a85f",
+"x": "f6bb238433a2"
+},
+{
+"w": "16",
+"t": "Pre- prosthetic surgery",
+"k": "theoretical",
+"id": "037351cdc871",
+"x": "7e782f031611"
+},
+{
+"w": "16",
+"t": "Final impression for RPD and metal framework design (Clinical/Lab)",
+"k": "practical",
+"id": "61effe21a0ba",
+"x": "ea132aac7540"
+},
+{
+"w": "17",
+"t": "Pre-prosthetic Surgical Considerations (Continued).",
+"k": "theoretical",
+"id": "ba5ea9dfcb8b",
+"x": "c74b64e86e75"
+},
+{
+"w": "17",
+"t": "Metal framework try-in and altered cast impression technique (Clinical)",
+"k": "practical",
+"id": "c3c8dd878053",
+"x": "759aa8435705"
+},
+{
+"w": "18",
+"t": "Maxillomandibular relation records for RPD (Clinical)",
+"k": "practical",
+"id": "179e0ee2a352",
+"x": "cfb15c679d74"
+},
+{
+"w": "18",
+"t": "Diagnosis and treatment plan CD",
+"k": "theoretical",
+"id": "3fcde7d1c9c7",
+"x": "d80fdb09aaf7"
+},
+{
+"w": "19",
+"t": "Diagnosis and treatment plan for CD",
+"k": "theoretical",
+"id": "3fe7fed0b1d0",
+"x": "6bb4af245f5b"
+},
+{
+"w": "19",
+"t": "Wax try-in of RPD with artificial teeth (Clinical)",
+"k": "practical",
+"id": "ef6470f3dc0a",
+"x": "8b9398978a86"
+},
+{
+"w": "20",
+"t": "RPD insertion, delivery, post-insertion care, and final clinical assessment",
+"k": "practical",
+"id": "325f0c10c163",
+"x": "dae44c94928d"
+},
+{
+"w": "20",
+"t": "Impression in CD",
+"k": "theoretical",
+"id": "816d9b70e102",
+"x": "8d9be4cd285f"
+},
+{
+"w": "21",
+"t": "TMJ and mandibular movement.",
+"k": "theoretical",
+"id": "0674c6123e60",
+"x": "95dd951a198e"
+},
+{
+"w": "22",
+"t": "Digital RPD",
+"k": "theoretical",
+"id": "4cb6c8a258ca",
+"x": "44ba20956621"
+},
+{
+"w": "23",
+"t": "Vertical jaw relation & Horizontal jaw relation (Centric occlusion)",
+"k": "theoretical",
+"id": "889f978832e8",
+"x": "63a4169a1ffb"
+},
+{
+"w": "24",
+"t": "Try in stage in CD",
+"k": "theoretical",
+"id": "04f49a9f08b1",
+"x": "2ad82aa7040b"
+},
+{
+"w": "25",
+"t": "Insertion of CD &",
+"k": "theoretical",
+"id": "5a08f42b260a",
+"x": "14cc008fc2cc"
+},
+{
+"w": "26",
+"t": "Adjustments of CD",
+"k": "theoretical",
+"id": "7b74fa653416",
+"x": "f7fd5c07d950"
+},
+{
+"w": "27",
+"t": "Post insertion complications in CD",
+"k": "theoretical",
+"id": "21efa2ad7e5b",
+"x": "6c93867e2917"
+},
+{
+"w": "28",
+"t": "Relining and rebasing of CD & Repair of fractured RPD",
+"k": "theoretical",
+"id": "31cdfa936996",
+"x": "c1a7e36886b5"
+},
+{
+"w": "29",
+"t": "Esthetic denture materials",
+"k": "theoretical",
+"id": "06e18f8c5b44",
+"x": "29f3fc9c1439"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "1b22cec63a44",
+"x": "0a2cea48b159"
+}
+]
+},
+{
+"name": "Prosthodontics",
+"nameEn": "Prosthodontics",
+"code": "AHU16186",
+"stage": "5",
+"semester": "",
+"system": "annual",
+"oid": "247a1d30-c3aa-53be-b0b3-f6eaab9e6d2a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgpxfykln88&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Occlusion in Complete Denture",
+"k": "theoretical",
+"id": "3db2167d919d",
+"x": "f452fcef0a03"
+},
+{
+"w": "1",
+"t": "Clinical evaluation, diagnosis, and patient psychological assessment for complete denture prosthodontics",
+"k": "practical",
+"id": "91bdf4f5760e",
+"x": "5889d9c69245"
+},
+{
+"w": "2",
+"t": "Anatomical landmarks of maxilla and mandible and their significance in complete denture construction",
+"k": "practical",
+"id": "86077e0934f0",
+"x": "9ff62ce5252d"
+},
+{
+"w": "2",
+"t": "Retention, Stability and Support",
+"k": "theoretical",
+"id": "b253b2048706",
+"x": "78dd2999751e"
+},
+{
+"w": "3",
+"t": "Post Insertion Problems",
+"k": "theoretical",
+"id": "00d0b7ec9e2e",
+"x": "05f07bb9b487"
+},
+{
+"w": "3",
+"t": "Preliminary impressions for edentulous arches: Selection of stock trays and irreversible hydrocolloid materials",
+"k": "practical",
+"id": "d03c99bb61f8",
+"x": "5023eead5a60"
+},
+{
+"w": "4",
+"t": "Master casts pouring, surveying, and custom tray design with spacer configuration",
+"k": "practical",
+"id": "46c6b9d3e589",
+"x": "6195bd4f949e"
+},
+{
+"w": "4",
+"t": "Post Insertion Problems",
+"k": "theoretical",
+"id": "e18f99418396",
+"x": "fd8d6def98cc"
+},
+{
+"w": "5",
+"t": "Complications Of Complete Denture",
+"k": "theoretical",
+"id": "55cee76a550f",
+"x": "2b8d07c7d9ad"
+},
+{
+"w": "5",
+"t": "Border molding techniques using green stick compound for maxillary and mandibular custom trays",
+"k": "practical",
+"id": "aad9deb1d0ec",
+"x": "265bebf68b8b"
+},
+{
+"w": "6",
+"t": "Final impression procedures: Materials, techniques, and box-and-pour protocol for accurate master casts",
+"k": "practical",
+"id": "013a3f46a87d",
+"x": "ce40fc683450"
+},
+{
+"w": "6",
+"t": "immediate dentures",
+"k": "theoretical",
+"id": "4dd969b49086",
+"x": "155c705cec5b"
+},
+{
+"w": "7",
+"t": "Impression",
+"k": "theoretical",
+"id": "6eaf79d0f884",
+"x": "37047cde0ebe"
+},
+{
+"w": "7",
+"t": "Jaw relation records Part I: Fabrication of record base plates and wax occlusal rims",
+"k": "practical",
+"id": "b44f193bc40f",
+"x": "b1f67ee0db8d"
+},
+{
+"w": "8",
+"t": "Classification system for completely edentulous patients",
+"k": "theoretical",
+"id": "338b0ef8ab7c",
+"x": "20807748b19c"
+},
+{
+"w": "8",
+"t": "Jaw relation records Part II: Face-bow transfer and determination of vertical dimension of occlusion (VDO)",
+"k": "practical",
+"id": "f5c522ee2888",
+"x": "ecdf6b73b63a"
+},
+{
+"w": "9",
+"t": "Jaw relation records Part III: Registering centric relation (CR) and transfer to semi-adjustable articulators",
+"k": "practical",
+"id": "1ef0dad83822",
+"x": "e413e33614f8"
+},
+{
+"w": "9",
+"t": "Posterior palatal seal area",
+"k": "theoretical",
+"id": "81bacde15f00",
+"x": "f40a60e53456"
+},
+{
+"w": "10",
+"t": "Single CD",
+"k": "theoretical",
+"id": "081f64d25c1e",
+"x": "294bfcf152b6"
+},
+{
+"w": "10",
+"t": "Selection and arrangement of anterior teeth: Aesthetic, phonetic, and gender/personality considerations",
+"k": "practical",
+"id": "9df31e5331e3",
+"x": "b4231cebdbee"
+},
+{
+"w": "11",
+"t": "Selection and arrangement of posterior teeth: Bilateral balanced occlusion vs. lingualized occlusion schemes",
+"k": "practical",
+"id": "05e326f424eb",
+"x": "9c21f9f5ac8b"
+},
+{
+"w": "11",
+"t": "Single CD",
+"k": "theoretical",
+"id": "24628aff3a55",
+"x": "1c386147cc9a"
+},
+{
+"w": "12",
+"t": "The Neutral Zone technique: Recording and utilization for severely resorbed mandibular ridges",
+"k": "practical",
+"id": "38c804023bde",
+"x": "0882938850e8"
+},
+{
+"w": "12",
+"t": "Maxillofacial Prosthesis",
+"k": "theoretical",
+"id": "dcfcf3eced61",
+"x": "ccb228ff9cde"
+},
+{
+"w": "13",
+"t": "Laboratory contouring of wax dentures: Festooning, physiological contouring, and palatal thickness",
+"k": "practical",
+"id": "b4d569cd4747",
+"x": "444a5249257e"
+},
+{
+"w": "13",
+"t": "Maxillofacial Prosthesis",
+"k": "theoretical",
+"id": "f7f15f0d6070",
+"x": "337323ee743d"
+},
+{
+"w": "14",
+"t": "Residual Ridge resorption",
+"k": "theoretical",
+"id": "8ab876140092",
+"x": "42df3c9610a4"
+},
+{
+"w": "14",
+"t": "Flasking, wax elimination, and acrylurization (packing and curing of heat-polymerizing acrylic resin)",
+"k": "practical",
+"id": "d8e7e7c2a9c8",
+"x": "4e5bf96222cf"
+},
+{
+"w": "15",
+"t": "Laboratory recovery, articulator remounting, and correction of processing errors (laboratory selective grinding)",
+"k": "practical",
+"id": "164f15343737",
+"x": "c5d6e65beaab"
+},
+{
+"w": "15",
+"t": "Mid-year Exam",
+"k": "theoretical",
+"id": "fb8c0630942a",
+"x": "794f22fbf637"
+},
+{
+"w": "16",
+"t": "Residual Ridge resorption",
+"k": "theoretical",
+"id": "a18959b2fdf7",
+"x": "c5b0ab67c94e"
+},
+{
+"w": "16",
+"t": "Finishing, polishing, and clinical delivery protocols for complete dentures",
+"k": "practical",
+"id": "d2659577f311",
+"x": "14ec15f93a28"
+},
+{
+"w": "17",
+"t": "Post-insertion management: Diagnosis and treatment of pressure sores, sore spots, and retention loss",
+"k": "practical",
+"id": "40ec45103607",
+"x": "064b756d1502"
+},
+{
+"w": "17",
+"t": "Dental implantology",
+"k": "theoretical",
+"id": "a157d5c42bcc",
+"x": "545ac75d88c5"
+},
+{
+"w": "18",
+"t": "Rebasing and relining techniques: Direct chairside and indirect laboratory procedures for loose complete dentures",
+"k": "practical",
+"id": "7bed7f5e3214",
+"x": "8ada6165aad7"
+},
+{
+"w": "18",
+"t": "Dental implantology",
+"k": "theoretical",
+"id": "e2ce4b6a9bcd",
+"x": "f6f4296bf80b"
+},
+{
+"w": "19",
+"t": "Esthetics in CD",
+"k": "theoretical",
+"id": "90c1269723bb",
+"x": "30d570c0c149"
+},
+{
+"w": "19",
+"t": "Single complete dentures opposing natural dentition: Occlusal management and prevention of Combination Syndrome",
+"k": "practical",
+"id": "c74309712dca",
+"x": "46487521be70"
+},
+{
+"w": "20",
+"t": "Characteristics of Ideal Materials For Dental Implant",
+"k": "theoretical",
+"id": "b06ea9324c9c",
+"x": "c3afd8a1ed4b"
+},
+{
+"w": "20",
+"t": "Overdentures on natural roots versus implants: Clinical planning, attachment systems, and maintenance protocols",
+"k": "practical",
+"id": "c50f4c839191",
+"x": "894a19fd0931"
+},
+{
+"w": "21",
+"t": "Characteristics of Ideal Materials For Dental Implant",
+"k": "theoretical",
+"id": "6f90ebb2808e",
+"x": "40a5884241b9"
+},
+{
+"w": "22",
+"t": "Copy denture",
+"k": "theoretical",
+"id": "cc454915347a",
+"x": "435f9ab0c921"
+},
+{
+"w": "23",
+"t": "Over Denture",
+"k": "theoretical",
+"id": "3741e2e4b3d7",
+"x": "e8bbd2147f84"
+},
+{
+"w": "24",
+"t": "Over Denture",
+"k": "theoretical",
+"id": "77fa57b011ef",
+"x": "7d8670bb2398"
+},
+{
+"w": "25",
+"t": "Neutral zone in CD",
+"k": "theoretical",
+"id": "13da4e4809e6",
+"x": "7b1f78523c63"
+},
+{
+"w": "26",
+"t": "Attachments in over denture",
+"k": "theoretical",
+"id": "3778135def2c",
+"x": "98229d3872ca"
+},
+{
+"w": "27",
+"t": "Attachments in over denture",
+"k": "theoretical",
+"id": "f0cb71758e42",
+"x": "6b3f84bb645d"
+},
+{
+"w": "28",
+"t": "dental implant",
+"k": "theoretical",
+"id": "7e658a0de5f0",
+"x": "98490ae96ced"
+},
+{
+"w": "29",
+"t": "dental implant",
+"k": "theoretical",
+"id": "761cd14ee50c",
+"x": "918f5aa4ffe7"
+},
+{
+"w": "30",
+"t": "Final-year Exam",
+"k": "theoretical",
+"id": "bd34d1f7df35",
+"x": "148f7ffaaa21"
 }
 ]
 }

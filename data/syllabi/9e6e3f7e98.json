@@ -9,6 +9,1105 @@
 "year": "2026-2027",
 "courses": [
 {
+"name": "Analytical Chemistry",
+"nameEn": "Analytical Chemistry",
+"code": "AHU17101",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "1afa71bd-687e-5867-a1e9-852e31a2372f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgz3wt38f4f&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Analytical Chemistry: Types and roles in drug development and QC",
+"k": "theoretical",
+"id": "abbd3769306e",
+"x": "f8e4b16cc17d"
+},
+{
+"w": "1",
+"t": "Demonstration of some laboratory equipment.",
+"k": "practical",
+"id": "e69bc524b813",
+"x": "19c369ff60ac"
+},
+{
+"w": "2",
+"t": "Introduction to Analytical Chemistry: Types and roles in drug development and QC",
+"k": "theoretical",
+"id": "4e6d0d01a909",
+"x": "bfbf12eb7b51"
+},
+{
+"w": "2",
+"t": "Volumetric method of analysis",
+"k": "practical",
+"id": "8c906b059b73",
+"x": "be531086a9d1"
+},
+{
+"w": "3",
+"t": "Preparation of solution",
+"k": "practical",
+"id": "8610fa7c1a52",
+"x": "8cc946793b8b"
+},
+{
+"w": "4",
+"t": "Preparation and standardization of NaOH solution",
+"k": "practical",
+"id": "1f381b5ddb65",
+"x": "039b42ffc86f"
+},
+{
+"w": "5",
+"t": "Introduction to Pharmacopoeias: USP, BP, monographs, specifications",
+"k": "theoretical",
+"id": "1240c37f2c3b",
+"x": "c6c50bfc563a"
+},
+{
+"w": "5",
+"t": "Preparation and standardization of HCl solution",
+"k": "practical",
+"id": "a3d1f7d712da",
+"x": "8905e02a417e"
+},
+{
+"w": "6",
+"t": "Determination of the percentage of acetic acid.",
+"k": "practical",
+"id": "5b41b25710bd",
+"x": "46237129ad3b"
+},
+{
+"w": "6",
+"t": "Case Study: Interpreting pharmacopoeial monographs and Q2(R1) overview",
+"k": "theoretical",
+"id": "7fb8de7cffcb",
+"x": "49f43988c3e0"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "9b991ca7b1fc",
+"x": "d0d48f488cf1"
+},
+{
+"w": "7",
+"t": "Analysis of sodium carbonate and sodium hydroxide mixture.",
+"k": "practical",
+"id": "e013c46ff833",
+"x": "469a1f3393ed"
+},
+{
+"w": "8",
+"t": "Determination of chloride by the Mohr method",
+"k": "practical",
+"id": "0c0b5ecdb649",
+"x": "6c3ef2d7614e"
+},
+{
+"w": "8",
+"t": "Case Study: Interpreting pharmacopoeial monographs and Q2(R1) overview",
+"k": "theoretical",
+"id": "f53a97ce6c26",
+"x": "7d774795a86b"
+},
+{
+"w": "9",
+"t": "Gravimetric Analysis: Precipitation, weighing, error sources",
+"k": "theoretical",
+"id": "013cac7633eb",
+"x": "5fa3f4675df2"
+},
+{
+"w": "9",
+"t": "Determination of chloride by the Volhard method",
+"k": "practical",
+"id": "0de7999b224d",
+"x": "26d291599836"
+},
+{
+"w": "10",
+"t": "Gravimetric Analysis: Precipitation, weighing, error sources",
+"k": "theoretical",
+"id": "05e00475b356",
+"x": "b6246bb484ec"
+},
+{
+"w": "10",
+"t": "Gravimetric determination of chloride",
+"k": "practical",
+"id": "41b9664b508e",
+"x": "3954f379c736"
+},
+{
+"w": "11",
+"t": "Volumetric Analysis I: Acid-base titrations, indicators, pH, calculations",
+"k": "theoretical",
+"id": "99502fdf42fc",
+"x": "8d282b53f6b6"
+},
+{
+"w": "12",
+"t": "Volumetric Analysis I: Acid-base titrations, indicators, pH, calculations",
+"k": "theoretical",
+"id": "1d1f038e07a0",
+"x": "ecf927e37284"
+},
+{
+"w": "13",
+"t": "Volumetric Analysis II: Precipitation and ICH Complexometric titrations (Mohr, EDTA)",
+"k": "theoretical",
+"id": "2a1e49e10ef8",
+"x": "ef2946d86bc8"
+},
+{
+"w": "14",
+"t": "Redux tetration: principles , iodometry , permanganometry",
+"k": "theoretical",
+"id": "6e4173636b16",
+"x": "b203807525aa"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "376a643120aa",
+"x": "5eaa2a1f266f"
+}
+]
+},
+{
+"name": "Human Anatomy & Histology",
+"nameEn": "Human Anatomy & Histology",
+"code": "AHU17102",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "4bf4d276-5aba-5125-9891-e630d698474e",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh0wkbi4edl&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General Anatomy: Anatomical Positions, Body Regions, and Body Cavities. Introduction to Histology: Cells, Tissues, Organs, and Systems",
+"k": "theoretical",
+"id": "ea5fd51108db",
+"x": "10c16c4aea30"
+},
+{
+"w": "1",
+"t": "Introduction to Anatomy and Histology",
+"k": "practical",
+"id": "f8bbdf81fd49",
+"x": "a8931b8f7771"
+},
+{
+"w": "2",
+"t": "Overview of the Four Primary Tissue Types: Epithelial, Connective, Muscular, and Nervous Tissues",
+"k": "theoretical",
+"id": "22efcf71cbbb",
+"x": "85ff5efc0461"
+},
+{
+"w": "2",
+"t": "Anatomical Terminology",
+"k": "practical",
+"id": "cf9fe0511b9f",
+"x": "3ce538f68bd2"
+},
+{
+"w": "3",
+"t": "Musculoskeletal System: Bones and Joints",
+"k": "theoretical",
+"id": "7cb6149c160b",
+"x": "edae6ab7fee7"
+},
+{
+"w": "3",
+"t": "Cell Structure",
+"k": "practical",
+"id": "bd28e48645f1",
+"x": "3ca540d9117f"
+},
+{
+"w": "4",
+"t": "Epithelial Tissue",
+"k": "practical",
+"id": "41176699b54a",
+"x": "69c881cdb195"
+},
+{
+"w": "4",
+"t": "Cardiovascular System: Anatomy and Histology",
+"k": "theoretical",
+"id": "ae555c221a2d",
+"x": "4a0b21ba0945"
+},
+{
+"w": "5",
+"t": "Connective Tissue",
+"k": "practical",
+"id": "06c1b6029d30",
+"x": "1fb2af39a409"
+},
+{
+"w": "5",
+"t": "Lymphatic System and Blood",
+"k": "theoretical",
+"id": "1a483f6c6db9",
+"x": "495a51ed824c"
+},
+{
+"w": "6",
+"t": "Upper Gastrointestinal Tract: Oral Cavity, Pharynx, Esophagus, and Stomach",
+"k": "theoretical",
+"id": "70c383c44105",
+"x": "7057ea37cb12"
+},
+{
+"w": "6",
+"t": "Cartilage and Bone",
+"k": "practical",
+"id": "ee52f8521c9e",
+"x": "591932f57f7d"
+},
+{
+"w": "7",
+"t": "Muscle Tissue",
+"k": "practical",
+"id": "a49fabf16d39",
+"x": "88f23831729c"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "cdbd8a3c186c",
+"x": "2633376d588c"
+},
+{
+"w": "8",
+"t": "Lower Gastrointestinal Tract and Accessory Organs: Intestines, Rectum, Anus, Salivary Glands, Pancreas, Liver, and Gallbladder",
+"k": "theoretical",
+"id": "318eca16744b",
+"x": "2939287b59ed"
+},
+{
+"w": "8",
+"t": "Nervous Tissue",
+"k": "practical",
+"id": "851ca3a110ef",
+"x": "a5801d186968"
+},
+{
+"w": "9",
+"t": "Blood and Circulatory System",
+"k": "practical",
+"id": "5d508201493d",
+"x": "fe3c68315519"
+},
+{
+"w": "9",
+"t": "Nervous System: Anatomy and Histology of the Central and Peripheral Nervous Systems",
+"k": "theoretical",
+"id": "6c86a13d1efd",
+"x": "8dc1dbf7df8f"
+},
+{
+"w": "10",
+"t": "Urinary System: Anatomy and Histology",
+"k": "theoretical",
+"id": "536c562dc6be",
+"x": "a8a5c723295b"
+},
+{
+"w": "10",
+"t": "Respiratory System",
+"k": "practical",
+"id": "fe63e867a1e5",
+"x": "877690876435"
+},
+{
+"w": "11",
+"t": "Integumentary System: Skin Layers, Thick and Thin Skin, Hair Follicles, and Cutaneous Glands",
+"k": "theoretical",
+"id": "c6c9e594ad6e",
+"x": "051221154334"
+},
+{
+"w": "12",
+"t": "Endocrine System: Anatomy of the Major Endocrine Glands",
+"k": "theoretical",
+"id": "4617e432e840",
+"x": "2faba470d642"
+},
+{
+"w": "13",
+"t": "Musculoskeletal, Lymphatic, and Immune System Terminology",
+"k": "theoretical",
+"id": "b9181a78eb02",
+"x": "081eaeb74610"
+},
+{
+"w": "14",
+"t": "Endocrine System: Histology of the Major Endocrine Glands",
+"k": "theoretical",
+"id": "83d21b531603",
+"x": "c239531706e5"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a8d41e33bc85",
+"x": "4d6064607f03"
+}
+]
+},
+{
+"name": "Medical Physics",
+"nameEn": "Medical Physics",
+"code": "AHU17105",
+"stage": "1",
+"semester": "1",
+"system": "semester",
+"oid": "052cd793-9804-53fb-8566-300eaad4d4dc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvglhgf7td5m&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General concept of Thermodynamic",
+"k": "theoretical",
+"id": "92c444b2419b",
+"x": "e805826087c7"
+},
+{
+"w": "1",
+"t": "Simple Pendulum",
+"k": "practical",
+"id": "a73abaab898b",
+"x": "33676518386b"
+},
+{
+"w": "2",
+"t": "Hooke's law",
+"k": "practical",
+"id": "0218bf4f706e",
+"x": "2449b500eb70"
+},
+{
+"w": "2",
+"t": "Pressure,temperature",
+"k": "theoretical",
+"id": "f948cebcdccd",
+"x": "be9bc23f4fc6"
+},
+{
+"w": "3",
+"t": "Heat and energy",
+"k": "theoretical",
+"id": "67ebdffe07c5",
+"x": "8d21d5fc8b5d"
+},
+{
+"w": "3",
+"t": "Viscosity of a liquid",
+"k": "practical",
+"id": "e79a2a4c4b39",
+"x": "d0595fdf51aa"
+},
+{
+"w": "4",
+"t": "1st law of thermodynamic",
+"k": "theoretical",
+"id": "6219e6c9154b",
+"x": "5a2d2e9b63df"
+},
+{
+"w": "4",
+"t": "Mechanical Joule equivalent",
+"k": "practical",
+"id": "eac6892b21e0",
+"x": "c1f301b6eb5d"
+},
+{
+"w": "5",
+"t": "Boyles law",
+"k": "theoretical",
+"id": "0a101f5e82b2",
+"x": "a30351165c98"
+},
+{
+"w": "5",
+"t": "The focal length of convex lens",
+"k": "practical",
+"id": "4ca4c5894f5e",
+"x": "2d39da0b5373"
+},
+{
+"w": "6",
+"t": "Electromagnetic radiation",
+"k": "theoretical",
+"id": "0e720c88d9a4",
+"x": "3b6c9f2969d8"
+},
+{
+"w": "6",
+"t": "Ohm's Law",
+"k": "practical",
+"id": "1c6723979650",
+"x": "dadc9bda29af"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "3663a71875be",
+"x": "c951909dce07"
+},
+{
+"w": "7",
+"t": "refractive index of glass",
+"k": "practical",
+"id": "bc691db01b7a",
+"x": "f2ad705e708d"
+},
+{
+"w": "8",
+"t": "Friction coefficient",
+"k": "practical",
+"id": "38fdc9af3653",
+"x": "ca3ea09c553b"
+},
+{
+"w": "8",
+"t": "Maxell equation",
+"k": "theoretical",
+"id": "906b91dd1029",
+"x": "de06ad96bb15"
+},
+{
+"w": "9",
+"t": "Boyl's law",
+"k": "practical",
+"id": "7e39de2f209e",
+"x": "1ef1ce9cd6da"
+},
+{
+"w": "9",
+"t": "Physics optics",
+"k": "theoretical",
+"id": "d4e728b8d505",
+"x": "6e7f0fe1f94d"
+},
+{
+"w": "10",
+"t": "Kirshoffs law",
+"k": "theoretical",
+"id": "241a058d2096",
+"x": "d3232649ea47"
+},
+{
+"w": "10",
+"t": "laser divergence",
+"k": "practical",
+"id": "fa69d289b94a",
+"x": "49fb1d5a3e0d"
+},
+{
+"w": "11",
+"t": "Plank law",
+"k": "theoretical",
+"id": "356d63b152db",
+"x": "282aec222453"
+},
+{
+"w": "12",
+"t": "X-ray spectra",
+"k": "theoretical",
+"id": "0490c55990e4",
+"x": "95d317a8d88c"
+},
+{
+"w": "13",
+"t": "Gamma ray",
+"k": "theoretical",
+"id": "0a7e2bf83823",
+"x": "ed41f578ef83"
+},
+{
+"w": "14",
+"t": "LEASER",
+"k": "theoretical",
+"id": "345330e162c8",
+"x": "36ed4bfac8b4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "348376bf96b9",
+"x": "16c6d3be5240"
+}
+]
+},
+{
+"name": "Computer Science",
+"nameEn": "Computer Science",
+"code": "MHE00005",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "5affe8da-9f15-5b09-9d72-1300b5c9ff78",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwqve7uurs0c&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Computer Fundamentals and Windows Operating System: Basic computer operations, Windows environment, and file and folder management.",
+"k": "practical",
+"id": "4691731806dd",
+"x": "e78c12a1882f"
+},
+{
+"w": "1",
+"t": "Introduction to Computer: Concepts of Hardware and Software with their components; Concept of Computing, Data and Information; Connecting input/output devices, and peripherals to CPU.",
+"k": "theoretical",
+"id": "99e0f462d314",
+"x": "e49d2aded6b9"
+},
+{
+"w": "2",
+"t": "Computer Components: Computer Portions, Hardware Parts, I/O Units, Memory Types.",
+"k": "theoretical",
+"id": "285c1b8efd31",
+"x": "aefa8ae48c0d"
+},
+{
+"w": "2",
+"t": "Email Services (Gmail): Creating an email account, sending and receiving messages, and attaching files.",
+"k": "practical",
+"id": "39c99873da20",
+"x": "144f6b929f51"
+},
+{
+"w": "3",
+"t": "Computer Components (Cont.): Basic CPU Components, Computer Ports, Personal Computer, Personal Computer (Features and Types).",
+"k": "theoretical",
+"id": "57e1cd62a8fc",
+"x": "70625b0c7370"
+},
+{
+"w": "3",
+"t": "Cloud Storage (Google Drive): Uploading, organizing, storing, and sharing files.",
+"k": "practical",
+"id": "8b29d93fa2b3",
+"x": "3bd45b86b97c"
+},
+{
+"w": "4",
+"t": "Word Processing Using Microsoft Word: Creating documents, formatting text and paragraphs, and inserting and formatting tables.",
+"k": "practical",
+"id": "9912b4c8b4c6",
+"x": "b6b77c09f58e"
+},
+{
+"w": "4",
+"t": "Operating System and Graphical User Interface GUI: Operating System; Basics of Common Operating Systems; The User Interface; Using Mouse Techniques.",
+"k": "theoretical",
+"id": "a6b4c1640225",
+"x": "197da152067f"
+},
+{
+"w": "5",
+"t": "Operating System and Graphical User Interface GUI (Cont.): Use of Common Icons, Status Bar, Using Menu and Menu-selection, Concept of Folders and Directories, Opening and Closing of Different Windows; Creating Shortcuts.",
+"k": "theoretical",
+"id": "5cde5e3e0202",
+"x": "cfc9f5287278"
+},
+{
+"w": "5",
+"t": "Word Processing Using Google Docs: Creating and formatting documents and collaborative document editing.",
+"k": "practical",
+"id": "b63a35d3de19",
+"x": "8378723dae83"
+},
+{
+"w": "6",
+"t": "Spreadsheets Using Microsoft Excel: Data entry, cell formatting, and basic formulas.",
+"k": "practical",
+"id": "89b77ddb0aad",
+"x": "8acb1badac79"
+},
+{
+"w": "6",
+"t": "Word Processing: Word Processing Basics; Basic Features of Word Processors, Opening and Closing of Documents, Text Creation and Manipulation; Formatting Text and Paragraphs, Using Templates for Document Creation.",
+"k": "theoretical",
+"id": "d5d8e9abf974",
+"x": "60bc47f45e37"
+},
+{
+"w": "7",
+"t": "Spreadsheets Using Google Sheets: Creating spreadsheets, using basic functions, and organizing data.",
+"k": "practical",
+"id": "865440e6576e",
+"x": "3e8d54cbf6b5"
+},
+{
+"w": "8",
+"t": "Word Processing (Cont.): Creating and Managing Tables, Utilizing Styles and Themes, Spell Check and Grammar Tools, Using Headers and Footers.",
+"k": "theoretical",
+"id": "6c0a03d68299",
+"x": "c28c11342c4d"
+},
+{
+"w": "8",
+"t": "Presentations Using Microsoft PowerPoint: Creating slides and formatting presentations.",
+"k": "practical",
+"id": "c1926f235071",
+"x": "b841a0cf4339"
+},
+{
+"w": "9",
+"t": "Spread Sheet: Introduction to Spreadsheet Software, Creating and Formatting Worksheets, Sorting and Filtering Data, Using Formulas and Functions.",
+"k": "theoretical",
+"id": "5fe3b84c62cb",
+"x": "148832c6407b"
+},
+{
+"w": "9",
+"t": "Presentations Using Google Slides: Designing slides and inserting images and multimedia elements.",
+"k": "practical",
+"id": "8192a27ad1f2",
+"x": "d1ef0e341751"
+},
+{
+"w": "10",
+"t": "Spread Sheet (Cont.): Using Formulas and Functions, Using Pivot Tables for Data Analysis, Data Validation and Error Checking, Data Visualization: Creating Charts and Graphs.",
+"k": "theoretical",
+"id": "2950ab1f3462",
+"x": "cae1615684d9"
+},
+{
+"w": "10",
+"t": "Google Forms: Creating online surveys and quizzes and collecting responses.",
+"k": "practical",
+"id": "50b9a707b622",
+"x": "1963ea895a43"
+},
+{
+"w": "11",
+"t": "Presentation Software: Introduction to Presentation Software, Overview of Popular Presentation Tools, Creating a New Presentation, Using Templates and Themes, Inserting and Formatting Text and Images, Transition and Animation Effects.",
+"k": "theoretical",
+"id": "bbf6d72c1fa6",
+"x": "3563ac7a0521"
+},
+{
+"w": "12",
+"t": "Presentation Software (Cont.): Using Speaker Notes and Timers, Advanced Features: Hyperlinks and Action Buttons, Troubleshooting Common Presentation Issues, Future Trends in Presentation Technology.",
+"k": "theoretical",
+"id": "4212f5030d0a",
+"x": "f2e7ff29aa2e"
+},
+{
+"w": "13",
+"t": "Introduction to Internet and Web Browsers: Computer Networks: Basic, LAN, WAN; Concept of Internet and its Applications; Connecting to Internet.",
+"k": "theoretical",
+"id": "5de92671ae98",
+"x": "7174cdf7899e"
+},
+{
+"w": "14",
+"t": "Introduction to Internet and Web Browsers (Cont.): World Wide Web; Web Browsing Software’s; Search Engines; Understanding URL; Domain Name; IP Address.",
+"k": "theoretical",
+"id": "6dac72419d86",
+"x": "9423a1ac3bc8"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f7c212d8d7be",
+"x": "975ccdde8a65"
+}
+]
+},
+{
+"name": "Organic Chemistry I",
+"nameEn": "Organic Chemistry I",
+"code": "AHU17113",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "423f0bda-077a-5bfb-95f1-2a0bffc22006",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwpdbgmqdfu9&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to organic chemistry; chemical bonds: ionic, covalent, polar covalent and coordinate covalent bonds",
+"k": "theoretical",
+"id": "6f967a64a6e5",
+"x": "de19aebb0c9b"
+},
+{
+"w": "1",
+"t": "Determination of Melting and Boiling Points",
+"k": "practical",
+"id": "eab8ed9d6fca",
+"x": "9b2930c13ef9"
+},
+{
+"w": "2",
+"t": "Atomic orbitals (s and p); orbital hybridization: sp, sp2 and sp3 (BeCl2, BF3, ethylene, acetylene, methane)",
+"k": "theoretical",
+"id": "75514ea125e2",
+"x": "ea5cc9925195"
+},
+{
+"w": "2",
+"t": "Recrystallization and Drying of Crystals",
+"k": "practical",
+"id": "79b2f9c0ac2d",
+"x": "8d67539283b5"
+},
+{
+"w": "3",
+"t": "Distillation",
+"k": "practical",
+"id": "65b82608dadf",
+"x": "768852909849"
+},
+{
+"w": "3",
+"t": "Alkanes: methane – structure, physical properties, sources, oxidation and combustion",
+"k": "theoretical",
+"id": "96d311e38e6f",
+"x": "01479646c691"
+},
+{
+"w": "4",
+"t": "Determination of Solubility Class",
+"k": "practical",
+"id": "b24811a1f69d",
+"x": "50dfa7bed19a"
+},
+{
+"w": "4",
+"t": "Halogenation of methane: free-radical chain mechanism (initiation, propagation, termination); inhibitors; alicyclic hydrocarbons (nomenclature, preparation, ring-opening reactions)",
+"k": "theoretical",
+"id": "f4cab048ef6b",
+"x": "a000051b9c9b"
+},
+{
+"w": "5",
+"t": "Alkenes: structure of ethylene, the C=C double bond (σ and π bonds), geometric isomerism (cis/trans, Z/E), nomenclature and physical properties",
+"k": "theoretical",
+"id": "1ee205abbb3d",
+"x": "e6283b511693"
+},
+{
+"w": "5",
+"t": "Identification of Alcohols",
+"k": "practical",
+"id": "4770c24c96fe",
+"x": "66a6314e1ef1"
+},
+{
+"w": "6",
+"t": "Identification of Phenols",
+"k": "practical",
+"id": "b87bca5fb747",
+"x": "7b151dbce35a"
+},
+{
+"w": "6",
+"t": "Preparation of alkenes: cracking of petroleum, dehydrohalogenation of alkyl halides, dehydration of alcohols, dehalogenation, reduction of alkynes",
+"k": "theoretical",
+"id": "d148c1670d31",
+"x": "ce4bef778cb7"
+},
+{
+"w": "7",
+"t": "Identification of Aldehydes and Ketones",
+"k": "practical",
+"id": "a31f883cb50a",
+"x": "05dcc586fed4"
+},
+{
+"w": "8",
+"t": "Carbocations: structure, classification, stability and rearrangements (1,2-shifts)",
+"k": "theoretical",
+"id": "73310cc5e199",
+"x": "d3a25e0ffbca"
+},
+{
+"w": "8",
+"t": "Identification of Carboxylic Acids",
+"k": "practical",
+"id": "a5ac7c94f60c",
+"x": "b5951b557372"
+},
+{
+"w": "9",
+"t": "Reactions of alkenes: hydrogenation, addition of halogens, addition of hydrogen halides (Markovnikov's rule), addition of H2SO4 and water",
+"k": "theoretical",
+"id": "42f777fbb572",
+"x": "861f21affdd6"
+},
+{
+"w": "9",
+"t": "Preparation of Esters and Soap",
+"k": "practical",
+"id": "df708e85ef94",
+"x": "96c5d6bc7765"
+},
+{
+"w": "10",
+"t": "Free-radical addition (anti-Markovnikov, peroxide effect); rearrangement in electrophilic addition; halohydrin formation; hydroxylation (Baeyer test)",
+"k": "theoretical",
+"id": "3151adb437f2",
+"x": "f0a0e13353ae"
+},
+{
+"w": "10",
+"t": "Identification of Amines",
+"k": "practical",
+"id": "47536492a5b5",
+"x": "30ecdda03880"
+},
+{
+"w": "11",
+"t": "Alcohols: structure, classification (1°, 2°, 3°), nomenclature (common, carbinol, IUPAC) and preparation (Grignard reagent, hydrolysis of alkyl halides)",
+"k": "theoretical",
+"id": "06e0ac3b1fcc",
+"x": "7e2a1ef63be7"
+},
+{
+"w": "12",
+"t": "Reactions of alcohols: C–OH cleavage (hydrogen halides, PX3, dehydration) and O–H cleavage (acidity, ester formation, oxidation)",
+"k": "theoretical",
+"id": "fcebfa0d11b9",
+"x": "11238631a280"
+},
+{
+"w": "13",
+"t": "Alkyl halides: structure, nomenclature, physical properties, preparation; nucleophilic substitution, elimination, Grignard reagent, reduction",
+"k": "theoretical",
+"id": "9df8c0e16d6f",
+"x": "bb0c2cd5e1d6"
+},
+{
+"w": "14",
+"t": "Alkynes: structure, nomenclature, physical properties, preparation and reactions (addition reactions, acidity, heavy-metal acetylides)",
+"k": "theoretical",
+"id": "f0d476f8fb2a",
+"x": "a30de5fdbf75"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "af7e16e714b3",
+"x": "a85b8ddae538"
+}
+]
+},
+{
+"name": "Physiology I",
+"nameEn": "Physiology I",
+"code": "AHU17111",
+"stage": "1",
+"semester": "2",
+"system": "semester",
+"oid": "5c00f2ab-b32e-5c5e-bf37-3f714da83656",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx0f6lu5q7rw&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to physiology: How is the body organized?",
+"k": "theoretical",
+"id": "71ab118d7ccb",
+"x": "252289851cdb"
+},
+{
+"w": "1",
+"t": "measurement of body temperature",
+"k": "practical",
+"id": "f573cd3a3a4e",
+"x": "686a9f9ad03f"
+},
+{
+"w": "2",
+"t": "measurement of blood pressure",
+"k": "practical",
+"id": "4d81408a929b",
+"x": "84f9082556a3"
+},
+{
+"w": "2",
+"t": "Homeostasis: Framework for Human Physiology",
+"k": "theoretical",
+"id": "a54591fa3a61",
+"x": "83b49bf6ece8"
+},
+{
+"w": "3",
+"t": "Homeostasis: Framework for Human Physiology",
+"k": "theoretical",
+"id": "7b73cea3889e",
+"x": "ab217fae3302"
+},
+{
+"w": "3",
+"t": "glucose tolerance teat",
+"k": "practical",
+"id": "84925ab60de0",
+"x": "666f033f0dbb"
+},
+{
+"w": "4",
+"t": "glucose tolerance test",
+"k": "practical",
+"id": "740355367e47",
+"x": "7256b2d44eb4"
+},
+{
+"w": "4",
+"t": "Cellular structure, protein, and metabolic pathways",
+"k": "theoretical",
+"id": "7e55f718ace5",
+"x": "4297b8714eb1"
+},
+{
+"w": "5",
+"t": "Cellular structure, protein, and metabolic pathways",
+"k": "theoretical",
+"id": "264434f5faa3",
+"x": "1b61d541ecfa"
+},
+{
+"w": "5",
+"t": "blood physiology",
+"k": "practical",
+"id": "89ec53006d3e",
+"x": "655ea8a5984e"
+},
+{
+"w": "6",
+"t": "WBC count",
+"k": "practical",
+"id": "05fb4c9eb2f1",
+"x": "ed321e5f3756"
+},
+{
+"w": "6",
+"t": "Movement of Molecules across Cell Membranes",
+"k": "theoretical",
+"id": "fc79dc8df3a8",
+"x": "28b7dc741715"
+},
+{
+"w": "7",
+"t": "differential WBC",
+"k": "practical",
+"id": "e2e2cbe55a5e",
+"x": "a55a07a402fd"
+},
+{
+"w": "8",
+"t": "Movement of Molecules across Cell Membranes",
+"k": "theoretical",
+"id": "bb1b73e7351f",
+"x": "e3283b9778d6"
+},
+{
+"w": "8",
+"t": "Osmosis across the plasma membrane",
+"k": "practical",
+"id": "e28b6da2dae6",
+"x": "df576c2a274b"
+},
+{
+"w": "9",
+"t": "Examination of vision",
+"k": "practical",
+"id": "1c8280c67dc9",
+"x": "e027df20b733"
+},
+{
+"w": "9",
+"t": "Cell signaling in physiology",
+"k": "theoretical",
+"id": "c303a95492ff",
+"x": "7d0c035c046b"
+},
+{
+"w": "10",
+"t": "Cell signaling in physiology",
+"k": "theoretical",
+"id": "02e124f3a2f5",
+"x": "dcc21f5f42ff"
+},
+{
+"w": "10",
+"t": "Examination of vision",
+"k": "practical",
+"id": "8ef732cb9d84",
+"x": "cb9b5dd9006a"
+},
+{
+"w": "11",
+"t": "Neuronal signaling and the structure of the nervous system",
+"k": "theoretical",
+"id": "97a069f6a748",
+"x": "27a093ce12ff"
+},
+{
+"w": "12",
+"t": "Neuronal signaling and the structure of the nervous system",
+"k": "theoretical",
+"id": "4ba978334064",
+"x": "c660f7887223"
+},
+{
+"w": "13",
+"t": "Sensory physiology",
+"k": "theoretical",
+"id": "95eafd324671",
+"x": "bb4e01de4335"
+},
+{
+"w": "14",
+"t": "Sensory physiology",
+"k": "theoretical",
+"id": "700e9f7df59c",
+"x": "8c7497e87af4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "80029f687eb8",
+"x": "5b7cf6fa92a2"
+}
+]
+},
+{
 "name": "Computer Science",
 "nameEn": "Computer Science",
 "code": "MHE00015",
@@ -194,6 +1293,4661 @@
 "k": "theoretical",
 "id": "b8cf9ecc0d3e",
 "x": "cd8b3ab822e3"
+}
+]
+},
+{
+"name": "Medical Microbiology I",
+"nameEn": "Medical Microbiology I",
+"code": "AHU17121",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "1228047c-702b-5905-ad31-85efb18e4160",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuxtoc8nvomh&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to microbiology",
+"k": "theoretical",
+"id": "d265dbbe89ce",
+"x": "2719436b13f4"
+},
+{
+"w": "1",
+"t": "Biosafety: Lab safety rules for students Laboratory Devices Sterilization Methods",
+"k": "practical",
+"id": "eb8d2f2052b5",
+"x": "11743bf7ab82"
+},
+{
+"w": "2",
+"t": "Diagnosing Microorganisms (Microscopic Methods): Preparation of Fixed Smears, Simple Staining, and Gram Staining",
+"k": "practical",
+"id": "73bc85f90378",
+"x": "d0c771b56160"
+},
+{
+"w": "2",
+"t": "Bacterial classification and structure",
+"k": "theoretical",
+"id": "c3861d2a11be",
+"x": "2c159298cce8"
+},
+{
+"w": "3",
+"t": "Bacterial pathogenicity and Bacterial genetic",
+"k": "theoretical",
+"id": "795c1c578da5",
+"x": "9ca68c493371"
+},
+{
+"w": "3",
+"t": "Culture Media: Types, Uses, and Macroscopic Characteristics of Bacterial Colonies; Methods of Inoculation and Isolation of Pure Culture",
+"k": "practical",
+"id": "b1d4d023842a",
+"x": "d3b143ca93b2"
+},
+{
+"w": "4",
+"t": "Bacterial growth physiology and biofilm",
+"k": "theoretical",
+"id": "4bcf0b684e7d",
+"x": "527a526c1dbb"
+},
+{
+"w": "4",
+"t": "Biochemical Tests II: IMViC Tests, Urease Test, and Catalase Test",
+"k": "practical",
+"id": "c0ec2f49f6ca",
+"x": "ef587bdc25b1"
+},
+{
+"w": "5",
+"t": "Preparation and Performance of the Triple Sugar Iron (TSI) Agar Test.",
+"k": "practical",
+"id": "241394eee6de",
+"x": "4b3c80f167b8"
+},
+{
+"w": "5",
+"t": "Normal Flora",
+"k": "theoretical",
+"id": "5f111f856276",
+"x": "32881d30f90b"
+},
+{
+"w": "6",
+"t": "Antimicrobial resistance",
+"k": "theoretical",
+"id": "6978ba1f697d",
+"x": "e8c976afe19c"
+},
+{
+"w": "6",
+"t": "Antimicrobial Susceptibility Testing (AST) – Part I environmental Importance and Antimicrobial Resistance Surveillance",
+"k": "practical",
+"id": "6cd65761509c",
+"x": "5afba82c3f43"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "3282a6110fe7",
+"x": "91aa48852a83"
+},
+{
+"w": "7",
+"t": "Antimicrobial Susceptibility Testing (AST) – Part II: environmental Importance and Antimicrobial Resistance Surveillance",
+"k": "practical",
+"id": "fa04a0fc8ba9",
+"x": "f2c69ca14e8b"
+},
+{
+"w": "8",
+"t": "Staphylococcus and Streptococcus and Bacillus",
+"k": "theoretical",
+"id": "3aea8322dcbb",
+"x": "c67147a9dfd3"
+},
+{
+"w": "8",
+"t": "Introduction to Gram-Positive Rods: Corynebacterium diphtheriae, Bacillus anthracis, and Bacillus subtilis.",
+"k": "practical",
+"id": "d1c8d4f0aa2c",
+"x": "1b86e0bafb17"
+},
+{
+"w": "9",
+"t": "Clostridium Gram positive: Corynebacterium",
+"k": "theoretical",
+"id": "13dff3636b2c",
+"x": "061d22ebae0c"
+},
+{
+"w": "9",
+"t": "Introduction to Clostridium perfringens: Gas Gangrene, Cooked Meat Medium, and Nagler Test.",
+"k": "practical",
+"id": "1e794e4d5c30",
+"x": "312c2f0f9e8a"
+},
+{
+"w": "10",
+"t": "Neisseria ,Enteroba. E. coli Gram negative: Salmonella and Shigella Gram negative: Klebsiella and Proteus Non-enteric Pseudomonas and Vibrio",
+"k": "theoretical",
+"id": "1bdca3e72a0b",
+"x": "405c2a74ee02"
+},
+{
+"w": "10",
+"t": "characteristics of Clostridium Species: Clostridium tetani, Clostridium botulinum, and Clostridioides difficile.",
+"k": "practical",
+"id": "860d25921edd",
+"x": "ae3614b00ebc"
+},
+{
+"w": "11",
+"t": "Klebsiella and Proteus Non-enteric Pseudomonas and Vibrio",
+"k": "theoretical",
+"id": "75b446ab1003",
+"x": "74ce1be7c913"
+},
+{
+"w": "12",
+"t": "Brucella, Bordetella and Hemophilus H. pylori and Campylobacter Treponema, Yersinia and Actinomycetes , Mycobacteria",
+"k": "theoretical",
+"id": "5b6d35e9ac12",
+"x": "0d0ec65c4629"
+},
+{
+"w": "13",
+"t": "Antimicrobial stewardship",
+"k": "theoretical",
+"id": "b19bd950b596",
+"x": "25b5b81151bb"
+},
+{
+"w": "14",
+"t": "Recombinant biotechnology Probiotics, prebiotics and postbiotics",
+"k": "theoretical",
+"id": "8b9311e27da4",
+"x": "7abf45941b0b"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "62c7acb3fd3a",
+"x": "def9073a41f3"
+}
+]
+},
+{
+"name": "Organic Chemistry II",
+"nameEn": "Organic Chemistry II",
+"code": "AHU17122",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "0eeff99d-d530-5d4f-bde4-acf44d33e9cb",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvfo6hvr72n9&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Identification of Carboxylic Acids: Conceptual Explanation, Practical Identification Using a Known Sample, and Final Quiz on Unknown Samples.",
+"k": "practical",
+"id": "943849ee80e4",
+"x": "1efedfc40a8e"
+},
+{
+"w": "1",
+"t": "Aromatic Hydrocarbons: Introduction and structure",
+"k": "theoretical",
+"id": "d6f8f267677d",
+"x": "9dcab7240d4c"
+},
+{
+"w": "2",
+"t": "Aromaticity and Electrophilic Aromatic Substitution (EAS) Mechanisms",
+"k": "theoretical",
+"id": "acd8cacfedb2",
+"x": "ae599f878985"
+},
+{
+"w": "2",
+"t": "Identification of Amines: Practical Identification Using Known and Unknown Samples.",
+"k": "practical",
+"id": "b20f4d7dbb09",
+"x": "a98e05ed64fd"
+},
+{
+"w": "3",
+"t": "Cannizzaro reaction",
+"k": "practical",
+"id": "09a3bc558f47",
+"x": "3f047ebb7acf"
+},
+{
+"w": "3",
+"t": "Nucleophilic Mechanism and Arenes reactions",
+"k": "theoretical",
+"id": "f1c1c4aca961",
+"x": "c9b200c3129c"
+},
+{
+"w": "4",
+"t": "Carboxylic acids: Structure and properties",
+"k": "theoretical",
+"id": "43606524ea1d",
+"x": "8659fc8933af"
+},
+{
+"w": "4",
+"t": "Identification of phenols (known samples)",
+"k": "practical",
+"id": "bc6094d11a62",
+"x": "bd28c486b986"
+},
+{
+"w": "5",
+"t": "Reaction of acids and derivatives",
+"k": "theoretical",
+"id": "8a6ca70720fc",
+"x": "a090e77b431d"
+},
+{
+"w": "5",
+"t": "Identification of phenols (quiz and unknown)",
+"k": "practical",
+"id": "e6d57215cd54",
+"x": "29361459e322"
+},
+{
+"w": "6",
+"t": "Identification of aldehydes and ketones (known sample)",
+"k": "practical",
+"id": "153f84e83d5f",
+"x": "4ab6b859a6f0"
+},
+{
+"w": "6",
+"t": "Functional groups: Esters",
+"k": "theoretical",
+"id": "d40973707e06",
+"x": "d6c012e22311"
+},
+{
+"w": "7",
+"t": "Identification of aldehydes and ketones (quiz and unknown)",
+"k": "practical",
+"id": "7cffc6572c96",
+"x": "1672772109ff"
+},
+{
+"w": "7",
+"t": "Amides: Synthesis and properties",
+"k": "theoretical",
+"id": "a7659de37e30",
+"x": "aa428c4511d9"
+},
+{
+"w": "8",
+"t": "Identification of alcohols (known sample, quiz and unknown)",
+"k": "practical",
+"id": "02ee31aecf66",
+"x": "7ca460baefb4"
+},
+{
+"w": "8",
+"t": "MID EX",
+"k": "theoretical",
+"id": "a639be45b619",
+"x": "2f10e73e88ce"
+},
+{
+"w": "9",
+"t": "Amine Aliphatic",
+"k": "theoretical",
+"id": "176d792f78c5",
+"x": "abb0311c4436"
+},
+{
+"w": "9",
+"t": "Identification of organic compound (general known)",
+"k": "practical",
+"id": "8afd56736486",
+"x": "2290b127c80e"
+},
+{
+"w": "10",
+"t": "Amine Aromatic",
+"k": "theoretical",
+"id": "6af196835f61",
+"x": "a2db84fca898"
+},
+{
+"w": "10",
+"t": "Identification of Organic Compounds (Unknown Sample)",
+"k": "practical",
+"id": "82c4f61a4334",
+"x": "814dc80c7420"
+},
+{
+"w": "11",
+"t": "Reaction of amines",
+"k": "theoretical",
+"id": "d5b0ae31a126",
+"x": "44ae30943347"
+},
+{
+"w": "12",
+"t": "Aldehydes & Ketones",
+"k": "theoretical",
+"id": "fa4009304681",
+"x": "b6c59d6381a9"
+},
+{
+"w": "13",
+"t": "Mechanism of Aldol condensation",
+"k": "theoretical",
+"id": "d9ee4c26dda0",
+"x": "c491d5024cc8"
+},
+{
+"w": "14",
+"t": "Phenols: Acidity and reactions",
+"k": "theoretical",
+"id": "efc91085c657",
+"x": "4b5aadb9147c"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c82a091588c0",
+"x": "ae5acffd6625"
+}
+]
+},
+{
+"name": "Physical Pharmacy I",
+"nameEn": "Physical Pharmacy I",
+"code": "AHU17123",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "bba6b885-c6dd-5ddf-9a7d-24bc58d62d57",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgzmrxmrxbz&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to physical pharmacy",
+"k": "practical",
+"id": "8e7a312a4601",
+"x": "9b15f8ca47ea"
+},
+{
+"w": "1",
+"t": "state of matter",
+"k": "theoretical",
+"id": "9e7c83c2f513",
+"x": "3a34af690506"
+},
+{
+"w": "2",
+"t": "state of matter",
+"k": "theoretical",
+"id": "be4542e76b4a",
+"x": "fbb42db3ea4b"
+},
+{
+"w": "2",
+"t": "Expression of concentration in pharmaceutical preparation - Part 1",
+"k": "practical",
+"id": "ed2c4e4f0d2d",
+"x": "85681f55ca28"
+},
+{
+"w": "3",
+"t": "thermodynamics",
+"k": "theoretical",
+"id": "28b05debf7e2",
+"x": "df0bff372933"
+},
+{
+"w": "3",
+"t": "Expression of concentration in pharmaceutical preparation- Part 2",
+"k": "practical",
+"id": "d1ac679c1d8b",
+"x": "b2d0d0cf843b"
+},
+{
+"w": "4",
+"t": "Phase diagram for a two-component system",
+"k": "practical",
+"id": "07ae03daf25e",
+"x": "0d2e7964c43b"
+},
+{
+"w": "4",
+"t": "thermodynamics",
+"k": "theoretical",
+"id": "bfadf7c3bddb",
+"x": "e727b5a83d7c"
+},
+{
+"w": "5",
+"t": "Phenol-water Binary System",
+"k": "practical",
+"id": "32f20592ad17",
+"x": "ba69e77f2d9d"
+},
+{
+"w": "5",
+"t": "non electrolyte",
+"k": "theoretical",
+"id": "6f631ecc01fd",
+"x": "2d9ba32e727f"
+},
+{
+"w": "6",
+"t": "Phase diagram for a Three-component system - Part 1",
+"k": "practical",
+"id": "ac0d60467b65",
+"x": "04b542d6d5ed"
+},
+{
+"w": "6",
+"t": "non electrolyte",
+"k": "theoretical",
+"id": "e8f5a5285901",
+"x": "a5fa36c9b3bf"
+},
+{
+"w": "7",
+"t": "Phase diagram for a Three-component system - Part 2",
+"k": "practical",
+"id": "31a73065ca76",
+"x": "81b930a42943"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "381680957e50",
+"x": "9adaabf0b260"
+},
+{
+"w": "8",
+"t": "Determination of Density and Specific gravity of Liquids by Pycnometer",
+"k": "practical",
+"id": "e8e0b0634b5e",
+"x": "ac5aef387d40"
+},
+{
+"w": "8",
+"t": "electrolytes",
+"k": "theoretical",
+"id": "f0e68ebaf3a2",
+"x": "073962db6851"
+},
+{
+"w": "9",
+"t": "Buffer Solution",
+"k": "practical",
+"id": "1c32056640a8",
+"x": "38f1e7183b03"
+},
+{
+"w": "9",
+"t": "electrolytes",
+"k": "theoretical",
+"id": "92a809036539",
+"x": "2c9fbe8c602c"
+},
+{
+"w": "10",
+"t": "ionic equilibrium",
+"k": "theoretical",
+"id": "585f6cf340a7",
+"x": "c9dcc93ba69a"
+},
+{
+"w": "10",
+"t": "Buffer Capacity",
+"k": "practical",
+"id": "a2867b1477bc",
+"x": "5835ec9390b1"
+},
+{
+"w": "11",
+"t": "ionic equilibrium",
+"k": "theoretical",
+"id": "180b6fe83a69",
+"x": "b8247e8848df"
+},
+{
+"w": "12",
+"t": "buffer solution",
+"k": "theoretical",
+"id": "064defb4d674",
+"x": "1292bbf09ccb"
+},
+{
+"w": "13",
+"t": "buffer solution",
+"k": "theoretical",
+"id": "e3f06f9533a4",
+"x": "504ec4609e3f"
+},
+{
+"w": "14",
+"t": "buffer capacity",
+"k": "theoretical",
+"id": "1e2b30714aca",
+"x": "f964b744bf23"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "cf849c80d19c",
+"x": "7ff8e0f01074"
+}
+]
+},
+{
+"name": "Physiology II",
+"nameEn": "Physiology II",
+"code": "AHU17124",
+"stage": "2",
+"semester": "3",
+"system": "semester",
+"oid": "420d32fb-7161-5ae8-ac04-6fc6ee911a07",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv0mzg54fw1h&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Effect of pH, Temperature, Extracellular K+, and Glucose on Muscle Function: Organ Bath Responses",
+"k": "practical",
+"id": "5856212d9471",
+"x": "949adf108440"
+},
+{
+"w": "1",
+"t": "skeletal muscle ( introduction, structure, contraction relaxation coupling, neuromuscular junction)",
+"k": "theoretical",
+"id": "631b8036f41f",
+"x": "4e9ecb36eb16"
+},
+{
+"w": "2",
+"t": "skeletal muscle ( types of skeletal muscle, metabolism, fatigue)",
+"k": "theoretical",
+"id": "4fb71977d9e7",
+"x": "3ac41c7216df"
+},
+{
+"w": "2",
+"t": "RBC count",
+"k": "practical",
+"id": "7190dd762160",
+"x": "d236d498e7e2"
+},
+{
+"w": "3",
+"t": "blood groups",
+"k": "practical",
+"id": "0534596159ed",
+"x": "0088c2e988ad"
+},
+{
+"w": "3",
+"t": "smooth muscle ( structure, contraction relaxation coupling, control of smooth muscle contraction, types)",
+"k": "theoretical",
+"id": "dad5664996e3",
+"x": "6c8443944572"
+},
+{
+"w": "4",
+"t": "cardiac muscle, introduction to cardiovascular system ( blood)",
+"k": "theoretical",
+"id": "eeaee065be01",
+"x": "b7112950456a"
+},
+{
+"w": "4",
+"t": "Hematocrit",
+"k": "practical",
+"id": "f0d652ead485",
+"x": "1dda23e2c43a"
+},
+{
+"w": "5",
+"t": "heart structure, circulation, cardiac output, blood pressure",
+"k": "theoretical",
+"id": "37f9ed7d80c2",
+"x": "0145261e7349"
+},
+{
+"w": "5",
+"t": "Bleeding Time and Clotting Time Determination",
+"k": "practical",
+"id": "af5a2c70d30e",
+"x": "863b4c362c0d"
+},
+{
+"w": "6",
+"t": "immune system ( introduction , innate immunity)",
+"k": "theoretical",
+"id": "eb71bd238747",
+"x": "ce64abaf6444"
+},
+{
+"w": "6",
+"t": "Hemoglobin Concentration Determination (Sahli’s Acid Hematin Method)",
+"k": "practical",
+"id": "fbf42318ec43",
+"x": "dd27dddabecf"
+},
+{
+"w": "7",
+"t": "Insulin Regulation of Blood Glucose Level",
+"k": "practical",
+"id": "82204cdd884f",
+"x": "7c32ff6eed46"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "d998eec26177",
+"x": "4cd403e91c4a"
+},
+{
+"w": "8",
+"t": "experiments on respiratory system",
+"k": "practical",
+"id": "4251303c1445",
+"x": "6656dd7ece77"
+},
+{
+"w": "8",
+"t": "introduction to immune system",
+"k": "theoretical",
+"id": "d97b04234f50",
+"x": "2c0d0e1c13a7"
+},
+{
+"w": "9",
+"t": "acquired immunity",
+"k": "theoretical",
+"id": "675f9b98b80c",
+"x": "52dbaf665d0d"
+},
+{
+"w": "9",
+"t": "Effect of pH, Temperature, Extracellular K+, and Glucose on Muscle Function: Organ Bath Responses",
+"k": "practical",
+"id": "9d2e78f7a4cc",
+"x": "e05e06ad09e5"
+},
+{
+"w": "10",
+"t": "adaptive immunity",
+"k": "theoretical",
+"id": "63e570dcee76",
+"x": "f14808508932"
+},
+{
+"w": "10",
+"t": "Hemoglobin Concentration Determination (Sahli’s Acid Hematin Method)",
+"k": "practical",
+"id": "c640907f3fea",
+"x": "bb3eed43c0d2"
+},
+{
+"w": "11",
+"t": "energy production and metabolism",
+"k": "theoretical",
+"id": "c6c7a6f59613",
+"x": "fa4c0f758f7c"
+},
+{
+"w": "12",
+"t": "introduction into reproduction",
+"k": "theoretical",
+"id": "e161255fc91e",
+"x": "9bdbecf119b0"
+},
+{
+"w": "13",
+"t": "male reproductive system",
+"k": "theoretical",
+"id": "1632a90591de",
+"x": "ab47b5903da4"
+},
+{
+"w": "14",
+"t": "female reproductive system",
+"k": "theoretical",
+"id": "601cd8c7320c",
+"x": "20f939a79c50"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "8a04d82e49bc",
+"x": "28490bade39f"
+}
+]
+},
+{
+"name": "Medical Microbiology II",
+"nameEn": "Medical Microbiology II",
+"code": "AHU17131",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "acc20c2e-2584-58d2-83ba-3ca19afeda75",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwufwu79arns&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction and classification of the human parasites ,Commensal amoeba; Entamoeba coli",
+"k": "practical",
+"id": "be3ee7467a21",
+"x": "c4eda30f7865"
+},
+{
+"w": "1",
+"t": "Introduction to human parasite and taxonomy",
+"k": "theoretical",
+"id": "c251b08b3d97",
+"x": "371adfc2a45b"
+},
+{
+"w": "2",
+"t": "protozoa : Intestinal: Entamoeba histolytica",
+"k": "practical",
+"id": "573f2151da89",
+"x": "e8b2add02978"
+},
+{
+"w": "2",
+"t": "Protozoa/Sarcodina : intestinal (Entamoeba histolytica)",
+"k": "theoretical",
+"id": "fbd36bd36f74",
+"x": "c6089ae84768"
+},
+{
+"w": "3",
+"t": "Commensal amoeba; Entamoeba coli",
+"k": "practical",
+"id": "0868d1bfcfc3",
+"x": "73bb533f94d3"
+},
+{
+"w": "3",
+"t": "Commensally intestinal amoeba: (Entamoeba coli) / Protozoa/Mastigophora : Intestinal flagellates: (Giardia lamblia)",
+"k": "theoretical",
+"id": "f7103c6fa505",
+"x": "8194919d1976"
+},
+{
+"w": "4",
+"t": "Protozoa/Mastigophora : Intestinal flagellates: Giardia lamblia",
+"k": "practical",
+"id": "1d13f06b076a",
+"x": "b3c07de66115"
+},
+{
+"w": "4",
+"t": "Genital flagellates: (Trichomonas vaginalis)",
+"k": "theoretical",
+"id": "53fd52d33e46",
+"x": "4399e1fe238e"
+},
+{
+"w": "5",
+"t": "Tissue Sporozoa: Toxoplasma gondii",
+"k": "practical",
+"id": "76a391a4e2ce",
+"x": "7278a4013c04"
+},
+{
+"w": "5",
+"t": "Blood and tissue flagellates: (Leishmania spp. & Trypanosoma spp.)",
+"k": "theoretical",
+"id": "a4933864cdc2",
+"x": "15d5d57683a1"
+},
+{
+"w": "6",
+"t": "Protozoa/ Sporozoa (Apicomplexa): Blood Sporozoa: (Plasmodium Spp.)",
+"k": "theoretical",
+"id": "592695321235",
+"x": "8c7c653f79ef"
+},
+{
+"w": "6",
+"t": "Hymenolepis spp.",
+"k": "practical",
+"id": "a7420d50487e",
+"x": "52303d21058b"
+},
+{
+"w": "7",
+"t": "Echinococcus spp",
+"k": "practical",
+"id": "ba190c3e8602",
+"x": "a7282d85d638"
+},
+{
+"w": "8",
+"t": "Tissue Sporozoa: (Toxoplasma gondii ) / Protozoa/ Ciliophora: (Balantidium coli)",
+"k": "theoretical",
+"id": "1211e3f7b489",
+"x": "77a9b69bf419"
+},
+{
+"w": "8",
+"t": "Trematoda: Schistoma spp",
+"k": "practical",
+"id": "27a79b8c3020",
+"x": "4e377d32b4e9"
+},
+{
+"w": "9",
+"t": "Metazoa: Platyhelminthes (flatworms): Cestoda (tapeworms) : (Taenia spp.) ( Hymenolepis spp.) (Echinococcus spp.)",
+"k": "theoretical",
+"id": "0ac1d59fc9d8",
+"x": "1805a2c92d64"
+},
+{
+"w": "9",
+"t": "viral identification",
+"k": "practical",
+"id": "1cbe1e7523ff",
+"x": "ccca6a1f8495"
+},
+{
+"w": "10",
+"t": "Methods for diagnosis of fungal infections",
+"k": "practical",
+"id": "6806945e9dea",
+"x": "e19147aee81a"
+},
+{
+"w": "10",
+"t": "Introduction to Virology & General characterstics of virus Viral replication Propagation f viruses & one step growth curve Antiviral drugs",
+"k": "theoretical",
+"id": "f3b7b6bf2e14",
+"x": "b0e916c9524e"
+},
+{
+"w": "11",
+"t": "Viral replication Propagation f viruses & one step growth curve Antiviral drugs",
+"k": "theoretical",
+"id": "62ba1fad1d9f",
+"x": "e00a0f322006"
+},
+{
+"w": "12",
+"t": "Propagation f viruses & one step growth curve",
+"k": "theoretical",
+"id": "c94b346dbaa9",
+"x": "4369531aad25"
+},
+{
+"w": "13",
+"t": "Antiviral drugs /Genetic interaction & Classifications of viruses DNA viruses RNA viruses",
+"k": "theoretical",
+"id": "81f47bf4b7af",
+"x": "ab6202d119fd"
+},
+{
+"w": "14",
+"t": "Classify fungi causing human infections. Opportunistic Mycosis – Candidiasis, Aspergillosis",
+"k": "theoretical",
+"id": "04b13b43bd66",
+"x": "6934cddceca4"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "271df236f283",
+"x": "3c83cc4b112a"
+}
+]
+},
+{
+"name": "Pharmacognosy",
+"nameEn": "Pharmacognosy",
+"code": "AHU17133",
+"stage": "2",
+"semester": "4",
+"system": "semester",
+"oid": "3aeebc8b-8a6d-51c2-a4b7-7b865f8aae05",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx7h3v44883z&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General Introduction, Plant Nomenclature, collection, drying, and storage",
+"k": "practical",
+"id": "af26f731afc4",
+"x": "f3966f0cadcf"
+},
+{
+"w": "1",
+"t": "General Introduction: The scope of pharmacognosy, definitions, and basic principles",
+"k": "theoretical",
+"id": "d597fc0b4477",
+"x": "d0bcd844db4d"
+},
+{
+"w": "2",
+"t": "Drugs from natural sources, crude drugs, official and non-official drugs",
+"k": "theoretical",
+"id": "938ba7965eb7",
+"x": "28e48e72717a"
+},
+{
+"w": "2",
+"t": "Microscopical Identification of Crude Drugs and Cell Contents",
+"k": "practical",
+"id": "ca5bffc4df5c",
+"x": "93484e0c2d4d"
+},
+{
+"w": "3",
+"t": "Extraction and Separation Techniques (Conventional & Non-Conventional)",
+"k": "practical",
+"id": "0f693b7507a9",
+"x": "aa937492c253"
+},
+{
+"w": "3",
+"t": "Classification of natural products",
+"k": "theoretical",
+"id": "dbed45e04fee",
+"x": "3715ce220d3d"
+},
+{
+"w": "4",
+"t": "Chromatography (General Principles)",
+"k": "practical",
+"id": "32868a06e70a",
+"x": "4d3f38a6789d"
+},
+{
+"w": "4",
+"t": "Plant nomenclature and taxonomy",
+"k": "theoretical",
+"id": "9200f8f224e9",
+"x": "4d7fa1efbdb8"
+},
+{
+"w": "5",
+"t": "Paper Chromatography (Circular, Horizontal & Ascending)",
+"k": "practical",
+"id": "4f3f9deed706",
+"x": "ae59efdcd983"
+},
+{
+"w": "5",
+"t": "Production of crude drugs: Cultivation, collection, drying, and storage",
+"k": "theoretical",
+"id": "9ff4b20af340",
+"x": "b242d71c2a3e"
+},
+{
+"w": "6",
+"t": "Deterioration of crude natural products",
+"k": "theoretical",
+"id": "968b0b16f38f",
+"x": "576d03be23e2"
+},
+{
+"w": "6",
+"t": "Thin-Layer Chromatography (TLC)",
+"k": "practical",
+"id": "db0db285d7cf",
+"x": "5f2685c035d1"
+},
+{
+"w": "7",
+"t": "Partition Chromatography for the Separation of Volatile Oils",
+"k": "practical",
+"id": "239fda0074e5",
+"x": "5cea69008dca"
+},
+{
+"w": "8",
+"t": "Effect of Activity of Adsorbents on Rf Values",
+"k": "practical",
+"id": "1843e254130a",
+"x": "b5a33e0e885a"
+},
+{
+"w": "8",
+"t": "Chemistry of natural drug products",
+"k": "theoretical",
+"id": "de408c117b6d",
+"x": "50e7d21d2f97"
+},
+{
+"w": "9",
+"t": "Quality control: Evaluation of natural products (macroscopical, physical, chemical, biological, and spectroscopical evaluation)",
+"k": "theoretical",
+"id": "45eab84c3897",
+"x": "b426e35c9b52"
+},
+{
+"w": "9",
+"t": "Column Chromatography & Gas Chromatography (GC)",
+"k": "practical",
+"id": "9ba5db811ac4",
+"x": "60afac5d53c5"
+},
+{
+"w": "10",
+"t": "Phytochemical investigation of herbal products: Extraction of plant material separation and isolation of constituents; characterization of isolated compounds",
+"k": "theoretical",
+"id": "239341ba8cae",
+"x": "8dc17b2fe705"
+},
+{
+"w": "10",
+"t": "HPLC Chromatography (High-Performance Liquid Chromatography)",
+"k": "practical",
+"id": "861936cde1f8",
+"x": "4c76ae781e3b"
+},
+{
+"w": "11",
+"t": "separation and isolation of constituents; characterization of isolated compounds",
+"k": "theoretical",
+"id": "004b1a6eacfe",
+"x": "2ee3cbe4cbd0"
+},
+{
+"w": "12",
+"t": "Separation techniques I : Mechanisms and classification; Paper, Thin-Layer, Ion-exchange, Gel filtration, Column chromatography,Gas chromatography, HPLC, Electrophoresis, and Affinity chromatography",
+"k": "theoretical",
+"id": "22ece3fb5caf",
+"x": "4f5691d2a3d4"
+},
+{
+"w": "13",
+"t": "Traditional plant medicines as a source of new drugs; Bioassay-guided fractionation",
+"k": "theoretical",
+"id": "5ea9dae5fc1d",
+"x": "23bcb60739ed"
+},
+{
+"w": "14",
+"t": "Tissue culture of medicinal plants: Introduction, history, tissue culture laboratory, aseptic techniques, applications, environmental/biological control, and plant growth regulators",
+"k": "theoretical",
+"id": "c4a02ca9ea50",
+"x": "beb71892a107"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "c4bd1b9793a8",
+"x": "14a4f956a303"
+}
+]
+},
+{
+"name": "Biochemistry I",
+"nameEn": "Biochemistry I",
+"code": "AHU17141",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "fe4d9a25-ef41-573c-914a-f5c50e647219",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv6eylrb37zg&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Familiarity with what biochemistry studies",
+"k": "theoretical",
+"id": "f5583ff0eb1c",
+"x": "87a65f3bc1a2"
+},
+{
+"w": "1",
+"t": "Proteins : Basic information",
+"k": "practical",
+"id": "fe0d54342ff8",
+"x": "8e98bf39f826"
+},
+{
+"w": "2",
+"t": "The qualitative color reaction of proteins",
+"k": "practical",
+"id": "16ee4e52bed2",
+"x": "015be211550b"
+},
+{
+"w": "2",
+"t": "Amino Acids: Structure, classification, properties, and forms of amino acids",
+"k": "theoretical",
+"id": "5eb2f69a361c",
+"x": "b0bc15922434"
+},
+{
+"w": "3",
+"t": "Chemical reactions, zwitterion, isoelectric pH, non-proteogenic amino acids, and clinical importance",
+"k": "theoretical",
+"id": "4bcb870ef1ff",
+"x": "9382717e271b"
+},
+{
+"w": "3",
+"t": "The qualitative color reaction of proteins",
+"k": "practical",
+"id": "ac0dca84d49b",
+"x": "773f42a86885"
+},
+{
+"w": "4",
+"t": "Methods used in protein precipitation",
+"k": "practical",
+"id": "47b3c3b3dd54",
+"x": "47eb1de2f101"
+},
+{
+"w": "4",
+"t": "Peptide bond, structure and function of some important peptides in human",
+"k": "theoretical",
+"id": "5cb513e072f6",
+"x": "b5c9f536655c"
+},
+{
+"w": "5",
+"t": "Basic information :Carbohydrates ,The qualitative color reaction of carbohydrates (Part 1: Effect of acids on carbohydrates )",
+"k": "practical",
+"id": "d00c3f8575f4",
+"x": "6d235440d720"
+},
+{
+"w": "5",
+"t": "Order of protein structure, bonds in proteins of different order of structure",
+"k": "theoretical",
+"id": "da50b10806da",
+"x": "b9b4b9443e29"
+},
+{
+"w": "6",
+"t": "Determination of the amino acids sequence in primary order protein",
+"k": "theoretical",
+"id": "071218f6ad05",
+"x": "58489552a38e"
+},
+{
+"w": "6",
+"t": "The qualitative color reaction of carbohydrates (Part 2: Effect of alkali on carbohydrates)",
+"k": "practical",
+"id": "73ee8258241f",
+"x": "5cff52e5eef2"
+},
+{
+"w": "7",
+"t": "Identification of unknown substance of carbohydrates , Lipids: Differentiation between the saturated and unsaturated fatty acids",
+"k": "practical",
+"id": "16c411cb6e59",
+"x": "4b70ade79308"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "2d949a8202cf",
+"x": "a421b55a9fe4"
+},
+{
+"w": "8",
+"t": "Enzymes : LDH activity ,Salivary Amylase Enzymes kinetics",
+"k": "practical",
+"id": "aa3263042297",
+"x": "aa96d8451837"
+},
+{
+"w": "8",
+"t": "Determination of the N and C termini",
+"k": "theoretical",
+"id": "ef9e2b7afa9a",
+"x": "80e93e423ad7"
+},
+{
+"w": "9",
+"t": "Chemistry, classification of carbohydrates",
+"k": "theoretical",
+"id": "561391d42def",
+"x": "29c03f3c9c3e"
+},
+{
+"w": "9",
+"t": "Enzyme inhibitors Reversible , Enzyme inhibitors Irreversible",
+"k": "practical",
+"id": "ef00b95c7c94",
+"x": "50b43f1d5bb0"
+},
+{
+"w": "10",
+"t": "Clinical importance and classification, saturated and unsaturated fatty acids",
+"k": "theoretical",
+"id": "940437c11d0c",
+"x": "76740707beba"
+},
+{
+"w": "10",
+"t": "Identification of unknown : Carbohydrate -lipid-protein",
+"k": "practical",
+"id": "aba0118c6676",
+"x": "3a80d0bc11c7"
+},
+{
+"w": "11",
+"t": "Enzymes structure, nomenclature, and classification , General principles, factors affecting the rate of enzyme catalyzed reaction",
+"k": "theoretical",
+"id": "24a595940e11",
+"x": "4ba34a57901d"
+},
+{
+"w": "12",
+"t": "The competitive and noncompetitive inhibitors, irreversible inhibition ,The ideal enzyme-catalyzed step for regulation of a metabolic pathway",
+"k": "theoretical",
+"id": "0fca62355a22",
+"x": "0a222cc0593d"
+},
+{
+"w": "13",
+"t": "The basic principles of endocrine hormone action",
+"k": "theoretical",
+"id": "c6dc204e4034",
+"x": "357071d9a02a"
+},
+{
+"w": "14",
+"t": "The roles of stimulus, hormone release, signal generation, and response",
+"k": "theoretical",
+"id": "48c5c94185ea",
+"x": "ceecc56f11cc"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "7fd1232b2b41",
+"x": "c022f69bd313"
+}
+]
+},
+{
+"name": "Inorganic Pharmaceutical Chemistry",
+"nameEn": "Inorganic Pharmaceutical Chemistry",
+"code": "AHU17142",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "0619a656-8293-5b32-9a43-35a5793f2e38",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzryr1nn12d&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Laboratory Guide for Non-Pharmaceutical Chemistry, learning outcome, Vision, Mission, programme educational objectives.",
+"k": "practical",
+"id": "cb20d8a2fbde",
+"x": "df46d007d76e"
+},
+{
+"w": "1",
+"t": "Atom, molecules S,p, orbital compounds, potassium examples, me, us and their uses.",
+"k": "theoretical",
+"id": "f38d4605abba",
+"x": "aba0eb88c72f"
+},
+{
+"w": "2",
+"t": "Preparation and submission of calcium carbon (CaCO3)",
+"k": "practical",
+"id": "a3f9c6025cb0",
+"x": "63be15b4734a"
+},
+{
+"w": "2",
+"t": "Mg, Ca, Fe, major uses and chemical properties",
+"k": "theoretical",
+"id": "fa763bfba7c8",
+"x": "06cf1093ab6a"
+},
+{
+"w": "3",
+"t": "The importance of the ion in the pharmacy and its use as counter agents",
+"k": "theoretical",
+"id": "9f7c5a9a203f",
+"x": "fe374363588e"
+},
+{
+"w": "3",
+"t": "Question and report for preparation and submission (MgCO3)",
+"k": "practical",
+"id": "aa2aa2e82d6d",
+"x": "39136917930d"
+},
+{
+"w": "4",
+"t": "Al, biologically significant and clinical applications",
+"k": "theoretical",
+"id": "53cb7a70e6f1",
+"x": "d2d89d3977b6"
+},
+{
+"w": "4",
+"t": "Preparation and submission of zinc sulphur (ZnSO4).",
+"k": "practical",
+"id": "7c329ee468f1",
+"x": "fff280249888"
+},
+{
+"w": "5",
+"t": "QUEZ REPORT. PREPARATION AND SUBMISSION OF BURKE ACID (B(OH)3",
+"k": "practical",
+"id": "6844fb7eb565",
+"x": "18186c7c2355"
+},
+{
+"w": "5",
+"t": "Protective gambling agents and supporters.",
+"k": "theoretical",
+"id": "8c33015a0680",
+"x": "3da97ebcf8c3"
+},
+{
+"w": "6",
+"t": "Antiquids, Aidan, JT.I.",
+"k": "theoretical",
+"id": "1fcea091e11b",
+"x": "1fb8297f44a8"
+},
+{
+"w": "6",
+"t": "Preparation and submission of aluminium hydroxide (Al(OH)3",
+"k": "practical",
+"id": "dac6a7b51dda",
+"x": "03f1a73531be"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "629d3841ed43",
+"x": "cdfe82fa35cb"
+},
+{
+"w": "7",
+"t": "Coy's report for the Clard Eun test.",
+"k": "practical",
+"id": "ada9f0e63a07",
+"x": "3fc574b56963"
+},
+{
+"w": "8",
+"t": "Radiation therapy",
+"k": "theoretical",
+"id": "3621cab73e8f",
+"x": "c47e736b35d1"
+},
+{
+"w": "8",
+"t": "To test the iron in a particular sample",
+"k": "practical",
+"id": "dbe37ad6be11",
+"x": "b27f3c005baa"
+},
+{
+"w": "9",
+"t": "Quaise report test and identify ammonium chloride",
+"k": "practical",
+"id": "45c5e903346d",
+"x": "09879057d85f"
+},
+{
+"w": "9",
+"t": "Non-member anti-organisms",
+"k": "theoretical",
+"id": "d5cc4f2549d4",
+"x": "b71075426d5c"
+},
+{
+"w": "10",
+"t": "To identify distortions in pharmacies",
+"k": "practical",
+"id": "308ac97b58dc",
+"x": "63af0d1d3b54"
+},
+{
+"w": "10",
+"t": "Core factors (tex, zinc oxide, potassium permanganate, hydrogen oxide, iodine stream, iodine bee)",
+"k": "theoretical",
+"id": "74c9b5fbd295",
+"x": "ff20ef72adf0"
+},
+{
+"w": "11",
+"t": "Dentists (Droxy appetite).",
+"k": "theoretical",
+"id": "2388d0ed0fc2",
+"x": "715c9eace260"
+},
+{
+"w": "12",
+"t": "Radio pharmacist (introductory radio pharmacy)",
+"k": "theoretical",
+"id": "b53b40991964",
+"x": "d006d7918fd9"
+},
+{
+"w": "13",
+"t": "Radio activists are used in both diagnosis and treatment.",
+"k": "theoretical",
+"id": "8f61651d5c17",
+"x": "de5b3bc78797"
+},
+{
+"w": "14",
+"t": "Radio media",
+"k": "theoretical",
+"id": "45f37ecd8763",
+"x": "03d75403f5a3"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "ed728fd4c34f",
+"x": "3a0032fefb8c"
+}
+]
+},
+{
+"name": "Pathophysiology",
+"nameEn": "Pathophysiology",
+"code": "AHU17143",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "b5f5cea5-ecad-5a8f-96f1-395e15d1ccdc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvfkp91l3jyi&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to pathophysiology practical sessions",
+"k": "practical",
+"id": "df6ef2f1b6fd",
+"x": "f0a57028e225"
+},
+{
+"w": "1",
+"t": "Introduction to pathophysiology",
+"k": "theoretical",
+"id": "eb122d9f5c82",
+"x": "89d0f063be18"
+},
+{
+"w": "2",
+"t": "Electrolytes and water",
+"k": "theoretical",
+"id": "33b31cc52e0f",
+"x": "60a9637f3cfd"
+},
+{
+"w": "2",
+"t": "Cellular injury and adaptation",
+"k": "practical",
+"id": "cae9b32295b3",
+"x": "9cb871809987"
+},
+{
+"w": "3",
+"t": "Pathophysiology of the heart and vascular system disorders",
+"k": "theoretical",
+"id": "8b7e24b3e4da",
+"x": "90f8be04459b"
+},
+{
+"w": "3",
+"t": "Inflammation and tissue repair",
+"k": "practical",
+"id": "9c2d34ff4095",
+"x": "267e2af7aefe"
+},
+{
+"w": "4",
+"t": "Fluid, electrolyte, and acid–base disorders",
+"k": "practical",
+"id": "2f8247b5a342",
+"x": "3a7e5080badd"
+},
+{
+"w": "4",
+"t": "Pathophysiology of the respiratory system diseases",
+"k": "theoretical",
+"id": "a3488990d103",
+"x": "9f0d6c7e34f9"
+},
+{
+"w": "5",
+"t": "Pathophysiology of the urinary system diseases",
+"k": "theoretical",
+"id": "4e49a1c92071",
+"x": "26da2d9ba410"
+},
+{
+"w": "5",
+"t": "Disorders of immunity",
+"k": "practical",
+"id": "d899610550ce",
+"x": "ae462f6db44a"
+},
+{
+"w": "6",
+"t": "Hemodynamic disorders",
+"k": "practical",
+"id": "3ff1fc6a59bf",
+"x": "1a5c1f5c95f0"
+},
+{
+"w": "6",
+"t": "Pathophysiology of digestive system diseases",
+"k": "theoretical",
+"id": "a5d651551b34",
+"x": "29ab7062980a"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "2de36ec5cc0f",
+"x": "d84cfe5add8c"
+},
+{
+"w": "7",
+"t": "Neoplasia",
+"k": "practical",
+"id": "5c765518becb",
+"x": "45a63a8766ad"
+},
+{
+"w": "8",
+"t": "Cardiovascular disorders",
+"k": "practical",
+"id": "ad1ac0b1a0e9",
+"x": "952a117097e0"
+},
+{
+"w": "8",
+"t": "Autoimmune and glandular disorder",
+"k": "theoretical",
+"id": "aec2664a40cf",
+"x": "480cc18eddef"
+},
+{
+"w": "9",
+"t": "Disease of the nervous system",
+"k": "theoretical",
+"id": "71380161692f",
+"x": "6501c7ae17a5"
+},
+{
+"w": "9",
+"t": "Respiratory disorders",
+"k": "practical",
+"id": "d4058046dc6d",
+"x": "b9ccc22ba195"
+},
+{
+"w": "10",
+"t": "Renal disorders",
+"k": "practical",
+"id": "f2c3f93f9e58",
+"x": "31e5306b92cf"
+},
+{
+"w": "10",
+"t": "Disease of the reproductive system",
+"k": "theoretical",
+"id": "fe0baf6e1bf1",
+"x": "9b7601682aed"
+},
+{
+"w": "11",
+"t": "Pathophysiology of blood disease",
+"k": "theoretical",
+"id": "79338f523482",
+"x": "ce2c19907454"
+},
+{
+"w": "12",
+"t": "Disease of skin and musculo-skeletal system",
+"k": "theoretical",
+"id": "f45084d2216b",
+"x": "546c226ca7a2"
+},
+{
+"w": "13",
+"t": "Cancerous diseases",
+"k": "theoretical",
+"id": "e7ee83ee2d40",
+"x": "f8f6ac21f4a8"
+},
+{
+"w": "14",
+"t": "Cellular changes",
+"k": "theoretical",
+"id": "210c949d3896",
+"x": "4f957483417e"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "a117e8cb18d7",
+"x": "c29b9ea3d956"
+}
+]
+},
+{
+"name": "Pharmaceutical Technology",
+"nameEn": "Pharmaceutical Technology",
+"code": "AHU17144",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "4d2aee96-3b8a-5332-baff-86f0b382db5a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh0zf7nuaa2&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Solution",
+"k": "theoretical",
+"id": "7bda0f833324",
+"x": "08b199a61260"
+},
+{
+"w": "1",
+"t": "Pharmaceutical Solutions: Introduction and Preparation",
+"k": "practical",
+"id": "a0f11eb44fdc",
+"x": "af48f54b9672"
+},
+{
+"w": "2",
+"t": "Pharmaceutical Solutions: Quality Evaluation",
+"k": "practical",
+"id": "155954df06f2",
+"x": "046399ce7994"
+},
+{
+"w": "2",
+"t": "Syrup, solution",
+"k": "theoretical",
+"id": "f5cd0ab93d63",
+"x": "d68c380e7a53"
+},
+{
+"w": "3",
+"t": "Syrups ft Elixirs ft Tinctures ftProper administration and use of liquid peroral dosage forms ftTopical Solutions and Tinctures",
+"k": "theoretical",
+"id": "5ccb694d1259",
+"x": "cef46fb2607f"
+},
+{
+"w": "3",
+"t": "Pharmaceutical Syrups: Preparation Techniques",
+"k": "practical",
+"id": "d61d2eac41dd",
+"x": "68b5d9c51c22"
+},
+{
+"w": "4",
+"t": "Pharmaceutical Syrups: Quality Evaluation",
+"k": "practical",
+"id": "19cbd7451070",
+"x": "85fcedb4ac49"
+},
+{
+"w": "4",
+"t": "Vaginal and rectal solutions ftTopical tinctures ftTopical oral (dental) solutions ft Miscellaneous solutions ftNon aqueous solutions ftExtraction methods for preparing solutions",
+"k": "theoretical",
+"id": "9cac4ab28766",
+"x": "2faa6dde3952"
+},
+{
+"w": "5",
+"t": "Pharmaceutical Elixirs: Preparation and Evaluation",
+"k": "practical",
+"id": "37ff8714c820",
+"x": "4384ac0514e1"
+},
+{
+"w": "5",
+"t": "Reasons for suspension ftFeatures of desired in a pharmaceutical suspension ft Sedimentation rate of the particles of a suspension ft Physical features of the dispersed phase ft Dispersion medium ft Rheology of suspensions",
+"k": "theoretical",
+"id": "be02dcb99a6f",
+"x": "6d8f5a3cc999"
+},
+{
+"w": "6",
+"t": "Preparation of suspensions ftSustained-release suspensions ftExtemporaneous compounding of suspensions ft Mixing solids in liquids ft Packaging and storage of suspensions ft Examples of pharmaceutical suspensions ft Dry powders for oral suspension",
+"k": "theoretical",
+"id": "336693033912",
+"x": "4debdd4acf8c"
+},
+{
+"w": "6",
+"t": "Pharmaceutical Spirits: Preparation Techniques",
+"k": "practical",
+"id": "88b075f06025",
+"x": "38e1dc5fe1fa"
+},
+{
+"w": "7",
+"t": "Pharmaceutical Spirits: Quality Evaluation",
+"k": "practical",
+"id": "b80634ae296b",
+"x": "fb6ed0a00bdf"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "c9e32d182baf",
+"x": "6025563dca6a"
+},
+{
+"w": "8",
+"t": "Pharmaceutical Suspensions: Preparation Techniques",
+"k": "practical",
+"id": "1ad7bf81dbd9",
+"x": "7302ada046be"
+},
+{
+"w": "8",
+"t": "Types of aerosols ftAdvantages of the aerosol dosage form ftThe aerosol principle ftAerosol systems ftAerosol container and valve assembly ft Metered-dose inhalers ft Filling operations ft Packaging, labeling, and storage",
+"k": "theoretical",
+"id": "aac829516b38",
+"x": "44043e5d261d"
+},
+{
+"w": "9",
+"t": "Proper Administration and Use of ftProper administration and use of pharmaceutical aerosols ftExamples of aerosols ftTopical aerosols",
+"k": "theoretical",
+"id": "4d731bea45b6",
+"x": "c6eed4d69d8d"
+},
+{
+"w": "9",
+"t": "Pharmaceutical Suspensions: Quality Evaluation",
+"k": "practical",
+"id": "913329360021",
+"x": "754dbf078b73"
+},
+{
+"w": "10",
+"t": "Dispersion of Oils in Inhalations: Preparation and Evaluation",
+"k": "practical",
+"id": "e1d8c895ae05",
+"x": "03a3590e7d6c"
+},
+{
+"w": "10",
+"t": "Vaginal and rectal aerosols ftFoams: Their types and preparation",
+"k": "theoretical",
+"id": "f0e8842770b0",
+"x": "9f3ee31457da"
+},
+{
+"w": "11",
+"t": "Injections ftParenteral routes of administration ftOfficial types of injections ftSolvents and vehicles for injections ftColligative properties for injections",
+"k": "theoretical",
+"id": "b34a3b539dcd",
+"x": "34ba29ed586c"
+},
+{
+"w": "12",
+"t": "Methods of sterilization ftValidation/verification of sterility ft The industrial preparation of parenteral products ftPackaging, labeling, and storage of injections",
+"k": "theoretical",
+"id": "849de6ce418f",
+"x": "0ce0b48a7d77"
+},
+{
+"w": "13",
+"t": "Available injections (examples) ftSmall volume parenterals ft Large volume parenterals",
+"k": "theoretical",
+"id": "3c30730457a6",
+"x": "9500d447590e"
+},
+{
+"w": "14",
+"t": "Special considerations associated with parenteral therapy ft Irrigation and dialysis solutions",
+"k": "theoretical",
+"id": "05e8012a94c7",
+"x": "8ec7356fc344"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "7b379309ca3d",
+"x": "36fd463881f5"
+}
+]
+},
+{
+"name": "Pharmacognosy II",
+"nameEn": "Pharmacognosy II",
+"code": "AHU17145",
+"stage": "3",
+"semester": "5",
+"system": "semester",
+"oid": "ac1d8c3c-4693-5ef7-8b63-24764adee967",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh322vlbtkh&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "introduction",
+"k": "theoretical",
+"id": "357513426be5",
+"x": "717ef1bebf5f"
+},
+{
+"w": "1",
+"t": "Cardioactive Glycosides (Part I)",
+"k": "practical",
+"id": "9e224c023853",
+"x": "ecfe21e28237"
+},
+{
+"w": "2",
+"t": "mevalonic acid",
+"k": "theoretical",
+"id": "80d6e027d033",
+"x": "e215f909db72"
+},
+{
+"w": "2",
+"t": "Cardioactive Glycosides (Part II)",
+"k": "practical",
+"id": "c2f31a0f5b3e",
+"x": "85a648885928"
+},
+{
+"w": "3",
+"t": "Anthraquinone Glycosides (Part I)",
+"k": "practical",
+"id": "7722516eb90c",
+"x": "deea173eb31a"
+},
+{
+"w": "3",
+"t": "glycoside",
+"k": "theoretical",
+"id": "b5fe09f58807",
+"x": "1b66006c3a14"
+},
+{
+"w": "4",
+"t": "anthraquinone",
+"k": "theoretical",
+"id": "5c95995769cf",
+"x": "4d0771f84820"
+},
+{
+"w": "4",
+"t": "Anthraquinone Glycosides (Part II)",
+"k": "practical",
+"id": "cb5eb3f9ce1c",
+"x": "902b049960e2"
+},
+{
+"w": "5",
+"t": "Saponin Glycosides",
+"k": "practical",
+"id": "777943d2199b",
+"x": "7670ec34b9be"
+},
+{
+"w": "5",
+"t": "flavonoid glycoside",
+"k": "theoretical",
+"id": "d0ef65b4a101",
+"x": "058fc8fd071a"
+},
+{
+"w": "6",
+"t": "Tannins",
+"k": "practical",
+"id": "4bb369981e2f",
+"x": "ce5ba33bc68a"
+},
+{
+"w": "6",
+"t": "flavonoid glycoside part 2",
+"k": "theoretical",
+"id": "9764b699a6d5",
+"x": "f888eef17243"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "5f574118b92d",
+"x": "9bbe108747f3"
+},
+{
+"w": "7",
+"t": "Tannins (part II)",
+"k": "practical",
+"id": "7bafa00e5c49",
+"x": "7cbd2afed860"
+},
+{
+"w": "8",
+"t": "Volatile Oils",
+"k": "practical",
+"id": "acb2083a4a8d",
+"x": "d4797321cb19"
+},
+{
+"w": "8",
+"t": "cyanogenic glycoside",
+"k": "theoretical",
+"id": "aeb615db6d8b",
+"x": "6c34eb9260b0"
+},
+{
+"w": "9",
+"t": "saponin glycoside",
+"k": "theoretical",
+"id": "5d40e07bcad7",
+"x": "e63b65020c4f"
+},
+{
+"w": "9",
+"t": "Flavonoid Glycosides (Part I)",
+"k": "practical",
+"id": "ec06c686158a",
+"x": "087c6510a1de"
+},
+{
+"w": "10",
+"t": "resin and volitile",
+"k": "theoretical",
+"id": "778829bb03e8",
+"x": "315ade9e2cab"
+},
+{
+"w": "10",
+"t": "Flavonoid Glycosides (Part II)",
+"k": "practical",
+"id": "9bb9758092ba",
+"x": "f048aaea1271"
+},
+{
+"w": "11",
+"t": "Medicinal extract of tropane",
+"k": "theoretical",
+"id": "f75ca8003357",
+"x": "704a077c7fe3"
+},
+{
+"w": "12",
+"t": "Extracts of pyridine and piperidine alkaloids",
+"k": "theoretical",
+"id": "8294effd481c",
+"x": "6d8fb50d76cb"
+},
+{
+"w": "13",
+"t": "Extracts of pyridine and piperidine alkaloids (Note: listed as a duplicate/variant in the current form)",
+"k": "theoretical",
+"id": "db19b76856a6",
+"x": "6505791f09ce"
+},
+{
+"w": "14",
+"t": "Medicinal extraction of imidazoline alkaloids",
+"k": "theoretical",
+"id": "61294f4657f0",
+"x": "9f495b3a8071"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "dccc57f17cd6",
+"x": "54be9f752e71"
+}
+]
+},
+{
+"name": "Biochemistry II",
+"nameEn": "Biochemistry II",
+"code": "AHU17151",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "e9508369-cf28-5e58-929b-c84f046c8a5f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwsudyopioh0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Application of the laws of thermodynamics in biological systems; Methods of regulating the flow of metabolites through metabolic pathways",
+"k": "theoretical",
+"id": "a0c6dbc9743b",
+"x": "2db3dac26c6f"
+},
+{
+"w": "1",
+"t": "General Urine Examination (GUE): Physical properties of urine,GUE: Ketone bodies,Testing for sugars and proteins",
+"k": "practical",
+"id": "d98ca0a22e39",
+"x": "b3426141f0c2"
+},
+{
+"w": "2",
+"t": "Analyze the blood, bilirubin, and bile salts in urine",
+"k": "practical",
+"id": "97302b30e2e2",
+"x": "ef7b145ccd85"
+},
+{
+"w": "2",
+"t": "Glycolysis and oxidation of pyruvate",
+"k": "theoretical",
+"id": "ecb766df6ab6",
+"x": "2b5d67ead1fd"
+},
+{
+"w": "3",
+"t": "Analyze the uric acid in urine",
+"k": "practical",
+"id": "1d4ec0a6c9e9",
+"x": "013ec7f0e00b"
+},
+{
+"w": "3",
+"t": "The citric acid cycle",
+"k": "theoretical",
+"id": "c527d2d27c88",
+"x": "7234eba85cd4"
+},
+{
+"w": "4",
+"t": "Respiratory chain and oxidative phosphorylation",
+"k": "theoretical",
+"id": "189aab3f258a",
+"x": "96edad90e1cb"
+},
+{
+"w": "4",
+"t": "The cerebrospinal fluid (CSF): Physical properties,",
+"k": "practical",
+"id": "7352323061a8",
+"x": "96419ee17ca9"
+},
+{
+"w": "5",
+"t": "Metabolism of glycogen; Gluconeogenesis and control of blood glucose",
+"k": "theoretical",
+"id": "5f3ee35d9040",
+"x": "d3e7e8c4fb0a"
+},
+{
+"w": "5",
+"t": "Testing for proteins in cerebrospinal fluid, Testing for sugars in cerebrospinal fluid",
+"k": "practical",
+"id": "ac75892622fe",
+"x": "c8a6e00d0a16"
+},
+{
+"w": "6",
+"t": "Pentose phosphate pathway; Other pathways of hexose metabolism",
+"k": "theoretical",
+"id": "82a678689af3",
+"x": "aed0b487c558"
+},
+{
+"w": "6",
+"t": "Total plasma protein",
+"k": "practical",
+"id": "8f192edce62b",
+"x": "c8b58fee3755"
+},
+{
+"w": "7",
+"t": "Total serum bilirubin,Direct & indirect serum bilirubin",
+"k": "practical",
+"id": "c0299d3aaefa",
+"x": "5fa572992a87"
+},
+{
+"w": "8",
+"t": "Biosynthesis of nutritionally nonessential amino acids; Catabolism of proteins and amino acid nitrogen",
+"k": "theoretical",
+"id": "4e9aa3bf9706",
+"x": "47df02fa8f7a"
+},
+{
+"w": "8",
+"t": "Plasma amylase activity",
+"k": "practical",
+"id": "8559ba4d759d",
+"x": "7cb0bc32dcf6"
+},
+{
+"w": "9",
+"t": "Serum albumin",
+"k": "practical",
+"id": "69f5c88a3766",
+"x": "0608c1dd2cb4"
+},
+{
+"w": "9",
+"t": "Catabolism of the carbon skeletons of amino acids; Conversion of amino acids to specialized products",
+"k": "theoretical",
+"id": "726236f7fe80",
+"x": "502a743d35d5"
+},
+{
+"w": "10",
+"t": "Serum Calcium and serum phosphate",
+"k": "practical",
+"id": "274fdcc0f332",
+"x": "6624ea81ddca"
+},
+{
+"w": "10",
+"t": "Porphyrins and bile pigments",
+"k": "theoretical",
+"id": "62158636a3c4",
+"x": "321d1a63d7f5"
+},
+{
+"w": "11",
+"t": "Oxidation of fatty acids",
+"k": "theoretical",
+"id": "8dcc9e30790a",
+"x": "d98bf81b93df"
+},
+{
+"w": "12",
+"t": "Biosynthesis of fatty acids and eicosanoids",
+"k": "theoretical",
+"id": "57c5a83973bf",
+"x": "f460b28fb419"
+},
+{
+"w": "13",
+"t": "Metabolism of acylglycerols and sphingolipids",
+"k": "theoretical",
+"id": "370de3a52334",
+"x": "0592a4fd1d33"
+},
+{
+"w": "14",
+"t": "Lipid transport and storage",
+"k": "theoretical",
+"id": "8dcefbbe9deb",
+"x": "44dab19d72cc"
+},
+{
+"w": "15",
+"t": "Cholesterol synthesis, transport and excretion",
+"k": "theoretical",
+"id": "d85fa5685683",
+"x": "e9e1748a20fa"
+}
+]
+},
+{
+"name": "Organic Pharmaceutical Chemistry-I",
+"nameEn": "Organic Pharmaceutical Chemistry-I",
+"code": "AHU17153",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "cdda46c2-d258-57b2-b933-f2076eda207f",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwtdf6t9rbd0&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Drug design strategy, drug distribution",
+"k": "theoretical",
+"id": "354e46b1c5ca",
+"x": "3c30ef6ceeeb"
+},
+{
+"w": "1",
+"t": "Preparation and standardization of 0.1N potassium permanganate solution (KMnO4)",
+"k": "practical",
+"id": "6877e8d70489",
+"x": "3bf6f565b77b"
+},
+{
+"w": "2",
+"t": "Assay of Ferrous sulfate ( FeSO4)",
+"k": "practical",
+"id": "b2c02f1de34e",
+"x": "1bf571b45f3e"
+},
+{
+"w": "2",
+"t": "Acidic and Basic drugs, pH, pKa, , Henderson-Halssablch equation",
+"k": "theoretical",
+"id": "ea6913562bef",
+"x": "d2df9fc099b0"
+},
+{
+"w": "3",
+"t": "Statistical prediction of pharmacological activity",
+"k": "theoretical",
+"id": "322f6e8f0c80",
+"x": "2011274a200b"
+},
+{
+"w": "3",
+"t": "Assay of hydrogen peroxide H2O2",
+"k": "practical",
+"id": "d294b114750a",
+"x": "eddac1c07f58"
+},
+{
+"w": "4",
+"t": "Sodium thiosulphate Sandardization ( Na2S2O3)",
+"k": "practical",
+"id": "8728bfdf54a5",
+"x": "8f47e5d8e8bd"
+},
+{
+"w": "4",
+"t": "QSAR modells.",
+"k": "theoretical",
+"id": "9398cd4bf5c7",
+"x": "1d66cfaf2160"
+},
+{
+"w": "5",
+"t": "Hydrolysis of Methyl acetate ( Saponification)",
+"k": "practical",
+"id": "4db3b8fb6782",
+"x": "df3da9d8dcfc"
+},
+{
+"w": "5",
+"t": "Drug - Receptor interaction, forces between the drug and the receptors.",
+"k": "theoretical",
+"id": "8b9b8e1bc556",
+"x": "18d7cd3df079"
+},
+{
+"w": "6",
+"t": "Physicochemical properties of drugs, steric effects, Isosterism, Optical isomerism and biological activity",
+"k": "theoretical",
+"id": "2d60109759b5",
+"x": "6c66b05994d0"
+},
+{
+"w": "6",
+"t": "Lugol solution synthesis",
+"k": "practical",
+"id": "a15c73fb8439",
+"x": "02f96d023823"
+},
+{
+"w": "7",
+"t": "Synthesis of chlorobutanol from acetone and chlorform.",
+"k": "practical",
+"id": "d326215ca6e2",
+"x": "33445c70e774"
+},
+{
+"w": "8",
+"t": "The concept of prodrug, types, and prodrug examples.",
+"k": "theoretical",
+"id": "56df6985f6cd",
+"x": "0620d06a2c60"
+},
+{
+"w": "8",
+"t": "Assay of Ibuprofen tablets",
+"k": "practical",
+"id": "baa28ea81b73",
+"x": "aa753ede1d17"
+},
+{
+"w": "9",
+"t": "Assay of Paracetamol Tablets",
+"k": "practical",
+"id": "46b201f5dd7d",
+"x": "682c6051b7b1"
+},
+{
+"w": "9",
+"t": "General pathways of drug metabolism: Sites of drug biotransformation; Role of cytochrome P450 mono-oxygenases in oxidative biotransformation; Oxidative reactions; Reductive reactions; Hydrolytic reactions; Phase II reactions",
+"k": "theoretical",
+"id": "e523c3a538e0",
+"x": "df2e6e32c463"
+},
+{
+"w": "10",
+"t": "Oxidation of Tertiary amine using",
+"k": "practical",
+"id": "d2fcc9f2af34",
+"x": "d02641a3a6bd"
+},
+{
+"w": "10",
+"t": "Reductive biotransformation",
+"k": "theoretical",
+"id": "d45101ea275b",
+"x": "591dbe23f4eb"
+},
+{
+"w": "11",
+"t": "Hydrolysis biotransformation",
+"k": "theoretical",
+"id": "e85e5630dd8d",
+"x": "021f77048725"
+},
+{
+"w": "12",
+"t": "Phase -II metabolism ( Glucornide conjugation)",
+"k": "theoretical",
+"id": "4696c6883e92",
+"x": "6e257af6155c"
+},
+{
+"w": "13",
+"t": "Sulfate conjugation, amino acid (Glycine) conjugation, Glutathione",
+"k": "theoretical",
+"id": "8a7a2a924307",
+"x": "0a116f9880e3"
+},
+{
+"w": "14",
+"t": "Methylation and acetylation metabolism, factors affecting drug metabolism.",
+"k": "theoretical",
+"id": "335c189b7cca",
+"x": "29ba964ebc4d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "754aba67c6c2",
+"x": "f7daa81d2c88"
+}
+]
+},
+{
+"name": "Pharmacosy III",
+"nameEn": "Pharmacosy III",
+"code": "AHU17155",
+"stage": "3",
+"semester": "6",
+"system": "semester",
+"oid": "806dc5bd-b6cc-5226-96c4-b182fe716fac",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx7tp1pig0a6&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Alkaloids: Introduction; Occurrence, distribution, and nomenclature; Extraction and purification; Classification; Physical and chemical properties",
+"k": "theoretical",
+"id": "40dfaf6e539b",
+"x": "e9d96e3d535a"
+},
+{
+"w": "1",
+"t": "General Introduction to Alkaloids & Extraction of Piperine from Black Pepper (Part 1)",
+"k": "practical",
+"id": "5b76c34818cf",
+"x": "a79a0353e1ef"
+},
+{
+"w": "2",
+"t": "Alkaloids: Introduction; Occurrence, distribution, and nomenclature; Extraction and purification; Classification; Physical and chemical properties",
+"k": "theoretical",
+"id": "0f558f04cc58",
+"x": "b8c5aa06c755"
+},
+{
+"w": "2",
+"t": "Purification, Identification & Chemical Testing of Piperine (Part 2)",
+"k": "practical",
+"id": "913283615da6",
+"x": "8c9068273ed9"
+},
+{
+"w": "3",
+"t": "Tropane Alkaloids: Extraction from Datura / Atropa Species (Part 1)",
+"k": "practical",
+"id": "82edef480402",
+"x": "4d053eb47609"
+},
+{
+"w": "3",
+"t": "Alkaloids: Pyridine, piperidine, and pyrrolidine alkaloids; Biosynthesis of nicotine; Important medicinal plants and drugs (Tobacco, Lobelia, Areca, Pomegranate, Hemlock, Black Pepper)",
+"k": "theoretical",
+"id": "f16b8c11a351",
+"x": "70ac4005ace7"
+},
+{
+"w": "4",
+"t": "Alkaloids: Pyridine, piperidine, and pyrrolidine alkaloids; Biosynthesis of nicotine; Important medicinal plants and drugs (Tobacco, Lobelia, Areca, Pomegranate, Hemlock, Black Pepper)",
+"k": "theoretical",
+"id": "b0d398be4248",
+"x": "51090d5e2634"
+},
+{
+"w": "4",
+"t": "Tropane Alkaloids: Specific Chemical Tests & TLC Profiling (Part 2)",
+"k": "practical",
+"id": "df3937603e7d",
+"x": "7bd99a52dbb8"
+},
+{
+"w": "5",
+"t": "Indole Alkaloids: Extraction and Isolation Techniques (Part 1)",
+"k": "practical",
+"id": "4bf7216b89a7",
+"x": "1550f4bea4ff"
+},
+{
+"w": "5",
+"t": "Alkaloids: Isoquinoline alkaloids; Structural classification; Biosynthesis; Important medicinal plants and drugs (Ipecac, Golden Seal, Curare, Opium Poppy)",
+"k": "theoretical",
+"id": "abec1899c422",
+"x": "1a1136471bc0"
+},
+{
+"w": "6",
+"t": "Alkaloids: Isoquinoline alkaloids; Structural classification; Biosynthesis; Important medicinal plants and drugs (Ipecac, Golden Seal, Curare, Opium Poppy)",
+"k": "theoretical",
+"id": "083d9a956e7e",
+"x": "ce79c0b36291"
+},
+{
+"w": "6",
+"t": "Indole Alkaloids: Colorimetric Identification & Chromatographic Analysis (Part 2)",
+"k": "practical",
+"id": "f8c324b51ad0",
+"x": "d6a2afcbeaa6"
+},
+{
+"w": "7",
+"t": "Extraction, UV Fluorescence & Identification of Harmala Alkaloids",
+"k": "practical",
+"id": "420534a89f6d",
+"x": "1c043636d91c"
+},
+{
+"w": "8",
+"t": "Purine Bases: Extraction of Caffeine from Tea Leaves (Part 1)",
+"k": "practical",
+"id": "26111e184099",
+"x": "54eaacc8854c"
+},
+{
+"w": "8",
+"t": "Alkaloids: Quinoline alkaloids (Cinchona bark, biosynthesis, identification tests, Quinine, Quinidine, Cinchonism); Ornithine-derived alkaloids (Tropane and Pyrrolizidine alkaloids, Solanaceous plants)",
+"k": "theoretical",
+"id": "948235fbb015",
+"x": "b9fc1532843d"
+},
+{
+"w": "9",
+"t": "Purine Bases: Sublimation & Murexide Test (Part 2) + Isoquinoline Alkaloids (Extraction)",
+"k": "practical",
+"id": "134bade3ddbe",
+"x": "1d48cb98144b"
+},
+{
+"w": "9",
+"t": "Alkaloids: Quinoline alkaloids (Cinchona bark, biosynthesis, identification tests, Quinine, Quinidine, Cinchonism); Ornithine-derived alkaloids (Tropane and Pyrrolizidine alkaloids, Solanaceous plants)",
+"k": "theoretical",
+"id": "9d2e72229a9f",
+"x": "574ba3c0a2ba"
+},
+{
+"w": "10",
+"t": "Isoquinoline Alkaloids (Identification) & Isolation of Citric Acid from Lemon Juice",
+"k": "practical",
+"id": "4c894ff190a9",
+"x": "8c53034a7514"
+},
+{
+"w": "10",
+"t": "Alkaloids: Imidazole alkaloids (Pilocarpine); Purine alkaloids (Caffeine, Theobromine, Theophylline); Identification tests and biosynthesis",
+"k": "theoretical",
+"id": "a0aba32e824d",
+"x": "56f04082daf8"
+},
+{
+"w": "11",
+"t": "Alkaloids: Indole alkaloids; Non-isoprenoid and isoprenoid derivatives; Important medicinal sources and drugs (Harmel, Physostigmine, Rauwolfia, Vinca, Nux-vomica, Ergot)",
+"k": "theoretical",
+"id": "02c3fc426714",
+"x": "1cfdbc623efd"
+},
+{
+"w": "12",
+"t": "Alkaloids: Indole alkaloids; Non-isoprenoid and isoprenoid derivatives; Important medicinal sources and drugs (Harmel, Physostigmine, Rauwolfia, Vinca, Nux-vomica, Ergot)",
+"k": "theoretical",
+"id": "63feddd97bc7",
+"x": "389f64d808d8"
+},
+{
+"w": "13",
+"t": "Phytotherapy: Introduction and types of plant-derived drugs; Important natural products and phytomedicines used in gastrointestinal disorders (Diarrhoea and Constipation); Drug-herb interactions",
+"k": "theoretical",
+"id": "880da4dab03f",
+"x": "bc381e17cbbd"
+},
+{
+"w": "14",
+"t": "Phytotherapy: Introduction and types of plant-derived drugs; Important natural products and phytomedicines used in gastrointestinal disorders (Diarrhoea and Constipation); Drug-herb interactions",
+"k": "theoretical",
+"id": "39ec38640000",
+"x": "f7173611eb0b"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "0bf0e2609fde",
+"x": "3c15552a9563"
+}
+]
+},
+{
+"name": "Biopharmaceutics",
+"nameEn": "Biopharmaceutics",
+"code": "AHU17161",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "3ac4561d-683f-5608-857d-caeb4639fe71",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvdbdamtg4ce&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "introduction to biopharmaceutics, Pharmacokinetics, Pharmacodynamics, clinical pharmacokinetics, Toxickinetics and clinical toxicology, measurement of drug concentrations-Sampling of biological specimens",
+"k": "theoretical",
+"id": "781a9de6e248",
+"x": "d5f17df93c5d"
+},
+{
+"w": "1",
+"t": "Research skills in Pharmaceutics (preparing a proposal)",
+"k": "practical",
+"id": "c986c5692af0",
+"x": "c0dc7c8fef26"
+},
+{
+"w": "2",
+"t": "HPLC method development",
+"k": "practical",
+"id": "a33aeb3a0cf8",
+"x": "bfb9689ad2ac"
+},
+{
+"w": "2",
+"t": "Physiologic factors related to drug absorption (Route of Drug Administration, nature of cell membranes. Passage of drugs across cell membranes",
+"k": "theoretical",
+"id": "cbd41501e862",
+"x": "446e8b0ff00e"
+},
+{
+"w": "3",
+"t": "Prediction pharmacokinetics software, such as SWISS ADME, predicts the possibility of including the p-gp efflux transporter and enzymes according to the chemical structure, such as Metformin",
+"k": "practical",
+"id": "a290c2b8a363",
+"x": "3a3102bb80f4"
+},
+{
+"w": "3",
+"t": "Anatomic and Physiologic Considerations (Factors Affecting drug absorption in the gastrointestinal tract, gastrointestinal motility, Gastric emptying time, perfusion of the gastrointestinal tract, absorption through the lymphatic system",
+"k": "theoretical",
+"id": "d026b9822fcb",
+"x": "2f13a33887bb"
+},
+{
+"w": "4",
+"t": "Effect of food and other factors on gastrointestinal drug absorption",
+"k": "theoretical",
+"id": "355684d49b28",
+"x": "83c882373d46"
+},
+{
+"w": "4",
+"t": "Calibration curve of Nitrofurantoin",
+"k": "practical",
+"id": "d51f988a0c6e",
+"x": "c7927cb7e8f3"
+},
+{
+"w": "5",
+"t": "Pharmacokinetics of oral absorption: (Pharmacokinetics of drug absorption, zero-order absorption and first-order Kinetics of absorption model -Determination of absorption rate constant from oral absorption data (Cmax and Tmax) – Methods of residuals- lag time- flip flop of ka and k)",
+"k": "theoretical",
+"id": "0b8fbd85dfdb",
+"x": "384851be4a61"
+},
+{
+"w": "5",
+"t": "Dissolution of the oral tablet in artificial gastric juice and artificial intestinal juice",
+"k": "practical",
+"id": "6d73b4615275",
+"x": "730f009a30a3"
+},
+{
+"w": "6",
+"t": "Transfer method and dumping method (dissolution in two successive media: gastric and intestinal media). Applying low water-soluble weak base",
+"k": "practical",
+"id": "3ebdf30a5b95",
+"x": "4adc914afcf7"
+},
+{
+"w": "6",
+"t": "One–compartment open model: intravenous bolus administration (elimination rate constant, apparent volume of distribution, calculation of volume of distribution, significance of the apparent volume of distribution, Drug clearance in the one-compartment model, drug elimination expressed as amount per unit time, drug elimination expressed as volume per unit time",
+"k": "theoretical",
+"id": "fb6d865ccb9b",
+"x": "cdbed746e363"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "097c4f20bf6b",
+"x": "73cfb7364900"
+},
+{
+"w": "7",
+"t": "Evaluation of different types of antacids and types of food on the dissolution of the tablet",
+"k": "practical",
+"id": "d218f6992c3f",
+"x": "0ecf2041e05e"
+},
+{
+"w": "8",
+"t": "Multi-compartment models: Intravenous bolus administration",
+"k": "theoretical",
+"id": "71b619e12291",
+"x": "e41be459f3ee"
+},
+{
+"w": "8",
+"t": "Bioavailability- trapezoidal method",
+"k": "practical",
+"id": "96afe3c0dbea",
+"x": "6a85c5f97a11"
+},
+{
+"w": "9",
+"t": "Intravenous infusion: One-compartment model drugs (One-compartment model drugs, steady state (Css) drug concentration and time needed to reach Css, Infusion method for calculating patient elimination half-life, Loading dose plus IV infusion –One compartment model, estimation of drug clearance and Vd from infusion data, Intravenous infusion of two-compartment model drugs, loading dose for two-compartment model drugs)",
+"k": "theoretical",
+"id": "ae7377a01029",
+"x": "b178b6ac3556"
+},
+{
+"w": "9",
+"t": "Volume of distribution calculation",
+"k": "practical",
+"id": "d4e7e53063e4",
+"x": "b9c0fbf02abb"
+},
+{
+"w": "10",
+"t": "Volume of distribution calculation",
+"k": "practical",
+"id": "50d7d69f0a6f",
+"x": "c8d368d531dd"
+},
+{
+"w": "10",
+"t": "Multiple-Dose Regimens (Drug accumulation, repetitive intravenous injections, intermittent intravenous infusion, multiple oral dose regimen – loading dose",
+"k": "theoretical",
+"id": "82b8cb8cfc81",
+"x": "d1de198bf82e"
+},
+{
+"w": "11",
+"t": "Drug elimination and clearance (Drug elimination, drug clearance, clearance model, physiological organ clearance, The kidney, anatomic consideration, blood supply, regulation of renal blood flow, glomerular filtration and urine formation, renal drug excretion, comparison of drug excretion methods, filtration only, filtration and active secretion)",
+"k": "theoretical",
+"id": "e316681e665f",
+"x": "a260b05bbbf6"
+},
+{
+"w": "12",
+"t": "Non-linear pharmacokinetics (Non-linear pharmacokinetics, Saturable enzymatic elimination processes, Dose dependent pharmacokinetics –role of transporters)",
+"k": "theoretical",
+"id": "b939dc3f01ed",
+"x": "9fd76af5450f"
+},
+{
+"w": "13",
+"t": "Physiologic drug distribution and Protein binding ( Physiologic drug distribution and protein binding, kinetics of protein binding, distribution half-life, blood flow, and drug uptake by organs, apparent volume distribution, protein binding of drugs, effect of protein bindings on the apparent volume of distribution, effect of changing plasma protein level",
+"k": "theoretical",
+"id": "2754bd9330b1",
+"x": "5f95eef36884"
+},
+{
+"w": "14",
+"t": "Bioavailability and Bioequivalence – Drug product performance, bioequivalence studies in new drug development, Bioequivalence studies in generic drug development, purpose of bioequivalences studies, Absolute bioavailability, Relative bioavailability, in vivo measurement of active moieties in biological fluids- plasma drug concentration",
+"k": "theoretical",
+"id": "03b0a0002f55",
+"x": "f5eec7344654"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "eea9e77b9f85",
+"x": "f8c1e325fa73"
+}
+]
+},
+{
+"name": "Clinical Pharmacy I",
+"nameEn": "Clinical Pharmacy I",
+"code": "AHU17162",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "ad639cf8-4c27-5604-9011-2584102e7dec",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvdg8q40ecl6&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Respirotory problem( common cold)",
+"k": "practical",
+"id": "66d0d8b00612",
+"x": "030abd44e886"
+},
+{
+"w": "1",
+"t": "Introduction",
+"k": "theoretical",
+"id": "8032df8bfbcf",
+"x": "512efdf877c3"
+},
+{
+"w": "2",
+"t": "Respirotory problem( common cold, flu)",
+"k": "theoretical",
+"id": "3e696ed4ce5d",
+"x": "2fb400ac563c"
+},
+{
+"w": "2",
+"t": "Respirotory problem( flu)",
+"k": "practical",
+"id": "96a33577d2f7",
+"x": "37a389556f90"
+},
+{
+"w": "3",
+"t": "Cough, sore throat",
+"k": "theoretical",
+"id": "078ee2e51ea5",
+"x": "799eb92c3948"
+},
+{
+"w": "3",
+"t": "Cough, sore throat",
+"k": "practical",
+"id": "2b60d58f1eb3",
+"x": "6ba7792c7e3a"
+},
+{
+"w": "4",
+"t": "Gastrointestinal problem",
+"k": "theoretical",
+"id": "5df4248ad909",
+"x": "b0c783e1e9ee"
+},
+{
+"w": "4",
+"t": "Gastrointestinal problem",
+"k": "practical",
+"id": "d4287e5d1faa",
+"x": "d6818871c58d"
+},
+{
+"w": "5",
+"t": "Constipation",
+"k": "practical",
+"id": "05e237d01552",
+"x": "79f2233aa767"
+},
+{
+"w": "5",
+"t": "Constipation",
+"k": "theoretical",
+"id": "34cc785d3971",
+"x": "dcca7443e1df"
+},
+{
+"w": "6",
+"t": "Diarrhea",
+"k": "theoretical",
+"id": "6ed82323c23d",
+"x": "990108445cbd"
+},
+{
+"w": "6",
+"t": "Diarrhea",
+"k": "practical",
+"id": "934611759b5c",
+"x": "a4d365e4eea8"
+},
+{
+"w": "7",
+"t": "Mid-term exam",
+"k": "practical",
+"id": "73d28be716ef",
+"x": "6d379207b495"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "e04a86b98301",
+"x": "41267a842264"
+},
+{
+"w": "8",
+"t": "Irritable bowel sundrome",
+"k": "practical",
+"id": "43e5b7d4e443",
+"x": "6678e0a18dfd"
+},
+{
+"w": "8",
+"t": "Irritable bowel sundrome",
+"k": "theoretical",
+"id": "600d7840e7bf",
+"x": "0b48ea66116a"
+},
+{
+"w": "9",
+"t": "Irritable bowel sundrome",
+"k": "theoretical",
+"id": "929433bd435e",
+"x": "7c5ec48bc3fc"
+},
+{
+"w": "9",
+"t": "Irritable bowel sundrome",
+"k": "practical",
+"id": "bd80ff5b17a7",
+"x": "edc4ceaa2601"
+},
+{
+"w": "10",
+"t": "Obesity",
+"k": "practical",
+"id": "bf683f356244",
+"x": "d3fa8fac7133"
+},
+{
+"w": "10",
+"t": "Acne",
+"k": "theoretical",
+"id": "f26ba223d145",
+"x": "183f84bf40ad"
+},
+{
+"w": "11",
+"t": "Psoriasis",
+"k": "theoretical",
+"id": "271cffaa39c0",
+"x": "a75a767cae18"
+},
+{
+"w": "12",
+"t": "Scabies",
+"k": "theoretical",
+"id": "bbaf2a107c32",
+"x": "4c4b8f47d0ed"
+},
+{
+"w": "13",
+"t": "Eye disorder",
+"k": "theoretical",
+"id": "e2166c0a3abe",
+"x": "9a0720764c04"
+},
+{
+"w": "14",
+"t": "Obesity",
+"k": "theoretical",
+"id": "5a65bc5178a4",
+"x": "16d2a6c100ab"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "30ed8ae63c61",
+"x": "16b9b5d92f56"
+}
+]
+},
+{
+"name": "Organic Pharmaceutical Chemistry II",
+"nameEn": "Organic Pharmaceutical Chemistry II",
+"code": "AHU17163",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "b4dd14cd-0fa5-57dd-a4e6-c0fca950ed47",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmuzwx0ubuqxi&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to course discerption, Cholinergic agonists",
+"k": "theoretical",
+"id": "acc518e278b1",
+"x": "9b27f9c139a6"
+},
+{
+"w": "1",
+"t": "Learning outcome of Lab Organic Pharmaceutical Chemistry -II",
+"k": "practical",
+"id": "fa5345776667",
+"x": "9648f7776804"
+},
+{
+"w": "2",
+"t": "Preparation of Salicyclic acid",
+"k": "practical",
+"id": "153eb88d46c3",
+"x": "e80651fbd157"
+},
+{
+"w": "2",
+"t": "Structure activity relationship of cholinergic agonist ( ACh ).",
+"k": "theoretical",
+"id": "2549a38a9f1a",
+"x": "cbbbb6b00789"
+},
+{
+"w": "3",
+"t": "RE-crystallization of Salicylic acid",
+"k": "practical",
+"id": "5f1610a2012d",
+"x": "a0aaf3d74d49"
+},
+{
+"w": "3",
+"t": "Anticholinergic drugs",
+"k": "theoretical",
+"id": "7cdd19642a8c",
+"x": "771137538bc4"
+},
+{
+"w": "4",
+"t": "Adrenergic agonists and classifications.",
+"k": "theoretical",
+"id": "c3d32f1389ff",
+"x": "a55a13f00cff"
+},
+{
+"w": "4",
+"t": "Synthesis of Aspirin",
+"k": "practical",
+"id": "e057ef430385",
+"x": "cccd75be6dd5"
+},
+{
+"w": "5",
+"t": "Structure activity relationship of adrenergic agonists.(Ep, NE, )",
+"k": "theoretical",
+"id": "c27c5922e9f4",
+"x": "8b7ce42f9c90"
+},
+{
+"w": "5",
+"t": "Re-crystallization of Aspirin",
+"k": "practical",
+"id": "cd37287477b9",
+"x": "0401c6717514"
+},
+{
+"w": "6",
+"t": "Preparation of Nitrobenzen, & Acetanilide",
+"k": "practical",
+"id": "598b4b61c40a",
+"x": "bf624fbf11b6"
+},
+{
+"w": "6",
+"t": "Anti adrenergic drugs.",
+"k": "theoretical",
+"id": "b286b9b704af",
+"x": "bbbcdf8472aa"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "24d740cae1f5",
+"x": "a250531f8ab3"
+},
+{
+"w": "7",
+"t": "Chlorosulfonation of acetanilide",
+"k": "practical",
+"id": "6ecf6e2a45cd",
+"x": "d6bfbabb1e7d"
+},
+{
+"w": "8",
+"t": "Amination of p-chlorobenzene sulfonyl chloride",
+"k": "practical",
+"id": "81eef93ae118",
+"x": "0e039463e081"
+},
+{
+"w": "8",
+"t": "CNS depressant agents, classification, mechanism of action, sedative-hypnotics",
+"k": "theoretical",
+"id": "93f44326352a",
+"x": "e5a21b933ef7"
+},
+{
+"w": "9",
+"t": "Hydrolysis of p- chlorobenzene sulfonyl chloride to sulfanilimide",
+"k": "practical",
+"id": "552c06ed4c03",
+"x": "126e45b341ae"
+},
+{
+"w": "9",
+"t": "Barbiturates (BA), classification, mechanism of action, synthesis, and SAR",
+"k": "theoretical",
+"id": "a3c8406c85f5",
+"x": "b8f885ecb722"
+},
+{
+"w": "10",
+"t": "Benzodiazepine derivatives , SAR .",
+"k": "theoretical",
+"id": "643ad7c7a934",
+"x": "d84924df7b08"
+},
+{
+"w": "10",
+"t": "Preparation of Paracetamol.( Acetaminophen).",
+"k": "practical",
+"id": "b520432d6726",
+"x": "69272bf8c0e4"
+},
+{
+"w": "11",
+"t": "Non-steroidal analgesic drugs, synthesis of prostaglandins., and types.",
+"k": "theoretical",
+"id": "6878634f5979",
+"x": "ccfb7a2d9373"
+},
+{
+"w": "12",
+"t": "Drugs of (NSAIDs) , synthesis, mechanism of action, side effects.",
+"k": "theoretical",
+"id": "6a5582407ab9",
+"x": "547375da64cb"
+},
+{
+"w": "13",
+"t": "Steroidal analgesis , mechanism of action, SAR of morphrine derivatives.",
+"k": "theoretical",
+"id": "617b25bb47ba",
+"x": "a0913f381f25"
+},
+{
+"w": "14",
+"t": "Histamin and antihisraminic agents H1&H2.",
+"k": "theoretical",
+"id": "096fe164eeb7",
+"x": "befda55b232f"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "67d2c24339ba",
+"x": "0d97ef8d4bd5"
+}
+]
+},
+{
+"name": "Pharmacology II",
+"nameEn": "Pharmacology II",
+"code": "AHU17164",
+"stage": "4",
+"semester": "7",
+"system": "semester",
+"oid": "419c8d8a-06fc-5ef3-a18d-1b8b65db02d5",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvgzjuod81kk&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Routes of drug administration in experimental animals",
+"k": "practical",
+"id": "0b01eea9be99",
+"x": "240575d7ee5e"
+},
+{
+"w": "1",
+"t": "Antihypertensive Agents and Diuretics",
+"k": "theoretical",
+"id": "69a53926aaa1",
+"x": "957838d840d3"
+},
+{
+"w": "2",
+"t": "Study of the Action of Drugs on the Rabbit's Eye",
+"k": "practical",
+"id": "10d3172eb644",
+"x": "8b7e32955cfd"
+},
+{
+"w": "2",
+"t": "Drugs for Heart Failure and Antianginal Drugs",
+"k": "theoretical",
+"id": "89dc6954c5ff",
+"x": "ca404abce7e1"
+},
+{
+"w": "3",
+"t": "Evaluation of Analgesic Activity (Tail Flick / Hot Plate Method)",
+"k": "practical",
+"id": "1b10fab921c0",
+"x": "0100807f981b"
+},
+{
+"w": "3",
+"t": "Antiarrhythmic Drugs",
+"k": "theoretical",
+"id": "960a4aeefb50",
+"x": "4e6cef521d2a"
+},
+{
+"w": "4",
+"t": "Anticoagulants and Antiplatelet Agents",
+"k": "theoretical",
+"id": "002dad7ecefe",
+"x": "984756dc7595"
+},
+{
+"w": "4",
+"t": "Absorption and Excretion of Drugs",
+"k": "practical",
+"id": "209e77ccf723",
+"x": "cd26057e38c7"
+},
+{
+"w": "5",
+"t": "Drugs for Hyperlipidemia",
+"k": "theoretical",
+"id": "5225de13f364",
+"x": "e79f7579445d"
+},
+{
+"w": "5",
+"t": "Mid assessment",
+"k": "practical",
+"id": "e6285e44c2b4",
+"x": "857c53137453"
+},
+{
+"w": "6",
+"t": "Dose calculation for experimental animals",
+"k": "practical",
+"id": "251449d2b814",
+"x": "70d03c50cf36"
+},
+{
+"w": "6",
+"t": "Introduction to the Pharmacology of CNS Drugs , Drugs for Neurodegenerative Diseases",
+"k": "theoretical",
+"id": "a803ec1a0dea",
+"x": "8d2fa29bfa83"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "6303af8fed75",
+"x": "729a7d3a23d2"
+},
+{
+"w": "7",
+"t": "Effect of Parasympathetic Activity on Glandular Secretion",
+"k": "practical",
+"id": "e24b2df534d0",
+"x": "592b12dd4803"
+},
+{
+"w": "8",
+"t": "Anxiolytic and Hypnotic Drugs, Antidepressants",
+"k": "theoretical",
+"id": "1bec70d9e0fe",
+"x": "9492597ff430"
+},
+{
+"w": "9",
+"t": "Final assessment",
+"k": "practical",
+"id": "8dae8f0d33ce",
+"x": "adb2bce8ceb6"
+},
+{
+"w": "9",
+"t": "Drugs for Epilepsy",
+"k": "theoretical",
+"id": "d883935dc54a",
+"x": "fe84e2f16693"
+},
+{
+"w": "10",
+"t": "Antipsychotic Drugs, CNS Stimulants",
+"k": "theoretical",
+"id": "455c5a22c4c0",
+"x": "0bdad452a835"
+},
+{
+"w": "10",
+"t": "Total degree",
+"k": "practical",
+"id": "e9dd03b921f7",
+"x": "1f3ffec42fcb"
+},
+{
+"w": "11",
+"t": "Anesthetics , Opioids",
+"k": "theoretical",
+"id": "ed77e19d704f",
+"x": "80653c4a5290"
+},
+{
+"w": "12",
+"t": "Drugs for Disorders of Respiratory system ,Gastrointestinal and Antiemetic Drugs",
+"k": "theoretical",
+"id": "8178f5ca6827",
+"x": "9bcd2bd986f5"
+},
+{
+"w": "13",
+"t": "Drugs for Urologic Disorders",
+"k": "theoretical",
+"id": "29951c568311",
+"x": "f11c2d79463d"
+},
+{
+"w": "14",
+"t": "Histamine and serotonin",
+"k": "theoretical",
+"id": "b3ea5ce1d610",
+"x": "e7dc758cc5e6"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "6b455d499ad3",
+"x": "38b7f8d555a0"
+}
+]
+},
+{
+"name": "Clinical Pharmacy II",
+"nameEn": "Clinical Pharmacy II",
+"code": "AHU17172",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "2867023f-aef0-5685-a5c2-06f7857bf8cc",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx1xpvrnuduq&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Communication with Physician and Patient Counseling",
+"k": "practical",
+"id": "534c9c54bbec",
+"x": "7dbc3c6cfdc6"
+},
+{
+"w": "1",
+"t": "Hypertension",
+"k": "theoretical",
+"id": "6bf549c6b55e",
+"x": "d5aa7868319f"
+},
+{
+"w": "2",
+"t": "Cardiovascular Drugs in Practice (Diuretics, Beta-Blockers, ACE Inhibitors, ARBs, Nitrates, CCBs, Alpha-Blockers, and Anti-Hyperlipidemic Drugs)",
+"k": "practical",
+"id": "11aa39cfdb6a",
+"x": "d5a7fb74a2b4"
+},
+{
+"w": "2",
+"t": "Heart Failure",
+"k": "theoretical",
+"id": "b854548d3366",
+"x": "6b397a82125b"
+},
+{
+"w": "3",
+"t": "Antimicrobials in Practice: Antibacterials (Beta-Lactams, Tetracyclines, Aminoglycosides, Macrolides, Sulfonamides, Quinolones, and Miscellaneous)",
+"k": "practical",
+"id": "31f8e3f8dc3b",
+"x": "4ad9cc3ea3aa"
+},
+{
+"w": "3",
+"t": "Ischemic Heart Disease",
+"k": "theoretical",
+"id": "53739c1536a9",
+"x": "8b9531c55b44"
+},
+{
+"w": "4",
+"t": "Urinary Tract Infections",
+"k": "theoretical",
+"id": "39f4738ff7c1",
+"x": "356c42ed038b"
+},
+{
+"w": "4",
+"t": "Antimicrobials in Practice: Antivirals and Antifungals",
+"k": "practical",
+"id": "bcd1d6ec8261",
+"x": "e10a4c49603c"
+},
+{
+"w": "5",
+"t": "Drugs for Musculoskeletal Disorders (NSAIDs and Bisphosphonates) and CNS Agents",
+"k": "practical",
+"id": "521538257054",
+"x": "a8e05791a5ee"
+},
+{
+"w": "5",
+"t": "Tuberculosis",
+"k": "theoretical",
+"id": "ce820a2baa45",
+"x": "6a6cc39506e6"
+},
+{
+"w": "6",
+"t": "Central Nervous System Infections",
+"k": "theoretical",
+"id": "3b2356866379",
+"x": "40798f4f0139"
+},
+{
+"w": "6",
+"t": "Drugs for Anemia and Related Disorders",
+"k": "practical",
+"id": "de56f6072060",
+"x": "8f8adec65f7d"
+},
+{
+"w": "8",
+"t": "Rheumatoid Arthritis & Osteoarthritis",
+"k": "theoretical",
+"id": "0584511be580",
+"x": "9d19224a5bef"
+},
+{
+"w": "8",
+"t": "Drugs for Asthma and COPD in Practice",
+"k": "practical",
+"id": "24b82de55203",
+"x": "caac3d05aec2"
+},
+{
+"w": "9",
+"t": "Gout and Hyperuricemia",
+"k": "theoretical",
+"id": "64c61246ed69",
+"x": "2634bb0f256a"
+},
+{
+"w": "9",
+"t": "Drugs for GI Disorders: Peptic Ulcer Disease and Inflammatory Bowel Disorders",
+"k": "practical",
+"id": "f0c7b7d59ec7",
+"x": "0c4ffc471410"
+},
+{
+"w": "10",
+"t": "Osteoporosis",
+"k": "theoretical",
+"id": "7aadc28c2554",
+"x": "e093f37776b1"
+},
+{
+"w": "10",
+"t": "Drugs for Endocrine System: Diabetes Mellitus, Thyroid Disorders, Corticosteroids, and Hormonal/Gynecological Agents",
+"k": "practical",
+"id": "eefc3384063c",
+"x": "7e39f1b0846e"
+},
+{
+"w": "11",
+"t": "Anemias",
+"k": "theoretical",
+"id": "8e56019516bf",
+"x": "b9a0280cefd2"
+},
+{
+"w": "12",
+"t": "Asthma & Chronic Obstructive Pulmonary Disease (COPD)",
+"k": "theoretical",
+"id": "dd72781aaf3c",
+"x": "e5738bfee746"
+},
+{
+"w": "13",
+"t": "Peptic Ulcer Disease",
+"k": "theoretical",
+"id": "931998d73e2f",
+"x": "99001eb0a943"
+},
+{
+"w": "14",
+"t": "Diabetes Mellitus – Part I & Part II",
+"k": "theoretical",
+"id": "ccd2cc65829f",
+"x": "3c57e826aece"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "f91b9308a501",
+"x": "3e60e514a006"
+}
+]
+},
+{
+"name": "General Toxicology",
+"nameEn": "General Toxicology",
+"code": "AHU17173",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "66996f7b-9a1c-51a0-a4e6-14a3b510114d",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmx8oywypstx4&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "General Introduction to Practical Toxicology",
+"k": "practical",
+"id": "534485c4d2b3",
+"x": "3b3435416295"
+},
+{
+"w": "1",
+"t": "Principles of Toxicology — terminology, hazard, risk, exposure, and dose–response relationships",
+"k": "theoretical",
+"id": "cc93dc3406fe",
+"x": "523ff19f8486"
+},
+{
+"w": "2",
+"t": "Initial Evaluation of the Poisoned Patient — exposure history, toxidromes, and laboratory investigations",
+"k": "theoretical",
+"id": "0207c8714828",
+"x": "f098ad24c6d0"
+},
+{
+"w": "2",
+"t": "Acute Toxicity Study and Graphical Determination of Thiopental LD50",
+"k": "practical",
+"id": "b31bfa6cef2e",
+"x": "723e8a8c59ec"
+},
+{
+"w": "3",
+"t": "Liver Toxicity in Rabbits Following Carbon Tetrachloride (CCl4) Exposure",
+"k": "practical",
+"id": "877476e3aaee",
+"x": "0518fa10858d"
+},
+{
+"w": "3",
+"t": "Management of the Acutely Poisoned Patient — initial stabilization and supportive care",
+"k": "theoretical",
+"id": "c75f5e172849",
+"x": "157524c14b85"
+},
+{
+"w": "4",
+"t": "Nicotine Toxicity in a Rabbit Following Documented Injection",
+"k": "practical",
+"id": "56f62f537abe",
+"x": "8545c1f52bf6"
+},
+{
+"w": "4",
+"t": "Toxicokinetics — absorption, distribution, metabolism, and excretion",
+"k": "theoretical",
+"id": "efe4fa961f03",
+"x": "9e69382c00f4"
+},
+{
+"w": "5",
+"t": "Pesticide Toxicity — Cholinergic Manifestations of Dichlorvos in a Rabbit",
+"k": "practical",
+"id": "09ce6c063cc3",
+"x": "8740c6ac7c99"
+},
+{
+"w": "5",
+"t": "Mechanisms of Toxicity — cellular dysfunction and target-organ injury",
+"k": "theoretical",
+"id": "c9e3eae6c72a",
+"x": "d13afb44ede8"
+},
+{
+"w": "6",
+"t": "Acute and Chronic Toxicity — susceptibility, dose–response curves, and LD50 interpretation",
+"k": "theoretical",
+"id": "ed4c7bcfee7f",
+"x": "d2ccb0f50230"
+},
+{
+"w": "6",
+"t": "Pesticide Toxicity — Methomyl Poisoning and Response to Atropine",
+"k": "practical",
+"id": "fa44fe283d8d",
+"x": "6b84a03a02b6"
+},
+{
+"w": "7",
+"t": "Toxicity of Iron and Lead (Case Discussion and Comparison)",
+"k": "practical",
+"id": "3713c141cc71",
+"x": "ddbeb4088923"
+},
+{
+"w": "8",
+"t": "Gastrointestinal Decontamination and Enhanced Elimination",
+"k": "theoretical",
+"id": "99c13ebc2f4f",
+"x": "51b96a0017c9"
+},
+{
+"w": "8",
+"t": "Toxicity of Aluminum and Mercury (Case Discussion and Comparison)",
+"k": "practical",
+"id": "d04594be7910",
+"x": "d0b9bd3c041b"
+},
+{
+"w": "9",
+"t": "Principles of Antidote Use and Case-Based Selection",
+"k": "theoretical",
+"id": "22292f6336b4",
+"x": "943463476758"
+},
+{
+"w": "9",
+"t": "Blood Toxicity: Measurement of Carboxyhaemoglobin in a Cigarette Smoker",
+"k": "practical",
+"id": "e746737f47b4",
+"x": "18c431e24dd1"
+},
+{
+"w": "10",
+"t": "Pesticide Toxicity — organophosphates and carbamates",
+"k": "theoretical",
+"id": "acec1cb9321c",
+"x": "04feb99d0e35"
+},
+{
+"w": "10",
+"t": "Effects of Corrosive Agents on Isolated Rabbit Jejunum",
+"k": "practical",
+"id": "bf989d9f2285",
+"x": "db74cccf3bde"
+},
+{
+"w": "11",
+"t": "Pesticide Toxicity — herbicides, rodenticides, and fumigants",
+"k": "theoretical",
+"id": "a05365b61d07",
+"x": "b235d7f2a33e"
+},
+{
+"w": "12",
+"t": "Metal Toxicity — iron, lead, and mercury",
+"k": "theoretical",
+"id": "5b01556387ca",
+"x": "f85bd611cf02"
+},
+{
+"w": "13",
+"t": "Organic Solvent and Carbon Monoxide Toxicity",
+"k": "theoretical",
+"id": "f7527ba8dcdb",
+"x": "10fc3578db0a"
+},
+{
+"w": "14",
+"t": "Household Poisoning — corrosives and hydrocarbons, with integrated case discussion",
+"k": "theoretical",
+"id": "259bab8ee68a",
+"x": "8a14fb6ede5d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam — integrated review and practice questions",
+"k": "theoretical",
+"id": "ab375746dc37",
+"x": "19d248dd9e8d"
+}
+]
+},
+{
+"name": "Organic Pharmaceutical Chemistry-III",
+"nameEn": "Organic Pharmaceutical Chemistry-III",
+"code": "AHU17175",
+"stage": "4",
+"semester": "8",
+"system": "semester",
+"oid": "801a8fc6-d03b-5034-a47c-ba09966cc732",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmwrzso9n0f3v&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Hydrolytic Degradation of Ceftriaxone and Detection of β-Lactam Ring Cleavage",
+"k": "practical",
+"id": "08093acf3d62",
+"x": "808ef38f6345"
+},
+{
+"w": "1",
+"t": "Antineoplastic agents: alkylating agents, classification. and SAR",
+"k": "theoretical",
+"id": "c3dff24600f4",
+"x": "59b7fc943e86"
+},
+{
+"w": "2",
+"t": "Demonstration of Acidic Instability of Benzylpenicillin (PenicillinG)",
+"k": "practical",
+"id": "0cb108baa4be",
+"x": "967e4e31c277"
+},
+{
+"w": "2",
+"t": "Antimetabolites anticancer agents.",
+"k": "theoretical",
+"id": "3e184052d09d",
+"x": "4df8b4e2f99f"
+},
+{
+"w": "3",
+"t": "Comparative Stability Study of Azithromycin and Erythromycin",
+"k": "practical",
+"id": "9a2067facf6d",
+"x": "7c89e702ae92"
+},
+{
+"w": "3",
+"t": "Antibiotics; plants products; miscellaneous antineoplastic compounds",
+"k": "theoretical",
+"id": "dda990d534b5",
+"x": "ff5a3bf9ee15"
+},
+{
+"w": "4",
+"t": "Hormones and related compounds; Future anti-neoplastic agents.",
+"k": "theoretical",
+"id": "9b03db424185",
+"x": "645736b1fe93"
+},
+{
+"w": "4",
+"t": "Comparative acid Stability Study of Azithromycin and Erythromycin",
+"k": "practical",
+"id": "9b663da1faa6",
+"x": "5352a643e3db"
+},
+{
+"w": "5",
+"t": "Monoclonal antibodies; Gene therapy of cancer.",
+"k": "theoretical",
+"id": "7425cd943253",
+"x": "d2b4f81e0238"
+},
+{
+"w": "5",
+"t": "Comparative In Vitro Evaluation of Oral Absorption Potential of Tetracycline Class Antibiotics",
+"k": "practical",
+"id": "c187f5000448",
+"x": "129937787622"
+},
+{
+"w": "6",
+"t": "β- lactam antibiotics(penicillins);",
+"k": "theoretical",
+"id": "3f7176473845",
+"x": "e00474572ed6"
+},
+{
+"w": "6",
+"t": "Demonstration of the Amphoteric Nature of Tetracyclines",
+"k": "practical",
+"id": "a0ce2e8df45f",
+"x": "b074e3a1ed59"
+},
+{
+"w": "7",
+"t": "Simulation of Tetracycline Inactivation by Calcium from Milk and Antacids",
+"k": "practical",
+"id": "9145e219197f",
+"x": "7176a1d34165"
+},
+{
+"w": "8",
+"t": "β- lactamase inhibitors; cephalosporins and monobactams",
+"k": "theoretical",
+"id": "b77523645bf2",
+"x": "d6e940869291"
+},
+{
+"w": "8",
+"t": "Effect of pH on the stability of Ciprofloxacin and its clinical relevance to crystlluria",
+"k": "practical",
+"id": "dcf6fe227714",
+"x": "12e23310c4b0"
+},
+{
+"w": "9",
+"t": "Determination of metal chelation by quinolones (e.g. ciprofloxacin).",
+"k": "practical",
+"id": "2f0c763cf878",
+"x": "0a2c8ba94d44"
+},
+{
+"w": "9",
+"t": "β- lactamase inhibitors; cephalosporins and monobactams",
+"k": "theoretical",
+"id": "ebd2e83f2005",
+"x": "02442cc05c15"
+},
+{
+"w": "10",
+"t": "Determination of metal metal chelation by quinolones( e.g. Levofloxacin).",
+"k": "practical",
+"id": "0975820aa4bc",
+"x": "2ff13c6c7a1b"
+},
+{
+"w": "10",
+"t": "Sulfonamide: chemistry, nomenclature, mechanism of action, resistance, toxicity, side effect, metabolism protein binding, distribution and SAR) products, sulfones",
+"k": "theoretical",
+"id": "e71262bae053",
+"x": "3b3787e8b82f"
+},
+{
+"w": "11",
+"t": "Tetracycline, aminoglycosides their mechanism of action",
+"k": "theoretical",
+"id": "8085f27dc5e9",
+"x": "3b553b8e10f5"
+},
+{
+"w": "12",
+"t": "Agents Inhibiting Virus Attachment, Penetration, and Early; Agents Interfering with Viral Nucleic Acid Replication; HIV Protease Inhibitors; HIV Reverse Transcriptase Inhibitors; HIV Integrase Inhibitors; Investigational Antiviral Agents",
+"k": "theoretical",
+"id": "a3a864e4efac",
+"x": "9a44066b80c0"
+},
+{
+"w": "13",
+"t": "Antifungal agents, classification, mechanism of action",
+"k": "theoretical",
+"id": "21a70c794527",
+"x": "7daa712daa33"
+},
+{
+"w": "14",
+"t": "Ergosterol Biochemical targets for antifungal chemotherapy; Polyene Membrane Disruptors; Biosynthesis Inhibitors; Inhibitors of Cell Wall Biosynthesis—Echinocandins; miscellaneous drugs.",
+"k": "theoretical",
+"id": "8ae7e18a8555",
+"x": "ba778fdc4c58"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "6725752f30a3",
+"x": "8dacf747865b"
+}
+]
+},
+{
+"name": "Clinical Chemistry",
+"nameEn": "Clinical Chemistry",
+"code": "AHU17182",
+"stage": "5",
+"semester": "9",
+"system": "semester",
+"oid": "34e377cc-bccf-505c-8b26-99f2707d6715",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmv26fwxbfkzj&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction Blood Sampling",
+"k": "practical",
+"id": "b6c89623d76a",
+"x": "3fef8f882eaa"
+},
+{
+"w": "1",
+"t": "Disorder of carbohydrate metabolism, Hyperglycemia, Diabetes mellitus,",
+"k": "theoretical",
+"id": "bcbed32813ec",
+"x": "ca095617ee8e"
+},
+{
+"w": "2",
+"t": "Hypoglycemia",
+"k": "theoretical",
+"id": "334f0a140565",
+"x": "8742efbb305b"
+},
+{
+"w": "2",
+"t": "Blood Aspiration, Estimation of glucose, Glucose tolerance test",
+"k": "practical",
+"id": "7baa5b43961d",
+"x": "c73acbe079e2"
+},
+{
+"w": "3",
+"t": "water and electrolytes,",
+"k": "theoretical",
+"id": "0fd821242e74",
+"x": "24928eb9528c"
+},
+{
+"w": "3",
+"t": "Estimation of cholesterol",
+"k": "practical",
+"id": "30961f02bcb5",
+"x": "735cb70dd62d"
+},
+{
+"w": "4",
+"t": "Kidney Function Tests",
+"k": "theoretical",
+"id": "3b09c92c66f1",
+"x": "1d15f56fde3e"
+},
+{
+"w": "4",
+"t": "Estimation of Albumin",
+"k": "practical",
+"id": "6776d8f5391a",
+"x": "01e7626173e0"
+},
+{
+"w": "5",
+"t": "Estimation of creatinine",
+"k": "practical",
+"id": "081b533a533a",
+"x": "e0fb31a3f187"
+},
+{
+"w": "5",
+"t": "Inborn error of metabolism",
+"k": "theoretical",
+"id": "73a4cab52623",
+"x": "a7a299e35354"
+},
+{
+"w": "6",
+"t": "CTD Inborn error of metabolism",
+"k": "theoretical",
+"id": "b412b70ef250",
+"x": "ddd4eeb6e9fd"
+},
+{
+"w": "6",
+"t": "Estimation of the urea",
+"k": "practical",
+"id": "bcbd2d65d85e",
+"x": "fd36a7ab1c55"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "9969df59c456",
+"x": "d4f0b24ba076"
+},
+{
+"w": "7",
+"t": "Estimation of the uric acid",
+"k": "practical",
+"id": "c967c55c1161",
+"x": "e5975c906c32"
+},
+{
+"w": "8",
+"t": "Acid- Base balance",
+"k": "theoretical",
+"id": "caac97d1e813",
+"x": "d74a7e57f8ec"
+},
+{
+"w": "8",
+"t": "Estimation of alkaline phosphatase",
+"k": "practical",
+"id": "ccf6dac730e8",
+"x": "29a8403821a5"
+},
+{
+"w": "9",
+"t": "Disorder of Lipid metabolism",
+"k": "theoretical",
+"id": "2c6f5605b8eb",
+"x": "d0c4d655e665"
+},
+{
+"w": "9",
+"t": "Estimation of Bilirubin",
+"k": "practical",
+"id": "e5c6dc626ccb",
+"x": "3db1ab3134c7"
+},
+{
+"w": "10",
+"t": "Estimation of HDL-cholesterol",
+"k": "practical",
+"id": "09f2cb28b80b",
+"x": "fbee256d5122"
+},
+{
+"w": "10",
+"t": "CTD Disorder of Lipid metabolism",
+"k": "theoretical",
+"id": "641cff241acd",
+"x": "1824c97f11d1"
+},
+{
+"w": "11",
+"t": "Diagnostic Enzymolog",
+"k": "theoretical",
+"id": "9171612cdaf6",
+"x": "0beda76755f9"
+},
+{
+"w": "12",
+"t": "CTD Diagnostic Enzymolog",
+"k": "theoretical",
+"id": "434f82aed3ec",
+"x": "acaa2b79feb9"
+},
+{
+"w": "13",
+"t": "Hypothalamus &pituitary endocrinology, adrenal gland,",
+"k": "theoretical",
+"id": "cf08844f51b0",
+"x": "a1b6c145c835"
+},
+{
+"w": "14",
+"t": "reproductive system, disorders of gonadal function in males &females,",
+"k": "theoretical",
+"id": "431f550e25a1",
+"x": "0238463fb10d"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "d9eb1e8250ea",
+"x": "efdaa4a35634"
+}
+]
+},
+{
+"name": "Clinical Laboratory Training",
+"nameEn": "Clinical Laboratory Training",
+"code": "AHU17183",
+"stage": "5",
+"semester": "9",
+"system": "semester",
+"oid": "e79873aa-8084-5032-8f60-865660744bb9",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvdne6d3rtbm&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Proficiency in standard biological specimen collection, handling, venipuncture, and transportation protocols",
+"k": "theoretical",
+"id": "918abeb2c13d",
+"x": "7079d62eecd3"
+},
+{
+"w": "1",
+"t": "Proficiency in standard biological specimen collection, handling, venipuncture, and transportation protocols",
+"k": "practical",
+"id": "b667231b04ad",
+"x": "b5104dfd356f"
+},
+{
+"w": "2",
+"t": "Fasting blood glucose, post-prandial glucose, and oral glucose tolerance tests (OGTT).",
+"k": "practical",
+"id": "5127948800b2",
+"x": "65272f35d665"
+},
+{
+"w": "2",
+"t": "Clinical laboratory tests for carbohydrate metabolism disorders, including fasting blood glucose, post-prandial glucose, and oral glucose tolerance tests (OGTT).",
+"k": "theoretical",
+"id": "d6c6bc94515e",
+"x": "5c4a4c8928ad"
+},
+{
+"w": "3",
+"t": "Blood urea, serum creatinine, creatinine clearance, and uric acid concentration levels.",
+"k": "practical",
+"id": "0392724b2114",
+"x": "aca971df656d"
+},
+{
+"w": "3",
+"t": "Blood urea, serum creatinine, creatinine clearance, and uric acid concentration levels.",
+"k": "theoretical",
+"id": "84adf8fd8dcd",
+"x": "e991cfc1ac0f"
+},
+{
+"w": "4",
+"t": "Lipid and protein profiles,",
+"k": "theoretical",
+"id": "2f3d20a194e8",
+"x": "be736c990e80"
+},
+{
+"w": "4",
+"t": "Lipid and protein profiles,",
+"k": "practical",
+"id": "bff64a1b5b51",
+"x": "5e19582f9c79"
+},
+{
+"w": "5",
+"t": "Serum mineral and electrolyte balances, specifically measuring serum calcium, inorganic phosphate, and chloride levels.",
+"k": "theoretical",
+"id": "3f3dd856ad5d",
+"x": "ba41285b6db9"
+},
+{
+"w": "5",
+"t": "Serum calcium, inorganic phosphate, and chloride levels.",
+"k": "practical",
+"id": "869f0aa1ac4b",
+"x": "2b85f9835940"
+},
+{
+"w": "6",
+"t": "Serum diagnostic enzyme profiling, including ALP, ACP, ALT, AST, LDH, and CPK.",
+"k": "theoretical",
+"id": "3595e6db5494",
+"x": "e243a46970f1"
+},
+{
+"w": "6",
+"t": "Serum diagnostic enzyme profiling, including ALP, ACP, ALT, AST, LDH, and CPK.",
+"k": "practical",
+"id": "8bbbe8159e34",
+"x": "6d19ade5bdb1"
+},
+{
+"w": "7",
+"t": "Mid-term exam",
+"k": "practical",
+"id": "311671adfa58",
+"x": "eedf4cc6afa1"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "e44cdb7d1512",
+"x": "80f48638a566"
+},
+{
+"w": "8",
+"t": "VDRL, ASO-Titer, Hepatitis screening, CRP, Rheumatic Factor, Rose Bengal, Widal, and pregnancy tests.",
+"k": "theoretical",
+"id": "480ab5d3bea2",
+"x": "c48f057d9370"
+},
+{
+"w": "8",
+"t": "Immunological and serological diagnostic assays",
+"k": "practical",
+"id": "a6a2e06dee5b",
+"x": "ff30b0a90d4f"
+},
+{
+"w": "9",
+"t": "General Urine Examinations (GUE)",
+"k": "theoretical",
+"id": "0eeb4b5a5ea6",
+"x": "a9946c404dbb"
+},
+{
+"w": "9",
+"t": "General Urine Examinations (GUE)",
+"k": "practical",
+"id": "c1bdae8d3b7a",
+"x": "d2d8c669f309"
+},
+{
+"w": "10",
+"t": "Complete blood counts (RBC, WBC, Platelets), Hb, PCV, RBC indices",
+"k": "practical",
+"id": "0197781a7b88",
+"x": "b1f092493bed"
+},
+{
+"w": "10",
+"t": "Complete blood counts (RBC, WBC, Platelets), Hb, PCV, RBC",
+"k": "theoretical",
+"id": "6d9cd3165166",
+"x": "59901e270d65"
+},
+{
+"w": "11",
+"t": "Blood typing",
+"k": "theoretical",
+"id": "d71e3750396a",
+"x": "6e855a35e6b0"
+},
+{
+"w": "12",
+"t": "Coombs test, bleeding time, and ESR.",
+"k": "theoretical",
+"id": "fd95cbdd1ae6",
+"x": "c5ef8d40062f"
+},
+{
+"w": "13",
+"t": "Microbiological procedures, including culture preparation, staining methods",
+"k": "theoretical",
+"id": "cc3b66f49581",
+"x": "70add4ef192f"
+},
+{
+"w": "14",
+"t": "Bacterial identification, and disk diffusion antibiotic sensitivity",
+"k": "theoretical",
+"id": "1fe7ed18f307",
+"x": "e29f45338a16"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "dfd17d5c8c8a",
+"x": "44ee538989ca"
+}
+]
+},
+{
+"name": "Clinical Toxicoology",
+"nameEn": "Clinical Toxicoology",
+"code": "AHU17184",
+"stage": "5",
+"semester": "9",
+"system": "semester",
+"oid": "0efeb864-6077-524c-888c-dd60108be88a",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh1e3wmd87w&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "CNS Depressants Toxicity",
+"k": "theoretical",
+"id": "415cb1e6e89a",
+"x": "52c9fec7179c"
+},
+{
+"w": "1",
+"t": "Amphetamine",
+"k": "practical",
+"id": "bd1be585e7ea",
+"x": "14ea7e649f51"
+},
+{
+"w": "2",
+"t": "Anticonvulsants",
+"k": "theoretical",
+"id": "4856ba36aba7",
+"x": "faa7a50d0a14"
+},
+{
+"w": "2",
+"t": "Diuretics",
+"k": "practical",
+"id": "a8a1def80eea",
+"x": "8ab7e26bcb00"
+},
+{
+"w": "3",
+"t": "Cocaine",
+"k": "practical",
+"id": "015071b3937e",
+"x": "e22623b204e3"
+},
+{
+"w": "3",
+"t": "Antiauxiety",
+"k": "theoretical",
+"id": "1b9817f1c7e9",
+"x": "bb3b9cb6f4de"
+},
+{
+"w": "4",
+"t": "Pencilline",
+"k": "practical",
+"id": "4c56d9eb8063",
+"x": "037524c2779a"
+},
+{
+"w": "4",
+"t": "Analgesic, antipyretic and antiinflammatory drugs toxicity",
+"k": "theoretical",
+"id": "fba9d1e16684",
+"x": "c3f07cef5a4e"
+},
+{
+"w": "5",
+"t": "Aminoglycoside",
+"k": "practical",
+"id": "0a6614b6d380",
+"x": "a045273b742f"
+},
+{
+"w": "5",
+"t": "CNS Stimulants",
+"k": "theoretical",
+"id": "93366f1f7540",
+"x": "829a1cf1d477"
+},
+{
+"w": "6",
+"t": "Disinfectants",
+"k": "practical",
+"id": "8d2ccc0d2098",
+"x": "3dbc4586dce8"
+},
+{
+"w": "6",
+"t": "Tricyclic antidepressant toxicity",
+"k": "theoretical",
+"id": "ec3cbf90b359",
+"x": "a7f572b80751"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "588a337ce79e",
+"x": "fd1f6ca18dc4"
+},
+{
+"w": "7",
+"t": "Organic solvents",
+"k": "practical",
+"id": "8f51ff4969e6",
+"x": "4103c6b0d3dc"
+},
+{
+"w": "8",
+"t": "ACEI",
+"k": "practical",
+"id": "0f0f09ee626d",
+"x": "43fca4364241"
+},
+{
+"w": "8",
+"t": "Drug Abuse",
+"k": "theoretical",
+"id": "e85764519e2d",
+"x": "85b828e94bc9"
+},
+{
+"w": "9",
+"t": "Antihistamines Toxicity",
+"k": "theoretical",
+"id": "92d764b1b608",
+"x": "c6dd496c52f7"
+},
+{
+"w": "9",
+"t": "Sulfonamides",
+"k": "practical",
+"id": "cd0b15e0bc05",
+"x": "9825843dc6c4"
+},
+{
+"w": "10",
+"t": "Strychnine",
+"k": "practical",
+"id": "18b5dc545663",
+"x": "2989ae981830"
+},
+{
+"w": "10",
+"t": "Alcohol (Methanol and Propylenglycol)",
+"k": "theoretical",
+"id": "532d31b74246",
+"x": "41df9c9ef9c9"
+},
+{
+"w": "11",
+"t": "Antidiabetic drugs and Vitamin",
+"k": "theoretical",
+"id": "a0a3edac333a",
+"x": "23844bf32f90"
+},
+{
+"w": "12",
+"t": "Antidiabetic drugs and Vitamin",
+"k": "theoretical",
+"id": "6aae1b851a18",
+"x": "58d73f22ef7f"
+},
+{
+"w": "13",
+"t": "Cardiovascular drugs Toxicity",
+"k": "theoretical",
+"id": "f5aa7308957f",
+"x": "e6836cc8fde1"
+},
+{
+"w": "14",
+"t": "Miscellaneous drugs",
+"k": "theoretical",
+"id": "2f873c4bcddf",
+"x": "33872af35e60"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "991708c3ff5a",
+"x": "8ae091e524b0"
+}
+]
+},
+{
+"name": "Industrial Pharmacy -II",
+"nameEn": "Industrial Pharmacy -II",
+"code": "AHU17185",
+"stage": "5",
+"semester": "9",
+"system": "semester",
+"oid": "4f0ddc5a-d38b-55d2-bc00-8a95fcc4c68c",
+"period": "",
+"source": "https://module.hu.edu.iq/preview.php?uid=Mmvh2fpfa1j10&lang=en",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Direct Compression: Tablet Formulation and Powder Blending",
+"k": "practical",
+"id": "54d1b1c6d805",
+"x": "e0bce65664a9"
+},
+{
+"w": "1",
+"t": "Powder and granules",
+"k": "theoretical",
+"id": "9c5ee60e66a9",
+"x": "51bc2c382c2b"
+},
+{
+"w": "2",
+"t": "Direct Compression: Tablet Formulation and Powder Blending",
+"k": "practical",
+"id": "ad702e35b76c",
+"x": "1c797bb329af"
+},
+{
+"w": "2",
+"t": "Powdered and granulated products as dosage forms, Powders and granules for oral administration,",
+"k": "theoretical",
+"id": "f03a99012aa7",
+"x": "2364f56be43f"
+},
+{
+"w": "3",
+"t": "Wet Granulation: Binder Preparation and Wet Massing",
+"k": "practical",
+"id": "56882bee731a",
+"x": "0020fe1a73d6"
+},
+{
+"w": "3",
+"t": "Powdered and granulated products as dosage forms, Powders and granules for oral administration,",
+"k": "theoretical",
+"id": "84c9fe866361",
+"x": "bc4c1cb1519e"
+},
+{
+"w": "4",
+"t": "Wet Granulation: Binder Preparation and Wet Massing",
+"k": "practical",
+"id": "49be065c5bca",
+"x": "af6044fa4acd"
+},
+{
+"w": "4",
+"t": "Capsules (Hard and soft)",
+"k": "theoretical",
+"id": "aac02803b6ba",
+"x": "f35ea4cecc1f"
+},
+{
+"w": "5",
+"t": "Dry Granulation: Slugging or Roller Compaction Principles",
+"k": "practical",
+"id": "e61c07eacd87",
+"x": "0cd7669be737"
+},
+{
+"w": "5",
+"t": "Capsules (Hard and soft)",
+"k": "theoretical",
+"id": "ed39e9de1fa2",
+"x": "ae17df664bf6"
+},
+{
+"w": "6",
+"t": "Dry Granulation: Slugging or Roller Compaction Principles",
+"k": "practical",
+"id": "6cbca2c04fa5",
+"x": "f098ebf80647"
+},
+{
+"w": "6",
+"t": "Capsules (Hard and soft)",
+"k": "theoretical",
+"id": "ec6a303791a3",
+"x": "0c3116f6122e"
+},
+{
+"w": "7",
+"t": "Tablet Evaluation: Weight Variation, Thickness and Hardness",
+"k": "practical",
+"id": "aabf68e3fcef",
+"x": "099071db4adb"
+},
+{
+"w": "7",
+"t": "Mid-term Exam",
+"k": "theoretical",
+"id": "d3b93ca262b8",
+"x": "adf9e8dcaae8"
+},
+{
+"w": "8",
+"t": "Tablet Evaluation: Weight Variation, Thickness and Hardness",
+"k": "practical",
+"id": "2dd2af65f424",
+"x": "80ad86c1a1bc"
+},
+{
+"w": "8",
+"t": "Tablets: Introduction, Quality attributes of tablets, Tablet manufacturing, Stages in tablet formation, Tablet presses, Technical problems during tableting, Tablet production via granulation, Tablet production by direct compaction, Tablet excipients",
+"k": "theoretical",
+"id": "8ce36eb52a15",
+"x": "9f382ac9a2a9"
+},
+{
+"w": "9",
+"t": "Tablet types, Disintegrating tablets, Chewable tablets, Effervescent tablets, Sublingual tablets and buccal tablets, Prolonged-release and pulsatile-release tablets, Tablet testing, Uniformity of content of active ingredient, Disintegration, Dissolution, Mechanical strength.",
+"k": "theoretical",
+"id": "286bda11cc8e",
+"x": "582801917184"
+},
+{
+"w": "9",
+"t": "Capsule Dosage Forms: Preparation and Quality Evaluation",
+"k": "practical",
+"id": "de5861fdc525",
+"x": "487fc4455592"
+},
+{
+"w": "10",
+"t": "Parenteral Dosage Forms: Aseptic Processing Principles and Quality Control (Demonstration)",
+"k": "practical",
+"id": "0b6e8b168075",
+"x": "a130c0c6b17d"
+},
+{
+"w": "10",
+"t": "Coating of tablets and multiparticulates: Process equipment, Film-coating formulations, Film-coating polymers, Types of film-coating polymers: immediate-release coatings,",
+"k": "theoretical",
+"id": "4bd6c40baf80",
+"x": "aac92439246f"
+},
+{
+"w": "11",
+"t": "Types of film-coating polymers: modified-release coatings.",
+"k": "theoretical",
+"id": "b2327e30f457",
+"x": "fb4dd3bebab1"
+},
+{
+"w": "12",
+"t": "Coating of tablets and multiparticulates: Process equipment, Film-coating formulations, Film-coating polymers, Types of film-coating polymers: immediate-release coatings, Types of film-coating polymers: modified-release coatings. Chapter 33 (Aulton’s Pharmaceutics; The Design and Manufacture of Medicines; 6th edition, 2022) 3",
+"k": "theoretical",
+"id": "412e8dc1ed36",
+"x": "be429892b26c"
+},
+{
+"w": "13",
+"t": "Continuous manufacturing of tablets: Introduction, Definition of coating, Reasons for coating, Types of coating processes, Film coating, Types of film coatings, Description of the film-coating process, Process equipment, Film-coating formulations, Film-coating polymers, Types of film-coating polymers: immediate-release coatings, Types of film-coating polymers: modified-release coatings, Plasticizers, Colourants, Solvents, Aqueous polymer dispersions, Ideal characteristics of film-coated products, Film-coating defects, Sugar coating",
+"k": "theoretical",
+"id": "043294533636",
+"x": "1937835166bf"
+},
+{
+"w": "14",
+"t": "Types of sugar coatings, Ideal characteristics of sugar-coated tablets, Process equipment, Description of the sugar-coating process, Sugar-coating defects.",
+"k": "theoretical",
+"id": "79c7e7a3b117",
+"x": "7904e212c9ca"
+},
+{
+"w": "15",
+"t": "Preparatory week before the final Exam",
+"k": "theoretical",
+"id": "0de3e3d74c40",
+"x": "ff3b9d936944"
 }
 ]
 }
