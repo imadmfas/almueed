@@ -1346,21 +1346,33 @@
 "t": "Terminology Terms: Medical Physics, physical medicine, Physical therapy, Health Physics, Radiological Physics, clinical physics. Modeling, Accuracy, Precision, False Positive, False Negative.",
 "k": "theoretical",
 "id": "139ed4ad0086",
-"x": "014ff9746441"
+"x": "014ff9746441",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "1",
 "t": "Guidelines of Medical Physics Lab and Rules must be obeyed by the students",
 "k": "practical",
 "id": "b6c612f1c869",
-"x": "d61569cf8477"
+"x": "d61569cf8477",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "2",
 "t": "Graphing Techniques",
 "k": "practical",
 "id": "62dcff90c51b",
-"x": "292e8bc127f3"
+"x": "292e8bc127f3",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "2",
@@ -1376,8 +1388,8 @@
 "id": "30d149469ec3",
 "x": "014b059bc187",
 "L": [
-"general-physics",
-8
+"medical-physics",
+14
 ]
 },
 {
@@ -10444,7 +10456,11 @@
 "t": "The microscope",
 "k": "practical",
 "id": "e43862dd2926",
-"x": "a7981453c892"
+"x": "a7981453c892",
+"L": [
+"medical-bacteriology",
+11
+]
 },
 {
 "w": "3",
@@ -10495,7 +10511,11 @@
 "t": "Introduction to general immunology and oral immunology - Non-specific and specific immunity - Antigen - Immunoglobulin - Humeral and Cellular Immunity",
 "k": "theoretical",
 "id": "5681c5ab7bf3",
-"x": "acac1103050f"
+"x": "acac1103050f",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "5",
@@ -10520,14 +10540,22 @@
 "t": "Cells and organs of the immune system - Complement system - Human leukocyte antigen - Role of complement and HLA in oral disease",
 "k": "theoretical",
 "id": "b76fc40cf14a",
-"x": "c5bd1e3e2fd7"
+"x": "c5bd1e3e2fd7",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "7",
 "t": "Oral and mucosal immunity - Autoimmunity and immune tolerance",
 "k": "theoretical",
 "id": "138f4c92be97",
-"x": "9b95068dcc89"
+"x": "9b95068dcc89",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "7",
@@ -10541,21 +10569,33 @@
 "t": "Bacterial identification:1-Macroscopical characteristics (colonial morphology and cultural characteristics).",
 "k": "practical",
 "id": "14135153cc52",
-"x": "ecb423e923be"
+"x": "ecb423e923be",
+"L": [
+"medical-bacteriology",
+11
+]
 },
 {
 "w": "8",
 "t": "Hypersensitivity reactions - Antimicrobial and immunological defenses of saliva and gingitial crevicular fluid components",
 "k": "theoretical",
 "id": "f999a4d64d9a",
-"x": "5ec23b36aeb5"
+"x": "5ec23b36aeb5",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "9",
 "t": "Host-parasite relationship & Nosocomial infection -Symbiosis, Commensalism, Amphibiosis, Antagonistic -Sources of infection in hospital and -nosocomial infections -Post-operative wound infection, burns ...",
 "k": "theoretical",
 "id": "b340c4d08aac",
-"x": "faf80f884451"
+"x": "faf80f884451",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "10",
@@ -10573,7 +10613,11 @@
 "t": "Staining",
 "k": "practical",
 "id": "6b02eb08c063",
-"x": "6d246a65aad3"
+"x": "6d246a65aad3",
+"L": [
+"medical-bacteriology",
+11
+]
 },
 {
 "w": "11",
@@ -10689,14 +10733,22 @@
 "t": "Serological tests (antigen and antibody detection tests) (part 1).",
 "k": "practical",
 "id": "dec7eb38c295",
-"x": "d806ee4cdb5d"
+"x": "d806ee4cdb5d",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "17",
 "t": "Serological tests (antigen and antibody detection tests) (part 2).",
 "k": "practical",
 "id": "4da3b2aa4ae3",
-"x": "3e92c314c0ae"
+"x": "3e92c314c0ae",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "17",

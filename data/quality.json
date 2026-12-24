@@ -2,9 +2,9 @@
 "generated": "2026-12-25",
 "totals": {
 "courses": 135,
-"lectures": 1088,
-"questions": 2938,
-"words": 97319,
+"lectures": 1092,
+"questions": 2955,
+"words": 98255,
 "brief_lectures": 913,
 "detailed_lectures": 4
 },
@@ -1742,9 +1742,9 @@
 },
 "medical-bacteriology": {
 "status": "auto",
-"lectures": 11,
-"questions": 19,
-"words": 582,
+"lectures": 13,
+"questions": 28,
+"words": 1072,
 "cited": 0,
 "depth": [
 80,
@@ -1757,7 +1757,9 @@
 46,
 53,
 56,
-34
+34,
+227,
+263
 ],
 "brief": 11,
 "issues": [],
@@ -1908,9 +1910,9 @@
 },
 "medical-physics": {
 "status": "auto",
-"lectures": 13,
-"questions": 25,
-"words": 838,
+"lectures": 15,
+"questions": 33,
+"words": 1284,
 "cited": 0,
 "depth": [
 82,
@@ -1925,7 +1927,9 @@
 72,
 59,
 59,
-77
+77,
+205,
+241
 ],
 "brief": 13,
 "issues": [],

@@ -783,14 +783,22 @@
 "t": "Fraction Coefficient",
 "k": "practical",
 "id": "b82161f6476d",
-"x": "71f803a6e4f8"
+"x": "71f803a6e4f8",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "5",
 "t": "Fraction Coefficient",
 "k": "practical",
 "id": "625f39d73764",
-"x": "bfc71cf7bc2c"
+"x": "bfc71cf7bc2c",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "5",
@@ -826,14 +834,22 @@
 "t": "Joule equivalent",
 "k": "practical",
 "id": "9798d3784d93",
-"x": "4702f97398b2"
+"x": "4702f97398b2",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "8",
 "t": "Joule equivalent",
 "k": "practical",
 "id": "1647eb077e8d",
-"x": "60e8693ef901"
+"x": "60e8693ef901",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "8",
@@ -862,14 +878,22 @@
 "t": "Refractive Index",
 "k": "practical",
 "id": "f238122c44a2",
-"x": "e6c9d51121c4"
+"x": "e6c9d51121c4",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "10",
 "t": "Refractive Index",
 "k": "practical",
 "id": "3ea80cf75462",
-"x": "5297c8e259f8"
+"x": "5297c8e259f8",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "10",
@@ -1978,7 +2002,11 @@
 "t": "ohms law",
 "k": "practical",
 "id": "fdbb706b3943",
-"x": "ab3575575340"
+"x": "ab3575575340",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "2",
@@ -1996,7 +2024,11 @@
 "t": "ohms law",
 "k": "practical",
 "id": "1dea758cac29",
-"x": "d722209eaf9c"
+"x": "d722209eaf9c",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "3",
@@ -2014,7 +2046,11 @@
 "t": "Wheatstone Bridge",
 "k": "practical",
 "id": "ee690f6de07c",
-"x": "0e14f77d67b0"
+"x": "0e14f77d67b0",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "4",
@@ -2032,7 +2068,11 @@
 "t": "Wheatstone Bridge",
 "k": "practical",
 "id": "126bf20f76d0",
-"x": "09e49998db26"
+"x": "09e49998db26",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "5",
@@ -2366,42 +2406,66 @@
 "t": "The immune system, mechanism of immune system (innate and adaptive immunity). Transportation of biological wastes ft International Transport Regulations ft The Basic Triple Packaging System",
 "k": "theoretical",
 "id": "34598fc16931",
-"x": "5354d999e1c8"
+"x": "5354d999e1c8",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "10",
 "t": "The immune system, mechanism of immune system (innate and adaptive immunity)",
 "k": "practical",
 "id": "fc08efb58ceb",
-"x": "8c403cd907ac"
+"x": "8c403cd907ac",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "11",
 "t": "The immune system, mechanism of immune system (innate and adaptive immunity). Transportation of biological wastes ft International Transport Regulations ft The Basic Triple Packaging System",
 "k": "theoretical",
 "id": "d8191c13b773",
-"x": "5b535d4cec1c"
+"x": "5b535d4cec1c",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "12",
 "t": "Antigen , antibody",
 "k": "theoretical",
 "id": "4cf758c21dbb",
-"x": "b51ca6a3029c"
+"x": "b51ca6a3029c",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "13",
 "t": "Antigen , antibody",
 "k": "theoretical",
 "id": "1ecad27e503c",
-"x": "d086cc2f9035"
+"x": "d086cc2f9035",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "14",
 "t": "Antigen – antibodies reaction Types of biological wastes ft Categories of biological wastes ft Decontamination of biological wastes",
 "k": "theoretical",
 "id": "ca25ba4754e7",
-"x": "5187f42f2535"
+"x": "5187f42f2535",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "15",

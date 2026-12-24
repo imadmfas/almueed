@@ -1507,14 +1507,22 @@
 "t": "Ohm's law",
 "k": "practical",
 "id": "76bcad63b593",
-"x": "da23ec8de0f6"
+"x": "da23ec8de0f6",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "2",
 "t": "Ohm's law",
 "k": "practical",
 "id": "7ea6c8a3990b",
-"x": "1da3e5fbf667"
+"x": "1da3e5fbf667",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "2",
@@ -1543,14 +1551,22 @@
 "t": "Wheatstone Bridge",
 "k": "practical",
 "id": "ecbd6acc61a1",
-"x": "180888b90ae6"
+"x": "180888b90ae6",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "4",
 "t": "Wheatstone Bridge",
 "k": "practical",
 "id": "7654f0a2b22a",
-"x": "7878ccbbafc1"
+"x": "7878ccbbafc1",
+"L": [
+"medical-physics",
+14
+]
 },
 {
 "w": "4",
@@ -1699,7 +1715,11 @@
 "t": "Magnetic resonance physics: nuclear spin, precession, Larmor frequency, T1 and T2 relaxation",
 "k": "theoretical",
 "id": "170f4e3da5cf",
-"x": "bba871133c0c"
+"x": "bba871133c0c",
+"L": [
+"medical-physics",
+13
+]
 },
 {
 "w": "14",

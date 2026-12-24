@@ -888,7 +888,7 @@
 "x": "c7a2f782d521",
 "L": [
 "medical-physics",
-11
+13
 ]
 },
 {
@@ -899,7 +899,7 @@
 "x": "a3efeff82afc",
 "L": [
 "medical-physics",
-11
+13
 ]
 },
 {
@@ -2142,7 +2142,11 @@
 "t": "Morphology, staining and classification of bacteria",
 "k": "weekly",
 "id": "36950778154a",
-"x": "bdd29ae4577e"
+"x": "bdd29ae4577e",
+"L": [
+"medical-bacteriology",
+11
+]
 },
 {
 "w": "10",
@@ -2651,21 +2655,33 @@
 "t": "Antibodies and antigens: characteristic features",
 "k": "weekly",
 "id": "648bc34fa61f",
-"x": "65d11438618e"
+"x": "65d11438618e",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "15",
 "t": "Complement system",
 "k": "weekly",
 "id": "f16155f496e8",
-"x": "50e4641ea007"
+"x": "50e4641ea007",
+"L": [
+"medical-bacteriology",
+12
+]
 },
 {
 "w": "16",
 "t": "Hypersensitivity reactions",
 "k": "weekly",
 "id": "3de2eeef4516",
-"x": "b102dbb6d0f1"
+"x": "b102dbb6d0f1",
+"L": [
+"medical-bacteriology",
+12
+]
 }
 ],
 "lessons": [

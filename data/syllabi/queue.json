@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-24T21:28:23+00:00",
+"generated": "2026-12-24T21:35:24+00:00",
 "rule": "لا يُنشر شرح طبي أو قانوني أو ديني أو رياضي أو تقني قبل الفحص الآلي، والمواد الحساسة لا تُنشر قبل المراجعة الأكاديمية.",
 "items": [
 {
@@ -5722,21 +5722,6 @@
 "university": "جامعة سهل نينوى",
 "department": "كلية طب الأسنان",
 "year": "2026-2027",
-"oid": "71cd9fa0-527d-580a-ba4f-0575e4fb2396",
-"course": "الأحياء المجهرية",
-"stage": "3",
-"discipline": "medical",
-"lang": "en",
-"topics": 22,
-"has_explanation": true,
-"sensitive": true,
-"status": "queued"
-},
-{
-"prog": "e08e7939e6",
-"university": "جامعة سهل نينوى",
-"department": "كلية طب الأسنان",
-"year": "2026-2027",
 "oid": "b27c1f1d-f44a-50b3-b058-38500494529e",
 "course": "General Surgery",
 "stage": "4",
@@ -6300,21 +6285,6 @@
 "topics": 16,
 "has_explanation": true,
 "sensitive": false,
-"status": "queued"
-},
-{
-"prog": "837c960a3a",
-"university": "كلية الحدباء الجامعة",
-"department": "تقنيات التخدير",
-"year": "2026-2027",
-"oid": "dda7b42d-932f-5234-aad7-7da1468e1799",
-"course": "الأحياء المجهرية",
-"stage": "1",
-"discipline": "medical",
-"lang": "en",
-"topics": 16,
-"has_explanation": true,
-"sensitive": true,
 "status": "queued"
 },
 {
@@ -9333,21 +9303,6 @@
 "status": "queued"
 },
 {
-"prog": "ea2632f974",
-"university": "كلية الزهراوي",
-"department": "الصيدلة",
-"year": "2025-2026",
-"oid": "956febd0-f805-5bf4-a1b6-ccffeb18db95",
-"course": "علم الأحياء المجهرية II",
-"stage": "2",
-"discipline": "medical",
-"lang": "en",
-"topics": 14,
-"has_explanation": true,
-"sensitive": true,
-"status": "queued"
-},
-{
 "prog": "61e6ec65a5",
 "university": "كلية المامون الجامعة",
 "department": "اللغة الإنجليزية",
@@ -10248,6 +10203,21 @@
 "status": "queued"
 },
 {
+"prog": "e08e7939e6",
+"university": "جامعة سهل نينوى",
+"department": "كلية طب الأسنان",
+"year": "2026-2027",
+"oid": "71cd9fa0-527d-580a-ba4f-0575e4fb2396",
+"course": "الأحياء المجهرية",
+"stage": "3",
+"discipline": "medical",
+"lang": "en",
+"topics": 12,
+"has_explanation": true,
+"sensitive": true,
+"status": "queued"
+},
+{
 "prog": "6590e8f6d7",
 "university": "كلية أشور",
 "department": "الهندسة المدنية",
@@ -10758,6 +10728,21 @@
 "status": "queued"
 },
 {
+"prog": "ea2632f974",
+"university": "كلية الزهراوي",
+"department": "الصيدلة",
+"year": "2025-2026",
+"oid": "956febd0-f805-5bf4-a1b6-ccffeb18db95",
+"course": "علم الأحياء المجهرية II",
+"stage": "2",
+"discipline": "medical",
+"lang": "en",
+"topics": 11,
+"has_explanation": true,
+"sensitive": true,
+"status": "queued"
+},
+{
 "prog": "a06c85f274",
 "university": "كلية بغداد للعلوم الطبية",
 "department": "الصيدلة",
@@ -11070,6 +11055,21 @@
 "topics": 10,
 "has_explanation": true,
 "sensitive": false,
+"status": "queued"
+},
+{
+"prog": "837c960a3a",
+"university": "كلية الحدباء الجامعة",
+"department": "تقنيات التخدير",
+"year": "2026-2027",
+"oid": "dda7b42d-932f-5234-aad7-7da1468e1799",
+"course": "الأحياء المجهرية",
+"stage": "1",
+"discipline": "medical",
+"lang": "en",
+"topics": 10,
+"has_explanation": true,
+"sensitive": true,
 "status": "queued"
 },
 {
@@ -11497,54 +11497,9 @@
 "university": "كلية الحدباء الجامعة",
 "department": "تقنيات التخدير",
 "year": "2026-2027",
-"oid": "6a550fbd-d724-5db4-895d-89a4c8a4d1af",
-"course": "Medical Physics I",
-"stage": "1",
-"discipline": "medical",
-"lang": "en",
-"topics": 9,
-"has_explanation": true,
-"sensitive": true,
-"status": "queued"
-},
-{
-"prog": "837c960a3a",
-"university": "كلية الحدباء الجامعة",
-"department": "تقنيات التخدير",
-"year": "2026-2027",
-"oid": "6a6555f8-042b-5e72-b719-68814e988b3e",
-"course": "Medical Physics II",
-"stage": "1",
-"discipline": "medical",
-"lang": "en",
-"topics": 9,
-"has_explanation": true,
-"sensitive": true,
-"status": "queued"
-},
-{
-"prog": "837c960a3a",
-"university": "كلية الحدباء الجامعة",
-"department": "تقنيات التخدير",
-"year": "2026-2027",
 "oid": "17c54283-ee28-57d5-a2bc-ec9a4efd814e",
 "course": "Pharmacology I",
 "stage": "2",
-"discipline": "medical",
-"lang": "en",
-"topics": 9,
-"has_explanation": true,
-"sensitive": true,
-"status": "queued"
-},
-{
-"prog": "d4ebecb698",
-"university": "كلية الحدباء الجامعة",
-"department": "هندسة تقنيات الأجهزة الطبية",
-"year": "2026-2027",
-"oid": "67d39304-7ce6-5fac-afeb-84a5149deaae",
-"course": "Medical Physics",
-"stage": "1",
 "discipline": "medical",
 "lang": "en",
 "topics": 9,
@@ -12483,21 +12438,6 @@
 "status": "queued"
 },
 {
-"prog": "22e07a6969",
-"university": "كلية الحدباء الجامعة",
-"department": "التمريض",
-"year": "2026-2027",
-"oid": "3b0635a1-26d7-5662-8f1a-b3c71c838381",
-"course": "Microbiology for Nursing I",
-"stage": "2",
-"discipline": "medical",
-"lang": "en",
-"topics": 7,
-"has_explanation": true,
-"sensitive": true,
-"status": "queued"
-},
-{
 "prog": "ea2632f974",
 "university": "كلية الزهراوي",
 "department": "الصيدلة",
@@ -12903,21 +12843,6 @@
 "status": "queued"
 },
 {
-"prog": "ea2632f974",
-"university": "كلية الزهراوي",
-"department": "الصيدلة",
-"year": "2025-2026",
-"oid": "5928a272-f249-5320-9fe3-fd4d29c13745",
-"course": "علم الأحياء المجهرية I",
-"stage": "2",
-"discipline": "medical",
-"lang": "en",
-"topics": 6,
-"has_explanation": true,
-"sensitive": true,
-"status": "queued"
-},
-{
 "prog": "985e78257b",
 "university": "كلية الوركاء الجامعة",
 "department": "الصيدلة",
@@ -13293,6 +13218,21 @@
 "status": "queued"
 },
 {
+"prog": "837c960a3a",
+"university": "كلية الحدباء الجامعة",
+"department": "تقنيات التخدير",
+"year": "2026-2027",
+"oid": "6a6555f8-042b-5e72-b719-68814e988b3e",
+"course": "Medical Physics II",
+"stage": "1",
+"discipline": "medical",
+"lang": "en",
+"topics": 5,
+"has_explanation": true,
+"sensitive": true,
+"status": "queued"
+},
+{
 "prog": "d4ebecb698",
 "university": "كلية الحدباء الجامعة",
 "department": "هندسة تقنيات الأجهزة الطبية",
@@ -13410,6 +13350,21 @@
 "topics": 5,
 "has_explanation": true,
 "sensitive": false,
+"status": "queued"
+},
+{
+"prog": "ea2632f974",
+"university": "كلية الزهراوي",
+"department": "الصيدلة",
+"year": "2025-2026",
+"oid": "5928a272-f249-5320-9fe3-fd4d29c13745",
+"course": "علم الأحياء المجهرية I",
+"stage": "2",
+"discipline": "medical",
+"lang": "en",
+"topics": 5,
+"has_explanation": true,
+"sensitive": true,
 "status": "queued"
 },
 {
@@ -13713,21 +13668,6 @@
 "status": "queued"
 },
 {
-"prog": "e08e7939e6",
-"university": "جامعة سهل نينوى",
-"department": "كلية طب الأسنان",
-"year": "2026-2027",
-"oid": "39314749-769a-5a01-bdd4-d6bc0ff1511d",
-"course": "Medical Physics",
-"stage": "1",
-"discipline": "medical",
-"lang": "en",
-"topics": 4,
-"has_explanation": true,
-"sensitive": true,
-"status": "queued"
-},
-{
 "prog": "6590e8f6d7",
 "university": "كلية أشور",
 "department": "الهندسة المدنية",
@@ -13882,6 +13822,21 @@
 "university": "كلية الحدباء الجامعة",
 "department": "هندسة تقنيات الأجهزة الطبية",
 "year": "2026-2027",
+"oid": "67d39304-7ce6-5fac-afeb-84a5149deaae",
+"course": "Medical Physics",
+"stage": "1",
+"discipline": "medical",
+"lang": "en",
+"topics": 4,
+"has_explanation": true,
+"sensitive": true,
+"status": "queued"
+},
+{
+"prog": "d4ebecb698",
+"university": "كلية الحدباء الجامعة",
+"department": "هندسة تقنيات الأجهزة الطبية",
+"year": "2026-2027",
 "oid": "a70fb279-c4df-5c26-a119-5ab8295058d2",
 "course": "Digital Signal Processing",
 "stage": "3",
@@ -13975,6 +13930,21 @@
 "oid": "9090699d-dee1-5da3-99bf-d032fa0ca014",
 "course": "Computer Science I",
 "stage": "1",
+"discipline": "medical",
+"lang": "en",
+"topics": 4,
+"has_explanation": true,
+"sensitive": true,
+"status": "queued"
+},
+{
+"prog": "22e07a6969",
+"university": "كلية الحدباء الجامعة",
+"department": "التمريض",
+"year": "2026-2027",
+"oid": "3b0635a1-26d7-5662-8f1a-b3c71c838381",
+"course": "Microbiology for Nursing I",
+"stage": "2",
 "discipline": "medical",
 "lang": "en",
 "topics": 4,
@@ -14268,21 +14238,6 @@
 "status": "queued"
 },
 {
-"prog": "f10d09e980",
-"university": "جامعة البيان",
-"department": "تقنيات المختبرات الطبية",
-"year": "2025-2026",
-"oid": "ce581453-b2f7-5af6-8f24-51274bb1d517",
-"course": "البكتريا التشخيصية 1",
-"stage": "4",
-"discipline": "medical",
-"lang": "ar",
-"topics": 3,
-"has_explanation": true,
-"sensitive": true,
-"status": "queued"
-},
-{
 "prog": "57d2192799",
 "university": "جامعة البيان",
 "department": "هندسة تقنيات الأجهزة الطبية",
@@ -14565,6 +14520,21 @@
 "topics": 3,
 "has_explanation": true,
 "sensitive": false,
+"status": "queued"
+},
+{
+"prog": "837c960a3a",
+"university": "كلية الحدباء الجامعة",
+"department": "تقنيات التخدير",
+"year": "2026-2027",
+"oid": "6a550fbd-d724-5db4-895d-89a4c8a4d1af",
+"course": "Medical Physics I",
+"stage": "1",
+"discipline": "medical",
+"lang": "en",
+"topics": 3,
+"has_explanation": true,
+"sensitive": true,
 "status": "queued"
 },
 {
@@ -14995,6 +14965,21 @@
 "oid": "491b2bb7-051f-59cd-b65f-80ac9d6985ef",
 "course": "علم المناعة 2",
 "stage": "3",
+"discipline": "medical",
+"lang": "ar",
+"topics": 2,
+"has_explanation": true,
+"sensitive": true,
+"status": "queued"
+},
+{
+"prog": "f10d09e980",
+"university": "جامعة البيان",
+"department": "تقنيات المختبرات الطبية",
+"year": "2025-2026",
+"oid": "ce581453-b2f7-5af6-8f24-51274bb1d517",
+"course": "البكتريا التشخيصية 1",
+"stage": "4",
 "discipline": "medical",
 "lang": "ar",
 "topics": 2,
@@ -16173,6 +16158,21 @@
 "status": "queued"
 },
 {
+"prog": "e08e7939e6",
+"university": "جامعة سهل نينوى",
+"department": "كلية طب الأسنان",
+"year": "2026-2027",
+"oid": "39314749-769a-5a01-bdd4-d6bc0ff1511d",
+"course": "Medical Physics",
+"stage": "1",
+"discipline": "medical",
+"lang": "en",
+"topics": 1,
+"has_explanation": true,
+"sensitive": true,
+"status": "queued"
+},
+{
 "prog": "e8c8504597",
 "university": "جامعة سومر",
 "department": "علوم التربة والموارد المائية",
@@ -16895,7 +16895,7 @@
 ],
 "totals": {
 "courses": 1126,
-"topics": 17851,
+"topics": 17809,
 "sensitive_courses": 606
 }
 }
