@@ -1123,7 +1123,7 @@
 "x": "b1de9de138d8",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -1134,7 +1134,7 @@
 "x": "37870fbfd7f3",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -1142,7 +1142,11 @@
 "t": "Operating System and Graphical User Interface GUI: Operating System; Basics of Common Operating Systems; The User Interface; Using Mouse Techniques.",
 "k": "theoretical",
 "id": "f391513b7c6a",
-"x": "db9c0579d966"
+"x": "db9c0579d966",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "5",
@@ -1152,7 +1156,7 @@
 "x": "957116ca7123",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -1163,7 +1167,7 @@
 "x": "785ad81c674a",
 "L": [
 "computer",
-0
+1
 ]
 },
 {
@@ -1174,7 +1178,7 @@
 "x": "b57af1bb9f0f",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -1185,7 +1189,7 @@
 "x": "74b24d3c7a12",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -1196,7 +1200,7 @@
 "x": "aa97ad80cd91",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -1207,7 +1211,7 @@
 "x": "c0ed6f64f2ce",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -1218,7 +1222,7 @@
 "x": "1fa88b27c906",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -1229,7 +1233,7 @@
 "x": "e86e03e7bc40",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -1240,7 +1244,7 @@
 "x": "71a250869ea8",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -1258,7 +1262,7 @@
 "x": "5ffc530fdb89",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -1269,7 +1273,7 @@
 "x": "3f19cfcf0719",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -1280,7 +1284,7 @@
 "x": "c32bdd69f4bd",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -1302,7 +1306,7 @@
 "x": "6861abc1d277",
 "L": [
 "computer",
-1
+2
 ]
 },
 {
@@ -2110,7 +2114,11 @@
 "t": "Cardio circulatory importance",
 "k": "theoretical",
 "id": "32dba7d2a549",
-"x": "ee37672d23ae"
+"x": "ee37672d23ae",
+"L": [
+"anatomy-physiology",
+7
+]
 },
 {
 "w": "6",
@@ -2162,7 +2170,7 @@
 "x": "89ba4e3fcc4f",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -2180,7 +2188,7 @@
 "x": "28de460b980f",
 "L": [
 "anatomy-physiology",
-8
+12
 ]
 },
 {
@@ -3297,7 +3305,7 @@
 "x": "57dfcd0b5085",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -3326,7 +3334,7 @@
 "x": "4ee01615535c",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -3337,7 +3345,7 @@
 "x": "dd0566eee8d1",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -3348,7 +3356,7 @@
 "x": "9aa30a749205",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -3356,7 +3364,11 @@
 "t": "Long documents: automatic table of contents, cross-references, citations and bibliography",
 "k": "theoretical",
 "id": "777e451bd264",
-"x": "b8f58e3b58a3"
+"x": "b8f58e3b58a3",
+"L": [
+"computer",
+8
+]
 },
 {
 "w": "4",
@@ -3366,7 +3378,7 @@
 "x": "be7f3f6f9f96",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -3384,7 +3396,7 @@
 "x": "e6af91457d08",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -3395,7 +3407,7 @@
 "x": "e6e823df3050",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -3406,7 +3418,7 @@
 "x": "16f78aaaa1bd",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -3417,7 +3429,7 @@
 "x": "5e4f4e14dedb",
 "L": [
 "computer",
-4
+10
 ]
 },
 {
@@ -3428,7 +3440,7 @@
 "x": "66ce4dcfd8d7",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -3439,9 +3451,8 @@
 "x": "2f5936511d1b",
 "L": [
 "computer",
-4
-],
-"m": "auto"
+9
+]
 },
 {
 "w": "9",
@@ -3451,7 +3462,7 @@
 "x": "a5e3d1b2e21a",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -3462,7 +3473,7 @@
 "x": "05565bc357d2",
 "L": [
 "computer",
-4
+10
 ]
 },
 {
@@ -3473,7 +3484,7 @@
 "x": "3a8315ad31a3",
 "L": [
 "computer",
-4
+10
 ]
 },
 {
@@ -3484,7 +3495,7 @@
 "x": "db129c41507a",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -3495,7 +3506,7 @@
 "x": "e4c7032afdeb",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -3506,7 +3517,7 @@
 "x": "ce75d24019e6",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -3517,7 +3528,7 @@
 "x": "7f0e466f710b",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -3528,7 +3539,7 @@
 "x": "1d5d1dc7b6cf",
 "L": [
 "computer",
-3
+7
 ]
 },
 {
@@ -4744,7 +4755,7 @@
 "x": "a1ed7546bb54",
 "L": [
 "english",
-2
+14
 ]
 },
 {
@@ -4776,7 +4787,7 @@
 "x": "72ddb7f1ff7c",
 "L": [
 "english",
-2
+13
 ]
 },
 {
@@ -4794,7 +4805,7 @@
 "x": "0349eec14530",
 "L": [
 "english",
-2
+13
 ]
 },
 {

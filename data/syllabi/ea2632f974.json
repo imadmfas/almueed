@@ -194,7 +194,7 @@
 "x": "f43bda77ffe8",
 "L": [
 "human-rights",
-5
+11
 ]
 },
 {
@@ -216,7 +216,7 @@
 "x": "cf309e797ba7",
 "L": [
 "human-rights",
-5
+11
 ]
 },
 {
@@ -249,7 +249,7 @@
 "x": "178c5eb99418",
 "L": [
 "human-rights",
-0
+1
 ]
 },
 {
@@ -304,7 +304,7 @@
 "x": "1afd5d7870c5",
 "L": [
 "human-rights",
-0
+9
 ]
 },
 {
@@ -371,7 +371,7 @@
 "x": "9c5ae1ca586a",
 "L": [
 "anatomy-physiology",
-7
+14
 ]
 },
 {
@@ -393,7 +393,7 @@
 "x": "de2333e00e41",
 "L": [
 "anatomy-physiology",
-7
+14
 ]
 },
 {
@@ -404,7 +404,7 @@
 "x": "dc0d484d7491",
 "L": [
 "anatomy-physiology",
-2
+14
 ]
 },
 {
@@ -447,8 +447,8 @@
 "id": "8c70bc7a2708",
 "x": "0a15188072de",
 "L": [
-"histology",
-4
+"anatomy-physiology",
+11
 ]
 },
 {
@@ -459,7 +459,7 @@
 "x": "8289bf92b6a3",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -470,7 +470,7 @@
 "x": "2347f986c437",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -481,7 +481,7 @@
 "x": "f5fdfc508f57",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -491,8 +491,8 @@
 "id": "8eb8946833d8",
 "x": "a287e660a606",
 "L": [
-"anatomy-physiology",
-8
+"histology",
+4
 ]
 },
 {
@@ -503,7 +503,7 @@
 "x": "45d8e3060887",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -532,7 +532,7 @@
 "x": "8fb836e9b261",
 "L": [
 "anatomy-physiology",
-8
+12
 ]
 },
 {
@@ -540,7 +540,11 @@
 "t": "Adrenal, thyroid, parathyroid and pineal glands",
 "k": "practical",
 "id": "6fcd0d059d39",
-"x": "5b451f2db39d"
+"x": "5b451f2db39d",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "11",
@@ -550,7 +554,7 @@
 "x": "069b5c127839",
 "L": [
 "anatomy-physiology",
-2
+14
 ]
 },
 {
@@ -568,7 +572,7 @@
 "x": "40de03eb0bca",
 "L": [
 "anatomy-physiology",
-7
+14
 ]
 },
 {
@@ -593,7 +597,7 @@
 "x": "638ec622885e",
 "L": [
 "anatomy-physiology",
-8
+15
 ]
 },
 {
@@ -604,7 +608,7 @@
 "x": "2b016bc4a9f4",
 "L": [
 "anatomy-physiology",
-8
+12
 ]
 },
 {
@@ -615,7 +619,7 @@
 "x": "b4d2077129ab",
 "L": [
 "anatomy-physiology",
-8
+15
 ]
 },
 {
@@ -1231,7 +1235,7 @@
 "x": "7eee8d76e47e",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -1246,7 +1250,11 @@
 "t": "Headers, footers and page numbers",
 "k": "weekly",
 "id": "6f3da42f0b16",
-"x": "776bb697631d"
+"x": "776bb697631d",
+"L": [
+"computer",
+8
+]
 },
 {
 "w": "8",
@@ -1267,7 +1275,7 @@
 "x": "c9d33a7635aa",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -1278,7 +1286,7 @@
 "x": "1de4ab9623e3",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -1296,7 +1304,7 @@
 "x": "6753356785cb",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -1307,7 +1315,7 @@
 "x": "047a1c04bf99",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -1318,7 +1326,7 @@
 "x": "7d40386a1514",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -1329,7 +1337,7 @@
 "x": "f2934d29d5d9",
 "L": [
 "computer",
-4
+8
 ]
 }
 ],
@@ -1566,7 +1574,7 @@
 "x": "4ac0e4d73e0a",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -1584,7 +1592,7 @@
 "x": "aa604a12b248",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -1606,7 +1614,7 @@
 "x": "8f0e79977951",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -1646,7 +1654,7 @@
 "x": "f731b0771ab6",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -1661,7 +1669,11 @@
 "t": "Immunity to disease: active and passive immunization",
 "k": "weekly",
 "id": "5cfae66d0685",
-"x": "87b5b2086fe6"
+"x": "87b5b2086fe6",
+"L": [
+"anatomy-physiology",
+14
+]
 },
 {
 "w": "11",
@@ -1671,7 +1683,7 @@
 "x": "50fc89d2ccbe",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -1682,7 +1694,7 @@
 "x": "08246e697bfb",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -1693,7 +1705,7 @@
 "x": "90ec3e8da1cb",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -2225,7 +2237,7 @@
 "x": "e9874357a4cf",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -2236,7 +2248,7 @@
 "x": "2c0ad96b218d",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -2247,7 +2259,7 @@
 "x": "4c722cf2e4a0",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -2265,7 +2277,7 @@
 "x": "3cb1ae41e7a4",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -2276,7 +2288,7 @@
 "x": "c125658e5eee",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -2284,7 +2296,11 @@
 "t": "Renal physiology",
 "k": "practical",
 "id": "ccaf891ed8cb",
-"x": "7ee9cd48db78"
+"x": "7ee9cd48db78",
+"L": [
+"anatomy-physiology",
+12
+]
 },
 {
 "w": "14–15",
@@ -2581,11 +2597,7 @@
 "t": "Introduction to virology",
 "k": "weekly",
 "id": "8623f005cb89",
-"x": "ae8dfe1d52b9",
-"L": [
-"medical-bacteriology",
-0
-]
+"x": "ae8dfe1d52b9"
 },
 {
 "w": "9",

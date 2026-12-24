@@ -1,11 +1,11 @@
 {
-"generated": "2026-12-24",
+"generated": "2026-12-25",
 "totals": {
 "courses": 135,
-"lectures": 1024,
-"questions": 2574,
-"words": 78077,
-"brief_lectures": 943,
+"lectures": 1060,
+"questions": 2787,
+"words": 89586,
+"brief_lectures": 923,
 "detailed_lectures": 0
 },
 "status": {
@@ -146,22 +146,29 @@
 },
 "anatomy-physiology": {
 "status": "auto",
-"lectures": 9,
-"questions": 25,
-"words": 843,
+"lectures": 16,
+"questions": 78,
+"words": 3647,
 "cited": 0,
 "depth": [
-63,
-63,
-63,
+237,
+240,
+239,
 222,
-62,
-47,
-67,
+272,
+208,
+236,
 203,
-53
+53,
+203,
+282,
+282,
+264,
+227,
+227,
+252
 ],
-"brief": 7,
+"brief": 1,
 "issues": [],
 "field": "medicine",
 "sensitive": true
@@ -489,25 +496,29 @@
 },
 "computer": {
 "status": "auto",
-"lectures": 5,
-"questions": 12,
-"words": 401,
+"lectures": 15,
+"questions": 67,
+"words": 3327,
 "cited": 0,
 "depth": [
-108,
-65,
-69,
-94,
-65
+268,
+219,
+228,
+284,
+215,
+199,
+209,
+222,
+208,
+162,
+249,
+195,
+202,
+268,
+199
 ],
-"brief": 5,
-"issues": [
-"محاضرة بلا أسئلة: الحاسوب ومكوناته المادية",
-"محاضرة بلا أسئلة: البرمجيات ونظام التشغيل",
-"محاضرة بلا أسئلة: الشبكات والإنترنت",
-"محاضرة بلا أسئلة: أمن المعلومات",
-"محاضرة بلا أسئلة: معالج النصوص والجداول الإلكترونية"
-],
+"brief": 0,
+"issues": [],
 "field": "general",
 "sensitive": false
 },
@@ -995,18 +1006,18 @@
 "engineering-drawing-autocad": {
 "status": "auto",
 "lectures": 6,
-"questions": 14,
-"words": 272,
+"questions": 32,
+"words": 1320,
 "cited": 0,
 "depth": [
-40,
-47,
-56,
-34,
-47,
-48
+201,
+240,
+211,
+221,
+217,
+230
 ],
-"brief": 6,
+"brief": 0,
 "issues": [],
 "field": "general",
 "sensitive": false
@@ -1131,21 +1142,30 @@
 },
 "english": {
 "status": "auto",
-"lectures": 3,
-"questions": 6,
-"words": 152,
+"lectures": 16,
+"questions": 70,
+"words": 3575,
 "cited": 0,
 "depth": [
-44,
-66,
-42
+206,
+255,
+227,
+196,
+216,
+231,
+227,
+250,
+190,
+189,
+192,
+249,
+222,
+247,
+246,
+232
 ],
-"brief": 3,
-"issues": [
-"محاضرة بلا أسئلة: أقسام الكلام (Parts of Speech)",
-"محاضرة بلا أسئلة: الأزمنة الأساسية (Basic Tenses)",
-"محاضرة بلا أسئلة: الجملة الأكاديمية"
-],
+"brief": 0,
+"issues": [],
 "field": "general",
 "sensitive": false
 },
@@ -1381,9 +1401,9 @@
 },
 "human-rights": {
 "status": "auto",
-"lectures": 6,
-"questions": 12,
-"words": 489,
+"lectures": 12,
+"questions": 35,
+"words": 1797,
 "cited": 0,
 "depth": [
 94,
@@ -1391,7 +1411,13 @@
 68,
 70,
 101,
-79
+79,
+187,
+219,
+206,
+232,
+233,
+231
 ],
 "brief": 6,
 "issues": [

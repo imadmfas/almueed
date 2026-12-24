@@ -25,7 +25,11 @@
 "t": "Introduction to Programming C++ and Installation",
 "k": "practical",
 "id": "5c710837a697",
-"x": "42c777ee8d1a"
+"x": "42c777ee8d1a",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "1",
@@ -120,11 +124,7 @@
 "t": "Program Design and Style - Structured programming principles - Code readability and documentation Best practices in coding style",
 "k": "theoretical",
 "id": "df503685586e",
-"x": "ae51f4f42a29",
-"L": [
-"prog-cpp-essentials",
-0
-]
+"x": "ae51f4f42a29"
 },
 {
 "w": "11",

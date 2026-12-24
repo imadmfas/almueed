@@ -221,3 +221,5 @@ html.calm *{animation:none!important}
 .mapw{display:flex;flex-direction:column}@media (max-width:860px){.mapw .mapx{order:-1;margin-bottom:12px}}
 [hidden]:not(.bk-help){display:none!important}.mstage,.section,h2{scroll-margin-top:74px}
 input[type=range]::-moz-range-track{height:5px;border-radius:9px;background:var(--ring-bg)}input[type=range]::-moz-range-progress{height:5px;border-radius:9px;background:var(--pri)}
+hr.more{border:0;border-top:1px solid var(--border);margin:16px 0}.ex .ltr{margin:4px 0;font-size:1.02em}.ex p:last-child{margin-bottom:0}
+body{overflow-x:clip}

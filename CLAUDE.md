@@ -31,3 +31,4 @@
 - وحدات تُحمَّل عند الحاجة من `app.js` بالدالة `mod()` وتأخذ سياقها من `CTX`: `lab.js` و`book.js` و`exams.js` و`map.js` و`national.js`.
 - مختبر الإنبيق: التجارب في `assets/js/lab.js`، وفهرسها وربطها بالمحاضرات («مقرر:رقم المحاضرة») في `data/labs.json`. المجهر الثلاثي الأبعاد نسخة من مستودع imadlab في `assets/lab3d/`.
 - المسائل العددية في `assets/js/problems.js`، وجوابها محسوب من القانون. و`data/catalog.json` يبنيه `tools/build_catalog.py` مع كل استيراد.
+- لتوسيع شرح قائم استعمل `extend()` من `tools/lessons/extend.py`: يلحق المحاضرات في الآخر فلا تتغير أرقامها، ثم حدّث كلمات المحاضرة في `data/source/lecture-keys.json` (بعدد المحاضرات وترتيبها) وأعد البناء. لا تضع كلمة عامة (introduction، data، bone) مفتاحًا، فهي تربط مفردات لا يشرحها النص.

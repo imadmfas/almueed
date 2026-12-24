@@ -39,11 +39,7 @@
 "t": "الموضوعات النحوية الجملة الاسمية ft الجملة الفعلية",
 "k": "theoretical",
 "id": "58b55acd4313",
-"x": "7fed5844fa9f",
-"L": [
-"arabic",
-3
-]
+"x": "7fed5844fa9f"
 },
 {
 "w": "4",
@@ -148,7 +144,11 @@
 "t": "Operating systems/CD-ROM/",
 "k": "practical",
 "id": "5c1d1ff08f88",
-"x": "e040b30795bc"
+"x": "e040b30795bc",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "2",
@@ -162,7 +162,11 @@
 "t": "Introduction to E-learning Google Classroom Platform Google drive",
 "k": "theoretical",
 "id": "11da43cba30c",
-"x": "4035fc71a625"
+"x": "4035fc71a625",
+"L": [
+"computer",
+7
+]
 },
 {
 "w": "3",
@@ -176,7 +180,11 @@
 "t": "Introduction about MS-DOS Operating systems/DOS drive /Key-Board",
 "k": "practical",
 "id": "5d8861e2c751",
-"x": "0f43fbdc4cb6"
+"x": "0f43fbdc4cb6",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "4",
@@ -207,7 +215,7 @@
 "x": "577bd013a8b7",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -218,7 +226,7 @@
 "x": "aa8ff7882220",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -229,7 +237,7 @@
 "x": "be2e4e0a957c",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -240,7 +248,7 @@
 "x": "f5fd597b71c1",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -248,14 +256,22 @@
 "t": "Working with Taskbar and Desktop",
 "k": "practical",
 "id": "1a3f954d4685",
-"x": "c4c5ab72de3e"
+"x": "c4c5ab72de3e",
+"L": [
+"computer",
+5
+]
 },
 {
 "w": "8",
 "t": "Working with Taskbar and Desktop",
 "k": "theoretical",
 "id": "3ba6511c9c07",
-"x": "0451eef289a8"
+"x": "0451eef289a8",
+"L": [
+"computer",
+5
+]
 },
 {
 "w": "9",
@@ -265,7 +281,7 @@
 "x": "d9221d4ac71f",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -276,7 +292,7 @@
 "x": "959f19204e3d",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -409,7 +425,7 @@
 "x": "b1f844ec3913",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -420,7 +436,7 @@
 "x": "a3e945fc4b60",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -431,7 +447,7 @@
 "x": "bcb519de2217",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -442,7 +458,7 @@
 "x": "d59a4870c347",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -467,7 +483,7 @@
 "x": "974957d3a458",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -478,7 +494,7 @@
 "x": "bf4088e722d1",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -486,14 +502,22 @@
 "t": "Modifying A Worksheet /performing Calculations",
 "k": "theoretical",
 "id": "b1ecb9d1e0bc",
-"x": "d5a869f92a92"
+"x": "d5a869f92a92",
+"L": [
+"computer",
+9
+]
 },
 {
 "w": "21",
 "t": "Modifying A Worksheet /performing Calculations",
 "k": "practical",
 "id": "bdabcc43fba8",
-"x": "9d2fe00c3454"
+"x": "9d2fe00c3454",
+"L": [
+"computer",
+9
+]
 },
 {
 "w": "22",
@@ -503,7 +527,7 @@
 "x": "d7d16ecd48eb",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -514,7 +538,7 @@
 "x": "1d292cb53140",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -539,7 +563,7 @@
 "x": "ce11bc76bbe4",
 "L": [
 "computer",
-4
+12
 ]
 },
 {
@@ -550,7 +574,7 @@
 "x": "09a543c1e0c3",
 "L": [
 "computer",
-4
+12
 ]
 },
 {
@@ -561,7 +585,7 @@
 "x": "ca9792d308f7",
 "L": [
 "computer",
-4
+12
 ]
 },
 {
@@ -572,7 +596,7 @@
 "x": "44104f9df762",
 "L": [
 "computer",
-4
+12
 ]
 },
 {
@@ -583,7 +607,7 @@
 "x": "8dac3abafa41",
 "L": [
 "computer",
-4
+12
 ]
 },
 {
@@ -594,7 +618,7 @@
 "x": "c560f8a5a96c",
 "L": [
 "computer",
-4
+12
 ]
 },
 {
@@ -605,7 +629,7 @@
 "x": "d2a2d9f1cb6b",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -616,7 +640,7 @@
 "x": "9dc97a4bf107",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -663,7 +687,7 @@
 "x": "580eb4b5e30c",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -674,7 +698,7 @@
 "x": "22182d37f9a7",
 "L": [
 "computer",
-4
+11
 ]
 }
 ],
@@ -1677,8 +1701,8 @@
 "id": "13f9e8317d4a",
 "x": "dfae122bdf17",
 "L": [
-"histology",
-0
+"anatomy-physiology",
+7
 ]
 },
 {
@@ -1688,8 +1712,8 @@
 "id": "6858c9948f72",
 "x": "517881911e14",
 "L": [
-"histology",
-0
+"anatomy-physiology",
+7
 ]
 },
 {
@@ -1748,11 +1772,7 @@
 "t": "Occipital bone",
 "k": "practical",
 "id": "5e96ccca5876",
-"x": "f29e0159ce3f",
-"L": [
-"histology",
-0
-]
+"x": "f29e0159ce3f"
 },
 {
 "w": "7",
@@ -1788,11 +1808,7 @@
 "t": "Sphenoid bone",
 "k": "practical",
 "id": "60a52d40ed52",
-"x": "20b1690c6e6f",
-"L": [
-"histology",
-0
-]
+"x": "20b1690c6e6f"
 },
 {
 "w": "9",
@@ -1806,11 +1822,7 @@
 "t": "Ethmoid bone",
 "k": "practical",
 "id": "dea4265c5512",
-"x": "b52acf785d6a",
-"L": [
-"histology",
-0
-]
+"x": "b52acf785d6a"
 },
 {
 "w": "10",
@@ -1893,11 +1905,7 @@
 "t": "Skeleton of the Orbital Region, Openings into the Orbital Cavity ft Skeleton of the External Nose, nasal cavity, Paranasal Sinuses ft Auditory ossicles Hyoid bone",
 "k": "theoretical",
 "id": "2414642da1c7",
-"x": "4bbd8fa1c65a",
-"L": [
-"histology",
-0
-]
+"x": "4bbd8fa1c65a"
 },
 {
 "w": "14",
@@ -1965,11 +1973,7 @@
 "t": "Auditory ossicles , Hyoid bone",
 "k": "practical",
 "id": "5ed71767ed8a",
-"x": "417394ae91ea",
-"L": [
-"histology",
-0
-]
+"x": "417394ae91ea"
 },
 {
 "w": "18",
@@ -2007,8 +2011,8 @@
 "id": "059368b40d28",
 "x": "d736bf0c718d",
 "L": [
-"histology",
-4
+"anatomy-physiology",
+11
 ]
 },
 {
@@ -2036,8 +2040,8 @@
 "id": "f76a9176ed7d",
 "x": "a676f404f4bd",
 "L": [
-"histology",
-0
+"anatomy-physiology",
+3
 ]
 },
 {
@@ -2076,8 +2080,8 @@
 "id": "60c13fe6aff5",
 "x": "be07a4e2950f",
 "L": [
-"histology",
-4
+"anatomy-physiology",
+11
 ]
 },
 {
@@ -2521,44 +2525,28 @@
 "t": "Carboxylic Acids reactions part 1",
 "k": "practical",
 "id": "1c967538db0e",
-"x": "e942aa05805c",
-"L": [
-"medical-chemistry-lab",
-5
-]
+"x": "e942aa05805c"
 },
 {
 "w": "18",
 "t": "Carboxylic Acids And Their Derivatives , part 1",
 "k": "theoretical",
 "id": "3157d4026cb6",
-"x": "c971abbd119e",
-"L": [
-"medical-chemistry-lab",
-5
-]
+"x": "c971abbd119e"
 },
 {
 "w": "19",
 "t": "Carboxylic Acids And Their Derivatives , part 2",
 "k": "theoretical",
 "id": "d80083efdbbb",
-"x": "8a5523836de7",
-"L": [
-"medical-chemistry-lab",
-5
-]
+"x": "8a5523836de7"
 },
 {
 "w": "19",
 "t": "Carboxylic Acids reactions part 2",
 "k": "practical",
 "id": "f5148588a15a",
-"x": "a7973cc472fb",
-"L": [
-"medical-chemistry-lab",
-5
-]
+"x": "a7973cc472fb"
 },
 {
 "w": "20",
@@ -2657,33 +2645,21 @@
 "t": "Proteins ft Amino acids Effects of protein on oral health",
 "k": "theoretical",
 "id": "48a925996923",
-"x": "b4c3a141124b",
-"L": [
-"medical-chemistry-lab",
-5
-]
+"x": "b4c3a141124b"
 },
 {
 "w": "26",
 "t": "Proteins reactions ft Amino acids reactions",
 "k": "practical",
 "id": "4e9e8d19f987",
-"x": "884f299b6dd8",
-"L": [
-"medical-chemistry-lab",
-5
-]
+"x": "884f299b6dd8"
 },
 {
 "w": "27",
 "t": "Nucleic Acids ft Nucleosides, Nucleotides",
 "k": "theoretical",
 "id": "2fe1e3c88aec",
-"x": "3908a1b3babc",
-"L": [
-"medical-chemistry-lab",
-5
-]
+"x": "3908a1b3babc"
 },
 {
 "w": "27",
@@ -2697,11 +2673,7 @@
 "t": "Dioxy and ribo Nucliec acids",
 "k": "theoretical",
 "id": "5a2c236e0363",
-"x": "e259097450c2",
-"L": [
-"medical-chemistry-lab",
-5
-]
+"x": "e259097450c2"
 },
 {
 "w": "28",
@@ -3135,8 +3107,7 @@
 "L": [
 "human-rights",
 4
-],
-"m": "auto"
+]
 },
 {
 "w": "8",
@@ -3146,7 +3117,7 @@
 "x": "4b2f6bd46d57",
 "L": [
 "human-rights",
-0
+7
 ]
 },
 {
@@ -3157,7 +3128,7 @@
 "x": "e9fcec4a4702",
 "L": [
 "human-rights",
-0
+7
 ]
 },
 {
@@ -3175,7 +3146,7 @@
 "x": "c226bde90d69",
 "L": [
 "human-rights",
-0
+7
 ]
 },
 {
@@ -3222,7 +3193,7 @@
 "x": "9158043c8ba9",
 "L": [
 "human-rights",
-5
+11
 ]
 },
 {
@@ -3273,7 +3244,11 @@
 "t": "/ المطلب الرابع /الحملة الانتخابية المطلب الخامس /التصويت المبحث الرابع ) تنظيم الانتخابات المطلب الثاني /الانتخاب الفردي والانتخاب بالقائمة الامريكية . ) اسيان",
 "k": "theoretical",
 "id": "129bf9d8459f",
-"x": "ddeeb01aefc6"
+"x": "ddeeb01aefc6",
+"L": [
+"human-rights",
+11
+]
 },
 {
 "w": "30",
@@ -4488,7 +4463,11 @@
 "t": "Slides of basic types of tissue",
 "k": "practical",
 "id": "a412c6fed8af",
-"x": "70bcaf9d1558"
+"x": "70bcaf9d1558",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "2",
@@ -5093,7 +5072,7 @@
 "x": "61a284774eed",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5104,7 +5083,7 @@
 "x": "bfaa2b27b684",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5132,8 +5111,8 @@
 "id": "e4333d9a6929",
 "x": "67caa9ce9a88",
 "L": [
-"histology",
-4
+"anatomy-physiology",
+9
 ]
 },
 {
@@ -5141,14 +5120,22 @@
 "t": "Salivary functions and Regulation of Salivary Secretion (Composition of Saliva, Saliva Components, Properties of Saliva, Functions of Saliva, Effect of Drugs and Chemicals on Salivary Secretion, Maintenance of ...",
 "k": "theoretical",
 "id": "6e3c2d6c4894",
-"x": "20323a5162ab"
+"x": "20323a5162ab",
+"L": [
+"anatomy-physiology",
+9
+]
 },
 {
 "w": "5",
 "t": "Stimulation and collection of salivary secretion",
 "k": "practical",
 "id": "9fd605f19486",
-"x": "66a31644d939"
+"x": "66a31644d939",
+"L": [
+"anatomy-physiology",
+9
+]
 },
 {
 "w": "6",
@@ -5158,7 +5145,7 @@
 "x": "d864a5bacae7",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5169,7 +5156,7 @@
 "x": "19b51128fe0f",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5187,7 +5174,7 @@
 "x": "022530c079f3",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5198,7 +5185,7 @@
 "x": "ba1f712fa78d",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5209,7 +5196,7 @@
 "x": "0a1edf3bb009",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5220,7 +5207,7 @@
 "x": "8b613c33ad79",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5231,7 +5218,7 @@
 "x": "796d2201c539",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5242,7 +5229,7 @@
 "x": "3a5607a91088",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -5260,7 +5247,7 @@
 "x": "6b2471d8d85b",
 "L": [
 "anatomy-physiology",
-7
+6
 ]
 },
 {
@@ -5326,7 +5313,7 @@
 "x": "1ec7e419a31f",
 "L": [
 "anatomy-physiology",
-8
+11
 ]
 },
 {
@@ -5336,8 +5323,8 @@
 "id": "9cea241e5088",
 "x": "6c6229459ced",
 "L": [
-"histology",
-4
+"anatomy-physiology",
+11
 ]
 },
 {
@@ -5383,7 +5370,7 @@
 "x": "095f74dca6c5",
 "L": [
 "anatomy-physiology",
-0
+13
 ]
 },
 {
@@ -5394,7 +5381,7 @@
 "x": "e207d6243488",
 "L": [
 "anatomy-physiology",
-0
+13
 ]
 },
 {
@@ -5402,7 +5389,11 @@
 "t": "Thyroid function (Body mass index)",
 "k": "practical",
 "id": "98ce315e4b4b",
-"x": "43d152463d8d"
+"x": "43d152463d8d",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "19",
@@ -5412,7 +5403,7 @@
 "x": "636e2e5bf246",
 "L": [
 "anatomy-physiology",
-8
+12
 ]
 },
 {
@@ -5423,7 +5414,7 @@
 "x": "f14cb8fff4c5",
 "L": [
 "anatomy-physiology",
-8
+12
 ]
 },
 {
@@ -5431,7 +5422,11 @@
 "t": "Thyroid function (Body mass index)",
 "k": "practical",
 "id": "bea0ab55e790",
-"x": "3a2f2d8fdf8c"
+"x": "3a2f2d8fdf8c",
+"L": [
+"anatomy-physiology",
+6
+]
 },
 {
 "w": "21",
@@ -5449,7 +5444,11 @@
 "t": "Resuscitation &Artificial respiration",
 "k": "practical",
 "id": "ff413f60c7a4",
-"x": "34c9bc230a69"
+"x": "34c9bc230a69",
+"L": [
+"anatomy-physiology",
+11
+]
 },
 {
 "w": "22",
@@ -5467,7 +5466,11 @@
 "t": "Resuscitation &Artificial respiration",
 "k": "practical",
 "id": "b2aef3d5eefb",
-"x": "3260ea166d01"
+"x": "3260ea166d01",
+"L": [
+"anatomy-physiology",
+11
+]
 },
 {
 "w": "23",
@@ -5477,7 +5480,7 @@
 "x": "04fcbe58b97c",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -5510,7 +5513,7 @@
 "x": "74efe703c7a6",
 "L": [
 "anatomy-physiology",
-8
+9
 ]
 },
 {
@@ -5576,7 +5579,7 @@
 "x": "7ccc5ab7d925",
 "L": [
 "anatomy-physiology",
-8
+15
 ]
 },
 {
@@ -5855,11 +5858,7 @@
 "t": "Maxilla, mandible , alveolar bone: Data show projection",
 "k": "practical",
 "id": "1fa8708caf9d",
-"x": "f928a1312606",
-"L": [
-"histology",
-0
-]
+"x": "f928a1312606"
 },
 {
 "w": "17",
@@ -5884,11 +5883,7 @@
 "t": "Alveolar bone",
 "k": "theoretical",
 "id": "df8da450bc83",
-"x": "67e2a08abfcd",
-"L": [
-"histology",
-0
-]
+"x": "67e2a08abfcd"
 },
 {
 "w": "19",
@@ -5913,11 +5908,7 @@
 "t": "Proteins involve in mineralization of bone and dentin",
 "k": "theoretical",
 "id": "ecf239158ea0",
-"x": "ec309adff242",
-"L": [
-"histology",
-0
-]
+"x": "ec309adff242"
 },
 {
 "w": "20",
@@ -6041,11 +6032,7 @@
 "t": "Characterization of proteins involved in Dentin and Bone Mineralization: Data show projection",
 "k": "practical",
 "id": "46959b7dd4c8",
-"x": "9bb33c8b2a74",
-"L": [
-"histology",
-0
-]
+"x": "9bb33c8b2a74"
 },
 {
 "w": "28",
@@ -6077,7 +6064,11 @@
 "t": "Age changes of soft and hard tissues",
 "k": "theoretical",
 "id": "6c6ec7016dac",
-"x": "fdbe8078a550"
+"x": "fdbe8078a550",
+"L": [
+"histology",
+0
+]
 },
 {
 "w": "30",
@@ -6551,8 +6542,8 @@
 "id": "84fef85b10d5",
 "x": "1eecf6bd2f5a",
 "L": [
-"histology",
-2
+"anatomy-physiology",
+3
 ]
 },
 {
@@ -6584,7 +6575,7 @@
 "x": "95e3027c5900",
 "L": [
 "anatomy-physiology",
-7
+5
 ]
 },
 {
@@ -6627,7 +6618,7 @@
 "x": "13860f292da3",
 "L": [
 "anatomy-physiology",
-7
+10
 ]
 },
 {
@@ -6646,22 +6637,14 @@
 "t": "Mandibular nerve ft Introduction ft Branches of the Mandibular Nerve ft Otic Ganglion ft Clinical Notes",
 "k": "theoretical",
 "id": "c50f8a4e8d45",
-"x": "b46a1d9788ee",
-"L": [
-"histology",
-2
-]
+"x": "b46a1d9788ee"
 },
 {
 "w": "7",
 "t": "Mandibular nerve",
 "k": "practical",
 "id": "044adacacec2",
-"x": "f618b28c13ad",
-"L": [
-"histology",
-2
-]
+"x": "f618b28c13ad"
 },
 {
 "w": "7",
@@ -6670,8 +6653,8 @@
 "id": "a28bf1b6d515",
 "x": "2d8c3297156e",
 "L": [
-"histology",
-2
+"anatomy-physiology",
+14
 ]
 },
 {
@@ -6686,11 +6669,7 @@
 "t": "Maxillary artery",
 "k": "practical",
 "id": "e950ae514760",
-"x": "c304ec2002f7",
-"L": [
-"anatomy-physiology",
-7
-]
+"x": "c304ec2002f7"
 },
 {
 "w": "9",
@@ -6706,8 +6685,8 @@
 "id": "b64eea285f79",
 "x": "e946929730d1",
 "L": [
-"histology",
-2
+"anatomy-physiology",
+3
 ]
 },
 {
@@ -6715,11 +6694,7 @@
 "t": "Maxillary nerve",
 "k": "practical",
 "id": "087f446788a3",
-"x": "d26f402986e2",
-"L": [
-"histology",
-2
-]
+"x": "d26f402986e2"
 },
 {
 "w": "10",
@@ -6786,8 +6761,8 @@
 "id": "dd9a4db41dcf",
 "x": "14e178636e1a",
 "L": [
-"anatomy-physiology",
-7
+"histology",
+3
 ]
 },
 {
@@ -6802,11 +6777,7 @@
 "t": "Ophthalmic nerve, artery and vein",
 "k": "practical",
 "id": "4a6fcb995f7f",
-"x": "2cd5b08e724c",
-"L": [
-"anatomy-physiology",
-7
-]
+"x": "2cd5b08e724c"
 },
 {
 "w": "15",
@@ -6820,11 +6791,7 @@
 "t": "The Pterygopalatine fossa ft Boundaries, Communications and openings ft Maxillary nerve ft Branches from the pterygopalatine ganglion ft THE PTERYGOPALATINE GANGLION ft THE VEINS OF THE PTERYGOPALATINE FOSSA",
 "k": "theoretical",
 "id": "60448947d932",
-"x": "4d559909bc21",
-"L": [
-"anatomy-physiology",
-7
-]
+"x": "4d559909bc21"
 },
 {
 "w": "16",
@@ -6899,11 +6866,7 @@
 "t": "Arteries of head and neck (internal carotid artery)",
 "k": "practical",
 "id": "7017847e31f2",
-"x": "b6ccd2dba65e",
-"L": [
-"anatomy-physiology",
-7
-]
+"x": "b6ccd2dba65e"
 },
 {
 "w": "20",
@@ -6913,7 +6876,7 @@
 "x": "89772f5b3772",
 "L": [
 "anatomy-physiology",
-7
+6
 ]
 },
 {
@@ -6921,11 +6884,7 @@
 "t": "External carotid artery",
 "k": "practical",
 "id": "3bd49323ce38",
-"x": "0f7ef41982e9",
-"L": [
-"anatomy-physiology",
-7
-]
+"x": "0f7ef41982e9"
 },
 {
 "w": "21",
@@ -6950,22 +6909,14 @@
 "t": "Subclavian artery",
 "k": "practical",
 "id": "f70b3c00ae0c",
-"x": "c0897abb0cac",
-"L": [
-"anatomy-physiology",
-7
-]
+"x": "c0897abb0cac"
 },
 {
 "w": "23",
 "t": "Veins of the Head and Neck (internal jugular vein, subclavian vein, and venus sinuses)",
 "k": "practical",
 "id": "8d0f42c50398",
-"x": "9ec1c99eaa66",
-"L": [
-"anatomy-physiology",
-7
-]
+"x": "9ec1c99eaa66"
 },
 {
 "w": "23",
@@ -7008,11 +6959,7 @@
 "t": "Arteries of the neck ft Common Carotid Artery ft Carotid Sinus ft Carotid Body ft External Carotid Artery ft Internal Carotid Artery ft Subclavian Arteries (3 parts) ft Circle of Willis",
 "k": "theoretical",
 "id": "bfbd566e8911",
-"x": "10743c04d47d",
-"L": [
-"anatomy-physiology",
-7
-]
+"x": "10743c04d47d"
 },
 {
 "w": "26",
@@ -7036,7 +6983,7 @@
 "x": "6240155aa5e7",
 "L": [
 "anatomy-physiology",
-7
+14
 ]
 },
 {
@@ -7058,7 +7005,7 @@
 "x": "c829b725098e",
 "L": [
 "anatomy-physiology",
-8
+11
 ]
 },
 {
@@ -7080,7 +7027,7 @@
 "x": "8e48c1e1082b",
 "L": [
 "anatomy-physiology",
-2
+14
 ]
 },
 {
@@ -7097,8 +7044,8 @@
 "id": "38ad11225232",
 "x": "b77785975180",
 "L": [
-"histology",
-2
+"anatomy-physiology",
+3
 ]
 },
 {
@@ -10507,11 +10454,7 @@
 "t": "Introduction to general immunology and oral immunology - Non-specific and specific immunity - Antigen - Immunoglobulin - Humeral and Cellular Immunity",
 "k": "theoretical",
 "id": "5681c5ab7bf3",
-"x": "acac1103050f",
-"L": [
-"medical-bacteriology",
-0
-]
+"x": "acac1103050f"
 },
 {
 "w": "5",
@@ -10639,7 +10582,11 @@
 "t": "Lactobacilli, Actinomyces and Corynebacterium diphtheriae & Diphtheroids",
 "k": "theoretical",
 "id": "9eb9d70b7d1b",
-"x": "fa6baff8eaf5"
+"x": "fa6baff8eaf5",
+"L": [
+"medical-bacteriology",
+6
+]
 },
 {
 "w": "14",
@@ -10867,7 +10814,7 @@
 "x": "8c89f6864d72",
 "L": [
 "medical-bacteriology",
-0
+3
 ]
 },
 {
@@ -10918,7 +10865,7 @@
 "x": "faa6c968f020",
 "L": [
 "medical-bacteriology",
-0
+4
 ]
 },
 {
@@ -10968,8 +10915,8 @@
 "id": "47a192ee979a",
 "x": "15ed549a5c9b",
 "L": [
-"medical-bacteriology",
-0
+"virology-mycology",
+5
 ]
 },
 {

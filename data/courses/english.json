@@ -1,20 +1,877 @@
 {
-  "id": "english",
-  "title": "اللغة الإنكليزية",
-  "icon": "🔤",
-  "summary": "الإنكليزية العامة للمرحلة الأولى: أقسام الكلام، والأزمنة الأساسية، وصياغة الجملة الأكاديمية، مع شرح عربي وأمثلة.",
-  "lectures": [
-    {"title": "أقسام الكلام (Parts of Speech)", "html": "<ul><li><b>Noun (اسم):</b> <span class='ltr'>student, university, knowledge</span></li><li><b>Pronoun (ضمير):</b> <span class='ltr'>he, she, they, it</span></li><li><b>Verb (فعل):</b> <span class='ltr'>study, write, explain</span></li><li><b>Adjective (صفة):</b> تصف الاسم: <span class='ltr'>a difficult exam</span></li><li><b>Adverb (ظرف/حال):</b> يصف الفعل غالبًا: <span class='ltr'>She studies carefully.</span></li><li><b>Preposition (حرف جر):</b> <span class='ltr'>in, on, at, from</span></li><li><b>Conjunction (أداة ربط):</b> <span class='ltr'>and, but, because</span></li></ul>"},
-    {"title": "الأزمنة الأساسية (Basic Tenses)", "html": "<ul><li><b>Present Simple:</b> للعادة والحقيقة الثابتة. <span class='ltr'>Water boils at 100°C.</span> — مع he/she/it يُضاف s: <span class='ltr'>He studies.</span></li><li><b>Present Continuous:</b> لما يحدث الآن: am/is/are + ing. <span class='ltr'>I am writing a report.</span></li><li><b>Past Simple:</b> لحدث انتهى في الماضي: <span class='ltr'>We finished the project yesterday.</span></li><li><b>Present Perfect:</b> لحدث ماضٍ أثره قائم: have/has + التصريف الثالث. <span class='ltr'>She has submitted her thesis.</span></li><li><b>Future Simple:</b> will + الفعل: <span class='ltr'>The results will appear next week.</span></li></ul>"},
-    {"title": "الجملة الأكاديمية", "html": "<ul><li>ابدأ الفقرة بجملة موضوع (Topic sentence) تحمل الفكرة الرئيسة.</li><li>استعمل أدوات الربط: <span class='ltr'>however, therefore, moreover, in addition, for example</span>.</li><li>تجنب الاختصارات العامية في الكتابة الرسمية: اكتب <span class='ltr'>do not</span> بدل <span class='ltr'>don't</span>.</li><li>المبني للمجهول شائع في التقارير العلمية: <span class='ltr'>The samples were analyzed.</span></li></ul>"}
-  ],
-  "quiz": [
-    {"q": "Choose the adjective: She wrote a ___ essay.", "options": ["clearly", "clear", "clarity", "clarify"], "answer": 1, "why": "الصفة تصف الاسم essay، وهي clear."},
-    {"q": "He ___ to the library every day.", "options": ["go", "goes", "going", "gone"], "answer": 1, "why": "Present Simple مع he يُضاف إليه s/es."},
-    {"q": "Look! The professor ___ the results now.", "options": ["explains", "explained", "is explaining", "has explain"], "answer": 2, "why": "now تدل على Present Continuous."},
-    {"q": "They ___ the exam last week.", "options": ["take", "took", "have taken", "are taking"], "answer": 1, "why": "last week ماضٍ منتهٍ: Past Simple."},
-    {"q": "She ___ her thesis already.", "options": ["has submitted", "submit", "submitting", "is submit"], "answer": 0, "why": "already مع Present Perfect."},
-    {"q": "The samples ___ in the lab.", "options": ["analyzed", "were analyzed", "was analyze", "analyzing"], "answer": 1, "why": "مبني للمجهول بصيغة الماضي: were + التصريف الثالث."}
-  ],
-  "terms": []
+ "id": "english",
+ "title": "اللغة الإنكليزية",
+ "icon": "🔤",
+ "summary": "قواعد الإنكليزية من الاسم والسؤال إلى الأزمنة والشرط والمبني للمجهول، ثم القراءة والكتابة الأكاديمية ومصطلحات الإدارة والمحاسبة.",
+ "lectures": [
+  {
+   "title": "أقسام الكلام (Parts of Speech)",
+   "html": "<ul><li><b>Noun (اسم):</b> <span class='ltr'>student, university, knowledge</span></li><li><b>Pronoun (ضمير):</b> <span class='ltr'>he, she, they, it</span></li><li><b>Verb (فعل):</b> <span class='ltr'>study, write, explain</span></li><li><b>Adjective (صفة):</b> تصف الاسم: <span class='ltr'>a difficult exam</span></li><li><b>Adverb (ظرف/حال):</b> يصف الفعل غالبًا: <span class='ltr'>She studies carefully.</span></li><li><b>Preposition (حرف جر):</b> <span class='ltr'>in, on, at, from</span></li><li><b>Conjunction (أداة ربط):</b> <span class='ltr'>and, but, because</span></li></ul><hr class=\"more\"><h4>لماذا نحتاج إلى نوع الكلمة؟</h4><p>لأن موضعها في الجملة يتوقف عليه. الكلمة الواحدة قد تكون أكثر من نوع، والموضع يحدد:</p><div class='ex'><p class='ltr'>⁦They⁩ <b>⁦study⁩</b> ⁦law.⁩ (فعل)</p><p class='ltr'>⁦This⁩ <b>⁦study⁩</b> ⁦is new.⁩ (اسم)</p><p class='ltr'>⁦He sat in the⁩ <b>⁦study⁩</b> ⁦room.⁩ (اسم يصف اسمًا)</p></div> <h4>المفتوح والمغلق</h4><ul><li><b>الأصناف المفتوحة</b> تقبل كلمات جديدة: الاسم، والفعل، والصفة، والظرف.</li><li><b>الأصناف المغلقة</b> عددها ثابت تقريبًا: الضمائر، وحروف الجر، وأدوات الربط، والأدوات <span class='m'>determiners</span>. وهي قليلة ومتكررة، فحفظها كلها ممكن ونافع.</li></ul> <h4>ترتيب الجملة الأساسي</h4><p>الفاعل ثم الفعل ثم المفعول، ثم الكيفية والمكان والزمان. ولا تبدأ الجملة الخبرية بالفعل كما في العربية.</p><div class='ex'><p class='ltr'>⁦The students (S) finished (V) the experiment (O) carefully (how) in the lab (where) yesterday (when)⁩.</p></div> <h4>علامات تكشف النوع</h4><p>قبل الاسم أداة أو صفة، وبعد ⁦be⁩ صفة أو اسم، والظرف كثيرًا ما ينتهي بـ ⁦ly⁩. ومن الاستثناء: <b>⁦friendly, lovely, costly⁩</b> صفات تنتهي بـ ⁦ly⁩.</p> <h4>الجملة الناقصة</h4><p>كل جملة تحتاج فاعلًا وفعلًا مصرفًا. <b>⁦Because the sample was small⁩.</b> جملة ناقصة لأن ⁦because⁩ جعلتها تابعة. نكملها: ⁦Because the sample was small, we repeated the test⁩.</p>",
+   "questions": [
+    {
+     "q": "In 'This study is new', the word 'study' is a:",
+     "options": [
+      "verb",
+      "noun",
+      "adjective",
+      "adverb"
+     ],
+     "answer": 1,
+     "why": "سبقها محدد ⁦this⁩، وهي فاعل الجملة."
+    },
+    {
+     "q": "Which word is an adjective?",
+     "options": [
+      "quickly",
+      "friendly",
+      "carefully",
+      "slowly"
+     ],
+     "answer": 1,
+     "why": "تنتهي بـ ⁦ly⁩ وهي صفة: ⁦a friendly person⁩."
+    },
+    {
+     "q": "Choose the complete sentence:",
+     "options": [
+      "Because it was late.",
+      "Running to the bus.",
+      "The bus left.",
+      "After the lecture."
+     ],
+     "answer": 2,
+     "why": "فيها فاعل وفعل مصرف."
+    },
+    {
+     "q": "Prepositions belong to the:",
+     "options": [
+      "open class",
+      "closed class",
+      "verb class",
+      "noun class"
+     ],
+     "answer": 1,
+     "why": "عددها ثابت تقريبًا."
+    }
+   ]
+  },
+  {
+   "title": "الأزمنة الأساسية (Basic Tenses)",
+   "html": "<ul><li><b>Present Simple:</b> للعادة والحقيقة الثابتة. <span class='ltr'>Water boils at 100°C.</span> — مع he/she/it يُضاف s: <span class='ltr'>He studies.</span></li><li><b>Present Continuous:</b> لما يحدث الآن: am/is/are + ing. <span class='ltr'>I am writing a report.</span></li><li><b>Past Simple:</b> لحدث انتهى في الماضي: <span class='ltr'>We finished the project yesterday.</span></li><li><b>Present Perfect:</b> لحدث ماضٍ أثره قائم: have/has + التصريف الثالث. <span class='ltr'>She has submitted her thesis.</span></li><li><b>Future Simple:</b> will + الفعل: <span class='ltr'>The results will appear next week.</span></li></ul><hr class=\"more\"><h4>خريطة الأزمنة</h4><p>في كل زمن سؤالان: <b>متى؟</b> (ماضٍ أو حاضر أو مستقبل)، و<b>كيف ننظر إلى الحدث؟</b> (بسيط: كله دفعة واحدة، مستمر: وهو جارٍ، تام: منتهٍ قبل نقطة أخرى).</p><div class='ex'><p class='ltr'>⁦work: I work / I am working / I have worked⁩</p><p class='ltr'>⁦I worked / I was working / I had worked⁩</p><p class='ltr'>⁦I will work / I will be working / I will have worked⁩</p></div> <h4>الصيغ الثلاث للفعل</h4><p>المنتظم يأخذ ⁦ed⁩ في الثانية والثالثة. والشاذ يُحفظ في مجموعات متشابهة:</p> <ul><li>لا تتغير: ⁦cut, cut, cut / put, put, put / cost, cost, cost⁩.</li><li>الثانية كالثالثة: ⁦buy, bought, bought / teach, taught, taught / feel, felt, felt / keep, kept, kept⁩.</li><li>⁦i, a, u: drink, drank, drunk / swim, swam, swum / sing, sang, sung⁩.</li><li>تنتهي بـ ⁦n: speak, spoke, spoken / choose, chose, chosen / know, knew, known / see, saw, seen⁩.</li></ul> <h4>نطق ⁦ed⁩</h4><ul><li><span class='m'>/t/</span> بعد الأصوات المهموسة: ⁦worked, stopped⁩.</li><li><span class='m'>/d/</span> بعد المجهورة: ⁦played, lived⁩.</li><li><span class='m'>/ɪd/</span> بعد ⁦t⁩ و ⁦d⁩ فقط: ⁦wanted, needed⁩.</li></ul> <h4>ثبات الزمن في الفقرة</h4><p>لا تنتقل بين الأزمنة دون سبب. في التقرير: ما فعلته بالماضي، والحقائق العامة بالمضارع. <b>⁦We heated the water. Water boils at 100°C at sea level⁩.</b></p>",
+   "questions": [
+    {
+     "q": "The three forms of 'choose' are:",
+     "options": [
+      "choose, chose, chosen",
+      "choose, choosed, choosed",
+      "choose, chose, chose",
+      "choose, chosen, chose"
+     ],
+     "answer": 0,
+     "why": "من مجموعة ⁦n⁩."
+    },
+    {
+     "q": "The -ed in 'wanted' is pronounced:",
+     "options": [
+      "/t/",
+      "/d/",
+      "/ɪd/",
+      "لا تُنطق"
+     ],
+     "answer": 2,
+     "why": "بعد ⁦t⁩ أو ⁦d⁩."
+    },
+    {
+     "q": "Which verb does not change in its three forms?",
+     "options": [
+      "buy",
+      "cut",
+      "drink",
+      "know"
+     ],
+     "answer": 1,
+     "why": "cut, cut, cut."
+    },
+    {
+     "q": "'I will have finished by Friday' is:",
+     "options": [
+      "present perfect",
+      "future perfect",
+      "past perfect",
+      "future simple"
+     ],
+     "answer": 1,
+     "why": "سينتهي الحدث قبل نقطة في المستقبل."
+    }
+   ]
+  },
+  {
+   "title": "الجملة الأكاديمية",
+   "html": "<ul><li>ابدأ الفقرة بجملة موضوع (Topic sentence) تحمل الفكرة الرئيسة.</li><li>استعمل أدوات الربط: <span class='ltr'>however, therefore, moreover, in addition, for example</span>.</li><li>تجنب الاختصارات العامية في الكتابة الرسمية: اكتب <span class='ltr'>do not</span> بدل <span class='ltr'>don't</span>.</li><li>المبني للمجهول شائع في التقارير العلمية: <span class='ltr'>The samples were analyzed.</span></li></ul><hr class=\"more\"><h4>سمات الأسلوب الأكاديمي</h4><ul><li><b>الدقة:</b> <b>⁦increased by 12%⁩</b> أفضل من ⁦went up a lot⁩.</li><li><b>الحذر:</b> ⁦may, suggest, appear to⁩ حين لا يكون الدليل قاطعًا.</li><li><b>الموضوعية:</b> النتائج أولًا، ثم رأيك مع دليله.</li><li><b>الإيجاز:</b> <b>⁦because⁩</b> بدل ⁦due to the fact that⁩، و<b>⁦now⁩</b> بدل ⁦at this point in time⁩.</li></ul> <h4>من عامي إلى رسمي</h4><ul><li>⁦get: obtain. / find out: discover. / a lot of: many, considerable. / big: significant, large. / show: demonstrate, indicate. / kids: children⁩.</li></ul> <h4>بناء الجملة</h4><p>الجملة المركبة تجمع فكرتين متساويتين بـ ⁦and⁩ أو ⁦but⁩. والجملة المعقدة تجعل إحداهما تابعة بـ ⁦although, because, which⁩. وجملة طويلة فيها أربع أفكار تُقسم.</p><div class='ex'><p class='ltr'>⁦Weak: The device is cheap and it is accurate and many hospitals use it⁩.</p><p class='ltr'>⁦Better: Because the device is cheap and accurate, many hospitals use it⁩.</p></div> <h4>التوافق بين الفاعل والفعل</h4><p>انظر إلى رأس الفاعل، ولا يخدعك ما بينه وبين الفعل:</p><div class='ex'><p class='ltr'>⁦The results of the test⁩ <b>⁦are⁩</b> ⁦clear. (results)⁩</p><p class='ltr'>⁦Each of the samples⁩ <b>⁦was⁩</b> tested. (each مفرد)</p></div> <h4>أقسام التقرير وأزمنتها</h4><p>المقدمة بالمضارع لما هو معروف، والطرائق بالماضي وغالبًا للمجهول، والنتائج بالماضي، والمناقشة تمزج المضارع لتفسيرها. وانقل الفكرة بكلماتك واذكر مصدرها، فتبديل كلمتين في جملة غيرك يبقى انتحالًا.</p>",
+   "questions": [
+    {
+     "q": "The more formal verb for 'get' is:",
+     "options": [
+      "obtain",
+      "take in",
+      "grab",
+      "have got"
+     ],
+     "answer": 0,
+     "why": "⁦obtain⁩ تناسب الكتابة الأكاديمية."
+    },
+    {
+     "q": "The results of the experiment ___ important.",
+     "options": [
+      "is",
+      "are",
+      "was",
+      "be"
+     ],
+     "answer": 1,
+     "why": "رأس الفاعل ⁦results⁩ جمع."
+    },
+    {
+     "q": "The Methods section is usually written in the:",
+     "options": [
+      "future",
+      "past, often passive",
+      "present continuous",
+      "imperative"
+     ],
+     "answer": 1,
+     "why": "يصف ما أُجري."
+    },
+    {
+     "q": "Changing two words in someone's sentence without citing it is:",
+     "options": [
+      "paraphrasing",
+      "plagiarism",
+      "summarising",
+      "quoting"
+     ],
+     "answer": 1,
+     "why": "الصياغة الحقيقية تعيد بناء الجملة وتذكر المصدر."
+    }
+   ]
+  },
+  {
+   "title": "الأسماء: الجمع والمعدود وغير المعدود وألفاظ الكمية",
+   "html": "<p>الاسم في الإنكليزية إما <span class='keyterm'>معدود</span> يقبل المفرد والجمع، وإما <span class='keyterm'>غير معدود</span> لا يُجمع ولا تسبقه <b>⁦a/an⁩</b>. وعلى هذا التقسيم يتوقف اختيار الفعل ولفظ الكمية.</p> <h4>قواعد الجمع</h4><ul><li>القاعدة العامة إضافة <b>⁦s⁩</b>: ⁦book, books⁩.</li><li>بعد <b>⁦s, x, ch, sh⁩</b> نضيف <b>⁦es⁩</b>: ⁦box, boxes⁩.</li><li>حرف صحيح قبل <b>⁦y⁩</b> يقلبها <b>⁦ies⁩</b>: ⁦study, studies⁩. وحرف العلة يبقيها: ⁦day, days⁩.</li><li>جموع شاذة تُحفظ: ⁦man, men / child, children / foot, feet / analysis, analyses / phenomenon, phenomena⁩.</li></ul> <h4>أسماء غير معدودة يخطئ فيها الطالب العربي</h4><p>⁦information, advice, research, equipment, furniture, homework, knowledge⁩. هذه لا تأخذ <b>⁦s⁩</b>، وفعلها مفرد. ونعدّها بعبارة: <b>⁦a piece of information⁩</b>.</p> <div class='ex'><p class='ltr'>⁦✗ I need some informations⁩.</p><p class='ltr'>⁦✓ I need some information⁩.</p><p class='ltr'>⁦✓ The equipment is expensive⁩.</p></div> <h4>ألفاظ الكمية</h4><ul><li>مع المعدود: <b>⁦many, a few, few, several⁩</b>.</li><li>مع غير المعدود: <b>⁦much, a little, little⁩</b>.</li><li>مع الاثنين: <b>⁦some, any, a lot of, enough⁩</b>.</li><li><b>⁦some⁩</b> في الإثبات والعرض، و<b>⁦any⁩</b> في النفي والسؤال.</li></ul> <p>والفرق مهم بين <b>⁦a few⁩</b> (عدد قليل يكفي) و<b>⁦few⁩</b> (قليل لا يكفي)، ومثله <b>⁦a little⁩</b> و<b>⁦little⁩</b>.</p><div class='ex'><p class='ltr'>⁦I have a few friends here.⁩ (عندي بعض الأصدقاء)</p><p class='ltr'>⁦I have few friends here.⁩ (أشكو قلتهم)</p><p class='ltr'>⁦How many students? / How much water?⁩</p></div>",
+   "questions": [
+    {
+     "q": "Choose the correct sentence:",
+     "options": [
+      "He gave me an advice.",
+      "He gave me some advice.",
+      "He gave me many advices.",
+      "He gave me a few advice."
+     ],
+     "answer": 1,
+     "why": "⁦advice⁩ غير معدود، فلا يقبل ⁦an⁩ ولا ⁦s⁩ ولا ⁦few⁩."
+    },
+    {
+     "q": "The plural of 'analysis' is:",
+     "options": [
+      "analysises",
+      "analysis",
+      "analyses",
+      "analysies"
+     ],
+     "answer": 2,
+     "why": "الأسماء اليونانية المنتهية بـ ⁦is⁩ تُجمع بـ ⁦es⁩."
+    },
+    {
+     "q": "How ___ equipment do we need?",
+     "options": [
+      "many",
+      "much",
+      "few",
+      "several"
+     ],
+     "answer": 1,
+     "why": "⁦equipment⁩ غير معدود."
+    },
+    {
+     "q": "There isn't ___ milk in the fridge.",
+     "options": [
+      "some",
+      "any",
+      "many",
+      "a few"
+     ],
+     "answer": 1,
+     "why": "⁦any⁩ في النفي."
+    }
+   ]
+  },
+  {
+   "title": "الأدوات والضمائر والملكية وأسماء الإشارة",
+   "html": "<h4>أدوات النكرة والتعريف</h4><ul><li><b>⁦a / an⁩</b> مع المفرد المعدود حين يُذكر أول مرة. والاختيار بحسب <b>الصوت</b>: <b>⁦an hour⁩</b> لأن الهاء لا تُنطق، و<b>⁦a university⁩</b> لأن أولها صوت ياء.</li><li><b>⁦the⁩</b> حين يعرف السامع المقصود، أو يكون واحدًا لا ثاني له: ⁦the sun, the first lecture⁩.</li><li>لا أداة مع الجمع وغير المعدود في الكلام العام: <b>⁦Water is essential⁩.</b> وهنا يخطئ العربي فيقول ⁦The water⁩ قياسًا على «الماء».</li></ul><div class='ex'><p class='ltr'>⁦I bought a book. The book is about law⁩.</p><p class='ltr'>⁦Students need sleep.⁩ (الطلبة عمومًا)</p><p class='ltr'>⁦The students in my class need sleep.⁩ (طلبة محددون)</p></div> <h4>الضمائر</h4><ul><li><b>فاعل</b> قبل الفعل: ⁦I, you, he, she, it, we, they⁩.</li><li><b>مفعول</b> بعد الفعل أو حرف الجر: ⁦me, you, him, her, it, us, them⁩.</li><li><b>صفة ملكية</b> يتبعها اسم: ⁦my, your, his, her, its, our, their⁩.</li><li><b>ضمير ملكية</b> يقف وحده: ⁦mine, yours, his, hers, ours, theirs⁩.</li></ul><div class='ex'><p class='ltr'>⁦This is her laptop. It is hers⁩.</p><p class='ltr'>⁦He told us about them⁩.</p><p class='ltr'>⁦between you and me⁩</p></div> <h4>ملكية الاسم</h4><ul><li>المفرد: <b>⁦the student's book⁩</b>.</li><li>الجمع المنتهي بـ ⁦s⁩: <b>⁦the students' books⁩</b>.</li><li>الجمع الشاذ: <b>⁦the children's hospital⁩</b>.</li><li>للأشياء غالبًا <b>⁦of⁩</b>: ⁦the roof of the building⁩.</li></ul> <p>و<b>⁦its⁩</b> ملكية، و<b>⁦it's⁩</b> اختصار <b>⁦it is⁩</b>، والخلط بينهما من أكثر الأخطاء شيوعًا.</p> <h4>الإشارة</h4><p><b>⁦this / these⁩</b> للقريب، و<b>⁦that / those⁩</b> للبعيد. والمفرد مع المفرد والجمع مع الجمع: ⁦this chair, these chairs⁩.</p>",
+   "questions": [
+    {
+     "q": "She is studying at ___ university in Basra.",
+     "options": [
+      "an",
+      "a",
+      "—",
+      "the an"
+     ],
+     "answer": 1,
+     "why": "أول الكلمة صوت ياء، وهو صوت صحيح."
+    },
+    {
+     "q": "The company changed ___ policy.",
+     "options": [
+      "it's",
+      "its",
+      "it",
+      "their's"
+     ],
+     "answer": 1,
+     "why": "⁦its⁩ ملكية، و⁦it's⁩ تعني ⁦it is⁩."
+    },
+    {
+     "q": "'the students' books' means:",
+     "options": [
+      "كتب طالب واحد",
+      "كتب عدد من الطلبة",
+      "الطلبة كتب",
+      "كتاب الطالب"
+     ],
+     "answer": 1,
+     "why": "الفاصلة العليا بعد ⁦s⁩ تدل على مالكين متعددين."
+    },
+    {
+     "q": "Please give ___ the report.",
+     "options": [
+      "they",
+      "their",
+      "them",
+      "theirs"
+     ],
+     "answer": 2,
+     "why": "ضمير مفعول بعد الفعل."
+    }
+   ]
+  },
+  {
+   "title": "بناء السؤال والنفي",
+   "html": "<p>السؤال والنفي في الإنكليزية يحتاجان إلى <span class='keyterm'>فعل مساعد</span>. فإن وُجد في الجملة قدّمناه للسؤال وأضفنا <b>⁦not⁩</b> بعده للنفي، وإن لم يوجد جئنا بـ <b>⁦do / does / did⁩</b>.</p> <h4>مع ⁦be⁩ والأفعال المساعدة</h4><div class='ex'><p class='ltr'>⁦She is a nurse. → Is she a nurse? → She is not a nurse⁩.</p><p class='ltr'>⁦They can swim. → Can they swim? → They cannot swim⁩.</p></div> <h4>مع الفعل العادي</h4><div class='ex'><p class='ltr'>⁦You work here. → Do you work here? → You do not work here⁩.</p><p class='ltr'>⁦He works here. → Does he work here? → He does not work here⁩.</p><p class='ltr'>⁦They left. → Did they leave? → They did not leave⁩.</p></div> <p>لاحظ أن الفعل بعد <b>⁦does⁩</b> و<b>⁦did⁩</b> يرجع إلى أصله، لأن المساعد حمل علامة الزمن. فلا يقال ⁦Does he works⁩ ولا ⁦Did they left⁩.</p> <h4>كلمات السؤال</h4><ul><li><b>⁦What⁩</b> ماذا، <b>⁦Which⁩</b> أي (من عدد محدد)، <b>⁦Who⁩</b> من، <b>⁦Whose⁩</b> لمن.</li><li><b>⁦When⁩</b> متى، <b>⁦Where⁩</b> أين، <b>⁦Why⁩</b> لماذا، <b>⁦How⁩</b> كيف.</li><li><b>⁦How many⁩</b> كم للمعدود، <b>⁦How much⁩</b> لغير المعدود والسعر، <b>⁦How long⁩</b> للمدة، <b>⁦How often⁩</b> للتكرار.</li></ul> <p>والترتيب ثابت: <b>كلمة السؤال + المساعد + الفاعل + الفعل</b>.</p><div class='ex'><p class='ltr'>⁦Where do you live?⁩</p><p class='ltr'>⁦Why did the experiment fail?⁩</p><p class='ltr'>⁦How often does the committee meet?⁩</p></div> <h4>سؤال الفاعل</h4><p>إذا كانت كلمة السؤال هي الفاعل نفسه فلا نستعمل ⁦do⁩:</p><div class='ex'><p class='ltr'>⁦Who wrote this report?⁩ (من كتب؟ ⁦who⁩ هي الفاعل)</p><p class='ltr'>⁦Who did you meet?⁩ (من قابلت؟ ⁦who⁩ مفعول)</p></div> <h4>الجواب القصير</h4><p>نعيد المساعد: ⁦Do you agree?⁩ <b>⁦Yes, I do. / No, I don't⁩.</b></p>",
+   "questions": [
+    {
+     "q": "___ he study engineering?",
+     "options": [
+      "Do",
+      "Does",
+      "Is",
+      "Are"
+     ],
+     "answer": 1,
+     "why": "المفرد الغائب في المضارع البسيط."
+    },
+    {
+     "q": "Choose the correct question:",
+     "options": [
+      "Where you live?",
+      "Where do you live?",
+      "Where does you live?",
+      "Where are you live?"
+     ],
+     "answer": 1,
+     "why": "كلمة السؤال ثم المساعد ثم الفاعل ثم الفعل."
+    },
+    {
+     "q": "They did not ___ the meeting.",
+     "options": [
+      "attended",
+      "attends",
+      "attend",
+      "attending"
+     ],
+     "answer": 2,
+     "why": "بعد ⁦did⁩ يرجع الفعل إلى أصله."
+    },
+    {
+     "q": "Who ___ the window?",
+     "options": [
+      "did break",
+      "broke",
+      "does broke",
+      "did broke"
+     ],
+     "answer": 1,
+     "why": "⁦who⁩ هي الفاعل، فلا حاجة إلى مساعد."
+    }
+   ]
+  },
+  {
+   "title": "الأفعال الناقصة وصيغ الطلب والعرض",
+   "html": "<p><span class='keyterm'>الفعل الناقص</span> يسبق فعلًا آخر في صيغته الأصلية، ولا تلحقه <b>⁦s⁩</b>، ولا يحتاج ⁦do⁩ في السؤال والنفي. وهو يعبر عن موقف المتكلم: قدرة، أو إذن، أو وجوب، أو نصيحة، أو احتمال.</p> <ul><li><b>⁦can⁩</b>: القدرة والإذن غير الرسمي. وماضيه <b>⁦could⁩</b>، وتُستعمل أيضًا للطلب المهذب.</li><li><b>⁦may / might⁩</b>: الاحتمال، و<b>⁦might⁩</b> أضعف. و<b>⁦May I…?⁩</b> استئذان رسمي.</li><li><b>⁦must⁩</b>: وجوب يراه المتكلم، أو استنتاج قوي. و<b>⁦have to⁩</b>: وجوب تفرضه جهة أو نظام.</li><li><b>⁦should⁩</b>: النصيحة.</li><li><b>⁦would like⁩</b>: رغبة مهذبة تختلف عن <b>⁦like⁩</b> التي تعني الميل العام.</li></ul><div class='ex'><p class='ltr'>⁦She can speak three languages⁩.</p><p class='ltr'>⁦You should see a doctor⁩.</p><p class='ltr'>⁦He is not answering; he must be in a lecture⁩.</p><p class='ltr'>⁦I like tea.⁩ (أحب الشاي عمومًا)</p><p class='ltr'>⁦I would like some tea.⁩ (أريد شايًا الآن)</p></div> <h4>فرق يغيّر المعنى</h4><p><b>⁦must not⁩</b> تعني المنع، و<b>⁦do not have to⁩</b> تعني عدم اللزوم.</p><div class='ex'><p class='ltr'>⁦You must not smoke here.⁩ (ممنوع)</p><p class='ltr'>⁦You do not have to come early.⁩ (لا يلزمك، ولك أن تأتي)</p></div> <h4>الطلب والعرض</h4><p>من الأقل رسمية إلى الأكثر: <b>⁦Can you…?⁩</b> ثم <b>⁦Could you…?⁩</b> ثم <b>⁦Would you mind + ing?⁩</b> وانتبه إلى أن جواب الأخيرة بالموافقة هو <b>⁦No, not at all⁩</b>، لأن السؤال: هل تمانع؟</p><div class='ex'><p class='ltr'>⁦Could you send me the slides, please?⁩</p><p class='ltr'>⁦Would you mind opening the window?⁩</p><p class='ltr'>⁦Shall I carry that for you?⁩ (عرض)</p></div> <p>وفي الكتابة العلمية تخفف الأفعال الناقصة الجزم: <b>⁦These results may suggest…⁩</b> أدق من <b>⁦These results prove…⁩</b></p>",
+   "questions": [
+    {
+     "q": "You ___ wear a helmet. It is the site rule.",
+     "options": [
+      "have to",
+      "might",
+      "would",
+      "could"
+     ],
+     "answer": 0,
+     "why": "وجوب تفرضه قاعدة الموقع."
+    },
+    {
+     "q": "'You don't have to attend' means:",
+     "options": [
+      "الحضور ممنوع",
+      "الحضور غير لازم",
+      "يجب الحضور",
+      "يُنصح بالغياب"
+     ],
+     "answer": 1,
+     "why": "نفي اللزوم، والمنع له ⁦must not⁩."
+    },
+    {
+     "q": "She can ___ very fast.",
+     "options": [
+      "runs",
+      "running",
+      "run",
+      "to run"
+     ],
+     "answer": 2,
+     "why": "بعد الفعل الناقص صيغة أصلية بلا ⁦to⁩."
+    },
+    {
+     "q": "The most careful statement in a research paper:",
+     "options": [
+      "This proves the theory.",
+      "This may support the theory.",
+      "This must be true.",
+      "Everyone knows this."
+     ],
+     "answer": 1,
+     "why": "⁦may⁩ تترك مجالًا لتفسير آخر."
+    }
+   ]
+  },
+  {
+   "title": "الصفات والظروف والمقارنة وحروف الجر ووصف المكان",
+   "html": "<h4>الصفة والظرف</h4><p>الصفة تسبق الاسم أو تأتي بعد ⁦be⁩ ولا تُجمع: <b>⁦two important results⁩</b>. والظرف يصف الفعل أو الصفة، ويُصاغ غالبًا بإضافة <b>⁦ly⁩</b>: ⁦careful, carefully⁩. وشواذه المهمة: ⁦good,⁩ <b>⁦well⁩</b> ⁦/ fast,⁩ <b>⁦fast⁩</b> ⁦/ hard,⁩ <b>⁦hard⁩</b>. أما <b>⁦hardly⁩</b> فمعناها «بالكاد».</p><div class='ex'><p class='ltr'>⁦He works hard.⁩ (يعمل بجد)</p><p class='ltr'>⁦He hardly works.⁩ (بالكاد يعمل)</p></div> <h4>المقارنة والتفضيل</h4><ul><li>القصيرة: <b>⁦er / est⁩</b>: ⁦small, smaller, the smallest⁩.</li><li>المنتهية بـ ⁦y: easy, easier, the easiest⁩.</li><li>الطويلة: <b>⁦more / most⁩</b>: ⁦more accurate, the most accurate⁩.</li><li>الشاذة: ⁦good, better, best / bad, worse, worst / far, further, furthest⁩.</li><li>المساواة: <b>⁦as … as⁩</b>، ونفيها <b>⁦not as … as⁩</b>.</li></ul><div class='ex'><p class='ltr'>⁦Steel is stronger than aluminium⁩.</p><p class='ltr'>⁦This is the most reliable method⁩.</p><p class='ltr'>⁦Method A is not as fast as method B⁩.</p></div> <h4>حروف الجر</h4><ul><li>الزمن: <b>⁦at⁩</b> للساعة، و<b>⁦on⁩</b> لليوم والتاريخ، و<b>⁦in⁩</b> للشهر والسنة والجزء من اليوم. ويُستثنى <b>⁦at night⁩</b>.</li><li>المكان: <b>⁦at⁩</b> نقطة، و<b>⁦on⁩</b> سطح، و<b>⁦in⁩</b> داخل حيز.</li><li>المدة: <b>⁦for⁩</b> للمدة، و<b>⁦since⁩</b> لبدايتها.</li><li>العلاقة: <b>⁦between⁩</b> بين اثنين، و<b>⁦among⁩</b> بين جماعة، و<b>⁦next to, opposite, behind, above, below⁩</b>.</li></ul><div class='ex'><p class='ltr'>⁦The lecture starts at 9:00 on Monday in Hall 3⁩.</p><p class='ltr'>⁦The laboratory is opposite the library, next to the main gate⁩.</p></div> <h4>⁦there is / there are⁩</h4><p>لذكر وجود شيء أول مرة. والفعل يتبع الاسم الذي بعده: <b>⁦There is a table and two chairs⁩</b> / <b>⁦There are two chairs⁩</b>. ولا تقابلها «هناك» المكانية في كل موضع.</p> <h4>وصف الطريق</h4><div class='ex'><p class='ltr'>⁦Go straight, turn left at the traffic lights, and it is the second building on your right⁩.</p></div>",
+   "questions": [
+    {
+     "q": "This test is ___ than the last one.",
+     "options": [
+      "difficult",
+      "more difficult",
+      "most difficult",
+      "difficulter"
+     ],
+     "answer": 1,
+     "why": "صفة طويلة في مقارنة بين اثنين."
+    },
+    {
+     "q": "⁦He can ___ hear you.⁩ (بالكاد)",
+     "options": [
+      "hard",
+      "hardly",
+      "harder",
+      "well"
+     ],
+     "answer": 1,
+     "why": "⁦hardly⁩ بالكاد، و⁦hard⁩ بجد."
+    },
+    {
+     "q": "The conference is ___ 12 March.",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "since"
+     ],
+     "answer": 2,
+     "why": "⁦on⁩ مع اليوم والتاريخ."
+    },
+    {
+     "q": "There ___ three errors in this table.",
+     "options": [
+      "is",
+      "are",
+      "was",
+      "be"
+     ],
+     "answer": 1,
+     "why": "الفعل يتبع ⁦errors⁩ وهي جمع."
+    }
+   ]
+  },
+  {
+   "title": "المضارع البسيط والمستمر",
+   "html": "<h4>المضارع البسيط</h4><p>للعادة والحقيقة والجدول الثابت. والصيغة الفعل نفسه، مع <b>⁦s⁩</b> للمفرد الغائب.</p><div class='ex'><p class='ltr'>⁦Water freezes at 0°C⁩.</p><p class='ltr'>⁦She works in a hospital⁩.</p><p class='ltr'>⁦The train leaves at six⁩.</p></div> <p>إملاء <b>⁦s⁩</b>: ⁦watch, watches / study, studies / go, goes / have, has⁩. وظروف التكرار ⁦(always, usually, often, sometimes, rarely, never)⁩ تقع قبل الفعل العادي وبعد ⁦be⁩: <b>⁦He often arrives late. He is often late⁩.</b></p> <h4>المضارع المستمر</h4><p><b>⁦am / is / are + ing⁩</b>، لما يحدث الآن أو في هذه المدة، ولموعد متفق عليه في المستقبل القريب.</p><div class='ex'><p class='ltr'>⁦I am writing my report now⁩.</p><p class='ltr'>⁦Prices are rising this year⁩.</p><p class='ltr'>⁦We are meeting the supervisor tomorrow⁩.</p></div> <p>إملاء <b>⁦ing⁩</b>: ⁦write, writing / run, running / study, studying / lie, lying⁩.</p> <h4>كيف تختار</h4><ul><li>عادة أو حقيقة: البسيط، ودليله ⁦every day, usually⁩.</li><li>مؤقت أو جارٍ: المستمر، ودليله ⁦now, at the moment, this week⁩.</li></ul><div class='ex'><p class='ltr'>⁦She lives in Baghdad.⁩ (إقامتها الدائمة)</p><p class='ltr'>⁦She is living with her aunt this month.⁩ (إقامة مؤقتة)</p></div> <h4>أفعال لا تأتي مستمرة عادة</h4><p>أفعال الحالة: ⁦know, believe, understand, need, want, belong, contain⁩. فلا يقال ⁦I am knowing⁩. وبعضها له معنيان: <b>⁦I think it is right⁩</b> (رأي) و<b>⁦I am thinking about it⁩</b> (أفكر الآن).</p>",
+   "questions": [
+    {
+     "q": "The nurse ___ the patient's temperature every four hours.",
+     "options": [
+      "takes",
+      "is taking",
+      "take",
+      "taking"
+     ],
+     "answer": 0,
+     "why": "عادة متكررة، والفاعل مفرد."
+    },
+    {
+     "q": "Be quiet! The baby ___.",
+     "options": [
+      "sleeps",
+      "is sleeping",
+      "sleep",
+      "slept"
+     ],
+     "answer": 1,
+     "why": "حدث جارٍ الآن."
+    },
+    {
+     "q": "Choose the correct sentence:",
+     "options": [
+      "I am understanding the question.",
+      "I understand the question.",
+      "I understands the question.",
+      "I am understand the question."
+     ],
+     "answer": 1,
+     "why": "⁦understand⁩ فعل حالة."
+    },
+    {
+     "q": "⁦He ___ late for class.⁩ (نادرًا)",
+     "options": [
+      "is rarely",
+      "rarely is",
+      "rare is",
+      "are rarely"
+     ],
+     "answer": 0,
+     "why": "ظرف التكرار بعد ⁦be⁩."
+    }
+   ]
+  },
+  {
+   "title": "الماضي البسيط والمستمر والتام",
+   "html": "<h4>الماضي البسيط</h4><p>لحدث انتهى في وقت معلوم. المنتظم بإضافة <b>⁦ed⁩</b>: ⁦work, worked / stop, stopped / study, studied⁩. والشاذ يُحفظ بصيغه الثلاث.</p> <ul><li>⁦be, was/were, been⁩</li><li>⁦go, went, gone⁩</li><li>⁦write, wrote, written⁩</li><li>⁦take, took, taken⁩</li><li>⁦give, gave, given⁩</li><li>⁦find, found, found⁩</li><li>⁦make, made, made⁩</li><li>⁦show, showed, shown⁩</li><li>⁦begin, began, begun⁩</li><li>⁦read, read, read⁩ (الكتابة واحدة، ونطق الماضي كـ red)</li></ul><div class='ex'><p class='ltr'>⁦They finished the survey last month⁩.</p><p class='ltr'>⁦He was born in 2004⁩.</p></div> <h4>الماضي المستمر</h4><p><b>⁦was / were + ing⁩</b>، لحدث كان جاريًا في لحظة من الماضي، وغالبًا قطعه حدث أقصر. والمستمر مع <b>⁦while⁩</b>، والبسيط مع <b>⁦when⁩</b>.</p><div class='ex'><p class='ltr'>⁦I was studying when the power went out⁩.</p><p class='ltr'>⁦While we were measuring the samples, the alarm rang⁩.</p></div> <h4>الماضي التام</h4><p><b>⁦had +⁩ التصريف الثالث</b>، لحدث سبق حدثًا آخر في الماضي.</p><div class='ex'><p class='ltr'>⁦When we arrived, the lecture had started.⁩ (بدأت قبل وصولنا)</p><p class='ltr'>⁦When we arrived, the lecture started.⁩ (بدأت بعد وصولنا)</p></div> <h4>رسم الزمن</h4><p>اسأل: أي الحدثين أسبق؟ الأسبق ماضٍ تام. وأيهما أطول وكان جاريًا؟ الأطول ماضٍ مستمر. وإذا تتابعت الأحداث بترتيبها فالبسيط يكفي لكل منها.</p> <h4>عبارات الزمن</h4><p>⁦yesterday, last week, in 2020, two days ago⁩ تدل على الماضي البسيط، ولا تأتي مع المضارع التام.</p>",
+   "questions": [
+    {
+     "q": "While she ___ dinner, the phone rang.",
+     "options": [
+      "cooked",
+      "was cooking",
+      "had cooked",
+      "cooks"
+     ],
+     "answer": 1,
+     "why": "حدث طويل قطعه حدث قصير."
+    },
+    {
+     "q": "The patient ___ before the doctor arrived.",
+     "options": [
+      "had died",
+      "was dying",
+      "dies",
+      "has died"
+     ],
+     "answer": 0,
+     "why": "الحدث الأسبق في الماضي بصيغة التام."
+    },
+    {
+     "q": "The past participle of 'write' is:",
+     "options": [
+      "wrote",
+      "writed",
+      "written",
+      "writing"
+     ],
+     "answer": 2,
+     "why": "write, wrote, written."
+    },
+    {
+     "q": "We ___ the results two days ago.",
+     "options": [
+      "have received",
+      "received",
+      "receive",
+      "had receive"
+     ],
+     "answer": 1,
+     "why": "⁦ago⁩ تحدد وقتًا منتهيًا."
+    }
+   ]
+  },
+  {
+   "title": "المضارع التام والتام المستمر",
+   "html": "<h4>الصيغة</h4><p><b>⁦have / has +⁩ التصريف الثالث</b>. ولا مقابل ثابت له في العربية، ولذلك يصعب على الطالب. فكرته أن الماضي <b>موصول بالحاضر</b>.</p> <h4>استعمالاته</h4><ul><li>نتيجة قائمة الآن: <b>⁦I have lost my key⁩.</b> (لا أستطيع الدخول)</li><li>تجربة في العمر دون ذكر وقتها: <b>⁦Have you ever used a microscope?⁩</b></li><li>حالة بدأت في الماضي وما زالت: <b>⁦She has worked here since 2020⁩.</b></li><li>حدث قريب: <b>⁦They have just left⁩.</b></li></ul> <h4>⁦since⁩ و ⁦for⁩</h4><p><b>⁦since⁩</b> مع نقطة البداية ⁦(since Monday)⁩، و<b>⁦for⁩</b> مع المدة ⁦(for three days)⁩.</p> <h4>⁦already, yet, ever, never⁩</h4><p><b>⁦already⁩</b> في الإثبات، و<b>⁦yet⁩</b> في آخر النفي والسؤال: <b>⁦I haven't finished yet⁩.</b></p> <h4>التام أم الماضي البسيط؟</h4><p>إذا ذُكر وقت منتهٍ أو كان مفهومًا فالماضي البسيط:</p><div class='ex'><p class='ltr'>⁦✓ I have read this book⁩.</p><p class='ltr'>⁦✓ I read this book last year⁩.</p><p class='ltr'>⁦✗ I have read this book last year⁩.</p></div> <h4>التام المستمر</h4><p><b>⁦have / has been + ing⁩</b>. يركز على استمرار الفعل ومدته، والتام البسيط يركز على النتيجة أو العدد.</p><div class='ex'><p class='ltr'>⁦I have been writing since morning.⁩ (الفعل ومدته)</p><p class='ltr'>⁦I have written ten pages.⁩ (ما أُنجز)</p></div> <p>وفي البحث العلمي يُستعمل المضارع التام لعرض الدراسات السابقة: <b>⁦Several studies have examined this effect⁩.</b> ويُستعمل الماضي البسيط لدراسة بعينها: <b>⁦Ali (2021) examined…⁩</b></p>",
+   "questions": [
+    {
+     "q": "He ___ in Mosul since 2018.",
+     "options": [
+      "lives",
+      "lived",
+      "has lived",
+      "is living"
+     ],
+     "answer": 2,
+     "why": "حالة بدأت في الماضي وما زالت، ومعها ⁦since⁩."
+    },
+    {
+     "q": "I have known him ___ ten years.",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "ago"
+     ],
+     "answer": 1,
+     "why": "⁦for⁩ مع المدة."
+    },
+    {
+     "q": "Choose the correct sentence:",
+     "options": [
+      "She has finished yesterday.",
+      "She finished yesterday.",
+      "She has finish yesterday.",
+      "She finish yesterday."
+     ],
+     "answer": 1,
+     "why": "⁦yesterday⁩ وقت منتهٍ."
+    },
+    {
+     "q": "They ___ for two hours, and they are still waiting.",
+     "options": [
+      "have been waiting",
+      "waited",
+      "had waited",
+      "wait"
+     ],
+     "answer": 0,
+     "why": "استمرار ومدة حتى الآن."
+    }
+   ]
+  },
+  {
+   "title": "المستقبل والجمل الشرطية",
+   "html": "<h4>صيغ المستقبل</h4><ul><li><b>⁦will⁩</b>: قرار في لحظة الكلام، أو توقع، أو وعد. <b>⁦I will help you⁩.</b></li><li><b>⁦be going to⁩</b>: نية سابقة، أو توقع له دليل ظاهر. <b>⁦Look at the clouds; it is going to rain⁩.</b></li><li><b>المضارع المستمر</b>: موعد متفق عليه. <b>⁦I am meeting the dean on Sunday⁩.</b></li><li><b>المستقبل المستمر</b> ⁦will be + ing⁩: حدث سيكون جاريًا في وقت محدد. <b>⁦This time tomorrow we will be flying⁩.</b></li></ul> <h4>الجمل الشرطية</h4><p>في كل جملة شرطية جزآن: <b>⁦if⁩</b> وفعل الشرط، ثم النتيجة. واختيار الزمن يخبر عن مدى الاحتمال.</p> <ul><li><b>الصفرية</b>، حقيقة دائمة: ⁦if +⁩ مضارع بسيط، مضارع بسيط.</li><li><b>الأولى</b>، احتمال حقيقي: ⁦if +⁩ مضارع بسيط، ⁦will +⁩ فعل.</li><li><b>الثانية</b>، افتراض في الحاضر بعيد أو غير واقع: ⁦if +⁩ ماضٍ بسيط، ⁦would +⁩ فعل.</li><li><b>الثالثة</b>، افتراض في الماضي لا يتغير: ⁦if + had +⁩ تصريف ثالث، ⁦would have +⁩ تصريف ثالث.</li></ul><div class='ex'><p class='ltr'>⁦0: If you heat ice, it melts⁩.</p><p class='ltr'>⁦1: If it rains, we will cancel the visit⁩.</p><p class='ltr'>⁦2: If I had more time, I would learn German⁩.</p><p class='ltr'>⁦3: If they had checked the data, they would have found the error⁩.</p></div> <h4>أخطاء شائعة</h4><ul><li>لا تأتي <b>⁦will⁩</b> بعد <b>⁦if⁩</b>: لا يقال ⁦If it will rain⁩.</li><li>في الشرطية الثانية تُستعمل <b>⁦were⁩</b> مع كل الضمائر في الكتابة الرسمية: <b>⁦If I were you, I would accept⁩.</b></li><li><b>⁦unless⁩</b> تعني ⁦if not⁩: <b>⁦You will fail unless you study⁩.</b></li></ul> <p>والقاعدة نفسها في جمل الزمن بعد ⁦when, after, before, until, as soon as⁩: <b>⁦I will call you when I arrive⁩</b>، ولا يقال ⁦when I will arrive⁩.</p>",
+   "questions": [
+    {
+     "q": "If you ___ hard, you will pass.",
+     "options": [
+      "study",
+      "will study",
+      "studied",
+      "had studied"
+     ],
+     "answer": 0,
+     "why": "الشرطية الأولى: مضارع بسيط بعد ⁦if⁩."
+    },
+    {
+     "q": "If I ___ the answer, I would tell you.",
+     "options": [
+      "know",
+      "knew",
+      "have known",
+      "will know"
+     ],
+     "answer": 1,
+     "why": "افتراض في الحاضر، فالشرطية الثانية."
+    },
+    {
+     "q": "If he had left earlier, he ___ the bus.",
+     "options": [
+      "will catch",
+      "would catch",
+      "would have caught",
+      "caught"
+     ],
+     "answer": 2,
+     "why": "الشرطية الثالثة عن ماضٍ لم يقع."
+    },
+    {
+     "q": "I will email you as soon as I ___ the file.",
+     "options": [
+      "will get",
+      "get",
+      "got",
+      "would get"
+     ],
+     "answer": 1,
+     "why": "مضارع بسيط بعد أدوات الزمن."
+    }
+   ]
+  },
+  {
+   "title": "المبني للمجهول وأنماط الأفعال والأفعال المركبة",
+   "html": "<h4>المبني للمجهول</h4><p><b>⁦be +⁩ التصريف الثالث</b>، والزمن يظهر في ⁦be⁩. يُستعمل حين يكون الفعل أهم من فاعله أو يكون الفاعل مجهولًا، ولذلك يكثر في وصف الطرائق العلمية.</p><div class='ex'><p class='ltr'>⁦They clean the lab daily. → The lab is cleaned daily⁩.</p><p class='ltr'>⁦We heated the solution. → The solution was heated⁩.</p><p class='ltr'>⁦They have published the results. → The results have been published⁩.</p><p class='ltr'>⁦They will build a bridge. → A bridge will be built⁩.</p><p class='ltr'>⁦You must wear gloves. → Gloves must be worn⁩.</p></div> <p>خطوات التحويل: المفعول يصير فاعلًا، ثم ⁦be⁩ بزمن الفعل الأصلي، ثم التصريف الثالث، ثم <b>⁦by⁩</b> مع الفاعل إن كان ذكره مفيدًا. والفعل اللازم لا يُبنى للمجهول: لا يقال ⁦was happened⁩.</p> <h4>أنماط الأفعال</h4><ul><li>يتبعها <b>⁦to +⁩ فعل</b>: ⁦want, decide, plan, hope, agree, need, learn⁩.</li><li>يتبعها <b>⁦ing⁩</b>: ⁦enjoy, avoid, finish, suggest, consider, keep⁩، وكل حرف جر: <b>⁦interested in learning⁩</b>.</li><li>يتبعها الاثنان بمعنيين: <b>⁦stop, remember, try⁩</b>.</li><li><b>⁦make / let⁩</b> + مفعول + فعل بلا ⁦to: The manager let us leave⁩.</li></ul><div class='ex'><p class='ltr'>⁦He stopped smoking.⁩ (ترك التدخين)</p><p class='ltr'>⁦He stopped to smoke.⁩ (توقف ليدخن)</p><p class='ltr'>⁦I look forward to hearing from you⁩.</p></div> <h4>الأفعال المركبة</h4><p>فعل مع أداة يتغير بها المعنى، ولا يُفهم من جزأيه: <b>⁦carry out⁩</b> يُجري، <b>⁦find out⁩</b> يكتشف، <b>⁦give up⁩</b> يترك، <b>⁦look after⁩</b> يعتني بـ، <b>⁦turn down⁩</b> يرفض، <b>⁦put off⁩</b> يؤجل، <b>⁦set up⁩</b> يؤسس. وفي الكتابة الرسمية يُفضَّل الفعل المفرد: ⁦conduct⁩ بدل ⁦carry out⁩.</p>",
+   "questions": [
+    {
+     "q": "The samples ___ at 4°C last night.",
+     "options": [
+      "stored",
+      "were stored",
+      "are store",
+      "was stored"
+     ],
+     "answer": 1,
+     "why": "ماضٍ مبني للمجهول، والفاعل جمع."
+    },
+    {
+     "q": "She avoided ___ the question.",
+     "options": [
+      "to answer",
+      "answer",
+      "answering",
+      "answered"
+     ],
+     "answer": 2,
+     "why": "⁦avoid⁩ يتبعها ⁦ing⁩."
+    },
+    {
+     "q": "'They put off the exam' means they:",
+     "options": [
+      "ألغوا الامتحان",
+      "أجّلوا الامتحان",
+      "أجروا الامتحان",
+      "صعّبوا الامتحان"
+     ],
+     "answer": 1,
+     "why": "⁦put off⁩ يؤجل."
+    },
+    {
+     "q": "Choose the correct passive: 'Someone has stolen my bag.'",
+     "options": [
+      "My bag has stolen.",
+      "My bag has been stolen.",
+      "My bag was being stole.",
+      "My bag is stolen by has."
+     ],
+     "answer": 1,
+     "why": "المضارع التام: ⁦has been +⁩ تصريف ثالث."
+    }
+   ]
+  },
+  {
+   "title": "الكتابة: الفقرة والمقالة والترقيم والرسالة الرسمية",
+   "html": "<h4>الفقرة</h4><p>فكرة واحدة، ولها ثلاثة أجزاء: <b>جملة موضوع</b> تعلن الفكرة، و<b>جمل داعمة</b> تشرح أو تمثّل أو تبرهن، و<b>جملة ختام</b>. وإذا وجدت جملة لا تخدم الفكرة فاحذفها أو انقلها.</p><div class='ex'><p class='ltr'>⁦Regular sleep improves students' performance. First, memory is strengthened during sleep. Second, tired students lose focus quickly. Therefore, students should protect their sleep, especially before exams⁩.</p></div> <h4>المقالة</h4><ul><li><b>المقدمة</b> تنتقل من العام إلى الخاص وتنتهي بأطروحة <span class='m'>thesis statement</span>.</li><li><b>المتن</b> فقرة لكل حجة.</li><li><b>الخاتمة</b> تجيب عن سؤال المقدمة ولا تضيف حجة جديدة.</li></ul> <h4>أدوات الربط بحسب وظيفتها</h4><ul><li>إضافة: ⁦moreover, in addition⁩.</li><li>تضاد: ⁦however, although, whereas⁩.</li><li>نتيجة: ⁦therefore, as a result⁩.</li><li>مثال: ⁦for example, such as⁩.</li><li>ترتيب: ⁦first, then, finally⁩.</li></ul> <p>و<b>⁦although⁩</b> تربط جملتين في جملة واحدة ولا تجتمع مع ⁦but⁩. و<b>⁦however⁩</b> تبدأ جملة جديدة بعدها فاصلة.</p> <h4>الترقيم</h4><ul><li>النقطة تنهي الجملة. وربط جملتين تامتين بفاصلة وحدها خطأ يسمى ⁦comma splice⁩.</li><li>الفاصلة قبل ⁦and⁩ و ⁦but⁩ حين تربطان جملتين تامتين، وبين عناصر القائمة.</li><li>الفاصلة المنقوطة بين جملتين متصلتي المعنى.</li><li>الحرف الكبير في أول الجملة، والأعلام، والأيام والشهور، واللغات والجنسيات: ⁦English, Iraqi⁩.</li></ul> <h4>الرسالة الرسمية</h4><div class='ex'><p class='ltr'>⁦Subject: Request for an extension – Report 2⁩</p><p class='ltr'>⁦Dear Dr. Hassan,⁩</p><p class='ltr'>⁦I am a second-year student in the Networks Department. I am writing to request a two-day extension for Report 2 because I was ill this week. I have attached the medical note⁩.</p><p class='ltr'>⁦Thank you for your consideration⁩.</p><p class='ltr'>⁦Yours sincerely,⁩</p><p class='ltr'>⁦Ali Kareem⁩</p></div> <p>العنوان محدد، والطلب في السطر الأول أو الثاني، وسببه بعده. و<b>⁦Yours sincerely⁩</b> مع الاسم المعروف، و<b>⁦Yours faithfully⁩</b> مع ⁦Dear Sir or Madam⁩.</p>",
+   "questions": [
+    {
+     "q": "The sentence that states the main idea of a paragraph is the:",
+     "options": [
+      "supporting sentence",
+      "topic sentence",
+      "example",
+      "transition"
+     ],
+     "answer": 1,
+     "why": "جملة الموضوع."
+    },
+    {
+     "q": "Which sentence is punctuated correctly?",
+     "options": [
+      "It was late, we went home.",
+      "It was late. We went home.",
+      "it was late we went home",
+      "It was late we, went home."
+     ],
+     "answer": 1,
+     "why": "الفاصلة وحدها لا تربط جملتين تامتين."
+    },
+    {
+     "q": "___ the sample was small, the results were clear.",
+     "options": [
+      "However",
+      "Although",
+      "Therefore",
+      "But"
+     ],
+     "answer": 1,
+     "why": "تربط جملتين متضادتين في جملة واحدة."
+    },
+    {
+     "q": "The best email subject line:",
+     "options": [
+      "Hello",
+      "Important!!!",
+      "Request for lab access – Group B",
+      "(no subject)"
+     ],
+     "answer": 2,
+     "why": "محدد ويخبر بالمطلوب."
+    }
+   ]
+  },
+  {
+   "title": "القراءة الأكاديمية وبناء المفردات",
+   "html": "<h4>ثلاث قراءات للنص الواحد</h4><ol><li><b>المسح السريع</b> ⁦skimming⁩: العنوان، والعناوين الفرعية، وأول جملة من كل فقرة. الغاية: عمّ يتحدث النص؟</li><li><b>البحث المحدد</b> ⁦scanning⁩: تمر العين على النص لالتقاط رقم أو اسم أو تاريخ.</li><li><b>القراءة المتأنية</b>: للفقرة التي تجيب عن سؤالك.</li></ol> <p>في الامتحان اقرأ الأسئلة قبل النص، فتعرف ما تبحث عنه.</p> <h4>تخمين معنى الكلمة</h4><ul><li><b>من السياق:</b> بعد ⁦or⁩ أو ⁦which means⁩ أو بين قوسين غالبًا تفسير. وبعد ⁦however⁩ أو ⁦unlike⁩ معنى مضاد.</li><li><b>من أجزائها:</b> البادئة تغير المعنى، واللاحقة تحدد نوع الكلمة.</li></ul><div class='ex'><p class='ltr'>The material is brittle; it breaks easily when dropped. (brittle: هش، والتفسير بعد الفاصلة)</p></div> <h4>بوادئ ولواحق كثيرة الورود</h4><ul><li>النفي: <b>⁦un-, in-, im-, dis-, non-⁩</b> ⁦(unstable, incorrect, impossible)⁩.</li><li><b>⁦re-⁩</b> إعادة، <b>⁦pre-⁩</b> قبل، <b>⁦sub-⁩</b> تحت، <b>⁦inter-⁩</b> بين، <b>⁦micro-⁩</b> دقيق.</li><li>أسماء: <b>⁦-tion, -ment, -ness, -ity⁩</b>. صفات: <b>⁦-ful, -less, -able, -ous, -al⁩</b>. أفعال: <b>⁦-ize, -ify⁩</b>. ظروف: <b>⁦-ly⁩</b>.</li></ul> <p>من جذر واحد نبني عائلة: <b>⁦analyse, analysis, analyst, analytical, analytically⁩</b>. وحفظ العائلة أنفع من حفظ خمس كلمات متفرقة.</p> <h4>المترادف والمتضاد</h4><p>قلّما يتطابق مترادفان: <b>⁦big problem⁩</b> و<b>⁦large number⁩</b>، ولا يقال ⁦large problem⁩ عادة. لذلك احفظ الكلمة مع ما يصاحبها: <b>⁦make a decision, do research, take a measurement, conduct an experiment⁩</b>.</p> <h4>قراءة البحث العلمي</h4><p>ابدأ بالملخص، ثم الخاتمة، ثم الأشكال وعناوينها، ثم المقدمة، واترك الطرائق إلى أن تحتاجها. واسأل: ما السؤال؟ وماذا فعلوا؟ وماذا وجدوا؟ وما الحدود التي ذكروها؟</p> <h4>كيف تثبت المفردات</h4><p>عشر كلمات في اليوم مع جملة لكل منها، ومراجعة بعد يوم ثم ثلاثة أيام ثم أسبوع. والتذكر من الذاكرة قبل النظر أثبت من إعادة القراءة.</p>",
+   "questions": [
+    {
+     "q": "Reading quickly to find a date in a text is called:",
+     "options": [
+      "skimming",
+      "scanning",
+      "summarising",
+      "guessing"
+     ],
+     "answer": 1,
+     "why": "بحث عن معلومة محددة."
+    },
+    {
+     "q": "The prefix in 'preheat' means:",
+     "options": [
+      "بعد",
+      "ضد",
+      "قبل",
+      "إعادة"
+     ],
+     "answer": 2,
+     "why": "⁦preheat⁩: يسخّن مسبقًا."
+    },
+    {
+     "q": "The noun form of 'develop' is:",
+     "options": [
+      "developing",
+      "developer only",
+      "development",
+      "developed"
+     ],
+     "answer": 2,
+     "why": "اللاحقة ⁦-ment⁩ تكوّن الاسم."
+    },
+    {
+     "q": "Choose the natural collocation:",
+     "options": [
+      "do a decision",
+      "make a decision",
+      "take decisioning",
+      "create decision"
+     ],
+     "answer": 1,
+     "why": "make a decision."
+    }
+   ]
+  },
+  {
+   "title": "مصطلحات الإدارة والمحاسبة",
+   "html": "<p>هذه المحاضرة لأقسام الإدارة والاقتصاد والمحاسبة: المصطلح ومعناه، ثم جمل تستعمله كما يرد في الكتب.</p> <h4>الإدارة</h4><ul><li><b>⁦Planning⁩</b> التخطيط: تحديد الأهداف وطريقة بلوغها.</li><li><b>⁦Organizing⁩</b> التنظيم: توزيع المهام والصلاحيات والموارد.</li><li><b>⁦Leading⁩</b> القيادة: توجيه العاملين وتحفيزهم.</li><li><b>⁦Controlling⁩</b> الرقابة: مقارنة الأداء بالخطة وتصحيح الانحراف.</li><li><b>⁦Stakeholder⁩</b> صاحب مصلحة، و<b>⁦shareholder⁩</b> حامل أسهم. كل حامل أسهم صاحب مصلحة، والعكس لا يلزم.</li><li><b>⁦Efficiency⁩</b> الكفاءة: أقل موارد لناتج معين. و<b>⁦effectiveness⁩</b> الفاعلية: بلوغ الهدف.</li></ul> <h4>المحاسبة</h4><ul><li><b>⁦Asset⁩</b> أصل: ما تملكه المنشأة وله منفعة مستقبلية.</li><li><b>⁦Liability⁩</b> التزام: ما عليها لغيرها.</li><li><b>⁦Equity⁩</b> حقوق الملكية: ما يبقى لأصحابها.</li><li><b>⁦Revenue⁩</b> إيراد، و<b>⁦expense⁩</b> مصروف، و<b>⁦profit⁩</b> ربح، و<b>⁦loss⁩</b> خسارة.</li><li><b>⁦Debit⁩</b> مدين، و<b>⁦credit⁩</b> دائن.</li><li><b>⁦Journal entry⁩</b> قيد اليومية، و<b>⁦ledger⁩</b> دفتر الأستاذ، و<b>⁦trial balance⁩</b> ميزان المراجعة.</li><li><b>⁦Balance sheet⁩</b> الميزانية العمومية: وضع المنشأة في تاريخ محدد. و<b>⁦income statement⁩</b> كشف الدخل: أداؤها خلال مدة.</li></ul> <div class='eq'>Assets = Liabilities + Equity</div> <h4>مبادئ محاسبية</h4><ul><li><b>⁦Going concern⁩</b> الاستمرارية: تُعد القوائم على أن المنشأة مستمرة.</li><li><b>⁦Accrual basis⁩</b> أساس الاستحقاق: يُسجَّل الإيراد حين يُكتسب والمصروف حين يُتحمل، بصرف النظر عن وقت القبض والدفع.</li><li><b>⁦Consistency⁩</b> الثبات: تُتبع الطريقة نفسها من مدة إلى أخرى.</li><li><b>⁦Prudence⁩</b> الحيطة: لا تُبالَغ الأصول والأرباح.</li></ul><div class='ex'><p class='ltr'>⁦The company recorded revenue of 40 million dinars this quarter⁩.</p><p class='ltr'>⁦Total assets equal total liabilities plus equity⁩.</p><p class='ltr'>⁦Gross profit = Net sales − Cost of goods sold⁩.</p></div> <div class='ex'><b>تطبيق:</b> منشأة أصولها 90 مليون دينار والتزاماتها 35 مليونًا. حقوق الملكية: <span class='m'>90 − 35 = 55</span> مليونًا. ونكتبها: ⁦The owners' equity is 55 million dinars⁩.</div>",
+   "questions": [
+    {
+     "q": "If assets are 120 and liabilities are 50, equity is:",
+     "options": [
+      "170",
+      "70",
+      "50",
+      "60"
+     ],
+     "answer": 1,
+     "why": "120 − 50 = 70."
+    },
+    {
+     "q": "The statement that shows performance over a period is the:",
+     "options": [
+      "balance sheet",
+      "income statement",
+      "ledger",
+      "trial balance"
+     ],
+     "answer": 1,
+     "why": "الميزانية العمومية لتاريخ محدد، وكشف الدخل لمدة."
+    },
+    {
+     "q": "'Liability' means:",
+     "options": [
+      "أصل",
+      "التزام",
+      "إيراد",
+      "رأس مال"
+     ],
+     "answer": 1,
+     "why": "ما على المنشأة لغيرها."
+    },
+    {
+     "q": "Comparing performance with the plan and correcting deviations is:",
+     "options": [
+      "planning",
+      "organizing",
+      "leading",
+      "controlling"
+     ],
+     "answer": 3,
+     "why": "وظيفة الرقابة."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Choose the adjective: She wrote a ___ essay.",
+   "options": [
+    "clearly",
+    "clear",
+    "clarity",
+    "clarify"
+   ],
+   "answer": 1,
+   "why": "الصفة تصف الاسم essay، وهي clear."
+  },
+  {
+   "q": "He ___ to the library every day.",
+   "options": [
+    "go",
+    "goes",
+    "going",
+    "gone"
+   ],
+   "answer": 1,
+   "why": "Present Simple مع he يُضاف إليه s/es."
+  },
+  {
+   "q": "Look! The professor ___ the results now.",
+   "options": [
+    "explains",
+    "explained",
+    "is explaining",
+    "has explain"
+   ],
+   "answer": 2,
+   "why": "now تدل على Present Continuous."
+  },
+  {
+   "q": "They ___ the exam last week.",
+   "options": [
+    "take",
+    "took",
+    "have taken",
+    "are taking"
+   ],
+   "answer": 1,
+   "why": "last week ماضٍ منتهٍ: Past Simple."
+  },
+  {
+   "q": "She ___ her thesis already.",
+   "options": [
+    "has submitted",
+    "submit",
+    "submitting",
+    "is submit"
+   ],
+   "answer": 0,
+   "why": "already مع Present Perfect."
+  },
+  {
+   "q": "The samples ___ in the lab.",
+   "options": [
+    "analyzed",
+    "were analyzed",
+    "was analyze",
+    "analyzing"
+   ],
+   "answer": 1,
+   "why": "مبني للمجهول بصيغة الماضي: were + التصريف الثالث."
+  }
+ ],
+ "terms": []
 }

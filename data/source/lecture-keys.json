@@ -359,9 +359,10 @@
    "header files",
    "input/output",
    "comments",
-   "structure",
    "introducing history",
-   "c++ environment"
+   "c++ environment",
+   "structure of a program",
+   "introduction to programming"
   ],
   [
    "compiler",
@@ -391,7 +392,8 @@
   [
    "if-else",
    "if, if-else",
-   "making decisions (if"
+   "making decisions (if",
+   "control structure"
   ],
   [
    "switch"
@@ -402,7 +404,9 @@
    "while",
    "do-while",
    "break",
-   "continue"
+   "continue",
+   "looping",
+   "for loop"
   ],
   [
    "arrays",
@@ -1889,14 +1893,12 @@
  "anatomy-physiology": [
   [
    "introduction to anatomy",
-   "body temperature",
    "مقدمة في المصطلحات",
    "مقدمة في علم التشريح",
    "الاوضاع التشريحية",
    "الاتجاهات التشريحية",
    "حجرات",
    "التقسيم المناطقي",
-   "الفسلجة البشرية",
    "المصطلحات التشريحية",
    "مستويات الجسم",
    "تجاويفه",
@@ -1970,61 +1972,130 @@
   ],
   [
    "endocrine",
-   "blood sugar",
    "الغدد الصم",
    "الغدد",
    "الهرمونات",
    "تنظيم الأيض",
-   "hormone"
+   "hormone",
+   "lab 13 blood sugar",
+   "self-monitoring of blood glucose",
+   "thyroid",
+   "adrenal",
+   "pituitary"
   ],
   [
    "cardiovascular",
    "the heart",
-   "blood",
+   "heart:",
+   "pericardium",
+   "electrocardiogram",
+   "ecg",
+   "blood pressure",
+   "pulse rate",
+   "circulat",
+   "blood vessels",
+   "large arteries",
+   "major arteries",
+   "الدوران",
+   "القلب",
+   "الأوعية الدموية",
+   "cardiac"
+  ],
+  [
+   "effect of exercise on blood pressure and respiratory rate"
+  ],
+  [
+   "digestive",
+   "digestion",
+   "stomach",
+   "small intestine",
+   "large intestine",
+   "الهظمي",
+   "الهضم",
+   "الهضمي",
+   "oesophag",
+   "esophag",
+   "liver",
+   "biliary",
+   "gastrointestinal",
+   "salivary",
+   "pancrea",
+   "gall",
+   "الهظم"
+  ],
+  [
+   "the blood",
+   "blood count",
    "coagulation",
+   "hemostasis",
+   "haemostasis",
    "hemoglobin",
+   "haemoglobin",
    "erythrocyte",
    "leucocyte",
    "platelets",
    "blood film",
    "blood group",
-   "complete blood count",
+   "blood smears",
+   "blood types",
+   "blood samples",
    "red blood cell",
-   "الدوران",
-   "القلب",
+   "white blood cells",
+   "blood cell",
    "الدم",
-   "الأوعية",
-   "الجهاز المناعي",
-   "المناعي",
-   "lymph",
-   "artery",
-   "vein"
+   "composition of blood",
+   "blood transfusion",
+   "blood"
   ],
   [
-   "respiratory",
-   "urinary",
-   "urea",
+   "respirat",
+   "ventilation",
+   "lung",
+   "hypoxia",
+   "carbon dioxide",
+   "alveol",
    "التنفسي",
+   "التنفس",
+   "larynx",
+   "trachea"
+  ],
+  [
+   "urinary",
+   "urine",
+   "renal physiology",
+   "renal function",
+   "renal process",
+   "renal system",
+   "kidney",
+   "urea",
    "البولي",
    "الكلى",
-   "الهظمي",
-   "الهضم",
-   "التجويف البطني",
-   "البطن",
-   "الحوض",
-   "الصدر",
-   "التناسلي",
+   "nephron"
+  ],
+  [
+   "temperature",
+   "body heat",
+   "heat loss"
+  ],
+  [
+   "lymphatic",
+   "lymph gland",
+   "lymph node",
+   "lymphoid",
+   "lymph drainage of head and neck",
+   "immune",
+   "immunity",
+   "المناعي",
    "المناعة",
-   "أعضاء التنفس",
-   "التنفس",
-   "الهظم",
-   "الكلية",
-   "digest",
-   "kidney",
-   "reproductive",
-   "larynx",
-   "stomach",
-   "liver"
+   "اللمف"
+  ],
+  [
+   "reproduct",
+   "التناسلي",
+   "menstrual",
+   "testis",
+   "ovary",
+   "pregnan"
   ]
  ],
  "em-fields": [
@@ -2394,12 +2465,11 @@
    "naoh",
    "vinegar",
    "الأحماض والقواعد",
-   "الحامض",
-   "القاعدة",
    "المحاليل المنظمة",
-   "acid",
-   "base",
-   "buffer"
+   "acid, base",
+   "strong base",
+   "buffer",
+   "acid-base"
   ],
   [
    "chloride",
@@ -3877,133 +3947,364 @@
    "computer ports",
    "desktop components",
    "keyboard",
-   "windows",
-   "control panal",
    "introduction to computer",
+   "introduction about computer",
    "hardware",
+   "motherboard",
    "مكونات الحاسوب",
-   "مقدمة في الحاسوب"
+   "مكونات جهاز الحاسوب",
+   "مقدمة في الحاسوب",
+   "central process unit",
+   "cpu",
+   "computer fundamentals",
+   "computing concepts",
+   "i/o units"
   ],
   [
    "software types",
-   "files and folders",
-   "uninstall programs",
-   "central process unit",
-   "storage",
-   "ssps",
-   "spss",
-   "software",
+   "computer software",
+   "system software",
+   "application software",
+   "introduction to computer software",
    "نظام التشغيل",
-   "windows",
-   "visual basic",
-   "البرمجيات"
+   "البرمجيات",
+   "operating system",
+   "operation system",
+   "واجهة المستخدم",
+   "linux"
   ],
   [
    "computer networks",
    "الانترنت",
    "البريد الالكتروني",
-   "network",
-   "الشبكات",
    "الإنترنت",
    "internet",
-   "email"
+   "email",
+   "e-mail",
+   "web browsers",
+   "networks",
+   "cloud computing",
+   "emerging technologies"
   ],
   [
    "اخالقيات الحاسوب",
    "أمن المعلومات",
    "security",
+   "cybersecurity",
    "virus",
-   "الفيروسات"
+   "الفيروسات",
+   "malware",
+   "phishing",
+   "data protection"
   ],
   [
+   "starting ms word",
+   "introduction to microsoft word",
+   "introduction about microsoft word",
+   "formatting text",
+   "formatting paragraphs",
+   "introduction to microsoft office",
    "microsoft office",
    "word, excel",
-   "ms word",
-   "ms powerpoint",
-   "ms excel",
-   "templates",
-   "formulas",
-   "charts",
-   "presentation",
-   "page layout",
-   "tables",
-   "formatting",
-   "data sharing",
-   "excel",
-   "power point",
-   "pictures",
-   "writing and formatting",
-   "data",
-   "microsoft word",
-   "access",
-   "power point",
-   "اكسل",
-   "word",
-   "powerpoint",
-   "الإدراج",
-   "insert",
-   "الدوال",
-   "review and view",
-   "المراجعة والعرض",
-   "تخطيط الصفحة",
+   "office programs",
    "developer",
    "المطور",
-   "office"
+   "creating and saving documents",
+   "spell check",
+   "review and view",
+   "المراجعة والعرض",
+   "editing, saving, and opening word"
+  ],
+  [
+   "windows",
+   "control panal",
+   "command prompt",
+   "taskbar",
+   "start menu",
+   "قائمة البدايه",
+   "نوافذ",
+   "user accounts",
+   "startup applications",
+   "settings"
+  ],
+  [
+   "troubleshooting",
+   "diagnostic"
+  ],
+  [
+   "files and folders",
+   "file explorer",
+   "storage devices",
+   "file system",
+   "disk management",
+   "disk partitioning",
+   "cloud storage",
+   "google drive",
+   "ntfs",
+   "ssd",
+   "uninstall programs",
+   "storage mechanisms",
+   "file management",
+   "usb storage"
+  ],
+  [
+   "word processing",
+   "microsoft word",
+   "google docs",
+   "adding tables",
+   "graphic elements",
+   "page layout",
+   "تخطيط الصفحة",
+   "long documents",
+   "word:",
+   "templates",
+   "headers, footers",
+   "captions",
+   "equation editor",
+   "تبويب الإدراج",
+   "insert",
+   "writing and formatting",
+   "academic research papers",
+   "pdf applications",
+   "tables, pictures",
+   "pictures and graphics",
+   "inserting tables",
+   "word documents with tables",
+   "document formatting"
+  ],
+  [
+   "excel",
+   "اكسل",
+   "formulas and functions",
+   "basic formulas",
+   "worksheet",
+   "work book",
+   "sum, average",
+   "google sheets",
+   "charts and graphics",
+   "الدوال",
+   "الدوال الشرطية",
+   "الدوال المنطقية",
+   "spreadsheet",
+   "spread sheet",
+   "relative and absolute",
+   "data entry",
+   "charts"
+  ],
+  [
+   "pivot table",
+   "pivot charts",
+   "xlookup",
+   "vlookup",
+   "lookup & reference",
+   "data validation",
+   "goal seek",
+   "scenario manager",
+   "advanced excel",
+   "financial modeling",
+   "dashboards",
+   "conditional formatting",
+   "advanced microsoft excel",
+   "advanced google sheets",
+   "data integrity",
+   "advanced logical",
+   "sorting and filtering",
+   "data summarization"
+  ],
+  [
+   "powerpoint",
+   "power point",
+   "presentation software",
+   "presentation slides",
+   "google slides",
+   "presentation features",
+   "presentations",
+   "speaker notes",
+   "presentation skills",
+   "resentation software",
+   "slide presentation"
+  ],
+  [
+   "microsoft access",
+   "ms access",
+   "creating data tables",
+   "querying the database",
+   "designing forms",
+   "التطبيقaccess"
+  ],
+  [
+   "artificial intelligence",
+   "ai and society",
+   "future of ai",
+   "ai models",
+   "ai tools",
+   "machine learning",
+   "deep learning",
+   "neural networks",
+   "الذكاء الاصطناعي",
+   "the future of ai",
+   "the future of al:",
+   "applications of ai",
+   "ai applications",
+   "rule-based",
+   "ai approaches",
+   "introduction to ai"
+  ],
+  [
+   "network configuration",
+   "network troubleshooting",
+   "setting up a basic network",
+   "local area network u",
+   "ip addresses",
+   "dhcp",
+   "network devices",
+   "basic network configurat",
+   "network identification",
+   "connectivity checks",
+   "using ping",
+   "ipconfig"
   ]
  ],
  "english": [
   [
-   "possessive",
-   "adverb",
-   "there is",
-   "some and any",
-   "count and un count",
-   "can/can",
    "parts of speech",
-   "noun",
+   "class of parts",
+   "word formation"
+  ],
+  [
+   "types of tenses",
+   "tenses",
+   "verbs with its past",
+   "verbs with apst",
+   "past and past participle",
+   "unit 3: verbs",
+   "regular and irregular",
+   "irregular verbs"
+  ],
+  [
+   "scientific writing",
+   "basic grammar and sentence structure"
+  ],
+  [
+   "countable",
+   "count and un count",
+   "plurals",
+   "quantity",
+   "quantifiers",
+   "some and any",
+   "unit 1: nouns",
+   "how much",
+   "how many"
+  ],
+  [
+   "article",
    "pronoun",
+   "possessive",
+   "this and that",
+   "this/that",
+   "our/their",
+   "me/him/us/them",
+   "verb to have"
+  ],
+  [
+   "question words",
+   "asking questions",
+   "negative",
+   "interrogative",
+   "questions & negatives",
+   "verb to be",
+   "verb to do",
+   "was/were",
+   "was/ were",
+   "were born",
+   "auxiliary verbs (be"
+  ],
+  [
+   "modal",
+   "can/can",
+   "can, can't",
+   "should",
+   "must",
+   "would like",
+   "might",
+   "asking for permission",
+   "short answers",
+   "modal verb"
+  ],
+  [
    "adjective",
+   "adverb",
+   "comparative",
+   "superlative",
    "preposition",
-   "article"
+   "there is",
+   "there are",
+   "directions",
+   "dirction",
+   "spatial relationships"
   ],
   [
    "present simple",
-   "past simple",
    "present continuous",
-   "future plan",
-   "present perfect",
-   "was/were",
-   "tense",
-   "verb",
-   "modal",
-   "passive",
-   "conditional"
+   "simple present",
+   "present continues",
+   "present continous",
+   "adverb of frequency"
   ],
   [
-   "reading texts",
-   "speaking",
-   "vocabulary",
-   "writing pattern",
-   "basic english terms",
-   "terms in management",
-   "terms in accounting",
-   "readings",
-   "accounting definition",
-   "accounting as position",
-   "accounting concept",
-   "accounting theory",
-   "accounting princip",
-   "المصتلحات",
-   "قراءات",
-   "تعريف المحاسبة",
-   "المحاسبة كمهنة",
-   "مفهوم المحاسبة",
-   "الفروض والمبادئ",
+   "past simple",
+   "simple past",
+   "past continuous",
+   "past perfect",
+   "past tenses"
+  ],
+  [
+   "present perfect",
+   "for and since"
+  ],
+  [
+   "future",
+   "going to",
+   "conditional",
+   "conational",
+   "simple future",
+   "future continuous",
+   "future plan"
+  ],
+  [
+   "passive",
+   "verb patterns",
+   "phrasal verb",
+   "infinitive"
+  ],
+  [
    "writing",
-   "essay",
+   "composition",
+   "punctuation",
    "paragraph",
+   "essay",
+   "correspondence",
+   "letters",
+   "research proposals"
+  ],
+  [
    "reading",
-   "listening"
+   "vocab",
+   "research papers",
+   "reading comprehension",
+   "synonyms",
+   "medical terms",
+   "قراءات في"
+  ],
+  [
+   "accounting",
+   "management",
+   "trading account",
+   "profit and loss",
+   "المحاسبة",
+   "المحاسب",
+   "الإدارية",
+   "المتاجرة"
   ]
  ],
  "medical-bacteriology": [
@@ -4012,14 +4313,16 @@
    "structure and function",
    "bacterial component",
    "فسفة الاحياء",
-   "microbiology",
-   "introduction",
    "البكتريا",
    "تصنيف الأحياء المجهرية",
    "بنية البكتيريا",
    "صبغة غرام",
    "bacteria structure",
-   "gram stain"
+   "gram stain",
+   "introduction to microbiology",
+   "history of microbiology",
+   "microbiology laboratory",
+   "classification , structure"
   ],
   [
    "sterilization",
@@ -4089,7 +4392,8 @@
    "السل",
    "bacillus",
    "clostridium",
-   "mycobacter"
+   "mycobacter",
+   "bacilli"
   ],
   [
    "neisseria",
@@ -4330,8 +4634,8 @@
    "basic tissue",
    "epithelial",
    "connective",
-   "cartilage",
-   "bone"
+   "bone formation",
+   "tissue"
   ],
   [
    "الدم",
@@ -4345,8 +4649,10 @@
    "العضلي",
    "العصبية",
    "العصبي",
-   "muscle",
-   "nerv"
+   "muscle tissue",
+   "muscular tissue",
+   "nervous",
+   "nerve fiber"
   ],
   [
    "الدوران",
@@ -4597,8 +4903,8 @@
  ],
  "medical-parasitology": [
   [
-   "الطفيليات الطبية",
-   "علم الطفيليات"
+   "introduction to paras",
+   "تشخيص الطفيليات"
   ],
   [
    "الحيوانات البدائية",
@@ -4631,32 +4937,111 @@
   [
    "مفهوم حقوق الانسان",
    "تعريف الحق",
-   "الحق و الحرية",
-   "مراحل تطور حقوق",
-   "حقوق الانسان",
-   "المواثيق",
-   "ضمانات",
-   "Civil and political rights",
-   "Women's and children's rights"
+   "بحقوق الانسان",
+   "الترابط",
+   "اصناف حقوق",
+   "مقدمة عن حقوق الانسان",
+   "جوهر الكرامة"
   ],
   [
-   "Types of human rights"
+   "Types of human rights",
+   "اجيال",
+   "حقوق الانسان الحديثة",
+   "الحق في التنمية",
+   "الاقتصادية والاجتماعية والثقافية",
+   "Civil and political rights"
   ],
   [
    "between Sharia and law",
-   "across religions"
+   "across religions",
+   "في الاسلام",
+   "في الإسلام"
   ],
   [
-   "Universal Declaration of Human Rights"
+   "Universal Declaration of Human Rights",
+   "الشرعة الدولية",
+   "الشرعية الدولية",
+   "المواثيق الدولية",
+   "الاعلان العالمي",
+   "الاع،ن العالمي"
   ],
-  [],
   [
-   "الديمقراطية",
-   "الديمقراطي",
+   "دستور",
+   "الدستور"
+  ],
+  [
+   "مفهوم الديمقراطية",
+   "تعريف الديمقراطية",
+   "صور الديمقراطية",
+   "الديمقراطية المباشرة",
    "الاستفتاء",
+   "الديمقراط",
    "democracy",
-   "democratic",
-   "Majority-rule"
+   "democratic"
+  ],
+  [
+   "مراحل تطور حقوق",
+   "وادي الرافدين",
+   "التطور التاريخي لحقوق",
+   "مصادر حقوق",
+   "المصدر الوطني",
+   "المصدر الدولي",
+   "الحق و الحرية",
+   "والحريات العامة",
+   "الحريات العامة",
+   "history of human rights"
+  ],
+  [
+   "ضمانات",
+   "الضمانات",
+   "الاليات الوطنية",
+   "واليات الوطنية",
+   "والأجرات الوطنية",
+   "الصعيد الوطني",
+   "المفوضية",
+   "ازدواجية القضا",
+   "القضائية"
+  ],
+  [
+   "الحماية الدولية",
+   "الصعيد الدولي",
+   "الاستعراض الدوري",
+   "مجلس حقوق الانسان",
+   "المواثيق الاقليمية",
+   "التحديات التي تواجه",
+   "المسائلة",
+   "المساءلة"
+  ],
+  [
+   "Women's and children's rights",
+   "المرأه",
+   "المرة والطفل",
+   "المرأة",
+   "الاقليات",
+   "ذوي الاعاقة",
+   "الحقوق الخاصة أو الفئوية",
+   "الطفل"
+  ],
+  [
+   "القانون الدولي الانساني",
+   "الانتهاكات",
+   "انتهاك",
+   "النزاعات",
+   "النزعات",
+   "الابادة"
+  ],
+  [
+   "المقارنة",
+   "النظم الديمقراطية",
+   "العالمية والخصوصية",
+   "الاعلام والديمقراط",
+   "الانتخاب",
+   "election",
+   "Majority-rule",
+   "conditions, foundations",
+   "pillars of democracy",
+   "public freedo",
+   "شروط الديمقراط"
   ]
  ],
  "intermediate-accounting": [
@@ -4900,18 +5285,14 @@
    "همزة"
   ],
   [
-   "التاء"
+   "التاء",
+   "التا المربوطة"
   ],
   [
    "العدد"
   ],
   [
-   "الترقيم",
-   "قواعد كتابة",
-   "الاخطا",
-   "النح",
-   "الجملة",
-   "التراكيب"
+   "الترقيم"
   ]
  ],
  "plant-botany-anatomy": [

@@ -1425,7 +1425,7 @@
 "x": "14ecca52db28",
 "L": [
 "computer",
-0
+1
 ]
 },
 {
@@ -1433,7 +1433,11 @@
 "t": "Perform basic Linux administration tasks using graphical interfaces and command-line tools.",
 "k": "practical",
 "id": "13d4c390ca95",
-"x": "4ab4e1587d46"
+"x": "4ab4e1587d46",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "3",
@@ -1454,7 +1458,7 @@
 "x": "83cc2c02b1e0",
 "L": [
 "computer",
-2
+14
 ]
 },
 {
@@ -1462,7 +1466,11 @@
 "t": "Understanding CPU Architecture, Processing Cores, Cache Memory, and System Performance",
 "k": "theoretical",
 "id": "db3a9f4b60b1",
-"x": "a33a48dc6926"
+"x": "a33a48dc6926",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "5",
@@ -1483,7 +1491,7 @@
 "x": "018f9a0aea96",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -1498,7 +1506,11 @@
 "t": "Understand artificial intelligence principles and implement introductory machine learning applications.",
 "k": "practical",
 "id": "2fbe4ece63d9",
-"x": "a96381dc06d1"
+"x": "a96381dc06d1",
+"L": [
+"computer",
+13
+]
 },
 {
 "w": "7",
@@ -1508,7 +1520,7 @@
 "x": "117fa3fb3e84",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -1526,7 +1538,7 @@
 "x": "b3cf13869ff2",
 "L": [
 "computer",
-4
+5
 ]
 },
 {
@@ -1534,7 +1546,11 @@
 "t": "Introduction to Operating Systems: Architecture, Kernel, System Calls, and Core Functions",
 "k": "theoretical",
 "id": "77ea2742c331",
-"x": "d2301bb99e51"
+"x": "d2301bb99e51",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "9",
@@ -1544,7 +1560,7 @@
 "x": "c4e3b8c2cfa5",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -1555,7 +1571,7 @@
 "x": "76c0c6258830",
 "L": [
 "computer",
-0
+1
 ]
 },
 {
@@ -1566,7 +1582,7 @@
 "x": "0d23294af537",
 "L": [
 "computer",
-4
+7
 ]
 },
 {
@@ -1577,7 +1593,7 @@
 "x": "65d2df2bb58e",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -1588,7 +1604,7 @@
 "x": "a443ec047082",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -1599,7 +1615,7 @@
 "x": "348b88e7f130",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -1607,28 +1623,44 @@
 "t": "Introduction to Linux: Installing Ubuntu, Exploring the Desktop, and Understanding Linux Architecture",
 "k": "theoretical",
 "id": "31f377767a61",
-"x": "494d303b53ed"
+"x": "494d303b53ed",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "12",
 "t": "Installing Ubuntu Linux in a Virtual Machine",
 "k": "practical",
 "id": "8bb6d88c0193",
-"x": "0127cdfe97ff"
+"x": "0127cdfe97ff",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "13",
 "t": "Linux Terminal: Basic Commands, Directory Navigation, File Operations, and Permissions",
 "k": "theoretical",
 "id": "4b6703a71af8",
-"x": "7f770a623049"
+"x": "7f770a623049",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "13",
 "t": "Practicing Linux Terminal Commands: pwd, ls, cd, mkdir, cp, mv, rm, and cat",
 "k": "practical",
 "id": "7cdad2cd993b",
-"x": "828fb79aeeb1"
+"x": "828fb79aeeb1",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "14",
@@ -1646,7 +1678,11 @@
 "t": "Linux System Administration: Process Management, Package Installation, and System Monitoring",
 "k": "theoretical",
 "id": "def7ad98948f",
-"x": "3aa0e9859da8"
+"x": "3aa0e9859da8",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "15",
@@ -1656,7 +1692,7 @@
 "x": "495a69f9823d",
 "L": [
 "computer",
-0
+1
 ]
 },
 {
@@ -1674,7 +1710,7 @@
 "x": "25a58266e0e1",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -1685,7 +1721,7 @@
 "x": "1c7946e4afe0",
 "L": [
 "computer",
-2
+14
 ]
 },
 {
@@ -1693,7 +1729,11 @@
 "t": "Configuring IP Addresses, Subnet Masks, Default Gateways, and DNS Settings",
 "k": "practical",
 "id": "068f56958919",
-"x": "18b2d0925b1f"
+"x": "18b2d0925b1f",
+"L": [
+"computer",
+14
+]
 },
 {
 "w": "17",
@@ -1714,7 +1754,7 @@
 "x": "0e63ca483161",
 "L": [
 "computer",
-4
+10
 ]
 },
 {
@@ -1725,7 +1765,7 @@
 "x": "fe93d55b487e",
 "L": [
 "computer",
-2
+14
 ]
 },
 {
@@ -1736,7 +1776,7 @@
 "x": "21b31c05f0f1",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -1747,7 +1787,7 @@
 "x": "1669fc460945",
 "L": [
 "computer",
-2
+14
 ]
 },
 {
@@ -1755,7 +1795,11 @@
 "t": "Adding speaker notes, hyperlinks, action buttons and slide timings.",
 "k": "practical",
 "id": "110bcf063d6c",
-"x": "218e1f22345a"
+"x": "218e1f22345a",
+"L": [
+"computer",
+11
+]
 },
 {
 "w": "20",
@@ -1776,7 +1820,7 @@
 "x": "80a51136970d",
 "L": [
 "computer",
-3
+1
 ]
 },
 {
@@ -1795,14 +1839,22 @@
 "t": "Introduction to Artificial Intelligence: AI Concepts, Categories, Applications, and Intelligent Systems",
 "k": "theoretical",
 "id": "9093f56b68d2",
-"x": "f353c7d73be1"
+"x": "f353c7d73be1",
+"L": [
+"computer",
+13
+]
 },
 {
 "w": "24",
 "t": "Machine Learning Fundamentals: Supervised, Unsupervised, and Reinforcement Learning",
 "k": "theoretical",
 "id": "ed323b296cb4",
-"x": "8c5b2d57c36f"
+"x": "8c5b2d57c36f",
+"L": [
+"computer",
+13
+]
 },
 {
 "w": "25",
@@ -1812,7 +1864,7 @@
 "x": "fba1476a0fbe",
 "L": [
 "computer",
-2
+13
 ]
 },
 {
@@ -1820,11 +1872,7 @@
 "t": "Practical Introduction to Python for AI: Variables, Data Types, Conditions, and Loops",
 "k": "theoretical",
 "id": "18e26d3a0e78",
-"x": "6347a79dd373",
-"L": [
-"computer",
-4
-]
+"x": "6347a79dd373"
 },
 {
 "w": "27",
@@ -1841,7 +1889,7 @@
 "x": "7163a4c4aba0",
 "L": [
 "computer",
-4
+13
 ]
 },
 {
@@ -1849,7 +1897,11 @@
 "t": "Generative Artificial Intelligence: Large Language Models, AI Assistants, and Responsible AI Usage",
 "k": "theoretical",
 "id": "5e30688801b9",
-"x": "9f4828979967"
+"x": "9f4828979967",
+"L": [
+"computer",
+13
+]
 },
 {
 "w": "30",
@@ -1904,11 +1956,7 @@
 "t": "النحو العربي ( اقسام الكلام / المعرب والمبني )",
 "k": "theoretical",
 "id": "3192a8e1044a",
-"x": "3022b70e0231",
-"L": [
-"arabic",
-3
-]
+"x": "3022b70e0231"
 },
 {
 "w": "5",
@@ -2000,11 +2048,7 @@
 "t": "النحو العربي ( المعرفة والنكرة )",
 "k": "theoretical",
 "id": "c326d30f67a4",
-"x": "9d4c09d3e9b7",
-"L": [
-"arabic",
-3
-]
+"x": "9d4c09d3e9b7"
 },
 {
 "w": "19",
@@ -2067,11 +2111,7 @@
 "t": "الاخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "ccfa6558b87f",
-"x": "ebf57132f6a9",
-"L": [
-"arabic",
-3
-]
+"x": "ebf57132f6a9"
 },
 {
 "w": "28",
@@ -4139,7 +4179,7 @@
 "x": "11468a88243c",
 "L": [
 "computer",
-3
+2
 ]
 },
 {
@@ -4200,7 +4240,7 @@
 "x": "85858f79ff0c",
 "L": [
 "computer",
-0
+6
 ]
 },
 {
@@ -4208,7 +4248,11 @@
 "t": "Computer Troubleshooting (Cont.): Basic troubleshooting techniques and tools for diagnosing and resolving issues.",
 "k": "theoretical",
 "id": "40e07a3890f8",
-"x": "052717fcb1ae"
+"x": "052717fcb1ae",
+"L": [
+"computer",
+6
+]
 },
 {
 "w": "5",
@@ -4218,7 +4262,7 @@
 "x": "aa6c80c9595e",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -4226,7 +4270,11 @@
 "t": "Introduction to AI: Definition of AI, History of AI, AI Techniques and Approaches.",
 "k": "theoretical",
 "id": "a9aefa028b89",
-"x": "3a3eaa67d9ff"
+"x": "3a3eaa67d9ff",
+"L": [
+"computer",
+13
+]
 },
 {
 "w": "6",
@@ -4236,7 +4284,7 @@
 "x": "a366f7a2d05f",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -4247,7 +4295,7 @@
 "x": "360c4dd4c90e",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -4255,14 +4303,23 @@
 "t": "Central Processing Unit (CPU): Components and Functions",
 "k": "theoretical",
 "id": "c6f16712e13d",
-"x": "4e93d3e4b685"
+"x": "4e93d3e4b685",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "8",
 "t": "Computer Memory: RAM, ROM, Cache Memory, and Their Differences",
 "k": "theoretical",
 "id": "8ff75a883eb5",
-"x": "dca6cd644e93"
+"x": "dca6cd644e93",
+"L": [
+"computer",
+0
+],
+"m": "auto"
 },
 {
 "w": "8",
@@ -4272,7 +4329,7 @@
 "x": "8b7c0339d285",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -4294,7 +4351,7 @@
 "x": "63e31c9024a3",
 "L": [
 "computer",
-1
+7
 ]
 },
 {
@@ -4349,7 +4406,7 @@
 "x": "533107e273a5",
 "L": [
 "computer",
-0
+5
 ]
 },
 {
@@ -4360,7 +4417,7 @@
 "x": "9f01c91d6e8e",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -4368,7 +4425,11 @@
 "t": "Using Headers, Footers, Page Numbers, and Printing Options",
 "k": "practical",
 "id": "176f000a0579",
-"x": "b79e2008768f"
+"x": "b79e2008768f",
+"L": [
+"computer",
+8
+]
 },
 {
 "w": "13",
@@ -4424,7 +4485,7 @@
 "x": "e69f889bbe36",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -4435,7 +4496,7 @@
 "x": "82ef1eb805ea",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -4446,7 +4507,7 @@
 "x": "4d2f81691b43",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -4457,7 +4518,7 @@
 "x": "50645fd52c15",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -4468,7 +4529,7 @@
 "x": "a4d53f18336c",
 "L": [
 "computer",
-4
+8
 ]
 },
 {
@@ -4479,7 +4540,7 @@
 "x": "480b0cb19694",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -4490,7 +4551,7 @@
 "x": "baaa4688065d",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -4501,7 +4562,7 @@
 "x": "5b6354239f3c",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -4512,7 +4573,7 @@
 "x": "a7379bca2b04",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -4523,7 +4584,7 @@
 "x": "21103beed48a",
 "L": [
 "computer",
-4
+9
 ]
 },
 {
@@ -4534,7 +4595,7 @@
 "x": "c052fce5a9f7",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -4545,7 +4606,7 @@
 "x": "b438d4f5a918",
 "L": [
 "computer",
-4
+11
 ]
 },
 {
@@ -4597,7 +4658,11 @@
 "t": "Introduction to Artificial Intelligence: Concepts, Types, and Applications",
 "k": "theoretical",
 "id": "f828c183f0f2",
-"x": "c275d5a9550c"
+"x": "c275d5a9550c",
+"L": [
+"computer",
+13
+]
 },
 {
 "w": "29",

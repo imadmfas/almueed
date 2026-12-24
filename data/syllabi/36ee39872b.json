@@ -316,7 +316,7 @@
 "x": "000e2dcdd3ab",
 "L": [
 "english",
-1
+8
 ]
 },
 {
@@ -327,7 +327,7 @@
 "x": "114ed609dcd5",
 "L": [
 "english",
-0
+4
 ]
 },
 {
@@ -338,7 +338,7 @@
 "x": "6078462c5622",
 "L": [
 "english",
-0
+4
 ]
 },
 {
@@ -349,7 +349,7 @@
 "x": "61426e136aa2",
 "L": [
 "english",
-0
+4
 ]
 },
 {
@@ -360,7 +360,7 @@
 "x": "2a3a316356f2",
 "L": [
 "english",
-2
+3
 ]
 },
 {
@@ -371,7 +371,7 @@
 "x": "ab1e8e8d0edc",
 "L": [
 "english",
-1
+6
 ]
 },
 {
@@ -382,7 +382,7 @@
 "x": "a6e24ad2eaf1",
 "L": [
 "english",
-2
+5
 ]
 },
 {
@@ -393,7 +393,7 @@
 "x": "8333f60de896",
 "L": [
 "english",
-2
+5
 ]
 },
 {
@@ -404,7 +404,7 @@
 "x": "e23cd59a8bca",
 "L": [
 "english",
-2
+13
 ]
 },
 {
@@ -415,7 +415,7 @@
 "x": "4ca15e7fc65a",
 "L": [
 "english",
-2
+8
 ]
 },
 {
@@ -433,7 +433,7 @@
 "x": "61147ed1d6dc",
 "L": [
 "english",
-2
+9
 ]
 },
 {
@@ -441,7 +441,11 @@
 "t": "Simple past, revision",
 "k": "theoretical",
 "id": "a223c7b283a2",
-"x": "a7d9d095f770"
+"x": "a7d9d095f770",
+"L": [
+"english",
+9
+]
 }
 ],
 "lessons": [
@@ -1292,7 +1296,7 @@
 "x": "8022d5953ea2",
 "L": [
 "computer",
-2
+14
 ]
 },
 {
@@ -1321,7 +1325,7 @@
 "x": "d95ce5fca191",
 "L": [
 "computer",
-0
+6
 ]
 },
 {
@@ -1329,7 +1333,11 @@
 "t": "Introduction to AI - Exploring AI development environments (e.g., TensorFlow, PyTorch) - Basic programming exercises in AI (e.g., simple algorithms) - Discussion on the ethical considerations of AI",
 "k": "practical",
 "id": "4a4c893e03fe",
-"x": "eb0456764e50"
+"x": "eb0456764e50",
+"L": [
+"computer",
+13
+]
 },
 {
 "w": "6",
@@ -1343,7 +1351,11 @@
 "t": "Applications of AI - Case studies on AI applications in healthcare and finance - Developing a simple AI model for a specific application (e.g., predictive analysis) - Group discussions on marketing and advertising with AI",
 "k": "practical",
 "id": "4788ea69675f",
-"x": "48c3b5b16662"
+"x": "48c3b5b16662",
+"L": [
+"computer",
+13
+]
 },
 {
 "w": "8",
@@ -1353,7 +1365,7 @@
 "x": "c1047977a552",
 "L": [
 "computer",
-4
+13
 ]
 },
 {
@@ -1361,7 +1373,11 @@
 "t": "Ethical Challenges in AI - Debating ethical scenarios related to AI applications - Analyzing case studies of AI ethics violations - Discussing privacy issues and surveillance implications",
 "k": "practical",
 "id": "1ec0f7895b4b",
-"x": "7c429fd5cdf5"
+"x": "7c429fd5cdf5",
+"L": [
+"computer",
+13
+]
 },
 {
 "w": "10",
@@ -1371,7 +1387,7 @@
 "x": "dc64563c7bfe",
 "L": [
 "computer",
-4
+13
 ]
 },
 {
