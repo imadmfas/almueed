@@ -2159,42 +2159,66 @@
 "t": "سورة الحج من 1 5",
 "k": "theoretical",
 "id": "91c9bfe8c5c5",
-"x": "b9f3fda226df"
+"x": "b9f3fda226df",
+"L": [
+"arabic",
+20
+]
 },
 {
 "w": "2",
 "t": "الحديث النبوي الشريف خيركم من تعلم القرآن وعلمه",
 "k": "theoretical",
 "id": "d0fb42655e82",
-"x": "7b9551d6c6ff"
+"x": "7b9551d6c6ff",
+"L": [
+"arabic",
+21
+]
 },
 {
 "w": "3",
 "t": "المعلقات الشعرية",
 "k": "theoretical",
 "id": "3bc340882f1c",
-"x": "51832b4b2058"
+"x": "51832b4b2058",
+"L": [
+"arabic",
+16
+]
 },
 {
 "w": "4",
 "t": "أقسام الكلام",
 "k": "theoretical",
 "id": "915907623bfa",
-"x": "1f6347611686"
+"x": "1f6347611686",
+"L": [
+"arabic",
+7
+]
 },
 {
 "w": "5",
 "t": "القيم الإنسانية في الشعر الجاهلي الإسلام والشعر",
 "k": "theoretical",
 "id": "e1ac3fbfed15",
-"x": "f52bf6ca85ea"
+"x": "f52bf6ca85ea",
+"L": [
+"arabic",
+16
+]
 },
 {
 "w": "6",
 "t": "المبتدأ والخبر",
 "k": "theoretical",
 "id": "dc2412a9cd11",
-"x": "d17c22f91464"
+"x": "d17c22f91464",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "8",
@@ -2223,35 +2247,55 @@
 "t": "البلاغة العربية تعريفها وعلاقتها باللغة العربية التشبيه تعريفه وأنواعه",
 "k": "theoretical",
 "id": "53c82c346084",
-"x": "ff09ab467543"
+"x": "ff09ab467543",
+"L": [
+"arabic",
+14
+]
 },
 {
 "w": "11",
 "t": "الأخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "46a26a4e1cdd",
-"x": "21644e7ed329"
+"x": "21644e7ed329",
+"L": [
+"arabic",
+6
+]
 },
 {
 "w": "12",
 "t": "عينة من قصيدة ابن الرومي عدوك من صدقك مستفاد",
 "k": "theoretical",
 "id": "782c3ee2d4e2",
-"x": "17f9eae9e148"
+"x": "17f9eae9e148",
+"L": [
+"arabic",
+17
+]
 },
 {
 "w": "13",
 "t": "إن وأخواتها",
 "k": "theoretical",
 "id": "96ff3ef07dec",
-"x": "fad033d67321"
+"x": "fad033d67321",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "14",
 "t": "كان وأخواتها",
 "k": "theoretical",
 "id": "583887ebdf45",
-"x": "b6e59ee1fde6"
+"x": "b6e59ee1fde6",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "15",
@@ -2467,28 +2511,44 @@
 "t": "Introduction to Medical Laboratory Datasets and Statistical Data Collection",
 "k": "theoretical",
 "id": "506af09f83d9",
-"x": "89827631c17e"
+"x": "89827631c17e",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "2",
 "t": "Identifying Qualitative and Quantitative Variables in Laboratory Results",
 "k": "theoretical",
 "id": "f785dd7c4502",
-"x": "b70f2d567764"
+"x": "b70f2d567764",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "3",
 "t": "Organizing Raw Data and Constructing Statistical Tables",
 "k": "theoretical",
 "id": "3ec9ed1f5d70",
-"x": "abec7e8681a0"
+"x": "abec7e8681a0",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "4",
 "t": "Calculating Class Limits, Boundaries, Widths, and Midpoints",
 "k": "theoretical",
 "id": "bbd8eb9c41c9",
-"x": "add4d0bdfca5"
+"x": "add4d0bdfca5",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "5",
@@ -2506,28 +2566,44 @@
 "t": "Calculating Mean, Median, and Mode for Ungrouped Laboratory Data",
 "k": "theoretical",
 "id": "027836fc2625",
-"x": "6e513228e56a"
+"x": "6e513228e56a",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "8",
 "t": "Calculating Mean, Median, and Mode for Grouped Laboratory Data",
 "k": "theoretical",
 "id": "214f085607c4",
-"x": "fd71c7263850"
+"x": "fd71c7263850",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "9",
 "t": "Calculating Range, Variance, and Standard Deviation",
 "k": "theoretical",
 "id": "c20f3ed9d844",
-"x": "62a98e36ec7c"
+"x": "62a98e36ec7c",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "10",
 "t": "Calculating the Coefficient of Variation and Comparing Laboratory Measurements",
 "k": "theoretical",
 "id": "d9590a125215",
-"x": "2444290061b3"
+"x": "2444290061b3",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "11",
@@ -4427,35 +4503,55 @@
 "t": "سورة يوسف",
 "k": "theoretical",
 "id": "10246ae60b71",
-"x": "e792b469a6da"
+"x": "e792b469a6da",
+"L": [
+"arabic",
+20
+]
 },
 {
 "w": "2",
 "t": "الحديث النبوي الشريف إن الله يحب إذا عمل أحدكم عملاً أن يتقنه",
 "k": "theoretical",
 "id": "b5ed7efdd2b6",
-"x": "43f92d6f1e1c"
+"x": "43f92d6f1e1c",
+"L": [
+"arabic",
+21
+]
 },
 {
 "w": "3",
 "t": "أنشودة المطر لبدر شاكر السياب",
 "k": "theoretical",
 "id": "8d248fcf8c7e",
-"x": "a2a7ea60b022"
+"x": "a2a7ea60b022",
+"L": [
+"arabic",
+18
+]
 },
 {
 "w": "4",
 "t": "قصيدة الشاعر محمد مهدي الجواهري",
 "k": "theoretical",
 "id": "31dd6d4769bd",
-"x": "09c21fedcd30"
+"x": "09c21fedcd30",
+"L": [
+"arabic",
+18
+]
 },
 {
 "w": "5",
 "t": "فنون النثر",
 "k": "theoretical",
 "id": "2025487aa3b3",
-"x": "9af94da0bda7"
+"x": "9af94da0bda7",
+"L": [
+"arabic",
+19
+]
 },
 {
 "w": "6",
@@ -4473,14 +4569,22 @@
 "t": "الفعل المضارع نصبه وجره",
 "k": "theoretical",
 "id": "3c936b293b8a",
-"x": "d66b6d7ae3d6"
+"x": "d66b6d7ae3d6",
+"L": [
+"arabic",
+9
+]
 },
 {
 "w": "9",
 "t": "المنصوبات المفعول به والحال",
 "k": "theoretical",
 "id": "7d8822b90864",
-"x": "2e1c2635d993"
+"x": "2e1c2635d993",
+"L": [
+"arabic",
+10
+]
 },
 {
 "w": "10",
@@ -4498,28 +4602,44 @@
 "t": "أحكام كتابة الضاد والظاء",
 "k": "theoretical",
 "id": "68f22259a882",
-"x": "ffab0706cdd0"
+"x": "ffab0706cdd0",
+"L": [
+"arabic",
+4
+]
 },
 {
 "w": "12",
 "t": "البلاغة علم البديع والمحسنات اللفظية",
 "k": "theoretical",
 "id": "811ff81222b1",
-"x": "1dd027d6a48d"
+"x": "1dd027d6a48d",
+"L": [
+"arabic",
+15
+]
 },
 {
 "w": "13",
 "t": "الألف المقصورة والممدودة",
 "k": "theoretical",
 "id": "b08080ce12bf",
-"x": "a7909af6983d"
+"x": "a7909af6983d",
+"L": [
+"arabic",
+5
+]
 },
 {
 "w": "14",
 "t": "الأخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "a7004bc36921",
-"x": "a5bde92fc79d"
+"x": "a5bde92fc79d",
+"L": [
+"arabic",
+6
+]
 },
 {
 "w": "15",
@@ -5841,21 +5961,33 @@
 "t": "Identifying Qualitative and Quantitative Variables in Laboratory Results",
 "k": "theoretical",
 "id": "c985a4f05b56",
-"x": "ee2843c3ef30"
+"x": "ee2843c3ef30",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "2",
 "t": "Organizing Raw Data and Constructing Statistical Tables",
 "k": "theoretical",
 "id": "6fdaccba8736",
-"x": "ccff7114a283"
+"x": "ccff7114a283",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "3",
 "t": "Calculating Class Limits, Boundaries, Widths, and Midpoints",
 "k": "theoretical",
 "id": "c7fe4868c06e",
-"x": "861ed957329f"
+"x": "861ed957329f",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "4",
@@ -5873,28 +6005,44 @@
 "t": "Calculating Mean, Median, and Mode for Ungrouped Laboratory Data",
 "k": "theoretical",
 "id": "f1ececc2a003",
-"x": "51571a252aea"
+"x": "51571a252aea",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "6",
 "t": "Calculating Mean, Median, and Mode for Grouped Laboratory Data",
 "k": "theoretical",
 "id": "3edfa2742456",
-"x": "06076127ea26"
+"x": "06076127ea26",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "8",
 "t": "Calculating Range, Variance, and Standard Deviation",
 "k": "theoretical",
 "id": "b0b91e325064",
-"x": "69e0261ea7bb"
+"x": "69e0261ea7bb",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "9",
 "t": "Calculating the Coefficient of Variation and Comparing Laboratory Measurements",
 "k": "theoretical",
 "id": "af8f018ea1f5",
-"x": "9b93f59e57ee"
+"x": "9b93f59e57ee",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "10",
@@ -5919,14 +6067,22 @@
 "t": "Calculating Standard Errors and Confidence Intervals",
 "k": "theoretical",
 "id": "36ebfffbe49a",
-"x": "0bf9b09220be"
+"x": "0bf9b09220be",
+"L": [
+"prob-stats-eng",
+12
+]
 },
 {
 "w": "13",
 "t": "Performing Basic Hypothesis Tests Using Laboratory Data",
 "k": "theoretical",
 "id": "7cc67849a7bb",
-"x": "b3de8a4e56e4"
+"x": "b3de8a4e56e4",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "14",

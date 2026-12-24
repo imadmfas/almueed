@@ -1148,14 +1148,22 @@
 "t": "Matrix, properties, and operations",
 "k": "theoretical",
 "id": "c34933bd9386",
-"x": "cd768816a4dc"
+"x": "cd768816a4dc",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "2",
 "t": "Determinants and properties of determinants Inverse of square matrix by determinants",
 "k": "theoretical",
 "id": "e098a422ee3e",
-"x": "51f6da7933e7"
+"x": "51f6da7933e7",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "3",
@@ -1164,8 +1172,8 @@
 "id": "cdcd993c1ea0",
 "x": "7d46b7ef4104",
 "L": [
-"eng-math1",
-0
+"eng-math2",
+3
 ]
 },
 {
@@ -1187,7 +1195,7 @@
 "x": "9e31fee2d11f",
 "L": [
 "eng-math1",
-6
+12
 ]
 },
 {
@@ -1198,7 +1206,7 @@
 "x": "d481576e19b2",
 "L": [
 "eng-math1",
-6
+11
 ]
 },
 {
@@ -1209,7 +1217,7 @@
 "x": "771f68c25095",
 "L": [
 "eng-math1",
-6
+12
 ]
 },
 {
@@ -1242,7 +1250,11 @@
 "t": "Applications of integration, approximation(trapezoidal rule, Simpson's rule ) Area between curves",
 "k": "theoretical",
 "id": "77c96445ffba",
-"x": "1dce3ed29133"
+"x": "1dce3ed29133",
+"L": [
+"eng-math1",
+13
+]
 },
 {
 "w": "15",
@@ -1256,6 +1268,11 @@
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)",
+"rel": 1
 }
 ]
 },
@@ -1616,84 +1633,132 @@
 "t": "Functions of combinational logic: basic adders; half and full adders",
 "k": "theoretical",
 "id": "02b5537b5775",
-"x": "e73519b1e87d"
+"x": "e73519b1e87d",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "1",
 "t": "Half and Full Adders",
 "k": "practical",
 "id": "032de7bfabeb",
-"x": "77d675c2ec3d"
+"x": "77d675c2ec3d",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "2",
 "t": "Half and Full Subtractors",
 "k": "practical",
 "id": "00fb4dc3be98",
-"x": "a201eff82440"
+"x": "a201eff82440",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "2",
 "t": "Basic subtractors: half and full subtractors",
 "k": "theoretical",
 "id": "a3473ff7a712",
-"x": "f5e568c740d8"
+"x": "f5e568c740d8",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "3",
 "t": "Magnitude Comparator",
 "k": "practical",
 "id": "960b3676ed52",
-"x": "5e1df54fd9c4"
+"x": "5e1df54fd9c4",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "3",
 "t": "Parallel binary adders and subtractors; 1's and 2's complement subtractor; 2'scomplement adder-subtractor; BCD adder",
 "k": "theoretical",
 "id": "aee00219c600",
-"x": "6f385f401646"
+"x": "6f385f401646",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "4",
 "t": "Comparators and code converters",
 "k": "theoretical",
 "id": "33189395b4fc",
-"x": "b933f0e4330a"
+"x": "b933f0e4330a",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "4",
 "t": "Multiplexers and Demultiplexers",
 "k": "practical",
 "id": "5ec19d6609d9",
-"x": "602f55687e3f"
+"x": "602f55687e3f",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "5",
 "t": "Decoders and encoders",
 "k": "theoretical",
 "id": "3e2574c04f6e",
-"x": "70fc47a5e1c2"
+"x": "70fc47a5e1c2",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "5",
 "t": "Decoders and Seven-Segment Display",
 "k": "practical",
 "id": "78ae7f5cc03e",
-"x": "71e9cd15e24f"
+"x": "71e9cd15e24f",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "6",
 "t": "Multiplexers (data selectors) and demultiplexers",
 "k": "theoretical",
 "id": "64b1f291d528",
-"x": "ceb001a0fcb4"
+"x": "ceb001a0fcb4",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "6",
 "t": "Encoders and Priority Encoders",
 "k": "practical",
 "id": "c4eb2a322c6f",
-"x": "c18018f8626e"
+"x": "c18018f8626e",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "7",
@@ -1828,6 +1893,11 @@
 {
 "id": "digital-systems",
 "title": "الأنظمة الرقمية (الدوائر التتابعية والمحولات)"
+},
+{
+"id": "digital-logic",
+"title": "المنطق الرقمي والدوائر التوافقية",
+"rel": 1
 }
 ]
 },
@@ -2262,28 +2332,44 @@
 "t": "Techniques of integration: substitution and integration by parts",
 "k": "theoretical",
 "id": "9d50a5f8eac0",
-"x": "fcdb32e83eed"
+"x": "fcdb32e83eed",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "2",
 "t": "Trigonometric integrals, trigonometric substitution and partial fractions",
 "k": "theoretical",
 "id": "60c2ec4f283c",
-"x": "4303d5e68225"
+"x": "4303d5e68225",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "3",
 "t": "Applications of the definite integral: area, volume of revolution, arc length, average and RMS value",
 "k": "theoretical",
 "id": "bf1798f4797d",
-"x": "c2c3611c11de"
+"x": "c2c3611c11de",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "4",
 "t": "Polar coordinates: conversion, graphs and areas in polar form",
 "k": "theoretical",
 "id": "5caa71580a08",
-"x": "e0c09024290b"
+"x": "e0c09024290b",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "5",
@@ -2292,8 +2378,8 @@
 "id": "159891d41f14",
 "x": "9ef9471a8f60",
 "L": [
-"eng-math2",
-3
+"eng-math1",
+12
 ]
 },
 {
@@ -2301,7 +2387,11 @@
 "t": "Complex numbers: rectangular, polar and exponential forms, operations, De Moivre's theorem and roots",
 "k": "theoretical",
 "id": "877d60ae660b",
-"x": "86afcca07acd"
+"x": "86afcca07acd",
+"L": [
+"adv-eng-math",
+0
+]
 },
 {
 "w": "8",
@@ -2332,8 +2422,8 @@
 "id": "01063abba66d",
 "x": "b5a62659785f",
 "L": [
-"eng-math2",
-0
+"calculus-supplement",
+8
 ]
 },
 {
@@ -2341,14 +2431,22 @@
 "t": "Sequences and series: convergence tests, power series",
 "k": "theoretical",
 "id": "35c8b470e45d",
-"x": "f1fc88156477"
+"x": "f1fc88156477",
+"L": [
+"calculus-supplement",
+4
+]
 },
 {
 "w": "12",
 "t": "Functions of several variables and partial derivatives",
 "k": "theoretical",
 "id": "286717fc415e",
-"x": "2338b5d915f5"
+"x": "2338b5d915f5",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "13",
@@ -2357,8 +2455,8 @@
 "id": "c99acb43543f",
 "x": "99144805e809",
 "L": [
-"eng-math2",
-4
+"adv-eng-math",
+7
 ]
 },
 {
@@ -2366,7 +2464,11 @@
 "t": "Applications of first-order ODEs to RC and RL circuits and growth/decay problems",
 "k": "theoretical",
 "id": "c48244465241",
-"x": "4bd30f292f21"
+"x": "4bd30f292f21",
+"L": [
+"adv-eng-math",
+7
+]
 },
 {
 "w": "15",
@@ -2380,6 +2482,21 @@
 {
 "id": "eng-math2",
 "title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)",
+"rel": 1
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
+},
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة",
+"rel": 1
 }
 ]
 },
@@ -2664,42 +2781,66 @@
 "t": "سورة الحج 1-5",
 "k": "theoretical",
 "id": "0f5408de8d27",
-"x": "352e60535349"
+"x": "352e60535349",
+"L": [
+"arabic",
+20
+]
 },
 {
 "w": "2",
 "t": "الحديث النبوي الشريف خيركم من علم القران وتعلمه",
 "k": "theoretical",
 "id": "61f67f983b2a",
-"x": "9c02c9d710ef"
+"x": "9c02c9d710ef",
+"L": [
+"arabic",
+21
+]
 },
 {
 "w": "3",
 "t": "المعلقات الشعرية",
 "k": "theoretical",
 "id": "bc58f2e649ce",
-"x": "9c81f63b750a"
+"x": "9c81f63b750a",
+"L": [
+"arabic",
+16
+]
 },
 {
 "w": "4",
 "t": "أقسام الكلام",
 "k": "theoretical",
 "id": "29fea92479b5",
-"x": "d09bbcc4b03d"
+"x": "d09bbcc4b03d",
+"L": [
+"arabic",
+7
+]
 },
 {
 "w": "5",
 "t": "القيم الإنسانية في الشعر الجاهلي الإسلام والشعر",
 "k": "theoretical",
 "id": "4cd6b325e319",
-"x": "cd7005e6f301"
+"x": "cd7005e6f301",
+"L": [
+"arabic",
+16
+]
 },
 {
 "w": "6",
 "t": "المبتدأ والخبر",
 "k": "theoretical",
 "id": "25631318386c",
-"x": "f5ebf339c44e"
+"x": "f5ebf339c44e",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "8",
@@ -2728,35 +2869,55 @@
 "t": "البلاغة العربية تعريفها و علاقتها باللغة العربية التشبيه تعريفو وأنواعه",
 "k": "theoretical",
 "id": "a17277e2acc9",
-"x": "3b5955fb4f4f"
+"x": "3b5955fb4f4f",
+"L": [
+"arabic",
+14
+]
 },
 {
 "w": "11",
 "t": "الأخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "7fa8a6d3c575",
-"x": "a52733782196"
+"x": "a52733782196",
+"L": [
+"arabic",
+6
+]
 },
 {
 "w": "12",
 "t": "عنية من قصيرة بن الرومي عدوك من صديقك مستفاد",
 "k": "theoretical",
 "id": "82df6406f481",
-"x": "660e787d36c7"
+"x": "660e787d36c7",
+"L": [
+"arabic",
+17
+]
 },
 {
 "w": "13",
 "t": "إن و أخواتها",
 "k": "theoretical",
 "id": "5ab3734177f0",
-"x": "8c1df140bb4c"
+"x": "8c1df140bb4c",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "14",
 "t": "كان و أخواتها",
 "k": "theoretical",
 "id": "ee335a944db9",
-"x": "7626b66f0d45"
+"x": "7626b66f0d45",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "15",
@@ -2960,7 +3121,7 @@
 "x": "01f2e0cc9aa6",
 "L": [
 "electronics-fundamentals",
-1
+6
 ]
 },
 {
@@ -4889,21 +5050,33 @@
 "t": "Common-Emitter Amplifier",
 "k": "practical",
 "id": "4765399d74ea",
-"x": "3514de5f5789"
+"x": "3514de5f5789",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "2",
 "t": "Linear operation and the DC load line; Q-point and biasing review",
 "k": "theoretical",
 "id": "b5c894aa9176",
-"x": "41c4c36b60e9"
+"x": "41c4c36b60e9",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "3",
 "t": "3 BJT amplifiers: the common-emitter amplifier",
 "k": "theoretical",
 "id": "6d702d5f261e",
-"x": "94a4ac66daa4"
+"x": "94a4ac66daa4",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "3",
@@ -4917,7 +5090,11 @@
 "t": "Common-Base Amplifier",
 "k": "practical",
 "id": "c48d6b165f3b",
-"x": "539944e8d803"
+"x": "539944e8d803",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "4",
@@ -4942,7 +5119,11 @@
 "t": "The common-base amplifier; comparison of configurations",
 "k": "theoretical",
 "id": "634899dea153",
-"x": "8124896afb29"
+"x": "8124896afb29",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "6",
@@ -4985,14 +5166,22 @@
 "t": "Comparator and Output Bounding with Zener Diodes",
 "k": "practical",
 "id": "856c18b1586f",
-"x": "cdc02a186def"
+"x": "cdc02a186def",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "9",
 "t": "FET Characteristics and Biasing",
 "k": "practical",
 "id": "573f51353abc",
-"x": "c9412e0928ac"
+"x": "c9412e0928ac",
+"L": [
+"electronic-circuits",
+2
+]
 },
 {
 "w": "9",
@@ -5075,6 +5264,11 @@
 {
 "id": "electronic-circuits",
 "title": "الدوائر الإلكترونية (الترانزستور الحقلي والمضخمات)"
+},
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)",
+"rel": 1
 }
 ]
 },
@@ -5095,35 +5289,55 @@
 "t": "سورة يوسف",
 "k": "theoretical",
 "id": "ef184baa0585",
-"x": "a9f537676243"
+"x": "a9f537676243",
+"L": [
+"arabic",
+20
+]
 },
 {
 "w": "2",
 "t": "الحديث ( العمل )",
 "k": "theoretical",
 "id": "910ab4d6acb8",
-"x": "5a8be8f1e704"
+"x": "5a8be8f1e704",
+"L": [
+"arabic",
+21
+]
 },
 {
 "w": "3",
 "t": "السياب أنشودة المطر",
 "k": "theoretical",
 "id": "02a7061831cf",
-"x": "20b9b60073d0"
+"x": "20b9b60073d0",
+"L": [
+"arabic",
+18
+]
 },
 {
 "w": "4",
 "t": "محمد مهدي الجواهري",
 "k": "theoretical",
 "id": "8c5e1faa5ebb",
-"x": "a1ddf832c919"
+"x": "a1ddf832c919",
+"L": [
+"arabic",
+18
+]
 },
 {
 "w": "5",
 "t": "فنون النثر",
 "k": "theoretical",
 "id": "36db49a68787",
-"x": "ae954f92c68c"
+"x": "ae954f92c68c",
+"L": [
+"arabic",
+19
+]
 },
 {
 "w": "6",
@@ -5141,14 +5355,22 @@
 "t": "الفعل المضارع بنصبه وجزمه",
 "k": "theoretical",
 "id": "f14da490621e",
-"x": "f87c32c8f688"
+"x": "f87c32c8f688",
+"L": [
+"arabic",
+9
+]
 },
 {
 "w": "9",
 "t": "المنصوبات م.به و الحال",
 "k": "theoretical",
 "id": "00d7774b7181",
-"x": "69f109e67b47"
+"x": "69f109e67b47",
+"L": [
+"arabic",
+10
+]
 },
 {
 "w": "10",
@@ -5166,28 +5388,44 @@
 "t": "كتابة الضاد و الظاء",
 "k": "theoretical",
 "id": "02f892a097d6",
-"x": "0ac49b25fcd3"
+"x": "0ac49b25fcd3",
+"L": [
+"arabic",
+4
+]
 },
 {
 "w": "12",
 "t": "البلاغة علم البديع المحسنات اللفظية",
 "k": "theoretical",
 "id": "1d21e3d2862f",
-"x": "4652c4ff29a0"
+"x": "4652c4ff29a0",
+"L": [
+"arabic",
+15
+]
 },
 {
 "w": "13",
 "t": "الألف المقصوره و الممدوده",
 "k": "theoretical",
 "id": "03f9d94b7354",
-"x": "939d5eaf8d2f"
+"x": "939d5eaf8d2f",
+"L": [
+"arabic",
+5
+]
 },
 {
 "w": "14",
 "t": "الأخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "7faa6006afc3",
-"x": "f54e462f8c5a"
+"x": "f54e462f8c5a",
+"L": [
+"arabic",
+6
+]
 },
 {
 "w": "15",

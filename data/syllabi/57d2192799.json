@@ -563,7 +563,7 @@
 "x": "d65406843786",
 "L": [
 "eng-math1",
-0
+12
 ]
 },
 {
@@ -574,7 +574,7 @@
 "x": "44113f8e43c8",
 "L": [
 "eng-math1",
-3
+11
 ]
 },
 {
@@ -618,7 +618,7 @@
 "x": "d4d42abea762",
 "L": [
 "eng-math1",
-2
+3
 ]
 },
 {
@@ -640,7 +640,7 @@
 "x": "409ea4c4debe",
 "L": [
 "eng-math1",
-2
+11
 ]
 },
 {
@@ -651,7 +651,7 @@
 "x": "6984caa17d07",
 "L": [
 "eng-math1",
-2
+12
 ]
 },
 {
@@ -672,8 +672,8 @@
 "id": "cef8d5166f28",
 "x": "87cd87d7fa21",
 "L": [
-"calculus-supplement",
-5
+"eng-math2",
+3
 ]
 },
 {
@@ -683,8 +683,8 @@
 "id": "5cfe296cc3a0",
 "x": "2a12e66d6ee9",
 "L": [
-"eng-math1",
-0
+"eng-math2",
+4
 ]
 }
 ],
@@ -696,6 +696,11 @@
 {
 "id": "calculus-supplement",
 "title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)",
+"rel": 1
 }
 ]
 },
@@ -1237,7 +1242,7 @@
 "x": "9629a8bee09a",
 "L": [
 "eng-math1",
-0
+12
 ]
 },
 {
@@ -1248,7 +1253,7 @@
 "x": "0976dca9655b",
 "L": [
 "eng-math1",
-0
+11
 ]
 },
 {
@@ -1259,7 +1264,7 @@
 "x": "2abac585fa6f",
 "L": [
 "eng-math1",
-3
+11
 ]
 },
 {
@@ -1270,7 +1275,7 @@
 "x": "7c2e4a43c88d",
 "L": [
 "eng-math1",
-0
+12
 ]
 },
 {
@@ -1281,7 +1286,7 @@
 "x": "d68eaf95995b",
 "L": [
 "eng-math1",
-9
+13
 ]
 },
 {
@@ -3349,7 +3354,11 @@
 "t": "Lab 1: Common emitter transistor characteristics",
 "k": "practical",
 "id": "54d7d728c4d6",
-"x": "d6947476a41d"
+"x": "d6947476a41d",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "2",
@@ -3367,7 +3376,11 @@
 "t": "Lab 2: Common collector transistor",
 "k": "practical",
 "id": "f5dbd23b7ddd",
-"x": "2f77be53718f"
+"x": "2f77be53718f",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "3",
@@ -3385,7 +3398,11 @@
 "t": "Lab 3: Common emitter amplifier",
 "k": "practical",
 "id": "ba670ca16168",
-"x": "c610fdf0192c"
+"x": "c610fdf0192c",
+"L": [
+"electronics-fundamentals",
+9
+]
 },
 {
 "w": "4",
@@ -3403,7 +3420,11 @@
 "t": "Lab 4: Transistor biasing (part 1)",
 "k": "practical",
 "id": "79f60446385c",
-"x": "d86d97a72b40"
+"x": "d86d97a72b40",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "5",
@@ -3421,7 +3442,11 @@
 "t": "Lab 5: Transistor biasing (part 2)",
 "k": "practical",
 "id": "ddd26206c4cc",
-"x": "a42c06afc901"
+"x": "a42c06afc901",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "6",
@@ -3439,7 +3464,11 @@
 "t": "Lab 6: common collector amplifier",
 "k": "practical",
 "id": "c08b33f3e96a",
-"x": "09f305672335"
+"x": "09f305672335",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "7",
@@ -3471,7 +3500,11 @@
 "t": "Lab 9: Voltage divider biasing circuit",
 "k": "practical",
 "id": "12cff2b75977",
-"x": "dd141d97d82c"
+"x": "dd141d97d82c",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "9",
@@ -3595,6 +3628,11 @@
 {
 "id": "electronic-circuits",
 "title": "الدوائر الإلكترونية (الترانزستور الحقلي والمضخمات)"
+},
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)",
+"rel": 1
 }
 ]
 },

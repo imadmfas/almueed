@@ -39,7 +39,7 @@
 "x": "91632e269856",
 "L": [
 "eng-math1",
-0
+12
 ]
 },
 {
@@ -339,7 +339,11 @@
 "t": "Shift Registers",
 "k": "practical",
 "id": "bb669794389e",
-"x": "7b37bbf6edeb"
+"x": "7b37bbf6edeb",
+"L": [
+"digital-systems",
+6
+]
 },
 {
 "w": "9",
@@ -421,6 +425,11 @@
 {
 "id": "digital-logic",
 "title": "المنطق الرقمي والدوائر التوافقية"
+},
+{
+"id": "digital-systems",
+"title": "الأنظمة الرقمية (الدوائر التتابعية والمحولات)",
+"rel": 1
 }
 ]
 },
@@ -1484,7 +1493,11 @@
 "t": "Calculating variance and standard deviation, Quartiles, percentiles, and box plots",
 "k": "theoretical",
 "id": "fdf36a919b2d",
-"x": "9c242780c2cb"
+"x": "9c242780c2cb",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "8",
@@ -1531,14 +1544,22 @@
 "t": "Estimating confidence intervals",
 "k": "theoretical",
 "id": "0e5aef053f8f",
-"x": "e425dc49be0e"
+"x": "e425dc49be0e",
+"L": [
+"prob-stats-eng",
+12
+]
 },
 {
 "w": "13",
 "t": "Conducting a basic hypothesis test",
 "k": "theoretical",
 "id": "6c77f75a2c1e",
-"x": "20f2837f893e"
+"x": "20f2837f893e",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "14",

@@ -93,7 +93,7 @@ def lesson_links(d):
         P = json.loads(f.read_text(encoding="utf8"))
         for c in P["courses"]:
             if c.get("lessons"):
-                out[c["oid"]] = (tuple(l["id"] for l in c["lessons"]), sum(1 for w in c["weeks"] if w.get("L")))
+                out[c["oid"]] = (tuple(l["id"] for l in c["lessons"] if not l.get("rel")), sum(1 for w in c["weeks"] if w.get("L")))
     return out
 
 

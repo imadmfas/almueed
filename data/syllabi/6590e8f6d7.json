@@ -398,7 +398,7 @@
 "x": "b070b8aef12a",
 "L": [
 "eng-math1",
-7
+1
 ]
 },
 {
@@ -409,7 +409,7 @@
 "x": "e9256b547b79",
 "L": [
 "eng-math1",
-2
+3
 ]
 },
 {
@@ -450,14 +450,22 @@
 "t": "Applications of integration: Lengths of plane curves- obtaining the length of in-plane curves",
 "k": "theoretical",
 "id": "a75702e9f034",
-"x": "63356a312787"
+"x": "63356a312787",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "7",
 "t": "Applications of integration: Volumes, solids of revolution using disk method",
 "k": "theoretical",
 "id": "1c5c7780b87b",
-"x": "6e1285032ee6"
+"x": "6e1285032ee6",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "8",
@@ -467,7 +475,7 @@
 "x": "f4e051681b52",
 "L": [
 "eng-math1",
-0
+11
 ]
 },
 {
@@ -500,7 +508,7 @@
 "x": "f8bfdfab21a6",
 "L": [
 "eng-math1",
-2
+12
 ]
 },
 {
@@ -530,6 +538,11 @@
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
 }
 ]
 },
@@ -966,7 +979,11 @@
 "t": "Quantiles Range, Coefficient of Variation, Standard Score",
 "k": "theoretical",
 "id": "2e36cd125176",
-"x": "32631db3c596"
+"x": "32631db3c596",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "6",
@@ -1017,7 +1034,11 @@
 "t": "Permutations, Combinations, Mathematical Expectation",
 "k": "theoretical",
 "id": "5b0d403b2c0c",
-"x": "4214380b9319"
+"x": "4214380b9319",
+"L": [
+"prob-stats-eng",
+11
+]
 },
 {
 "w": "12",
@@ -1053,7 +1074,11 @@
 "t": "Statistical Estimation Theory",
 "k": "theoretical",
 "id": "23ea5e57192a",
-"x": "4fd9b5f890a8"
+"x": "4fd9b5f890a8",
+"L": [
+"prob-stats-eng",
+12
+]
 }
 ],
 "lessons": [
@@ -1468,28 +1493,44 @@
 "t": "Sequences and Geometric Series",
 "k": "theoretical",
 "id": "e1ddce33b2fa",
-"x": "5d0eeaa744f5"
+"x": "5d0eeaa744f5",
+"L": [
+"calculus-supplement",
+4
+]
 },
 {
 "w": "2",
 "t": "Convergence and divergence",
 "k": "theoretical",
 "id": "eeb29aa60624",
-"x": "15fcc640140a"
+"x": "15fcc640140a",
+"L": [
+"calculus-supplement",
+4
+]
 },
 {
 "w": "3",
 "t": "Mclaurin and Taylor series",
 "k": "theoretical",
 "id": "6e1e73ed5a8d",
-"x": "80fdcfcd3bcb"
+"x": "80fdcfcd3bcb",
+"L": [
+"eng-math1",
+4
+]
 },
 {
 "w": "4",
 "t": "Representation of polar coordinates and graphing",
 "k": "theoretical",
 "id": "5dfe8e6d6510",
-"x": "e93d1b5b14f2"
+"x": "e93d1b5b14f2",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "5",
@@ -1525,55 +1566,93 @@
 "t": "Equations for lines and planes",
 "k": "theoretical",
 "id": "a1304f614818",
-"x": "c9010c48567f"
+"x": "c9010c48567f",
+"L": [
+"calculus-supplement",
+8
+]
 },
 {
 "w": "9",
 "t": "Distance from a point to line, Distance from a point to plane and angle between planes",
 "k": "theoretical",
 "id": "3227e613cf83",
-"x": "3e6e8a0b20d0"
+"x": "3e6e8a0b20d0",
+"L": [
+"calculus-supplement",
+8
+]
 },
 {
 "w": "10",
 "t": "Partial derivatives, chain rule and applications",
 "k": "theoretical",
 "id": "719ff02211d5",
-"x": "4cdae4855130"
+"x": "4cdae4855130",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "11",
 "t": "Total derivatives and applications",
 "k": "theoretical",
 "id": "9f3f0502a378",
-"x": "8440ffa99cf0"
+"x": "8440ffa99cf0",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "12",
 "t": "Higher order derivatives, Maxima, minima and saddle points with application",
 "k": "theoretical",
 "id": "19d3b3d7e24c",
-"x": "d0e4a14da75b"
+"x": "d0e4a14da75b",
+"L": [
+"eng-math1",
+14
+]
 },
 {
 "w": "13",
 "t": "Evaluation of double integral by Cartesian coordinates",
 "k": "theoretical",
 "id": "96faac8f01df",
-"x": "332b663100a3"
+"x": "332b663100a3",
+"L": [
+"calculus-supplement",
+9
+]
 },
 {
 "w": "14",
 "t": "Evaluation of double integral by changing Cartesian coordinates to polar coordinates",
 "k": "theoretical",
 "id": "ede05f287b89",
-"x": "9b960b61ebd6"
+"x": "9b960b61ebd6",
+"L": [
+"calculus-supplement",
+1
+]
 }
 ],
 "lessons": [
 {
 "id": "eng-math2",
 "title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
+},
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)",
+"rel": 1
 }
 ]
 },
@@ -2003,7 +2082,7 @@
 "id": "d67702b182dc",
 "x": "00ca64ce2d3f",
 "L": [
-"diff-equations-series",
+"calculus-supplement",
 4
 ]
 },
@@ -2023,7 +2102,11 @@
 "t": "Maclaurin and Taylor series",
 "k": "theoretical",
 "id": "676b6c773567",
-"x": "d02330c66e8d"
+"x": "d02330c66e8d",
+"L": [
+"eng-math1",
+4
+]
 },
 {
 "w": "4",
@@ -2032,8 +2115,8 @@
 "id": "4f8287669b92",
 "x": "620a54bcaac9",
 "L": [
-"calculus-supplement",
-5
+"eng-math2",
+3
 ]
 },
 {
@@ -2041,14 +2124,22 @@
 "t": "Vector definitions and basic processes",
 "k": "theoretical",
 "id": "198b664fe2d3",
-"x": "6774d2e89a07"
+"x": "6774d2e89a07",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "6",
 "t": "Dot product, cross product and triple product",
 "k": "theoretical",
 "id": "c659aba17019",
-"x": "13ceb74d3a7f"
+"x": "13ceb74d3a7f",
+"L": [
+"eng-math2",
+1
+]
 },
 {
 "w": "7",
@@ -2066,7 +2157,11 @@
 "t": "Distance from a point to line, Distance from a point to plane and angle between planes",
 "k": "theoretical",
 "id": "78e5c00ca7b3",
-"x": "73af777101b9"
+"x": "73af777101b9",
+"L": [
+"calculus-supplement",
+8
+]
 },
 {
 "w": "9",
@@ -2095,7 +2190,11 @@
 "t": "Higher order derivatives, Maxima, minima and saddle points with application",
 "k": "theoretical",
 "id": "10281321eb07",
-"x": "a118fc890c86"
+"x": "a118fc890c86",
+"L": [
+"eng-math1",
+14
+]
 },
 {
 "w": "13",
@@ -2128,6 +2227,16 @@
 {
 "id": "diff-equations-series",
 "title": "المعادلات التفاضلية والمتسلسلات"
+},
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)",
+"rel": 1
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)",
+"rel": 1
 }
 ]
 },

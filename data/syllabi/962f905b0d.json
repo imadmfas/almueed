@@ -497,28 +497,44 @@
 "t": "Testing hypotheses: types of errors in the test of hypotheses.",
 "k": "theoretical",
 "id": "76d5f055121c",
-"x": "485e554a429b"
+"x": "485e554a429b",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "11",
 "t": "Testing the hypothesis for two averages with different knowledge society",
 "k": "theoretical",
 "id": "2a8f07ee23b5",
-"x": "6947e6d7e68e"
+"x": "6947e6d7e68e",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "12",
 "t": "test t, test the average with the disparity of an unknown society using telecommunication statistics and the period of trust",
 "k": "theoretical",
 "id": "88030777e4a3",
-"x": "c9a2f515932a"
+"x": "c9a2f515932a",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "13",
 "t": "F TEST, APPLICATIONS",
 "k": "theoretical",
 "id": "701827d953d4",
-"x": "238446abd77d"
+"x": "238446abd77d",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "14",
@@ -1948,21 +1964,33 @@
 "t": "Test of hypothesis: Types of errors in hypothesis testing",
 "k": "theoretical",
 "id": "536f15ec888c",
-"x": "94a5e049eb9e"
+"x": "94a5e049eb9e",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "5",
 "t": "Hypothesis Test of Two Means with Known population Variance",
 "k": "theoretical",
 "id": "1c33439b61c9",
-"x": "97376cf36a34"
+"x": "97376cf36a34",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "6",
 "t": "Hypothesis Test of Two Means with unknown popu ation Variance",
 "k": "theoretical",
 "id": "cefa2b10a008",
-"x": "16af0abbc765"
+"x": "16af0abbc765",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "8",
@@ -1976,21 +2004,33 @@
 "t": "Test of the Mean with known Population Variance using t test",
 "k": "theoretical",
 "id": "1d8647c67147",
-"x": "d96b0ddb56ae"
+"x": "d96b0ddb56ae",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "10",
 "t": "Test of the mean with unknown popul ations variance using t test,applications",
 "k": "theoretical",
 "id": "ba2c2140ce33",
-"x": "2869ccad8ba0"
+"x": "2869ccad8ba0",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "11",
 "t": "Test of hypothesis: Types of errors in hypothesis testing. The steps of the hypothesis test",
 "k": "theoretical",
 "id": "9251180bb484",
-"x": "7f4d337f2a4f"
+"x": "7f4d337f2a4f",
+"L": [
+"prob-stats-eng",
+13
+]
 },
 {
 "w": "12",
@@ -2515,8 +2555,8 @@
 "id": "a58c02b3b7bc",
 "x": "8f5ef5afe6a8",
 "L": [
-"eng-math1",
-2
+"calculus-supplement",
+3
 ]
 },
 {
@@ -2526,8 +2566,8 @@
 "id": "afa3cd5d9ce8",
 "x": "c25385e5caeb",
 "L": [
-"eng-math1",
-2
+"calculus-supplement",
+3
 ]
 },
 {
@@ -2546,7 +2586,11 @@
 "t": "Maximum and Minimum & Saddle Point",
 "k": "theoretical",
 "id": "cfa23dbd3427",
-"x": "a53fa3edcbfe"
+"x": "a53fa3edcbfe",
+"L": [
+"eng-math1",
+14
+]
 },
 {
 "w": "5",
@@ -2556,7 +2600,7 @@
 "x": "de8d5c519308",
 "L": [
 "eng-math1",
-0
+14
 ]
 },
 {
@@ -2564,28 +2608,44 @@
 "t": "Introduction to Multiple Integration",
 "k": "theoretical",
 "id": "8562e3b9148f",
-"x": "102018f6064d"
+"x": "102018f6064d",
+"L": [
+"calculus-supplement",
+9
+]
 },
 {
 "w": "8",
 "t": "Multiple Integrals, Double and Iterated Integrals over Rectangles",
 "k": "theoretical",
 "id": "b9b506be4b63",
-"x": "7bed10cc138c"
+"x": "7bed10cc138c",
+"L": [
+"calculus-supplement",
+9
+]
 },
 {
 "w": "9",
 "t": "Double Integrals over General Regions, Area by Double Integration",
 "k": "theoretical",
 "id": "232da2ae3f86",
-"x": "dd26e3ff5881"
+"x": "dd26e3ff5881",
+"L": [
+"calculus-supplement",
+9
+]
 },
 {
 "w": "10",
 "t": "Double Integrals in Polar Form",
 "k": "theoretical",
 "id": "9d98556369e1",
-"x": "33349887b7bb"
+"x": "33349887b7bb",
+"L": [
+"calculus-supplement",
+9
+]
 },
 {
 "w": "11",
@@ -2595,7 +2655,7 @@
 "x": "16044c40ec32",
 "L": [
 "eng-math1",
-0
+12
 ]
 },
 {
@@ -2606,7 +2666,7 @@
 "x": "4524a5f64a5b",
 "L": [
 "eng-math1",
-2
+12
 ]
 },
 {
@@ -2617,7 +2677,7 @@
 "x": "e64b9808b13e",
 "L": [
 "eng-math1",
-2
+12
 ]
 },
 {
@@ -2628,7 +2688,7 @@
 "x": "ee627dc19953",
 "L": [
 "eng-math1",
-0
+12
 ]
 },
 {
@@ -2643,6 +2703,11 @@
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
 }
 ]
 },
@@ -3287,14 +3352,22 @@
 "t": "Lines and levels in space.",
 "k": "theoretical",
 "id": "4382a6abedbb",
-"x": "232bf8633de0"
+"x": "232bf8633de0",
+"L": [
+"calculus-supplement",
+8
+]
 },
 {
 "w": "5",
 "t": "Line equation.",
 "k": "theoretical",
 "id": "97e799e61d14",
-"x": "e70a3690384c"
+"x": "e70a3690384c",
+"L": [
+"calculus-supplement",
+8
+]
 },
 {
 "w": "6",
@@ -3308,7 +3381,11 @@
 "t": "Space level equivalence, level equivalence, intersectional lines, distance from point to level, corners between levels.",
 "k": "theoretical",
 "id": "80974cc6247f",
-"x": "fc4eec7680bc"
+"x": "fc4eec7680bc",
+"L": [
+"calculus-supplement",
+8
+]
 },
 {
 "w": "9",
@@ -3322,7 +3399,11 @@
 "t": "Transforming differential equilibrium and its plan, generating differential equations.",
 "k": "theoretical",
 "id": "c9c1c49face8",
-"x": "a0f7429f51e9"
+"x": "a0f7429f51e9",
+"L": [
+"adv-eng-math",
+7
+]
 },
 {
 "w": "11",
@@ -3364,6 +3445,16 @@
 {
 "id": "eng-math2",
 "title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
+},
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة",
+"rel": 1
 }
 ]
 },

@@ -119,16 +119,24 @@ def tokens(t):
 # شروح اللغة العامة تتكرر فيها مصطلحات النحو في كل محاضرة، فلا تصلح للمطابقة الاحتياطية
 NO_FALLBACK = {"arabic", "english", "nahw-taysir"}
 KEYS = json.loads(pathlib.Path("data/source/lecture-keys.json").read_text(encoding="utf8"))
+_rp = pathlib.Path("data/source/related.json")
+RELATED = json.loads(_rp.read_text(encoding="utf8")) if _rp.exists() else {}
 def match_topics(weeks, lesson_ids):
     """يطابق كل مفردة رسمية بمحاضرة من شرح المعيد عبر كلمات مفتاحية مكتوبة يدويًّا لكل محاضرة."""
     for w in weeks:
         t = w["t"].lower()
+        if re.match(r"\s*(preparatory week|الأسبوع التحضيري|أسبوع الإعداد)", t):
+            continue
         best = (0, None)
-        for cid in lesson_ids:
-            for i, keys in enumerate(KEYS.get(cid, [])):
-                sc = sum(len(k) for k in keys if k.lower() in t)
-                if sc > best[0]:
-                    best = (sc, [cid, i])
+        rel = [r for c in lesson_ids for r in RELATED.get(c, []) if r not in lesson_ids]
+        groups = [list(lesson_ids) + rel] if any(c in RELATED.get("_compete", []) for c in lesson_ids) else [lesson_ids, rel]
+        for g in groups:
+            if best[1]: break
+            for cid in dict.fromkeys(g):
+                for i, keys in enumerate(KEYS.get(cid, [])):
+                    sc = sum(len(k) for k in keys if k.lower() in t)
+                    if sc > best[0]:
+                        best = (sc, [cid, i])
         if best[1]:
             w["L"] = best[1]
             continue
@@ -192,6 +200,9 @@ for p in progs.values():
                         a, b = tl[w["w"]].split(":"); w["L"] = [a, int(b)]
             else:
                 match_topics(weeks, lk)
+                # الشقيق الذي أُخذت منه محاضرة يُذكر مع شروح المقرر
+                for x in dict.fromkeys(w["L"][0] for w in weeks if w.get("L")):
+                    if x not in lk: c["lessons"].append({"id": x, "title": json.loads(pathlib.Path(f"data/courses/{x}.json").read_text(encoding="utf8"))["title"], "rel": 1})
             for w in weeks:
                 if any(sk[:3] == (p["university"], p["department"], NK(c["name"])) and sk[3] in w["t"] for sk in SKIP):
                     w.pop("L", None)

@@ -345,6 +345,256 @@
      "why": "(1/4)∫₀⁴ 2x dx = (1/4)(16) = 4."
     }
    ]
+  },
+  {
+   "title": "الدوال الأسية واللوغاريتمية: الخواص والمشتقة والتكامل",
+   "html": "<p>الدالة <span class='m'>ln x</span> معكوس <span class='m'>e<sup>x</sup></span>: إحداهما تلغي الأخرى. ومجال اللوغاريتم الأعداد الموجبة وحدها.</p><h4>الخواص</h4><div class='eq'>ln(ab) = ln a + ln b</div><div class='eq'>ln(a/b) = ln a − ln b</div><div class='eq'>ln(aⁿ) = n ln a</div><div class='eq'>log<sub>a</sub> x = ln x / ln a</div><div class='eq'>aˣ = e<sup>x ln a</sup></div><h4>المشتقات</h4><div class='eq'>d/dx e<sup>u</sup> = e<sup>u</sup> · u′</div><div class='eq'>d/dx ln u = u′/u</div><div class='eq'>d/dx a<sup>u</sup> = a<sup>u</sup> · ln a · u′</div><div class='eq'>d/dx log<sub>a</sub> u = u′/(u ln a)</div><h4>التكاملات</h4><div class='eq'>∫ e<sup>x</sup> dx = e<sup>x</sup> + C</div><div class='eq'>∫ (1/x) dx = ln|x| + C</div><div class='eq'>∫ a<sup>x</sup> dx = a<sup>x</sup>/ln a + C</div><div class='eq'>∫ ln x dx = x ln x − x + C</div> <p>التكامل الأخير بالتجزئة: <span class='m'>u = ln x</span> و<span class='m'>dv = dx</span>.</p><h4>النمو والاضمحلال</h4><p>إذا كان معدل التغير يتناسب مع الكمية نفسها فالحل أسي:</p><div class='eq'>y = y₀ e<sup>kt</sup></div><p>موجب <span class='m'>k</span> نمو، وسالبه اضمحلال. وزمن التضاعف <span class='m'>ln 2 / k</span>.</p> <div class='ex'><b>مثال 1:</b> اشتق <span class='m'>y = ln(x² + 1)</span>.<div class='eq'>y′ = 2x/(x² + 1)</div><b>مثال 2:</b> كامل <span class='m'>x e<sup>x²</sup></span>. ضع <span class='m'>u = x²</span> فيكون <span class='m'>x dx = du/2</span>:<div class='eq'>∫ x e<sup>x²</sup> dx = ½ e<sup>x²</sup> + C</div><b>مثال 3:</b> كمية تنمو بمعدل 5٪ مستمر. متى تتضاعف؟<div class='eq'>t = ln 2 / 0.05 ≈ 13.86</div></div><p><b>خطأ شائع:</b> <span class='m'>ln(a + b)</span> لا يساوي <span class='m'>ln a + ln b</span>.</p>",
+   "questions": [
+    {
+     "q": "مشتقة ⁦ln(3x)⁩:",
+     "options": [
+      "3/x",
+      "1/x",
+      "1/(3x)",
+      "3"
+     ],
+     "answer": 1,
+     "why": "u′/u = 3/(3x) = 1/x."
+    },
+    {
+     "q": "∫ e^(2x) dx =",
+     "options": [
+      "e^(2x) + C",
+      "½ e^(2x) + C",
+      "2e^(2x) + C",
+      "e^(2x)/x + C"
+     ],
+     "answer": 1,
+     "why": "التعويض ⁦u = 2x⁩ يعطي معامل ½."
+    },
+    {
+     "q": "ln(e³) =",
+     "options": [
+      "e",
+      "3",
+      "3e",
+      "1"
+     ],
+     "answer": 1,
+     "why": "اللوغاريتم الطبيعي يلغي الأسية."
+    },
+    {
+     "q": "مشتقة ⁦2^x⁩:",
+     "options": [
+      "x 2^(x−1)",
+      "2^x ln 2",
+      "2^x",
+      "2^x / ln 2"
+     ],
+     "answer": 1,
+     "why": "الأس متغير، فلا تُستعمل قاعدة القوة."
+    }
+   ]
+  },
+  {
+   "title": "الدوال المثلثية العكسية والدوال الزائدية",
+   "html": "<h4>المثلثية العكسية</h4><p><span class='m'>sin⁻¹x</span> هي الزاوية التي جيبها <span class='m'>x</span>، وهي غير <span class='m'>1/sin x</span>.</p><ul><li>مجال <span class='m'>sin⁻¹x</span> من −1 إلى 1، ومداها من <span class='m'>−π/2</span> إلى <span class='m'>π/2</span>.</li><li>مجال <span class='m'>cos⁻¹x</span> من −1 إلى 1، ومداها من 0 إلى <span class='m'>π</span>.</li><li>مجال <span class='m'>tan⁻¹x</span> كل الأعداد، ومداها بين <span class='m'>−π/2</span> و<span class='m'>π/2</span>.</li></ul><div class='eq'>d/dx sin⁻¹u = u′/√(1 − u²)</div><div class='eq'>d/dx cos⁻¹u = −u′/√(1 − u²)</div><div class='eq'>d/dx tan⁻¹u = u′/(1 + u²)</div><div class='eq'>∫ dx/√(a² − x²) = sin⁻¹(x/a) + C</div><div class='eq'>∫ dx/(a² + x²) = (1/a) tan⁻¹(x/a) + C</div><h4>الدوال الزائدية</h4><div class='eq'>sinh x = (e<sup>x</sup> − e<sup>−x</sup>)/2</div><div class='eq'>cosh x = (e<sup>x</sup> + e<sup>−x</sup>)/2</div><div class='eq'>tanh x = sinh x / cosh x</div><div class='eq'>cosh²x − sinh²x = 1</div><div class='eq'>1 − tanh²x = sech²x</div><h4>مشتقاتها وتكاملاتها</h4><div class='eq'>d/dx sinh u = cosh u · u′</div><div class='eq'>d/dx cosh u = sinh u · u′</div><div class='eq'>d/dx tanh u = sech²u · u′</div><div class='eq'>∫ sinh x dx = cosh x + C</div><p>لاحظ أن مشتقة <span class='m'>cosh</span> موجبة، بخلاف مشتقة <span class='m'>cos</span>.</p><h4>الزائدية العكسية</h4><div class='eq'>sinh⁻¹x = ln(x + √(x² + 1))</div><div class='eq'>cosh⁻¹x = ln(x + √(x² − 1)), x ≥ 1</div><div class='eq'>tanh⁻¹x = ½ ln((1 + x)/(1 − x)), |x| < 1</div><div class='eq'>d/dx sinh⁻¹x = 1/√(x² + 1)</div><h4>أين تظهر؟</h4><p>السلك المعلق بين عمودين تحت وزنه يأخذ شكل <span class='keyterm'>السلسلة</span> (Catenary):</p><div class='eq'>y = a cosh(x/a)</div><div class='ex'><b>مثال 1:</b> احسب <span class='m'>cosh(ln 2)</span>.<div class='eq'>(2 + ½)/2 = 1.25</div><b>مثال 2:</b><div class='eq'>∫ dx/(9 + x²) = (1/3) tan⁻¹(x/3) + C</div><b>مثال 3:</b> مشتقة <span class='m'>tan⁻¹(2x)</span>:<div class='eq'>2/(1 + 4x²)</div></div>",
+   "questions": [
+    {
+     "q": "cosh²x − sinh²x =",
+     "options": [
+      "0",
+      "1",
+      "cosh 2x",
+      "−1"
+     ],
+     "answer": 1,
+     "why": "الهوية الزائدية الأساسية."
+    },
+    {
+     "q": "مشتقة ⁦cosh x⁩:",
+     "options": [
+      "−sinh x",
+      "sinh x",
+      "sech²x",
+      "−cosh x"
+     ],
+     "answer": 1,
+     "why": "موجبة، بخلاف ⁦cos⁩."
+    },
+    {
+     "q": "∫ dx/(1 + x²) =",
+     "options": [
+      "ln(1 + x²) + C",
+      "tan⁻¹x + C",
+      "sin⁻¹x + C",
+      "1/(1+x)² + C"
+     ],
+     "answer": 1,
+     "why": "من مشتقة ⁦tan⁻¹x⁩."
+    },
+    {
+     "q": "sinh(ln 2) =",
+     "options": [
+      "0.75",
+      "1.25",
+      "2",
+      "0.5"
+     ],
+     "answer": 0,
+     "why": "(2 − ½)/2 = 0.75."
+    },
+    {
+     "q": "مدى ⁦sin⁻¹x⁩:",
+     "options": [
+      "[0, π]",
+      "[−π/2, π/2]",
+      "[−1, 1]",
+      "كل الأعداد"
+     ],
+     "answer": 1,
+     "why": "ليكون للدالة قيمة واحدة."
+    }
+   ]
+  },
+  {
+   "title": "الطرائق العددية والتكامل المعتل",
+   "html": "<h4>طريقة نيوتن لإيجاد الجذور</h4><p>نبدأ بتخمين، ونتبع المماس إلى المحور، ثم نكرر:</p><div class='eq'>xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)</div><p>تسرع حين يكون التخمين قريبًا، وتفشل إذا اقترب <span class='m'>f′(xₙ)</span> من الصفر.</p><h4>قاعدة شبه المنحرف</h4><p>نقسم الفترة إلى <span class='m'>n</span> أقسام عرض كل منها <span class='m'>h = (b − a)/n</span>:</p><div class='eq'>∫ f dx ≈ (h/2)[y₀ + 2y₁ + 2y₂ + … + 2yₙ₋₁ + yₙ]</div><h4>قاعدة سمبسون</h4><p>أدق، وتشترط أن يكون <span class='m'>n</span> زوجيًّا:</p><div class='eq'>∫ f dx ≈ (h/3)[y₀ + 4y₁ + 2y₂ + 4y₃ + … + 4yₙ₋₁ + yₙ]</div><h4>التكامل المعتل</h4><p>حدّه لا نهائي، أو دالته غير محدودة داخل الفترة. نستبدل الحد بمتغير ثم نأخذ الغاية:</p><div class='eq'>∫₁^∞ f dx = lim(b→∞) ∫₁<sup>b</sup> f dx</div><p>إن كانت الغاية عددًا فالتكامل <b>متقارب</b>، وإلا فهو <b>متباعد</b>. والتكامل <span class='m'>∫₁^∞ dx/xᵖ</span> يتقارب إذا كان <span class='m'>p > 1</span>.</p><div class='ex'><b>مثال 1:</b> <span class='m'>√2</span> بطريقة نيوتن، <span class='m'>f = x² − 2</span>، والبداية 1.5:<div class='eq'>x₁ = 1.5 − 0.25/3 = 1.41667</div><div class='eq'>x₂ = 1.414216</div><b>مثال 2:</b> سمبسون للدالة <span class='m'>x²</span> من 0 إلى 2 مع <span class='m'>n = 4</span> و<span class='m'>h = 0.5</span>:<div class='eq'>(0.5/3)[0 + 4(0.25) + 2(1) + 4(2.25) + 4] = 2.6667</div>وهي القيمة المضبوطة 8/3، لأن سمبسون مضبوطة حتى الدرجة الثالثة.<br><b>مثال 3:</b><div class='eq'>∫₁^∞ dx/x² = lim(b→∞) (1 − 1/b) = 1</div></div>",
+   "questions": [
+    {
+     "q": "قاعدة سمبسون تشترط أن يكون عدد الأقسام:",
+     "options": [
+      "فرديًّا",
+      "زوجيًّا",
+      "أوليًّا",
+      "أكبر من 10"
+     ],
+     "answer": 1,
+     "why": "لأنها تأخذ كل قسمين معًا."
+    },
+    {
+     "q": "∫₁^∞ dx/x :",
+     "options": [
+      "يساوي 1",
+      "متباعد",
+      "يساوي 0",
+      "يساوي ⁦e⁩"
+     ],
+     "answer": 1,
+     "why": "⁦ln b⁩ يزداد بلا حد."
+    },
+    {
+     "q": "طريقة نيوتن تتعثر إذا كانت:",
+     "options": [
+      "⁦f′⁩ قريبة من الصفر",
+      "⁦f⁩ موجبة",
+      "⁦x⁩ صحيحًا",
+      "⁦f″⁩ سالبة"
+     ],
+     "answer": 0,
+     "why": "القسمة على مقدار صغير تبعد التخمين."
+    },
+    {
+     "q": "معاملات سمبسون الداخلية تتناوب:",
+     "options": [
+      "2 ثم 4",
+      "4 ثم 2",
+      "3 ثم 3",
+      "1 ثم 2"
+     ],
+     "answer": 1,
+     "why": "وتبدأ بأربعة بعد الطرف الأول."
+    }
+   ]
+  },
+  {
+   "title": "القيم القصوى لدوال متغيرين ومضاعفات لاغرانج",
+   "html": "<h4>النقاط الحرجة</h4><p>للدالة <span class='m'>f(x, y)</span> نحل معًا:</p><div class='eq'>fₓ = 0 ، f<sub>y</sub> = 0</div><h4>اختبار المشتقة الثانية</h4><div class='eq'>D = fₓₓ f<sub>y</sub>y − (f<sub>x</sub>y)²</div><ul><li><span class='m'>D &gt; 0</span> و<span class='m'>fₓₓ &gt; 0</span>: قيمة صغرى محلية.</li><li><span class='m'>D &gt; 0</span> و<span class='m'>fₓₓ &lt; 0</span>: قيمة عظمى محلية.</li><li><span class='m'>D &lt; 0</span>: <span class='keyterm'>نقطة سرج</span>، ترتفع في اتجاه وتنخفض في آخر.</li><li><span class='m'>D = 0</span>: الاختبار لا يحسم.</li></ul><h4>مضاعفات لاغرانج</h4><p>لإيجاد أكبر قيمة أو أصغرها مع قيد <span class='m'>g(x, y) = 0</span> نحل:</p><div class='eq'>∇f = λ ∇g ، g = 0</div><p>ومعناها الهندسي أن منحنى المستوى للدالة يمس منحنى القيد عند الحل.</p><div class='ex'><b>مثال 1:</b> <span class='m'>f = x² + y² − 4x − 6y</span>.<div class='eq'>fₓ = 2x − 4 = 0 → x = 2</div><div class='eq'>f<sub>y</sub> = 2y − 6 = 0 → y = 3</div><div class='eq'>D = 2·2 − 0 = 4</div>موجب و<span class='m'>fₓₓ = 2</span>، فهي قيمة صغرى مقدارها −13.<br><b>مثال 2:</b> أكبر مساحة لمستطيل محيطه 20. الدالة <span class='m'>f = xy</span> والقيد <span class='m'>x + y = 10</span>.<div class='eq'>y = λ ، x = λ → x = y = 5</div><div class='eq'>f = 25</div>فالمربع أكبرها مساحة.</div>",
+   "questions": [
+    {
+     "q": "إذا كان ⁦D⁩ سالبًا فالنقطة:",
+     "options": [
+      "عظمى",
+      "صغرى",
+      "سرج",
+      "غير حرجة"
+     ],
+     "answer": 2,
+     "why": "تتغير طبيعتها مع الاتجاه."
+    },
+    {
+     "q": "النقطة الحرجة للدالة ⁦x² + y² − 2x⁩:",
+     "options": [
+      "(0, 0)",
+      "(1, 0)",
+      "(2, 0)",
+      "(1, 1)"
+     ],
+     "answer": 1,
+     "why": "⁦2x − 2 = 0⁩ و⁦2y = 0⁩."
+    },
+    {
+     "q": "λ في طريقة لاغرانج:",
+     "options": [
+      "المتغير الأول",
+      "مضاعف مجهول يربط التدرجين",
+      "قيمة الدالة",
+      "قيمة القيد دائمًا"
+     ],
+     "answer": 1,
+     "why": "∇f = λ∇g."
+    },
+    {
+     "q": "عددان مجموعهما 12 وحاصل ضربهما أكبر ما يمكن:",
+     "options": [
+      "4 و8",
+      "6 و6",
+      "5 و7",
+      "2 و10"
+     ],
+     "answer": 1,
+     "why": "التساوي يعطي 36."
+    }
+   ]
+  },
+  {
+   "title": "الرياضيات المالية: الفائدة والدفعات",
+   "html": "<p>موضوع حسابي يرد في مقررات الإدارة والزراعة. والرموز: <span class='m'>P</span> المبلغ الأصلي، و<span class='m'>r</span> المعدل لكل مدة، و<span class='m'>n</span> عدد المدد، و<span class='m'>A</span> الجملة.</p><h4>الفائدة البسيطة</h4><p>تُحسب على الأصل وحده:</p><div class='eq'>I = P r n</div><div class='eq'>A = P(1 + r n)</div><h4>الفائدة المركبة</h4><p>تُحسب على الأصل وما تراكم:</p><div class='eq'>A = P(1 + r)ⁿ</div><h4>القيمة الحالية</h4><p>قيمة مبلغ مستقبلي اليوم:</p><div class='eq'>P = A/(1 + r)ⁿ</div><h4>الدفعات المتساوية</h4><p>دفعة <span class='m'>R</span> في نهاية كل مدة:</p><div class='eq'>القيمة المستقبلية = R [(1 + r)ⁿ − 1]/r</div><div class='eq'>القيمة الحالية = R [1 − (1 + r)⁻ⁿ]/r</div><div class='ex'><b>مثال:</b> مبلغ 1000 بمعدل 10٪ سنويًّا لثلاث سنوات.<div class='eq'>بسيطة: 1000(1 + 0.3) = 1300</div><div class='eq'>مركبة: 1000(1.1)³ = 1331</div>ودفعة سنوية مقدارها 100 بالمعدل نفسه لثلاث سنوات:<div class='eq'>100(1.331 − 1)/0.1 = 331</div></div><p>انتبه إلى توحيد الوحدات: إذا كان المعدل سنويًّا والمدد أشهرًا فحوّل أحدهما قبل التعويض. والشرح هنا للحساب، وحكم المعاملة يُسأل عنه أهل الاختصاص الشرعي.</p>",
+   "questions": [
+    {
+     "q": "جملة 1000 بفائدة مركبة 10٪ لثلاث سنوات:",
+     "options": [
+      "1300",
+      "1331",
+      "1310",
+      "1030"
+     ],
+     "answer": 1,
+     "why": "1000 × 1.1³."
+    },
+    {
+     "q": "الفرق بين البسيطة والمركبة أن المركبة تُحسب على:",
+     "options": [
+      "الأصل وحده",
+      "الأصل وما تراكم",
+      "آخر دفعة",
+      "المدة وحدها"
+     ],
+     "answer": 1,
+     "why": "لذلك تنمو أسيًّا."
+    },
+    {
+     "q": "القيمة الحالية لمبلغ 1210 بعد سنتين بمعدل 10٪:",
+     "options": [
+      "1000",
+      "1100",
+      "1089",
+      "968"
+     ],
+     "answer": 0,
+     "why": "1210/1.21 = 1000."
+    }
+   ]
   }
  ],
  "quiz": [

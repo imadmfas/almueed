@@ -409,7 +409,7 @@
 "x": "0547e53e1484",
 "L": [
 "eng-math1",
-1
+6
 ]
 },
 {
@@ -431,7 +431,7 @@
 "x": "6191ddfa9e4c",
 "L": [
 "eng-math1",
-2
+3
 ]
 },
 {
@@ -446,7 +446,11 @@
 "t": "Newton method approximation.",
 "k": "weekly",
 "id": "2a5e70314d01",
-"x": "5cf9eab876be"
+"x": "5cf9eab876be",
+"L": [
+"eng-math1",
+13
+]
 },
 {
 "w": "9",
@@ -464,14 +468,22 @@
 "t": "Applications Area, Volume",
 "k": "weekly",
 "id": "cf9278013b95",
-"x": "fd1bf7f46a94"
+"x": "fd1bf7f46a94",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "11",
 "t": "Length of curve ,surface area",
 "k": "weekly",
 "id": "9abe157c8844",
-"x": "1e92592870b0"
+"x": "1e92592870b0",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "12",
@@ -481,7 +493,7 @@
 "x": "72b95fc1bc4d",
 "L": [
 "eng-math1",
-2
+12
 ]
 },
 {
@@ -492,7 +504,7 @@
 "x": "64e039229288",
 "L": [
 "eng-math1",
-0
+11
 ]
 },
 {
@@ -503,7 +515,7 @@
 "x": "524da8b8242d",
 "L": [
 "eng-math1",
-0
+12
 ]
 },
 {
@@ -529,6 +541,11 @@
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
 }
 ]
 },
@@ -1598,7 +1615,11 @@
 "t": "Integration involving ax2+bx+c",
 "k": "weekly",
 "id": "db5b0c766cac",
-"x": "b6fdc9d08d82"
+"x": "b6fdc9d08d82",
+"L": [
+"eng-math1",
+8
+]
 },
 {
 "w": "3",
@@ -1616,7 +1637,11 @@
 "t": "Integration powers of sine , cosine, secant and tangent",
 "k": "weekly",
 "id": "86eeb903072f",
-"x": "38108244daf9"
+"x": "38108244daf9",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "5",
@@ -1634,7 +1659,11 @@
 "t": "Integration involving rational exponent",
 "k": "weekly",
 "id": "6089a419d708",
-"x": "16aa52d72f72"
+"x": "16aa52d72f72",
+"L": [
+"eng-math1",
+8
+]
 },
 {
 "w": "7",
@@ -1648,7 +1677,11 @@
 "t": "Improper integrals",
 "k": "weekly",
 "id": "48cdd934e0ea",
-"x": "936bac164a77"
+"x": "936bac164a77",
+"L": [
+"eng-math1",
+13
+]
 },
 {
 "w": "9",
@@ -2035,7 +2068,11 @@
 "t": "Relative Measurements: Coefficient of Variation and Standard Score (Z)",
 "k": "weekly",
 "id": "c4be60052e23",
-"x": "bb2f3091d412"
+"x": "bb2f3091d412",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "11",
@@ -2056,7 +2093,7 @@
 "x": "04e7117c8e68",
 "L": [
 "prob-stats-eng",
-2
+11
 ]
 },
 {
@@ -2207,7 +2244,7 @@
 "id": "c68fa8e2557e",
 "x": "1b5b72c54602",
 "L": [
-"diff-equations-series",
+"calculus-supplement",
 4
 ]
 },
@@ -2282,6 +2319,11 @@
 {
 "id": "diff-equations-series",
 "title": "المعادلات التفاضلية والمتسلسلات"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
 }
 ]
 },
@@ -3300,14 +3342,22 @@
 "t": "Multiple Integrals: Physical Applications",
 "k": "weekly",
 "id": "14b5e6540acb",
-"x": "9fe022f37665"
+"x": "9fe022f37665",
+"L": [
+"calculus-supplement",
+9
+]
 },
 {
 "w": "4",
 "t": "Lagrange Multipliers",
 "k": "weekly",
 "id": "685a0a19a592",
-"x": "50993b4bcddd"
+"x": "50993b4bcddd",
+"L": [
+"eng-math1",
+14
+]
 },
 {
 "w": "5",
@@ -3336,14 +3386,22 @@
 "t": "Parametric Equations, Equations of Lines & Planes",
 "k": "weekly",
 "id": "cff0b3c6bd6d",
-"x": "52eb1545b5d1"
+"x": "52eb1545b5d1",
+"L": [
+"calculus-supplement",
+8
+]
 },
 {
 "w": "8",
 "t": "Parametric Equations, Equations of Lines & Planes",
 "k": "weekly",
 "id": "37c72972f370",
-"x": "3bfa4de042fe"
+"x": "3bfa4de042fe",
+"L": [
+"calculus-supplement",
+8
+]
 },
 {
 "w": "9",
@@ -3352,8 +3410,8 @@
 "id": "2590c68195d4",
 "x": "edd2c88fa977",
 "L": [
-"eng-math2",
-0
+"eng-math1",
+2
 ]
 },
 {
@@ -3405,14 +3463,22 @@
 "t": "Maxima, Minima & Saddle Points",
 "k": "weekly",
 "id": "de22c64b3542",
-"x": "3af44eb67411"
+"x": "3af44eb67411",
+"L": [
+"eng-math1",
+14
+]
 },
 {
 "w": "15",
 "t": "Maxima, Minima & Saddle Points of a function over closed intertial",
 "k": "weekly",
 "id": "abc2988fef59",
-"x": "bcb8ecc25bf2"
+"x": "bcb8ecc25bf2",
+"L": [
+"eng-math1",
+14
+]
 }
 ],
 "lessons": [
@@ -3423,6 +3489,11 @@
 {
 "id": "calculus-supplement",
 "title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
+},
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)",
+"rel": 1
 }
 ]
 },

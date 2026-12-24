@@ -120,7 +120,11 @@
 "t": "Chi-square test and Fisher's exact test",
 "k": "weekly",
 "id": "61b27ddaf67b",
-"x": "2b42258814e4"
+"x": "2b42258814e4",
+"L": [
+"prob-stats-eng",
+9
+]
 },
 {
 "w": "15",
@@ -4688,7 +4692,11 @@
 "t": "Drugs for disorders of the respiratory system",
 "k": "weekly",
 "id": "3c539588fbee",
-"x": "cf01a40a85b4"
+"x": "cf01a40a85b4",
+"L": [
+"pharmacology-2",
+6
+]
 },
 {
 "w": "14",
@@ -4702,13 +4710,22 @@
 "t": "Antihyperlipidaemic drugs",
 "k": "weekly",
 "id": "546fb82fb454",
-"x": "6fff1fbdbcbe"
+"x": "6fff1fbdbcbe",
+"L": [
+"pharmacology-2",
+5
+]
 }
 ],
 "lessons": [
 {
 "id": "pharmacology-3",
 "title": "علم الأدوية 3: الهرمونات والالتهاب والسرطان"
+},
+{
+"id": "pharmacology-2",
+"title": "علم الأدوية 2: الجهاز العصبي والقلب والدم والهضم والتنفس",
+"rel": 1
 }
 ]
 },

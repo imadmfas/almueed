@@ -930,14 +930,22 @@
 "t": "Matrix, properties, and operations",
 "k": "theoretical",
 "id": "f3f5422dafe9",
-"x": "d82d433b71e8"
+"x": "d82d433b71e8",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "2",
 "t": "Determinants and properties of determinants Inverse of square matrix by determinants",
 "k": "theoretical",
 "id": "a32662170249",
-"x": "73aa81b54edc"
+"x": "73aa81b54edc",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "3",
@@ -946,8 +954,8 @@
 "id": "f68ae0cd978a",
 "x": "c8e4b574466b",
 "L": [
-"eng-math1",
-0
+"eng-math2",
+3
 ]
 },
 {
@@ -969,7 +977,7 @@
 "x": "02a5d8381cb9",
 "L": [
 "eng-math1",
-6
+12
 ]
 },
 {
@@ -980,7 +988,7 @@
 "x": "233491f459ab",
 "L": [
 "eng-math1",
-6
+11
 ]
 },
 {
@@ -991,7 +999,7 @@
 "x": "7187eabd79ff",
 "L": [
 "eng-math1",
-6
+12
 ]
 },
 {
@@ -1024,7 +1032,11 @@
 "t": "Applications of integration, approximation(trapezoidal rule, Simpson's rule ) Area between curves",
 "k": "theoretical",
 "id": "0ab7b42443ff",
-"x": "d472d576f0ad"
+"x": "d472d576f0ad",
+"L": [
+"eng-math1",
+13
+]
 },
 {
 "w": "15",
@@ -1038,6 +1050,11 @@
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)",
+"rel": 1
 }
 ]
 },
@@ -2133,28 +2150,44 @@
 "t": "Techniques of integration: substitution and integration by parts",
 "k": "theoretical",
 "id": "acad37772073",
-"x": "0d278250d7bc"
+"x": "0d278250d7bc",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "2",
 "t": "Trigonometric integrals, trigonometric substitution and partial fractions",
 "k": "theoretical",
 "id": "78e3c2c71fe4",
-"x": "c21b449d9fd4"
+"x": "c21b449d9fd4",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "3",
 "t": "Applications of the definite integral: area, volume of revolution, arc length, average and RMS value",
 "k": "theoretical",
 "id": "749b353a25be",
-"x": "7035945752dc"
+"x": "7035945752dc",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "4",
 "t": "Polar coordinates: conversion, graphs and areas in polar form",
 "k": "theoretical",
 "id": "ea41c2cb4952",
-"x": "3bd075bfdb8a"
+"x": "3bd075bfdb8a",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "5",
@@ -2163,8 +2196,8 @@
 "id": "1c738ad65a39",
 "x": "253a0381d4ab",
 "L": [
-"eng-math2",
-3
+"eng-math1",
+12
 ]
 },
 {
@@ -2172,7 +2205,11 @@
 "t": "Complex numbers: rectangular, polar and exponential forms, operations, De Moivre's theorem and roots",
 "k": "theoretical",
 "id": "86bedd9893f5",
-"x": "377da7054896"
+"x": "377da7054896",
+"L": [
+"adv-eng-math",
+0
+]
 },
 {
 "w": "8",
@@ -2203,8 +2240,8 @@
 "id": "64d0f039c72a",
 "x": "637e4c09d036",
 "L": [
-"eng-math2",
-0
+"calculus-supplement",
+8
 ]
 },
 {
@@ -2212,14 +2249,22 @@
 "t": "Sequences and series: convergence tests, power series",
 "k": "theoretical",
 "id": "7dd195f843e9",
-"x": "79afc250faa3"
+"x": "79afc250faa3",
+"L": [
+"calculus-supplement",
+4
+]
 },
 {
 "w": "12",
 "t": "Functions of several variables and partial derivatives",
 "k": "theoretical",
 "id": "7ad4dd20ff53",
-"x": "0898d4c78f74"
+"x": "0898d4c78f74",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "13",
@@ -2228,8 +2273,8 @@
 "id": "3d1fa1874373",
 "x": "fbf9e08918e9",
 "L": [
-"eng-math2",
-4
+"adv-eng-math",
+7
 ]
 },
 {
@@ -2237,7 +2282,11 @@
 "t": "Applications of first-order ODEs to RC and RL circuits and growth/decay problems",
 "k": "theoretical",
 "id": "73965376fdf9",
-"x": "da48b9e6e32d"
+"x": "da48b9e6e32d",
+"L": [
+"adv-eng-math",
+7
+]
 },
 {
 "w": "15",
@@ -2251,6 +2300,21 @@
 {
 "id": "eng-math2",
 "title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)",
+"rel": 1
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
+},
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة",
+"rel": 1
 }
 ]
 },
@@ -2271,42 +2335,66 @@
 "t": "سورة الحج 1 - 5",
 "k": "theoretical",
 "id": "2b61d0b0298a",
-"x": "164e45f62e13"
+"x": "164e45f62e13",
+"L": [
+"arabic",
+20
+]
 },
 {
 "w": "2",
 "t": "الحديث النبوي الشريف خيركم من علم القران وتعلمه",
 "k": "theoretical",
 "id": "5305623acf32",
-"x": "75c8a626a9c0"
+"x": "75c8a626a9c0",
+"L": [
+"arabic",
+21
+]
 },
 {
 "w": "3",
 "t": "المعلقات الشعرية",
 "k": "theoretical",
 "id": "30e0d18316fc",
-"x": "31beb10b4373"
+"x": "31beb10b4373",
+"L": [
+"arabic",
+16
+]
 },
 {
 "w": "4",
 "t": "أقسام الكلام",
 "k": "theoretical",
 "id": "e687b24ad56f",
-"x": "ad0f830a9daa"
+"x": "ad0f830a9daa",
+"L": [
+"arabic",
+7
+]
 },
 {
 "w": "5",
 "t": "القيم الإنسانية في الشعر الجاهلي الإسلام والشعر",
 "k": "theoretical",
 "id": "d92ae54fde9e",
-"x": "a68f57c80367"
+"x": "a68f57c80367",
+"L": [
+"arabic",
+16
+]
 },
 {
 "w": "6",
 "t": "المبتدأ و الخبر",
 "k": "theoretical",
 "id": "b76c03f06273",
-"x": "9c637dcd29df"
+"x": "9c637dcd29df",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "8",
@@ -2335,21 +2423,33 @@
 "t": "البلاغة العربية تعريفها وعلاقتها باللغة العربية التشبيه تعريفه وأنواعه",
 "k": "theoretical",
 "id": "fa9ecc151cf5",
-"x": "9da151f381d7"
+"x": "9da151f381d7",
+"L": [
+"arabic",
+14
+]
 },
 {
 "w": "11",
 "t": "الأخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "1b30251cdcb5",
-"x": "c46490e58c20"
+"x": "c46490e58c20",
+"L": [
+"arabic",
+6
+]
 },
 {
 "w": "12",
 "t": "عنية من قصيرة بن الرومي عدوك من صديقك مستفاد",
 "k": "theoretical",
 "id": "7a825b59d6d4",
-"x": "da583772bfa9"
+"x": "da583772bfa9",
+"L": [
+"arabic",
+17
+]
 },
 {
 "w": "13",
@@ -2363,7 +2463,11 @@
 "t": "كان و أخواتها",
 "k": "theoretical",
 "id": "a40d5ad7adc4",
-"x": "7f54d95c3607"
+"x": "7f54d95c3607",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "15",
@@ -4455,35 +4559,55 @@
 "t": "سورة يوسف",
 "k": "theoretical",
 "id": "5e8f53c22d51",
-"x": "0c29bdc1fb46"
+"x": "0c29bdc1fb46",
+"L": [
+"arabic",
+20
+]
 },
 {
 "w": "2",
 "t": "الحديث ( العمل )",
 "k": "theoretical",
 "id": "f99d41454605",
-"x": "545339801ed1"
+"x": "545339801ed1",
+"L": [
+"arabic",
+21
+]
 },
 {
 "w": "3",
 "t": "السياب أنشودة المطر",
 "k": "theoretical",
 "id": "4fb33182501a",
-"x": "5e995e34ee64"
+"x": "5e995e34ee64",
+"L": [
+"arabic",
+18
+]
 },
 {
 "w": "4",
 "t": "محمد مهدي الجواهري",
 "k": "theoretical",
 "id": "ad079708feab",
-"x": "dbf1b3ad8f34"
+"x": "dbf1b3ad8f34",
+"L": [
+"arabic",
+18
+]
 },
 {
 "w": "5",
 "t": "فنون النثر",
 "k": "theoretical",
 "id": "33be6caf46f8",
-"x": "e06db6c704f6"
+"x": "e06db6c704f6",
+"L": [
+"arabic",
+19
+]
 },
 {
 "w": "6",
@@ -4501,14 +4625,22 @@
 "t": "الفعل المضارع بنصبه وجزمه",
 "k": "theoretical",
 "id": "18df3a267bdf",
-"x": "a4698f2624bd"
+"x": "a4698f2624bd",
+"L": [
+"arabic",
+9
+]
 },
 {
 "w": "9",
 "t": "المنصوبات م.به و الحال",
 "k": "theoretical",
 "id": "2a9d1980a8f7",
-"x": "5ae187b2b4ae"
+"x": "5ae187b2b4ae",
+"L": [
+"arabic",
+10
+]
 },
 {
 "w": "10",
@@ -4526,28 +4658,44 @@
 "t": "كتابة الضاد و الظاء",
 "k": "theoretical",
 "id": "09ef9c910389",
-"x": "7d074767981d"
+"x": "7d074767981d",
+"L": [
+"arabic",
+4
+]
 },
 {
 "w": "12",
 "t": "البلاغة علم البديع المحسنات اللفظية",
 "k": "theoretical",
 "id": "098ad6df472b",
-"x": "3e0d1697795d"
+"x": "3e0d1697795d",
+"L": [
+"arabic",
+15
+]
 },
 {
 "w": "13",
 "t": "الألف المقصوره و الممدوده",
 "k": "theoretical",
 "id": "1e7c41b0bfc9",
-"x": "447bd831fe40"
+"x": "447bd831fe40",
+"L": [
+"arabic",
+5
+]
 },
 {
 "w": "14",
 "t": "الأخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "bc8afd0901fd",
-"x": "9d9acf7d6483"
+"x": "9d9acf7d6483",
+"L": [
+"arabic",
+6
+]
 },
 {
 "w": "15",

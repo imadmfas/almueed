@@ -553,7 +553,11 @@
 "t": "Mathematical background: matrix types, operations, and properties",
 "k": "theoretical",
 "id": "138e2db7377f",
-"x": "e81d7ba04284"
+"x": "e81d7ba04284",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "2",
@@ -562,8 +566,8 @@
 "id": "d0e9c76d6e7a",
 "x": "acbf86c0bebc",
 "L": [
-"eng-math1",
-2
+"eng-math2",
+3
 ]
 },
 {
@@ -607,7 +611,7 @@
 "x": "552e902ee83e",
 "L": [
 "eng-math1",
-2
+11
 ]
 },
 {
@@ -651,7 +655,7 @@
 "x": "904b9e21d3b0",
 "L": [
 "eng-math1",
-3
+11
 ]
 },
 {
@@ -670,7 +674,11 @@
 "t": "Matrix, properties, and operations Determinants and properties of determinants",
 "k": "theoretical",
 "id": "073f5a84b17a",
-"x": "b37af0ffdd11"
+"x": "b37af0ffdd11",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "14",
@@ -679,8 +687,8 @@
 "id": "e61a4acf341c",
 "x": "044c5037ce0d",
 "L": [
-"eng-math1",
-0
+"eng-math2",
+3
 ]
 },
 {
@@ -695,6 +703,11 @@
 {
 "id": "eng-math1",
 "title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)",
+"rel": 1
 }
 ]
 },
@@ -1913,42 +1926,66 @@
 "t": "سورة الحج 1 - 5",
 "k": "theoretical",
 "id": "61f82af44828",
-"x": "2afe11473123"
+"x": "2afe11473123",
+"L": [
+"arabic",
+20
+]
 },
 {
 "w": "2",
 "t": "الحديث النبوي الشريف خيركم من علم القران وتعلمه",
 "k": "theoretical",
 "id": "90d00c38d1da",
-"x": "eb0a6179e1ca"
+"x": "eb0a6179e1ca",
+"L": [
+"arabic",
+21
+]
 },
 {
 "w": "3",
 "t": "المعلقات الشعريه",
 "k": "theoretical",
 "id": "f64d7647851c",
-"x": "2cc18df11e7c"
+"x": "2cc18df11e7c",
+"L": [
+"arabic",
+16
+]
 },
 {
 "w": "4",
 "t": "أقسام الكلام",
 "k": "theoretical",
 "id": "1d6948d5803d",
-"x": "48d1b5c5f999"
+"x": "48d1b5c5f999",
+"L": [
+"arabic",
+7
+]
 },
 {
 "w": "5",
 "t": "القيم الإنسانية في الشعر الجاهلي الإسلام والشعر",
 "k": "theoretical",
 "id": "5a3c644b7a2a",
-"x": "ac0411cfd39c"
+"x": "ac0411cfd39c",
+"L": [
+"arabic",
+16
+]
 },
 {
 "w": "6",
 "t": "المبتدأ والخبر",
 "k": "theoretical",
 "id": "3a051aa6255c",
-"x": "07ef19428828"
+"x": "07ef19428828",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "8",
@@ -1977,35 +2014,55 @@
 "t": "البلاغة العربية تعريفها وعلاقتها باللغة العربية التشبيه تعريفه و أنواع",
 "k": "theoretical",
 "id": "914f676f67fc",
-"x": "649d9d9742c4"
+"x": "649d9d9742c4",
+"L": [
+"arabic",
+14
+]
 },
 {
 "w": "11",
 "t": "الأخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "8165ddc75e90",
-"x": "e4a4a6283bc2"
+"x": "e4a4a6283bc2",
+"L": [
+"arabic",
+6
+]
 },
 {
 "w": "12",
 "t": "عنية من قصيرة بن الرومي عدوك من صديقك مستفاد",
 "k": "theoretical",
 "id": "dc48c3339d78",
-"x": "6a42109d615f"
+"x": "6a42109d615f",
+"L": [
+"arabic",
+17
+]
 },
 {
 "w": "13",
 "t": "إن وأخواتها",
 "k": "theoretical",
 "id": "70840c3efa0e",
-"x": "d460a9879010"
+"x": "d460a9879010",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "14",
 "t": "كان واخواتها",
 "k": "theoretical",
 "id": "22260096b5d0",
-"x": "6ffc1c9c237c"
+"x": "6ffc1c9c237c",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "15",
@@ -2820,7 +2877,7 @@
 "x": "a0332306b355",
 "L": [
 "electronics-fundamentals",
-1
+6
 ]
 },
 {
@@ -2835,7 +2892,11 @@
 "t": "UJT, SCR, Diac, Triac",
 "k": "practical",
 "id": "6faf342a06d6",
-"x": "ebdf31566182"
+"x": "ebdf31566182",
+"L": [
+"electronic-circuits",
+6
+]
 },
 {
 "w": "11",
@@ -2849,27 +2910,44 @@
 "t": "UJT, SCR, Diac, Triac",
 "k": "theoretical",
 "id": "2f71b78420f0",
-"x": "508393777334"
+"x": "508393777334",
+"L": [
+"electronic-circuits",
+6
+]
 },
 {
 "w": "13",
 "t": "UJT, SCR, Diac, Triac",
 "k": "theoretical",
 "id": "318a77ec4c86",
-"x": "a667377bb965"
+"x": "a667377bb965",
+"L": [
+"electronic-circuits",
+6
+]
 },
 {
 "w": "14",
 "t": "UJT, SCR, Diac, Triac",
 "k": "theoretical",
 "id": "7a8b23d54da5",
-"x": "79728a66cdb3"
+"x": "79728a66cdb3",
+"L": [
+"electronic-circuits",
+6
+]
 }
 ],
 "lessons": [
 {
 "id": "electronics-fundamentals",
 "title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)"
+},
+{
+"id": "electronic-circuits",
+"title": "الدوائر الإلكترونية (الترانزستور الحقلي والمضخمات)",
+"rel": 1
 }
 ]
 },
@@ -3768,7 +3846,11 @@
 "t": "Flip-Flops and Counters",
 "k": "practical",
 "id": "8952a3ae1550",
-"x": "0756e0b84b16"
+"x": "0756e0b84b16",
+"L": [
+"digital-systems",
+1
+]
 },
 {
 "w": "11",
@@ -3786,14 +3868,22 @@
 "t": "Latches and flip-flops: SR, D, JK and T; edge triggering",
 "k": "theoretical",
 "id": "9ae37c856082",
-"x": "9df626ac40b6"
+"x": "9df626ac40b6",
+"L": [
+"digital-systems",
+1
+]
 },
 {
 "w": "13",
 "t": "Counters (asynchronous and synchronous) and shift registers",
 "k": "theoretical",
 "id": "21c9dd0b880a",
-"x": "79dfc926a647"
+"x": "79dfc926a647",
+"L": [
+"digital-systems",
+6
+]
 },
 {
 "w": "14",
@@ -3814,6 +3904,11 @@
 {
 "id": "digital-logic",
 "title": "المنطق الرقمي والدوائر التوافقية"
+},
+{
+"id": "digital-systems",
+"title": "الأنظمة الرقمية (الدوائر التتابعية والمحولات)",
+"rel": 1
 }
 ]
 },
@@ -4078,28 +4173,44 @@
 "t": "BJT Characteristics",
 "k": "practical",
 "id": "ce5c3eff9fed",
-"x": "f48d532be7f6"
+"x": "f48d532be7f6",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "1",
 "t": "Bipolar junction transistor: structure, operation, currents and parameters α and β",
 "k": "theoretical",
 "id": "faf220130d0a",
-"x": "b9bc22ec0d4b"
+"x": "b9bc22ec0d4b",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "2",
 "t": "BJT characteristics: input, output and transfer curves, cut-off, saturation, active region, maximum ratings",
 "k": "theoretical",
 "id": "6eb3e412a73f",
-"x": "3d6ed3f63d46"
+"x": "3d6ed3f63d46",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "2",
 "t": "Voltage-Divider Bias",
 "k": "practical",
 "id": "f9c069b54945",
-"x": "fb9f7e34fa5f"
+"x": "fb9f7e34fa5f",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "3",
@@ -4120,14 +4231,22 @@
 "t": "The DC operating point: DC load line, Q-point, base bias",
 "k": "theoretical",
 "id": "20ad8d13d22d",
-"x": "39693d844a6b"
+"x": "39693d844a6b",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "4",
 "t": "Common-Emitter Amplifier",
 "k": "practical",
 "id": "a1cdff8d999d",
-"x": "eba8495d7aa6"
+"x": "eba8495d7aa6",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "5",
@@ -4141,7 +4260,11 @@
 "t": "Voltage-divider bias; emitter bias and collector-feedback bias; bias stability",
 "k": "theoretical",
 "id": "e69c45024dc0",
-"x": "04435a8c40e2"
+"x": "04435a8c40e2",
+"L": [
+"electronics-fundamentals",
+7
+]
 },
 {
 "w": "6",
@@ -4155,7 +4278,11 @@
 "t": "Common-Base Amplifier",
 "k": "practical",
 "id": "f176dced36cd",
-"x": "f11124ed9444"
+"x": "f11124ed9444",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "7",
@@ -4169,21 +4296,33 @@
 "t": "The common-emitter amplifier: voltage gain, input and output resistance, effect of bypass capacitor",
 "k": "theoretical",
 "id": "32f35c0fcff7",
-"x": "709c6a0346c1"
+"x": "709c6a0346c1",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "8",
 "t": "FET Characteristics and Biasing",
 "k": "practical",
 "id": "39d78f851668",
-"x": "6f9e4ea22e84"
+"x": "6f9e4ea22e84",
+"L": [
+"electronic-circuits",
+2
+]
 },
 {
 "w": "9",
 "t": "The common-collector (emitter follower) and common-base amplifiers",
 "k": "theoretical",
 "id": "0d7a5d9a1422",
-"x": "30724e94134b"
+"x": "30724e94134b",
+"L": [
+"electronics-fundamentals",
+6
+]
 },
 {
 "w": "9",
@@ -4266,6 +4405,11 @@
 {
 "id": "electronic-circuits",
 "title": "الدوائر الإلكترونية (الترانزستور الحقلي والمضخمات)"
+},
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)",
+"rel": 1
 }
 ]
 },
@@ -4297,28 +4441,44 @@
 "t": "Functions of several variables: domain, limits and continuity",
 "k": "theoretical",
 "id": "901f3201d241",
-"x": "afd2cfe8bf0e"
+"x": "afd2cfe8bf0e",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "3",
 "t": "Partial derivatives, directional derivative, gradient and the chain rule",
 "k": "theoretical",
 "id": "eb9ac5193d1f",
-"x": "1f6649c25ca4"
+"x": "1f6649c25ca4",
+"L": [
+"calculus-supplement",
+3
+]
 },
 {
 "w": "4",
 "t": "Sequences and series: tests of convergence and divergence; Taylor and Maclaurin series",
 "k": "theoretical",
 "id": "1a2f3452c784",
-"x": "41d3d21e5166"
+"x": "41d3d21e5166",
+"L": [
+"calculus-supplement",
+4
+]
 },
 {
 "w": "5",
 "t": "Ordinary differential equations: first-order (separable, linear, exact) and second order with constant coefficients",
 "k": "theoretical",
 "id": "bb1b0e18f367",
-"x": "a7ef024a3a4d"
+"x": "a7ef024a3a4d",
+"L": [
+"diff-equations-series",
+0
+]
 },
 {
 "w": "6",
@@ -4343,42 +4503,66 @@
 "t": "Complex numbers and complex variables; analytic functions and the Cauchy Riemann equations",
 "k": "theoretical",
 "id": "c8c0f07c40cb",
-"x": "b4282b6fc4da"
+"x": "b4282b6fc4da",
+"L": [
+"adv-eng-math",
+0
+]
 },
 {
 "w": "10",
 "t": "Polar coordinates and Cartesian 3-D; cylindrical and spherical coordinates",
 "k": "theoretical",
 "id": "cddbcfaf4a06",
-"x": "a1610e33c148"
+"x": "a1610e33c148",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "11",
 "t": "Improper integrals",
 "k": "theoretical",
 "id": "e7c0a2421964",
-"x": "19c76c426ed1"
+"x": "19c76c426ed1",
+"L": [
+"eng-math1",
+13
+]
 },
 {
 "w": "12",
 "t": "Multiple integration (double and triple integrals) and its applications: area, volume, mass and centroid",
 "k": "theoretical",
 "id": "80c64a8b844f",
-"x": "b06e23d6b411"
+"x": "b06e23d6b411",
+"L": [
+"calculus-supplement",
+9
+]
 },
 {
 "w": "13",
 "t": "Green's theorem and Stokes' theorem",
 "k": "theoretical",
 "id": "c22763aa79d7",
-"x": "a26e09e688a2"
+"x": "a26e09e688a2",
+"L": [
+"calculus-supplement",
+9
+]
 },
 {
 "w": "14",
 "t": "Fourier series and the Z-transform; applications to biomedical signals",
 "k": "theoretical",
 "id": "ba9bc3b66f04",
-"x": "246f077466ff"
+"x": "246f077466ff",
+"L": [
+"adv-eng-math",
+5
+]
 },
 {
 "w": "15",
@@ -4392,6 +4576,26 @@
 {
 "id": "eng-math2",
 "title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
+},
+{
+"id": "diff-equations-series",
+"title": "المعادلات التفاضلية والمتسلسلات",
+"rel": 1
+},
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة",
+"rel": 1
+},
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)",
+"rel": 1
 }
 ]
 },
@@ -4412,35 +4616,55 @@
 "t": "سورة يوسف",
 "k": "theoretical",
 "id": "3907cf8cd1c0",
-"x": "51786e7ff9b8"
+"x": "51786e7ff9b8",
+"L": [
+"arabic",
+20
+]
 },
 {
 "w": "2",
 "t": "الحديث ( العمل )",
 "k": "theoretical",
 "id": "3fea0784006b",
-"x": "10e1444993a8"
+"x": "10e1444993a8",
+"L": [
+"arabic",
+21
+]
 },
 {
 "w": "3",
 "t": "السياب أنشودة المطر",
 "k": "theoretical",
 "id": "f2a66ab61e6d",
-"x": "bdc987711d77"
+"x": "bdc987711d77",
+"L": [
+"arabic",
+18
+]
 },
 {
 "w": "4",
 "t": "محمد مهدي الجواهري",
 "k": "theoretical",
 "id": "0ac676647aab",
-"x": "55b420177423"
+"x": "55b420177423",
+"L": [
+"arabic",
+18
+]
 },
 {
 "w": "5",
 "t": "فنون النثر",
 "k": "theoretical",
 "id": "4aaea24f0e04",
-"x": "02ce6227403b"
+"x": "02ce6227403b",
+"L": [
+"arabic",
+19
+]
 },
 {
 "w": "6",
@@ -4458,14 +4682,22 @@
 "t": "الفعل المضارع بنصبه وجزمه",
 "k": "theoretical",
 "id": "be07d3465332",
-"x": "e11aecd37551"
+"x": "e11aecd37551",
+"L": [
+"arabic",
+9
+]
 },
 {
 "w": "9",
 "t": "المنصوبات م.به و الحال",
 "k": "theoretical",
 "id": "b5e757ed4fb0",
-"x": "b3f579d9d158"
+"x": "b3f579d9d158",
+"L": [
+"arabic",
+10
+]
 },
 {
 "w": "10",
@@ -4483,28 +4715,44 @@
 "t": "كتابة الضاد و الظاء",
 "k": "theoretical",
 "id": "f9ca3a0c877d",
-"x": "f980be46e4b9"
+"x": "f980be46e4b9",
+"L": [
+"arabic",
+4
+]
 },
 {
 "w": "12",
 "t": "البلاغة علم البديع المحسنات اللفظية",
 "k": "theoretical",
 "id": "bfe479c3108b",
-"x": "b160b2f6c836"
+"x": "b160b2f6c836",
+"L": [
+"arabic",
+15
+]
 },
 {
 "w": "13",
 "t": "الألف المقصوره و الممدوده",
 "k": "theoretical",
 "id": "84276632d22b",
-"x": "63a47f14a890"
+"x": "63a47f14a890",
+"L": [
+"arabic",
+5
+]
 },
 {
 "w": "14",
 "t": "الأخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "66acc69502f3",
-"x": "c43d3edf02aa"
+"x": "c43d3edf02aa",
+"L": [
+"arabic",
+6
+]
 },
 {
 "w": "15",

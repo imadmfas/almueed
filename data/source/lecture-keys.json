@@ -2,46 +2,54 @@
  "_": "كلمات مفتاحية لكل محاضرة في شروح المعيد، تُطابق بها المفردات الأسبوعية الرسمية بمحاضرتها. الترتيب يطابق ترتيب المحاضرات.",
  "eng-math1": [
   [
-   "line",
-   "circle",
-   "function",
+   "line and circle",
+   "circle equation",
    "domain",
-   "range",
-   "odd",
-   "even",
+   "odd, even",
    "intervals",
    "shifting function",
-   "graphing function"
+   "graphing function",
+   "algebraic functions",
+   "functions and",
+   "functions:",
+   "مخطط الميل",
+   "انواع الدوال",
+   "أنواع الدوال",
+   "even and odd",
+   "sets and functions",
+   "composition"
   ],
   [
    "limit",
    "continuity",
-   "infinity"
+   "الغاية",
+   "الغايات",
+   "الاستمرارية",
+   "حساب الاستمرارية لمختلف"
   ],
   [
    "differentiation",
    "derivative",
-   "rules",
    "definition as limit",
-   "function-derivative",
    "المشتقات",
-   "higher-order derivatives",
-   "rules of derivatives"
+   "rules of derivatives",
+   "حساب ال ميل"
   ],
   [
    "implicit",
-   "logarithmic",
-   "chain rule"
+   "logarithmic differentiation",
+   "chain rule",
+   "the chain"
   ],
   [
    "curve sketching",
    "hospital",
    "taylor",
    "maclaurin",
+   "mclaurin",
    "applications of differentiation",
    "hopital",
-   "l’hopital",
-   "higher-order derivatives"
+   "behaviour"
   ],
   [
    "indefinite",
@@ -53,28 +61,69 @@
    "تكامل"
   ],
   [
-   "trigonometric functions",
    "trigonometric substitution",
    "involving trigonometric",
-   "المثلثية"
+   "trigonometric integral",
+   "powers of sine",
+   "المثلثية",
+   "trigonometric functions",
+   "trigonometric graphs"
   ],
   [
-   "partial fractions",
-   "rational functions"
+   "partial fraction",
+   "integration of rational functions"
   ],
   [
    "roots",
-   "quadratics"
+   "quadratics",
+   "ax2+bx+c",
+   "rational exponent"
   ],
   [
    "definite integral",
    "area under",
-   "fundamental theorem of integral"
+   "fundamental theorem of integral",
+   "antiderivative"
   ],
   [
    "arc length",
    "average value",
    "areas between"
+  ],
+  [
+   "exponential",
+   "natural logarithm",
+   "logarithm",
+   "اللوغاريتم",
+   "ألسية"
+  ],
+  [
+   "hyperbolic",
+   "inverse trigonometric",
+   "inverse function",
+   "catenary",
+   "hyperbolic functions",
+   "their inverses"
+  ],
+  [
+   "newton",
+   "trapezoidal",
+   "simpson",
+   "numerical integration",
+   "improper integral"
+  ],
+  [
+   "lagrange mult",
+   "saddle",
+   "minima and saddle",
+   "minima & saddle",
+   "maximum and minimum",
+   "extreme values"
+  ],
+  [
+   "الفائدة",
+   "القسط السنوي",
+   "compound interest"
   ]
  ],
  "eng-math2": [
@@ -529,16 +578,21 @@
  ],
  "prob-stats-eng": [
   [
-   "terminology",
+   "basic terminology",
    "populations",
-   "samples"
+   "samples",
+   "sampling methods",
+   "المجتمع",
+   "العينة وأ"
   ],
   [
    "sample spaces",
    "events",
    "axioms",
    "probability theory",
-   "introduction to probability"
+   "introduction to probability",
+   "فضاءات العينة",
+   "مسلمات"
   ],
   [
    "conditional probabilit",
@@ -558,7 +612,9 @@
   [
    "binomial",
    "poisson",
-   "normal distribution"
+   "normal distribution",
+   "التوزيع الطبيعي",
+   "توزيعات الاحتمالات"
   ],
   [
    "joint distribution",
@@ -580,7 +636,12 @@
    "النزعة المركزية",
    "الوسيط",
    "التشتت",
-   "الانحراف"
+   "الانحراف",
+   "ungrouped",
+   "grouped",
+   "range, variance",
+   "quartile",
+   "مقاييس الموضع"
   ],
   [
    "relationship modelling",
@@ -589,7 +650,56 @@
    "correlation co-efficient"
   ],
   [
-   "chi square"
+   "chi square",
+   "chi-square test",
+   "مربع كاي"
+  ],
+  [
+   "qualitative and quantitative",
+   "raw data",
+   "class limits",
+   "measurement scales",
+   "types of variables",
+   "coefficient of variation",
+   "statistical tables",
+   "data collection",
+   "تنظيم البيانات",
+   "التوزيعات التكرارية",
+   "مستويات القياس",
+   "الجداول التكرارية"
+  ],
+  [
+   "combinatorial",
+   "permutation",
+   "combination",
+   "factorial",
+   "counting"
+  ],
+  [
+   "sampling distribution",
+   "confidence",
+   "فترات الثقة",
+   "توزيعات المعاينة",
+   "توزيع المعاينة",
+   "estimation"
+  ],
+  [
+   "hypothes",
+   "t-test",
+   "test t",
+   "f test",
+   "anova",
+   "analysis of variance",
+   "t test",
+   "significance test",
+   "الفرضيات",
+   "تحليل التباين",
+   "z test"
+  ],
+  [
+   "الأرقام القياسية",
+   "index number",
+   "القياسية المركبة"
   ]
  ],
  "microprocessors-8085": [
@@ -991,9 +1101,13 @@
   ],
   [
    "diode construction",
-   "biasing",
-   "characteristics",
-   "zener region"
+   "zener region",
+   "diode characteristic",
+   "diode biasing",
+   "forward bias",
+   "reverse bias",
+   "pn junction",
+   "p-n junction"
   ],
   [
    "load-line",
@@ -1028,7 +1142,10 @@
    "amplifying action",
    "bipolar junction transistor",
    "common emitter transi",
-   "common collector"
+   "common collector",
+   "bjt characteristics",
+   "bjt amplifier",
+   "transistor characteristics"
   ],
   [
    "operating point",
@@ -1040,7 +1157,10 @@
    "design operations",
    "dc biasing bjts",
    "multiple bjt",
-   "transistor biasing"
+   "transistor biasing",
+   "voltage divider biasing",
+   "voltage divider bias",
+   "q-point"
   ],
   [
    "switching networks",
@@ -1682,7 +1802,9 @@
   [
    "field effect transistor",
    "jfet",
-   "fet amplifiers"
+   "fet amplifiers",
+   "shockley",
+   "transfer characteristics"
   ],
   [
    "mosfet",
@@ -1692,7 +1814,9 @@
   [
    "jfet small-signal",
    "fet amplifier",
-   "biasing fet"
+   "biasing fet",
+   "fet characteristics and biasing",
+   "fet biasing"
   ],
   [
    "frequency considerations",
@@ -1736,7 +1860,10 @@
    "hyperbola"
   ],
   [
-   "polar coordinates"
+   "polar coordinates",
+   "polar coord",
+   "area by polar",
+   "areas in polar"
   ],
   [
    "cylindrical",
@@ -1745,12 +1872,18 @@
   [
    "partial derivatives",
    "del operation",
-   "vector fields"
+   "vector fields",
+   "partial derivative",
+   "functions of several variables",
+   "total derivative",
+   "partial differentiation"
   ],
   [
    "infinite series",
    "convergence and divergence",
-   "power series"
+   "power series",
+   "sequences",
+   "sequence"
   ],
   [
    "determinants"
@@ -1758,7 +1891,14 @@
   [
    "area of surface",
    "volume of revolution",
-   "length of plane curve"
+   "length of plane curve",
+   "volumes, solids",
+   "volume of rev",
+   "solids of revolution",
+   "surface area",
+   "lengths of plane",
+   "area, volume",
+   "length of curve"
   ],
   [
    "homogeneous systems"
@@ -1767,7 +1907,13 @@
    "lines and planes",
    "tangent and normal",
    "directional derivative",
-   "gradient vector"
+   "gradient vector",
+   "line equation",
+   "lines & planes",
+   "equations for lines",
+   "distance from a point",
+   "lines and levels",
+   "space level"
   ],
   [
    "double integral",
@@ -1775,7 +1921,9 @@
    "areas and volumes",
    "green’s theorem",
    "green's theorem",
-   "stokes"
+   "stokes",
+   "multiple integra",
+   "iterated"
   ]
  ],
  "medical-physics": [
@@ -5293,6 +5441,172 @@
   ],
   [
    "الترقيم"
+  ],
+  [
+   "الضاد",
+   "ضاد والظاء",
+   "الظاء"
+  ],
+  [
+   "المقصور",
+   "الممدود",
+   "المنقوص",
+   "الألف اللينة"
+  ],
+  [
+   "خطاء اللغوية",
+   "خطاء لغوية",
+   "الأخطاء الشائعة",
+   "الاخطاء الشائعة",
+   "خطاء الشائعة",
+   "أخطاء شائعة",
+   "القواعد اللغوية",
+   "اساسيات اللغة"
+  ],
+  [
+   "أقسام الكلام",
+   "اقسام الكلام",
+   "المعرب",
+   "المعرفة والنكرة",
+   "النكرة",
+   "التذكير والتأنيث",
+   "المذكر والمؤنث"
+  ],
+  [
+   "المبتدأ",
+   "المبتدا",
+   "كان وأخواتها",
+   "كان واخواتها",
+   "كان و أخواتها",
+   "كان و اخواتها",
+   "إن وأخواتها",
+   "إن واخواتها",
+   "ان واخواتها",
+   "ان وأخواتها",
+   "إن و أخواتها",
+   "النواسخ",
+   "الجملة الاسمية"
+  ],
+  [
+   "الفاعل",
+   "نائب الفاعل",
+   "الفعل المضارع",
+   "الفعل الماضي",
+   "المبني للمجهول",
+   "الجملة الفعلية",
+   "نصب الفعل",
+   "جزم الفعل"
+  ],
+  [
+   "المنصوبات",
+   "المفعول",
+   "الحال",
+   "التمييز",
+   "المستثنى",
+   "الاستثناء",
+   "المنادى"
+  ],
+  [
+   "المجرورات",
+   "حروف الجر",
+   "الإضافة",
+   "الاضافة",
+   "التوابع",
+   "النعت",
+   "التوكيد",
+   "العطف",
+   "البدل"
+  ],
+  [
+   "الميزان الصرفي",
+   "الجموع",
+   "المشتقات",
+   "اسم الفاعل"
+  ],
+  [
+   "جمع اللغة",
+   "نشأة اللغة",
+   "اهمية اللغة",
+   "أهمية اللغة",
+   "خصائص العربية",
+   "خصائص اللغة",
+   "المعجم",
+   "معجمات",
+   "المعاجم",
+   "امهات الكتب",
+   "أمهات الكتب"
+  ],
+  [
+   "البلاغة",
+   "البالغة",
+   "البلاغه",
+   "التشبيه",
+   "المجاز",
+   "الاستعارة",
+   "الكناية",
+   "علم البيان"
+  ],
+  [
+   "البديع",
+   "المحسنات",
+   "محسنات",
+   "الجناس",
+   "جناس",
+   "السجع",
+   "الطباق",
+   "طباق"
+  ],
+  [
+   "المعلقات",
+   "الجاهلي",
+   "الجاهي",
+   "موقف الإسلام",
+   "موقف الاسلام",
+   "الإسلام والشعر",
+   "عنترة",
+   "زهير",
+   "الشعر العربي",
+   "امرؤ القيس"
+  ],
+  [
+   "ابن الرومي",
+   "بن الرومي",
+   "المتنبي",
+   "الشريف الرضي",
+   "المعري",
+   "العباسي"
+  ],
+  [
+   "الجواهري",
+   "السياب",
+   "المطر",
+   "الشعر الحر",
+   "الشعر الحديث"
+  ],
+  [
+   "النثر",
+   "الخطابة",
+   "المقالة",
+   "المقامة",
+   "النقد",
+   "الخطاب الاداري",
+   "الخطاب الإداري",
+   "المخاطبات",
+   "الرسائل الادارية"
+  ],
+  [
+   "سورة الحج",
+   "الاسراء",
+   "الإسراء",
+   "سورة يوسف"
+  ],
+  [
+   "حديث نبوي",
+   "الحديث",
+   "مكارم الاخلاق",
+   "مكارم الأخلاق",
+   "اتقان العمل",
+   "إتقان العمل"
   ]
  ],
  "plant-botany-anatomy": [

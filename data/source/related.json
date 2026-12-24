@@ -1,0 +1,74 @@
+{
+ "_": "مقررات شقيقة يُبحث فيها إذا لم تطابق كلمات الشرح المربوط أي محاضرة. وما في _compete تتنافس فيه الشقيقات مع الأصل، والأولوية للأصل عند التساوي.",
+ "eng-math1": [
+  "eng-math2",
+  "calculus-supplement",
+  "diff-equations-series",
+  "adv-eng-math"
+ ],
+ "eng-math2": [
+  "eng-math1",
+  "calculus-supplement",
+  "diff-equations-series",
+  "adv-eng-math"
+ ],
+ "calculus-supplement": [
+  "eng-math1",
+  "eng-math2",
+  "diff-equations-series",
+  "adv-eng-math"
+ ],
+ "diff-equations-series": [
+  "eng-math1",
+  "eng-math2",
+  "calculus-supplement",
+  "adv-eng-math"
+ ],
+ "adv-eng-math": [
+  "diff-equations-series",
+  "calculus-supplement",
+  "eng-math1",
+  "eng-math2"
+ ],
+ "electronics-fundamentals": [
+  "electronic-circuits"
+ ],
+ "electronic-circuits": [
+  "electronics-fundamentals"
+ ],
+ "digital-logic": [
+  "digital-systems"
+ ],
+ "digital-systems": [
+  "digital-logic"
+ ],
+ "pharmacology-1": [
+  "pharmacology-2",
+  "pharmacology-3"
+ ],
+ "pharmacology-2": [
+  "pharmacology-1",
+  "pharmacology-3"
+ ],
+ "pharmacology-3": [
+  "pharmacology-1",
+  "pharmacology-2"
+ ],
+ "medical-bacteriology": [
+  "virology-mycology",
+  "medical-parasitology"
+ ],
+ "virology-mycology": [
+  "medical-bacteriology",
+  "medical-parasitology"
+ ],
+ "clinical-biochemistry": [
+  "clinical-enzymology"
+ ],
+ "_compete": [
+  "eng-math1",
+  "eng-math2",
+  "calculus-supplement",
+  "diff-equations-series"
+ ]
+}

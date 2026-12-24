@@ -1543,7 +1543,11 @@
 "t": "Determination of amylase activity in serum. Determination of lipase activity in serum.",
 "k": "practical",
 "id": "f7833ddbfc62",
-"x": "05fe3e0ae707"
+"x": "05fe3e0ae707",
+"L": [
+"clinical-enzymology",
+2
+]
 },
 {
 "w": "5",
@@ -1678,6 +1682,11 @@
 {
 "id": "clinical-biochemistry",
 "title": "الكيمياء الحياتية"
+},
+{
+"id": "clinical-enzymology",
+"title": "علم الإنزيمات السريرية",
+"rel": 1
 }
 ]
 },
@@ -2278,28 +2287,44 @@
 "t": "Fungi: characteristics , reproductive and classification",
 "k": "practical",
 "id": "74b4132752ba",
-"x": "d8d9a668e70e"
+"x": "d8d9a668e70e",
+"L": [
+"virology-mycology",
+4
+]
 },
 {
 "w": "5",
 "t": "Fungi: characteristics , reproductive and classification",
 "k": "theoretical",
 "id": "7b3b36eb6af6",
-"x": "6dd020308316"
+"x": "6dd020308316",
+"L": [
+"virology-mycology",
+4
+]
 },
 {
 "w": "6",
 "t": "Virus: structure , classification and reproductive",
 "k": "practical",
 "id": "838ad89c1de2",
-"x": "308c476745c7"
+"x": "308c476745c7",
+"L": [
+"virology-mycology",
+0
+]
 },
 {
 "w": "6",
 "t": "Virus: structure , classification and reproductive",
 "k": "theoretical",
 "id": "b10b4604f1b5",
-"x": "d688ba4ede18"
+"x": "d688ba4ede18",
+"L": [
+"virology-mycology",
+0
+]
 },
 {
 "w": "7",
@@ -2390,6 +2415,11 @@
 {
 "id": "medical-bacteriology",
 "title": "علم البكتريا الطبية والتشخيصية"
+},
+{
+"id": "virology-mycology",
+"title": "علم الفايروسات والفطريات الطبية",
+"rel": 1
 }
 ]
 },
@@ -3234,28 +3264,44 @@
 "t": "Drugs affecting cardiovascular system: Antihypertensive drugs, Heart failure",
 "k": "practical",
 "id": "cfaf9d116055",
-"x": "865a29667d5e"
+"x": "865a29667d5e",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "4",
 "t": "Drugs affecting cardiovascular system: Antihypertensive drugs, Heart failure",
 "k": "theoretical",
 "id": "e46aa4c23dd5",
-"x": "c95c66aabe27"
+"x": "c95c66aabe27",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "5",
 "t": "Drugs affecting cardiovascular system: Anti-arrhythmic drugs, Antianginal drugs",
 "k": "theoretical",
 "id": "1197374a67e1",
-"x": "7bb4048a69f1"
+"x": "7bb4048a69f1",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "5",
 "t": "Drugs affecting cardiovascular system: Anti-arrhythmic drugs, Antianginal drugs",
 "k": "practical",
 "id": "c1e701b909cd",
-"x": "6484e242dad7"
+"x": "6484e242dad7",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "6",
@@ -3297,7 +3343,11 @@
 "t": "Drugs for Disorders of the Respiratory System",
 "k": "practical",
 "id": "ca4879351a41",
-"x": "d90e800e6e2b"
+"x": "d90e800e6e2b",
+"L": [
+"pharmacology-2",
+6
+]
 },
 {
 "w": "9",
@@ -3311,14 +3361,22 @@
 "t": "Drugs for Disorders of the Respiratory System",
 "k": "theoretical",
 "id": "d5d63eeb9e44",
-"x": "203b3bd2eb66"
+"x": "203b3bd2eb66",
+"L": [
+"pharmacology-2",
+6
+]
 },
 {
 "w": "10",
 "t": "Anticoagulants and Antiplatelet Agents",
 "k": "practical",
 "id": "2158417e7ad0",
-"x": "a55f1c3d9e3a"
+"x": "a55f1c3d9e3a",
+"L": [
+"pharmacology-2",
+5
+]
 },
 {
 "w": "10",
@@ -3332,7 +3390,11 @@
 "t": "Anticoagulants and Antiplatelet Agents",
 "k": "theoretical",
 "id": "e6817b0fdc29",
-"x": "493384cbef4a"
+"x": "493384cbef4a",
+"L": [
+"pharmacology-2",
+5
+]
 },
 {
 "w": "12",
@@ -3346,14 +3408,22 @@
 "t": "Local anesthetics",
 "k": "theoretical",
 "id": "ae5695ee98e0",
-"x": "b5efe1efa594"
+"x": "b5efe1efa594",
+"L": [
+"pharmacology-2",
+1
+]
 },
 {
 "w": "14",
 "t": "General anesthetics",
 "k": "theoretical",
 "id": "a69e4bfe77a6",
-"x": "3f1bbf409c75"
+"x": "3f1bbf409c75",
+"L": [
+"pharmacology-2",
+1
+]
 },
 {
 "w": "15",
@@ -3367,6 +3437,11 @@
 {
 "id": "pharmacology-1",
 "title": "علم الأدوية 1: المبادئ ومضادات الميكروبات"
+},
+{
+"id": "pharmacology-2",
+"title": "علم الأدوية 2: الجهاز العصبي والقلب والدم والهضم والتنفس",
+"rel": 1
 }
 ]
 },
@@ -4595,56 +4670,88 @@
 "t": "Antidiabetic drugs: insulin preparations and oral antidiabetic agents",
 "k": "practical",
 "id": "7121ca8d302d",
-"x": "28afa007f420"
+"x": "28afa007f420",
+"L": [
+"pharmacology-3",
+2
+]
 },
 {
 "w": "8",
 "t": "Drugs for Diabetes – Classification, mechanisms of action and therapeutic uses",
 "k": "theoretical",
 "id": "d56868d10a17",
-"x": "2a486b4e0000"
+"x": "2a486b4e0000",
+"L": [
+"pharmacology-3",
+2
+]
 },
 {
 "w": "9",
 "t": "Adrenal hormones: corticosteroids and related inhibitors",
 "k": "practical",
 "id": "12af5e913535",
-"x": "390f9c3703b3"
+"x": "390f9c3703b3",
+"L": [
+"pharmacology-3",
+1
+]
 },
 {
 "w": "9",
 "t": "Adrenal hormones – Corticosteroids and inhibitors of adrenocorticoid biosynthesis or function",
 "k": "theoretical",
 "id": "ee35c54a2a51",
-"x": "a8639d16e53b"
+"x": "a8639d16e53b",
+"L": [
+"pharmacology-3",
+1
+]
 },
 {
 "w": "10",
 "t": "Antimicrobial agents – Cell wall inhibitors and protein synthesis inhibitors",
 "k": "theoretical",
 "id": "5cda41763146",
-"x": "20980e626dba"
+"x": "20980e626dba",
+"L": [
+"pharmacology-1",
+4
+]
 },
 {
 "w": "10",
 "t": "Antimicrobial agents: classification and identification of major drug groups",
 "k": "practical",
 "id": "946e608fbe3b",
-"x": "9ccf52b89447"
+"x": "9ccf52b89447",
+"L": [
+"pharmacology-1",
+3
+]
 },
 {
 "w": "11",
 "t": "Antimicrobial agents – Quinolones and folic acid antagonists",
 "k": "theoretical",
 "id": "40041c629cf9",
-"x": "14c22bf9883a"
+"x": "14c22bf9883a",
+"L": [
+"pharmacology-1",
+3
+]
 },
 {
 "w": "12",
 "t": "Antifungal drugs and antiviral drugs",
 "k": "theoretical",
 "id": "79770b575908",
-"x": "dfa1d46048d7"
+"x": "dfa1d46048d7",
+"L": [
+"pharmacology-1",
+6
+]
 },
 {
 "w": "13",
@@ -4680,6 +4787,16 @@
 {
 "id": "pharmacology-2",
 "title": "علم الأدوية 2: الجهاز العصبي والقلب والدم والهضم والتنفس"
+},
+{
+"id": "pharmacology-3",
+"title": "علم الأدوية 3: الهرمونات والالتهاب والسرطان",
+"rel": 1
+},
+{
+"id": "pharmacology-1",
+"title": "علم الأدوية 1: المبادئ ومضادات الميكروبات",
+"rel": 1
 }
 ]
 },
@@ -4700,28 +4817,44 @@
 "t": "Introduction to Medical Laboratory Datasets and Statistical Data Collection",
 "k": "theoretical",
 "id": "57ce86dab5fa",
-"x": "4b090f48c93d"
+"x": "4b090f48c93d",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "2",
 "t": "Identifying Qualitative and Quantitative Variables in Laboratory Results",
 "k": "theoretical",
 "id": "78c0ded7b292",
-"x": "cb0b468f2b67"
+"x": "cb0b468f2b67",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "3",
 "t": "Organizing Raw Data and Constructing Statistical Tables",
 "k": "theoretical",
 "id": "b585d8cab127",
-"x": "d45db86530db"
+"x": "d45db86530db",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "4",
 "t": "Calculating Class Limits, Boundaries, Widths, and Midpoints",
 "k": "theoretical",
 "id": "bb15f761efef",
-"x": "0e45c5ec0a28"
+"x": "0e45c5ec0a28",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "5",
@@ -4739,28 +4872,44 @@
 "t": "Calculating Mean, Median, and Mode for Ungrouped Laboratory Data",
 "k": "theoretical",
 "id": "b37607a70802",
-"x": "4adbd63deb12"
+"x": "4adbd63deb12",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "8",
 "t": "Calculating Mean, Median, and Mode for Grouped Laboratory Data",
 "k": "theoretical",
 "id": "e5f1ca7aa4bc",
-"x": "bd2aefabd33f"
+"x": "bd2aefabd33f",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "9",
 "t": "Calculating Range, Variance, and Standard Deviation",
 "k": "theoretical",
 "id": "d0d84de27288",
-"x": "1f80ab43c206"
+"x": "1f80ab43c206",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "10",
 "t": "Calculating the Coefficient of Variation and Comparing Laboratory Measurements",
 "k": "theoretical",
 "id": "84e4a9ce7f14",
-"x": "30c8ccf1ff6d"
+"x": "30c8ccf1ff6d",
+"L": [
+"prob-stats-eng",
+10
+]
 },
 {
 "w": "11",

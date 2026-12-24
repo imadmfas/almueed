@@ -2098,42 +2098,66 @@
 "t": "Cardiovascular drugs - Antihypertensive, Antianginal, Heart Failure drugs",
 "k": "theoretical",
 "id": "94da36ef89b2",
-"x": "fa38bc108dbc"
+"x": "fa38bc108dbc",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "6",
 "t": "Cardiovascular drugs - Antihypertensive, Antianginal, Heart Failure drugs",
 "k": "theoretical",
 "id": "8896b320dfc3",
-"x": "4f7ebc7c26a4"
+"x": "4f7ebc7c26a4",
+"L": [
+"pharmacology-2",
+4
+]
 },
 {
 "w": "8",
 "t": "Diuretics, Hematologic drugs - Anticoagulants, Antianemia",
 "k": "theoretical",
 "id": "4ea17c992024",
-"x": "6fdd7b41c359"
+"x": "6fdd7b41c359",
+"L": [
+"pharmacology-2",
+5
+]
 },
 {
 "w": "9",
 "t": "Analgesics - NSAIDs, Opioids & Anti-inflammatory drugs",
 "k": "theoretical",
 "id": "97b0eeb9cbeb",
-"x": "e2fb6cca26b7"
+"x": "e2fb6cca26b7",
+"L": [
+"pharmacology-3",
+3
+]
 },
 {
 "w": "10",
 "t": "Analgesics - NSAIDs, Opioids & Anti-inflammatory drugs",
 "k": "theoretical",
 "id": "d6d09d086e26",
-"x": "fef2a4670e8e"
+"x": "fef2a4670e8e",
+"L": [
+"pharmacology-3",
+3
+]
 },
 {
 "w": "11",
 "t": "Respiratory & Gastrointestinal System Drugs",
 "k": "theoretical",
 "id": "5354b31546d0",
-"x": "9544039e3353"
+"x": "9544039e3353",
+"L": [
+"pharmacology-2",
+6
+]
 },
 {
 "w": "12",
@@ -2151,14 +2175,22 @@
 "t": "Psychotropic Drugs - Antipsychotic, Antidepressant, Anxiolytics",
 "k": "theoretical",
 "id": "c298dadab59b",
-"x": "ede76beeb7eb"
+"x": "ede76beeb7eb",
+"L": [
+"pharmacology-2",
+2
+]
 },
 {
 "w": "14",
 "t": "CNS Drugs - Sedative-hypnotics, Antiepileptic, Antiparkinsonian",
 "k": "theoretical",
 "id": "accf9a7755d8",
-"x": "6e5df4135096"
+"x": "6e5df4135096",
+"L": [
+"pharmacology-2",
+1
+]
 },
 {
 "w": "15",
@@ -2172,6 +2204,16 @@
 {
 "id": "pharmacology-1",
 "title": "علم الأدوية 1: المبادئ ومضادات الميكروبات"
+},
+{
+"id": "pharmacology-2",
+"title": "علم الأدوية 2: الجهاز العصبي والقلب والدم والهضم والتنفس",
+"rel": 1
+},
+{
+"id": "pharmacology-3",
+"title": "علم الأدوية 3: الهرمونات والالتهاب والسرطان",
+"rel": 1
 }
 ]
 },
@@ -2452,7 +2494,11 @@
 "t": "Introduction to Parasitology",
 "k": "theoretical",
 "id": "4cb0df670428",
-"x": "07bbd4cd76d5"
+"x": "07bbd4cd76d5",
+"L": [
+"medical-parasitology",
+0
+]
 },
 {
 "w": "1",
@@ -2610,27 +2656,49 @@
 "t": "Hepatitis Viruses and Coronaviruses",
 "k": "theoretical",
 "id": "88b2554fbd83",
-"x": "aacce3c0d3eb"
+"x": "aacce3c0d3eb",
+"L": [
+"virology-mycology",
+2
+]
 },
 {
 "w": "14",
 "t": "Mumps Virus and Rubella Virus",
 "k": "theoretical",
 "id": "c49d0ccc5d69",
-"x": "f471d2c7237a"
+"x": "f471d2c7237a",
+"L": [
+"virology-mycology",
+0
+]
 },
 {
 "w": "15",
 "t": "Rotaviruses, Poliovirus and Herpesviruses",
 "k": "theoretical",
 "id": "3f9e3c981ac9",
-"x": "ac20cf65fdbc"
+"x": "ac20cf65fdbc",
+"L": [
+"virology-mycology",
+2
+]
 }
 ],
 "lessons": [
 {
 "id": "medical-bacteriology",
 "title": "علم البكتريا الطبية والتشخيصية"
+},
+{
+"id": "medical-parasitology",
+"title": "علم الطفيليات الطبية والتشخيصية",
+"rel": 1
+},
+{
+"id": "virology-mycology",
+"title": "علم الفايروسات والفطريات الطبية",
+"rel": 1
 }
 ]
 },
