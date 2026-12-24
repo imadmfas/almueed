@@ -1,15 +1,15 @@
 {
 "generated": "2026-12-24",
 "totals": {
-"courses": 131,
-"lectures": 991,
-"questions": 2409,
-"words": 72703,
+"courses": 135,
+"lectures": 1024,
+"questions": 2574,
+"words": 78077,
 "brief_lectures": 943,
 "detailed_lectures": 0
 },
 "status": {
-"auto": 131
+"auto": 135
 },
 "courses": {
 "adv-eng-math": {
@@ -55,6 +55,28 @@
 79
 ],
 "brief": 10,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
+"ai-soft-computing": {
+"status": "auto",
+"lectures": 9,
+"questions": 45,
+"words": 1455,
+"cited": 0,
+"depth": [
+155,
+164,
+173,
+160,
+160,
+161,
+157,
+152,
+173
+],
+"brief": 0,
 "issues": [],
 "field": "general",
 "sensitive": false
@@ -419,6 +441,26 @@
 "field": "general",
 "sensitive": false
 },
+"computer-architecture": {
+"status": "auto",
+"lectures": 7,
+"questions": 36,
+"words": 1151,
+"cited": 0,
+"depth": [
+144,
+173,
+171,
+155,
+152,
+183,
+173
+],
+"brief": 0,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
 "computer-networks": {
 "status": "auto",
 "lectures": 13,
@@ -556,6 +598,27 @@
 85
 ],
 "brief": 6,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
+"database-systems": {
+"status": "auto",
+"lectures": 8,
+"questions": 36,
+"words": 1295,
+"cited": 0,
+"depth": [
+153,
+155,
+164,
+174,
+143,
+171,
+188,
+147
+],
+"brief": 0,
 "issues": [],
 "field": "general",
 "sensitive": false
@@ -2373,6 +2436,28 @@
 48
 ],
 "brief": 11,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
+"signals-systems": {
+"status": "auto",
+"lectures": 9,
+"questions": 48,
+"words": 1473,
+"cited": 0,
+"depth": [
+186,
+197,
+148,
+131,
+163,
+149,
+180,
+171,
+148
+],
+"brief": 0,
 "issues": [],
 "field": "general",
 "sensitive": false

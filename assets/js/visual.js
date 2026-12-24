@@ -1,4 +1,4 @@
-import { ART } from './art.js?v=1797874662';
+import { ART } from './art.js?v=1798143039';
 // «المعيد» — الخلفية المعرفية المتحركة، والعدّادات، وخريطة المعرفة الوطنية.
 // كلها خفيفة: لوحة واحدة بعشرات العقد، تتوقف حين تُخفى الصفحة أو تخرج اللوحة من الشاشة،
 // وتُرسم إطارًا ثابتًا واحدًا عند تفضيل تقليل الحركة أو تفعيل «وضع الهدوء».
@@ -53,7 +53,7 @@ export function counters(root) {
   root.querySelectorAll('[data-count]').forEach(el => {
     const to = +el.dataset.count; el.textContent = to ? fmt(to) : 'صفر'; if (calm() || !to) return;
     const io = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; io.disconnect(); const t0 = performance.now(), D = 900;
-      const f = t => { const k = Math.min(1, (t - t0) / D); el.textContent = fmt(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); });
+      const f = t => { const k = Math.max(0, Math.min(1, (t - t0) / D)); el.textContent = fmt(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); });
     io.observe(el);
   });
 }

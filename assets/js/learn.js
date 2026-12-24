@@ -152,7 +152,10 @@ async function options(step) {
   const d = draft;
   if (step === 'university') {
     const ver = new Set(progs.map(p => norm(p.university)));
-    return D.universities.map(u => ({ v: u.name, sub: [u.kind, u.gov].filter(Boolean).join(' · '), ok: ver.has(norm(u.name)) }))
+    // مؤسسات وثّق المجمِّع مناهجها وغابت عن دليل القبول: تُعرض كي يصل إليها طلبتها
+    const inD = new Set(D.universities.map(u => norm(u.name)));
+    const extra = [...new Map(progs.filter(p => !inD.has(norm(p.university))).map(p => [norm(p.university), { v: p.university, sub: '', ok: true }])).values()];
+    return [...D.universities.map(u => ({ v: u.name, sub: [u.kind, u.gov].filter(Boolean).join(' · '), ok: ver.has(norm(u.name)) })), ...extra]
       .sort((a, b) => (b.ok - a.ok) || a.v.localeCompare(b.v, 'ar'));
   }
   const inUni = progs.filter(p => norm(p.university) === norm(d.university));
@@ -168,7 +171,7 @@ async function options(step) {
     const u = D.universities.find(x => x.name === d.university);
     const c = u?.colleges.find(x => norm(x.name) === norm(d.college));
     const out = new Map();
-    inCol.forEach(p => out.set(norm(p.department), { v: p.department, ok: true }));
+    inCol.forEach(p => out.set(norm(p.dir || p.department), { v: p.dir || p.department, val: p.department, sub: p.dir ? `اسمه في وثيقة المنهج: ${p.department}` : '', ok: true }));
     (c?.departments || []).forEach(n => { if (!out.has(norm(n))) out.set(norm(n), { v: n, ok: false }); });
     return [...out.values()].sort((a, b) => (b.ok - a.ok) || a.v.localeCompare(b.v, 'ar'));
   }
@@ -220,7 +223,7 @@ export async function onboardView(params) {
     const val = o.val ?? o.v;
     if (step === 'university') Object.assign(draft, { university: o.v, college: '', department: '', prog: '', year: '' });
     if (step === 'college') Object.assign(draft, { college: o.v, department: '', prog: '' });
-    if (step === 'department') Object.assign(draft, { department: o.v, prog: '' });
+    if (step === 'department') Object.assign(draft, { department: val, prog: '' });
     if (step === 'year') Object.assign(draft, { prog: val, year: o.v });
     if (step === 'stage') draft.stage = val;
     if (step === 'period') { draft.period = val; return finish(); }
@@ -312,7 +315,7 @@ export async function dashboardView() {
     ${exams.length ? `<ul class="mini">${exams.map((e, k) => `<li><b>${esc(e.course)}</b><small>${esc(e.date)} · بعد ${-daysAgo(e.date)} يومًا</small> <button class="linkbtn" data-delx="${esc(e.date + e.course)}">حذف</button></li>`).join('')}</ul>` : '<p class="meta">أضف مواعيد امتحاناتك لتراها هنا.</p>'}
     <form id="exf" class="exf"><select name="c" aria-label="المقرر">${cs.map(c => `<option>${esc(c.name)}</option>`).join('')}</select><input name="d" type="date" required min="${today()}" aria-label="موعد الامتحان"><button class="btn small">إضافة</button></form>
   </section>
-  <section class="panel"><h2 class="hic" data-hicon="tutor">اسأل المعيد</h2><p>اكتب سؤالك، فيبحث المعيد في شروح مقرراتك المراجَعة ويعرض لك الفقرات المطابقة مع مصدرها.</p>
+  <section class="panel"><h2 class="hic" data-hicon="tutor">اسأل المعيد</h2><p>اكتب سؤالك، فيبحث المعيد في شروح مقرراتك ويعرض لك الفقرات المطابقة مع مصدرها.</p>
     <a class="btn small" href="#/ask">افتح المعيد</a></section>
   </div>
   ${P && P.courses > cs.length ? `<p class="meta">لقسمك في قاعدة المناهج ${P.courses} مقررًا موثقًا في مراحل أخرى؛ غيّر المرحلة أو الفصل من «تغيير ملفي الدراسي».</p>` : ''}`, 'me', 'منهجي');
@@ -512,7 +515,7 @@ export async function topicView(pid, oid, k) {
       <button data-m="listen">استمع</button><button data-m="cards">بطاقات</button><button data-m="terms">المصطلحات</button><button data-m="quiz">اختبرني</button><button data-m="harder">تمرين أصعب</button><button data-m="examprep">جهزني للامتحان</button>
       <button data-m="ask">اسأل عن المفردة</button><button data-m="ai" class="ai">اشرح بالعراقي / حاورني</button></div>
     <section class="panel"><div id="tb"></div></section>`
-    : `<section class="panel gap"><h2>الشرح</h2><p>لم يُكتب بعد شرح لهذه المفردة في المعيد${c.lessons ? '، مع أن للمقرر شرحًا لمفردات أخرى' : ''}. المفردة أعلاه نص رسمي من الوثيقة، ولن نولّد لها شرحًا غير مراجَع.</p>
+    : `<section class="panel gap"><h2>الشرح</h2><p>لم يُكتب بعد شرح لهذه المفردة في المعيد${c.lessons ? '، مع أن للمقرر شرحًا لمفردات أخرى' : ''}. المفردة أعلاه نص رسمي من الوثيقة، ولم نربطها بشرح لا يطابقها.</p>
       ${terms.length ? `<h3>مصطلحات واردة في المفردة</h3><div class="grid">${terms.map(X.termCard).join('')}</div>` : ''}
       <button class="btn small" id="markSeen">${t.done ? 'درستها ✓' : 'سجّلها مفردة مدروسة'}</button>
       <h3>اطلب شرحها</h3>${requestForm(S.profile, `${c.name} — ${w.t.slice(0, 120)}`)}</section>`}
@@ -649,7 +652,7 @@ export async function progressView() {
   document.getElementById('resetAll').onclick = () => { if (confirm('سيُمسح سجل تعلمك من هذا الجهاز. هل أنت متأكد؟')) { const pr = S.profile; S = blank(); S.profile = pr; save(); progressView(); } };
 }
 
-/* ---------------- اسأل المعيد (بحث استرجاعي مجاني في الشروح المراجَعة) ---------------- */
+/* ---------------- اسأل المعيد (بحث استرجاعي مجاني في الشروح) ---------------- */
 const STOP = new Set('في من على الى عن ما ماذا هل كيف لماذا متى اين هو هي هذا هذه ذلك تلك التي الذي الذين ان او ثم مع كل بين عند قد لا لم لن كان كانت يكون اي ايش شنو شلون ليش اشرح وضح عرف معنى ما هو ما هي the of and to in is are a an what how why'.split(' '));
 const anorm = s => String(s || '').toLowerCase().replace(/[ًٌٍَُِّْـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
 const stem = w => { w = w.replace(/^(وال|بال|فال|كال|لل|ال)/, ''); if (w.length > 4) w = w.replace(/^[وفبل](?=..)/, ''); if (w.length > 4) w = w.replace(/(ات|ون|ين|ها|هم|ية|يه)$/, ''); return w; };
@@ -672,7 +675,7 @@ function hl(text, qt) {
 }
 function askBox(ph = 'اكتب سؤالك: ما الفرق بين…؟ عرّف…؟ اشرح…') {
   return `<form class="askf" id="askf"><input name="q" type="search" required maxlength="300" placeholder="${esc(ph)}" autocomplete="off"><button class="btn small">اسأل</button></form>
-  <p class="meta">يبحث المعيد في الشروح المكتوبة والمراجَعة على المنصة، ويعرض الفقرات الأقرب إلى سؤالك مع مصدرها. لا يولّد نصًّا جديدًا، فإن لم يجد جوابًا صرّح بذلك.</p><div id="askr"></div>`;
+  <p class="meta">يبحث المعيد في الشروح المكتوبة على المنصة، ويعرض الفقرات الأقرب إلى سؤالك مع مصدرها. لا يولّد نصًّا جديدًا، فإن لم يجد جوابًا صرّح بذلك.</p><div id="askr"></div>`;
 }
 function bindAsk(root, { only = null, hint = '', links = null } = {}) {
   const f = root.querySelector('#askf'), out = root.querySelector('#askr');
@@ -706,7 +709,7 @@ export async function askView(params = new URLSearchParams()) {
   const sugg = p ? withL.map(c => topicsOf(c).find(w => w.L && !S.topics[w.id]?.done) || topicsOf(c).find(w => w.L)).filter(Boolean).slice(0, 4).map(w => ({ q: w.t.slice(0, 90), t: `اشرح لي: ${w.t.slice(0, 42)}${w.t.length > 42 ? '…' : ''}` })) : [];
   // روابط المتابعة: من فقرة الشرح إلى المفردة نفسها في منهج الطالب (الملخص والأمثلة وأسئلة التدريب)
   const links = {}; if (p) cs.forEach(c => topicsOf(c).forEach(w => { if (w.L) links[w.L.join(':')] = { href: `#/my/t/${p.prog}/${c.oid}/${w.id}`, t: w.t.slice(0, 60) }; }));
-  X.view(`${X.pagenav('#/me', 'منهجي')}<div class="askhead"><span class="mueed-avatar" aria-hidden="true">${X.icon('tutor', 'ic ic3')}</span><div><h1 style="margin:0">اسأل المعيد</h1><p class="meta" style="margin:0">يجيبك من شروح المعيد المراجَعة، ويذكر لك مصدر كل فقرة.</p></div></div>
+  X.view(`${X.pagenav('#/me', 'منهجي')}<div class="askhead"><span class="mueed-avatar" aria-hidden="true">${X.icon('tutor', 'ic ic3')}</span><div><h1 style="margin:0">اسأل المعيد</h1><p class="meta" style="margin:0">يجيبك من شروح المعيد، ويذكر لك مصدر كل فقرة.</p></div></div>
   <section class="panel">${askBox()}
   ${sugg.length ? `<h2 class="ask-sub">مقترحة من مقرراتك</h2>` : ''}<div class="chips" aria-label="أسئلة مقترحة">${(sugg.length ? sugg : ['ما الفرق بين التيار المتناوب والمستمر؟', 'عرّف الترخيم', 'ما قانون أوم؟', 'ما عمود الشعر عند المرزوقي؟'].map(q => ({ q, t: q }))).map(x => `<button type="button" data-q="${esc(x.q)}">${esc(x.t)}</button>`).join('')}</div>
   ${(S.askHist || []).length ? `<div class="askhist"><h2 class="ask-sub">أسئلتك السابقة</h2><div class="chips">${S.askHist.map(q => `<button type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div><button type="button" class="btn ghost small" id="askClr">امسح السجل</button></div>` : ''}
@@ -758,7 +761,7 @@ export async function homeView() {
   const missN = Object.keys(S.miss || {}).length;
   const tiles = acad ? [
       T('#/me', 'curriculum', 'منهجي', p ? (cs.length ? `${cs.length} مقررًا في فصلك، مفردة مفردة من وثيقة الجامعة` : 'منهجك لم يُوثّق بعد، فاطلبه') : 'اختر جامعتك وقسمك ومرحلتك، فتظهر مقرراتك الرسمية', 'b-lg'),
-      T('#/ask', 'tutor', 'اسأل المعيد', 'يبحث في الشروح المراجَعة ويجيبك من مصدرها', 'b-wide b-ai'),
+      T('#/ask', 'tutor', 'اسأل المعيد', 'يبحث في شروح المعيد ويعرض لك المصدر', 'b-wide b-ai'),
       T(p ? '#/me' : '#/start?reset=1', 'exam', 'اختباراتي', 'امتحانات تجريبية بتوقيت'),
       T('#/progress', 'progress', 'تقدمي', `${nf(S.xp)} نقطة · ${S.ach.length} إنجازًا`),
       T('#/review', 'revision', 'مراجعة أخطائي', missN ? `${missN} سؤالًا تنتظرك` : 'تُجمع أخطاؤك هنا تلقائيًّا'),

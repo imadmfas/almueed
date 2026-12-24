@@ -49,6 +49,7 @@ MAP = {
     "Department of Computer Technology Engineering - Networks": "هندسة تقنيات الحاسوب - الشبكات",
     "College of Dentistry": "كلية طب الأسنان",
     "Department of Dentistry": "طب الأسنان",
+    "Department Cosmetic Techniques and Laser": "تقنيات التجميل والليزر",
     "College of Pharmacy": "كلية الصيدلة",
     "Department of Pharmacy": "الصيدلة",
 }
@@ -154,6 +155,12 @@ if lp.exists():
             LINKS.setdefault((m[0], m[1], NK(m[2])), []).append(e["course"])
     # استثناءات مراجَعة يدويًّا: [الجامعة، القسم، المقرر، جزء من نص المفردة] تبقى بلا ربط لأن المطابقة الآلية خاطئة فيها
     SKIP = [(x[0], x[1], NK(x[2]), x[3]) for x in _ll.get("skip", [])]
+# ربط يدوي بالأسبوع لمقررات أفسد استخراج النص مطابقتها الآلية
+_tp = pathlib.Path("data/source/topic-links.json")
+TOPIC = {(e["match"][0], e["match"][1], NK(e["match"][2])): e["weeks"] for e in json.loads(_tp.read_text(encoding="utf8"))["courses"]} if _tp.exists() else {}
+# اسم القسم في دليل القبول حين يختلف عن اسمه في وثيقة المنهج: يُستعمل للمطابقة والعرض، ويبقى اسم الوثيقة كما هو
+_dp = pathlib.Path("data/source/dept-alias.json")
+DEPT_ALIAS = {(a[0], a[1]): a[2] for a in json.loads(_dp.read_text(encoding="utf8"))["alias"]} if _dp.exists() else {}
 out_dir = pathlib.Path(ARGS.out); out_dir.mkdir(parents=True, exist_ok=True)
 for f in out_dir.glob("*.json"):
     f.unlink()
@@ -175,19 +182,25 @@ for p in progs.values():
             if w["id"] != legacy: w["x"] = legacy
             # تنظيف عرض فقط (بعد حساب المعرّف القديم): رموز الاستعمال الخاص التي يخلّفها استخراج PDF
             w["t"] = " ".join(re.sub("[\ue000-\uf8ff]", " ", w["t"]).split())
-        lk = LINKS.get((p["university"], p["department"], NK(c["name"])))
+        tl = TOPIC.get((p["university"], p["department"], NK(c["name"])))
+        lk = list(dict.fromkeys(v.split(":")[0] for v in tl.values())) if tl else LINKS.get((p["university"], p["department"], NK(c["name"])))
         if lk:
             c["lessons"] = [{"id": i, "title": json.loads(pathlib.Path(f"data/courses/{i}.json").read_text(encoding="utf8"))["title"]} for i in lk]
-            match_topics(weeks, lk)
+            if tl:
+                for w in weeks:
+                    if w["w"] in tl:
+                        a, b = tl[w["w"]].split(":"); w["L"] = [a, int(b)]
+            else:
+                match_topics(weeks, lk)
             for w in weeks:
                 if any(sk[:3] == (p["university"], p["department"], NK(c["name"])) and sk[3] in w["t"] for sk in SKIP):
                     w.pop("L", None)
         courses.append(c)
     courses.sort(key=lambda c: (int(c["stage"]) if c["stage"].isdigit() else 9, int(c["semester"]) if c["semester"].isdigit() else 9, c["name"]))
     p["alias"] = sorted(p["alias"])
-    body = {k: p[k] for k in ("id", "alias", "university", "college", "department", "year")} | {"courses": courses}
+    body = {k: p[k] for k in ("id", "alias", "university", "college", "department", "year")} | ({"dir": DEPT_ALIAS[(p["university"], p["department"])]} if (p["university"], p["department"]) in DEPT_ALIAS else {}) | {"courses": courses}
     (out_dir / f"{p['id']}.json").write_text(json.dumps(body, ensure_ascii=False, indent=0), encoding="utf8")
-    index.append({k: p[k] for k in ("id", "alias", "university", "college", "department", "year")} | {"courses": len(courses), "weeks": sum(len(c["weeks"]) for c in courses), "lessons": sum(1 for c in courses if c.get("lessons")),
+    index.append({k: p[k] for k in ("id", "alias", "university", "college", "department", "year")} | ({"dir": DEPT_ALIAS[(p["university"], p["department"])]} if (p["university"], p["department"]) in DEPT_ALIAS else {}) | {"courses": len(courses), "weeks": sum(len(c["weeks"]) for c in courses), "lessons": sum(1 for c in courses if c.get("lessons")),
        "explained": sum(1 for c in courses for w in c["weeks"] if w.get("L")), "slots": len({(c["oid"], w["w"]) for c in courses for w in c["weeks"]}),
        "systems": sorted({c["system"] for c in courses if c["system"]}),
        "periods": [{"stage": st, "semester": se, "courses": n} for (st, se), n in sorted(collections.Counter((c["stage"], c["semester"]) for c in courses).items())]})

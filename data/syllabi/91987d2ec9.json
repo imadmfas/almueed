@@ -4446,49 +4446,77 @@
 "t": "Basic computer architecture: computer organisation, primary and secondary memory, memory hierarchy, types of ROM and RAM",
 "k": "theoretical",
 "id": "25b7786a7555",
-"x": "2bf4201b9015"
+"x": "2bf4201b9015",
+"L": [
+"computer-architecture",
+0
+]
 },
 {
 "w": "1",
 "t": "Memory Organisation and the Memory Map",
 "k": "practical",
 "id": "5fbd1d09111a",
-"x": "0cd1dd7705bd"
+"x": "0cd1dd7705bd",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "2",
 "t": "Primary memory architecture: internal structure and operation of ROM and RAM; memory timing",
 "k": "theoretical",
 "id": "7e87ef1cee50",
-"x": "3acaa6b58dd2"
+"x": "3acaa6b58dd2",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "2",
 "t": "Memory Address Decoding with Gates and the 74138",
 "k": "practical",
 "id": "e4d4fbf36988",
-"x": "691459f201c7"
+"x": "691459f201c7",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "3",
 "t": "Memory address decoders: simple decoding, 2-to-4 and 3-to-8 decoders, PLDbased decoders",
 "k": "theoretical",
 "id": "008a1df2072b",
-"x": "cc70eb022ca0"
+"x": "cc70eb022ca0",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "3",
 "t": "Interfacing ROM and SRAM to the 8086 (Simulation)",
 "k": "practical",
 "id": "46974768b2f5",
-"x": "8877c3479c8b"
+"x": "8877c3479c8b",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "4",
 "t": "Interfacing ROM and SRAM to the 8088; expanding memory size and word length",
 "k": "theoretical",
 "id": "111a6a9ca488",
-"x": "cd4800d0682c"
+"x": "cd4800d0682c",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "4",
@@ -4502,7 +4530,11 @@
 "t": "Interfacing ROM and SRAM to the 8086: even and odd banks, BHE",
 "k": "theoretical",
 "id": "6689f50a8d21",
-"x": "f6ed0c6a7d4c"
+"x": "f6ed0c6a7d4c",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "5",
@@ -4523,7 +4555,11 @@
 "t": "Interfacing memory to 32-bit microprocessors: bank selection",
 "k": "theoretical",
 "id": "cc1ce0ca716f",
-"x": "fe96d28369f7"
+"x": "fe96d28369f7",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "7",
@@ -4537,28 +4573,44 @@
 "t": "part A: Software and Hardware Interrupts",
 "k": "practical",
 "id": "365b6c17b0c9",
-"x": "bc1880733f86"
+"x": "bc1880733f86",
+"L": [
+"computer-architecture",
+3
+]
 },
 {
 "w": "8",
 "t": "Memory interfacing design examples",
 "k": "theoretical",
 "id": "549f9f416e5f",
-"x": "4a7b61682992"
+"x": "4a7b61682992",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "9",
 "t": "The I/O system: I/O instructions, isolated and memory-mapped I/O, basic input and output interfaces",
 "k": "theoretical",
 "id": "740fd2190d12",
-"x": "a9dd3fbeee11"
+"x": "a9dd3fbeee11",
+"L": [
+"computer-architecture",
+3
+]
 },
 {
 "w": "9",
 "t": "part B: Software and Hardware Interrupts",
 "k": "practical",
 "id": "e926b409d69d",
-"x": "cce4cd35be76"
+"x": "cce4cd35be76",
+"L": [
+"computer-architecture",
+3
+]
 },
 {
 "w": "10",
@@ -4586,14 +4638,22 @@
 "t": "Interrupts: basic interrupt processing, interrupt instructions and the interrupt vector table",
 "k": "theoretical",
 "id": "c43c7832d6e4",
-"x": "0978b8ec07bd"
+"x": "0978b8ec07bd",
+"L": [
+"computer-architecture",
+3
+]
 },
 {
 "w": "14",
 "t": "Hardware interrupts; the 8259 programmable interrupt controller",
 "k": "theoretical",
 "id": "157fd02b213a",
-"x": "3c221f51d13e"
+"x": "3c221f51d13e",
+"L": [
+"computer-architecture",
+3
+]
 },
 {
 "w": "15",
@@ -4601,6 +4661,12 @@
 "k": "theoretical",
 "id": "86b6b8cc0b1f",
 "x": "0d07c892e244"
+}
+],
+"lessons": [
+{
+"id": "computer-architecture",
+"title": "معمارية الحاسوب وتنظيمه"
 }
 ]
 },
@@ -5375,7 +5441,11 @@
 "t": "Lab 1: Represent basic signals like:Unit Impulse, Ramp, Unit Step,Exponential.",
 "k": "practical",
 "id": "0912b49e9aa5",
-"x": "509860ee3cd9"
+"x": "509860ee3cd9",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "1",
@@ -5389,14 +5459,22 @@
 "t": "Lab 2:. Generate discrete sine and cosine signals with given sampling frequency",
 "k": "practical",
 "id": "6cbb4e070ab9",
-"x": "16b2c46296b8"
+"x": "16b2c46296b8",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "2",
 "t": "A/D and D/A conversion : Understand how digital to analog (D/A) and analog to digital (A/D) converters operate on a signal and be able to model these operations mathematically",
 "k": "theoretical",
 "id": "b96f4f3c0662",
-"x": "ca7e1d5cfb04"
+"x": "ca7e1d5cfb04",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "3",
@@ -5410,14 +5488,22 @@
 "t": "Lab3: Ilustrate the Nyquist sampling theorem",
 "k": "practical",
 "id": "faf88f68e271",
-"x": "8468cc67cbc5"
+"x": "8468cc67cbc5",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "4",
 "t": "Discrete-Time Signal Transformations: Time –Reversal ,Time – Scaling and Time –Shifting",
 "k": "theoretical",
 "id": "09f55136f8e7",
-"x": "5bd7f545bbe9"
+"x": "5bd7f545bbe9",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "4",
@@ -5431,28 +5517,44 @@
 "t": "Discrete-Time Signal Amplitude Transformation: Amplitude – Reversal ,Amplitude – Scaling and Amplitude – Shifting",
 "k": "theoretical",
 "id": "233489f9f5d1",
-"x": "45a5a6ca1758"
+"x": "45a5a6ca1758",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "5",
 "t": "Lab 5: Perform convolution between two vectors",
 "k": "practical",
 "id": "cac8338fad38",
-"x": "4ad97e56a69d"
+"x": "4ad97e56a69d",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "6",
 "t": "Lab 5: Perform convolution between two vectors",
 "k": "practical",
 "id": "268ccc13a979",
-"x": "76ce2722284a"
+"x": "76ce2722284a",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "6",
 "t": "Discrete –Time Systems : Interconnected System ,Definition,Types of Interconnected Systems and their mathematical Models Properties of Discrete-Time Systems : System with Memory,Causality and Time –Invariant System .",
 "k": "theoretical",
 "id": "656cfbc727fc",
-"x": "b3a8f409b4b5"
+"x": "b3a8f409b4b5",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "7",
@@ -5473,63 +5575,99 @@
 "t": "Lab 6: Determine rational z-transform from the given poles and zeros",
 "k": "practical",
 "id": "0ca23aa0319c",
-"x": "b169e923d3b7"
+"x": "b169e923d3b7",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "8",
 "t": "Properties of Discrete-Time Systems : Inverse of Systems,Time Invariance,Stability and Linearity",
 "k": "theoretical",
 "id": "e0bd181076f1",
-"x": "5bfb5853924e"
+"x": "5bfb5853924e",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "9",
 "t": "Lab 7: Compute DFT and IDFT of a given sequence",
 "k": "practical",
 "id": "ca8ff0fd72ba",
-"x": "1d607ec94941"
+"x": "1d607ec94941",
+"L": [
+"signals-systems",
+6
+]
 },
 {
 "w": "9",
 "t": "Discrete-Time Systems : Given the difference equation of a discrete-time system to demonstrate linearity, time-invariance, causality and stability, and hence show whether or not a given system belongs to the important class of causal, LTI systems",
 "k": "theoretical",
 "id": "e91a094d8f27",
-"x": "1ccdb899e6cb"
+"x": "1ccdb899e6cb",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "10",
 "t": "Discrete-Time system: Given the impulse response of a causal LTI system, show whether or not the system is bounded- input/bounded-output (BIBO) stable.",
 "k": "theoretical",
 "id": "ead284a612a2",
-"x": "6360a23f1ee6"
+"x": "6360a23f1ee6",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "11",
 "t": "Convolution of Discrete-Time Systems: Properties of Discrete-time systems with convolution .Convolution with impulse response and for definite discrete-time signals",
 "k": "theoretical",
 "id": "4ecc86ce5f45",
-"x": "479ee9efac3e"
+"x": "479ee9efac3e",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "12",
 "t": "Time/Frequency Domain Representation of Signals: Perform time, frequency and Z-transform analysis on signals.",
 "k": "theoretical",
 "id": "4c85bca966d2",
-"x": "9e67de086de6"
+"x": "9e67de086de6",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "13",
 "t": "Discrete-Time Fourier Transform : Define the Discrete Fourier Transform (DFT) and the inverse DFT (IDFT) of length N",
 "k": "theoretical",
 "id": "a8174edc39bb",
-"x": "bcf770fc5768"
+"x": "bcf770fc5768",
+"L": [
+"signals-systems",
+6
+]
 },
 {
 "w": "14",
 "t": "Digital Filters : Introduction to finite impulse response (FIR) and infinite impulse response (IIR) filters ,the differnce between them and their characteristic. Design filters: . Design of infinite impulse response (IIR) filters and finite impulse response (FIR) filters for a given specification.",
 "k": "theoretical",
 "id": "d178449e0a65",
-"x": "3fdd2461e2a8"
+"x": "3fdd2461e2a8",
+"L": [
+"signals-systems",
+7
+]
 },
 {
 "w": "15",
@@ -5537,6 +5675,12 @@
 "k": "theoretical",
 "id": "499d26dcddcb",
 "x": "753bab17b8ae"
+}
+],
+"lessons": [
+{
+"id": "signals-systems",
+"title": "الإشارات والأنظمة ومعالجة الإشارة الرقمية"
 }
 ]
 },
@@ -7204,147 +7348,231 @@
 "t": "Representing Basic Signals: Impulse, Step, Ramp and Exponential",
 "k": "practical",
 "id": "5b7008f9d85b",
-"x": "21f882a6fefe"
+"x": "21f882a6fefe",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to signals and systems: classification of signals, continuous/discrete, periodic/non-periodic; transformations of time",
 "k": "theoretical",
 "id": "5d94f22b66d5",
-"x": "c04a2cf937d3"
+"x": "c04a2cf937d3",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "2",
 "t": "Sinusoids and complex exponentials; LTI systems; convolution; differential and difference equations",
 "k": "theoretical",
 "id": "3b5c287a3f2f",
-"x": "1a97dfdce9fb"
+"x": "1a97dfdce9fb",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "2",
 "t": "Continuous- and Discrete-Time Signals and Sampling",
 "k": "practical",
 "id": "c2da3df601b3",
-"x": "8c3e2fde5590"
+"x": "8c3e2fde5590",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "3",
 "t": "Continuous-time periodic signals and Fourier series",
 "k": "theoretical",
 "id": "9e99b4ed8c9d",
-"x": "1c1715428f27"
+"x": "1c1715428f27",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "3",
 "t": "Signal Transformations",
 "k": "practical",
 "id": "d44dad7b4dbe",
-"x": "a5617250555a"
+"x": "a5617250555a",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "4",
 "t": "Examples of Fourier series; signal energy and Parsetial's theorem",
 "k": "theoretical",
 "id": "5264b4a582aa",
-"x": "a5e4ca9ba445"
+"x": "a5e4ca9ba445",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "4",
 "t": "Signal Transformations",
 "k": "practical",
 "id": "9a7b7faa925c",
-"x": "22cab3b57519"
+"x": "22cab3b57519",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "5",
 "t": "Convolution of Sequences and Signals",
 "k": "practical",
 "id": "025f32e72924",
-"x": "0f0662aa32b6"
+"x": "0f0662aa32b6",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "5",
 "t": "Fourier transform, spectral function and spectra of typical signals",
 "k": "theoretical",
 "id": "2972dfa734d2",
-"x": "e6630644f992"
+"x": "e6630644f992",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "6",
 "t": "Convolution of Sequences and Signals",
 "k": "practical",
 "id": "1a40d5040ca6",
-"x": "89767c74a103"
+"x": "89767c74a103",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "6",
 "t": "Continuous-time systems: Laplace transform, transfer function, frequency response and stability",
 "k": "theoretical",
 "id": "8fec824a2948",
-"x": "f86624923834"
+"x": "f86624923834",
+"L": [
+"signals-systems",
+3
+]
 },
 {
 "w": "7",
 "t": "Correlation and Fourier Series",
 "k": "practical",
 "id": "9a9aa60ce4e7",
-"x": "050b523045b5"
+"x": "050b523045b5",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "8",
 "t": "Sampling and reconstruction: ideal sampling, aliasing, sampling theorem, spectrum of sampled signals",
 "k": "theoretical",
 "id": "28c4b320cc86",
-"x": "c08095b3780c"
+"x": "c08095b3780c",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "8",
 "t": "Correlation and Fourier Series",
 "k": "practical",
 "id": "3135c559f06e",
-"x": "596099e617a3"
+"x": "596099e617a3",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "9",
 "t": "Fourier Transform, Inverse Transform and Properties",
 "k": "practical",
 "id": "81b1766cea67",
-"x": "137dfc77565d"
+"x": "137dfc77565d",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "9",
 "t": "Discrete-time Fourier series and transform; circular and fast convolution",
 "k": "theoretical",
 "id": "96aab263dd35",
-"x": "9d74000b5bc9"
+"x": "9d74000b5bc9",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "10",
 "t": "Fourier Transform, Inverse Transform and Properties",
 "k": "practical",
 "id": "0aaf4b7a67a3",
-"x": "6f66aeba3daf"
+"x": "6f66aeba3daf",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "10",
 "t": "The fast Fourier transform (FFT)",
 "k": "theoretical",
 "id": "d35047a348aa",
-"x": "a8f16473a1e6"
+"x": "a8f16473a1e6",
+"L": [
+"signals-systems",
+6
+]
 },
 {
 "w": "11",
 "t": "Discrete systems and the Z-transform: FIR and IIR systems, transfer function, frequency response, stability",
 "k": "theoretical",
 "id": "02a871f4fb96",
-"x": "ac03adcfba1a"
+"x": "ac03adcfba1a",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "12",
 "t": "Design of simple digital filters; windowing; links between continuous and discrete systems",
 "k": "theoretical",
 "id": "ca2b7898a938",
-"x": "7e95934528eb"
+"x": "7e95934528eb",
+"L": [
+"signals-systems",
+7
+]
 },
 {
 "w": "13",
@@ -7366,6 +7594,12 @@
 "k": "theoretical",
 "id": "eb6c780f6b1d",
 "x": "bf2201d2a506"
+}
+],
+"lessons": [
+{
+"id": "signals-systems",
+"title": "الإشارات والأنظمة ومعالجة الإشارة الرقمية"
 }
 ]
 },
@@ -8249,63 +8483,99 @@
 "t": "Build and simulate artificial neurons and neural networks.",
 "k": "theoretical",
 "id": "8b7b1ded91f8",
-"x": "e0a702facbf0"
+"x": "e0a702facbf0",
+"L": [
+"ai-soft-computing",
+0
+]
 },
 {
 "w": "3",
 "t": "Build and simulate artificial neurons and neural networks.",
 "k": "practical",
 "id": "917a4ee2157a",
-"x": "1f904d01f3a2"
+"x": "1f904d01f3a2",
+"L": [
+"ai-soft-computing",
+0
+]
 },
 {
 "w": "4",
 "t": "Develop simple supervised and unsupervised learning models.",
 "k": "practical",
 "id": "0e7670e12c3e",
-"x": "427c779244d5"
+"x": "427c779244d5",
+"L": [
+"ai-soft-computing",
+1
+]
 },
 {
 "w": "4",
 "t": "Develop simple supervised and unsupervised learning models.",
 "k": "theoretical",
 "id": "a65ec33ef497",
-"x": "bd1435ade5b2"
+"x": "bd1435ade5b2",
+"L": [
+"ai-soft-computing",
+1
+]
 },
 {
 "w": "5",
 "t": "Implement Hopfield neural networks for pattern recognition and recovery.",
 "k": "practical",
 "id": "71749e16d74c",
-"x": "b8b4a8c182db"
+"x": "b8b4a8c182db",
+"L": [
+"ai-soft-computing",
+3
+]
 },
 {
 "w": "5",
 "t": "Implement Hopfield neural networks for pattern recognition and recovery.",
 "k": "theoretical",
 "id": "9ce620e7a4af",
-"x": "e9ea242138e8"
+"x": "e9ea242138e8",
+"L": [
+"ai-soft-computing",
+3
+]
 },
 {
 "w": "6",
 "t": "Design BAM networks for bidirectional pattern association.Develop fuzzy logic-based decision systems.",
 "k": "theoretical",
 "id": "5af339d962ed",
-"x": "d855e2676caa"
+"x": "d855e2676caa",
+"L": [
+"ai-soft-computing",
+6
+]
 },
 {
 "w": "6",
 "t": "Design BAM networks for bidirectional pattern association.",
 "k": "practical",
 "id": "9d1de61efb5d",
-"x": "e2a1d2e4b97c"
+"x": "e2a1d2e4b97c",
+"L": [
+"ai-soft-computing",
+3
+]
 },
 {
 "w": "7",
 "t": "Develop fuzzy logic-based decision systems.",
 "k": "practical",
 "id": "801330cb9335",
-"x": "aba07e35b305"
+"x": "aba07e35b305",
+"L": [
+"ai-soft-computing",
+6
+]
 },
 {
 "w": "7",
@@ -8333,21 +8603,33 @@
 "t": "Evaluate the accuracy and performance of intelligent models.",
 "k": "practical",
 "id": "4d0012b90169",
-"x": "f1aa19c8d03b"
+"x": "f1aa19c8d03b",
+"L": [
+"ai-soft-computing",
+8
+]
 },
 {
 "w": "9",
 "t": "Evaluate the accuracy and performance of intelligent models.",
 "k": "theoretical",
 "id": "e01af89d8593",
-"x": "2e6dc1a9eb86"
+"x": "2e6dc1a9eb86",
+"L": [
+"ai-soft-computing",
+8
+]
 },
 {
 "w": "10",
 "t": "Develop fuzzy logic-based decision systems.",
 "k": "theoretical",
 "id": "81e44b2a9d35",
-"x": "2f27c8c0f728"
+"x": "2f27c8c0f728",
+"L": [
+"ai-soft-computing",
+6
+]
 },
 {
 "w": "10",
@@ -8391,6 +8673,12 @@
 "id": "1d3305343ffc",
 "x": "30c187083ea5"
 }
+],
+"lessons": [
+{
+"id": "ai-soft-computing",
+"title": "الذكاء الاصطناعي والحوسبة الناعمة"
+}
 ]
 },
 {
@@ -8417,7 +8705,11 @@
 "t": "CISC and RISC: philosophy, architecture, advantages and disadvantages; RISC design principles",
 "k": "theoretical",
 "id": "565651e5b90b",
-"x": "20817024a2cd"
+"x": "20817024a2cd",
+"L": [
+"computer-architecture",
+4
+]
 },
 {
 "w": "2",
@@ -8431,7 +8723,11 @@
 "t": "Examples of RISC processors (PowerPC, SPARC, ARM, RISC-V): architecture and features",
 "k": "theoretical",
 "id": "04675a869642",
-"x": "896bbb30b559"
+"x": "896bbb30b559",
+"L": [
+"computer-architecture",
+4
+]
 },
 {
 "w": "3",
@@ -8445,49 +8741,77 @@
 "t": "Superscalar processor architecture; instruction-level parallelism",
 "k": "theoretical",
 "id": "f05543478aaa",
-"x": "e7d3fe27bae5"
+"x": "e7d3fe27bae5",
+"L": [
+"computer-architecture",
+6
+]
 },
 {
 "w": "4",
 "t": "Design a Simple RISC Processor and Extend its Instruction Set",
 "k": "practical",
 "id": "15fc5cd346b5",
-"x": "d431a7ccbb65"
+"x": "d431a7ccbb65",
+"L": [
+"computer-architecture",
+4
+]
 },
 {
 "w": "4",
 "t": "Register renaming and out-of-order execution; types of superscalar processors",
 "k": "theoretical",
 "id": "8e1f26bba4cd",
-"x": "a9498431c035"
+"x": "a9498431c035",
+"L": [
+"computer-architecture",
+6
+]
 },
 {
 "w": "5",
 "t": "Pipelined Processor and Hazard Handling",
 "k": "practical",
 "id": "58c40f2c4b4b",
-"x": "08fdbd728d49"
+"x": "08fdbd728d49",
+"L": [
+"computer-architecture",
+5
+]
 },
 {
 "w": "5",
 "t": "Advanced pipelines: hazards, exceptions and optimal pipeline depth",
 "k": "theoretical",
 "id": "681865ea6f72",
-"x": "6da746704863"
+"x": "6da746704863",
+"L": [
+"computer-architecture",
+5
+]
 },
 {
 "w": "6",
 "t": "Branch prediction and the branch target buf er",
 "k": "theoretical",
 "id": "938dd80ba3a2",
-"x": "44b45b6b9d5e"
+"x": "44b45b6b9d5e",
+"L": [
+"computer-architecture",
+5
+]
 },
 {
 "w": "6",
 "t": "Simple VLIW Processor",
 "k": "practical",
 "id": "db388f966ac4",
-"x": "e3adb471e62b"
+"x": "e3adb471e62b",
+"L": [
+"computer-architecture",
+6
+]
 },
 {
 "w": "7",
@@ -8501,14 +8825,22 @@
 "t": "Network-on-Chip Simulation",
 "k": "practical",
 "id": "240181058356",
-"x": "e516eee62e80"
+"x": "e516eee62e80",
+"L": [
+"computer-architecture",
+6
+]
 },
 {
 "w": "8",
 "t": "VLIW processor architecture and pipelining; examples",
 "k": "theoretical",
 "id": "4c78d5cb2fc5",
-"x": "6354c4d6166b"
+"x": "6354c4d6166b",
+"L": [
+"computer-architecture",
+5
+]
 },
 {
 "w": "9",
@@ -8522,49 +8854,77 @@
 "t": "Virtual memory: address translation, TLBs, page-replacement policies",
 "k": "theoretical",
 "id": "6f1573c60aed",
-"x": "ae48fa3b540a"
+"x": "ae48fa3b540a",
+"L": [
+"computer-architecture",
+2
+]
 },
 {
 "w": "10",
 "t": "Cache memory: organisation, mapping, replacement and write policies; multilevel caches",
 "k": "theoretical",
 "id": "64de7c1694a8",
-"x": "b8201e9ac3ca"
+"x": "b8201e9ac3ca",
+"L": [
+"computer-architecture",
+1
+]
 },
 {
 "w": "10",
 "t": "Soft-Core Processor (MicroBlaze) and Multi-Core Mini Project",
 "k": "practical",
 "id": "e85c1e4d8110",
-"x": "45b28fa7948c"
+"x": "45b28fa7948c",
+"L": [
+"computer-architecture",
+6
+]
 },
 {
 "w": "11",
 "t": "Multiprocessing: shared-memory and distributed-memory systems; cache coherence",
 "k": "theoretical",
 "id": "a30065b40047",
-"x": "ee81671c16e6"
+"x": "ee81671c16e6",
+"L": [
+"computer-architecture",
+6
+]
 },
 {
 "w": "12",
 "t": "Multithreaded processors: f ne-grained, coarse-grained and simultaneous multithreading",
 "k": "theoretical",
 "id": "98663ed037e0",
-"x": "33917f577297"
+"x": "33917f577297",
+"L": [
+"computer-architecture",
+6
+]
 },
 {
 "w": "13",
 "t": "Multi-core processor architectures; performance and Amdahl's law",
 "k": "theoretical",
 "id": "42450a3db7ec",
-"x": "aba7ff178dee"
+"x": "aba7ff178dee",
+"L": [
+"computer-architecture",
+6
+]
 },
 {
 "w": "14",
 "t": "Network-on-chip architecture: topologies, routing and performance",
 "k": "theoretical",
 "id": "a51da95abbce",
-"x": "ffaa21e8583f"
+"x": "ffaa21e8583f",
+"L": [
+"computer-architecture",
+6
+]
 },
 {
 "w": "15",
@@ -8572,6 +8932,12 @@
 "k": "theoretical",
 "id": "9d45b02b96d5",
 "x": "6162c21819b8"
+}
+],
+"lessons": [
+{
+"id": "computer-architecture",
+"title": "معمارية الحاسوب وتنظيمه"
 }
 ]
 },

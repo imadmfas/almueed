@@ -5069,7 +5069,11 @@
 "t": "Generation and Representation of Continuous-Time and Discrete-Time Signals",
 "k": "practical",
 "id": "2772b0029e87",
-"x": "2812c495f395"
+"x": "2812c495f395",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "2",
@@ -5083,56 +5087,88 @@
 "t": "Basic Signal Operations: Shifting, Scaling, and Sampling",
 "k": "practical",
 "id": "91e833b923a2",
-"x": "7fa18c5c8f90"
+"x": "7fa18c5c8f90",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "3",
 "t": "ft Representation of discrete-time signals ft Basic operations on signals: Shifting, scaling, and sampling",
 "k": "theoretical",
 "id": "d3d45a9f588b",
-"x": "193a66540ca5"
+"x": "193a66540ca5",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "4",
 "t": "Discrete Fourier Transform (DFT) and Frequency Spectrum Analysis",
 "k": "practical",
 "id": "58434851f7fd",
-"x": "ead02aa7aeb5"
+"x": "ead02aa7aeb5",
+"L": [
+"signals-systems",
+6
+]
 },
 {
 "w": "4",
 "t": "ft Discrete-time systems: Properties and classifications",
 "k": "theoretical",
 "id": "f0f9445a562a",
-"x": "668db0e9c043"
+"x": "668db0e9c043",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "5",
 "t": "Fast Fourier Transform (FFT) for Signal Analysis",
 "k": "practical",
 "id": "542b308f1e63",
-"x": "135af48a9ee8"
+"x": "135af48a9ee8",
+"L": [
+"signals-systems",
+6
+]
 },
 {
 "w": "5",
 "t": "ft Discrete Fourier Transform (DFT): Definition and properties ft Fast Fourier Transform (FFT) algorithm",
 "k": "theoretical",
 "id": "ca1c0b0938c3",
-"x": "7fd7237dc136"
+"x": "7fd7237dc136",
+"L": [
+"signals-systems",
+6
+]
 },
 {
 "w": "6",
 "t": "Frequency domain representation of signals",
 "k": "theoretical",
 "id": "3a7800e74028",
-"x": "83759f132a17"
+"x": "83759f132a17",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "6",
 "t": "Design and Implementation of FIR and IIR Digital Filters",
 "k": "practical",
 "id": "b5f2bb67bcb6",
-"x": "19de89e7a9a2"
+"x": "19de89e7a9a2",
+"L": [
+"signals-systems",
+7
+]
 },
 {
 "w": "7",
@@ -5153,7 +5189,11 @@
 "t": "Introduction to digital filters: FIR and IIR filters ft Filter design techniques: Window method, frequency sampling method",
 "k": "theoretical",
 "id": "88267734e394",
-"x": "2c53e1e8aa8d"
+"x": "2c53e1e8aa8d",
+"L": [
+"signals-systems",
+7
+]
 },
 {
 "w": "8",
@@ -5167,7 +5207,11 @@
 "t": "Filter performance: Stability, causality, and frequency response",
 "k": "theoretical",
 "id": "4603a676b718",
-"x": "9ed80df420c0"
+"x": "9ed80df420c0",
+"L": [
+"signals-systems",
+7
+]
 },
 {
 "w": "9",
@@ -5188,35 +5232,55 @@
 "t": "Principles of sampling: Sampling theorem and aliasing",
 "k": "theoretical",
 "id": "912907560656",
-"x": "cd11f820ccab"
+"x": "cd11f820ccab",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "11",
 "t": "Analog-to-digital conversion: Quantization and coding",
 "k": "theoretical",
 "id": "926397d187d1",
-"x": "9c31f021465d"
+"x": "9c31f021465d",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "12",
 "t": "Signal reconstruction from samples",
 "k": "theoretical",
 "id": "4caf213e1ec9",
-"x": "1276db70241a"
+"x": "1276db70241a",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "13",
 "t": "Z-transform: Definition, properties, and applications",
 "k": "theoretical",
 "id": "4b33085f4a75",
-"x": "fa38584167fd"
+"x": "fa38584167fd",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "14",
 "t": "Applications of Z-transform in signal processing ft Inverse Z-transform and its applications",
 "k": "theoretical",
 "id": "15d96ce820ed",
-"x": "47788b0936be"
+"x": "47788b0936be",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "15",
@@ -5224,6 +5288,12 @@
 "k": "theoretical",
 "id": "02f4074e02cd",
 "x": "9af566dc4a45"
+}
+],
+"lessons": [
+{
+"id": "signals-systems",
+"title": "الإشارات والأنظمة ومعالجة الإشارة الرقمية"
 }
 ]
 },
@@ -5655,49 +5725,77 @@
 "t": "Sampling theory in detail and quantisation error",
 "k": "theoretical",
 "id": "26b1ea8a2e37",
-"x": "63cc8b45e2b3"
+"x": "63cc8b45e2b3",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "1",
 "t": "Sampling of Sinusoidal Signals",
 "k": "practical",
 "id": "a3724608efaa",
-"x": "2833dc445ae6"
+"x": "2833dc445ae6",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "2",
 "t": "Sampling Considerations and the Anti-Aliasing Low-Pass Filter",
 "k": "practical",
 "id": "16b783069e8b",
-"x": "2f946618df7d"
+"x": "2f946618df7d",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "2",
 "t": "Digital signals: standard sequences, operations on sequences, discrete-time systems and convolution",
 "k": "theoretical",
 "id": "efbe14309a04",
-"x": "4639f17c5b04"
+"x": "4639f17c5b04",
+"L": [
+"signals-systems",
+0
+]
 },
 {
 "w": "3",
 "t": "Introduction to the Z-transform: definition and region of convergence",
 "k": "theoretical",
 "id": "315eabee42d3",
-"x": "a5466a4c11b6"
+"x": "a5466a4c11b6",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "3",
 "t": "Interpolation of Digital Signals",
 "k": "practical",
 "id": "cd1ed1b55c15",
-"x": "c61bb885531b"
+"x": "c61bb885531b",
+"L": [
+"signals-systems",
+4
+]
 },
 {
 "w": "4",
 "t": "Z-transforms of standard digital signals",
 "k": "theoretical",
 "id": "1515d66696d9",
-"x": "ae3f8537fad1"
+"x": "ae3f8537fad1",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "4",
@@ -5711,49 +5809,77 @@
 "t": "Z-transform properties, part I: linearity, time shift, scaling",
 "k": "theoretical",
 "id": "212d18c5f05e",
-"x": "6d2763346ba2"
+"x": "6d2763346ba2",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "5",
 "t": "Z-Transform of Rectangular, Ramp and Triangular Pulses",
 "k": "practical",
 "id": "3fd754982588",
-"x": "1627e8e6e9e8"
+"x": "1627e8e6e9e8",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "6",
 "t": "Z-Transform of Delayed Pulses and Truncated Cosine",
 "k": "practical",
 "id": "7329042731ba",
-"x": "dab648c88291"
+"x": "dab648c88291",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "6",
 "t": "Z-transform properties, part II: convolution, initial and final value; inverse Z transform; transfer function and stability",
 "k": "theoretical",
 "id": "cc2238473cce",
-"x": "b5aa86af5ac3"
+"x": "b5aa86af5ac3",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "7",
 "t": "DFT and FFT: Spectral Analysis",
 "k": "practical",
 "id": "6d2ccb9c7e43",
-"x": "ced9fd39ab9f"
+"x": "ced9fd39ab9f",
+"L": [
+"signals-systems",
+6
+]
 },
 {
 "w": "8",
 "t": "Filtering of a Noisy Signal with FIR and IIR Filters",
 "k": "practical",
 "id": "6be929019e71",
-"x": "134dcc7276c8"
+"x": "134dcc7276c8",
+"L": [
+"signals-systems",
+7
+]
 },
 {
 "w": "8",
 "t": "The discrete Fourier transform: definition, properties and frequency resolution",
 "k": "theoretical",
 "id": "7b6e83d7a6c5",
-"x": "4e25353abbcb"
+"x": "4e25353abbcb",
+"L": [
+"signals-systems",
+6
+]
 },
 {
 "w": "9",
@@ -5767,7 +5893,11 @@
 "t": "The fast Fourier transform: radix-2 algorithm and windowing",
 "k": "theoretical",
 "id": "d783df49c267",
-"x": "aaabda6046e7"
+"x": "aaabda6046e7",
+"L": [
+"signals-systems",
+6
+]
 },
 {
 "w": "10",
@@ -5781,35 +5911,55 @@
 "t": "First- and second-order digital systems: difference equations and frequency response",
 "k": "theoretical",
 "id": "3403bd8a8e77",
-"x": "1666e295b1a2"
+"x": "1666e295b1a2",
+"L": [
+"signals-systems",
+5
+]
 },
 {
 "w": "11",
 "t": "Derivation of standard Fourier forms (sgn(t), t·u(t), tri(t)) and their sampled versions",
 "k": "theoretical",
 "id": "d7bb0b77f487",
-"x": "4d70c6c0ad7f"
+"x": "4d70c6c0ad7f",
+"L": [
+"signals-systems",
+2
+]
 },
 {
 "w": "12",
 "t": "Finite impulse response filters, part I: properties and linear phase",
 "k": "theoretical",
 "id": "88bd77d013e6",
-"x": "dd139c824d1f"
+"x": "dd139c824d1f",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "13",
 "t": "FIR filters, part II: design by the window method",
 "k": "theoretical",
 "id": "25995a789f7b",
-"x": "98203e31ea0b"
+"x": "98203e31ea0b",
+"L": [
+"signals-systems",
+7
+]
 },
 {
 "w": "14",
 "t": "Infinite impulse response filters: bilinear transform design; comparison of FIR and IIR; biomedical applications",
 "k": "theoretical",
 "id": "62f1c15769b8",
-"x": "c05b11c30fdf"
+"x": "c05b11c30fdf",
+"L": [
+"signals-systems",
+1
+]
 },
 {
 "w": "15",
@@ -5817,6 +5967,12 @@
 "k": "theoretical",
 "id": "96696ac37975",
 "x": "1ef55379ac30"
+}
+],
+"lessons": [
+{
+"id": "signals-systems",
+"title": "الإشارات والأنظمة ومعالجة الإشارة الرقمية"
 }
 ]
 },
@@ -7490,98 +7646,154 @@
 "t": "Introduction to artificial neural networks: biological neuron, artificial neuron, activation functions, architectures",
 "k": "theoretical",
 "id": "8bcf9c7cb9e4",
-"x": "7657fda9ec24"
+"x": "7657fda9ec24",
+"L": [
+"ai-soft-computing",
+0
+]
 },
 {
 "w": "2",
 "t": "Hebb and Perceptron Networks",
 "k": "practical",
 "id": "8143e5048c91",
-"x": "e95bc08e9ab4"
+"x": "e95bc08e9ab4",
+"L": [
+"ai-soft-computing",
+1
+]
 },
 {
 "w": "2",
 "t": "The Hebb network and the Hebb learning rule",
 "k": "theoretical",
 "id": "aed10b060071",
-"x": "1b00f4909697"
+"x": "1b00f4909697",
+"L": [
+"ai-soft-computing",
+1
+]
 },
 {
 "w": "3",
 "t": "The perceptron: learning rule, convergence and linear separability",
 "k": "theoretical",
 "id": "059ce2c4b6a1",
-"x": "517540dba3ac"
+"x": "517540dba3ac",
+"L": [
+"ai-soft-computing",
+1
+]
 },
 {
 "w": "3",
 "t": "Adaline and the Delta Rule",
 "k": "practical",
 "id": "cb72dfd9adcf",
-"x": "5ba82e3001f3"
+"x": "5ba82e3001f3",
+"L": [
+"ai-soft-computing",
+1
+]
 },
 {
 "w": "4",
 "t": "Pattern classification with perceptrons; logic functions",
 "k": "theoretical",
 "id": "960d31262cbb",
-"x": "5c2fc25b8473"
+"x": "5c2fc25b8473",
+"L": [
+"ai-soft-computing",
+1
+]
 },
 {
 "w": "4",
 "t": "Hetero-Associative and Auto-Associative Memory Networks",
 "k": "practical",
 "id": "dfa36ab97eb3",
-"x": "7943540120bb"
+"x": "7943540120bb",
+"L": [
+"ai-soft-computing",
+3
+]
 },
 {
 "w": "5",
 "t": "The Adaline network and the delta (LMS) rule",
 "k": "theoretical",
 "id": "1607ddaf6906",
-"x": "583919c85788"
+"x": "583919c85788",
+"L": [
+"ai-soft-computing",
+1
+]
 },
 {
 "w": "5",
 "t": "Back-Propagation Network: ECG Beat Classification",
 "k": "practical",
 "id": "9a2e5a87572a",
-"x": "841bcd52af8d"
+"x": "841bcd52af8d",
+"L": [
+"ai-soft-computing",
+2
+]
 },
 {
 "w": "6",
 "t": "Deep Learning: CNN and Transfer Learning on Medical Images",
 "k": "practical",
 "id": "857ee2f8f707",
-"x": "00d116b962fe"
+"x": "00d116b962fe",
+"L": [
+"ai-soft-computing",
+8
+]
 },
 {
 "w": "6",
 "t": "Hetero-associative and auto-associative memory networks; Hopfield network",
 "k": "theoretical",
 "id": "e5545ee1a407",
-"x": "4534e7a75303"
+"x": "4534e7a75303",
+"L": [
+"ai-soft-computing",
+3
+]
 },
 {
 "w": "7",
 "t": "Fuzzy Inference Systems",
 "k": "practical",
 "id": "e41c7e3b5b5b",
-"x": "82283d7190f3"
+"x": "82283d7190f3",
+"L": [
+"ai-soft-computing",
+6
+]
 },
 {
 "w": "8",
 "t": "AI Model Optimisation and Performance Evaluation",
 "k": "practical",
 "id": "5cabb4bf8d65",
-"x": "425597b44c34"
+"x": "425597b44c34",
+"L": [
+"ai-soft-computing",
+8
+]
 },
 {
 "w": "8",
 "t": "Multilayer networks and back-propagation; training, validation and over-fitting",
 "k": "theoretical",
 "id": "9a212b77b2e7",
-"x": "22b323387772"
+"x": "22b323387772",
+"L": [
+"ai-soft-computing",
+2
+]
 },
 {
 "w": "9",
@@ -7595,7 +7807,11 @@
 "t": "Deep learning: convolutional neural networks, layers and training",
 "k": "theoretical",
 "id": "737277e31ba6",
-"x": "f750da280145"
+"x": "f750da280145",
+"L": [
+"ai-soft-computing",
+8
+]
 },
 {
 "w": "10",
@@ -7609,35 +7825,55 @@
 "t": "Transfer learning and deep learning applications in medical imaging and signals",
 "k": "theoretical",
 "id": "860b48fcc0c1",
-"x": "f731df4d8fce"
+"x": "f731df4d8fce",
+"L": [
+"ai-soft-computing",
+8
+]
 },
 {
 "w": "11",
 "t": "Fuzzy logic: fuzzy sets, membership functions, operations and rules",
 "k": "theoretical",
 "id": "d348e35e0e3f",
-"x": "e853f76eae9c"
+"x": "e853f76eae9c",
+"L": [
+"ai-soft-computing",
+5
+]
 },
 {
 "w": "12",
 "t": "Fuzzy inference systems: Mamdani and Sugeno; applications in medical devices",
 "k": "theoretical",
 "id": "52230cd8b4c0",
-"x": "c747a9cce6b4"
+"x": "c747a9cce6b4",
+"L": [
+"ai-soft-computing",
+6
+]
 },
 {
 "w": "13",
 "t": "Optimisation: gradient descent, genetic algorithms and particle swarm optimisation",
 "k": "theoretical",
 "id": "6f65d8ed75e4",
-"x": "571e3812da06"
+"x": "571e3812da06",
+"L": [
+"ai-soft-computing",
+7
+]
 },
 {
 "w": "14",
 "t": "Evaluation metrics (sensitivity, specificity, ROC); ethics, bias and regulation of medical AI",
 "k": "theoretical",
 "id": "c5f11a95666a",
-"x": "5bc8e0d88736"
+"x": "5bc8e0d88736",
+"L": [
+"ai-soft-computing",
+8
+]
 },
 {
 "w": "15",
@@ -7645,6 +7881,12 @@
 "k": "theoretical",
 "id": "eb19ce6add07",
 "x": "c1846f42ff5b"
+}
+],
+"lessons": [
+{
+"id": "ai-soft-computing",
+"title": "الذكاء الاصطناعي والحوسبة الناعمة"
 }
 ]
 },

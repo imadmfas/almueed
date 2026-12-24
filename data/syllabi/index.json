@@ -2,56 +2,6 @@
  "source": "السجل الوطني للمناهج الجامعية العراقية (INCR) — الصفوف المعتمدة فقط",
  "programmes": [
   {
-   "id": "98f9477fd0",
-   "alias": [
-    "aebe192b34"
-   ],
-   "university": "كلية الحدباء الجامعة",
-   "college": "كلية التقنيات الصحية والطبية",
-   "department": "Department Cosmetic Techniques and Laser",
-   "year": "2026-2027",
-   "courses": 39,
-   "weeks": 844,
-   "lessons": 4,
-   "explained": 13,
-   "slots": 571,
-   "systems": [
-    "semester"
-   ],
-   "periods": [
-    {
-     "stage": "1",
-     "semester": "1",
-     "courses": 6
-    },
-    {
-     "stage": "1",
-     "semester": "2",
-     "courses": 5
-    },
-    {
-     "stage": "2",
-     "semester": "3",
-     "courses": 7
-    },
-    {
-     "stage": "2",
-     "semester": "4",
-     "courses": 9
-    },
-    {
-     "stage": "3",
-     "semester": "5",
-     "courses": 6
-    },
-    {
-     "stage": "3",
-     "semester": "6",
-     "courses": 6
-    }
-   ]
-  },
-  {
    "id": "65b0c1b259",
    "alias": [
     "76cfc99c1b"
@@ -1198,6 +1148,56 @@
    ]
   },
   {
+   "id": "98f9477fd0",
+   "alias": [
+    "09e2d2eec6"
+   ],
+   "university": "كلية الحدباء الجامعة",
+   "college": "كلية التقنيات الصحية والطبية",
+   "department": "تقنيات التجميل والليزر",
+   "year": "2026-2027",
+   "courses": 39,
+   "weeks": 844,
+   "lessons": 4,
+   "explained": 13,
+   "slots": 571,
+   "systems": [
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 6
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 5
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 7
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 9
+    },
+    {
+     "stage": "3",
+     "semester": "5",
+     "courses": 6
+    },
+    {
+     "stage": "3",
+     "semester": "6",
+     "courses": 6
+    }
+   ]
+  },
+  {
    "id": "268faa6ffd",
    "alias": [
     "b0ab0294a0"
@@ -1449,7 +1449,7 @@
    "courses": 18,
    "weeks": 261,
    "lessons": 18,
-   "explained": 227,
+   "explained": 226,
    "slots": 261,
    "systems": [
     "annual"
@@ -1819,6 +1819,7 @@
    "college": "كلية الزراعة",
    "department": "علوم التربة والموارد المائية",
    "year": "2025-2026",
+   "dir": "التربة والموارد المائية",
    "courses": 7,
    "weeks": 158,
    "lessons": 7,
@@ -2250,10 +2251,11 @@
    "college": "كلية الهندسة",
    "department": "هندسة الشبكات",
    "year": "2025-2026",
+   "dir": "هندسة الشبكات والأمن السيبراني",
    "courses": 47,
    "weeks": 675,
-   "lessons": 0,
-   "explained": 0,
+   "lessons": 38,
+   "explained": 358,
    "slots": 675,
    "systems": [
     "bologna",
@@ -2449,8 +2451,8 @@
    "year": "2026-2027",
    "courses": 42,
    "weeks": 893,
-   "lessons": 30,
-   "explained": 231,
+   "lessons": 33,
+   "explained": 287,
    "slots": 613,
    "systems": [
     "bologna"
@@ -2595,8 +2597,8 @@
    "year": "2026-2027",
    "courses": 47,
    "weeks": 1060,
-   "lessons": 29,
-   "explained": 273,
+   "lessons": 34,
+   "explained": 357,
    "slots": 691,
    "systems": [
     "bologna"

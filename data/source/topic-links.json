@@ -1,0 +1,705 @@
+{
+ "_": "ربط يدوي دقيق حين يفسد نص الوثيقة المطابقة الآلية: لكل مقرر {رقم الأسبوع: الشرح:رقم المحاضرة}. يلغي المطابقة الآلية لهذا المقرر، والأسبوع غير المذكور يبقى بلا شرح.",
+ "courses": [
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الرسم الهندسي"
+   ],
+   "weeks": {
+    "1": "engineering-drawing-autocad:0",
+    "2": "engineering-drawing-autocad:0",
+    "3": "engineering-drawing-autocad:1",
+    "4": "engineering-drawing-autocad:1",
+    "5": "engineering-drawing-autocad:1",
+    "10": "engineering-drawing-autocad:2",
+    "11": "engineering-drawing-autocad:2",
+    "12": "engineering-drawing-autocad:2"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الرياضيات I"
+   ],
+   "weeks": {
+    "1": "eng-math2:2",
+    "2": "eng-math2:3",
+    "3": "eng-math2:3",
+    "4": "eng-math2:6",
+    "5": "eng-math2:5",
+    "6": "eng-math2:10",
+    "8": "eng-math1:0",
+    "9": "eng-math1:1",
+    "10": "eng-math1:2",
+    "11": "eng-math1:3",
+    "12": "eng-math1:5",
+    "13": "eng-math1:6"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "اللغة الإنجليزية"
+   ],
+   "weeks": {
+    "1": "english:1",
+    "2": "english:1",
+    "3": "english:1"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "تحليل الدوائر الكهربائية I"
+   ],
+   "weeks": {
+    "1": "elec-fund-dc:1",
+    "2": "elec-fund-dc:1",
+    "3": "elec-fund-dc:2",
+    "4": "elec-fund-dc:2",
+    "5": "elec-fund-dc:3",
+    "6": "elec-fund-dc:3",
+    "8": "elec-fund-dc:4",
+    "9": "elec-fund-dc:6",
+    "10": "elec-fund-dc:6",
+    "11": "elec-fund-dc:7",
+    "12": "elec-fund-dc:7",
+    "13": "elec-fund-dc:9",
+    "14": "elec-fund-dc:9"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "تصميم الدوائر الإلكترونية"
+   ],
+   "weeks": {
+    "1": "electronics-fundamentals:0",
+    "2": "electronics-fundamentals:1",
+    "4": "electronics-fundamentals:2",
+    "5": "electronics-fundamentals:2",
+    "6": "electronics-fundamentals:6",
+    "8": "electronics-fundamentals:6",
+    "11": "electronics-fundamentals:8",
+    "12": "electronics-fundamentals:7",
+    "14": "electronic-circuits:0",
+    "15": "electronic-circuits:2"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "تصميم الدوائر المنطقية"
+   ],
+   "weeks": {
+    "2": "digital-logic:0",
+    "3": "digital-logic:0",
+    "4": "digital-logic:1",
+    "5": "digital-logic:3",
+    "6": "digital-logic:3",
+    "7": "digital-logic:3",
+    "8": "digital-logic:4",
+    "9": "digital-logic:4",
+    "10": "digital-logic:5",
+    "11": "digital-logic:5",
+    "12": "digital-logic:6",
+    "13": "digital-logic:6",
+    "14": "digital-logic:6"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الرياضيات II"
+   ],
+   "weeks": {
+    "1": "adv-eng-math:0",
+    "2": "adv-eng-math:0",
+    "8": "eng-math1:5",
+    "9": "eng-math1:5",
+    "10": "eng-math1:9",
+    "11": "eng-math1:10",
+    "12": "calculus-supplement:6",
+    "13": "calculus-supplement:1",
+    "14": "calculus-supplement:1",
+    "15": "calculus-supplement:1"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "اللغة العربية"
+   ],
+   "weeks": {
+    "1": "arabic:3",
+    "2": "arabic:0",
+    "4": "arabic:2",
+    "12": "arabic:1"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الورشة الفنية"
+   ],
+   "weeks": {
+    "3": "engineering-workshops:3",
+    "6": "engineering-workshops:2",
+    "7": "electronics-fundamentals:4",
+    "8": "electronics-fundamentals:1",
+    "13": "engineering-workshops:4"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "برمجة الحاسوب I"
+   ],
+   "weeks": {
+    "1": "prog-cpp-essentials:0",
+    "2": "prog-cpp-essentials:2",
+    "3": "prog-cpp-essentials:3",
+    "4": "prog-cpp-essentials:3",
+    "5": "prog-cpp-essentials:3",
+    "6": "prog-cpp-essentials:4",
+    "8": "prog-cpp-essentials:5",
+    "9": "prog-cpp-essentials:6",
+    "10": "prog-cpp-essentials:6",
+    "11": "prog-cpp-essentials:6",
+    "12": "prog-cpp-essentials:7",
+    "13": "prog-cpp-essentials:7",
+    "14": "prog-cpp-essentials:8"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "تحليل الدوائر الكهربائية II"
+   ],
+   "weeks": {
+    "1": "elec-circuits-ac:0",
+    "2": "elec-circuits-ac:1",
+    "3": "elec-circuits-ac:2",
+    "4": "elec-circuits-ac:3",
+    "5": "elec-circuits-ac:4",
+    "6": "elec-circuits-ac:5",
+    "7": "elec-circuits-ac:6"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "تصميم الأنظمة الرقمية"
+   ],
+   "weeks": {
+    "1": "digital-logic:7",
+    "2": "digital-logic:7",
+    "3": "digital-logic:8",
+    "4": "digital-logic:9",
+    "5": "digital-systems:0",
+    "6": "digital-systems:2",
+    "7": "digital-systems:8",
+    "8": "digital-systems:6",
+    "9": "digital-systems:6",
+    "10": "digital-systems:7",
+    "12": "digital-systems:3",
+    "13": "digital-systems:4",
+    "14": "digital-systems:4",
+    "15": "digital-systems:5"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "أساسيات الاتصالات I"
+   ],
+   "weeks": {
+    "1": "communication-fundamentals:0",
+    "2": "communication-fundamentals:0",
+    "4": "communication-fundamentals:3",
+    "5": "analog-communications:2",
+    "6": "analog-communications:6",
+    "7": "analog-communications:6",
+    "8": "analog-communications:5",
+    "10": "analog-communications:9",
+    "11": "analog-communications:7",
+    "12": "analog-communications:8"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الإلكترونيات الرقمية"
+   ],
+   "weeks": {
+    "1": "electronic-circuits:7",
+    "2": "electronic-circuits:7",
+    "3": "electronic-circuits:7",
+    "4": "digital-systems:9",
+    "5": "digital-systems:9",
+    "6": "digital-systems:10",
+    "13": "embedded-fpga:1",
+    "14": "embedded-fpga:2",
+    "15": "embedded-fpga:3"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "البرمجة كائنية التوجه"
+   ],
+   "weeks": {
+    "3": "oop-cpp:1",
+    "4": "oop-cpp:1",
+    "6": "oop-cpp:2",
+    "7": "oop-cpp:3",
+    "10": "oop-cpp:6",
+    "11": "oop-cpp:7",
+    "13": "prog-cpp-essentials:10",
+    "14": "data-structures:1",
+    "15": "data-structures:5"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الرياضيات III"
+   ],
+   "weeks": {
+    "1": "adv-eng-math:5",
+    "2": "adv-eng-math:5",
+    "3": "calculus-supplement:3",
+    "6": "eng-math2:0",
+    "7": "eng-math2:1",
+    "8": "eng-math2:1",
+    "10": "calculus-supplement:8",
+    "12": "calculus-supplement:9",
+    "13": "calculus-supplement:9",
+    "14": "calculus-supplement:9",
+    "15": "diff-equations-series:5"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "حقوق الإنسان"
+   ],
+   "weeks": {
+    "1": "human-rights:0",
+    "2": "human-rights:1",
+    "5": "human-rights:2",
+    "6": "human-rights:3",
+    "7": "human-rights:3"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "معمارية الحاسوب"
+   ],
+   "weeks": {
+    "1": "computer-architecture:0",
+    "2": "computer-architecture:0",
+    "3": "computer-architecture:2",
+    "4": "computer-architecture:1",
+    "5": "computer-architecture:2",
+    "6": "computer-architecture:3",
+    "7": "computer-architecture:3",
+    "8": "computer-architecture:3",
+    "9": "computer-architecture:0",
+    "10": "computer-architecture:6",
+    "11": "computer-architecture:6",
+    "13": "computer-architecture:6",
+    "14": "computer-architecture:6",
+    "15": "computer-architecture:6"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "أنظمة التشغيل وتطبيقاتها"
+   ],
+   "weeks": {
+    "1": "operating-systems:0",
+    "2": "operating-systems:0",
+    "3": "operating-systems:6",
+    "4": "operating-systems:4",
+    "5": "operating-systems:8",
+    "9": "operating-systems:2",
+    "11": "operating-systems:3",
+    "12": "operating-systems:1",
+    "14": "operating-systems:8",
+    "15": "operating-systems:9"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "أنظمة قواعد البيانات"
+   ],
+   "weeks": {
+    "1": "database-systems:0",
+    "2": "database-systems:1",
+    "3": "database-systems:1",
+    "4": "database-systems:2",
+    "5": "database-systems:2",
+    "6": "database-systems:2",
+    "7": "database-systems:3",
+    "8": "database-systems:3",
+    "9": "database-systems:3",
+    "10": "database-systems:3",
+    "11": "database-systems:7",
+    "12": "database-systems:7",
+    "13": "database-systems:4",
+    "14": "database-systems:5",
+    "15": "database-systems:6"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الرياضيات IV"
+   ],
+   "weeks": {
+    "1": "diff-equations-series:0",
+    "2": "adv-eng-math:7",
+    "3": "adv-eng-math:7",
+    "4": "diff-equations-series:1",
+    "5": "adv-eng-math:9",
+    "6": "adv-eng-math:9",
+    "7": "diff-equations-series:2",
+    "9": "adv-eng-math:6",
+    "10": "adv-eng-math:6",
+    "11": "adv-eng-math:6",
+    "12": "signals-systems:5",
+    "13": "signals-systems:5",
+    "14": "signals-systems:5",
+    "15": "signals-systems:5"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "برمجة الحاسوب II"
+   ],
+   "weeks": {
+    "1": "python-programming:0",
+    "2": "python-programming:0",
+    "3": "python-programming:0",
+    "4": "python-programming:3",
+    "5": "python-programming:8",
+    "6": "python-programming:6",
+    "7": "python-programming:4",
+    "8": "python-programming:8",
+    "9": "python-programming:5",
+    "10": "python-programming:5",
+    "12": "python-programming:9",
+    "13": "python-programming:9",
+    "14": "python-programming:9",
+    "15": "python-programming:9"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "شبكات الحاسوب I"
+   ],
+   "weeks": {
+    "1": "computer-networks:0",
+    "2": "computer-networks:8",
+    "3": "computer-networks:4",
+    "4": "computer-networks:5",
+    "5": "computer-networks:5",
+    "6": "computer-networks:6",
+    "7": "computer-networks:7",
+    "8": "computer-networks:6",
+    "9": "computer-networks:5",
+    "10": "computer-networks:5"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "أنظمة تشغيل الشبكات"
+   ],
+   "weeks": {
+    "3": "operating-systems:2",
+    "7": "operating-systems:5",
+    "10": "operating-systems:3",
+    "12": "operating-systems:9",
+    "14": "operating-systems:6"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الإشارات والأنظمة"
+   ],
+   "weeks": {
+    "1": "signals-systems:0",
+    "2": "signals-systems:0",
+    "3": "signals-systems:0",
+    "4": "signals-systems:1",
+    "5": "signals-systems:1",
+    "6": "signals-systems:1",
+    "7": "signals-systems:1",
+    "8": "signals-systems:1",
+    "9": "signals-systems:2",
+    "10": "signals-systems:2",
+    "11": "signals-systems:3",
+    "12": "signals-systems:7",
+    "13": "signals-systems:8",
+    "14": "signals-systems:8",
+    "15": "signals-systems:8"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الرياضيات المتقدمة I"
+   ],
+   "weeks": {
+    "1": "prob-stats-eng:1",
+    "3": "prob-stats-eng:7",
+    "4": "prob-stats-eng:7",
+    "5": "prob-stats-eng:7",
+    "6": "prob-stats-eng:7",
+    "7": "prob-stats-eng:1",
+    "8": "prob-stats-eng:2",
+    "10": "prob-stats-eng:3",
+    "11": "prob-stats-eng:3",
+    "12": "prob-stats-eng:5",
+    "13": "prob-stats-eng:6",
+    "14": "prob-stats-eng:6",
+    "15": "prob-stats-eng:8"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "المعالجات الدقيقة"
+   ],
+   "weeks": {
+    "15": "digital-systems:9"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "معالجة الصور"
+   ],
+   "weeks": {
+    "1": "dip-lab:0",
+    "2": "dip-lab:0",
+    "4": "dip-lab:3",
+    "7": "dip-lab:4",
+    "8": "dip-lab:5"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "إنترنت الأشياء"
+   ],
+   "weeks": {
+    "2": "iot-sensors-devices:0",
+    "3": "iot-sensors-devices:4",
+    "4": "wireless-sensor-networks:0",
+    "6": "iot-networks-protocols:0",
+    "7": "iot-networks-protocols:4",
+    "9": "iot-networks-protocols:0",
+    "12": "iot-networks-protocols:5"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "شبكات الحاسوب II"
+   ],
+   "weeks": {
+    "1": "computer-networks:0",
+    "2": "computer-networks:5",
+    "4": "computer-networks:11",
+    "12": "computer-networks:6",
+    "14": "computer-networks:10"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "معالجة الإشارات الرقمية"
+   ],
+   "weeks": {
+    "1": "signals-systems:0",
+    "2": "signals-systems:4",
+    "3": "signals-systems:0",
+    "4": "signals-systems:1",
+    "5": "signals-systems:1",
+    "6": "signals-systems:1",
+    "7": "signals-systems:1",
+    "8": "signals-systems:6",
+    "9": "signals-systems:6",
+    "10": "signals-systems:6",
+    "11": "signals-systems:5",
+    "12": "signals-systems:7",
+    "13": "signals-systems:7",
+    "14": "signals-systems:8",
+    "15": "signals-systems:7"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "هندسة السيطرة"
+   ],
+   "weeks": {
+    "1": "control-fundamentals:0",
+    "2": "control-fundamentals:0",
+    "3": "control-fundamentals:1",
+    "4": "control-fundamentals:2",
+    "5": "control-fundamentals:3",
+    "6": "control-fundamentals:6",
+    "9": "control-fundamentals:7",
+    "10": "control-fundamentals:9",
+    "11": "control-fundamentals:9",
+    "12": "control-fundamentals:8"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الحوسبة الناعمة I"
+   ],
+   "weeks": {
+    "1": "ai-soft-computing:0",
+    "2": "ai-soft-computing:0",
+    "3": "ai-soft-computing:0",
+    "4": "ai-soft-computing:0",
+    "5": "ai-soft-computing:1",
+    "6": "ai-soft-computing:1",
+    "7": "ai-soft-computing:2",
+    "9": "ai-soft-computing:3",
+    "10": "ai-soft-computing:3",
+    "11": "ai-soft-computing:1",
+    "12": "ai-soft-computing:4",
+    "13": "ai-soft-computing:4"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "المعالجة المتوازية"
+   ],
+   "weeks": {
+    "1": "parallel-computing:1",
+    "2": "parallel-computing:2",
+    "3": "parallel-computing:3",
+    "4": "parallel-computing:4",
+    "5": "parallel-computing:4",
+    "7": "parallel-computing:5",
+    "9": "parallel-computing:10",
+    "10": "parallel-computing:10",
+    "11": "parallel-computing:9"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "أمن الشبكات"
+   ],
+   "weeks": {
+    "1": "crypto-security:0",
+    "2": "crypto-security:5",
+    "6": "crypto-security:6",
+    "9": "crypto-security:6",
+    "10": "crypto-security:6",
+    "14": "crypto-security:6"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الاتصالات المتنقلة"
+   ],
+   "weeks": {
+    "1": "analog-communications:1",
+    "2": "communication-fundamentals:1"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "الحوسبة الناعمة II"
+   ],
+   "weeks": {
+    "2": "ai-soft-computing:7",
+    "3": "ai-soft-computing:7",
+    "4": "ai-soft-computing:7",
+    "5": "ai-soft-computing:7",
+    "6": "ai-soft-computing:7",
+    "7": "ai-soft-computing:5",
+    "9": "ai-soft-computing:6",
+    "10": "ai-soft-computing:5",
+    "11": "ai-soft-computing:5",
+    "12": "ai-soft-computing:5",
+    "13": "ai-soft-computing:5",
+    "14": "ai-soft-computing:6"
+   }
+  },
+  {
+   "match": [
+    "الجامعة العراقية",
+    "هندسة الشبكات",
+    "شبكات المستشعرات اللاسلكية"
+   ],
+   "weeks": {
+    "1": "wireless-sensor-networks:0",
+    "3": "wireless-sensor-networks:7",
+    "5": "wireless-sensor-networks:2",
+    "6": "wireless-sensor-networks:3",
+    "7": "wireless-sensor-networks:1",
+    "9": "wireless-sensor-networks:6",
+    "10": "wireless-sensor-networks:4",
+    "15": "wireless-sensor-networks:7"
+   }
+  }
+ ]
+}

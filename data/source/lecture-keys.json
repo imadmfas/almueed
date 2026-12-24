@@ -6201,5 +6201,183 @@
   [
    "ثباتية"
   ]
+ ],
+ "signals-systems": [
+  [
+   "basic signals",
+   "classification of signal",
+   "signal transformation",
+   "amplitude transformation",
+   "standard sequences",
+   "representation of discrete-time signals",
+   "generation and representation",
+   "basic signal operations",
+   "unit impulse"
+  ],
+  [
+   "convolution",
+   "lti system",
+   "impulse response",
+   "properties of discrete-time systems",
+   "discrete-time systems: properties",
+   "interconnected system"
+  ],
+  [
+   "fourier series",
+   "fourier transform, spectral",
+   "fourier transform, inverse",
+   "standard fourier forms",
+   "parse",
+   "time/frequency domain",
+   "frequency domain representation"
+  ],
+  [
+   "laplace"
+  ],
+  [
+   "sampling",
+   "a/d and d/a",
+   "aliasing",
+   "nyquist",
+   "quantis",
+   "quantiz",
+   "reconstruction",
+   "interpolation"
+  ],
+  [
+   "z-transform",
+   "difference equation"
+  ],
+  [
+   "dft",
+   "fft",
+   "fast fourier",
+   "discrete fourier"
+  ],
+  [
+   "fir",
+   "iir",
+   "digital filter",
+   "filter performance"
+  ],
+  [
+   "butterworth",
+   "chebyshev"
+  ]
+ ],
+ "database-systems": [
+  [
+   "introduction to database",
+   "dbms"
+  ],
+  [
+   "relational model",
+   "relational algebra"
+  ],
+  [
+   "sql"
+  ],
+  [
+   "aggregat",
+   "subquer"
+  ],
+  [
+   "entity"
+  ],
+  [
+   "normali"
+  ],
+  [
+   "index",
+   "transaction"
+  ],
+  [
+   "constraint"
+  ]
+ ],
+ "computer-architecture": [
+  [
+   "basic computer architecture",
+   "computer organisation, primary"
+  ],
+  [
+   "cache memory"
+  ],
+  [
+   "memory organisation and the memory map",
+   "primary memory",
+   "memory address dec",
+   "interfacing rom",
+   "expanding memory",
+   "virtual memory",
+   "memory interfacing",
+   "interfacing memory"
+  ],
+  [
+   "i/o system",
+   "interrupt",
+   "8259"
+  ],
+  [
+   "cisc",
+   "risc"
+  ],
+  [
+   "pipelin",
+   "hazard",
+   "branch prediction"
+  ],
+  [
+   "superscalar",
+   "vliw",
+   "multiprocess",
+   "multithread",
+   "multi-core",
+   "network-on-chip",
+   "register renaming"
+  ]
+ ],
+ "ai-soft-computing": [
+  [
+   "artificial neurons",
+   "biological neuro"
+  ],
+  [
+   "hebb",
+   "perceptron",
+   "adaline",
+   "delta rule",
+   "supervised and unsupervised"
+  ],
+  [
+   "back-propagation",
+   "multilayer"
+  ],
+  [
+   "hopfield",
+   "bam",
+   "associative memory"
+  ],
+  [
+   "kohonen"
+  ],
+  [
+   "fuzzy sets"
+  ],
+  [
+   "fuzzy inference",
+   "fuzzy logic-based"
+  ],
+  [
+   "genetic"
+  ],
+  [
+   "deep learning",
+   "transfer learning",
+   "convolutional",
+   "evaluation metrics",
+   "accuracy and performance",
+   "performance evaluation"
+  ]
  ]
 }

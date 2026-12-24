@@ -1,13 +1,13 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798122474';
-import { initShell, settingsView } from './shell.js?v=1798122474';
-import { upgradeIcons, icon, art } from './icons.js?v=1798122474';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1798122474';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798122474';
-import * as ret from './retrieval.js?v=1798122474';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798122474';
-import { initNational, nationalRoute } from './national.js?v=1798122474';
-import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1798122474';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798143039';
+import { initShell, settingsView } from './shell.js?v=1798143039';
+import { upgradeIcons, icon, art } from './icons.js?v=1798143039';
+import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1798143039';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798143039';
+import * as ret from './retrieval.js?v=1798143039';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798143039';
+import { initNational, nationalRoute } from './national.js?v=1798143039';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1798143039';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -25,9 +25,22 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem('almueed:' + k); return v ? JSON.parse(v) : d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem('almueed:' + k, JSON.stringify(v)); } catch {} }
 };
+// خلط الخيارات بترتيب ثابت لكل سؤال: كثير من البنوك وُضع فيها الجواب في الموضع نفسه، فكان التخمين ينجح.
+// الترتيب مشتق من نص السؤال، فلا يتغير بين جلسة وأخرى، والخيارات التي تشير إلى غيرها تبقى في الآخر.
+const LASTOPT = /(ما سبق|مما ذكر|ما ذكر|كلاهما|كليهما|كلتاهما|الاثنان|الاثنين|لا أحد|لا شيء مما|جميعها|جميع ما|كلها|both|all of|none of)/i;
+function mixQ(q) {
+  if (!Array.isArray(q.options) || q.options.length < 3 || q.mixed) return q;
+  let h = 2166136261; for (const ch of q.q + q.options.join('|')) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); }
+  const rnd = () => { h = Math.imul(h ^ (h >>> 15), 2246822507); h ^= h >>> 13; return (h >>> 0) / 4294967296; };
+  const ix = q.options.map((o, i) => i); const free = ix.filter(i => !LASTOPT.test(q.options[i])), last = ix.filter(i => LASTOPT.test(q.options[i]));
+  for (let i = free.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [free[i], free[j]] = [free[j], free[i]]; }
+  const ord = [...free, ...last];
+  return { ...q, options: ord.map(i => q.options[i]), answer: ord.indexOf(q.answer), mixed: 1 };
+}
+const mixOptions = c => { if (c.quiz) c.quiz = c.quiz.map(mixQ); (c.lectures || []).forEach(l => { if (l.questions) l.questions = l.questions.map(mixQ); }); return c; };
 async function load(path) {
   // ALMUEED_ROOT تضبطه نسخة المعاينة فقط (rc/) لتقرأ البيانات من مجلد الإنتاج نفسه
-  if (!cache[path]) cache[path] = fetch((window.ALMUEED_ROOT || '') + path + (VER ? '?v=' + VER : '')).then(r => { if (!r.ok) throw new Error(path); return r.json(); }).catch(e => { delete cache[path]; throw e; });
+  if (!cache[path]) cache[path] = fetch((window.ALMUEED_ROOT || '') + path + (VER ? '?v=' + VER : '')).then(r => { if (!r.ok) throw new Error(path); return r.json(); }).then(d => path.startsWith('data/courses/') ? mixOptions(d) : d).catch(e => { delete cache[path]; throw e; });
   return cache[path];
 }
 const structure = () => load('data/structure.json');
@@ -419,7 +432,7 @@ async function deptView(id) {
     <a class="card" href="#/upload?d=${d.id}"><div class="tile-icon">📤</div><h3>أرسل مفردات أو ملزمة</h3><p>للأساتذة والطلبة: ارفع الملفات المجانية لمواد القسم.</p></a>
   </div>
   ${places.length ? `<section class="section"><h2>أين يُدرَّس هذا التخصص</h2>${placesHtml(places)}</section>` : ''}
-  ${await sylSection(p => [d.name, ...(d.aliases || [])].map(spKey).includes(spKey(p.department)))}
+  ${await sylSection(p => [d.name, ...(d.aliases || [])].map(spKey).some(k => k === spKey(p.department) || (p.dir && k === spKey(p.dir))))}
   ${Array.from({ length: d.stages }, (_, i) => {
     const mine = own.filter(x => x && x.stage === i + 1);
     return `<section class="section"><h2>المرحلة ${ORD[i]}</h2>
@@ -543,7 +556,7 @@ async function spView(key) {
     <a class="card" href="#/forum"><div class="tile-icon">💬</div><h3>اسأل في المنتدى</h3><p>اطرح سؤالك عن مواد هذا التخصص.</p></a>
   </div>
   ${x.places.length ? `<section class="section"><h2>أين يُدرَّس</h2>${placesHtml(x.places)}</section>` : ''}
-  ${await sylSection(p => spKey(p.department) === key)}
+  ${await sylSection(p => spKey(p.department) === key || (p.dir && spKey(p.dir) === key))}
   <section class="section"><h2>المرحلة الأولى: المواد المشتركة</h2><div class="grid">${cs.map(courseCard).join('')}</div>
   <div class="empty" style="margin-top:12px">مواد التخصص تُضاف تباعًا، وكذلك مواد الامتحان التنافسي للدراسات العليا.</div></section>
   ${rel.length ? `<section class="section"><h2>تخصصات قريبة</h2><div class="grid">${rel.map(spCard).join('')}</div></section>` : ''}`, 'universities', x.name);
