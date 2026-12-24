@@ -2242,6 +2242,67 @@
    ]
   },
   {
+   "id": "35af9d9321",
+   "alias": [
+    "a6f102b006"
+   ],
+   "university": "الجامعة العراقية",
+   "college": "كلية الهندسة",
+   "department": "هندسة الشبكات",
+   "year": "2025-2026",
+   "courses": 47,
+   "weeks": 675,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 675,
+   "systems": [
+    "bologna",
+    "semester"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 6
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 6
+    },
+    {
+     "stage": "2",
+     "semester": "1",
+     "courses": 6
+    },
+    {
+     "stage": "2",
+     "semester": "2",
+     "courses": 6
+    },
+    {
+     "stage": "3",
+     "semester": "1",
+     "courses": 6
+    },
+    {
+     "stage": "3",
+     "semester": "2",
+     "courses": 6
+    },
+    {
+     "stage": "4",
+     "semester": "1",
+     "courses": 6
+    },
+    {
+     "stage": "4",
+     "semester": "2",
+     "courses": 5
+    }
+   ]
+  },
+  {
    "id": "9fd5c3fa89",
    "alias": [
     "fb8ef3ae97"

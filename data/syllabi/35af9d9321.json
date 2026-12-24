@@ -1,0 +1,5395 @@
+{
+"id": "35af9d9321",
+"alias": [
+"a6f102b006"
+],
+"university": "الجامعة العراقية",
+"college": "كلية الهندسة",
+"department": "هندسة الشبكات",
+"year": "2025-2026",
+"courses": [
+{
+"name": "الرسم الهندسي",
+"nameEn": "",
+"code": "ENDR1104",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "637e40b4-a3e0-5c67-a1d0-ed73fb68c8ff",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "26",
+"weeks": [
+{
+"w": "1",
+"t": "Principle ل الرسم الهندسي",
+"k": "teaching_week",
+"id": "9167c4fbdddd",
+"x": "d5b99c45077f"
+},
+{
+"w": "2",
+"t": "Sketching التقنيات وline types & Scaling, dimensioning , و labeling",
+"k": "teaching_week",
+"id": "b61eda17882c",
+"x": "13c2bb510b0d"
+},
+{
+"w": "3",
+"t": "Principles لorthographic projection",
+"k": "teaching_week",
+"id": "04bfe65f59a1",
+"x": "3f341caad23e"
+},
+{
+"w": "4",
+"t": "Multiview drawings في orthographic projection",
+"k": "teaching_week",
+"id": "08b2dcf137f9",
+"x": "97f5da7030e0"
+},
+{
+"w": "5",
+"t": "Sectional views و conventions",
+"k": "teaching_week",
+"id": "c37ad749bbf3",
+"x": "31e8dab3b8cc"
+},
+{
+"w": "6",
+"t": "مقدمة فيisometric projections",
+"k": "teaching_week",
+"id": "5592edfba666",
+"x": "900946e6ed9d"
+},
+{
+"w": "7",
+"t": "Isometric drawing التقنيات و isometric scales",
+"k": "teaching_week",
+"id": "19594b32a73e",
+"x": "ae990f08891c"
+},
+{
+"w": "8",
+"t": "Isometric views ل الكائنات و assemblies Extracting 2D Drawings form Isometric drawing",
+"k": "teaching_week",
+"id": "ff4164112923",
+"x": "5d5b60edb977"
+},
+{
+"w": "9",
+"t": "Mid الامتحان",
+"k": "teaching_week",
+"id": "4c4f8c858520",
+"x": "459bd80e72fc"
+},
+{
+"w": "10",
+"t": "1 - مقدمة- النظريةlectures on history لAutoCAD program, what’s new versions ,how to install program. 2- Explanation main window ألجلprogram, how to arrange it before start work",
+"k": "teaching_week",
+"id": "5dfed6689980",
+"x": "1a5a78dbbf66"
+},
+{
+"w": "11",
+"t": "how to use file icon from window)open,new,save ,save as,export,merge ,drawing properties .draw orders)line وconstruction line معtypes ل lines ( hidden وcenter lines )) وmodify )erase,move,copy( Orthogonally ,snaps, grid, scal",
+"k": "teaching_week",
+"id": "e7f732a4aa0d",
+"x": "31997d7a444f"
+},
+{
+"w": "12",
+"t": "Draw Arcs,polyline,circles و rectangle Draw Ellipses ,trim وextend orders , rotate و mirror",
+"k": "teaching_week",
+"id": "966c7e35971a",
+"x": "8cc411c5c23e"
+},
+{
+"w": "13",
+"t": "term + الامتحانtutorial . و Application لprevious orders . الطبقةorder )how to change color,name,type وthickness ل line by )الطبقة",
+"k": "teaching_week",
+"id": "867ba9082619",
+"x": "494a121f701c"
+},
+{
+"w": "14",
+"t": "Explanation لconstruction و architectural plans وtypes ل lines",
+"k": "teaching_week",
+"id": "51a2d936ee4f",
+"x": "d69d1d7bd074"
+},
+{
+"w": "15",
+"t": "Explanation لconstruction و architectural plans وtypes ل lines)showing examples( و Application لprevious orders",
+"k": "teaching_week",
+"id": "9577c747fee9",
+"x": "8ba45a3d19ba"
+}
+]
+},
+{
+"name": "الرياضيات I",
+"nameEn": "",
+"code": "MATH1101",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "94be4200-f34a-5125-a02c-5d3d04e5fc8e",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "16",
+"weeks": [
+{
+"w": "1",
+"t": ",المصفوفات: مقدمةoperation",
+"k": "teaching_week",
+"id": "25de069316bb",
+"x": "04e259fdfbfa"
+},
+{
+"w": "2",
+"t": "Matrix determination",
+"k": "teaching_week",
+"id": "22bd0907670a",
+"x": "4951640aaa4a"
+},
+{
+"w": "3",
+"t": "Inverse المصفوفات",
+"k": "teaching_week",
+"id": "f7e4224b031c",
+"x": "1c251999a0b8"
+},
+{
+"w": "4",
+"t": "Solving system لlinear المعادالتby Cramer's rule",
+"k": "teaching_week",
+"id": "6caec5be829f",
+"x": "12709ccbcb70"
+},
+{
+"w": "5",
+"t": "Solving system لlinear المعادالتby inverse method",
+"k": "teaching_week",
+"id": "2c3b9ca60987",
+"x": "991bfc437bfc"
+},
+{
+"w": "6",
+"t": "Eigen value وEigen vector",
+"k": "teaching_week",
+"id": "5a55aa4bd948",
+"x": "d2360c0db23a"
+},
+{
+"w": "7",
+"t": "( Mid-term )الامتحان",
+"k": "teaching_week",
+"id": "33fd0207a2a6",
+"x": "c731115a690c"
+},
+{
+"w": "8",
+"t": "Real Numbers, Intervals , :الدوالgraphs , domain و range",
+"k": "teaching_week",
+"id": "ff1bcd3c9291",
+"x": "5f8727382746"
+},
+{
+"w": "9",
+"t": "Limit وcontinuity",
+"k": "teaching_week",
+"id": "225211a42169",
+"x": "9554b199375c"
+},
+{
+"w": "10",
+"t": "Differentiation",
+"k": "teaching_week",
+"id": "9dd986e05ed3",
+"x": "7ffd39f65563"
+},
+{
+"w": "11",
+"t": "Chain rule, implicit Differentiation",
+"k": "teaching_week",
+"id": "779930bef984",
+"x": "1da76ccb5753"
+},
+{
+"w": "12",
+"t": "Rules لintegration, Definite و indefinite التكامالت",
+"k": "teaching_week",
+"id": "25c7c9fde64c",
+"x": "466fd9a04b9a"
+},
+{
+"w": "13",
+"t": "trigonometric :الدوال derivations, integrations",
+"k": "teaching_week",
+"id": "c1f961a0abe4",
+"x": "774dc6066239"
+},
+{
+"w": "14",
+"t": "natural logarithm , exponential ex: properties, derivations, integrations",
+"k": "teaching_week",
+"id": "762a03be4375",
+"x": "35dc548a62b5"
+},
+{
+"w": "15",
+"t": "ax, logau : properties, derivations, integrations",
+"k": "teaching_week",
+"id": "821e0148452f",
+"x": "42122fa8ba8e"
+}
+]
+},
+{
+"name": "اللغة الإنجليزية",
+"nameEn": "",
+"code": "ENLA1106",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "bbf6a417-73d2-5426-a8f5-fa286ecd039f",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "34",
+"weeks": [
+{
+"w": "1",
+"t": "Grammer (1) - tenses (present , past , future ) , question , questions word , Everyday English ( social expression )",
+"k": "teaching_week",
+"id": "658a8d57e086",
+"x": "df5bff14dbd6"
+},
+{
+"w": "2",
+"t": "Grammer )2( :Present tenses) present simple , present continuous ) have و have got ( Everyday English ( Making conversation )",
+"k": "teaching_week",
+"id": "aacc855782a5",
+"x": "9ebdf376d7af"
+},
+{
+"w": "3",
+"t": "Grammer)3( Past tenses ) past simple , past continuous ) Vocabulary )Regular و Irregular verbs ( , Adverbs Everyday English ) Saying when )",
+"k": "teaching_week",
+"id": "d0bb2a040578",
+"x": "55cf76b0119a"
+},
+{
+"w": "4",
+"t": "Grammer )4(: Quantity , articles Everyday English ( Can you came ألجلdinner , Requests",
+"k": "teaching_week",
+"id": "1b264744aa4f",
+"x": "e623c20d99b2"
+},
+{
+"w": "5",
+"t": "Grammer )5( : Verbs patterns , future forms Vocabulary : Phrasal verb )literal , Idiomatic ( Everyday English ) Expressing doubt و certainty )",
+"k": "teaching_week",
+"id": "93bee7e37149",
+"x": "921ed0a6b7f3"
+},
+{
+"w": "6",
+"t": "Grammer)6( : Comparative و superlative adjective Everyday English : What's on",
+"k": "teaching_week",
+"id": "d1ab6e4d0727",
+"x": "f1b136065a92"
+},
+{
+"w": "7",
+"t": "Grammer)7( : Present perfect , Indefinite past , ever وnever Everyday English :Agree معme go together , prepOSItions , word معtwo meaning",
+"k": "teaching_week",
+"id": "328e1d917962",
+"x": "d47edf464a39"
+},
+{
+"w": "8",
+"t": "Vocabulary :Synonyms , Antonyms : word endings , word stress , right word , wrong word , verbs معsimilar meaning , adjective وnoun",
+"k": "teaching_week",
+"id": "bb50f3a6883e",
+"x": "6c633d2eff8e"
+},
+{
+"w": "9",
+"t": "Writing practice: narrative أو descriptive essays",
+"k": "teaching_week",
+"id": "d592162a1f01",
+"x": "9038d914a4c4"
+},
+{
+"w": "10",
+"t": "Speaking: speaking technical report , seminar , Team work activities ) discussion و conversation( Seminar skills",
+"k": "teaching_week",
+"id": "3a92a8b962dd",
+"x": "0db8483593af"
+}
+]
+},
+{
+"name": "تحليل الدوائر الكهربائية I",
+"nameEn": "",
+"code": "ELCA1102",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "0d60ab7b-3059-5798-aa28-6666ab0767c6",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "19",
+"weeks": [
+{
+"w": "1",
+"t": "ft Electric charge, current, voltage , وpower ft . قانون أوم",
+"k": "teaching_week",
+"id": "b4b647578814",
+"x": "3c93987574a2"
+},
+{
+"w": "2",
+"t": "ft Power وEnergy",
+"k": "teaching_week",
+"id": "f845340b7afd",
+"x": "9ab9c5fc8165"
+},
+{
+"w": "3",
+"t": "ft Series dc Circuits , ’كيرشوفs Voltage Law",
+"k": "teaching_week",
+"id": "54bfe4aa0189",
+"x": "9166d8a492fe"
+},
+{
+"w": "4",
+"t": "ft Voltage Division فيSeries Circuit",
+"k": "teaching_week",
+"id": "e1447823a46b",
+"x": "511f56c2211a"
+},
+{
+"w": "5",
+"t": "ft المتوازيdc Circuits , ’كيرشوفs Current Law",
+"k": "teaching_week",
+"id": "3e6bf064813e",
+"x": "0aa5734a55d8"
+},
+{
+"w": "6",
+"t": "ft Current Divider Rule",
+"k": "teaching_week",
+"id": "dac406ed32f8",
+"x": "3c4ab4760a1c"
+},
+{
+"w": "7",
+"t": "ft Mid - ,الامتحانVoltage Sources في المتوازي",
+"k": "teaching_week",
+"id": "e0097ac77e3c",
+"x": "4fb24099e64b"
+},
+{
+"w": "8",
+"t": "ft Open وShort Circuits, Series - المتوازيCircuits",
+"k": "teaching_week",
+"id": "5b7ba1eb8e30",
+"x": "8d7cb9213823"
+},
+{
+"w": "9",
+"t": "ft تحليل الحلقات",
+"k": "teaching_week",
+"id": "5a58580a961d",
+"x": "64f2c1b1c088"
+},
+{
+"w": "10",
+"t": "ft تحليل العقد",
+"k": "teaching_week",
+"id": "343afbb36f02",
+"x": "9e92b20f0582"
+},
+{
+"w": "11",
+"t": "ft Star to delta Conversions",
+"k": "teaching_week",
+"id": "984a442a9435",
+"x": "7e1d9d801e69"
+},
+{
+"w": "12",
+"t": "ft Delta to star Conversions",
+"k": "teaching_week",
+"id": "c81d66e750c0",
+"x": "e6190169f623"
+},
+{
+"w": "13",
+"t": "ft Thévenin’s النظرية",
+"k": "teaching_week",
+"id": "b9f7f93021ff",
+"x": "9bdd4890ddda"
+},
+{
+"w": "14",
+"t": "’ft نورتنs النظرية",
+"k": "teaching_week",
+"id": "9c104a1b55cc",
+"x": "30e1b8198f3a"
+},
+{
+"w": "15",
+"t": "ft مراجعة شاملة",
+"k": "teaching_week",
+"id": "5c3608299d11",
+"x": "499993cbb694"
+}
+]
+},
+{
+"name": "تصميم الدوائر الإلكترونية",
+"nameEn": "",
+"code": "ELCD1105",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "91295cef-89f9-58df-9ed5-afd5520c2556",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "31",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة1 - 1 Atomic structure & electronic state )orbit, energy وvalence ) لelectron. 1-2",
+"k": "teaching_week",
+"id": "844183663917",
+"x": "b30542523241"
+},
+{
+"w": "2",
+"t": "Characteristics لDiode 2-1 forward وreverse bias وits relations. 2-2 diode operation وits conditions. 2- 3 Zener region فيterms ل voltage وpower dissipations",
+"k": "teaching_week",
+"id": "f62db1813423",
+"x": "9a8c07b26063"
+},
+{
+"w": "3",
+"t": "Specifications لdiode 3-1 diode capacitance 3-2 reverse recovery time 3-3 diode measuring وtesting",
+"k": "teaching_week",
+"id": "cc0cc72d92b8",
+"x": "bcb072259013"
+},
+{
+"w": "4",
+"t": "Diode التطبيقات4 - 1 load line التحليل4 - 2 series diode التهيئة 4 - 3 & المتوازيseries التهيئةs 4 - 4 half – wave rectifier و peak reverse voltage 4-5 full wave rectifier وrelated circuits )biased, diode clippers وclampe",
+"k": "teaching_week",
+"id": "d9f7c162eefa",
+"x": "170a0c45b0cd"
+},
+{
+"w": "5",
+"t": "DC & AC resistance",
+"k": "teaching_week",
+"id": "6c10eb45a739",
+"x": "eb9cf2336907"
+},
+{
+"w": "6",
+"t": "Midterm + مقدمة فيtransistor structure وits operations. Module التقييم تقييم المادة الدراسية Time/Nu mber Weight )Marks( Week Due Relevant Learning Outcome Formative assessment Quizzes 3 30% ( 30 ) 3,5,12 LO #2,3 و6 Assignmen",
+"k": "teaching_week",
+"id": "f149a2a8a2ad",
+"x": "3a9f11836970"
+},
+{
+"w": "7",
+"t": "Mid-semester examination و المراجعة",
+"k": "teaching_week",
+"id": "118dd77fabbd",
+"x": "6d9e57382382"
+},
+{
+"w": "8",
+"t": "التهيئة لtransistor: bias التهيئة ل common- base bias التهيئة ل common- emitter bias التهيئة ل common- collector",
+"k": "teaching_week",
+"id": "61fa927fcaec",
+"x": "6699ee27e3cb"
+},
+{
+"w": "9",
+"t": "Course التطبيقات وguided exercises",
+"k": "teaching_week",
+"id": "a00e6723b76c",
+"x": "8ccd9aec8ae6"
+},
+{
+"w": "10",
+"t": "Course التطبيقات وguided exercises",
+"k": "teaching_week",
+"id": "b745acb849ff",
+"x": "0fd353ec1072"
+},
+{
+"w": "11",
+"t": "Transistor amplifications, operation لtransistor وits limitations",
+"k": "teaching_week",
+"id": "e242c9a2f87a",
+"x": "4d347fa74088"
+},
+{
+"w": "12",
+"t": "Voltage divider, emitter stabilize وvoltage feedback , وDC biasing circuit وits characteristics",
+"k": "teaching_week",
+"id": "5629929a2c57",
+"x": "55bc48284359"
+},
+{
+"w": "13",
+"t": "Common- base وemitter follower التهيئةs, Saturation level لtransistor, Transistor التحويل التهيئة",
+"k": "teaching_week",
+"id": "379628f3a29f",
+"x": "7a4cf9f096e9"
+},
+{
+"w": "14",
+"t": "JFET characteristic",
+"k": "teaching_week",
+"id": "055b954fdf4a",
+"x": "a12313801a0e"
+},
+{
+"w": "15",
+"t": "JFET biasing",
+"k": "teaching_week",
+"id": "7ce637e249f3",
+"x": "5493b248889c"
+}
+]
+},
+{
+"name": "تصميم الدوائر المنطقية",
+"nameEn": "",
+"code": "LOCD1103",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "d20c658e-e6c0-5bdc-ad5f-ea8872688f47",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "22",
+"weeks": [
+{
+"w": "1",
+"t": "INTRODUCTORY المفاهيم1.1 Digital وAnalog Quantities 1.2 Binary Digits, Logic",
+"k": "teaching_week",
+"id": "36161cd13f53",
+"x": "05b98d646f0c"
+},
+{
+"w": "2",
+"t": "1.4 Combinational و المنطق التتابعي الدوال1.5 مقدمة في أنظمة الأعداد1.6 Fixed-Function Logic Devices",
+"k": "teaching_week",
+"id": "7ed4d7396ce5",
+"x": "88ccc1d8bd19"
+},
+{
+"w": "3",
+"t": ",أنظمة الأعدادOPERATIONS , و CODES 2.1 Decimal Numbers 2.2 Binary Numbers 2.3 Decimal-to- Binary Conversion 2.4 Binary Arithmetic 2.5 Complements لBinary Numbers",
+"k": "teaching_week",
+"id": "da607b9898a9",
+"x": "8ec7b4b290c3"
+},
+{
+"w": "4",
+"t": "2.6 Signed Numbers 2.7 Arithmetic Operations مع Signed Numbers 2.8 Hexadecimal Numbers 2.9 Octal Numbers 2.10 Binary Coded Decimal )BCD(",
+"k": "teaching_week",
+"id": "8d5f22ff6b2b",
+"x": "388573f5c470"
+},
+{
+"w": "5",
+"t": "البوابات المنطقية3.1 Inverter 3.2 وGate 3.3 أوGate",
+"k": "teaching_week",
+"id": "8bd84ddd1beb",
+"x": "d6aa4c1f20bb"
+},
+{
+"w": "6",
+"t": "3.4 NAND Gate 3.5 NOR Gate 3.6 Exclusive - أو و Exclusive-NOR Gates 5 | Page",
+"k": "teaching_week",
+"id": "01db71cf6c17",
+"x": "b6251b870fb8"
+},
+{
+"w": "7",
+"t": "3.7 Fixed-Function البوابات المنطقية",
+"k": "teaching_week",
+"id": "abcf674553b6",
+"x": "e2127c37e021"
+},
+{
+"w": "8",
+"t": "الجبر البولياني وLOGIC SIMPLIFICATION 4.1 Boolean Operations و Expressions 4.2 Laws و Rules ل الجبر البولياني4.3 DeMorgan’s Theorems",
+"k": "teaching_week",
+"id": "ec2aeda41820",
+"x": "6b066c8462b7"
+},
+{
+"w": "9",
+"t": "4.4 Boolean التحليل ل الدائرة المنطقيةs 4.5 Logic Simplification باستخدام الجبر البولياني",
+"k": "teaching_week",
+"id": "218d22c9c6c5",
+"x": "a9b77d8ee76a"
+},
+{
+"w": "10",
+"t": "4.6 Standard Forms ل Boolean Expressions 4.7 Boolean Expressions وTruth Tables",
+"k": "teaching_week",
+"id": "41f458314a5c",
+"x": "5869fd42626c"
+},
+{
+"w": "11",
+"t": "4.8 خريطة كارنوف4.9 خريطة كارنوفSOP Minimization 4.10 خريطة كارنوفPOS Minimization",
+"k": "teaching_week",
+"id": "c5e5ae94ce19",
+"x": "08e634ff7b4e"
+},
+{
+"w": "12",
+"t": "المنطق التوافقي التحليل5.1 أساسيات المنطق التوافقيCircuits",
+"k": "teaching_week",
+"id": "7c77e70b36b2",
+"x": "6b38f1446e55"
+},
+{
+"w": "13",
+"t": "5.2 Implementing المنطق التوافقي",
+"k": "teaching_week",
+"id": "b348d497fe6b",
+"x": "8c2b7018175f"
+},
+{
+"w": "14",
+"t": "5.3 Universal Property ل NAND وNOR gates 5.4 المنطق التوافقي باستخدامNAND و NOR Gates",
+"k": "teaching_week",
+"id": "bed7fd027ac7",
+"x": "82d67d6e45dc"
+},
+{
+"w": "15",
+"t": "5.5 Pulse Waveform Operation",
+"k": "teaching_week",
+"id": "64f7b8e69ec4",
+"x": "2cada842b49f"
+}
+]
+},
+{
+"name": "الرياضيات II",
+"nameEn": "",
+"code": "MATH1201",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "179c1c16-14ea-5e99-96e7-95625eff4ba0",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "37",
+"weeks": [
+{
+"w": "1",
+"t": "أساسي المفاهيم ل الأعداد المركبة",
+"k": "teaching_week",
+"id": "236e5240d0a7",
+"x": "29fc2777994d"
+},
+{
+"w": "2",
+"t": "الأعداد المركبةproperties- power وroots",
+"k": "teaching_week",
+"id": "a755c23ee3be",
+"x": "9bd4f758eb03"
+},
+{
+"w": "3",
+"t": "مقدمة فيInverse Trigonometric function وtheir differentiation",
+"k": "teaching_week",
+"id": "9cfe144475d0",
+"x": "e52fe951a32b"
+},
+{
+"w": "4",
+"t": "Inverse Trigonometric function Integration",
+"k": "teaching_week",
+"id": "1c48982d08da",
+"x": "b88a44388171"
+},
+{
+"w": "5",
+"t": "مقدمة فيHyperbolic Trigonometric الدوال وtheir differentiation",
+"k": "teaching_week",
+"id": "30ddad89dbce",
+"x": "963c5d7c28ea"
+},
+{
+"w": "6",
+"t": "Hyperbolic Trigonometric الدوالintegration",
+"k": "teaching_week",
+"id": "a7cfd8a72704",
+"x": "025e6faf6677"
+},
+{
+"w": "7",
+"t": "Mid-term الامتحان",
+"k": "teaching_week",
+"id": "26daf6a1a084",
+"x": "ffdb392eb793"
+},
+{
+"w": "8",
+"t": "الطرائق لintegration – Integration by Part و integration باستخدامPartial fraction method",
+"k": "teaching_week",
+"id": "0fb5a4017817",
+"x": "f4fda7cf06cc"
+},
+{
+"w": "9",
+"t": "الطرائق لintegration – Integration باستخدامsubstation",
+"k": "teaching_week",
+"id": "d0d9cc2e1a54",
+"x": "70c21886742b"
+},
+{
+"w": "10",
+"t": "Integration التطبيقات– Area under curve وArea between two curves",
+"k": "teaching_week",
+"id": "9766af9eeaef",
+"x": "856d58f48f6a"
+},
+{
+"w": "11",
+"t": "Integration التطبيقات– Area",
+"k": "teaching_week",
+"id": "8e85b53ec8e9",
+"x": "9dab80c95e6d"
+},
+{
+"w": "12",
+"t": "Integration التطبيقات– Volume لsolid باستخدامDisk وWasher الطرائق",
+"k": "teaching_week",
+"id": "b56ce05bee8f",
+"x": "d93ffadce32d"
+},
+{
+"w": "13",
+"t": "مقدمة فيpolar coordinates و its properties",
+"k": "teaching_week",
+"id": "d15cf475c902",
+"x": "cb827399287c"
+},
+{
+"w": "14",
+"t": "Integral التطبيقات باستخدامpolar coordinates – Area وlength ل curve )PART1( 5",
+"k": "teaching_week",
+"id": "2d0a67a93e4c",
+"x": "65e2cbb94b21"
+},
+{
+"w": "15",
+"t": "Integral التطبيقات باستخدامpolar coordinates – Area وlength ل curve )PART2(",
+"k": "teaching_week",
+"id": "b381db0d28b8",
+"x": "416fc4a5e6db"
+}
+]
+},
+{
+"name": "اللغة العربية",
+"nameEn": "",
+"code": "ARLA1206",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "b185c189-2831-5b09-a0c3-fa66047ab12f",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "54",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة عن عالمات الترقيم والتعرف على أنواعها",
+"k": "teaching_week",
+"id": "0b34d9dec774",
+"x": "7fe47053ec0c"
+},
+{
+"w": "2",
+"t": ") كتابة أنواع الهمزة ( همزة ، القطعوالوصل ، همزة المتوسطة همزة المتطرفة",
+"k": "teaching_week",
+"id": "97d943491ab5",
+"x": "8e84ae0d8c67"
+},
+{
+"w": "3",
+"t": ") مكمالت ضوابط الكتابة ( التنوين ،والشدة ، المدة والتعرف على أنواع الأخطاء اللغوية",
+"k": "teaching_week",
+"id": "8421a52fc3d3",
+"x": "9163f19753b8"
+},
+{
+"w": "4",
+"t": "موضوع العدد وطريقة كتابته",
+"k": "teaching_week",
+"id": "84cf8224c7c4",
+"x": "da9c4b6e352a"
+},
+{
+"w": "5",
+"t": "الخط العربي وأنواعه",
+"k": "teaching_week",
+"id": "202c84965956",
+"x": "e1752c20567f"
+},
+{
+"w": "6",
+"t": ") المشتقات ( اسم الفاعل ، اسم المفعول ، اسما الزمان والمكان ، اسم الآلة",
+"k": "teaching_week",
+"id": "6ac6d349dad8",
+"x": "cc1e315e0aa6"
+},
+{
+"w": "7",
+"t": "الفعل وأنواعه",
+"k": "teaching_week",
+"id": "7f571828b491",
+"x": "199c59545799"
+},
+{
+"w": "8",
+"t": "الفاعل والمفعول به4",
+"k": "teaching_week",
+"id": "9a77780d5557",
+"x": "c4f3ed93905c"
+},
+{
+"w": "9",
+"t": "أنواع المفاعيل امتحان مد",
+"k": "teaching_week",
+"id": "9f2f017f0f93",
+"x": "0f398a0cc473"
+},
+{
+"w": "10",
+"t": "ا لمبتدأ والخبر",
+"k": "teaching_week",
+"id": "e68710364f84",
+"x": "433ac6e6f6a7"
+},
+{
+"w": "11",
+"t": "المثنى والجمع وأنواعه",
+"k": "teaching_week",
+"id": "188e89e0cb91",
+"x": "0d937237875b"
+},
+{
+"w": "12",
+"t": "الفرق بين التاء والهاء",
+"k": "teaching_week",
+"id": "014cf36ad7bc",
+"x": "ce1714d44246"
+},
+{
+"w": "13",
+"t": "التذكير والتأنيث وأنواعها",
+"k": "teaching_week",
+"id": "75c74200866e",
+"x": "3a33312117fd"
+},
+{
+"w": "14",
+"t": "المعلقات",
+"k": "teaching_week",
+"id": "54cfb0c677ba",
+"x": "2ca3c960c078"
+},
+{
+"w": "15",
+"t": "مراجعة للطالب قبل المتحان النهائي",
+"k": "teaching_week",
+"id": "ba7e7c9ad2ee",
+"x": "0ce223e469a8"
+}
+]
+},
+{
+"name": "الورشة الفنية",
+"nameEn": "",
+"code": "TEWO1204",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "1837f4c2-297c-5411-91c0-ff4f92d5e333",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "47",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة فيbasics occupational Safety وimportance و understanding rules ل Electrical Safety Principles",
+"k": "teaching_week",
+"id": "932e2269323c",
+"x": "d9f365dd4d9f"
+},
+{
+"w": "2",
+"t": "Understanding principles ل resistors وohms law و التصميم circuits",
+"k": "teaching_week",
+"id": "8cfd07560322",
+"x": "8f039e5da01b"
+},
+{
+"w": "3",
+"t": "Understanding principles ل capacitors و الطرائق لtest",
+"k": "teaching_week",
+"id": "63f4f3ba321f",
+"x": "8776f0b50f86"
+},
+{
+"w": "4",
+"t": "التصميم وsupplying charging و dis-charging circuits مع required البيانات",
+"k": "teaching_week",
+"id": "37313e9f31af",
+"x": "e2fac452127f"
+},
+{
+"w": "5",
+"t": "Understanding وlearning all about AVO meter وhow it’s used",
+"k": "teaching_week",
+"id": "8be193121b0e",
+"x": "e0ba2b1f1560"
+},
+{
+"w": "6",
+"t": "Understanding principles ل transformer و الطرائق لtest",
+"k": "teaching_week",
+"id": "36bc7670c938",
+"x": "82c9d56d02e1"
+},
+{
+"w": "7",
+"t": "التصميم وsupplying rectification circuits",
+"k": "teaching_week",
+"id": "20a14af996d8",
+"x": "4a024eb6c6c8"
+},
+{
+"w": "8",
+"t": ";مقدمة فيSemiconductors, diode, power diode, zener diode, LED diode; learning about every means",
+"k": "teaching_week",
+"id": "efb60105733a",
+"x": "4914123ef810"
+},
+{
+"w": "9",
+"t": "Testing all diode types و التصميمing circuits",
+"k": "teaching_week",
+"id": "001eabedc9c1",
+"x": "9a0be7c2f593"
+},
+{
+"w": "10",
+"t": "العمليwork",
+"k": "teaching_week",
+"id": "271ddd04cc4a",
+"x": "42016bc6f82e"
+},
+{
+"w": "11",
+"t": "العمليwork",
+"k": "teaching_week",
+"id": "ace9dcf4c5a7",
+"x": "db95032e2b12"
+},
+{
+"w": "12",
+"t": "العمليwork",
+"k": "teaching_week",
+"id": "081ed39d333f",
+"x": "a42a96d8bf25"
+},
+{
+"w": "13",
+"t": "العمليwork لwelding process",
+"k": "teaching_week",
+"id": "cca7b2a6d04c",
+"x": "2650858609d3"
+},
+{
+"w": "14",
+"t": "Work on small mini projects such as التصميمmini power supply",
+"k": "teaching_week",
+"id": "62bcdcf9fa89",
+"x": "55f261573f3a"
+},
+{
+"w": "15",
+"t": "Preparing report about all subjects including العمليwork",
+"k": "teaching_week",
+"id": "ed431c4bab89",
+"x": "9a161c066c0f"
+}
+]
+},
+{
+"name": "برمجة الحاسوب I",
+"nameEn": "",
+"code": "COPR1205",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "c14c30a2-ad7f-55fd-89b5-c9ce9f87e70d",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "50",
+"weeks": [
+{
+"w": "1",
+"t": "Computers وtheir uses/ Hardware/Software , الأساسيات لCompute , البرمجة",
+"k": "teaching_week",
+"id": "c5601a252fe4",
+"x": "09dafd93249d"
+},
+{
+"w": "2",
+"t": "التصميم وrepresentation ل / الخوارزميات/ التنفيذtesting و verification/ program documentation",
+"k": "teaching_week",
+"id": "2372ebdbff7e",
+"x": "1875580fd6cf"
+},
+{
+"w": "3",
+"t": "مقدمة. أساسياتoverview لC++, General structural, variable, libraries",
+"k": "teaching_week",
+"id": "945b3c2afa30",
+"x": "b6e50b5415c9"
+},
+{
+"w": "4",
+"t": "input وoutput / البياناتtypes",
+"k": "teaching_week",
+"id": "4b50622cf58e",
+"x": "78ebc0196ff3"
+},
+{
+"w": "5",
+"t": "arithmetic وlogical operators, precedence لoperators",
+"k": "teaching_week",
+"id": "3fae732899fe",
+"x": "f585b007dae6"
+},
+{
+"w": "6",
+"t": ",7 C++ program control و structured البرمجةSelections, If statement, nested if statement, if- else if ladder else",
+"k": "teaching_week",
+"id": "f6a8df6d8876",
+"x": "59773964f0da"
+},
+{
+"w": "7",
+"t": "Mid-semester examination و المراجعة",
+"k": "teaching_week",
+"id": "c64dee099f54",
+"x": "d25380406659"
+},
+{
+"w": "8",
+"t": "Switch-case statements, nested switch-case statement",
+"k": "teaching_week",
+"id": "44ec45d2e8e2",
+"x": "e1cdf6d0d0dc"
+},
+{
+"w": "9",
+"t": "Counter controlled وsentinel controlled repetition . ألجل loop",
+"k": "teaching_week",
+"id": "ec487683da3c",
+"x": "fa1ed0d0b714"
+},
+{
+"w": "10",
+"t": "do-while وwhile loops",
+"k": "teaching_week",
+"id": "1bd049d02f67",
+"x": "680b48c73ec3"
+},
+{
+"w": "11",
+"t": "Skipping loop iterations break وcontinue, Labels و goto statement, nested loops",
+"k": "teaching_week",
+"id": "319272681d66",
+"x": "b7a42759739f"
+},
+{
+"w": "12",
+"t": "باستخدامarray البياناتstructure to represent lists وtables ل values, One-dimensional array creation, initialization و المعالجة",
+"k": "teaching_week",
+"id": "455091344e45",
+"x": "cdd5fe1cc4ac"
+},
+{
+"w": "13",
+"t": "Two-dimensional array creation, initialization و المعالجة",
+"k": "teaching_week",
+"id": "5ba6e098d0c9",
+"x": "73ecd2dd627d"
+},
+{
+"w": "14",
+"t": "الدوال فيC++ / new function creation return values وcall, Formal parameters call by value وcall by reference/ Math وother standard library الدوال",
+"k": "teaching_week",
+"id": "1c23b284c90e",
+"x": "076aee2a4af0"
+},
+{
+"w": "15",
+"t": "Mid-term الامتحان",
+"k": "teaching_week",
+"id": "d49d404534e4",
+"x": "62b70a521052"
+}
+]
+},
+{
+"name": "تحليل الدوائر الكهربائية II",
+"nameEn": "",
+"code": "ELCA1202",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "3dde0000-b4a4-5554-b1f1-74b595ad01e3",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "40",
+"weeks": [
+{
+"w": "1",
+"t": "ft Definition وcharacteristics ل alternating current. ft Generation وwaveform",
+"k": "teaching_week",
+"id": "fe50efc69b52",
+"x": "5028ca2de3b4"
+},
+{
+"w": "2",
+"t": "ft Relationships وdefinitions ل RMS value, average value , و their significance. ft Response ل أساسياتR, L , وC Elements to Sinusoidal Voltage أوCurrent",
+"k": "teaching_week",
+"id": "27b23fb09612",
+"x": "a00ae4f39125"
+},
+{
+"w": "3",
+"t": "ft Definition لphasor quantities. ft Representation ل phasors فيpolar و rectangular forms. ft Calculation لphase angle",
+"k": "teaching_week",
+"id": "a63e6d0d1241",
+"x": "80372e658e37"
+},
+{
+"w": "4",
+"t": "ft Operations on phasor quantities including multiplication, division, addition , وsubtraction. ft Series AC circuits: voltage division, current division , و impedance calculations",
+"k": "teaching_week",
+"id": "f3e7215233ee",
+"x": "d4228ea1d975"
+},
+{
+"w": "5",
+"t": "ft المتوازيAC circuits: current division, voltage division , و admittance calculations. 6 ft Series - المتوازيcombinations ل AC circuits",
+"k": "teaching_week",
+"id": "63853170419d",
+"x": "300b79465c10"
+},
+{
+"w": "6",
+"t": "ft Power calculations فيAC circuits معdifferent components )resistors, inductors, capacitors )",
+"k": "teaching_week",
+"id": "0de4a9c1f9ae",
+"x": "00b86d985ba5"
+},
+{
+"w": "7",
+"t": "ft تحليل العقد و تحليل الحلقات ألجل AC circuits",
+"k": "teaching_week",
+"id": "45083d0fa0c0",
+"x": "851b1447c690"
+},
+{
+"w": "8",
+"t": "ft Mid - الامتحان",
+"k": "teaching_week",
+"id": "77fe37146a68",
+"x": "ff836ff4a5ae"
+},
+{
+"w": "9",
+"t": "ft SuperpOSItion النظرية ألجل AC circuits",
+"k": "teaching_week",
+"id": "3d2efa28e68c",
+"x": "51a79e5da74d"
+},
+{
+"w": "10",
+"t": "ft ثيفنن و نورتنequivalent circuits ألجلAC circuits",
+"k": "teaching_week",
+"id": "c5d0be3bd7b5",
+"x": "3e81890f7137"
+},
+{
+"w": "11",
+"t": "ft Definition وconditions ألجل resonance. ft Series و المتوازي resonance circuits",
+"k": "teaching_week",
+"id": "5e60ce8a742b",
+"x": "74840be05e7c"
+},
+{
+"w": "12",
+"t": "ft Calculation لcurrent, voltage, impedance, phase angle , وfrequency at resonance",
+"k": "teaching_week",
+"id": "1f9026240f49",
+"x": "96333d51a14d"
+},
+{
+"w": "13",
+"t": "ft Mid - الامتحان",
+"k": "teaching_week",
+"id": "360ea7678f15",
+"x": "97ff3712af25"
+},
+{
+"w": "14",
+"t": "ft Determining bandwidth و quality factor",
+"k": "teaching_week",
+"id": "8e125e60b53e",
+"x": "fbb7d79cbdce"
+},
+{
+"w": "15",
+"t": "ft مراجعة شاملة",
+"k": "teaching_week",
+"id": "d41626295770",
+"x": "13e26be15a13"
+}
+]
+},
+{
+"name": "تصميم الأنظمة الرقمية",
+"nameEn": "",
+"code": "DISD1203",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "99404e11-1350-5316-883b-92749ea0b56e",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "45",
+"weeks": [
+{
+"w": "1",
+"t": "الدوال ل المنطق التوافقي6.1 Half و Full Adders 6.2 المتوازي Binary Adders",
+"k": "teaching_week",
+"id": "7b7de3d0aa09",
+"x": "2383036b5d46"
+},
+{
+"w": "2",
+"t": "6.3 Ripple Carry وLook- Ahead Carry Adders 6.4 Half وFull Subtractor",
+"k": "teaching_week",
+"id": "6287774130d4",
+"x": "6a6bf78d6d07"
+},
+{
+"w": "3",
+"t": "6.5 Comparators 6.6 Decoders 6.7 Encoders 6.8 Code Converters",
+"k": "teaching_week",
+"id": "266859194545",
+"x": "b85d8c4bf01a"
+},
+{
+"w": "4",
+"t": "6.9 Multiplexers ( البيانات Selectors( 6.10 Demultiplexers",
+"k": "teaching_week",
+"id": "6cdde74356e7",
+"x": "5dae7b68b46d"
+},
+{
+"w": "5",
+"t": "LATCHES , القالبات, و المؤقتات 7.1 Latches 7.2 القالبات7.3 Flip-Flop Operating Characteristics",
+"k": "teaching_week",
+"id": "7f2bc56221b1",
+"x": "8b15289829b8"
+},
+{
+"w": "6",
+"t": "7.4 Flip-Flop التطبيقات",
+"k": "teaching_week",
+"id": "cadd3944672e",
+"x": "ed9e483bbc7a"
+},
+{
+"w": "7",
+"t": "7.5 One-Shots",
+"k": "teaching_week",
+"id": "7a83bbe3b29a",
+"x": "6879249f2e5d"
+},
+{
+"w": "8",
+"t": "SHIFT المسجالت8.1 Shift Register Operations 8.2 Types لShift Register البيانات الإدخال/الإخراجs",
+"k": "teaching_week",
+"id": "86372cb78eb9",
+"x": "7910da2ac91b"
+},
+{
+"w": "9",
+"t": "8.3 Bidirectional Shift المسجالت",
+"k": "teaching_week",
+"id": "1a7218e39ec4",
+"x": "f279d2211484"
+},
+{
+"w": "10",
+"t": "8.4 Shift Register العدادات5 | Page",
+"k": "teaching_week",
+"id": "6117b20f866e",
+"x": "b45ff4ec980f"
+},
+{
+"w": "11",
+"t": "العدادات9.1 Finite State",
+"k": "teaching_week",
+"id": "2dde19e2fcb6",
+"x": "ee1350f8d6ad"
+},
+{
+"w": "12",
+"t": "9.2 Asynchronous العدادات",
+"k": "teaching_week",
+"id": "36625a5cf541",
+"x": "e90eaf1bd927"
+},
+{
+"w": "13",
+"t": "9.3 Synchronous العدادات",
+"k": "teaching_week",
+"id": "0fe55bb174b5",
+"x": "2d5a04060952"
+},
+{
+"w": "14",
+"t": "9.4 Up/Down Synchronous العدادات9.5 التصميم ل Synchronous العدادات",
+"k": "teaching_week",
+"id": "d0112c3914d4",
+"x": "b18622a54e29"
+},
+{
+"w": "15",
+"t": "9.6 Cascaded العدادات9.7 Counter التطبيقات",
+"k": "teaching_week",
+"id": "563f559e207f",
+"x": "cebd7bcb10ed"
+}
+]
+},
+{
+"name": "أساسيات الاتصالات I",
+"nameEn": "",
+"code": "COMM2105",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "2df517a6-8f23-5ffd-9739-37f6668b3fba",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "71",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة- مقدمة في الاتصالات الأنظمة",
+"k": "teaching_week",
+"id": "a374bcbfd590",
+"x": "a94212e27bb9"
+},
+{
+"w": "2",
+"t": "Elements ل الاتصالاتSystem وMode لoperations",
+"k": "teaching_week",
+"id": "e74c0f34a16b",
+"x": "4de336dd1a88"
+},
+{
+"w": "3",
+"t": "أساسيLimitations و التضمين و الترميز",
+"k": "teaching_week",
+"id": "86a42a1eb2da",
+"x": "938a1143c700"
+},
+{
+"w": "4",
+"t": "المراجعة لSignal Classifications و Transmission ل الإشارات through Linear الأنظمة",
+"k": "teaching_week",
+"id": "b5c381bbba22",
+"x": "7519d6a93763"
+},
+{
+"w": "5",
+"t": "Linear التضمينstrategies that constitute amplitude التضمين family: Amplitude التضمين ( AM )",
+"k": "teaching_week",
+"id": "95714814bd82",
+"x": "f70d165db407"
+},
+{
+"w": "6",
+"t": "Double Sideband- Suppressed Carrier )DSB- SC :) التضمين و إزالة التضمين التقنيات",
+"k": "teaching_week",
+"id": "a538657b4fc9",
+"x": "364d0351f1f6"
+},
+{
+"w": "7",
+"t": "Single Sideband )SSB( : التضمين و إزالة التضمين التقنيات",
+"k": "teaching_week",
+"id": "7da240a27e44",
+"x": "97620216118f"
+},
+{
+"w": "8",
+"t": "superheterodyne receiver",
+"k": "teaching_week",
+"id": "618dbffde35d",
+"x": "abfb3424e299"
+},
+{
+"w": "9",
+"t": "Mid-term ( الامتحانfrom",
+"k": "teaching_week",
+"id": "9ce388bd314e",
+"x": "321e79a8fa46"
+},
+{
+"w": "10",
+"t": "Angle التضمين المفاهيم و Relationship between PM و FM Waves :",
+"k": "teaching_week",
+"id": "2bc7bf3b3904",
+"x": "69a1d722b58b"
+},
+{
+"w": "11",
+"t": "Narrow-Band Frequency",
+"k": "teaching_week",
+"id": "c9d9fd3a772e",
+"x": "78e247e588cd"
+},
+{
+"w": "12",
+"t": "Transmission Bandwidth ل FM Waves وGeneration ل FM Waves",
+"k": "teaching_week",
+"id": "3351254149a2",
+"x": "5135e7f259f2"
+},
+{
+"w": "13",
+"t": "إزالة التضمين لFM الإشارات",
+"k": "teaching_week",
+"id": "4b50ebd76810",
+"x": "aa5a727395db"
+},
+{
+"w": "14",
+"t": "Commercial FM transmitter ( PART 1)",
+"k": "teaching_week",
+"id": "986d3125af47",
+"x": "972177b8d3e0"
+},
+{
+"w": "15",
+"t": "Commercial FM transmitter ( PART 2)",
+"k": "teaching_week",
+"id": "07cf748b590a",
+"x": "6b8e37bd366f"
+}
+]
+},
+{
+"name": "الإلكترونيات الرقمية",
+"nameEn": "",
+"code": "DIEL2102",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "c5803b6f-83f3-5945-9d44-93c15f863e0c",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "60",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمةanalog system , و",
+"k": "teaching_week",
+"id": "0aed943ae2c4",
+"x": "fa5ddf2d0fed"
+},
+{
+"w": "2",
+"t": "أساسياتelement لop amp Voltage follower. & Voltage adder",
+"k": "teaching_week",
+"id": "e21915953eab",
+"x": "f2626d737103"
+},
+{
+"w": "3",
+"t": "Integrator , Differentiator . و Difference Amp",
+"k": "teaching_week",
+"id": "59bc1ebebf52",
+"x": "68c37e2b9070"
+},
+{
+"w": "4",
+"t": "/D convertors. & Simultaneous ADC. Counter type ADC",
+"k": "teaching_week",
+"id": "8f70bc187fea",
+"x": "634b90185fb1"
+},
+{
+"w": "5",
+"t": "Continuous ADC. Successive approximation ADC. & Variable resistor الشبكة",
+"k": "teaching_week",
+"id": "e6b24412f353",
+"x": "b56ca2a3fd41"
+},
+{
+"w": "6",
+"t": "D/ Convertor, Resistive divider DAC. & Binary ladder DAC, DAC accuracy و resolution",
+"k": "teaching_week",
+"id": "025ab023a88d",
+"x": "3ef41b8db899"
+},
+{
+"w": "7",
+"t": "Mid ,الامتحانMealy machine التصميم",
+"k": "teaching_week",
+"id": "869a27aa3f0f",
+"x": "745e88f971f8"
+},
+{
+"w": "8",
+"t": "Moore. Machine التصميم",
+"k": "teaching_week",
+"id": "4f8e74bae164",
+"x": "b8e1f2c47439"
+},
+{
+"w": "9",
+"t": "ASM charts. & Principle components لASM chart",
+"k": "teaching_week",
+"id": "6827917c184a",
+"x": "6393bdba9731"
+},
+{
+"w": "10",
+"t": "Conversion لstate diagram to ASM chart. 5",
+"k": "teaching_week",
+"id": "3c8a50d0947c",
+"x": "7b9f97dc7d3a"
+},
+{
+"w": "11",
+"t": "CMOS, TTL, ECL. & Prorogation delay & . التحويل speed limitations وPower dissipation",
+"k": "teaching_week",
+"id": "3142710a1992",
+"x": "2909322e90d9"
+},
+{
+"w": "12",
+"t": "PLD advantages. & ROM as PLD. & PLA وPAL. & SPLD. & CPLD",
+"k": "teaching_week",
+"id": "5e36839072a8",
+"x": "486b1d3b4f5a"
+},
+{
+"w": "13",
+"t": "FPGA. & GAL. HAL",
+"k": "teaching_week",
+"id": "7d2190938456",
+"x": "f02c77f5e939"
+},
+{
+"w": "14",
+"t": "main features to VHDL . التصميمUnits. & Structural modeling",
+"k": "teaching_week",
+"id": "b06b733ffd1b",
+"x": "4937dea1cf99"
+},
+{
+"w": "15",
+"t": "البياناتflow modeling. & Behavioral modeling. & Mixed style لmodeling",
+"k": "teaching_week",
+"id": "e3402bd9729b",
+"x": "7602258f5d16"
+}
+]
+},
+{
+"name": "البرمجة كائنية التوجه",
+"nameEn": "",
+"code": "OBOP2104",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "66040acf-031f-5540-9ad1-5031406f40ea",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "68",
+"weeks": [
+{
+"w": "1",
+"t": "المراجعة لC++ basics, pointers, pointer arithmetic, array لpointers, pointer to",
+"k": "teaching_week",
+"id": "dc885386f128",
+"x": "e2d9a7f20cd8"
+},
+{
+"w": "2",
+"t": "Structures, array لstructures, structure within structure, unions, enumeration",
+"k": "teaching_week",
+"id": "54dde753213a",
+"x": "02dcb54d97b3"
+},
+{
+"w": "3",
+"t": "مقدمة فيOOP, OOP ,المفاهيم الأصناف, الكائنات",
+"k": "teaching_week",
+"id": "3574c9860eca",
+"x": "4cf71ec63f78"
+},
+{
+"w": "4",
+"t": "Constructor, member initialization list, constructor overloading, destructor, scope resolution operator, constant وstatic members",
+"k": "teaching_week",
+"id": "b34537ecc191",
+"x": "734cbd0d5025"
+},
+{
+"w": "5",
+"t": "Friend function وfriend class",
+"k": "teaching_week",
+"id": "d01a48f6a218",
+"x": "2b7f4f2bed57"
+},
+{
+"w": "6",
+"t": "الوراثةconcept, types ,ل الوراثة single ,الوراثةmultiple ,الوراثة multilevel ,الوراثةheirarchical ,الوراثةhybrid الوراثة",
+"k": "teaching_week",
+"id": "9367418ff842",
+"x": "43d922b3406a"
+},
+{
+"w": "7",
+"t": "Mid term + التحكم بالوصول و ,الوراثةoverriding الطرائق, تعدد الأشكال وvirtual الدوال",
+"k": "teaching_week",
+"id": "86b0c965e14f",
+"x": "4a1032e19316"
+},
+{
+"w": "8",
+"t": "Operator overloading, overloading unary operators , overloading binary operators",
+"k": "teaching_week",
+"id": "83744a9af845",
+"x": "b1fb0d899eba"
+},
+{
+"w": "9",
+"t": "Templates, function templates, class templates",
+"k": "teaching_week",
+"id": "544599ecdcbf",
+"x": "6c882676fdea"
+},
+{
+"w": "10",
+"t": "Errors و الاستثناءات",
+"k": "teaching_week",
+"id": "bdbd0c55c589",
+"x": "49ade21ec3d1"
+},
+{
+"w": "11",
+"t": "Standard Template Library )STL(, containers , ,الخوارزميات iterators",
+"k": "teaching_week",
+"id": "a45a96454431",
+"x": "f19b7db0af62"
+},
+{
+"w": "12",
+"t": "Streams, stream ,الأصناف predefined stream ,الكائنات stream errors, error status bits",
+"k": "teaching_week",
+"id": "1478e97546d6",
+"x": "2a09e65ed80d"
+},
+{
+"w": "13",
+"t": "Disk file الإدخال/الإخراج مع streams, formatted ,الإدخال/الإخراج الملفاتwriting ,البياناتreading ,البيانات detecting end لfile وclOSIng الملفات",
+"k": "teaching_week",
+"id": "d0d54344a63c",
+"x": "a03f7ce3235e"
+},
+{
+"w": "14",
+"t": "Introuction to البيانات structures, linked list, stack",
+"k": "teaching_week",
+"id": "3abde7e5a53d",
+"x": "b65b2cb40248"
+},
+{
+"w": "15",
+"t": "Queue , trees, graphs",
+"k": "teaching_week",
+"id": "d7d25a0f7abc",
+"x": "3577c2fe4587"
+}
+]
+},
+{
+"name": "الرياضيات III",
+"nameEn": "",
+"code": "MATH2101",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "efa984f3-d168-5109-9e4c-7a436afc4de5",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "57",
+"weeks": [
+{
+"w": "1",
+"t": "Fourier series - مقدمة",
+"k": "teaching_week",
+"id": "78ecedb20709",
+"x": "6c34371a0cd7"
+},
+{
+"w": "2",
+"t": "Half range Fourier series",
+"k": "teaching_week",
+"id": "f5641771d532",
+"x": "dbb05a543878"
+},
+{
+"w": "3",
+"t": "Partial المشتقات",
+"k": "teaching_week",
+"id": "525eb5a0d0dc",
+"x": "70f8271c0435"
+},
+{
+"w": "4",
+"t": "Chain rule",
+"k": "teaching_week",
+"id": "31f2c8afd754",
+"x": "5fe16c9097bd"
+},
+{
+"w": "5",
+"t": "Maxima, minima , وsaddle points",
+"k": "teaching_week",
+"id": "1fa04e617cd9",
+"x": "e90274cf6c4c"
+},
+{
+"w": "6",
+"t": "المتجهات: مقدمة",
+"k": "teaching_week",
+"id": "542864bc2807",
+"x": "827b9edf76b2"
+},
+{
+"w": "7",
+"t": ":المتجهاتproperties, dot product",
+"k": "teaching_week",
+"id": "f8cbc9c4d76b",
+"x": "ca71bcf8b07c"
+},
+{
+"w": "8",
+"t": ":المتجهاتcross product",
+"k": "teaching_week",
+"id": "042aac250e91",
+"x": "651840592a75"
+},
+{
+"w": "9",
+"t": "( Mid-term )الامتحان",
+"k": "teaching_week",
+"id": "ba516c593c2c",
+"x": "66bde45447a2"
+},
+{
+"w": "10",
+"t": "المعادالت لlines وplanes في space",
+"k": "teaching_week",
+"id": "def218f06290",
+"x": "29485d4e6a18"
+},
+{
+"w": "11",
+"t": "Vector function",
+"k": "teaching_week",
+"id": "f9c6512f4cca",
+"x": "75e8b6762624"
+},
+{
+"w": "12",
+"t": "Multiple :التكامالتDouble التكامالت",
+"k": "teaching_week",
+"id": "b21fb7848883",
+"x": "e9908ede1eb5"
+},
+{
+"w": "13",
+"t": "Double التكامالت باستخدامpolar coordinate",
+"k": "teaching_week",
+"id": "42b61ae67d64",
+"x": "c3343db37914"
+},
+{
+"w": "14",
+"t": "Triple التكامالت",
+"k": "teaching_week",
+"id": "aab4543640f9",
+"x": "42b177afdc2d"
+},
+{
+"w": "15",
+"t": "Taylor وMaclaurin series",
+"k": "teaching_week",
+"id": "fa8b7c175ec3",
+"x": "466ccf7b7f19"
+}
+]
+},
+{
+"name": "حقوق الإنسان",
+"nameEn": "",
+"code": "HURI2106",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "b3c155c4-f9f1-5020-88e9-fec36b8fe04a",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "73",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة عن حقوق الانسان / مدخل عام الى مفهوم حقوق الانسان",
+"k": "teaching_week",
+"id": "2eee11e7a917",
+"x": "f6fc9309c70b"
+},
+{
+"w": "2",
+"t": ")فئات (انواع حقوق الانسان",
+"k": "teaching_week",
+"id": "cca3dac3097e",
+"x": "580399a0eb0a"
+},
+{
+"w": "3",
+"t": "حقوق الانسان في الحضارات القديمة والشرائع السماوية",
+"k": "teaching_week",
+"id": "08646ea7534d",
+"x": "7577f55dfd20"
+},
+{
+"w": "4",
+"t": "حقوق الانسان في حضارة وادي الرافدين",
+"k": "teaching_week",
+"id": "21b3ba42a4b4",
+"x": "5f1be9125b6a"
+},
+{
+"w": "5",
+"t": "حقوق الانسان في الاسالم",
+"k": "teaching_week",
+"id": "939bfd3a5213",
+"x": "fe446d04459d"
+},
+{
+"w": "6",
+"t": "تطورفكرة حماية حقوق الانسان في العصر الحديث",
+"k": "teaching_week",
+"id": "ffcb0bde0ce8",
+"x": "829ba788d90b"
+},
+{
+"w": "7",
+"t": "المجتمع الدولي وحقوق الانسان المعاصر",
+"k": "teaching_week",
+"id": "afaa6f485cb7",
+"x": "99c773599e37"
+},
+{
+"w": "8",
+"t": "واجبات الانسان والبنود الواردة على ممارسة حقوق الانسان",
+"k": "teaching_week",
+"id": "0105b13a0cfe",
+"x": "8dba19f5f707"
+},
+{
+"w": "9",
+"t": "امتحان مد",
+"k": "teaching_week",
+"id": "2fa438b44e83",
+"x": "f72b2a4e07e3"
+},
+{
+"w": "10",
+"t": "التعرف على اهمية معالجات وانعكاسات الفساد الاداري",
+"k": "teaching_week",
+"id": "96f899e9a509",
+"x": "86e996da93f0"
+},
+{
+"w": "11",
+"t": "تمكين وحقوق المرأة",
+"k": "teaching_week",
+"id": "682b749cb3fc",
+"x": "1fe547bd2565"
+},
+{
+"w": "12",
+"t": "التعرف على المنظمات والهيأة الدولية المعنية بالدفاع عن حقوق الانسان",
+"k": "teaching_week",
+"id": "433f599d7553",
+"x": "f08f932871eb"
+},
+{
+"w": "13",
+"t": "اخالقيات المهنة",
+"k": "teaching_week",
+"id": "38cae0cd5e4b",
+"x": "0be17a8e10c5"
+},
+{
+"w": "14",
+"t": "قانون ضبط الطلبة في مؤسسات وزارة التعليم العالي والبحث العلمي",
+"k": "teaching_week",
+"id": "eee42bac60a3",
+"x": "15c7fcea7c9d"
+},
+{
+"w": "15",
+"t": "مراجعة للطالب قبل الا متحان النهائي",
+"k": "teaching_week",
+"id": "5929f747ab44",
+"x": "99b251764e80"
+}
+]
+},
+{
+"name": "معمارية الحاسوب",
+"nameEn": "",
+"code": "COAR2103",
+"stage": "2",
+"semester": "1",
+"system": "bologna",
+"oid": "e9223259-d941-5c65-985f-0926d994ccc4",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "63",
+"weeks": [
+{
+"w": "1",
+"t": ":ft مقدمةorganization و المعمارية structure وfunction",
+"k": "teaching_week",
+"id": "6ccee20df674",
+"x": "d90e66eafb27"
+},
+{
+"w": "2",
+"t": "ft Computer function و interconnection )II(: interconnection structure, bus interconnection, PCI",
+"k": "teaching_week",
+"id": "0772d3ca18e7",
+"x": "3df3c1b906fd"
+},
+{
+"w": "3",
+"t": "ft الذاكرةOrganization: ft Concept لRAM/ROM , أساسياتcell لRAM",
+"k": "teaching_week",
+"id": "b20f44fcc16d",
+"x": "5122ff504a47"
+},
+{
+"w": "4",
+"t": "ft Associative ,الذاكرةCache الذاكرةorganization",
+"k": "teaching_week",
+"id": "4a217f66d711",
+"x": "c8fc3e1ee36a"
+},
+{
+"w": "5",
+"t": "ft Virtual الذاكرةorganization",
+"k": "teaching_week",
+"id": "619a1a556681",
+"x": "5a6fee8e6e4c"
+},
+{
+"w": "6",
+"t": "ft الإدخال/الإخراجOrganization",
+"k": "teaching_week",
+"id": "a2be93b5e4d6",
+"x": "f612e0a0af0d"
+},
+{
+"w": "7",
+"t": "ft مقدمة فيPeripherals & their interfacing",
+"k": "teaching_week",
+"id": "ba49ff79842f",
+"x": "ffe60d6a417c"
+},
+{
+"w": "8",
+"t": "ft Strobe based و handshake-based ,الاتصالات DMA based البياناتtransfer , الإدخال/الإخراجprocessor",
+"k": "teaching_week",
+"id": "ee2661f28d79",
+"x": "d2c9b3e4bbf9"
+},
+{
+"w": "9",
+"t": "ft CPU structure: processor organization , register organization CPU function : instruction cycle , instruction pipelining",
+"k": "teaching_week",
+"id": "6dc3420a18f2",
+"x": "af32bf66827f"
+},
+{
+"w": "10",
+"t": "ft المعالجة المتوازية",
+"k": "teaching_week",
+"id": "a8cbd76ebf85",
+"x": "e19baa7aa2d8"
+},
+{
+"w": "11",
+"t": "ft Characteristics لMultiple",
+"k": "teaching_week",
+"id": "91b44daee7dd",
+"x": "3f5e98f2bc98"
+},
+{
+"w": "12",
+"t": "ft Inter-process الاتصالات و synchronization",
+"k": "teaching_week",
+"id": "88244d81f85e",
+"x": "88262c4cd81d"
+},
+{
+"w": "13",
+"t": "ft Multi-core Computers",
+"k": "teaching_week",
+"id": "8ae2d9cb54ff",
+"x": "a3f1d5692db0"
+},
+{
+"w": "14",
+"t": "ft Hardware وsoftware الأداء",
+"k": "teaching_week",
+"id": "b2d695a9fafb",
+"x": "04822f212464"
+},
+{
+"w": "15",
+"t": "ft Multi-core organization",
+"k": "teaching_week",
+"id": "25813961f0e4",
+"x": "6d8afeaa2bd2"
+}
+]
+},
+{
+"name": "أساسيات الاتصالات II",
+"nameEn": "",
+"code": "COMM2202",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "9c574826-dbff-5ea6-a2d7-3645410cf5d4",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "79",
+"weeks": [
+{
+"w": "1",
+"t": "Concept ل البيانات compression",
+"k": "teaching_week",
+"id": "d0e9e2cb832d",
+"x": "eb5ffaf2cf93"
+},
+{
+"w": "2",
+"t": "الإنتروبيا وcompressibility",
+"k": "teaching_week",
+"id": "a838dac51874",
+"x": "ce2ce6b791f9"
+},
+{
+"w": "3",
+"t": "Shannon وHuffman codes",
+"k": "teaching_week",
+"id": "7ff6366014ce",
+"x": "85056f4baaa4"
+},
+{
+"w": "4",
+"t": "arithmetic الترميز4",
+"k": "teaching_week",
+"id": "06b259c270e7",
+"x": "8b2c472a6bfa"
+},
+{
+"w": "5",
+"t": "Sequence الترميز",
+"k": "teaching_week",
+"id": "d2669a1c4e32",
+"x": "0f76969f87fd"
+},
+{
+"w": "6",
+"t": "Prediction",
+"k": "teaching_week",
+"id": "79cd8feb269b",
+"x": "7b9bd4d83b94"
+},
+{
+"w": "7",
+"t": "Mid-term الامتحان",
+"k": "teaching_week",
+"id": "ca742aa5fe4d",
+"x": "6dfc2be6506b"
+},
+{
+"w": "8",
+"t": "quantisation وits optimisation",
+"k": "teaching_week",
+"id": "b997f1000a6c",
+"x": "b2ef0a68a2c9"
+},
+{
+"w": "9",
+"t": "Vector quantization",
+"k": "teaching_week",
+"id": "99f9eaf8d509",
+"x": "bb4630bf88cf"
+},
+{
+"w": "10",
+"t": "Signal spaces",
+"k": "teaching_week",
+"id": "b157cab419ab",
+"x": "b857202a2453"
+},
+{
+"w": "11",
+"t": "Wavelet transforms",
+"k": "teaching_week",
+"id": "df95bb325c38",
+"x": "90a1f793e607"
+},
+{
+"w": "12",
+"t": "Bit assignment و الترميز efficiency",
+"k": "teaching_week",
+"id": "d0299f8ad16a",
+"x": "844bf7f0ffb5"
+},
+{
+"w": "13",
+"t": "/الصورةsound/video الترميز",
+"k": "teaching_week",
+"id": "d082fba825cc",
+"x": "b1937941ce3b"
+},
+{
+"w": "14",
+"t": "Text ( الترميزpart1 )",
+"k": "teaching_week",
+"id": "3fc0c529f7dd",
+"x": "a32d0e1b8c11"
+},
+{
+"w": "15",
+"t": "Text ( الترميزpart2 )",
+"k": "teaching_week",
+"id": "ae6f2d80ec8e",
+"x": "2bc0a5333402"
+}
+]
+},
+{
+"name": "أنظمة التشغيل وتطبيقاتها",
+"nameEn": "",
+"code": "OPSA2206",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "1672b850-b5e9-501d-ac71-d85bd1cdef12",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "93",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة1 . What is ?نظام التشغيل 2 . الدوال ل أنظمة التشغيل3 . نظام التشغيلTypes 4. Windows OS",
+"k": "teaching_week",
+"id": "a652127ce7a9",
+"x": "00f046dcece7"
+},
+{
+"w": "2",
+"t": "OS structures 1. Computer hardware properties 2. Disk sub الأنظمة",
+"k": "teaching_week",
+"id": "8721cfbfcdd9",
+"x": "81374f58d8af"
+},
+{
+"w": "3",
+"t": "Virtual إدارة الذاكرة6 1 . Demand Paging )Advantages – Disadvantages( 2.Page Fault Service Time 3.Swapping 4 . Thrashing 5 . الأداء فيVirtual الذاكرة6 . Frame Allocation 7. Paging Policies",
+"k": "teaching_week",
+"id": "8d149b8de0cf",
+"x": "9af10e19b512"
+},
+{
+"w": "4",
+"t": "CPU Scheduling الخوارزميات 1 . First Come First Serve )FCFS( 2.Shortest Job Next )SJN( 3.Priority Based Scheduling 4.Shortest Remaining Time 5.Round Robin Scheduling 6 . Multiple-Level الطوابير Scheduling",
+"k": "teaching_week",
+"id": "50a90c686bb5",
+"x": "776b1eae88de"
+},
+{
+"w": "5",
+"t": "أنظمة الملفات1 . Attributes 2 . Types 3.Operations 4 . FILE DIRECTORIES 5 . SINGLE-LEVEL DIRECTORY 6.TWO-LEVEL DIRECTORY 7.TREE- STRUCTURED DIRECTORY 8 . FILE ALLOCATION الطرائق 9 . Disk Free Space الإدارة",
+"k": "teaching_week",
+"id": "ec0305003173",
+"x": "0bd1b8cf3946"
+},
+{
+"w": "6",
+"t": "Clouds & Virtualization 1. Cloud Concept 2.Virtualization",
+"k": "teaching_week",
+"id": "8c1186b1af05",
+"x": "6efd4722e56e"
+},
+{
+"w": "7",
+"t": "Disaster Recovery -DR 1 .مقدمة2 . Disasters Types 3 . Disaster Recovery Planning 4.Alternative Work Sites",
+"k": "teaching_week",
+"id": "814dbe1920a8",
+"x": "cdb54e82e083"
+},
+{
+"w": "8",
+"t": "البياناتCenters- DCs: 1 . مقدمة 2 . General Structure لDC 3 . Basis DCs Standards 4.الشبكةing Structure 5 . Cabling Structures فيDCs",
+"k": "teaching_week",
+"id": "725d804dce4b",
+"x": "810b03832bc4"
+},
+{
+"w": "9",
+"t": "Process concept في moldering OS 1.Need ألجل Five-State Process النموذج 2 . Execution لProcess في Two-state النموذج3 . Possible State Transitions",
+"k": "teaching_week",
+"id": "7edfb0924e61",
+"x": "ea5d0ee800d6"
+},
+{
+"w": "10",
+"t": "Multi - العمليات1 .مقدمة2 . What is Multiprocessing نظام ?التشغيل3 . Types ل Multiprocessing OS 4 . Working ل نظام التشغيل 5 . Multi البرمجة و Multiprocessing نظام التشغيل7",
+"k": "teaching_week",
+"id": "462666b47c36",
+"x": "61f33b8179ce"
+},
+{
+"w": "11",
+"t": "Process synchronization 1.Critical section problem 2.Classical problem",
+"k": "teaching_week",
+"id": "526a380f615d",
+"x": "b9af42a682b9"
+},
+{
+"w": "12",
+"t": "Shell وShell scripting 1 . مقدمة نظام التشغيلshells 2.Types ل Shells في أنظمة التشغيل3 . Shell Scripting",
+"k": "teaching_week",
+"id": "658824d1338b",
+"x": "59cf41b026e4"
+},
+{
+"w": "13",
+"t": "Concurrent .البرمجة1 .مقدمة 2 . Principles لConcurrency 3 . Concurrency Mechanisms 4 . Problems فيConcurrency 5 . Real-World التطبيقات ل Concurrency 6.Future Directions ألجلConcurrency في أنظمة التشغيل",
+"k": "teaching_week",
+"id": "a2e2b55ba1ef",
+"x": "0a834723623a"
+},
+{
+"w": "14",
+"t": "Secondary إدارة الذاكرة و أنظمة الملفات1 . What Is Secondary Storage الإدارة2 . What Are Secondary Storage Devices في نظام التشغيل3 . What Is Function لSecondary",
+"k": "teaching_week",
+"id": "4a302a3b968b",
+"x": "12595009c473"
+},
+{
+"w": "15",
+"t": "لينكسKernel 1.Define لينكس Kernel 2.What is لينكس نظام التشغيل وKernel 3.Figure",
+"k": "teaching_week",
+"id": "620f720e5568",
+"x": "05376495e410"
+}
+]
+},
+{
+"name": "أنظمة قواعد البيانات",
+"nameEn": "",
+"code": "DASY2203",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "cf4e6f0d-4c5d-5037-bf1e-88915b22efd4",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "82",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة في قاعدة البياناتs , أنظمة الملفات, قاعدة البياناتs, DBMS, levels لabstraction",
+"k": "teaching_week",
+"id": "ff9da7788c47",
+"x": "aa3fcd687638"
+},
+{
+"w": "2",
+"t": ",البيانات النماذجrelational البيانات ,النموذجschema وschema diagram",
+"k": "teaching_week",
+"id": "3a3bd24b68e6",
+"x": "4c514283155b"
+},
+{
+"w": "3",
+"t": "Relational algebra وcalculus",
+"k": "teaching_week",
+"id": "4fcbb057377a",
+"x": "4c3857339833"
+},
+{
+"w": "4",
+"t": "مقدمة فيSQL , أساسياتSQL commands",
+"k": "teaching_week",
+"id": "38716beffc86",
+"x": "4e0c90d76bda"
+},
+{
+"w": "5",
+"t": "simple Queries from single و multiple relation, natural join",
+"k": "teaching_week",
+"id": "0af164c9ef89",
+"x": "b13a4330581a"
+},
+{
+"w": "6",
+"t": "Additional أساسياتoperations, set operations, Null values فيSQL",
+"k": "teaching_week",
+"id": "0cf66887b9d0",
+"x": "25e4635b7024"
+},
+{
+"w": "7",
+"t": "Mid + الامتحانAggregation الدوال",
+"k": "teaching_week",
+"id": "ca1ecaaa0f97",
+"x": "01a0fbf358c2"
+},
+{
+"w": "8",
+"t": "Aggregation الدوال معgrouping فيSQL, Having clause مع grouping",
+"k": "teaching_week",
+"id": "5ec9bd15adb8",
+"x": "bc680ce1bbcd"
+},
+{
+"w": "9",
+"t": "nested subqueries فيSQL, set membership, set comparison, subqueries في From Clause",
+"k": "teaching_week",
+"id": "9de4ec8b940c",
+"x": "9517969fe41f"
+},
+{
+"w": "10",
+"t": "Modification on قاعدة البيانات commands , views فيSQL",
+"k": "teaching_week",
+"id": "4eb4dabb7a83",
+"x": "ae2c7bca970c"
+},
+{
+"w": "11",
+"t": "Integrity constraints,",
+"k": "teaching_week",
+"id": "968743c7ddda",
+"x": "735bcbf07cfc"
+},
+{
+"w": "12",
+"t": "قاعدة البياناتapplication development, connecters",
+"k": "teaching_week",
+"id": "c1444b1f3104",
+"x": "b430b84ba14c"
+},
+{
+"w": "13",
+"t": "Entity – Relationship البيانات ,النموذجmapping cardinalities, E/R diagram representation",
+"k": "teaching_week",
+"id": "380a67ec0710",
+"x": "f9ddb48a84ad"
+},
+{
+"w": "14",
+"t": "قاعدة البياناتNormalization, 1NF, 2NF, 3NF",
+"k": "teaching_week",
+"id": "aea55a7e1fa2",
+"x": "86098bbdf94f"
+},
+{
+"w": "15",
+"t": "Indexing وHashing",
+"k": "teaching_week",
+"id": "9e2bd833ff2a",
+"x": "a280e12dcf33"
+}
+]
+},
+{
+"name": "الرياضيات IV",
+"nameEn": "",
+"code": "MATH2201",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "8e0e3518-1f12-54b4-a814-b6c8c91ab47d",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "76",
+"weeks": [
+{
+"w": "1",
+"t": "Ordinary differential equation – first order- variable separable",
+"k": "teaching_week",
+"id": "af833983827b",
+"x": "6e50c243ab9e"
+},
+{
+"w": "2",
+"t": "Ordinary differential equation – first order- homogenous",
+"k": "teaching_week",
+"id": "0d62a2282287",
+"x": "4b8c8669e1d5"
+},
+{
+"w": "3",
+"t": "Ordinary differential equation – first order- Exact",
+"k": "teaching_week",
+"id": "226b47078a20",
+"x": "c5e6bacbe8d2"
+},
+{
+"w": "4",
+"t": "Ordinary differential equation – first order - Linear",
+"k": "teaching_week",
+"id": "c833ce18c8e7",
+"x": "4f3a8b2f99a7"
+},
+{
+"w": "5",
+"t": "Ordinary differential equation – second order – undetermined coefficient",
+"k": "teaching_week",
+"id": "cc17f4134898",
+"x": "717b3bcca244"
+},
+{
+"w": "6",
+"t": "Ordinary differential equation – second order – variation ل parameter",
+"k": "teaching_week",
+"id": "4d258b4c3341",
+"x": "a47a895434a6"
+},
+{
+"w": "7",
+"t": "Ordinary differential equation – higher order",
+"k": "teaching_week",
+"id": "dcb978a442b9",
+"x": "df2aeff59be7"
+},
+{
+"w": "8",
+"t": "Mid-term الامتحان",
+"k": "teaching_week",
+"id": "f120160c274b",
+"x": "31fe7faacf3f"
+},
+{
+"w": "9",
+"t": "Laplace transform - properties",
+"k": "teaching_week",
+"id": "d1300250727a",
+"x": "211d8fa1c13b"
+},
+{
+"w": "10",
+"t": "Inverse Laplace transform",
+"k": "teaching_week",
+"id": "4041487a1bc1",
+"x": "c74e3180d1cc"
+},
+{
+"w": "11",
+"t": "Solving Ordinary differential",
+"k": "teaching_week",
+"id": "5ea0979f84a8",
+"x": "d12d3fa35574"
+},
+{
+"w": "12",
+"t": "Z - transform",
+"k": "teaching_week",
+"id": "974bafcaf7ee",
+"x": "0696eb90f1d0"
+},
+{
+"w": "13",
+"t": "Z - transform properties",
+"k": "teaching_week",
+"id": "31a8f5b7cf49",
+"x": "861b1acd61a6"
+},
+{
+"w": "14",
+"t": "Inverse Z - transform",
+"k": "teaching_week",
+"id": "7666ff9eeeab",
+"x": "d6f0058f97c7"
+},
+{
+"w": "15",
+"t": "Inverse Z – transform (PART2)",
+"k": "teaching_week",
+"id": "f98bc413fcc2",
+"x": "d14e6b20b46e"
+}
+]
+},
+{
+"name": "برمجة الحاسوب II",
+"nameEn": "",
+"code": "COPO2205",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "eb59d1eb-5180-5a5e-a821-6b407b26ab20",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "89",
+"weeks": [
+{
+"w": "1",
+"t": "ft مقدمة في بايثونRelationship between computers و programs ft أساسياتprinciples",
+"k": "teaching_week",
+"id": "b25a4072e5fb",
+"x": "9a27b1933198"
+},
+{
+"w": "2",
+"t": "( مقدمة في بايثونcontinued ft ) باستخدام بايثونinterpreter 4 ft مقدمة فيbinary computation ft Input / Output",
+"k": "teaching_week",
+"id": "4971e9175635",
+"x": "eb2f479fa45b"
+},
+{
+"w": "3",
+"t": "البياناتtypes وcontrol structures ft Operators ( unary, arithmetic, etc ft ). البياناتtypes, variables, expressions , وstatements ft Assignment statements",
+"k": "teaching_week",
+"id": "7e4ae75f8800",
+"x": "832915803d6c"
+},
+{
+"w": "4",
+"t": "البياناتtypes وcontrol structures )continued( ft Strings وstring operations ft Control Structures: loops و decision",
+"k": "teaching_week",
+"id": "1ecc8b59d551",
+"x": "53c00e6d19b4"
+},
+{
+"w": "5",
+"t": "Modularization ft و الأصناف Standard modules ft Packages ft Defining الأصناف",
+"k": "teaching_week",
+"id": "088bac7dec53",
+"x": "76985069c802"
+},
+{
+"w": "6",
+"t": "Modularization و الأصناف )continued( ft Defining ft الدوال الدوال وarguments )signature(",
+"k": "teaching_week",
+"id": "6f3514f52c52",
+"x": "6250f570ae0b"
+},
+{
+"w": "7",
+"t": "الاستثناءات و البياناتstructures ft البياناتStructures )array, List, Dictionary )",
+"k": "teaching_week",
+"id": "59d3859ab263",
+"x": "71995ae7d468"
+},
+{
+"w": "8",
+"t": "الاستثناءات و البياناتstructures )continued( ft Error ft المعالجة Exception Raising وHandling",
+"k": "teaching_week",
+"id": "be4023d53be8",
+"x": "2b9372cac2bc"
+},
+{
+"w": "9",
+"t": "Dictionaries وSets",
+"k": "teaching_week",
+"id": "7608d153a79b",
+"x": "18445d6d157e"
+},
+{
+"w": "10",
+"t": "Dictionaries وSets",
+"k": "teaching_week",
+"id": "cb5705a673b7",
+"x": "848c5382bc80"
+},
+{
+"w": "11",
+"t": "Mid - الامتحان",
+"k": "teaching_week",
+"id": "ec79fc382950",
+"x": "cb3a4e793b78"
+},
+{
+"w": "12",
+"t": "Object-oriented ft التصميم البرمجةtypes ft كائنية التوجه البرمجة",
+"k": "teaching_week",
+"id": "2f31570c47ff",
+"x": "769a8157d55d"
+},
+{
+"w": "13",
+"t": "Object-oriented التصميم ft كائنية التوجه التصميم ft الوراثة و تعدد الأشكال5",
+"k": "teaching_week",
+"id": "eb0b024acc85",
+"x": "bded36b30d35"
+},
+{
+"w": "14",
+"t": "الوراثة",
+"k": "teaching_week",
+"id": "f161b63c7c96",
+"x": "702dc675acf6"
+},
+{
+"w": "15",
+"t": "الوراثة",
+"k": "teaching_week",
+"id": "c88836e67a38",
+"x": "44630051da63"
+}
+]
+},
+{
+"name": "شبكات الحاسوب I",
+"nameEn": "",
+"code": "CONE2204",
+"stage": "2",
+"semester": "2",
+"system": "bologna",
+"oid": "bea52fc9-2cee-5710-adfb-fffd2f29efeb",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "85",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة في الشبكةing ft What is الشبكةing? ft history ل الشبكةing ft different types ل الشبكات",
+"k": "teaching_week",
+"id": "a7e62787ea21",
+"x": "42db2443b881"
+},
+{
+"w": "2",
+"t": "الشبكةing Devices ft :الموجّهات الدوال وfeatures 5 ft :المبدالت الدوال وfeatures ft Hubs : الدوال وfeatures",
+"k": "teaching_week",
+"id": "d62d0ba3a033",
+"x": "e48b311c012f"
+},
+{
+"w": "3",
+"t": "الشبكةing ft البروتوكوالتOSI :النموذجOverview وits الطبقات ft TCP/IP :النموذجOverview و its الطبقات",
+"k": "teaching_week",
+"id": "6d9f5f212948",
+"x": "f78c5bb7b571"
+},
+{
+"w": "4",
+"t": "OSI Application ft الطبقة Functionality و البروتوكوالت ل OSI application ft الطبقة Detailed study لapplication الطبقة البروتوكوالتlike HTTP, SMTP, FTP",
+"k": "teaching_week",
+"id": "b609e6feb666",
+"x": "085c568702bf"
+},
+{
+"w": "5",
+"t": "OSI Transport ft الطبقة Functionality و البروتوكوالت ل OSI transport ft الطبقة Comparison لTCP وUDP البروتوكوالت",
+"k": "teaching_week",
+"id": "7f1d211248b0",
+"x": "ff5b3936df4d"
+},
+{
+"w": "6",
+"t": "OSI الشبكة الطبقة وIP ft العنونة Role وresponsibilities لOSI الشبكة الطبقة ft مقدمة فيIPv4 و IPv6 العنونة",
+"k": "teaching_week",
+"id": "ee03b30c9e6e",
+"x": "52d007a2b9cf"
+},
+{
+"w": "7",
+"t": "'+امتحان منتصف الفصلIP address allocation و تقسيم الشبكات الفرعية التقنيات",
+"k": "teaching_week",
+"id": "a8fc88a4579d",
+"x": "20c6aec45cc4"
+},
+{
+"w": "8",
+"t": "الشبكة العنونة)IPv4( ft Assigning IPv4 الأصناف ft تقسيم الشبكات الفرعية وVariable Length Subnet Masking ( VLSM )",
+"k": "teaching_week",
+"id": "d0767defe5c2",
+"x": "6274b41e93d1"
+},
+{
+"w": "9",
+"t": "OSI البياناتlink الطبقة ft الدوال و البروتوكوالتassociated معOSI البياناتlink الطبقة",
+"k": "teaching_week",
+"id": "180c31aeb818",
+"x": "3852ed948859"
+},
+{
+"w": "10",
+"t": "OSI البياناتlink وPhysical الطبقة ft الدوال و البروتوكوالت",
+"k": "teaching_week",
+"id": "7d741d9d5e17",
+"x": "7ef5111e4158"
+},
+{
+"w": "11",
+"t": "الشبكةing استكشاف الأعطال ومعالجتها ft استكشاف الأعطال ومعالجتهاmethodologies based on OSI ft النموذج استكشاف الأعطال ومعالجتها TCP/IP-related issues ft الشبكةdevice استكشاف الأعطال ومعالجتها التقنيات",
+"k": "teaching_week",
+"id": "94193b6bc0b4",
+"x": "fa02fbc4f56a"
+},
+{
+"w": "12",
+"t": "الموجّهCisco التهيئة مقدمة في Cisco command-line interface )CLI( وcommands التهيئة لinterface ports on Cisco الموجّهات",
+"k": "teaching_week",
+"id": "e0c715bbec02",
+"x": "a2b26cdfb482"
+},
+{
+"w": "13",
+"t": "الموجّهCisco التهيئةcont . التهيئة لline ports )console, Telnet, SSH( Configuring static routes Setting up DHCP ( Dynamic Host التهيئة Protocol ) وDNS )Domain Name System ) البروتوكوالتon الموجّهات",
+"k": "teaching_week",
+"id": "8752c5ed80f1",
+"x": "e0dbf536d7ad"
+},
+{
+"w": "14",
+"t": "الشبكةing فيHome ft مقدمة في home الشبكةing devices )e.g ,. الموجّهات, المبدالت, الالسلكي access points ) التهيئة وsetup لhome الشبكات ft التنفيذ لhome الشبكةing الأمنmeasures ( e.g ,. ,الشبكة التشفيرpas",
+"k": "teaching_week",
+"id": "f1728c79d093",
+"x": "0100562cf754"
+},
+{
+"w": "15",
+"t": "الشبكةing ft مشروع تطبيقي ختامي التصميم و التنفيذ ل comprehensive الشبكةing ,المشروعintegrating المفاهيم و skills learned throughout",
+"k": "teaching_week",
+"id": "f8b6060c82d7",
+"x": "a889c905fdb4"
+}
+]
+},
+{
+"name": "أنظمة تشغيل الشبكات",
+"nameEn": "",
+"code": "NEOS3106",
+"stage": "3",
+"semester": "1",
+"system": "bologna",
+"oid": "d3292869-0c55-5dea-977d-564f8a37ed6a",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "112",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة1 . Defining نظام تشغيل الشبكاتs 2. Types لNOSs 3. Characteristics لNOSs 4.",
+"k": "teaching_week",
+"id": "54c9f9d420de",
+"x": "6cab99694600"
+},
+{
+"w": "2",
+"t": "Distributed الأنظمة1 . Defining Distributed الأنظمة2 . Type ل الشبكة– Base أنظمة التشغيل3 . الشبكةStructure )LAN – WAN( 4 . الاتصالاتStructure",
+"k": "teaching_week",
+"id": "79d9ba03cd9c",
+"x": "2160f6a9914a"
+},
+{
+"w": "3",
+"t": "العمليات & الخيوط البرمجية1 . Process Concept 2. Process Scheduling 3. Operations on العمليات4 . Process و الخيوط البرمجية5 . types ل الخيوط البرمجية6 . Multithreading النماذج",
+"k": "teaching_week",
+"id": "219239bef82c",
+"x": "4fbd68241e1a"
+},
+{
+"w": "4",
+"t": "Preparing Working Environment وInstalling Server 1. Preparing Working Environment 2. Installation Process 3. Installing Server Hardware 4. SCSI Technique",
+"k": "teaching_week",
+"id": "d51b2f1b8271",
+"x": "dbecb10ff729"
+},
+{
+"w": "5",
+"t": "RAID 1 . مقدمة2 . أساسيات المفاهيم لRAID 3. RAID Levels 4. Handling RAID Errors",
+"k": "teaching_week",
+"id": "84b642c8a939",
+"x": "75d96a900278"
+},
+{
+"w": "6",
+"t": "الشبكةing Environment ألجل OS 1 . أساسياتPrinciples ل شبكات الحاسوبs 2 . الشبكات Typology 3. Layering Structure 4. Most Used Standards & البروتوكوالت",
+"k": "teaching_week",
+"id": "16c83fefff65",
+"x": "1ea7da0b643c"
+},
+{
+"w": "7",
+"t": "Midterm + Resource allocation& deadlock 1. Resource Allocation Graph )RAG(. 2. Deadlock Problem 5 3 . System النموذج4 . Deadlock Characterization 5 .",
+"k": "teaching_week",
+"id": "a6f5d315bafe",
+"x": "59a78b9585f1"
+},
+{
+"w": "8",
+"t": "Storage Area الشبكات– SANs 1 . الشبكةStoring التقنيات2 . الشبكةArea Storage – SAN 3. Fiber Channel Protocol – FCP 4. SAN over IP",
+"k": "teaching_week",
+"id": "9c5bcfef7e02",
+"x": "754120d287dd"
+},
+{
+"w": "9",
+"t": "الشبكة الأنظمة الأمن1 . Strategies لBuilding Secure الأنظمة2 . جدران الحماية3 . OS Protection & الأمن4 . Intruders 5. Trusted الأنظمة6 . الأمن فيDistributed الأنظمة",
+"k": "teaching_week",
+"id": "55f160e8d132",
+"x": "50fbf6d38b44"
+},
+{
+"w": "10",
+"t": "العمليات وProcess Synchronization النماذج1 . Interposes الاتصالاتs. 2. Peterson solution",
+"k": "teaching_week",
+"id": "e96079970765",
+"x": "c6ba8f770cf7"
+},
+{
+"w": "11",
+"t": "Massage – وstream – Oriented الاتصالات1 . What is message وstream-oriented ?الاتصالات2 . What is difference between message وstream ?الاتصالات3 . What are different types ل message-oriented ?الاتصالات",
+"k": "teaching_week",
+"id": "e39357878f4e",
+"x": "18a0234df87c"
+},
+{
+"w": "12",
+"t": "الإدخال/الإخراج الأنظمة1 . الإدخال/الإخراجHardware 2 . الإدخال/الإخراجport 3 . الإدخال/الإخراجDevices 4. Polling 5 . المقاطعات6 . DMA 7 . Buffering 8. Cashing 9. Spooling",
+"k": "teaching_week",
+"id": "3335719cea65",
+"x": "fddf918f9a87"
+},
+{
+"w": "13",
+"t": "Distributed Middleware Common Object Request Broker ( المعماريةCORABA )",
+"k": "teaching_week",
+"id": "7c345cb7437d",
+"x": "6e8628b5aa39"
+},
+{
+"w": "14",
+"t": "إدارة الذاكرة1 . Process Address",
+"k": "teaching_week",
+"id": "64a42763dc4f",
+"x": "e6bda198dbb9"
+},
+{
+"w": "15",
+"t": "Backups 1 . البيانات RepOSItory 2. Storage Media 3. Selection & Extraction ل البيانات4 . Backups Planning 5. Backups Solutions باستخدام iSCSI Protocol فيBackups",
+"k": "teaching_week",
+"id": "5d788e2c60bb",
+"x": "a03126709807"
+}
+]
+},
+{
+"name": "الإشارات والأنظمة",
+"nameEn": "",
+"code": "SISY3104",
+"stage": "3",
+"semester": "1",
+"system": "bologna",
+"oid": "095a3dfa-c169-5a82-8394-144c957b89b4",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "106",
+"weeks": [
+{
+"w": "1",
+"t": "& أساسي المفاهيم ل الإشارات الأنظمة- مقدمة",
+"k": "teaching_week",
+"id": "62d8b13524da",
+"x": "aa03e37b3dd5"
+},
+{
+"w": "2",
+"t": "الإشاراتClassification",
+"k": "teaching_week",
+"id": "4a00de5fe4a7",
+"x": "f33382e69b3c"
+},
+{
+"w": "3",
+"t": "الإشاراتOperations & transformations",
+"k": "teaching_week",
+"id": "669c0ebddd36",
+"x": "28940a656dcf"
+},
+{
+"w": "4",
+"t": "Classification ل الأنظمة- Interconnections ل الأنظمة4",
+"k": "teaching_week",
+"id": "4edf42484d8e",
+"x": "ebff47302fe9"
+},
+{
+"w": "5",
+"t": "Linear Time Invariant الأنظمة - مقدمة",
+"k": "teaching_week",
+"id": "d225a5b9298c",
+"x": "e7c2d39d119b"
+},
+{
+"w": "6",
+"t": "Properties لContinuous Time LTI System",
+"k": "teaching_week",
+"id": "d03cd893486a",
+"x": "fe8831af9fcb"
+},
+{
+"w": "7",
+"t": "Signal convolution method - integral formula",
+"k": "teaching_week",
+"id": "904d8ecd5733",
+"x": "864f817880bc"
+},
+{
+"w": "8",
+"t": "Mid-term ,الامتحانSignal convolution",
+"k": "teaching_week",
+"id": "b0f57406584e",
+"x": "0cf0928103c9"
+},
+{
+"w": "9",
+"t": "تحويل فورييه",
+"k": "teaching_week",
+"id": "a329246e65b4",
+"x": "6b3f843b00aa"
+},
+{
+"w": "10",
+"t": "Properties لContinuous time تحويل فورييه",
+"k": "teaching_week",
+"id": "0a7f3a949b42",
+"x": "26e2959543ed"
+},
+{
+"w": "11",
+"t": "Laplace Transformation",
+"k": "teaching_week",
+"id": "e7bca2adaf8b",
+"x": "73436b51e192"
+},
+{
+"w": "12",
+"t": "Filter ( التحليل و التصميمFIR & IIR )",
+"k": "teaching_week",
+"id": "6832b1010348",
+"x": "0233b6602b80"
+},
+{
+"w": "13",
+"t": "Butterworth Analog المرشحات",
+"k": "teaching_week",
+"id": "3b6cf31da9b0",
+"x": "80f46663a28f"
+},
+{
+"w": "14",
+"t": "Chebychev Analog المرشحات",
+"k": "teaching_week",
+"id": "b1392d60efb1",
+"x": "f6f5488478cc"
+},
+{
+"w": "15",
+"t": "Analog المرشحاتExamples",
+"k": "teaching_week",
+"id": "9b556343e1ef",
+"x": "e98ed1b8785c"
+}
+]
+},
+{
+"name": "الاتصالات الضوئية",
+"nameEn": "",
+"code": "OPCO3103",
+"stage": "3",
+"semester": "1",
+"system": "bologna",
+"oid": "cd39efc9-5a36-517d-8941-ab9a7f428d21",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "103",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة1.1 Historical development 1.2 general system 1.3 Advantages ل",
+"k": "teaching_week",
+"id": "dfc29eef3d82",
+"x": "22c0e25691b7"
+},
+{
+"w": "2",
+"t": "الألياف الضوئيةSTRUCTURES وLIGHT GUIDING PRINCIPLES 2.1 Nature ل Light 2.2 أساسياتLaws و Definitions لOptics",
+"k": "teaching_week",
+"id": "8422be0c09af",
+"x": "57804c5519ab"
+},
+{
+"w": "3",
+"t": "2.3 الألياف الضوئية التهيئةs و Modes 2.4 Modes في Circular Waveguides",
+"k": "teaching_week",
+"id": "610f35eaef38",
+"x": "0429f4b08649"
+},
+{
+"w": "4",
+"t": "2.5 Single-Mode Fibers 2.6 Graded-Index (GI) Fibers",
+"k": "teaching_week",
+"id": "3db87629ed62",
+"x": "c9809677be5d"
+},
+{
+"w": "5",
+"t": "2.7 الألياف الضوئيةMaterials 2.8 Photonic Crystal Fiber المفاهيم2.9 الألياف الضوئية Cables",
+"k": "teaching_week",
+"id": "61c1ec0358c9",
+"x": "4127e81b8a7e"
+},
+{
+"w": "6",
+"t": "OPTICAL SIGNAL ATTENUATION و DISPERSION 3.1 Fiber Attenuation",
+"k": "teaching_week",
+"id": "61ecd02ddb88",
+"x": "a95b7da4fbc7"
+},
+{
+"w": "7",
+"t": "3.2 Optical Signal Dispersion Effects",
+"k": "teaching_week",
+"id": "c3721bb28b48",
+"x": "9dede01b30c5"
+},
+{
+"w": "8",
+"t": "3.3 التصميم وCharacteristics ل SMFs",
+"k": "teaching_week",
+"id": "31bbab4a7562",
+"x": "f8aacef6de1a"
+},
+{
+"w": "9",
+"t": "LIGHT SOURCES ألجل FIBER LINKS 4.1 أساسيات المفاهيم لSemiconductor Physics 4.2 Principles ل Light-Emitting ( الثنائياتLEDs )",
+"k": "teaching_week",
+"id": "40a3e5628f2a",
+"x": "2abcf58c1917"
+},
+{
+"w": "10",
+"t": "4.3 Principles لLaser الثنائيات 4.4 Output Linearity لLight Sources",
+"k": "teaching_week",
+"id": "27d5a57c04c2",
+"x": "cad9b2a3f603"
+},
+{
+"w": "11",
+"t": "OPTICAL POWER COUPLING 5.1 Source-to- Fiber Power Coupling 5.2 Coupling Improvement مع Lensing Schemes 6 | Page",
+"k": "teaching_week",
+"id": "a9c5c9cfea7b",
+"x": "9384d14825ef"
+},
+{
+"w": "12",
+"t": "5.3 Losses Between Fiber Joints 6 PHOTODETECTION DEVICES 6.1 Operation ل Photoالثنائيات",
+"k": "teaching_week",
+"id": "bfb71a67500c",
+"x": "d3fd965560d9"
+},
+{
+"w": "13",
+"t": "6.2 Noise Effects في Photodetectors 6.3 Response Times ل Photoالثنائيات",
+"k": "teaching_week",
+"id": "d4f64b87ea32",
+"x": "44c31c4a3638"
+},
+{
+"w": "14",
+"t": "OPTICAL RECEIVER OPERATION 7.1 أساسيات Receiver Operation 7.2 الأداء Characteristics لDigital Receivers",
+"k": "teaching_week",
+"id": "9bbb1ed25526",
+"x": "555486273b84"
+},
+{
+"w": "15",
+"t": "7.3 Principles لEye Diagrams 7.4 Burst-Mode Receivers 7.5 Characteristics لAnalog Receivers",
+"k": "teaching_week",
+"id": "f5a17463bb6c",
+"x": "9568ff48029e"
+}
+]
+},
+{
+"name": "الرياضيات المتقدمة I",
+"nameEn": "",
+"code": "ADMA3101",
+"stage": "3",
+"semester": "1",
+"system": "bologna",
+"oid": "8d8a2f13-ff73-5ead-9655-3a7319db1385",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "98",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة في الاحتمالات وstatistics Sample space Events",
+"k": "teaching_week",
+"id": "b5cfe32d6ccf",
+"x": "1d61fc21a39f"
+},
+{
+"w": "2",
+"t": "Combination Mixed between permutation وcombination",
+"k": "teaching_week",
+"id": "fcc5c405d392",
+"x": "5d477e3a7aea"
+},
+{
+"w": "3",
+"t": "Frequency distribution Frequency table Cumulative frequency Histogram O-gives",
+"k": "teaching_week",
+"id": "e9523fedf2c2",
+"x": "1447a6348b81"
+},
+{
+"w": "4",
+"t": "Measures لTendency Mean Median Mode",
+"k": "teaching_week",
+"id": "c0e1ee756209",
+"x": "06ffa0a0fb3f"
+},
+{
+"w": "5",
+"t": "Measures لdispersion Range Average deviation Variance",
+"k": "teaching_week",
+"id": "43aaea084605",
+"x": "f2e8bea09c8f"
+},
+{
+"w": "6",
+"t": "Measures لdispersion Variance Standard deviation",
+"k": "teaching_week",
+"id": "418e554687d8",
+"x": "022b563ea6cb"
+},
+{
+"w": "7",
+"t": "الاحتمالاتElementary الاحتمالات",
+"k": "teaching_week",
+"id": "bdbe139500b9",
+"x": "7044987b4de8"
+},
+{
+"w": "8",
+"t": "الاحتمالاتConditional الاحتمالات",
+"k": "teaching_week",
+"id": "f21e77a8b4da",
+"x": "bdbcdb8d9a10"
+},
+{
+"w": "9",
+"t": "Mid الامتحان",
+"k": "teaching_week",
+"id": "ca1444f714e2",
+"x": "3fdb765ecb05"
+},
+{
+"w": "10",
+"t": "الاحتمالاتdistribution الدوال Discrete وcontinuous variables الاحتمالات distribution Function",
+"k": "teaching_week",
+"id": "ff296b9d4a67",
+"x": "8dc1a1c79690"
+},
+{
+"w": "11",
+"t": "Expected وvariance",
+"k": "teaching_week",
+"id": "388de4730b4a",
+"x": "57cff2ec03b9"
+},
+{
+"w": "12",
+"t": "Distributions Binomial distribution Normal distribution",
+"k": "teaching_week",
+"id": "ef044a6fb177",
+"x": "dc4e991f6706"
+},
+{
+"w": "13",
+"t": "Joint الاحتمالاتdistribution Function Marginal الدوال Independent variables",
+"k": "teaching_week",
+"id": "bb0b777b2d95",
+"x": "a32eac13d043"
+},
+{
+"w": "14",
+"t": "Expected, covariance",
+"k": "teaching_week",
+"id": "67b9271f0132",
+"x": "f49701bc88ff"
+},
+{
+"w": "15",
+"t": "correlation",
+"k": "teaching_week",
+"id": "c08d3156f18a",
+"x": "62ec602bfc79"
+}
+]
+},
+{
+"name": "المعالجات الدقيقة",
+"nameEn": "",
+"code": "MICR3102",
+"stage": "3",
+"semester": "1",
+"system": "bologna",
+"oid": "5723183e-a29b-5010-9d28-807e692a89db",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "100",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة في8086 , المعالج الدقيق ,المسجالتflags",
+"k": "teaching_week",
+"id": "ea2155a1e16b",
+"x": "3f5346b7c8e9"
+},
+{
+"w": "2",
+"t": "8086 / 8088 المعالج الدقيق المعمارية وPin - ,التهيئةMinimum-Mode وMaximum- Mode System, Minimum-Mode Interface ,الإشاراتMaximum-Mode Interface ,",
+"k": "teaching_week",
+"id": "1fa7724b0086",
+"x": "7f00963eeb4f"
+},
+{
+"w": "3",
+"t": "System Clock, Bus Cycle و Time States, Two أساسيات الذاكرةOperations ألجل8086 μP",
+"k": "teaching_week",
+"id": "7d57a14ca012",
+"x": "fb4d5b7a6059"
+},
+{
+"w": "4",
+"t": "Software النموذج ل8086μP, Physical Address Generation , العنونةModes ل 8086μP, Unsigned وSigned Integer Numbers",
+"k": "teaching_week",
+"id": "2b20f7a0fb98",
+"x": "03962c49d09c"
+},
+{
+"w": "5",
+"t": "مجموعة التعليمات ل8086μP , البياناتTransfer Instructions, Addition وSubtraction Instructions, Multiplication و Division Instructions",
+"k": "teaching_week",
+"id": "66ec8bae2381",
+"x": "fd80529dd6dc"
+},
+{
+"w": "6",
+"t": "CBW & CWD instructions, Logical Instructions, Shift Instructions, Rotate )ROL, ROR, RCL , ,وRCR ( Instructions",
+"k": "teaching_week",
+"id": "89b67f9638ab",
+"x": "145e07b335ad"
+},
+{
+"w": "7",
+"t": "Mid + الامتحانFlags Control Instructions, Compare CMP وTEST Instructions, TEST Instruction",
+"k": "teaching_week",
+"id": "e885ffb179da",
+"x": "bd71d7d04611"
+},
+{
+"w": "8",
+"t": "Branch Instructions )Jump(, Unconditional وConditional Jump",
+"k": "teaching_week",
+"id": "6b5cba2751c1",
+"x": "7a252a5581ad"
+},
+{
+"w": "9",
+"t": "Interfacing ل8086 , 8086 المعالج الدقيقs و الذاكرة أو الإدخال/الإخراجinterfaces relationship ,",
+"k": "teaching_week",
+"id": "cb7fdc76f4e9",
+"x": "9511e91123bb"
+},
+{
+"w": "10",
+"t": "Programmable Peripheral",
+"k": "teaching_week",
+"id": "50c6e9bc6016",
+"x": "a120a44941af"
+},
+{
+"w": "11",
+"t": "Delay فيPrograms, Software Delays",
+"k": "teaching_week",
+"id": "cff114a87136",
+"x": "a86d63dfac82"
+},
+{
+"w": "12",
+"t": "Interfacing 8-bit Peripherals to 16-bit المعالج الدقيق",
+"k": "teaching_week",
+"id": "7af483cb9b9c",
+"x": "cf03d44c3cfc"
+},
+{
+"w": "13",
+"t": "Interfacing معLEDS, traffic lights",
+"k": "teaching_week",
+"id": "7c3d61d3e071",
+"x": "e0192a50ed49"
+},
+{
+"w": "14",
+"t": "Interfacing معDC motor",
+"k": "teaching_week",
+"id": "8d84c77eeabb",
+"x": "d232f584f81b"
+},
+{
+"w": "15",
+"t": "Analog to Digital Converter ( ADC ) وDigital to Analog convertor )DAC(",
+"k": "teaching_week",
+"id": "ec555203d635",
+"x": "6963b9f44466"
+}
+]
+},
+{
+"name": "معالجة الصور",
+"nameEn": "",
+"code": "IMPR3105",
+"stage": "3",
+"semester": "1",
+"system": "bologna",
+"oid": "44b55d41-7f7c-57df-a317-c48888495338",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "109",
+"weeks": [
+{
+"w": "1",
+"t": "ft أساسيSteps فيDigital معالجة ft .الصورComponents ل معالجة الصورSystem ft . الصورة Sensing وAcquisition",
+"k": "teaching_week",
+"id": "32580d8001d3",
+"x": "0dc30e916d26"
+},
+{
+"w": "2",
+"t": "ft الصورة أخذ العينات و Quantization. ft Some أساسيات Relationships Between Pixels",
+"k": "teaching_week",
+"id": "c4e420cbe30c",
+"x": "c48b29ac0bb0"
+},
+{
+"w": "3",
+"t": "ft Hadamard – Discrete COSIne Transform, Haar, Slant – Karhunen – Loeve transforms",
+"k": "teaching_week",
+"id": "ee15a5298aab",
+"x": "83a914e31444"
+},
+{
+"w": "4",
+"t": "ft Spatial Domain :الطرائق أساسياتgrey level transformation – Histogram equalization",
+"k": "teaching_week",
+"id": "08ad85598735",
+"x": "3819610675ce"
+},
+{
+"w": "5",
+"t": "ft الصورةsubtraction – الصورة averaging –Spatial :الترشيح Smoothing, sharpening المرشحات– Laplacian المرشحات",
+"k": "teaching_week",
+"id": "0edcef4ce9c0",
+"x": "26af074f2712"
+},
+{
+"w": "6",
+"t": "ft الترشيح فيFrequency Domain, Mid - الامتحان",
+"k": "teaching_week",
+"id": "9fa7d24f179f",
+"x": "3a39673e7815"
+},
+{
+"w": "7",
+"t": "ft الصورةRestoration : النموذج ل الصورة Degradation/restoration process – Noise النماذج",
+"k": "teaching_week",
+"id": "5f51932e1b1b",
+"x": "a88a97fdd5e3"
+},
+{
+"w": "8",
+"t": "ft الصورة التجزئة و REPRESENTATION: Edge detection – Thresholding - Region Based التجزئة",
+"k": "teaching_week",
+"id": "33eff9b2345b",
+"x": "d4c3de9070cc"
+},
+{
+"w": "9",
+"t": "ft Morphological :معالجة الصور Dilation, ErOSIon",
+"k": "teaching_week",
+"id": "1263e44f6ef9",
+"x": "6e1878ebc2d3"
+},
+{
+"w": "10",
+"t": "ft Morphological :معالجة الصور Opening , وClOSIng",
+"k": "teaching_week",
+"id": "fc9952265478",
+"x": "1301f4f0c5a1"
+},
+{
+"w": "11",
+"t": "ft Color معالجة الصور",
+"k": "teaching_week",
+"id": "6c622b2f91fe",
+"x": "f38f7aa456cb"
+},
+{
+"w": "12",
+"t": "ft الصورةCOMPRESSION: Lossless compression: Variable length ,الترميزLZW الترميز",
+"k": "teaching_week",
+"id": "b78d6f67f262",
+"x": "d588041a7492"
+},
+{
+"w": "13",
+"t": "ft Computer vision :التطبيقات Autonomous vehicles, augmented reality , و surveillance الأنظمة",
+"k": "teaching_week",
+"id": "e0b8931801d5",
+"x": "231c25c22abe"
+},
+{
+"w": "14",
+"t": "ft التطبيقات لartificial intelligence في معالجة الصور",
+"k": "teaching_week",
+"id": "73795fae4544",
+"x": "f729c2821912"
+},
+{
+"w": "15",
+"t": "ft Seminars (Student Work)",
+"k": "teaching_week",
+"id": "fa2fb4b1c60d",
+"x": "6346fee4b852"
+}
+]
+},
+{
+"name": "إنترنت الأشياء",
+"nameEn": "",
+"code": "INTH3205",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "a9c9732a-4f69-507b-8166-0d7fe62b35e7",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "128",
+"weeks": [
+{
+"w": "1",
+"t": "ft Class Overview ft الأساسيات ل :إنترنت الأشياء▪ ,مقدمة Definitions & Characteristics ل إنترنت الأشياء▪ إنترنت الأشياء",
+"k": "teaching_week",
+"id": "04a049f5b689",
+"x": "de156d9b5722"
+},
+{
+"w": "2",
+"t": "ft الأساسيات ل إنترنت الأشياء )continued(: ▪ Enabling Technologies في إنترنت الأشياء ▪ History ل إنترنت الأشياء▪ About Things في إنترنت الأشياء ▪ Identifiers في إنترنت الأشياء▪ About Internet في إنترنت الأشياء ▪ إنترنت الأشياءframeworks ▪ إنترنت الأشياء وM2M",
+"k": "teaching_week",
+"id": "99698dbd74e6",
+"x": "248b1997531c"
+},
+{
+"w": "3",
+"t": "ft إنترنت الأشياءsimulation Enviroment : ▪ Definition, Types ,ل المستشعرات و المشغالت Examples , وWorking ▪ إنترنت الأشياءDevelopment Boards : ▪ Arduino IDE وBoard Types ▪ Raspberry Pi Development Kit ▪ RFID Principles و components ft Intro to Course Proj",
+"k": "teaching_week",
+"id": "d485bd5b26ac",
+"x": "23c452fa0799"
+},
+{
+"w": "4",
+"t": "ft إنترنت الأشياءNode التهيئة و البيانات المعالجة: ft شبكات :المستشعرات الالسلكية▪ History و Context ▪ node, Connecting nodes , الشبكةing Nodes. ▪ WSN .و إنترنت الأشياء5",
+"k": "teaching_week",
+"id": "5b2c8a2563c3",
+"x": "d3025eda740f"
+},
+{
+"w": "5",
+"t": "المشروعProposal Presentations",
+"k": "teaching_week",
+"id": "c9832641b1a4",
+"x": "67dcb2e6a3bc"
+},
+{
+"w": "6",
+"t": "ft إنترنت الأشياء الشبكةing و الاتصالاتs Basics ▪ Protocol Standardization ألجل إنترنت الأشياء▪ Efforts ▪ M2M و WSN البروتوكوالت▪ SCADA و RFID البروتوكوالت",
+"k": "teaching_week",
+"id": "22ecda7fad0c",
+"x": "9606bd62bd76"
+},
+{
+"w": "7",
+"t": "ft إنترنت الأشياء الشبكةing و الاتصالاتs Basics )continued( :: ft البروتوكوالت▪",
+"k": "teaching_week",
+"id": "11ad2ec8d5d2",
+"x": "830e04835b1b"
+},
+{
+"w": "8",
+"t": "إنترنت الأشياءSystem Energy Consumption",
+"k": "teaching_week",
+"id": "0ebbc57ddb5b",
+"x": "dcc0aa164321"
+},
+{
+"w": "9",
+"t": "ft إنترنت الأشياء المعمارية▪ إنترنت الأشياءOpen-source المعمارية )OIC( ▪ OIC المعمارية & التصميم principles ▪ إنترنت الأشياء Devices وdeployment النماذج",
+"k": "teaching_week",
+"id": "fc911b8c789d",
+"x": "160012bf52d9"
+},
+{
+"w": "10",
+"t": "ft إنترنت الأشياء المعمارية ( continued ft )إنترنت الأشياءivity: Open source إنترنت الأشياء stack ▪ Overview ▪ إنترنت الأشياءivity stack المعمارية▪ Resource النموذج و Abstraction",
+"k": "teaching_week",
+"id": "2d49aa1ba4ae",
+"x": "495e6cdba67e"
+},
+{
+"w": "11",
+"t": "Monthly الامتحان6",
+"k": "teaching_week",
+"id": "59be2d1b208d",
+"x": "3d0804781666"
+},
+{
+"w": "12",
+"t": "الأمن في إنترنت الأشياء",
+"k": "teaching_week",
+"id": "e43bfe069209",
+"x": "9465d44ebb9d"
+},
+{
+"w": "13",
+"t": "إنترنت الأشياء التطبيقات ft إنترنت الأشياء التطبيقات ألجلindustry ft Future Factory ft المفاهيم Brownfield إنترنت الأشياء",
+"k": "teaching_week",
+"id": "f7650e12702a",
+"x": "3b62f4dce306"
+},
+{
+"w": "14",
+"t": "إنترنت الأشياء التطبيقات )continued( ft Smart ft الكائنات Smart ft التطبيقاتStudy ل existing إنترنت الأشياءplatforms / middleware ftإنترنت الأشياء- , Hydra etc",
+"k": "teaching_week",
+"id": "3b041f4ac003",
+"x": "0da996428e4c"
+},
+{
+"w": "15",
+"t": "Presentations وFinal المشروع Demonstrations",
+"k": "teaching_week",
+"id": "b4c5db186c7f",
+"x": "d04bf3144e71"
+}
+]
+},
+{
+"name": "الرياضيات المتقدمة II",
+"nameEn": "",
+"code": "ADMA3201",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "5f9fd013-da3a-5453-9733-af0c16476732",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "115",
+"weeks": [
+{
+"w": "1",
+"t": "Literature ,المراجعةerrors , Roots finding ) Bisection /",
+"k": "teaching_week",
+"id": "05be02f31a9b",
+"x": "925bb327f285"
+},
+{
+"w": "2",
+"t": "Roots finding ) Secant / Fixed point )الطرائق",
+"k": "teaching_week",
+"id": "bdf68009a963",
+"x": "f532960dcc07"
+},
+{
+"w": "3",
+"t": "Curve Fitting : , مقدمةLeast square regression line",
+"k": "teaching_week",
+"id": "6fcc473524dd",
+"x": "d971676cad05"
+},
+{
+"w": "4",
+"t": "Least square regression line : best fit",
+"k": "teaching_week",
+"id": "b6babe5a62e6",
+"x": "d4e22611dd8e"
+},
+{
+"w": "5",
+"t": "Interpolation : Newton ( Forwards , Backwards , divided differences )",
+"k": "teaching_week",
+"id": "f428c8237401",
+"x": "90ac96bb43de"
+},
+{
+"w": "6",
+"t": "Interpolation : Lagrange polynomial , Hermit interpolation",
+"k": "teaching_week",
+"id": "8e6769067b78",
+"x": "2e808ef2b4f2"
+},
+{
+"w": "7",
+"t": "Interpolation : Spline interpolation",
+"k": "teaching_week",
+"id": "306b3dac61b1",
+"x": "c30c48dd7870"
+},
+{
+"w": "8",
+"t": "Mid الامتحان",
+"k": "teaching_week",
+"id": "f63d5f3ff52e",
+"x": "798cb2e56c3a"
+},
+{
+"w": "9",
+"t": "Numerical Differentiation",
+"k": "teaching_week",
+"id": "b888ef2944bb",
+"x": "d89108ff9380"
+},
+{
+"w": "10",
+"t": "Numerical Integration : (Trapezoidal , Simpson 1∕3 , Simpson 3∕8 ) rules",
+"k": "teaching_week",
+"id": "8acc43828489",
+"x": "117041bd9dc2"
+},
+{
+"w": "11",
+"t": "Numerical Solutions لODE′s : Euler Method , Runge - Kutta Method",
+"k": "teaching_week",
+"id": "0a1f11e662c5",
+"x": "dca24767ee39"
+},
+{
+"w": "12",
+"t": "Numerical Solutions لLinear : الأنظمةGauss – elimination",
+"k": "teaching_week",
+"id": "4339586a69d3",
+"x": "4225fd0c13b5"
+},
+{
+"w": "13",
+"t": "Numerical Solutions لLinear : الأنظمةGauss – Seidel",
+"k": "teaching_week",
+"id": "46be1c879b73",
+"x": "d0b02b1ffaef"
+},
+{
+"w": "14",
+"t": "Numerical Solutions لLinear : الأنظمةJacobi method",
+"k": "teaching_week",
+"id": "105483cadb96",
+"x": "5126aed73d1a"
+},
+{
+"w": "15",
+"t": "Term + الامتحانtutorial",
+"k": "teaching_week",
+"id": "579c99fb22b7",
+"x": "46855e5484e0"
+}
+]
+},
+{
+"name": "الهوائيات والانتشار",
+"nameEn": "",
+"code": "ANPR3204",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "18a3f548-87ff-5891-97f1-ba107a802763",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "125",
+"weeks": [
+{
+"w": "1",
+"t": ":مقدمة في الهوائيات والانتشار Course overview, objectives , وexpectations أساسيات المفاهيم",
+"k": "teaching_week",
+"id": "e56801955c15",
+"x": "922d34ff5f8d"
+},
+{
+"w": "2",
+"t": "Radiation patterns لthin wire الهوائيPrinciples ل الهوائي pattern وlobes, radiation intensity, directivity, gain ( two dimension وthree dimensions )",
+"k": "teaching_week",
+"id": "bd0a109176b5",
+"x": "2a90d1680b0a"
+}
+]
+},
+{
+"name": "شبكات الحاسوب II",
+"nameEn": "",
+"code": "CONE3206",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "f2657e64-c538-5667-bed7-c5b8a3021f3a",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "135",
+"weeks": [
+{
+"w": "1",
+"t": "شبكات الحاسوبs وInternet, Services Description , الشبكة Edge, handshaking protocol",
+"k": "teaching_week",
+"id": "538b770c98dd",
+"x": "6f4b4142f4a3"
+},
+{
+"w": "2",
+"t": "Access ,الشبكاتAccess في Enterprise ( وHome :) Ethernet وWi-Fi, Wide-Area الالسلكيAccess: 3G وLTE Protocol الطبقات وTheir Service ,النماذجlayered ,المعماريةEncapsulation",
+"k": "teaching_week",
+"id": "3a5731edef49",
+"x": "87c7d267c53a"
+},
+{
+"w": "3",
+"t": "الشبكةCore, Packet ,التحويل Store -و- Forward Transmission, Queuing Delays وPacket Loss, Circuit التحويل",
+"k": "teaching_week",
+"id": "3918c5d7c047",
+"x": "bda898944064"
+},
+{
+"w": "4",
+"t": "Multiplexing فيCircuit- Switched الشبكاتfrequency- division multiplexing )FDM( و time-division multiplexing ( TDM )",
+"k": "teaching_week",
+"id": "4df9897a271f",
+"x": "b545dc5590bc"
+},
+{
+"w": "5",
+"t": "Packet التحويلVersus Circuit ,التحويلDelay, Loss , و Throughput فيPacket- Switched ,الشبكاتDelay في Packet-Switched الشبكات",
+"k": "teaching_week",
+"id": "5e416d88047d",
+"x": "d9ca00df99be"
+},
+{
+"w": "6",
+"t": "Types لDelay , المعالجةDelay, Queuing Delay, Transmission Delay , الانتشار Delay, Queuing Delay و Packet Loss, Packet Loss, End-to-End Delay, Throughput في شبكات الحاسوبs",
+"k": "teaching_week",
+"id": "919e93cc4b24",
+"x": "a77be7bf5479"
+},
+{
+"w": "7",
+"t": "Midterm + Application - الطبقة ,البروتوكوالتround-trip time )RTT( RTT , HTTP Message Format , HTTP Request Message HTTP Response Message , Conditional GET وPOST mouthed",
+"k": "teaching_week",
+"id": "0502ae9ee946",
+"x": "5dc74cdef980"
+},
+{
+"w": "8",
+"t": "Transport Services Provided by Internet, TCP",
+"k": "teaching_week",
+"id": "fc5f5ff8f63e",
+"x": "b0244b536c2c"
+},
+{
+"w": "9",
+"t": "User-Server Interaction: Cookies , الويب وHTTP , الويب Caching , الويبServer , الويب Proxy, Bottleneck between institutional الشبكة وInternet",
+"k": "teaching_week",
+"id": "36382f7ca100",
+"x": "0989a97b6e27"
+},
+{
+"w": "10",
+"t": "مقدمة وTransport - الطبقة Services, Relationship Between Transport و الشبكة ,الطبقاتTCP Segment Structure, UDP Segment Structure, Principles ل Reliable البياناتTransfer, Reliable البياناتTransfer over Perfectly Reliable Channel: rdt1",
+"k": "teaching_week",
+"id": "f5fd232fa8c0",
+"x": "aa49e07cdc75"
+},
+{
+"w": "11",
+"t": "Relationship Between Transport ,و الشبكة الطبقات Connectionless Transport: UDP, Segment Structure, Principles لReliable البيانات Transfer, Building Reliable البياناتTransfer Protocol . Principles لCongestion Control",
+"k": "teaching_week",
+"id": "c3f7e1e18ee9",
+"x": "ce673257aceb"
+},
+{
+"w": "12",
+"t": "الشبكةService ,النماذجVirtual Circuit و البياناتgram ,الشبكات البياناتgram ,الشبكاتWhat’s Inside , الموجّهInternet Protocol )IP(: Forwarding و العنونة فيInternet ,البياناتgram Format, IP البياناتgram Fragmentation, IPv4 و IP6Addres",
+"k": "teaching_week",
+"id": "11f9a122822d",
+"x": "fb1529355530"
+},
+{
+"w": "13",
+"t": "Link :الطبقةLinks, Access الشبكات, وLANs, Services Provided by Link ,الطبقة Where Is Link الطبقة Implemented?, Ethernet,",
+"k": "teaching_week",
+"id": "11b5c2bc2838",
+"x": "fe700cc6ad09"
+},
+{
+"w": "14",
+"t": "الالسلكي وMobile ,الشبكات مقدمة 802.11 المعمارية, الالسلكيLinks و الشبكةCharacteristics, Code division multiple access )CDMA(, IEEE 802.11 Frame , 802.11 MAC Protocol",
+"k": "teaching_week",
+"id": "03372bc9e89f",
+"x": "d8c5b5a72760"
+},
+{
+"w": "15",
+"t": "الالسلكيLANs, Dealing مع Hidden Terminals: RTS و CTS , ,الخلوي الشبكة المعمارية2G: Voice Connections to Telephone ,الشبكةRadio Access ,الشبكةMobility :الإدارة Principles , التوجيهCalls to Mobile User, Handoffs في GSM",
+"k": "teaching_week",
+"id": "bad5cd685954",
+"x": "fa4e2ae6ab41"
+}
+]
+},
+{
+"name": "معالجة الإشارات الرقمية",
+"nameEn": "",
+"code": "DISP3202",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "37ceb292-8821-5813-969f-cc1d68f15ec3",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "120",
+"weeks": [
+{
+"w": "1",
+"t": "أساسي المفاهيم لDiscrete الإشارات والأنظمة- مقدمة",
+"k": "teaching_week",
+"id": "3f95b21b7949",
+"x": "7ee4b09e7770"
+},
+{
+"w": "2",
+"t": "أخذ العينات لcontinuous-time ,الإشارات: أخذ العينات النظرية Aliasing, Nyquist rate",
+"k": "teaching_week",
+"id": "107dec02c3ed",
+"x": "4aadcf4c499e"
+},
+{
+"w": "3",
+"t": "Discrete time signal types و operations on Discrete time الإشارات",
+"k": "teaching_week",
+"id": "770db410d915",
+"x": "86072dd67e4d"
+},
+{
+"w": "4",
+"t": "Discrete time system types و properties",
+"k": "teaching_week",
+"id": "74f62343263c",
+"x": "5e40b87f2f38"
+},
+{
+"w": "5",
+"t": "Discrete time System Impulse response التقييم",
+"k": "teaching_week",
+"id": "2d5a89169d75",
+"x": "2b584fb69562"
+},
+{
+"w": "6",
+"t": "Discrete time System convolution (Graphical method, Table method, mathematical method) 4",
+"k": "teaching_week",
+"id": "3356c272a7c3",
+"x": "be3fc2191585"
+},
+{
+"w": "7",
+"t": "Mid-term ,الامتحانDiscrete time System convolution",
+"k": "teaching_week",
+"id": "169356f4598e",
+"x": "014ad458a5b5"
+},
+{
+"w": "8",
+"t": "مقدمة فيDiscrete تحويل فورييه و its properties",
+"k": "teaching_week",
+"id": "43bf3782f0ad",
+"x": "2ef50d2707d5"
+},
+{
+"w": "9",
+"t": "Discrete Fourier series (DFS)",
+"k": "teaching_week",
+"id": "0d7415d80272",
+"x": "164640fb1a39"
+},
+{
+"w": "10",
+"t": "Fast ( تحويل فورييهFFT )",
+"k": "teaching_week",
+"id": "a204c0ecaed5",
+"x": "efaca3b42d5c"
+},
+{
+"w": "11",
+"t": "مقدمة في تحويلZ وits",
+"k": "teaching_week",
+"id": "448f37fa11b8",
+"x": "50fb5476eaf2"
+},
+{
+"w": "12",
+"t": "Digital FIR Filter التحليل و التصميم",
+"k": "teaching_week",
+"id": "2a423cc9df44",
+"x": "6db6979f2adb"
+},
+{
+"w": "13",
+"t": "Digital IIR Filter التحليل و التصميم- Butterworth Analog المرشحات",
+"k": "teaching_week",
+"id": "0d63c3984128",
+"x": "63a3514d01d0"
+},
+{
+"w": "14",
+"t": "Digital IIR Filter التحليل و التصميم- Chebychev Analog المرشحات",
+"k": "teaching_week",
+"id": "794e6d506de8",
+"x": "4b83e4462f67"
+},
+{
+"w": "15",
+"t": "Examples on Digital & Analog المرشحات",
+"k": "teaching_week",
+"id": "5c1a860bd367",
+"x": "6fbc5a9d5b0b"
+}
+]
+},
+{
+"name": "هندسة السيطرة",
+"nameEn": "",
+"code": "COEN3203",
+"stage": "3",
+"semester": "2",
+"system": "bologna",
+"oid": "0f749b46-ef38-5f05-8926-2ba28bd0c88e",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "122",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة وexamples ل أنظمة السيطرة",
+"k": "teaching_week",
+"id": "1e498a6af80c",
+"x": "6365cef6fe48"
+},
+{
+"w": "2",
+"t": "Closed-Loop Versus Open- Loop أنظمة السيطرة",
+"k": "teaching_week",
+"id": "1791b0faaa44",
+"x": "5d3f72e978ed"
+},
+{
+"w": "3",
+"t": "Mathematical Modeling & Transfer Function",
+"k": "teaching_week",
+"id": "02fe53a02084",
+"x": "94be671b0a15"
+},
+{
+"w": "4",
+"t": "Mathematical Modeling ل Electrical الأنظمة",
+"k": "teaching_week",
+"id": "318c9b9c02c7",
+"x": "4421a304d613"
+},
+{
+"w": "5",
+"t": "Mathematical Modeling ل Mechanical الأنظمة",
+"k": "teaching_week",
+"id": "230dfb88d99f",
+"x": "7548bed5bbe2"
+},
+{
+"w": "6",
+"t": "Block Diagram Reduction",
+"k": "teaching_week",
+"id": "b7544b19ac54",
+"x": "474f4dc5b7a9"
+},
+{
+"w": "7",
+"t": "Modeling فيState Space",
+"k": "teaching_week",
+"id": "9f3bb7c861a0",
+"x": "b8a29ce508cb"
+},
+{
+"w": "8",
+"t": "Mid - & الامتحانModeling في State Space",
+"k": "teaching_week",
+"id": "e52f6f46985a",
+"x": "83f4cff7cc43"
+},
+{
+"w": "9",
+"t": "Time Response لFirst-Order الأنظمة",
+"k": "teaching_week",
+"id": "61eced8501cb",
+"x": "7b7c5d796330"
+},
+{
+"w": "10",
+"t": "Time Response لSecond- Order الأنظمة",
+"k": "teaching_week",
+"id": "b0c395fc581d",
+"x": "1f3a54cb5631"
+},
+{
+"w": "11",
+"t": "Transient وSteady-State Response Analyses",
+"k": "teaching_week",
+"id": "9a3ca7efeaa2",
+"x": "4ce26ce54b22"
+},
+{
+"w": "12",
+"t": "Steady-State Errors",
+"k": "teaching_week",
+"id": "990375b1f535",
+"x": "908f433a9f5d"
+},
+{
+"w": "13",
+"t": "Routh’s الاستقراريةCriterion",
+"k": "teaching_week",
+"id": "343743ac4f92",
+"x": "0b2e87117fba"
+},
+{
+"w": "14",
+"t": "Root-Locus Plots",
+"k": "teaching_week",
+"id": "25e981bdf7fc",
+"x": "71ac94e5c4a8"
+},
+{
+"w": "15",
+"t": "Examples لRoot-Locus Plots",
+"k": "teaching_week",
+"id": "4c66833a3808",
+"x": "a8d23f4f6a05"
+}
+]
+},
+{
+"name": "الحوسبة الناعمة I",
+"nameEn": "",
+"code": "NE-411",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "f8cc9c04-b069-577b-8bf4-b553b302b629",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "138",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة في الحوسبة الناعمة",
+"k": "teaching_week",
+"id": "181c8ab38c95",
+"x": "35c3022593bf"
+},
+{
+"w": "2",
+"t": "Concept exploration ل الشبكات العصبية, الخوارزمية الجينية و المنطق الضبابي",
+"k": "teaching_week",
+"id": "1d197fcdb06e",
+"x": "ad4b64fb01ba"
+},
+{
+"w": "3",
+"t": "Biological وartificial neurons, classifications لartificial الشبكات العصبية",
+"k": "teaching_week",
+"id": "df1eae87351f",
+"x": "84659032932b"
+},
+{
+"w": "4",
+"t": "Types لNN Activation الدوال و Neuron response calculation",
+"k": "teaching_week",
+"id": "4cac417fc2e7",
+"x": "cdb23eceeada"
+},
+{
+"w": "5",
+"t": "NN Learning الخوارزميات و Decision Boundary",
+"k": "teaching_week",
+"id": "72b8656cb96d",
+"x": "9724e86dac06"
+},
+{
+"w": "6",
+"t": "Hebbian, Perceptron وDelta Learning Rules",
+"k": "teaching_week",
+"id": "6cec4eb6ab16",
+"x": "a06e90b97ded"
+},
+{
+"w": "7",
+"t": "Back الانتشارNN",
+"k": "teaching_week",
+"id": "92f06fe809ac",
+"x": "47f9923e243b"
+},
+{
+"w": "8",
+"t": "امتحان منتصف الفصل",
+"k": "teaching_week",
+"id": "69dca935961a",
+"x": "24c58d6e154a"
+},
+{
+"w": "9",
+"t": "Hopfield الشبكة",
+"k": "teaching_week",
+"id": "8b7337b501c5",
+"x": "c96f2b2bae4b"
+},
+{
+"w": "10",
+"t": "Bidirectional Associative",
+"k": "teaching_week",
+"id": "2be370835f19",
+"x": "de78f5ec45b3"
+},
+{
+"w": "11",
+"t": "Adaline Neural الشبكة",
+"k": "teaching_week",
+"id": "35dbe57cad5d",
+"x": "92e3943d3817"
+},
+{
+"w": "12",
+"t": "Kohonen الشبكة",
+"k": "teaching_week",
+"id": "c6c68b1b1d6b",
+"x": "29d41e8890dc"
+},
+{
+"w": "13",
+"t": "Self-organizing ,الشبكة Adaptive Resonance النظرية ( ART )",
+"k": "teaching_week",
+"id": "6441d3ae5123",
+"x": "400f8563bff0"
+},
+{
+"w": "14",
+"t": "Hybrid approaches ( الشبكات ,العصبية, المنطق الضبابي الخوارزمية الجينيةs sets )",
+"k": "teaching_week",
+"id": "45e3bcf81bef",
+"x": "df9524f6499c"
+},
+{
+"w": "15",
+"t": "Case Studies و التطبيقات",
+"k": "teaching_week",
+"id": "5a78b8b9c9ff",
+"x": "4b281c1ef83c"
+}
+]
+},
+{
+"name": "المعالجة المتوازية",
+"nameEn": "",
+"code": "NE-413",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "06d34842-8b09-533a-af4a-2cbd0e5dd4be",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "147",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة, المتوازيarchitectures",
+"k": "teaching_week",
+"id": "d2ade6441579",
+"x": "6bf4ce741802"
+},
+{
+"w": "2",
+"t": "المتوازيalgorithm التصميم",
+"k": "teaching_week",
+"id": "5962fcb2069d",
+"x": "cc0aaefaf02f"
+},
+{
+"w": "3",
+"t": "Shared الذاكرة البرمجة",
+"k": "teaching_week",
+"id": "acadf495810d",
+"x": "f7efef7f8764"
+},
+{
+"w": "4",
+"t": "Message passing البرمجة",
+"k": "teaching_week",
+"id": "9dbdb4af70f7",
+"x": "b1f47e061d2b"
+},
+{
+"w": "5",
+"t": "Combining MPI وOpenMP, Debugging MPI programs",
+"k": "teaching_week",
+"id": "490f65d8ba63",
+"x": "7ebf02e37f81"
+},
+{
+"w": "6",
+"t": "Floyd's algorithm",
+"k": "teaching_week",
+"id": "7ecb3d12751a",
+"x": "720658b192cd"
+},
+{
+"w": "7",
+"t": "الأداء التحليل",
+"k": "teaching_week",
+"id": "3fb55859272f",
+"x": "db2088ecc88b"
+},
+{
+"w": "8",
+"t": "امتحان منتصف الفصل",
+"k": "teaching_week",
+"id": "338aa5463cef",
+"x": "274b2aa3331a"
+},
+{
+"w": "9",
+"t": "Matrix-vector multiplication",
+"k": "teaching_week",
+"id": "d57a0f3886bc",
+"x": "9294cfc60b81"
+},
+{
+"w": "10",
+"t": "Matrix multiplication, Finite",
+"k": "teaching_week",
+"id": "9d39c3cc1802",
+"x": "0b322143c778"
+},
+{
+"w": "11",
+"t": "Sorting",
+"k": "teaching_week",
+"id": "d9522c8b6dcf",
+"x": "3cdb5c652f84"
+},
+{
+"w": "12",
+"t": "Combinatorial search,",
+"k": "teaching_week",
+"id": "1755de1c8dde",
+"x": "62fd2ce4115b"
+},
+{
+"w": "13",
+"t": "External الذاكرةsorting",
+"k": "teaching_week",
+"id": "a237d1262fe2",
+"x": "adac12819493"
+},
+{
+"w": "14",
+"t": "Heterogeneous architectures",
+"k": "teaching_week",
+"id": "e92b9f0d0526",
+"x": "ef1a8871c525"
+},
+{
+"w": "15",
+"t": "Load balancing",
+"k": "teaching_week",
+"id": "263ec555c52c",
+"x": "25166ade9e3e"
+}
+]
+},
+{
+"name": "برمجة الإنترنت",
+"nameEn": "",
+"code": "NE-412",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "33274adc-8c07-59b8-82d2-fbdd9942100c",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "144",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة فيHTML : مقدمة في برمجة ,الإنترنتHTML language, Description وrunning through IE, How to write codes فيHTML?, Headings, titles. body فيHTML language, background colors, pages وbreaks",
+"k": "teaching_week",
+"id": "76e7b3b99348",
+"x": "8155fc8dfa28"
+},
+{
+"w": "2",
+"t": "Lists & Tables فيHTML language : Ordered list و unordered list, creating table, table attributes وfeatures",
+"k": "teaching_week",
+"id": "42a2fcc8c63d",
+"x": "c95e481553ce"
+},
+{
+"w": "3",
+"t": ", الصور : الصورCombining paragraphs معtable و الصور",
+"k": "teaching_week",
+"id": "3e3d3335700b",
+"x": "ef63b173a357"
+},
+{
+"w": "4",
+"t": "Forms فيHTML I : Command buttons, Textboxes وtext areas, Checkboxes وradio buttons",
+"k": "teaching_week",
+"id": "7f7b91b57ebb",
+"x": "f756373ffeff"
+},
+{
+"w": "5",
+"t": "Forms فيHTML II : Select lists فيForms, combining Forms مع الصور وtables , مقدمة فيdynamic ,البرمجةclient side versus server side",
+"k": "teaching_week",
+"id": "3ddc526864dc",
+"x": "874c391d0171"
+},
+{
+"w": "6",
+"t": "Client-Side البرمجة وServer- Side : البرمجةClient-Side البرمجة وServer- Side ,البرمجة جافاScript, What is جافاScript, What جافاScript can do?, What جافاScript can't do?, Script Tag, Handling older browsers ,جافاScr",
+"k": "teaching_week",
+"id": "9fb17b28c68f",
+"x": "98a771d06761"
+},
+{
+"w": "7",
+"t": "Arithmetic Operators : Arithmetic operators, Comparison operators, Examples وsolutions Control Structures )if statement, if-",
+"k": "teaching_week",
+"id": "10d38bc6a0f5",
+"x": "4d0c920701f4"
+},
+{
+"w": "8",
+"t": "امتحان منتصف الفصل",
+"k": "teaching_week",
+"id": "f0018f67e2d0",
+"x": "68415847c9f3"
+},
+{
+"w": "9",
+"t": "Variable scope في جافاScript : Variable scope في جافاScript, Test-1 : جافاScript variables, loops وdecisions. Arrays, creating, assignment و accessing array ,البيانات Document object فيarrays, examples وsolutions",
+"k": "teaching_week",
+"id": "be49e6940f43",
+"x": "d65a9fca0a19"
+},
+{
+"w": "10",
+"t": "Window وDocument : الكائنات Window وDocument ,الكائنات window object, creating window, properties :و الطرائق window.status, window.alert, window.confirm, window.prompt location object, history object, document object ,",
+"k": "teaching_week",
+"id": "bf4ece0d95e6",
+"x": "0bdd9ccb3080"
+},
+{
+"w": "11",
+"t": "Forms وForm elements : Forms وForm elements, creating form, form properties, text object, button object, checkbox object, Radio object, Select object, Passing form البياناتto ,الدوال Submitting forms, Strings, Math وDate, Example",
+"k": "teaching_week",
+"id": "fb5e8c7f8713",
+"x": "6e113fe78cf2"
+},
+{
+"w": "12",
+"t": "الصور وdynamic HTML : الصور وdynamic HTML , الصورةobject, interchanging ,الصورprechaching ,الصور creating الصورةrollover, Examples وsolutions. String object ( فيdetail ,) Examples",
+"k": "teaching_week",
+"id": "695770d1cf43",
+"x": "60d9c624d9f2"
+},
+{
+"w": "13",
+"t": "events: event object, Event handler, Event properties, Window event-handler , الطبقة event handler, mouse event handler, other event handlers",
+"k": "teaching_week",
+"id": "582961c9603b",
+"x": "4a00f7b547c7"
+},
+{
+"w": "14",
+"t": "Global :الدوالGlobal الدوال و statements, etial)(, escape)(, isNaN)(, number)(, parsefloat)(, parseInt)(, string)(, unescape)(, unwatch)(, watch )(",
+"k": "teaching_week",
+"id": "65b699e4d995",
+"x": "73e174812a4d"
+},
+{
+"w": "15",
+"t": "البيانات- Entry :البيانات- Entry validation, isEmpty)(, isNumber)(, isInteger)(, isPOSInterger Test 3 : ,الصور Strings , وGlobal الدوالString : String object, Examples و solutions",
+"k": "teaching_week",
+"id": "0d79709485b8",
+"x": "e234631dcbc9"
+}
+]
+},
+{
+"name": "بروتوكوالت الشبكات",
+"nameEn": "",
+"code": "NE-415",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "c424b346-86f2-5f52-9055-22be8b312519",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "152",
+"weeks": [
+{
+"w": "1",
+"t": "الشبكة النماذج و الشبكة",
+"k": "teaching_week",
+"id": "8a7da0010856",
+"x": "db5bce52b4a1"
+},
+{
+"w": "2",
+"t": "التصميم و التحليل لLink Level البروتوكوالتProtocol Functionality, Layering و Framework )SP3(",
+"k": "teaching_week",
+"id": "9f9f303a08b1",
+"x": "35f8b638fd6d"
+},
+{
+"w": "3",
+"t": "LAN ,التصميمArchitectures و ( البروتوكوالت802 . xx ) LAN ,التنفيذEthernet التحويل",
+"k": "teaching_week",
+"id": "4b3643280c02",
+"x": "f623f3e212dc"
+},
+{
+"w": "4",
+"t": "Internet Protocol )IP( ,التصميم Internet العنونةIETF وInternet Standards Process",
+"k": "teaching_week",
+"id": "70a0501e04bd",
+"x": "b974e546b308"
+},
+{
+"w": "5",
+"t": "WAN البروتوكوالت و الشبكة المعماريةIP Protocol ,التنفيذ VLANs",
+"k": "teaching_week",
+"id": "dd2dfabd8486",
+"x": "0a27f8f3d147"
+},
+{
+"w": "6",
+"t": "Inter الشبكةing و التوجيه",
+"k": "teaching_week",
+"id": "56a9a3531287",
+"x": "cc4f46676e3a"
+},
+{
+"w": "7",
+"t": "Transport الطبقةProtocol التصميمTCP/UDP التحليل و التنفيذ",
+"k": "teaching_week",
+"id": "ce19b63b12e3",
+"x": "527214fd0c99"
+},
+{
+"w": "8",
+"t": "Application :البروتوكوالتEmail, FTP, Telnet وHTTP",
+"k": "teaching_week",
+"id": "25c5f20279bb",
+"x": "a43b18e95e6c"
+},
+{
+"w": "9",
+"t": "أمن الشبكات–I",
+"k": "teaching_week",
+"id": "e9d8f0f11d3b",
+"x": "2c0bdf26bd37"
+},
+{
+"w": "10",
+"t": "أمن الشبكات– II الالسلكي الشبكات",
+"k": "teaching_week",
+"id": "6e56209a311d",
+"x": "ee4f7d4700a3"
+},
+{
+"w": "11",
+"t": "Broadband الشبكة التصميم Issues Internet Backbone الشبكة المعمارية",
+"k": "teaching_week",
+"id": "e31d2dcb124e",
+"x": "595b0d87a10d"
+},
+{
+"w": "12",
+"t": "IP Telephony وInternet Video H.323 وSIP",
+"k": "teaching_week",
+"id": "4dc294567dda",
+"x": "28fa721fb6db"
+},
+{
+"w": "13",
+"t": "إدارة الشبكات الدوال و البروتوكوالت الشبكةQuality لService )QoS(",
+"k": "teaching_week",
+"id": "46eba1bc51ad",
+"x": "ade8375204c6"
+},
+{
+"w": "14",
+"t": "الشبكة النماذج و الشبكة Architectures, Protocol التصميمIssues, Transmission وMultiplexing",
+"k": "teaching_week",
+"id": "dda124e31697",
+"x": "9e929016b0d4"
+},
+{
+"w": "15",
+"t": "التصميم و التحليل لLink Level البروتوكوالتProtocol Functionality, Layering و Framework )SP3(",
+"k": "teaching_week",
+"id": "3d31b907e9e6",
+"x": "385fd784ff34"
+}
+]
+},
+{
+"name": "نظرية الطوابير والأنظمة",
+"nameEn": "",
+"code": "NE-416",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "f8d55c2b-df30-5dab-98f4-201b6f1f54fa",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "155",
+"weeks": [
+{
+"w": "1",
+"t": "مقدمة فيIP traffic, TCP/IP ,المعمارية النموذجAspect لIP modeling, Quality لService",
+"k": "teaching_week",
+"id": "d0d5a4c4ef2c",
+"x": "ca4723683ead"
+},
+{
+"w": "2",
+"t": "Classical Traffic النظرية– I Kendall notations, Kolmogorov Equation, transition process , ماركوف system M/M/n",
+"k": "teaching_week",
+"id": "78c51bcef61d",
+"x": "9ccce900b5f9"
+},
+{
+"w": "3",
+"t": "Classical Traffic النظرية– II Transition process , ماركوف system M/M/n",
+"k": "teaching_week",
+"id": "e2da2dc8c6b2",
+"x": "b654549e5528"
+},
+{
+"w": "4",
+"t": "Special traffic ,النماذجLoss system M/M / ∞",
+"k": "teaching_week",
+"id": "bbc6445e0c33",
+"x": "ec961749d0db"
+},
+{
+"w": "5",
+"t": "Renetial العمليات",
+"k": "teaching_week",
+"id": "806c8b61e664",
+"x": "1332aaf70c5b"
+},
+{
+"w": "6",
+"t": "General Poisson Arritial و Serving الأنظمةM/G/n",
+"k": "teaching_week",
+"id": "08bb7d70aec2",
+"x": "d406abed0512"
+},
+{
+"w": "7",
+"t": "General Serving الأنظمة GI/G/n",
+"k": "teaching_week",
+"id": "5b1b78bf7e9e",
+"x": "ed84f4e3367a"
+},
+{
+"w": "8",
+"t": ",الشبكة النماذجJackson’s ,الشبكة Riemann Solvers",
+"k": "teaching_week",
+"id": "07d018d157d6",
+"x": "0a0d61debdbe"
+},
+{
+"w": "9",
+"t": "Mathematical Modeling لIP- based Traffic, Scale-free Traffic Observation, Self- Similar ,العمليات",
+"k": "teaching_week",
+"id": "b4f6a14c7d3b",
+"x": "8fe29902641b"
+},
+{
+"w": "10",
+"t": "النماذج ألجلTime Sensitive Traffic",
+"k": "teaching_week",
+"id": "bdf99de91082",
+"x": "fe3a4333712f"
+},
+{
+"w": "11",
+"t": "Fractional Levy Motion في IP-based الشبكةTraffic",
+"k": "teaching_week",
+"id": "0c4a50a9ebee",
+"x": "0493daaab635"
+},
+{
+"w": "12",
+"t": "الأداء لIP: Waiting الطوابير و Optimization - I",
+"k": "teaching_week",
+"id": "84b0d4e95da8",
+"x": "275858e57404"
+},
+{
+"w": "13",
+"t": "Classical Traffic النظرية– I Kendall notations, Kolmogorov Equation, transition process , ماركوف system M/M/n",
+"k": "teaching_week",
+"id": "40476081bb27",
+"x": "aab97db083fe"
+},
+{
+"w": "14",
+"t": "Queuing فيMultifractal Traffic – I",
+"k": "teaching_week",
+"id": "627821461365",
+"x": "9c9c7d31dcd5"
+},
+{
+"w": "15",
+"t": "Queuing فيMultifractal Traffic - II",
+"k": "teaching_week",
+"id": "75e69a4586ed",
+"x": "a1afa65a7b75"
+}
+]
+},
+{
+"name": "نظرية المعلومات والترميز",
+"nameEn": "",
+"code": "NE-414",
+"stage": "4",
+"semester": "1",
+"system": "semester",
+"oid": "cbfd6e42-69c1-5787-88b8-57e0ced215de",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "149",
+"weeks": [
+{
+"w": "1",
+"t": "Random variables: discrete و",
+"k": "teaching_week",
+"id": "a54df982bafa",
+"x": "f693e73eca74"
+},
+{
+"w": "2",
+"t": "سعة القناةe امتحان منتصف الفصل",
+"k": "teaching_week",
+"id": "3c5088286c7c",
+"x": "9865d3b77896"
+},
+{
+"w": "3",
+"t": "3 Shannon code, Shannon fano code وHuffman code",
+"k": "teaching_week",
+"id": "64ca2b6ec6f3",
+"x": "7ebc515d0e83"
+}
+]
+},
+{
+"name": "أمن الشبكات",
+"nameEn": "",
+"code": "NE-424",
+"stage": "4",
+"semester": "2",
+"system": "semester",
+"oid": "132d83a1-9bf6-56a0-9c0c-4617c8e6bbbb",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "169",
+"weeks": [
+{
+"w": "1",
+"t": ":مقدمةcomputer الأمن, أمن ,الشبكاتinternet ,الأمنOSI الأمن المعمارية, الأمنattacks , الأمنServices, Mechanisms , النموذج ألجل أمن الشبكات",
+"k": "teaching_week",
+"id": "4b505e871fc9",
+"x": "94a26bbd6b7b"
+},
+{
+"w": "2",
+"t": ",المصادقة التطبيقاتKerberos, Kerberos Realms, X.509 المصادقةService, X.509 Certificates",
+"k": "teaching_week",
+"id": "d4ee0538e62b",
+"x": "b56a07bd1697"
+},
+{
+"w": "3",
+"t": "public key infrastructure, CA Hierarchy, Certificate Revocation, Certificate Extensions",
+"k": "teaching_week",
+"id": "c6f19d850c38",
+"x": "e0b50262adcf"
+},
+{
+"w": "4",
+"t": "Electronic Mail ,الأمنPretty Good Privacy )PGP(, PGP Operation , وCompression ,",
+"k": "teaching_week",
+"id": "f7e5f0cba26f",
+"x": "807dac41ddee"
+},
+{
+"w": "5",
+"t": "PGP Session Keys, PGP Key Rings, S/MIME ( Secure/Multipurpose Internet Mail Extensions(, S/MIME Certificate ,المعالجة Certificate Authorities",
+"k": "teaching_week",
+"id": "5e46aa06f05a",
+"x": "a23a2f9ebc4c"
+},
+{
+"w": "6",
+"t": "IP ,الأمنIPSec, IPSec المعمارية, المصادقةHeader )AH(, Encapsulating الأمن Payload )ESP(",
+"k": "teaching_week",
+"id": "1e81ab578a4f",
+"x": "d7067c58a5e6"
+},
+{
+"w": "7",
+"t": "combining الأمنassociations, Key ,الإدارةOakley, ISAKMP ,",
+"k": "teaching_week",
+"id": "24a8b5c63b3c",
+"x": "e08951958c0a"
+},
+{
+"w": "8",
+"t": "امتحان منتصف الفصل",
+"k": "teaching_week",
+"id": "6492076a2cf5",
+"x": "c202f72e87d4"
+},
+{
+"w": "9",
+"t": ",الويب الأمنSSL ,المعماريةSSL Record Protocol, SSL Handshake Protocol, TLS",
+"k": "teaching_week",
+"id": "fd19b34d3fc2",
+"x": "4f77eada35f1"
+},
+{
+"w": "10",
+"t": "Intrusion, intrusion ,التقنيات intrusion detection, rule based intrusion detection, distributed intrusion detection",
+"k": "teaching_week",
+"id": "5108a6d0173f",
+"x": "84c6fd69d39d"
+},
+{
+"w": "11",
+"t": "password ,الإدارةhoney pots, managing passwords",
+"k": "teaching_week",
+"id": "890ff477bc2c",
+"x": "ff84b3846599"
+},
+{
+"w": "12",
+"t": "Malicious software, types, structure,",
+"k": "teaching_week",
+"id": "50175b069c2d",
+"x": "310f98754ded"
+},
+{
+"w": "13",
+"t": "E-mail viruses, virus countermeasures, antivirus technology, denial لservice",
+"k": "teaching_week",
+"id": "f65bd03fe5b4",
+"x": "c260d0ea1a0d"
+},
+{
+"w": "14",
+"t": "Firewall , التصميمprinciples, packet ,المرشحاتstateful packet ,المرشحاتgateway, proxy, bastion host , ,التهيئة trusted الأنظمة",
+"k": "teaching_week",
+"id": "f33cc69a4828",
+"x": "1e945aaa6a16"
+},
+{
+"w": "15",
+"t": "Reference ,النموذجIT الأمن evaluating",
+"k": "teaching_week",
+"id": "1136c0147abf",
+"x": "589625e8cf53"
+}
+]
+},
+{
+"name": "إدارة الشبكات",
+"nameEn": "",
+"code": "NE-425",
+"stage": "4",
+"semester": "2",
+"system": "semester",
+"oid": "917cd72b-33d3-5d11-826a-cfbae3c89030",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "172",
+"weeks": [
+{
+"w": "1",
+"t": ",مقدمة : مقدمة في إدارة الشبكات Documenting & ,الشبكة",
+"k": "teaching_week",
+"id": "2d3c4577db9c",
+"x": "7fedc55cfcf5"
+},
+{
+"w": "2",
+"t": "Active Directory 1: Creating New Users, Setting Users Properties, resetting User Passwords, Enabling & Disabling User accounts",
+"k": "teaching_week",
+"id": "43779f86f118",
+"x": "6c0101f7f013"
+},
+{
+"w": "3",
+"t": "Active Directory 2 : Deleting Users, Working معGroups, Creating Logon Script",
+"k": "teaching_week",
+"id": "5b3076112301",
+"x": "944024416734"
+},
+{
+"w": "4",
+"t": "الشبكةStorage : Permissions, Shares, & File server role",
+"k": "teaching_week",
+"id": "c1c04464ac26",
+"x": "534535c6c7ba"
+},
+{
+"w": "5",
+"t": "الشبكةStorage : Bottleneck definition, Common الشبكة Bottlenecks, Tuning الشبكة ألجلmost Compulsive way",
+"k": "teaching_week",
+"id": "a44ce18ad66c",
+"x": "aef31b2caafc"
+},
+{
+"w": "6",
+"t": "الشبكة الأداء المراقبة : المراقبة الشبكة ,الأداءCreating الأداءlogs & , الأداءtips",
+"k": "teaching_week",
+"id": "b2ad73ab1bad",
+"x": "26a41d96eb6e"
+},
+{
+"w": "7",
+"t": "Solving الشبكةProblems : الشبكةConnection checking, error messages, & event logging",
+"k": "teaching_week",
+"id": "25d990c75f28",
+"x": "abed8e99429e"
+},
+{
+"w": "8",
+"t": "امتحان منتصف الفصل",
+"k": "teaching_week",
+"id": "15fbf1b2da89",
+"x": "c098de5c4c08"
+},
+{
+"w": "9",
+"t": "البياناتBackup 1 : البيانات Backup, Tapes & tape drives, Backup Software, & Types لBackup . البيانات Backup 1: Local & الشبكة Backups, Backup الأمن",
+"k": "teaching_week",
+"id": "a851db88e958",
+"x": "9052878c681d"
+},
+{
+"w": "10",
+"t": "Securing الشبكة : الأمن Approaches, Physical ,الأمن Securing User accounts",
+"k": "teaching_week",
+"id": "1a4c47788dcd",
+"x": "13ac9c62e23b"
+},
+{
+"w": "11",
+"t": "الشبكةHardening I : Firewall types, Built فيfirewall فيOS , & Virus Protection",
+"k": "teaching_week",
+"id": "7ee563f3c58d",
+"x": "6f2dcab1c29f"
+},
+{
+"w": "12",
+"t": "الشبكةHardening II : Virus Protection",
+"k": "teaching_week",
+"id": "3c3b369df44f",
+"x": "56e3c242d510"
+},
+{
+"w": "13",
+"t": "الشبكةMistakes : Important الملفاتdeletion, Safe Server Backup , الالسلكيAP",
+"k": "teaching_week",
+"id": "5d1064d7e5a5",
+"x": "e788d62554e3"
+},
+{
+"w": "14",
+"t": "الشبكةing : مع لينكسLinus Distributions, installation, GNOME, User Accounts ,الإدارةUser التهيئة",
+"k": "teaching_week",
+"id": "fc69cc9804b3",
+"x": "f4ed4020ce72"
+},
+{
+"w": "15",
+"t": "الشبكةing معMAC : Macintosh ,الشبكة",
+"k": "teaching_week",
+"id": "3a4f6074505a",
+"x": "e3aa47924e5b"
+}
+]
+},
+{
+"name": "الاتصالات المتنقلة",
+"nameEn": "",
+"code": "NE-422",
+"stage": "4",
+"semester": "2",
+"system": "semester",
+"oid": "7fa71500-9a08-5507-96b6-e7509fc39cd6",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "162",
+"weeks": [
+{
+"w": "1",
+"t": "Analog الاتصالات الأنظمة– المراجعة",
+"k": "teaching_week",
+"id": "50f52007b077",
+"x": "a848689c3d42"
+},
+{
+"w": "2",
+"t": "الاتصالات الرقمية الأنظمة– المراجعة",
+"k": "teaching_week",
+"id": "d8762fa7c0aa",
+"x": "9c4f6687b1c0"
+},
+{
+"w": "3",
+"t": "الالسلكيTransmission : الإشارات و الهوائيs types",
+"k": "teaching_week",
+"id": "061779cd3a91",
+"x": "8fc12a898797"
+},
+{
+"w": "4",
+"t": "الالسلكيTransmission : الإشارات الانتشار وmultiplexing التقنيات",
+"k": "teaching_week",
+"id": "f67f74bbdfc5",
+"x": "4c78c9fd4558"
+},
+{
+"w": "5",
+"t": "الخلوي الأنظمة",
+"k": "teaching_week",
+"id": "429c0c829079",
+"x": "130f8dc35490"
+},
+{
+"w": "6",
+"t": "Types وcharacteristics ل الخلوي الأنظمةhandoff",
+"k": "teaching_week",
+"id": "21e21f63d24a",
+"x": "6bbd0ec8152c"
+},
+{
+"w": "7",
+"t": "الخلوي الالسلكي الشبكات",
+"k": "teaching_week",
+"id": "a403ebb75c4f",
+"x": "cb68a7cec52e"
+},
+{
+"w": "8",
+"t": "امتحان منتصف الفصل",
+"k": "teaching_week",
+"id": "0618103f5d25",
+"x": "f09b61a3724b"
+},
+{
+"w": "9",
+"t": "GSM - ( المعمارية2G )",
+"k": "teaching_week",
+"id": "3cd51792abad",
+"x": "6aced3f751ea"
+},
+{
+"w": "10",
+"t": "Mobility الإدارة وhandover",
+"k": "teaching_week",
+"id": "24fe1d1fe439",
+"x": "9b6648e6ec27"
+},
+{
+"w": "11",
+"t": "GSM وSMS",
+"k": "teaching_week",
+"id": "352eccb808e2",
+"x": "4586cb672cfd"
+},
+{
+"w": "12",
+"t": "VoIP service ألجلMobile الشبكات",
+"k": "teaching_week",
+"id": "0dee4756a65a",
+"x": "9c82b23c22d0"
+},
+{
+"w": "13",
+"t": "GPRS )2.5G( المعمارية و procedures",
+"k": "teaching_week",
+"id": "db19ab99fdc5",
+"x": "bfae2ebb6a13"
+},
+{
+"w": "14",
+"t": "UMTS )3G( system المعمارية و UMTS radio",
+"k": "teaching_week",
+"id": "2e48bbae73bf",
+"x": "2326f5ed5a90"
+},
+{
+"w": "15",
+"t": "UTRA ( الشبكةUTRAN )",
+"k": "teaching_week",
+"id": "115102897651",
+"x": "c727a10002a5"
+}
+]
+},
+{
+"name": "الحوسبة الناعمة II",
+"nameEn": "",
+"code": "NE-421",
+"stage": "4",
+"semester": "2",
+"system": "semester",
+"oid": "c65a7704-a648-5393-a691-d8cab7ad30e1",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "159",
+"weeks": [
+{
+"w": "1",
+"t": "الحوسبة الناعمةCore Components – المراجعة",
+"k": "teaching_week",
+"id": "9344e70138fb",
+"x": "a77d75c00790"
+},
+{
+"w": "2",
+"t": "الخوارزمية الجينيةs )GA( concept وalgorithm",
+"k": "teaching_week",
+"id": "e7906c5bba43",
+"x": "680587e1ce6f"
+},
+{
+"w": "3",
+"t": "Chromosome en الترميز و selection التقنيات",
+"k": "teaching_week",
+"id": "683632a21cd8",
+"x": "1a55662e1b30"
+},
+{
+"w": "4",
+"t": "GA operators وtheir types",
+"k": "teaching_week",
+"id": "e47411b133f7",
+"x": "74958972c25a"
+},
+{
+"w": "5",
+"t": "Applied Examples باستخدامGA",
+"k": "teaching_week",
+"id": "47c15f5883e0",
+"x": "e70bac472bf9"
+},
+{
+"w": "6",
+"t": "Genetic البرمجة",
+"k": "teaching_week",
+"id": "de1c27c24032",
+"x": "d147b1def3e1"
+},
+{
+"w": "7",
+"t": "المفاهيم ل المنطق الضبابي",
+"k": "teaching_week",
+"id": "f249937e1591",
+"x": "a2b0a8cd8115"
+},
+{
+"w": "8",
+"t": "امتحان منتصف الفصل",
+"k": "teaching_week",
+"id": "42fed4622f71",
+"x": "32155c59c808"
+},
+{
+"w": "9",
+"t": "أساسياتelements لfuzzy system",
+"k": "teaching_week",
+"id": "6633ad487f97",
+"x": "4c9b3c113a3b"
+},
+{
+"w": "10",
+"t": "Universe لdiscourse , وcrisp",
+"k": "teaching_week",
+"id": "7b837e0bb1cb",
+"x": "eb6d63c1e273"
+},
+{
+"w": "11",
+"t": "Types لfuzzy membership الدوال",
+"k": "teaching_week",
+"id": "07e46178abef",
+"x": "084d22d1e100"
+},
+{
+"w": "12",
+"t": "Fuzzy Relations",
+"k": "teaching_week",
+"id": "08ae60b1b687",
+"x": "f2753a0eb6bf"
+},
+{
+"w": "13",
+"t": "Fuzzy Projections و decompOSItions",
+"k": "teaching_week",
+"id": "f0782bc2d708",
+"x": "791c2b49caeb"
+},
+{
+"w": "14",
+"t": "Fuzzy Rules وAlgorithm",
+"k": "teaching_week",
+"id": "c351400a2b39",
+"x": "759c2db9142e"
+},
+{
+"w": "15",
+"t": "Case studies و التطبيقات",
+"k": "teaching_week",
+"id": "6db8384b5a3c",
+"x": "6c92efdb2fcb"
+}
+]
+},
+{
+"name": "شبكات المستشعرات الالسلكية",
+"nameEn": "",
+"code": "NE-423",
+"stage": "4",
+"semester": "2",
+"system": "semester",
+"oid": "634e5acb-2d31-5a2e-8ced-c6d4a2ef54da",
+"period": "",
+"source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/09/%D8%AF%D9%84%D9%8A%D9%84_%D9%88%D8%B5%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A_%D9%82%D8%B3%D9%85_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_2025_2026_%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9.pdf",
+"page": "165",
+"weeks": [
+{
+"w": "1",
+"t": ": مقدمةWSN و التطبيقات",
+"k": "teaching_week",
+"id": "1ace7732b36c",
+"x": "46732e7011f8"
+},
+{
+"w": "2",
+"t": "FireFly platform, LAB",
+"k": "teaching_week",
+"id": "87c5661dabc7",
+"x": "ae45e7639283"
+},
+{
+"w": "3",
+"t": "المستشعرPlatforms وTools",
+"k": "teaching_week",
+"id": "9089f384dd12",
+"x": "48a9a9c85778"
+},
+{
+"w": "4",
+"t": ",المستشعراتphysical الطبقة1 LAB",
+"k": "teaching_week",
+"id": "a358d6f10650",
+"x": "788e915c3900"
+},
+{
+"w": "5",
+"t": "Physical الطبقة- 2 , Medium التحكم بالوصول",
+"k": "teaching_week",
+"id": "a4437a8942eb",
+"x": "b23f26f0f79f"
+},
+{
+"w": "6",
+"t": ",التوجيهClock Synchronization",
+"k": "teaching_week",
+"id": "91f954909151",
+"x": "07a4d3aaaecd"
+},
+{
+"w": "7",
+"t": "Power الإدارة, المستشعر أنظمة التشغيل",
+"k": "teaching_week",
+"id": "d3f4386fea2d",
+"x": "a54184db794e"
+},
+{
+"w": "8",
+"t": "امتحان منتصف الفصل",
+"k": "teaching_week",
+"id": "c2b7f98d5250",
+"x": "f57825a9b723"
+},
+{
+"w": "9",
+"t": "الأمن",
+"k": "teaching_week",
+"id": "00bc17684a9e",
+"x": "e70818acca23"
+},
+{
+"w": "10",
+"t": "Topology Control",
+"k": "teaching_week",
+"id": "d6c63b2ef71c",
+"x": "d1d2f3ca4f62"
+},
+{
+"w": "11",
+"t": "البرمجةabstractions",
+"k": "teaching_week",
+"id": "db550a273058",
+"x": "5acd28b6914a"
+},
+{
+"w": "12",
+"t": "البياناتDissemination",
+"k": "teaching_week",
+"id": "c18b8f306f1a",
+"x": "f21c6ccbeff6"
+},
+{
+"w": "13",
+"t": "Storage",
+"k": "teaching_week",
+"id": "2785682e4153",
+"x": "cad481d2afcf"
+},
+{
+"w": "14",
+"t": "Mobility وDistributed Control",
+"k": "teaching_week",
+"id": "bb45bc891733",
+"x": "ea04068c2e25"
+},
+{
+"w": "15",
+"t": "المستشعر الشبكةSimulation",
+"k": "teaching_week",
+"id": "b383074b82a9",
+"x": "c0a4593adf24"
+}
+]
+}
+]
+}
