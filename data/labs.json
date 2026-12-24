@@ -1,0 +1,19 @@
+{"fields":[["elec","الكهرباء والإلكترونيات"],["phys","الفيزياء والمواد"],["chem","الكيمياء والكيمياء الحياتية"],["bio","الأحياء والمجهريات"],["civil","التربة والمدنية"],["comp","الحاسوب والإشارات"]],
+"labs":[
+{"id":"ohm","f":"elec","t":"قانون أوم وقياس مقاومة مجهولة","d":"غيّر الجهد واقرأ التيار وارسم العلاقة، ثم احسب المقاومة من الميل.","min":10,"c":["elec-fund-dc:0","elec-fund-dc:1","general-physics:8","instrumentation-measurement:7"]},
+{"id":"diode","f":"elec","t":"منحنى خواص الثنائي","d":"ارسم التيار مقابل الجهد في الانحياز الأمامي، واعرف نوع الثنائي من جهد الركبة.","min":10,"c":["electronics-fundamentals:1","electronics-fundamentals:2","engineering-workshops:3","engineering-physics:6"]},
+{"id":"rc","f":"elec","t":"شحن المتسعة وثابت الزمن","d":"تتبّع جهد متسعة مجهولة أثناء الشحن، واحسب سعتها من ثابت الزمن.","min":10,"c":["engineering-workshops:3","communication-fundamentals:6","control-fundamentals:7","control-fundamentals:2"]},
+{"id":"logic","f":"elec","t":"البوابات المنطقية وكشف بوابة مجهولة","d":"بدّل المدخلين وراقب المصباح، ثم استنتج البوابة من جدول سلوكها.","min":8,"c":["digital-logic:3","digital-logic:4","digital-logic:6"]},
+{"id":"pendulum","f":"phys","t":"البندول البسيط على كوكب مجهول","d":"قس زمن عشر ذبذبات لأطوال مختلفة، واحسب تعجيل الجاذبية.","min":12,"c":["general-physics:2","general-physics:1"]},
+{"id":"tensile","f":"phys","t":"فحص الشد ومعامل المرونة","d":"حمّل عينة معدنية تدريجيًّا، وارسم الإجهاد مقابل الانفعال، واعرف المعدن.","min":12,"c":["strength-of-materials:1","building-materials:3","general-physics:6"]},
+{"id":"titration","f":"chem","t":"معايرة حامض قوي بقاعدة قوية","d":"أضف القاعدة قطرة بعد قطرة حتى يتغير لون الدليل، واحسب تركيز الحامض.","min":12,"c":["medical-chemistry-lab:3","medical-chemistry-lab:4","medical-chemistry-lab:5","env-chemistry:0","env-chemistry:3"]},
+{"id":"beer","f":"chem","t":"المطياف الضوئي ومنحنى المعايرة","d":"قس امتصاص محاليل قياسية، وارسم المنحنى، وعيّن تركيز عينة مجهولة.","min":12,"c":["clinical-chem-instruments:1","medical-lab-instruments","clinical-biochemistry:0","env-chemistry:1"]},
+{"id":"enzyme","f":"chem","t":"حركية الإنزيم وثابت ميكايليس","d":"غيّر تركيز المادة الأساس وقس السرعة الابتدائية، وعيّن Vmax وKm.","min":12,"c":["clinical-enzymology:0","clinical-enzymology:1","clinical-chem-instruments:6"]},
+{"id":"onion","f":"bio","t":"المجهر الضوئي وخلايا بشرة البصل","d":"مختبر ثلاثي الأبعاد: حضّر الشريحة، واضبط المجهر، وشاهد الخلايا وقسها.","min":25,"c":["medical-biology:0","medical-biology:2","plant-botany-anatomy:0","plant-botany-anatomy:1","histology:0"],"x3d":1},
+{"id":"gram","f":"bio","t":"صبغة غرام","d":"رتّب الكواشف، واضبط زمن إزالة اللون، ثم اقرأ الشريحة تحت العدسة الزيتية.","min":10,"c":["medical-bacteriology:0","medical-bacteriology:5","medical-bacteriology:7","medical-bacteriology:8","env-microbiology:0"]},
+{"id":"count","f":"bio","t":"عدّ كريات الدم البيضاء","d":"عدّ الخلايا في مربعات شريحة العد بقاعدة الحدود، واحسب العدد في الميكرولتر.","min":10,"c":["hematology:4","hematology:1"]},
+{"id":"osmosis","f":"bio","t":"الأسموزية في أنسجة البطاطا","d":"انقع قطع البطاطا في تراكيز من السكروز، وعيّن التركيز المتعادل مع خلاياها.","min":12,"c":["medical-biology:2","plant-botany-anatomy:1","clinical-chem-instruments:5"]},
+{"id":"liquid","f":"civil","t":"حد السيولة بجهاز كاساغراند","d":"غيّر المحتوى المائي وعدّ الضربات، واقرأ حد السيولة عند 25 ضربة.","min":12,"c":["soil-mechanics:3","soil-science-principles:1"]},
+{"id":"sampling","f":"comp","t":"أخذ العينات والتعرّج","d":"غيّر تردد العينات وشاهد التردد الزائف، واكتشف التردد الحقيقي للإشارة.","min":10,"c":["signals-systems:4","digital-systems:9"]},
+{"id":"perceptron","f":"comp","t":"خلية عصبية تفصل النقاط","d":"اضبط الأوزان والانحياز حتى يفصل الخط بين الصنفين، ثم جرّب XOR.","min":10,"c":["ai-soft-computing:0","ai-soft-computing:1"]}
+]}

@@ -1,13 +1,12 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798143039';
-import { initShell, settingsView } from './shell.js?v=1798143039';
-import { upgradeIcons, icon, art } from './icons.js?v=1798143039';
-import { cardLight, knowledgeField, counters, knowledgeMap, heroArt } from './visual.js?v=1798143039';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798143039';
-import * as ret from './retrieval.js?v=1798143039';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798143039';
-import { initNational, nationalRoute } from './national.js?v=1798143039';
-import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames } from './learn.js?v=1798143039';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798145087';
+import { initShell, settingsView } from './shell.js?v=1798145087';
+import { upgradeIcons, icon, iconName } from './icons.js?v=1798145087';
+import { counters, enter } from './visual.js?v=1798145087';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798145087';
+import * as ret from './retrieval.js?v=1798145087';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798145087';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798145087';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -140,84 +139,68 @@ function view(html, navKey, title) {
   document.body.classList.remove('reading');
   app.innerHTML = html;
   // حركة دخول قصيرة عند الانتقال بين الأقسام فقط؛ التنقل داخل القسم نفسه (مفردة إلى مفردة) فوري
+  upgradeIcons(app); window.scrollTo(0, 0);
   const sec = (location.hash.split('/')[1] || '').split('?')[0];
-  if (sec !== view.sec) { app.classList.remove('pin'); void app.offsetWidth; app.classList.add('pin'); view.sec = sec; }
-  upgradeIcons(app); cardLight(app);
+  if (view.sec !== undefined && sec !== view.sec) enter(app); view.sec = sec;
   setActive(navKey);
   document.title = title ? `${title} — المعيد` : 'المعيد — رفيق الطالب الجامعي';
-  window.scrollTo(0, 0);
 }
 
-// الواجهة الأولى: البطل مرسوم مسبقًا في index.html؛ نُبقيه ونحدّث أجزاءه فقط حتى لا يُعاد رسم أكبر عنصر في الصفحة
-function viewKeepHero(heroHtml, restHtml, navKey) {
-  const h0 = document.getElementById('hero0');
-  if (!h0 || h0.parentNode !== app) return false;
-  const tmp = document.createElement('div'); tmp.innerHTML = heroHtml; const h1 = tmp.firstElementChild;
-  ['.cta', '.hstats', '.sync-note'].forEach(sel => { const a = h0.querySelector(sel), b = h1.querySelector(sel); if (a && b) a.replaceWith(b); });
-  const who = h1.querySelector('.who'); if (who) h0.querySelector('.cta').after(who);
-  h0.removeAttribute('id');
-  [...app.children].forEach(n => { if (n !== h0) n.remove(); });
-  h0.insertAdjacentHTML('afterend', restHtml);
-  setActive(navKey); document.title = 'المعيد — رفيق الطالب الجامعي';
-  upgradeIcons(app); cardLight(app);
-  return true;
+// الرئيسة: التحية والبحث مرسومان مسبقًا في index.html، فيظهران قبل وصول أي بيانات ولا يُعاد رسمهما
+const HELLO = () => `<section class="hello" id="hello0"><p>أهلًا بك في المُعيد</p><h1>ماذا ستتعلم اليوم؟</h1><form class="find" role="search" data-find><input name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="ابحث عن محاضرة أو تخصص…" aria-label="ابحث في المعيد"><button aria-label="بحث">${icon('search')}</button><div class="sugg" hidden></div></form></section>`;
+function viewHome(rest) {
+  if ((location.hash.slice(1) || '/') !== '/') return false;
+  const h0 = document.getElementById('hello0');
+  if (h0 && h0.parentNode === app) { [...app.children].forEach(n => { if (n !== h0) n.remove(); }); h0.insertAdjacentHTML('afterend', rest); setActive('home'); document.title = 'المعيد — رفيق الطالب الجامعي'; upgradeIcons(app); view.sec = ''; document.body.classList.remove('reading'); }
+  else view(HELLO() + rest, 'home');
+  bindFind(app); return true;
+}
+/* ---------- البحث الموحد: الكتب ومحاضراتها، والجامعات والتخصصات، والمصطلحات، والتجارب، والتعليمات ---------- */
+const catalog = () => load('data/catalog.json');
+async function findAll(q, lim = 5) {
+  const n = anorm(q.trim()); if (n.length < 2) return null; const has = t => anorm(t).includes(n);
+  const [C, X, G, L, gd] = await Promise.all([catalog(), dirIdx(), glossary(), load('data/labs.json'), guides()]); const d = dirSearch(X, q);
+  const lec = C.courses.flatMap(c => c.L.map((t, i) => [c, t, i]).filter(x => has(x[1]))); const st = a => a.sort((x, y) => anorm(y.t).startsWith(n) - anorm(x.t).startsWith(n));
+  return [['الكتب', 'library', st(C.courses.filter(c => has(c.t)).map(c => ({ t: c.t, s: `${cnt(c.L.length, ['فصل واحد', 'فصلان', 'فصول', 'فصلًا'])}`, h: `#/book/${c.id}` })))],
+    ['المحاضرات', 'curriculum', st(lec.map(([c, t, i]) => ({ t, s: c.t, h: `#/book/${c.id}?l=${i}` })))],
+    ['التخصصات', 'directory', st((d?.sps || []).map(x => ({ t: x.name, s: x.places.length ? cnt(x.places.length, W_PLACE) + ' تدرّسه' : '', h: spHref(x.key) })))],
+    ['الجامعات', 'directory', st((d?.unis || []).map(u => ({ t: u.name, s: [u.kind, u.gov].filter(Boolean).join(' · '), h: '#/u/' + u.id })))],
+    ['الكليات', 'directory', (d?.cols || []).map(({ u, c }) => ({ t: c.name, s: u.name, h: '#/u/' + u.id }))],
+    ['المصطلحات', 'translator', G.terms.filter(t => t.en.toLowerCase().includes(q.trim().toLowerCase()) || has(t.ar)).map(t => ({ t: `${t.ar} — ${t.en}`, s: t.def, h: '#/glossary?q=' + encodeURIComponent(t.en.replace(/\s*\(.*\)/, '')) }))],
+    ['التجارب', 'flask', L.labs.filter(l => has(l.t + ' ' + l.d)).map(l => ({ t: l.t, s: l.d, h: '#/lab/' + l.id }))],
+    ['التعليمات', 'guides', gd.guides.filter(x => has(x.title + ' ' + strip(x.html))).map(x => ({ t: x.title, s: '', h: '#/guide/' + x.id }))]].map(([g, i, r]) => ({ g, i, n: r.length, r: r.slice(0, lim) })).filter(x => x.n);
+}
+const rowHtml = (i, r) => `<a class="row" href="${r.h}">${icon(i)}<span><b dir="auto">${esc(r.t)}</b>${r.s ? `<small dir="auto">${esc(r.s.slice(0, 90))}</small>` : ''}</span></a>`;
+function bindFind(root) {
+  const f = root.querySelector('[data-find]'); if (!f || f.dataset.on) return; f.dataset.on = 1; const box = f.querySelector('.sugg'); let k = 0;
+  f.onsubmit = e => { e.preventDefault(); if (f.q.value.trim()) location.hash = '#/search?q=' + encodeURIComponent(f.q.value.trim()); };
+  f.q.oninput = async () => { const me = ++k, q = f.q.value; if (q.trim().length < 2) { box.hidden = true; return; } const R = await findAll(q, 2).catch(() => null); if (me !== k || !f.isConnected) return; box.hidden = false;
+    box.innerHTML = (R && R.length ? R.slice(0, 4).map(g => g.r.map(r => rowHtml(g.i, r)).join('')).join('') : '<p class="meta">لا نتائج بالاسم.</p>') + `<a class="row all" href="#/ask?q=${encodeURIComponent(q.trim())}">${icon('spark')}<span><b>اسأل المعيد: ${esc(q.trim())}</b><small>بحث في نصوص الشروح</small></span></a>`; };
+  f.addEventListener('keydown', e => { if (e.key === 'Escape') box.hidden = true; }); f.addEventListener('focusout', () => setTimeout(() => { if (!f.contains(document.activeElement)) box.hidden = true; }, 160)); f.q.addEventListener('focus', () => { if (f.q.value.trim().length > 1 && box.innerHTML) box.hidden = false; });
 }
 
 /* ---------- الصفحات ---------- */
-async function home() {
-  const s = await structure();
-  const courses = await Promise.all(s.common.map(course));
-  const featured = (s.featured || []).map(id => findDept(s, id)).filter(Boolean);
-  const X = await dirIdx();
-  view(`
-  <section class="hero">
-    <h1>المُعِيد</h1>
-    <p>رفيقك في الجامعة، أيًّا كان اختصاصك: شروح المواد، وبنك أسئلة، وترجمان للمصطلحات الأجنبية، وخلاصة التعليمات الجامعية، ومنتدى تسأل فيه زملاءك وأساتذتك.</p>
-    <form class="searchbox" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">
-      <input name="q" type="text" placeholder="ابحث عن جامعتك أو كليتك أو قسمك أو مادة أو مصطلح…" aria-label="بحث">
-      <button class="btn">بحث</button>
-    </form>
-  </section>
-
-  <section class="section">
-    <div class="grid">
-      <a class="card" href="#/common"><div class="tile-icon">📘</div><h3>المواد المشتركة</h3><p>حقوق الإنسان والديمقراطية، والحاسوب، والعربية، والإنكليزية: محاضرات وأسئلة.</p></a>
-      <a class="card" href="#/glossary"><div class="tile-icon">🔤</div><h3>ترجمان المصطلحات</h3><p>المصطلح الأجنبي ونطقه ومقابله العربي ومعناه، مع محلل يشرح لك فقرة إنكليزية كاملة.</p></a>
-      <a class="card" href="#/guides"><div class="tile-icon">📜</div><h3>التعليمات الجامعية</h3><p>المعدل، والغياب، والدور الثاني، والتحميل، والدراسات العليا، وبحث التخرج.</p></a>
-      <a class="card" href="#/forum"><div class="tile-icon">💬</div><h3>المنتدى</h3><p>اطرح سؤالك في مادتك، وصوّت لأفضل إجابة، وتعرّف إجابات الأساتذة الموثّقين.</p></a>
-      <a class="card" href="#/tools"><div class="tile-icon">🧮</div><h3>الحاسبات</h3><p>احسب معدلك الموزون ونسبة غيابك في كل مادة.</p></a>
-      <a class="card" href="#/universities"><div class="tile-icon">🏛️</div><h3>الجامعات والكليات والأقسام</h3><p>${cnt(X.D.universities.length, W_PLACE)} و${cnt(X.rows.length, W_DEPT)} من دليل القبول المركزي، مع البحث باسم الجامعة أو الكلية أو القسم.</p></a>
-      <a class="card" href="#/national"><div class="tile-icon">🎯</div><h3>الامتحان الوطني للكفاءة</h3><p>تدريب على اختبارات الحاسوب والعربية والإنكليزية للتقديم إلى الدراسات العليا.</p></a>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-head"><h2>أقسامنا الأولى</h2><a href="#/universities">كل الجامعات ←</a></div>
-    <div class="grid">${featured.map(({ c, d }) => `<a class="card" href="#/dept/${d.id}"><div class="tile-icon">${d.id === 'eng-ai' ? '🤖' : '🛡️'}</div><h3>${esc(d.name)}</h3><p>مفردات جامعات بغداد</p></a>`).join('')}</div>
-  </section>
-
-  <section class="section">
-    <div class="section-head"><h2>ابدأ بمادة مشتركة</h2><a href="#/common">كل المواد ←</a></div>
-    <div class="grid">${courses.map(courseCard).join('')}</div>
-  </section>`, 'home');
-}
-
 const courseCard = c => `<a class="card" href="#/course/${c.id}"><div class="tile-icon">${c.icon}</div><h3>${esc(c.title)}</h3><p>${cnt(c.lectures.length, ['محاضرة واحدة', 'محاضرتان', 'محاضرات', 'محاضرة'])} · ${cnt(c.quiz.length + c.lectures.reduce((n, l) => n + (l.questions ? l.questions.length : 0), 0), ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا'])}</p></a>`;
 
-async function common() {
-  const s = await structure();
-  const cs = await Promise.all(s.common.map(course));
-  view(`${pagenav('', '')}<h1>المواد المشتركة</h1>
-  <p>مواد يدرسها طلبة المرحلة الأولى في أغلب الكليات، مهما كان اختصاصهم.</p>
-  <div class="grid">${cs.map(courseCard).join('')}</div>
-  ${s.explained ? `<section class="section"><h2>مقررات هندسية مشروحة</h2><p class="meta">مقررات أساسية تشترك فيها أقسام هندسية كثيرة، مكتوبة على مفردات رسمية موثقة، ولكل محاضرة أسئلتها، ولكل مقرر بنك أسئلة.</p><div class="grid">${(await Promise.all(s.explained.map(course))).map(courseCard).join('')}</div></section>` : ''}
-  ${s.explainedMedical ? `<section class="section"><h2>مقررات الهندسة الطبية والأجهزة الطبية</h2><div class="grid">${(await Promise.all(s.explainedMedical.map(course))).map(courseCard).join('')}</div></section>` : ''}
-  ${s.explainedEnv ? `<section class="section"><h2>مقررات الهندسة البيئية والمدنية</h2><div class="grid">${(await Promise.all(s.explainedEnv.map(course))).map(courseCard).join('')}</div></section>` : ''}
-  ${s.explainedMedLab ? `<section class="section"><h2>مقررات التقنيات الطبية والصحية</h2><div class="grid">${(await Promise.all(s.explainedMedLab.map(course))).map(courseCard).join('')}</div></section>` : ''}
-  ${s.explainedAgri ? `<section class="section"><h2>مقررات العلوم الزراعية</h2><div class="grid">${(await Promise.all(s.explainedAgri.map(course))).map(courseCard).join('')}</div></section>` : ''}
-  ${s.explainedOther ? `<section class="section"><h2>مقررات مشروحة في تخصصات أخرى</h2><div class="grid">${(await Promise.all(s.explainedOther.map(course))).map(courseCard).join('')}</div></section>` : ''}`, 'common', 'المواد المشتركة');
+async function common(params) {
+  const C = await catalog(), S = St(), mine = new Set((await myCourses()).flatMap(c => (c.lessons || []).map(l => l.id))); let g = params.get('g') || (mine.size ? 'mine' : 'all'), q = '';
+  const last = S.lastBook && C.courses.find(c => c.id === S.lastBook), lb = last && S.book?.[last.id];
+  const seg = [...(mine.size ? [['mine', 'مقرراتي', mine.size]] : []), ['all', 'الكل', C.courses.length], ...C.groups.map(([k, t]) => [k, t, C.courses.filter(c => c.g === k).length])];
+  view(`${pagenav('#/services', 'الخدمات')}<header class="pg"><h1>الكتب التفاعلية</h1><p>شروح المقررات في كتب تقلب صفحاتها، وتميّز فقراتها، وتختبر نفسك بين فصولها.</p></header>
+  ${lb && lb.p > 1 ? `<a class="rowcard" href="#/book/${last.id}">${icon(iconName(last.i))}<span><small>تابع القراءة</small><b>${esc(last.t)}</b><small>الصفحة ${lb.p + 1}${lb.n ? ` من ${lb.n}` : ''}</small></span></a>` : ''}
+  <input type="search" id="lq" placeholder="ابحث باسم الكتاب أو الفصل…" aria-label="ابحث في الكتب"><div class="segbar" id="lg">${seg.map(([k, t, n]) => `<button data-g="${k}">${t} <b>${n}</b></button>`).join('')}</div><div class="grid books" id="lb"></div>`, 'common', 'الكتب التفاعلية');
+  const card = c => { const b = S.book?.[c.id], p = b?.n ? Math.min(100, Math.round(Object.keys(b.read).length * 100 / b.n)) : 0; return `<a class="card bk g-${c.g}" href="#/book/${c.id}">${icon(iconName(c.i))}<h3>${esc(c.t)}</h3><p>${cnt(c.L.length, ['فصل واحد', 'فصلان', 'فصول', 'فصلًا'])} · ${cnt(c.n, ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا'])}</p>${p ? `<div class="pbar"><span style="width:${p}%"></span></div>` : ''}</a>`; };
+  const draw = () => { const n = anorm(q.trim()); const r = C.courses.filter(c => n ? anorm(c.t + ' ' + c.L.join(' ')).includes(n) : g === 'all' || (g === 'mine' ? mine.has(c.id) : c.g === g)); document.getElementById('lb').innerHTML = r.map(card).join('') || '<div class="empty">لا كتاب بهذا الاسم. جرّب كلمة أخرى، أو <a href="#/ask">اسأل المعيد</a>.</div>'; app.querySelectorAll('#lg button').forEach(b => { const on = !n && b.dataset.g === g; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
+  document.getElementById('lq').oninput = e => { q = e.target.value; draw(); }; app.querySelectorAll('#lg button').forEach(b => b.onclick = () => { g = b.dataset.g; q = document.getElementById('lq').value = ''; draw(); }); draw();
+}
+// روابط الدرس إلى الكتاب والمختبر والمسائل والاختبار
+async function lessonExtras(el, cid, li) {
+  if (!el) return; const [L, P] = await Promise.all([load('data/labs.json'), import('./problems.js?v=' + VER)]).catch(() => []); if (!L) return;
+  const labs = L.labs.filter(l => l.c.some(k => k === `${cid}:${li}` || k === cid)), pr = P.forLecture(cid, li);
+  el.innerHTML = `<section class="panel"><h2>تدرّب بيدك</h2><div class="end-a"><a class="act" href="#/book/${cid}?l=${li}">${icon('library')}<span><b>افتحه كتابًا</b><small>تمييز وملاحظات وأسئلة بين الصفحات</small></span></a>${labs.map(l => `<a class="act" href="#/lab/${l.id}">${icon('flask')}<span><b>${esc(l.t)}</b><small>مختبر الإنبيق</small></span></a>`).join('')}${pr.length ? `<a class="act" href="#/exams/problems?c=${cid}&l=${li}">${icon('calculator')}<span><b>مسائل عددية</b><small>${pr.map(x => esc(x.t)).slice(0, 3).join('، ')}</small></span></a>` : ''}<a class="act" href="#/exams/setup?c=${cid}">${icon('exam')}<span><b>امتحان المقرر</b><small>بتوقيت</small></span></a></div></section>`;
 }
 
+const labsOf = async cid => (await load('data/labs.json')).labs.filter(l => l.c.some(k => k.split(':')[0] === cid));
 async function courseView(id, tab = 'lectures', openL = 0) {
   let c;
   try { c = await course(id); } catch { return notFound(); }
@@ -227,15 +210,17 @@ async function courseView(id, tab = 'lectures', openL = 0) {
   const s = await structure();
   const home = c.dept ? findDept(s, c.dept) : null;
   const ls = c.kind === 'syllabus' ? store.get('lastSyl', null) : null;
-  const backHref = home ? `#/dept/${home.d.id}` : ls ? `#/syl/${ls.id}` : '#/common', backLabel = home ? home.d.name : ls ? ls.name : 'المواد المشتركة';
+  const backHref = home ? `#/dept/${home.d.id}` : ls ? `#/syl/${ls.id}` : '#/common', backLabel = home ? home.d.name : ls ? ls.name : 'الكتب';
   view(`${pagenav(backHref, backLabel)}
   <div class="crumbs"><a href="${backHref}">${esc(backLabel)}</a> / ${esc(c.title)}</div>
   ${c.meta ? `<p class="meta">${esc(c.meta)}</p>` : ''}
-  <h1>${c.icon} ${esc(c.title)}</h1><p>${esc(c.summary)}</p>
+  <h1>${esc(c.title)}</h1><p>${esc(c.summary)}</p>
+  <div class="row-links"><a class="btn" href="#/book/${id}">افتح الكتاب التفاعلي</a><a class="btn ghost" href="#/exams/setup?c=${id}">امتحان بتوقيت</a><a class="btn ghost" href="#/exams/duel?c=${id}">تحدَّ زميلًا</a></div><div id="cx"></div>
   ${await (async () => { const Q = await load('data/quality.json').catch(() => null); const qc = Q?.courses?.[id]; return qc?.sensitive && qc.status !== 'reviewed' ? sensWarn(qc.field) : ''; })()}
   <div class="tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" class="${k === tab ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div>
   <div id="tabBody"></div>`, home ? 'colleges' : 'common', c.title);
 
+  labsOf(id).then(l => { const e = document.getElementById('cx'); if (e && l.length) e.innerHTML = `<div class="hscroll">${l.map(x => `<a href="#/lab/${x.id}">${icon('flask')}${esc(x.t)}</a>`).join('')}</div>`; }).catch(() => {});
   const body = document.getElementById('tabBody');
   const show = k => {
     app.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === k));
@@ -479,24 +464,30 @@ const uniCard = u => {
   return `<a class="card" href="#/u/${u.id}"><h3>${esc(u.name)}</h3><p>${u.colleges.length ? `${cnt(u.colleges.length, W_COL)} · ${cnt(nd, W_DEPT)}` : 'تُضاف كلياتها وأقسامها تباعًا'}</p></a>`;
 };
 
+// توافر المناهج الفعلي لكل مؤسسة: من فهرس المفردات الموثقة وحده
+async function availability() { const I = await syllabi().catch(() => ({ programmes: [] })); const m = new Map(); I.programmes.forEach(p => { const k = norm(p.university); const o = m.get(k) || { name: p.university, n: 0, w: 0, e: 0, c: 0 }; o.n++; o.w += p.weeks; o.e += p.explained || 0; o.c += p.courses; m.set(k, o); }); return m; }
 async function universitiesView(params) {
-  const X = await dirIdx();
-  const q = params.get('q') || '';
-  const gov = X.D.universities.filter(u => u.kind === 'حكومية'), waqf = X.D.universities.filter(u => u.kind === 'وقف'), krd = X.D.universities.filter(u => u.kind === 'إقليم كردستان'), priv = X.D.universities.filter(u => u.kind === 'أهلية');
-  const nd = X.rows.length;
-  view(`${pagenav('', '')}<h1>الجامعات والكليات والأقسام</h1>
-  <p>${cnt(X.D.universities.length, W_PLACE)}، و${cnt(X.D.universities.reduce((n, u) => n + u.colleges.length, 0), W_COL)}، و${cnt(nd, W_DEPT)}، من ${esc(X.D.source)}.</p>
-  <input type="text" id="dq" value="${esc(q)}" placeholder="ابحث باسم الجامعة أو الكلية أو القسم أو التخصص…">
-  <div id="dres"></div>
-  <div id="dall"><section class="section"><h2>الجامعات الحكومية (${gov.length})</h2><div class="grid">${gov.map(uniCard).join('')}</div></section>
-  ${waqf.length ? `<section class="section"><h2>الكليات المرتبطة بديواني الوقف</h2><div class="grid">${waqf.map(uniCard).join('')}</div></section>` : ''}
-  ${krd.length ? `<section class="section"><h2>جامعات إقليم كردستان العراق (${krd.length})</h2><div class="grid">${krd.map(uniCard).join('')}</div></section>` : ''}
-  ${priv.length ? `<section class="section"><h2>الجامعات والكليات الأهلية (${priv.length})</h2><div class="grid">${priv.map(uniCard).join('')}</div></section>` : ''}
-  ${await sylSection(() => true, 'أحدث المفردات الأسبوعية الموثقة')}
-  <p class="section"><a class="btn ghost" href="#/specialties">فهرس كل التخصصات ←</a></p></div>`, 'universities', 'الجامعات');
-  const inp = document.getElementById('dq');
-  const draw = () => { const r = dirSearch(X, inp.value); document.getElementById('dres').innerHTML = dirResultsHtml(r); document.getElementById('dall').hidden = !!r; history.replaceState(null, '', '#/universities' + (inp.value.trim() ? '?q=' + encodeURIComponent(inp.value.trim()) : '')); };
-  inp.oninput = draw; if (q) draw();
+  const X = await dirIdx(), A = await availability(); const U = X.D.universities.map(u => ({ u, a: A.get(norm(u.name)) })); const inD = new Set(U.map(x => norm(x.u.name)));
+  // مؤسسات وُثقت مناهجها وغابت عن دليل القبول
+  const I = await syllabi().catch(() => ({ programmes: [] })); A.forEach((a, k) => { if (!inD.has(k)) U.push({ u: { id: '', name: a.name, kind: 'خارج الدليل', gov: '', colleges: [] }, a, pid: I.programmes.find(p => norm(p.university) === k)?.id }); });
+  const KINDS = [['all', 'الكل'], ['حكومية', 'حكومية'], ['أهلية', 'أهلية'], ['إقليم كردستان', 'إقليم كردستان'], ['وقف', 'ديوانا الوقف'], ['خارج الدليل', 'خارج الدليل']].filter(([k]) => k === 'all' || U.some(x => x.u.kind === k)); const govs = [...new Set(U.map(x => x.u.gov).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ar'));
+  const F = { q: params.get('q') || '', k: params.get('k') || 'all', g: params.get('g') || '', a: params.get('a') === '1' };
+  const withA = U.filter(x => x.a).length;
+  view(`${pagenav('#/services', 'الخدمات')}<header class="pg"><h1>الجامعات</h1><p>${cnt(X.D.universities.length, W_PLACE)} في دليل القبول المركزي، و${cnt(withA, ['مؤسسة واحدة', 'مؤسستان', 'مؤسسات', 'مؤسسة'])} منها ومن خارجه وُثّق لها منهج في المعيد.</p></header>
+  <div class="ufil"><input type="search" id="dq" value="${esc(F.q)}" placeholder="جامعة أو كلية أو قسم أو تخصص…" aria-label="ابحث في الجامعات"><label class="chk"><input type="checkbox" id="ua" ${F.a ? 'checked' : ''}> لها منهج موثق</label><select id="ug" aria-label="المحافظة"><option value="">كل المحافظات</option>${govs.map(g => `<option ${g === F.g ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select></div>
+  <div class="segbar" id="uk">${KINDS.map(([k, t]) => `<button data-k="${esc(k)}">${t} <b>${k === 'all' ? U.length : U.filter(x => x.u.kind === k).length}</b></button>`).join('')}</div>
+  <p class="meta" id="un" role="status"></p><div class="ulist" id="ul"></div><div id="dres"></div>
+  <div class="row-links section"><a class="btn ghost" href="#/map">خريطة المعرفة</a><a class="btn ghost" href="#/specialties">فهرس التخصصات</a></div>
+  <details class="more"><summary>المفردات الأسبوعية الموثقة: كل البرامج</summary><div id="allsyl"></div></details>`, 'universities', 'الجامعات');
+  const $ = i => document.getElementById(i);
+  const card = ({ u, a, pid }) => { const nd = u.colleges.reduce((n, c) => n + Math.max(1, c.departments.length), 0), pc = a && a.w ? Math.round(a.e * 100 / a.w) : 0; return `<a class="uc${a ? ' has' : ''}" href="${u.id ? '#/u/' + u.id : pid ? '#/syl/' + pid : '#/map'}"><h3>${esc(u.name)}</h3><p>${[u.kind, u.gov, u.colleges.length ? `${cnt(u.colleges.length, W_COL)} و${cnt(nd, W_DEPT)}` : ''].filter(Boolean).map(esc).join(' · ')}</p>${a ? `<div class="av"><span>${cnt(a.c, ['مقرر موثق', 'مقرران موثقان', 'مقررات موثقة', 'مقررًا موثقًا'])}</span><i><u style="width:${pc}%"></u></i><span>${pc}٪ مشروح</span></div>` : '<div class="av off">مدرجة في الدليل، ولم يُوثّق منهجها بعد</div>'}</a>`; };
+  const draw = () => { const n = norm(F.q.trim()); const r = U.filter(x => (F.k === 'all' || x.u.kind === F.k) && (!F.g || x.u.gov === F.g) && (!F.a || x.a) && (!n || norm(x.u.name).includes(n))).sort((x, y) => (y.a?.c || 0) - (x.a?.c || 0) || x.u.name.localeCompare(y.u.name, 'ar'));
+    $('ul').innerHTML = r.map(card).join(''); $('un').textContent = r.length ? `${cnt(r.length, ['مؤسسة واحدة', 'مؤسستان', 'مؤسسات', 'مؤسسة'])}${F.a || F.k !== 'all' || F.g || n ? ' تطابق اختيارك' : ''}` : 'لا جامعة بهذا الاسم مع المرشحات المختارة.';
+    const d = n ? dirSearch(X, F.q) : null; $('dres').innerHTML = d && (d.sps.length || d.cols.length) ? dirResultsHtml({ unis: [], cols: d.cols, sps: d.sps }) : ''; upgradeIcons($('dres'));
+    app.querySelectorAll('#uk button').forEach(b => { const on = b.dataset.k === F.k; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+    const h = new URLSearchParams(); if (F.q.trim()) h.set('q', F.q.trim()); if (F.k !== 'all') h.set('k', F.k); if (F.g) h.set('g', F.g); if (F.a) h.set('a', '1'); history.replaceState(null, '', '#/universities' + (h.size ? '?' + h : '')); };
+  $('dq').oninput = e => { F.q = e.target.value; draw(); }; $('ua').onchange = e => { F.a = e.target.checked; draw(); }; $('ug').onchange = e => { F.g = e.target.value; draw(); }; app.querySelectorAll('#uk button').forEach(b => b.onclick = () => { F.k = b.dataset.k; draw(); });
+  app.querySelector('details.more').addEventListener('toggle', async e => { const t = $('allsyl'); if (e.target.open && !t.innerHTML) t.innerHTML = await sylSection(() => true, 'البرامج الموثقة'); }); draw();
 }
 
 // مؤشرات التغطية الستة لكل مؤسسة: لا تُوصف أي مؤسسة بالاكتمال إلا بعد التحقق من كل مراحلها ومقرراتها ومراجعتها
@@ -572,24 +563,10 @@ async function specialtiesView() {
 }
 
 async function searchView(params) {
-  const q = params.get('q') || ''; const nq = norm(q.trim());
-  const s = await structure();
-  const [cs, g, gd] = await Promise.all([Promise.all(s.common.map(course)), glossary(), guides()]);
-  const res = [];
-  const X = await dirIdx();
-  const dres = dirSearch(X, q);
-  if (nq) {
-    cs.forEach(c => {
-      if (norm(c.title + ' ' + c.summary).includes(nq)) res.push(`<a class="card" href="#/course/${c.id}"><span class="pill">مادة</span><h3>${esc(c.title)}</h3></a>`);
-      c.lectures.forEach(l => { if (norm(l.title + ' ' + strip(l.html)).includes(nq)) res.push(`<a class="card" href="#/course/${c.id}"><span class="pill">محاضرة · ${esc(c.title)}</span><h3>${esc(l.title)}</h3></a>`); });
-    });
-    g.terms.forEach(t => { if (norm(t.en + ' ' + t.ar).includes(nq)) res.push(`<a class="card" href="#/glossary?q=${encodeURIComponent(q)}"><span class="pill">مصطلح</span><h3>${esc(t.ar)} — <span class="ltr">${esc(t.en)}</span></h3><p>${esc(t.def)}</p></a>`); });
-    gd.guides.forEach(x => { if (norm(x.title + ' ' + strip(x.html)).includes(nq)) res.push(`<a class="card" href="#/guide/${x.id}"><span class="pill">تعليمات</span><h3>${esc(x.title)}</h3></a>`); });
-
-  }
-  view(`${pagenav('', '')}<h1>البحث</h1>
-  <form class="searchbox" style="max-width:none" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)"><input name="q" type="search" aria-label="ابحث في المعيد" value="${esc(q)}" style="border:1px solid var(--line)"><button class="btn">بحث</button></form>
-  <div class="search-results section">${nq ? ((res.length || (dres && dres.unis.length + dres.cols.length + dres.sps.length)) ? (dres && (dres.unis.length + dres.cols.length + dres.sps.length) ? dirResultsHtml(dres) : '') + (res.length ? `<h3 class="section">في المحتوى (${res.length})</h3>` + res.join('') : '') : `<div class="empty">لا نتائج لـ «${esc(q)}». اطرح سؤالك في <a href="#/forum">المنتدى</a>.</div>`) : ''}</div>`, '', 'البحث');
+  const q = params.get('q') || ''; const R = await findAll(q, 12);
+  view(`${pagenav('', '')}<header class="pg"><h1>البحث</h1></header><form class="find" role="search" data-find><input name="q" type="search" value="${esc(q)}" autocomplete="off" aria-label="ابحث في المعيد"><button aria-label="بحث">${icon('search')}</button><div class="sugg" hidden></div></form>
+  ${R === null ? '<p class="meta">اكتب حرفين على الأقل.</p>' : `<a class="rowcard" href="#/ask?q=${encodeURIComponent(q)}">${icon('spark')}<span><b>اسأل المعيد: ${esc(q)}</b><small>يبحث داخل نصوص الشروح ويعرض الفقرات ومصدرها</small></span></a>
+  ${R.length ? R.map(g => `<section class="sec"><h2>${g.g} <small>${g.n}</small></h2><div class="rows">${g.r.map(r => rowHtml(g.i, r)).join('')}</div>${g.n > g.r.length ? `<p class="meta">تظهر أول ${g.r.length} نتيجة. زد كلمة لتضييق البحث.</p>` : ''}</section>`).join('') : `<div class="empty">لا نتائج بالاسم لـ «${esc(q)}». جرّب اسأل المعيد، أو اطرح سؤالك في <a href="#/forum">المنتدى</a>.</div>`}`}`, '', 'البحث'); bindFind(app);
 }
 
 function about() {
@@ -623,7 +600,16 @@ function notFound() {
 }
 
 /* ---------- الموجّه ---------- */
+// الوحدات الكبيرة تُحمَّل عند أول زيارة لها فقط
+const mods = {};
+const mod = (f, init) => mods[f] ||= import(`./${f}.js?v=${VER}`).then(m => { m[init](CTX); return m; }).catch(e => { delete mods[f]; throw e; });
+const labM = () => mod('lab', 'initLab'), bookM = () => mod('book', 'initBook'), examM = () => mod('exams', 'initExams'), mapM = () => mod('map', 'initMap');
+let busyN = 0;
 async function route() {
+  const me = ++busyN; const t = setTimeout(() => { if (me === busyN) document.documentElement.classList.add('busy'); }, 140);
+  try { await route0(); } finally { clearTimeout(t); if (me === busyN) document.documentElement.classList.remove('busy'); }
+}
+async function route0() {
   const raw = location.hash.slice(1) || '/';
   const [path, qs] = raw.split('?');
   const params = new URLSearchParams(qs || '');
@@ -648,7 +634,11 @@ async function route() {
       case 'explore': return await exploreView();
       case 'learn-paths': return await pathsView();
       case 'services': return servicesView();
-      case 'common': return await common();
+      case 'common': return await common(params);
+      case 'book': return await (await bookM()).bookView(p[1], params);
+      case 'lab': { const m = await labM(); return p[1] ? await m.labView(p[1]) : await m.labIndex(params); }
+      case 'exams': return await (await examM()).examsRoute(p.slice(1), params);
+      case 'map': return await (await mapM()).mapView(params);
       case 'course': return await courseView(p[1], p[2], +(params.get('l') || 0));
       case 'glossary': return await glossaryView(params);
       case 'guides': return await guidesView();
@@ -664,7 +654,7 @@ async function route() {
       case 'dept': return await deptView(p[1]);
       case 'search': return await searchView(params);
       case 'competitive': return await competitiveView(p[1]);
-      case 'national': return await nationalRoute(p.slice(1), params);
+      case 'national': return await (await mod('national', 'initNational')).nationalRoute(p.slice(1), params);
       case 'upload': view(`${pagenav(params.get('d') ? `#/dept/${params.get('d')}` : '', 'القسم')}<h1>أرسل مفردات أو ملزمة</h1><div id="up"></div>`, 'colleges', 'رفع المحتوى'); return renderUpload(document.getElementById('up'), params.get('d') || '', await structure());
       case 'about': return about();
       case 'privacy': return privacyView();
@@ -699,10 +689,10 @@ document.getElementById('themeBtn').onclick = () => { const t = document.documen
 // ما دام الطالب لم يختر وضعًا بنفسه، يتبع المعيد إعداد جهازه حتى لو تغيّر أثناء التصفح
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', e => { if (store.get('theme', null) == null) applyTheme(e.matches ? 'dark' : 'light'); });
 syncThemeBtn();
-initShell({ icon, art, store, applyTheme, view, pagenav });
-initLearn({ ret, bindDownload, courseHtml, view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, art, pendingTasks, upgrade: upgradeIcons, field: knowledgeField, counters, kmap: knowledgeMap, heroArt, viewKeepHero });
+initShell({ icon, store, applyTheme, view, pagenav });
+const CTX = { VER, load, view, pagenav, notFound, icon, iconFor: r => icon(iconName(r)), St, persist, giveXP, toast, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm, sensWarn, store, termCard, mixQ, dirIdx, norm, counters };
+initLearn({ ret, bindDownload, courseHtml, view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, pendingTasks, upgrade: upgradeIcons, counters, viewHome, lessonExtras, dayQ: async el => { try { await (await examM()).dailyCard(el); } catch { el?.remove(); } } });
 initLife({ view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
-initNational({ view, load, pagenav, notFound, store });
 initExport({ load });
 // نرسم الصفحة فورًا، ثم نزامن الحساب في الخلفية ونعيد الرسم إن وصل سجل أحدث
 finishLogin().finally(() => { route(); pullRemote().then(changed => { if (changed) route(); }).catch(() => {}); });

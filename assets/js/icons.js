@@ -1,7 +1,8 @@
-import { ART, ART_DEFS, ART_META } from './art.js?v=1798143039';
 // «المعيد» — منظومة الأيقونات: رسم أصلي على شبكة 24×24، خط 1.75، زوايا مدوّرة، وطبقة ثنائية اللون.
 // كل أيقونة: طبقة تعبئة شفافة (.d) + خطوط (.s). اللون من متغير --ic في الحاوية.
 const P = {
+  network: '<path class="d" d="M12 7.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM5 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM19 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/><path class="s" d="M12 7.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM5 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM19 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM12 7.5V12M5 16v-1.5A2.5 2.5 0 0 1 7.5 12h9a2.5 2.5 0 0 1 2.5 2.5V16"/>',
+  bookmark: '<path class="d" d="M6.5 3.5h11v17L12 16.5l-5.5 4z"/><path class="s" d="M6.5 3.5h11v17L12 16.5l-5.5 4z"/>',
   curriculum: '<path class="d" d="M3 5.5c3-1.2 6-1.2 9 .8v13c-3-2-6-2-9-.8z"/><path class="s" d="M12 6.3c3-2 6-2 9-.8v13c-3-1.2-6-1.2-9 .8M12 6.3c-3-2-6-2-9-.8v13c3-1.2 6-1.2 9 .8M12 6.3v13"/>',
   tutor: '<path class="d" d="M4 11a8 7 0 0 1 16 0v1a8 7 0 0 1-16 0z"/><path class="s" d="M4 11.5a8 7 0 0 1 16 0a8 7 0 0 1-12.6 5.7L4 19l1-3.4A6.6 6.6 0 0 1 4 11.5z"/><path class="s" d="M12 7.6l.9 2.2 2.2.9-2.2.9-.9 2.2-.9-2.2-2.2-.9 2.2-.9z"/>',
   exam: '<path class="d" d="M6 4h12v17H6z"/><path class="s" d="M9 4h6v2.5H9zM9 4.5H6.5A1.5 1.5 0 0 0 5 6v13.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V6A1.5 1.5 0 0 0 17.5 4.5H15M8.5 13.5l2.2 2.2 4.8-5"/>',
@@ -72,29 +73,25 @@ function ensureSprite() {
   // الأنماط تُكتب في الشكل نفسه: أنماط الصفحة لا تعبر إلى ظل عنصر <use>
   // المتغيرات المخصصة تعبر بالوراثة، فتتحكم طبقات الأيقونة المجسمة في اللون والتعبئة
   const paint = v => v.replace(/class="s"/g, 'style="fill:none;stroke:var(--i-stroke,currentColor);stroke-width:var(--i-sw,1.75);stroke-linecap:round;stroke-linejoin:round"').replace(/class="d"/g, 'style="fill:var(--i-fill,currentColor);fill-opacity:var(--i-fo,.2);stroke:none"');
-  // تدرجات الرسوم المجسمة موجودة في index.html مسبقًا؛ تُضاف هنا فقط إن غابت
-  const artDefs = document.getElementById('ab-blue') ? '' : ART_DEFS;
-  s.innerHTML = '<defs>' + artDefs + '<linearGradient id="ig-face" gradientUnits="userSpaceOnUse" x1="4" y1="2" x2="18" y2="23"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#F4F7FF"/><stop offset="1" stop-color="#D9E3FF"/></linearGradient></defs>' + Object.entries(P).map(([k, v]) => `<symbol id="i-${k}" viewBox="0 0 24 24">${paint(v)}</symbol>`).join('');
+  s.innerHTML = '<defs><linearGradient id="ig-face" gradientUnits="userSpaceOnUse" x1="4" y1="2" x2="18" y2="23"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#F4F7FF"/><stop offset="1" stop-color="#D9E3FF"/></linearGradient></defs>' + Object.entries(P).map(([k, v]) => `<symbol id="i-${k}" viewBox="0 0 24 24">${paint(v)}</symbol>`).join('');
   document.body.prepend(s);
 }
 export const icon = (name, cls = 'ic') => {
-  ensureSprite(); const h = `#i-${P[name] ? name : 'curriculum'}`;
+  ensureSprite(); const h = `#i-${P[name] ? name : ({ specialties: 'directory', life: 'profile' })[name] || 'curriculum'}`;
   // ic3: أيقونة مجسمة من طبقتين، ظل بارز تحت وجه زجاجي مضيء
   if (/\bic3\b/.test(cls)) return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use class="l-sh" href="${h}" width="24" height="24"/><use class="l-face" href="${h}" width="24" height="24"/></svg>`;
   return `<svg class="${cls}" aria-hidden="true" focusable="false"><use href="${h}"/></svg>`;
 };
-export const tone = name => ART_META[name]?.tone || ({ navy: 'indigo' })[TONE[name]] || TONE[name] || 'blue';
-// رسم مجسم من عائلة «المعيد» (64×64)؛ يُرجع null إن لم يكن للاسم رسم
-export const art = (name, cls = 'art3') => ART[name] ? `<svg class="${cls}" viewBox="0 0 64 64" aria-hidden="true" focusable="false">${ART[name]}</svg>` : null;
-export const hasArt = name => !!ART[name];
-export const iconTile = (name) => `<span class="itile ${ART[name] ? 'art' : ''} t-${tone(name)}">${art(name) || icon(name, 'ic ic3')}</span>`;
+export const tone = name => ({ navy: 'indigo' })[TONE[name]] || TONE[name] || 'blue';
+// اسم الأيقونة من الرمز التعبيري القديم المحفوظ في بيانات المقررات
+export const iconName = raw => { raw = String(raw || '').trim().replace(/\uFE0F/g, ''); return P[raw] ? raw : EMO[raw] || EMO[[...raw][0]] || 'curriculum'; };
 export function upgradeIcons(root = document) {
   ensureSprite();
   // عناوين اللوحات: أيقونة صغيرة من العائلة نفسها قبل العنوان
-  root.querySelectorAll('[data-hicon]:not([data-ic])').forEach(h => { h.dataset.ic = 1; const a = art(h.dataset.hicon, 'art3 hart'); if (a) h.insertAdjacentHTML('afterbegin', a); });
+  root.querySelectorAll('[data-hicon]:not([data-ic])').forEach(h => { h.dataset.ic = 1; h.insertAdjacentHTML('afterbegin', icon(h.dataset.hicon, 'ic hart')); });
   root.querySelectorAll('.tile-icon:not([data-ic]), .li-ic:not([data-ic])').forEach(el => {
     const raw = el.textContent.trim().replace(/️/g, '');
     const name = el.dataset.icon || EMO[raw] || EMO[[...raw][0]] || 'curriculum';
-    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); if (ART[name]) el.classList.add('art'); el.innerHTML = art(name) || icon(name, 'ic ic3'); el.closest('.card')?.classList.add(`tc-${tone(name)}`);
+    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); el.innerHTML = icon(name); el.closest('.card')?.classList.add(`tc-${tone(name)}`);
   });
 }

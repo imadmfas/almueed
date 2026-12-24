@@ -9,7 +9,7 @@
 - مبدأ «المجاني أولًا»: لا خدمة مدفوعة ولا ذكاء اصطناعي مدفوع إلا بموافقة صريحة.
 - كل صفحة فيها ثلاثة أزرار: رجوع، والعودة إلى القسم، والرئيسة.
 - النشر على `main` مباشرة بعد الفحص.
-- عند كل تعديل على الملفات حدّث رقم الإصدار `?v=` في `index.html` و`app.js` و`icons.js` و`visual.js` (الأخيران يستوردان `art.js`): `sed -i -E "s/\?v=[0-9]+/?v=$(date +%s)/g" index.html assets/js/app.js assets/js/icons.js assets/js/visual.js`.
+- عند كل تعديل على الملفات حدّث رقم الإصدار `?v=` في `index.html` و`app.js` و`icons.js` و`visual.js` : `sed -i -E "s/\?v=[0-9]+/?v=$(date +%s)/g" index.html assets/js/app.js assets/js/icons.js assets/js/visual.js`.
 - أيقونات الخدمات المجسمة تُولَّد من `tools/icons/build_art.py` إلى `assets/js/art.js` و`assets/icons/svg/`؛ لا تعدّل `art.js` يدويًّا. السجل في `assets/icons/REGISTRY.md`. بعد التوليد أعد نسخ الرسم الثابت للبطل في `index.html` بالسكربت `tools/icons/sync_hero.mjs`.
 - ملفات `data/` تُحمَّل برقم الإصدار نفسه، فيكفي تحديثه في `index.html` و`app.js`.
 - `data/directory.json` و`data/source/` مستثنيان من فحص الألفاظ، لأنهما ينقلان أسماء الأقسام الرسمية بنصها من دليل الوزارة.
@@ -23,3 +23,11 @@
 - `data/syllabi/` و`sync/` بيانات رسمية تُنقل بنصها، فهي مستثناة من فحص الألفاظ.
 - **بنك الاختبارات الوطنية**: الدفعات الواردة تُحفظ كما هي في `data/source/national/batches/` ولا تُعدَّل؛ قرارات المراجعة العلمية (استبعاد، تصحيح، عائلات القوالب، محاور فرعية) في `review.json`، والاعتماد الأكاديمي في `approvals.json` وحده (يُصدَّر من `#/national/review`). أعد البناء بـ `python3 tools/national/build_bank.py`، وهو يرفض أي مفتاح يخالف الحساب الآلي أو خيارات مكررة. لا تُستورد أسئلة من مصدر حالته في `permissions.json` غير granted. أعداد الأسئلة والمدة ودرجات النجاح في `exams.json` من الصفحات الرسمية مع تاريخ المراجعة. لا يوصف سؤال بأنه وزاري إلا بمصدر رسمي موثق (origin: ministry_verified).
 - أسماء المقررات تُصلَح عند الاستيراد من أخطاء استخراج PDF (`tools/text_fix.py`) وتُعرَّب (`tools/course_names_ar.py`)، ومطابقة `lesson-links.json` تتم بعد الإصلاح ودون مسافات، فتبقى الروابط القديمة المكتوبة بالصيغة المكسورة صالحة.
+
+## الواجهة الثالثة (24 كانون الأول 2026)
+
+- الرموز والمكونات كلها في `assets/css/v3.css` وتُحمَّل أخيرًا؛ العناوين بخط Alexandria والمتن IBM Plex Sans Arabic. لا توهج ولا ظلال ثقيلة ولا دخول متتابع للبطاقات. الأيقونات خطية من `icons.js`. (`art.js` و`tools/icons/` لم تعد الواجهة تحمّلهما، و`sync_hero.mjs` لا يُشغَّل).
+- تحية الرئيسة والبحث وبطاقة الزائر الجديد مرسومة ثابتة في `index.html` لسرعة الظهور؛ إن تغيّر نصها في `homeView` فغيّره هناك أيضًا.
+- وحدات تُحمَّل عند الحاجة من `app.js` بالدالة `mod()` وتأخذ سياقها من `CTX`: `lab.js` و`book.js` و`exams.js` و`map.js` و`national.js`.
+- مختبر الإنبيق: التجارب في `assets/js/lab.js`، وفهرسها وربطها بالمحاضرات («مقرر:رقم المحاضرة») في `data/labs.json`. المجهر الثلاثي الأبعاد نسخة من مستودع imadlab في `assets/lab3d/`.
+- المسائل العددية في `assets/js/problems.js`، وجوابها محسوب من القانون. و`data/catalog.json` يبنيه `tools/build_catalog.py` مع كل استيراد.

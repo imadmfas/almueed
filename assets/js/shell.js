@@ -4,8 +4,8 @@ export function initShell(ctx) { K = ctx; bindSheet(); bindKeyboard(); bindNetwo
 
 /* ---------- لوحة «المزيد» السفلية (الهاتف) ---------- */
 // الوجهات الرئيسة في الشريط السفلي؛ هنا الوجهات الثانوية والإعدادات فقط، بلا تكرار.
-const MORE = [['#/universities', 'directory', 'الجامعات والأقسام'], ['#/common', 'library', 'المواد المشتركة والشروح'], ['#/glossary', 'translator', 'الترجمان'],
-  ['#/forum', 'community', 'المنتدى'], ['#/plan', 'organizer', 'منظِّمي'], ['#/life', 'life', 'مرحلتي'], ['#/settings', 'profile', 'الإعدادات'], ['#/about', 'guides', 'عن المنصة']];
+const MORE = [['#/common', 'library', 'الكتب'], ['#/exams', 'exam', 'الاختبارات'], ['#/lab', 'flask', 'المختبر'], ['#/universities', 'directory', 'الجامعات'], ['#/map', 'network', 'خريطة المعرفة'], ['#/glossary', 'translator', 'الترجمان'],
+  ['#/forum', 'community', 'المنتدى'], ['#/plan', 'organizer', 'منظِّمي'], ['#/life', 'profile', 'مرحلتي'], ['#/guides', 'guides', 'التعليمات'], ['#/settings', 'menu', 'الإعدادات'], ['#/about', 'quality', 'عن المنصة']];
 let lastFocus = null, kbd = false;
 addEventListener('keydown', () => { kbd = true; }, true); addEventListener('pointerdown', () => { kbd = false; }, true);
 function sheetHtml() {
@@ -13,7 +13,7 @@ function sheetHtml() {
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetT">
     <div class="sheet-grab" aria-hidden="true"></div>
     <div class="sheet-head"><h2 id="sheetT">المزيد</h2><button type="button" class="sheet-x" data-close aria-label="إغلاق">${K.icon('close', 'ic')}</button></div>
-    <nav class="sheet-grid" aria-label="وجهات أخرى">${MORE.map(([h, i, t]) => `<a href="${h}" data-close>${K.art(i, 'art3') || K.icon(i)}<span>${t}</span></a>`).join('')}</nav>
+    <nav class="sheet-grid" aria-label="وجهات أخرى">${MORE.map(([h, i, t]) => `<a href="${h}" data-close>${K.icon(i)}<span>${t}</span></a>`).join('')}</nav>
     ${themeControl()}
   </div>`;
 }
