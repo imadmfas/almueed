@@ -265,7 +265,12 @@
 "t": "Design of portals (access, or not) using waiter gates",
 "k": "practical",
 "id": "aa2f7a6e1cb4",
-"x": "0337c6ec5f62"
+"x": "0337c6ec5f62",
+"L": [
+"digital-logic",
+3
+],
+"m": "auto"
 },
 {
 "w": "4",
@@ -929,7 +934,12 @@
 "t": "Coordinate method (Direct distance method, Absolute coordinate, Relative coordinate, Polar coordinate)",
 "k": "theoretical",
 "id": "a813194ade77",
-"x": "56b2d47fe099"
+"x": "56b2d47fe099",
+"L": [
+"engineering-drawing-autocad",
+2
+],
+"m": "auto"
 },
 {
 "w": "3",
@@ -2012,7 +2022,12 @@
 "t": "AC in resistive, inductive and capacitive circuits .",
 "k": "theoretical",
 "id": "a6428885e879",
-"x": "049925eeb603"
+"x": "049925eeb603",
+"L": [
+"elec-circuits-ac",
+4
+],
+"m": "auto"
 },
 {
 "w": "6",
@@ -2055,14 +2070,24 @@
 "t": "Balanced Three-Phase Loads (Star and Delta)",
 "k": "practical",
 "id": "a6917e262b73",
-"x": "b4865279c2b3"
+"x": "b4865279c2b3",
+"L": [
+"elec-circuits-ac",
+7
+],
+"m": "auto"
 },
 {
 "w": "9",
 "t": "Unbalanced Three-Phase Loads and Neutral Current",
 "k": "practical",
 "id": "9abe9bf092ac",
-"x": "edaacbfc09f7"
+"x": "edaacbfc09f7",
+"L": [
+"elec-circuits-ac",
+7
+],
+"m": "auto"
 },
 {
 "w": "9",
@@ -2112,7 +2137,12 @@
 "t": "Voltage and current computation in balanced and unbalanced three-phase circuits .",
 "k": "theoretical",
 "id": "562c4862f72e",
-"x": "83cbf5d03058"
+"x": "83cbf5d03058",
+"L": [
+"elec-circuits-ac",
+7
+],
+"m": "auto"
 },
 {
 "w": "14",
@@ -8322,7 +8352,12 @@
 "t": "Performance metrics, Bandwidth, Throughput, Latency (Delay),Bandwidth-Delay, Jitter",
 "k": "theoretical",
 "id": "9d3e22510552",
-"x": "7c41d28571e2"
+"x": "7c41d28571e2",
+"L": [
+"computer-networks",
+0
+],
+"m": "auto"
 },
 {
 "w": "6",
@@ -8437,7 +8472,12 @@
 "t": "Switching: Circuit and Datagram Networks, Virtual-Circuit Networks Circuit switching, packet switching & virtual switching",
 "k": "theoretical",
 "id": "fb6cfd835793",
-"x": "d208c9bd6483"
+"x": "d208c9bd6483",
+"L": [
+"computer-networks",
+3
+],
+"m": "auto"
 },
 {
 "w": "15",

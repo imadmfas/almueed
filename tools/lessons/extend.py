@@ -9,8 +9,8 @@ def _clean(h):
 def extend(cid, new=(), deepen=None, summary=None):
     f = OUT / f"{cid}.json"; C = json.loads(f.read_text(encoding="utf8")); base = len(C["lectures"])
     for i, d in (deepen or {}).items():
-        l = C["lectures"][i]; l["html"] = l["html"].split(MARK)[0] + MARK + _clean(d["html"]); have = {q["q"] for q in l.get("questions") or []}
-        l["questions"] = (l.get("questions") or []) + [q for q in d.get("questions", []) if q["q"] not in have]
+        l = C["lectures"][i]; l["html"] = l["html"].split(MARK)[0] + MARK + _clean(d["html"]); bare = lambda s: re.sub("[\u2066-\u2069]", "", s); mine = {bare(q["q"]) for q in d.get("questions", [])}
+        l["questions"] = [q for q in l.get("questions") or [] if bare(q["q"]) not in mine] + d.get("questions", [])
     at = {l["title"]: i for i, l in enumerate(C["lectures"])}
     for l in new:
         l = {**l, "html": _clean(l["html"])}

@@ -7,7 +7,7 @@
  "lectures": [
   {
    "title": "مقدمة: الحاسوب والبرامج ولغات البرمجة",
-   "html": "<p>تطورت الحواسيب من الآلات الميكانيكية إلى الصمامات المفرغة، ثم الترانزستور، ثم الدوائر المتكاملة، ثم المعالجات الدقيقة. والبرنامج سلسلة تعليمات ينفذها الحاسوب لحل مسألة.</p> <h4>أنواع البرامج</h4> <ul><li><b>برامج النظام:</b> تدير الحاسوب نفسه، مثل نظام التشغيل والمترجمات ومشغلات الأجهزة.</li><li><b>البرامج التطبيقية:</b> تخدم المستخدم مباشرة، مثل معالج النصوص والمتصفح.</li></ul> <h4>مستويات لغات البرمجة</h4> <ul><li><b>لغة الآلة:</b> أصفار وآحاد يفهمها المعالج مباشرة، وتختلف من معالج لآخر.</li> <li><b>لغة التجميع ⁦(Assembly)⁩:</b> رموز مختصرة مثل ⁦MOV⁩ و⁦ADD⁩ تقابل تعليمات الآلة، وتحتاج مجمِّعًا ⁦(Assembler)⁩.</li> <li><b>اللغات عالية المستوى:</b> قريبة من لغة الإنسان مثل ⁦C++⁩ و⁦Python⁩ و⁦Java⁩، وتحتاج مترجمًا.</li></ul> <h4>أول برنامج بلغة ⁦C++⁩</h4><pre class='code'>#include &lt;iostream&gt;      // ملف رأسي لعمليات الإدخال والإخراج\nusing namespace std;\n\nint main() {\n    // تعليق من سطر واحد\n    cout &lt;&lt; &quot;Hello, Almueed!&quot; &lt;&lt; endl;   /* طباعة */\n    return 0;\n}</pre><p>كل برنامج يبدأ تنفيذه من الدالة <span class='m'>main</span>، وكل عبارة تنتهي بفاصلة منقوطة. <span class='m'>cout</span> للإخراج و<span class='m'>cin</span> للإدخال.</p>",
+   "html": "<p>تطورت الحواسيب من الآلات الميكانيكية إلى الصمامات المفرغة، ثم الترانزستور، ثم الدوائر المتكاملة، ثم المعالجات الدقيقة. والبرنامج سلسلة تعليمات ينفذها الحاسوب لحل مسألة.</p> <h4>أنواع البرامج</h4> <ul><li><b>برامج النظام:</b> تدير الحاسوب نفسه، مثل نظام التشغيل والمترجمات ومشغلات الأجهزة.</li><li><b>البرامج التطبيقية:</b> تخدم المستخدم مباشرة، مثل معالج النصوص والمتصفح.</li></ul> <h4>مستويات لغات البرمجة</h4> <ul><li><b>لغة الآلة:</b> أصفار وآحاد يفهمها المعالج مباشرة، وتختلف من معالج لآخر.</li> <li><b>لغة التجميع ⁦(Assembly)⁩:</b> رموز مختصرة مثل ⁦MOV⁩ و⁦ADD⁩ تقابل تعليمات الآلة، وتحتاج مجمِّعًا ⁦(Assembler)⁩.</li> <li><b>اللغات عالية المستوى:</b> قريبة من لغة الإنسان مثل ⁦C++⁩ و⁦Python⁩ و⁦Java⁩، وتحتاج مترجمًا.</li></ul> <h4>أول برنامج بلغة ⁦C++⁩</h4><pre class='code'>#include &lt;iostream&gt;      // ملف رأسي لعمليات الإدخال والإخراج\nusing namespace std;\n\nint main() {\n    // تعليق من سطر واحد\n    cout &lt;&lt; &quot;Hello, Almueed!&quot; &lt;&lt; endl;   /* طباعة */\n    return 0;\n}</pre><p>كل برنامج يبدأ تنفيذه من الدالة <span class='m'>main</span>، وكل عبارة تنتهي بفاصلة منقوطة. <span class='m'>cout</span> للإخراج و<span class='m'>cin</span> للإدخال.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المعالج لا يفهم إلا أصفارًا وآحادًا. ولغات البرمجة سلّم بينه وبين الإنسان: كلما صعدت سهلت الكتابة، واحتجت أداة تترجم إلى الأسفل.</p><h4>مثال محلول</h4><div class='ex'><p>أول برنامج كامل. السطر الأول يستدعي مكتبة الإدخال والإخراج، والتنفيذ يبدأ من ⁦main⁩.</p><pre class='code'>#include &lt;iostream&gt;\nusing namespace std;\nint main() {\n    cout &lt;&lt; &quot;Hello, Iraq&quot; &lt;&lt; endl;\n    return 0;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>Hello, Iraq</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Machine language⁩</bdi>: لغة الآلة، <bdi class='ltr'>⁦Assembly⁩</bdi>: لغة التجميع، <bdi class='ltr'>⁦High-level language⁩</bdi>: لغة عالية المستوى، <bdi class='ltr'>⁦Program⁩</bdi>: برنامج، <bdi class='ltr'>⁦Operating system⁩</bdi>: نظام التشغيل.</p><h4>أخطاء شائعة</h4><ul><li>الظن أن ملف لغة الآلة المصنوع لمعالج يعمل على كل معالج.</li><li>عد نظام التشغيل من البرامج التطبيقية؛ هو من برامج النظام.</li><li>حفظ الملف بامتداد <code>.txt</code>، وامتداد شفرة ⁦⁦C++⁩⁩ هو <code>.cpp</code>.</li></ul><h4>الخلاصة</h4><p>تتدرج اللغات من لغة الآلة إلى اللغات العالية، والمترجم يصل بين طرفيها.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/6-096-introduction-to-c-january-iap-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 6.096, Introduction to C++⁩</bdi></a>؛ <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "نظام التشغيل من:",
@@ -30,12 +30,34 @@
      ],
      "answer": 1,
      "why": "input/output stream."
+    },
+    {
+     "q": "من أين يبدأ تنفيذ برنامج ⁦C++⁩؟",
+     "options": [
+      "من أول سطر في الملف",
+      "من آخر دالة",
+      "من ⁦#include⁩",
+      "من الدالة ⁦main⁩"
+     ],
+     "answer": 3,
+     "why": "⁦main⁩ نقطة البدء مهما كان موضعها في الملف."
+    },
+    {
+     "q": "أي مما يأتي من برامج النظام؟",
+     "options": [
+      "مشغل الطابعة",
+      "متصفح الإنترنت",
+      "محرر الصور",
+      "لعبة"
+     ],
+     "answer": 0,
+     "why": "مشغل الجهاز يصل نظام التشغيل بالعتاد."
     }
    ]
   },
   {
    "title": "المترجم والمفسر وأنواع الأخطاء ودورة حياة البرنامج",
-   "html": "<ul><li><b>المترجم ⁦(Compiler)⁩:</b> يحول البرنامج كاملًا إلى لغة الآلة مرة واحدة، فينتج <b>ملف كائن ⁦(object file)⁩</b>، ثم يربطه الرابط ⁦(Linker)⁩ بالمكتبات فينتج <b>ملفًا تنفيذيًّا</b>. مثال: ⁦C++⁩.</li> <li><b>المفسر ⁦(Interpreter)⁩:</b> ينفذ البرنامج سطرًا سطرًا دون ملف تنفيذي مستقل. مثال: ⁦Python⁩.</li></ul> <h4>أنواع الأخطاء</h4> <ul><li><b>أخطاء قواعدية ⁦(Syntax)⁩:</b> مخالفة قواعد اللغة، مثل نسيان الفاصلة المنقوطة؛ يكتشفها المترجم.</li> <li><b>أخطاء وقت التشغيل ⁦(Runtime)⁩:</b> تظهر أثناء التنفيذ، مثل القسمة على صفر.</li> <li><b>أخطاء منطقية ⁦(Logic)⁩:</b> البرنامج يعمل لكنه يعطي نتيجة خاطئة، مثل استعمال + مكان *؛ أصعبها اكتشافًا.</li></ul> <h4>دورة حياة تطوير البرنامج</h4> <ol><li>تحليل المسألة وتحديد المدخلات والمخرجات.</li><li>تصميم الحل (خوارزمية ومخطط انسيابي).</li><li>كتابة الشفرة.</li><li>الترجمة والتنفيذ.</li><li>الاختبار وتصحيح الأخطاء.</li><li>التوثيق والصيانة.</li></ol>",
+   "html": "<ul><li><b>المترجم ⁦(Compiler)⁩:</b> يحول البرنامج كاملًا إلى لغة الآلة مرة واحدة، فينتج <b>ملف كائن ⁦(object file)⁩</b>، ثم يربطه الرابط ⁦(Linker)⁩ بالمكتبات فينتج <b>ملفًا تنفيذيًّا</b>. مثال: ⁦C++⁩.</li> <li><b>المفسر ⁦(Interpreter)⁩:</b> ينفذ البرنامج سطرًا سطرًا دون ملف تنفيذي مستقل. مثال: ⁦Python⁩.</li></ul> <h4>أنواع الأخطاء</h4> <ul><li><b>أخطاء قواعدية ⁦(Syntax)⁩:</b> مخالفة قواعد اللغة، مثل نسيان الفاصلة المنقوطة؛ يكتشفها المترجم.</li> <li><b>أخطاء وقت التشغيل ⁦(Runtime)⁩:</b> تظهر أثناء التنفيذ، مثل القسمة على صفر.</li> <li><b>أخطاء منطقية ⁦(Logic)⁩:</b> البرنامج يعمل لكنه يعطي نتيجة خاطئة، مثل استعمال + مكان *؛ أصعبها اكتشافًا.</li></ul> <h4>دورة حياة تطوير البرنامج</h4> <ol><li>تحليل المسألة وتحديد المدخلات والمخرجات.</li><li>تصميم الحل (خوارزمية ومخطط انسيابي).</li><li>كتابة الشفرة.</li><li>الترجمة والتنفيذ.</li><li>الاختبار وتصحيح الأخطاء.</li><li>التوثيق والصيانة.</li></ol><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المترجم يشبه مترجم كتاب ينقله كاملًا ثم يسلمه، والمفسر يشبه مترجمًا فوريًّا ينقل جملة بعد جملة أثناء الكلام.</p><h4>مثال محلول</h4><div class='ex'><p>خطأ منطقي لا يكتشفه المترجم: قسمة عددين صحيحين قبل التحويل. السطر الأول خاطئ والثاني صحيح.</p><pre class='code'>#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nint main() {\n    int a = 80, b = 85;\n    double wrong = (a + b) / 2;\n    double right = (a + b) / 2.0;\n    cout &lt;&lt; wrong &lt;&lt; &quot; &quot; &lt;&lt; right &lt;&lt; endl;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>82 82.5</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Compiler⁩</bdi>: مترجم، <bdi class='ltr'>⁦Interpreter⁩</bdi>: مفسر، <bdi class='ltr'>⁦Linker⁩</bdi>: رابط، <bdi class='ltr'>⁦Syntax error⁩</bdi>: خطأ قواعدي، <bdi class='ltr'>⁦Runtime error⁩</bdi>: خطأ وقت التشغيل، <bdi class='ltr'>⁦Logic error⁩</bdi>: خطأ منطقي، <bdi class='ltr'>⁦Debugging⁩</bdi>: تصحيح الأخطاء.</p><h4>أخطاء شائعة</h4><ul><li>الظن أن نجاح الترجمة يعني صحة النتائج.</li><li>إهمال تحذيرات المترجم؛ شغّله بالخيار <code>-Wall</code>.</li><li>قراءة آخر رسالة خطأ أولًا؛ والصواب البدء بالأولى، فقد تكون سبب ما بعدها.</li></ul><h4>الخلاصة</h4><p>الخطأ القواعدي يكشفه المترجم، وخطأ التشغيل يظهر عند التنفيذ، والخطأ المنطقي يكشفه الاختبار بقيم معروفة النتيجة.</p><p class='refs'><b>المصادر:</b> <a href='https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦GCC: Warning Options⁩</bdi></a>؛ <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "برنامج يحسب معدل ثلاث درجات فيقسم مجموعها على 2، هذا الخطأ:",
@@ -58,12 +80,34 @@
      ],
      "answer": 2,
      "why": "Linker."
+    },
+    {
+     "q": "برنامج يحسب معدل 80 و85 فيعطي 82 عوضًا عن 82.5. ما نوع الخطأ؟",
+     "options": [
+      "قواعدي",
+      "منطقي",
+      "خطأ ربط",
+      "عطل في الجهاز"
+     ],
+     "answer": 1,
+     "why": "البرنامج يعمل ويعطي نتيجة خاطئة، والسبب القسمة الصحيحة."
+    },
+    {
+     "q": "ما عمل الرابط ⁦(Linker)⁩؟",
+     "options": [
+      "يكتب الشفرة المصدرية",
+      "ينفذ البرنامج سطرًا سطرًا",
+      "يجمع ملفات الكائن والمكتبات في ملف تنفيذي",
+      "يصحح الأخطاء المنطقية"
+     ],
+     "answer": 2,
+     "why": "الرابط يأتي بعد الترجمة ويصل الاستدعاءات بتعريفاتها."
     }
    ]
   },
   {
    "title": "الخوارزميات والمخططات الانسيابية",
-   "html": "<p>الخوارزمية خطوات منتهية ومرتبة ومحددة لحل مسألة. والمخطط الانسيابي تمثيلها بالرسم.</p> <h4>أشكال المخطط الانسيابي</h4> <ul><li><b>شكل بيضوي:</b> البداية والنهاية.</li><li><b>متوازي أضلاع:</b> الإدخال والإخراج.</li><li><b>مستطيل:</b> المعالجة والحساب.</li><li><b>معين:</b> القرار (شرط له مخرجان: نعم ولا).</li><li><b>الأسهم:</b> اتجاه سير التنفيذ.</li></ul> <div class='ex'><b>خوارزمية إيجاد الأكبر بين عددين:</b><br>1. ابدأ. 2. أدخل ⁦a⁩ و⁦b. 3⁩. إذا كان ⁦a &gt; b⁩ اطبع ⁦a⁩، وإلا اطبع ⁦b. 4⁩. توقف.</div>",
+   "html": "<p>الخوارزمية خطوات منتهية ومرتبة ومحددة لحل مسألة. والمخطط الانسيابي تمثيلها بالرسم.</p> <h4>أشكال المخطط الانسيابي</h4> <ul><li><b>شكل بيضوي:</b> البداية والنهاية.</li><li><b>متوازي أضلاع:</b> الإدخال والإخراج.</li><li><b>مستطيل:</b> المعالجة والحساب.</li><li><b>معين:</b> القرار (شرط له مخرجان: نعم ولا).</li><li><b>الأسهم:</b> اتجاه سير التنفيذ.</li></ul> <div class='ex'><b>خوارزمية إيجاد الأكبر بين عددين:</b><br>1. ابدأ. 2. أدخل ⁦a⁩ و⁦b. 3⁩. إذا كان ⁦a &gt; b⁩ اطبع ⁦a⁩، وإلا اطبع ⁦b. 4⁩. توقف.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الخوارزمية وصفة: مقادير معلومة وخطوات مرتبة تنتهي بنتيجة. ارسمها على الورق قبل كتابة الشفرة، وجربها بأعداد صغيرة.</p><h4>مثال محلول</h4><div class='ex'><p>إيجاد أكبر ثلاثة أعداد: (1) اجعل الأكبر يساوي ⁦a. (2)⁩ إن كان ⁦b⁩ أكبر منه فاجعله ⁦b. (3)⁩ إن كان ⁦c⁩ أكبر منه فاجعله ⁦c. (4)⁩ اطبع الأكبر. تتبع القيم 4 و9 و7: يبدأ 4، ثم يصبح 9، ثم يبقى 9.</p><pre class='code'>#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nint main() {\n    int a = 4, b = 9, c = 7;\n    int mx = a;\n    if (b &gt; mx) mx = b;\n    if (c &gt; mx) mx = c;\n    cout &lt;&lt; mx &lt;&lt; endl;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>9</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Algorithm⁩</bdi>: خوارزمية، <bdi class='ltr'>⁦Flowchart⁩</bdi>: مخطط انسيابي، <bdi class='ltr'>⁦Pseudocode⁩</bdi>: شفرة وصفية، <bdi class='ltr'>⁦Trace table⁩</bdi>: جدول تتبع، <bdi class='ltr'>⁦Decision⁩</bdi>: قرار.</p><h4>أخطاء شائعة</h4><ul><li>ترك المعين بمخرج واحد؛ للقرار مخرجان: نعم ولا.</li><li>خطوة غامضة مثل «احسب الناتج» دون بيان الطريقة.</li><li>خوارزمية لا تنتهي لأن شرط التوقف لا يتحقق.</li></ul><h4>الخلاصة</h4><p>الخوارزمية منتهية ومحددة ومرتبة، والتتبع بالقيم يكشف الخلل قبل البرمجة.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/6-096-introduction-to-c-january-iap-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 6.096, Introduction to C++⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "الشكل المستعمل للشرط في المخطط الانسيابي:",
@@ -75,12 +119,34 @@
      ],
      "answer": 1,
      "why": "القرار له مخرجان."
+    },
+    {
+     "q": "أي شكل يمثل الإدخال والإخراج في المخطط الانسيابي؟",
+     "options": [
+      "المعين",
+      "متوازي الأضلاع",
+      "المستطيل",
+      "الشكل البيضوي"
+     ],
+     "answer": 1,
+     "why": "المعين للقرار، والمستطيل للمعالجة، والبيضوي للبداية والنهاية."
+    },
+    {
+     "q": "كم مقارنة تحتاج الخوارزمية أعلاه لإيجاد أكبر خمسة أعداد؟",
+     "options": [
+      "5",
+      "3",
+      "4",
+      "10"
+     ],
+     "answer": 2,
+     "why": "نبدأ بالأول ثم نقارن بكل واحد من الأربعة الباقية."
     }
    ]
   },
   {
    "title": "المتغيرات وأنواع البيانات والثوابت والعوامل",
-   "html": "<h4>أنواع البيانات الأساسية</h4> <ul><li><span class='m'>int</span>: عدد صحيح (4 بايت عادة).</li><li><span class='m'>float</span> و<span class='m'>double</span>: أعداد حقيقية، والثاني أدق.</li><li><span class='m'>char</span>: حرف واحد (1 بايت) بين علامتي اقتباس مفردتين.</li><li><span class='m'>bool</span>: ⁦true⁩ أو ⁦false⁩.</li><li><span class='m'>string</span>: سلسلة حروف.</li></ul><pre class='code'>int age = 20;\ndouble gpa = 87.5;\nchar grade = &#x27;A&#x27;;\nconst double PI = 3.14159;   // ثابت لا يتغير</pre><h4>العوامل</h4> <ul><li><b>الحسابية:</b> + − * / %. وقسمة عددين صحيحين تعطي عددًا صحيحًا: <span class='m'>7/2 = 3</span>، و<span class='m'>7 % 2 = 1</span>.</li> <li><b>العلائقية:</b> ⁦== != &lt; &gt; &lt;= &gt;=⁩.</li> <li><b>المنطقية:</b> && (و)، || (أو)، ! (نفي).</li> <li><b>الثنائية ⁦(Bitwise)⁩:</b> ⁦& | ^ ~ &lt;&lt; &gt;&gt;⁩.</li> <li><b>الزيادة والنقصان:</b> <span class='m'>x++</span> يستعمل القيمة ثم يزيدها، و<span class='m'>++x</span> يزيدها ثم يستعملها.</li> <li><b>التحويل ⁦(Cast)⁩:</b> <span class='m'>(double)7/2 = 3.5</span>.</li> <li><b>الإسناد المركب:</b> <span class='m'>x += 3</span> تعني <span class='m'>x = x + 3</span>.</li></ul>",
+   "html": "<h4>أنواع البيانات الأساسية</h4> <ul><li><span class='m'>int</span>: عدد صحيح (4 بايت عادة).</li><li><span class='m'>float</span> و<span class='m'>double</span>: أعداد حقيقية، والثاني أدق.</li><li><span class='m'>char</span>: حرف واحد (1 بايت) بين علامتي اقتباس مفردتين.</li><li><span class='m'>bool</span>: ⁦true⁩ أو ⁦false⁩.</li><li><span class='m'>string</span>: سلسلة حروف.</li></ul><pre class='code'>int age = 20;\ndouble gpa = 87.5;\nchar grade = &#x27;A&#x27;;\nconst double PI = 3.14159;   // ثابت لا يتغير</pre><h4>العوامل</h4> <ul><li><b>الحسابية:</b> + − * / %. وقسمة عددين صحيحين تعطي عددًا صحيحًا: <span class='m'>7/2 = 3</span>، و<span class='m'>7 % 2 = 1</span>.</li> <li><b>العلائقية:</b> ⁦== != &lt; &gt; &lt;= &gt;=⁩.</li> <li><b>المنطقية:</b> && (و)، || (أو)، ! (نفي).</li> <li><b>الثنائية ⁦(Bitwise)⁩:</b> ⁦& | ^ ~ &lt;&lt; &gt;&gt;⁩.</li> <li><b>الزيادة والنقصان:</b> <span class='m'>x++</span> يستعمل القيمة ثم يزيدها، و<span class='m'>++x</span> يزيدها ثم يستعملها.</li> <li><b>التحويل ⁦(Cast)⁩:</b> <span class='m'>(double)7/2 = 3.5</span>.</li> <li><b>الإسناد المركب:</b> <span class='m'>x += 3</span> تعني <span class='m'>x = x + 3</span>.</li></ul><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>في ⁦⁦C++⁩⁩ تعلن نوع المتغير قبل استعماله، فيحجز له المترجم حجمًا مناسبًا ويمنعك من خلط الأنواع خلطًا ضارًّا.</p><h4>مثال محلول</h4><div class='ex'><p>أثر النوع في القسمة، والفرق بين الزيادة قبل الاستعمال وبعده.</p><pre class='code'>#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nint main() {\n    int a = 7, b = 2, x = 5;\n    cout &lt;&lt; a / b &lt;&lt; &quot; &quot; &lt;&lt; static_cast&lt;double&gt;(a) / b &lt;&lt; endl;\n    int y = x++ + 2;\n    cout &lt;&lt; y &lt;&lt; &quot; &quot; &lt;&lt; x &lt;&lt; endl;\n    cout &lt;&lt; (0.1 + 0.2 == 0.3) &lt;&lt; endl;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>3 3.5\n7 6\n0</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Declaration⁩</bdi>: إعلان، <bdi class='ltr'>⁦Constant⁩</bdi>: ثابت، <bdi class='ltr'>⁦Integer division⁩</bdi>: قسمة صحيحة، <bdi class='ltr'>⁦Type casting⁩</bdi>: تحويل النوع، <bdi class='ltr'>⁦Precedence⁩</bdi>: أسبقية العوامل، <bdi class='ltr'>⁦Overflow⁩</bdi>: فيض.</p><h4>أخطاء شائعة</h4><ul><li>استعمال متغير محلي قبل إعطائه قيمة، وقيمته عندئذ غير معروفة.</li><li>كتابة <code>if (x = 5)</code> عوضًا عن <code>x == 5</code>، وهي إسناد يصدق دائمًا.</li><li>مقارنة أعداد حقيقية بالمساواة التامة، مثل <code>0.1 + 0.2 == 0.3</code>، ونتيجتها خطأ.</li></ul><h4>الخلاصة</h4><p>اختر النوع بحسب القيمة، وحوّل أحد الطرفين إلى ⁦double⁩ إذا أردت قسمة حقيقية.</p><p class='refs'><b>المصادر:</b> <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>؛ <a href='https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines' target='_blank' rel='noopener'><bdi class='ltr'>⁦C++ Core Guidelines⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "قيمة 17 % 5 في ⁦C++⁩:",
@@ -114,12 +180,34 @@
      ],
      "answer": 1,
      "why": "قسمة صحيحة تهمل الكسر."
+    },
+    {
+     "q": "ما قيمة ⁦y⁩ بعد: ⁦int x = 5; int y = x++ + 2;⁩؟",
+     "options": [
+      "7",
+      "8",
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "why": "⁦x++⁩ تعيد القيمة القديمة 5 ثم تزيد ⁦x⁩، فقيمة ⁦y⁩ تساوي 7."
+    },
+    {
+     "q": "ما ناتج ⁦17 % 5 + 17 / 5⁩ مع الأعداد الصحيحة؟",
+     "options": [
+      "3",
+      "5.4",
+      "6",
+      "5"
+     ],
+     "answer": 3,
+     "why": "الباقي 2 والقسمة الصحيحة 3، ومجموعهما 5."
     }
    ]
   },
   {
    "title": "اتخاذ القرار: if وif-else",
-   "html": "<pre class='code'>int mark;\ncin &gt;&gt; mark;\nif (mark &gt;= 50)\n    cout &lt;&lt; &quot;ناجح&quot;;\nelse\n    cout &lt;&lt; &quot;راسب&quot;;</pre><h4>⁦if-else⁩ المتداخلة والسلسلة</h4><pre class='code'>if (mark &gt;= 90)      cout &lt;&lt; &quot;امتياز&quot;;\nelse if (mark &gt;= 80) cout &lt;&lt; &quot;جيد جدًّا&quot;;\nelse if (mark &gt;= 70) cout &lt;&lt; &quot;جيد&quot;;\nelse if (mark &gt;= 60) cout &lt;&lt; &quot;متوسط&quot;;\nelse if (mark &gt;= 50) cout &lt;&lt; &quot;مقبول&quot;;\nelse                 cout &lt;&lt; &quot;راسب&quot;;</pre><p>إذا كان جسم الشرط أكثر من عبارة نضعه بين قوسين معقوفين { }. ومن الأخطاء الشائعة كتابة <span class='m'>if (x = 5)</span> بعلامة إسناد بدل المقارنة <span class='m'>==</span>.</p> <h4>العامل الشرطي الثلاثي</h4> <p><span class='m'>max = (a &gt; b) ? a : b;</span></p>",
+   "html": "<pre class='code'>int mark;\ncin &gt;&gt; mark;\nif (mark &gt;= 50)\n    cout &lt;&lt; &quot;ناجح&quot;;\nelse\n    cout &lt;&lt; &quot;راسب&quot;;</pre><h4>⁦if-else⁩ المتداخلة والسلسلة</h4><pre class='code'>if (mark &gt;= 90)      cout &lt;&lt; &quot;امتياز&quot;;\nelse if (mark &gt;= 80) cout &lt;&lt; &quot;جيد جدًّا&quot;;\nelse if (mark &gt;= 70) cout &lt;&lt; &quot;جيد&quot;;\nelse if (mark &gt;= 60) cout &lt;&lt; &quot;متوسط&quot;;\nelse if (mark &gt;= 50) cout &lt;&lt; &quot;مقبول&quot;;\nelse                 cout &lt;&lt; &quot;راسب&quot;;</pre><p>إذا كان جسم الشرط أكثر من عبارة نضعه بين قوسين معقوفين { }. ومن الأخطاء الشائعة كتابة <span class='m'>if (x = 5)</span> بعلامة إسناد بدل المقارنة <span class='m'>==</span>.</p> <h4>العامل الشرطي الثلاثي</h4> <p><span class='m'>max = (a &gt; b) ? a : b;</span></p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>⁦if⁩ تفتح طريقًا وتغلق آخر. وفي سلسلة ⁦else if⁩ يُنفذ أول شرط يصدق ثم تُترك البقية، فترتيب الشروط جزء من المنطق.</p><h4>مثال محلول</h4><div class='ex'><p>تصنيف مثلث من أطوال أضلاعه، مع فحص إمكان وجوده أولًا: مجموع كل ضلعين أكبر من الثالث.</p><pre class='code'>#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nstring kind(int a, int b, int c) {\n    if (a + b &lt;= c || a + c &lt;= b || b + c &lt;= a) return &quot;invalid&quot;;\n    else if (a == b &amp;&amp; b == c) return &quot;equilateral&quot;;\n    else if (a == b || b == c || a == c) return &quot;isosceles&quot;;\n    else return &quot;scalene&quot;;\n}\nint main() {\n    cout &lt;&lt; kind(3, 3, 3) &lt;&lt; &quot; &quot; &lt;&lt; kind(5, 5, 8) &lt;&lt; &quot; &quot; &lt;&lt; kind(3, 4, 5) &lt;&lt; &quot; &quot; &lt;&lt; kind(1, 2, 3) &lt;&lt; endl;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>equilateral isosceles scalene invalid</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Condition⁩</bdi>: شرط، <bdi class='ltr'>⁦Block⁩</bdi>: كتلة، <bdi class='ltr'>⁦Dangling else⁩</bdi>: ⁦else⁩ المعلقة، <bdi class='ltr'>⁦Relational operator⁩</bdi>: عامل علائقي، <bdi class='ltr'>⁦Ternary operator⁩</bdi>: العامل الشرطي.</p><h4>أخطاء شائعة</h4><ul><li>فاصلة منقوطة بعد الشرط: <code>if (x &gt; 0);</code> فتنفصل العبارة التالية عن الشرط.</li><li>كتابة <code>0 &lt; x &lt; 10</code>؛ والصواب <code>x &gt; 0 &amp;&amp; x &lt; 10</code>.</li><li>إهمال الأقواس المعقوفة حين يحتوي الفرع أكثر من عبارة.</li></ul><h4>الخلاصة</h4><p>افحص الحالات غير الصالحة أولًا، ثم رتب بقية الشروط من الأخص إلى الأعم.</p><p class='refs'><b>المصادر:</b> <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "ناتج الشرط ⁦if (x = 0)⁩ في ⁦C++⁩:",
@@ -131,12 +219,34 @@
      ],
      "answer": 1,
      "why": "الإسناد يعطي 0 فيُعامل الشرط على أنه ⁦false⁩."
+    },
+    {
+     "q": "ما قيمة التعبير ⁦0 &lt; x &lt; 10⁩ في ⁦C++⁩ عندما ⁦x = 50⁩؟",
+     "options": [
+      "خطأ في الترجمة",
+      "false",
+      "true",
+      "غير معرفة"
+     ],
+     "answer": 2,
+     "why": "يُحسب ⁦0 &lt; 50⁩ أولًا فيعطي 1، ثم ⁦1 &lt; 10⁩ صحيح، فالنتيجة صحيحة مع أن ⁦x⁩ خارج المجال."
+    },
+    {
+     "q": "بأي ⁦if⁩ ترتبط ⁦else⁩ إذا لم تُكتب أقواس؟",
+     "options": [
+      "بأول ⁦if⁩ في البرنامج",
+      "بأقرب ⁦if⁩ سابقة لا ⁦else⁩ لها",
+      "بكل عبارات ⁦if⁩",
+      "لا ترتبط بشيء"
+     ],
+     "answer": 1,
+     "why": "هذه قاعدة ⁦else⁩ المعلقة، والأقواس تزيل اللبس."
     }
    ]
   },
   {
    "title": "عبارة switch وbreak",
-   "html": "<pre class='code'>char op; double a, b;\ncin &gt;&gt; a &gt;&gt; op &gt;&gt; b;\nswitch (op) {\n    case &#x27;+&#x27;: cout &lt;&lt; a + b; break;\n    case &#x27;-&#x27;: cout &lt;&lt; a - b; break;\n    case &#x27;*&#x27;: cout &lt;&lt; a * b; break;\n    case &#x27;/&#x27;: if (b != 0) cout &lt;&lt; a / b; else cout &lt;&lt; &quot;خطأ&quot;; break;\n    default:  cout &lt;&lt; &quot;عامل غير معروف&quot;;\n}</pre><ul><li>يعمل ⁦switch⁩ مع القيم الصحيحة والحروف فقط، لا مع الأعداد الحقيقية والسلاسل.</li> <li>نسيان <span class='m'>break</span> يجعل التنفيذ يكمل إلى الحالات التي بعدها ⁦(fall-through)⁩.</li> <li><span class='m'>default</span> تنفذ إذا لم تطابق أي حالة.</li></ul>",
+   "html": "<pre class='code'>char op; double a, b;\ncin &gt;&gt; a &gt;&gt; op &gt;&gt; b;\nswitch (op) {\n    case &#x27;+&#x27;: cout &lt;&lt; a + b; break;\n    case &#x27;-&#x27;: cout &lt;&lt; a - b; break;\n    case &#x27;*&#x27;: cout &lt;&lt; a * b; break;\n    case &#x27;/&#x27;: if (b != 0) cout &lt;&lt; a / b; else cout &lt;&lt; &quot;خطأ&quot;; break;\n    default:  cout &lt;&lt; &quot;عامل غير معروف&quot;;\n}</pre><ul><li>يعمل ⁦switch⁩ مع القيم الصحيحة والحروف فقط، لا مع الأعداد الحقيقية والسلاسل.</li> <li>نسيان <span class='m'>break</span> يجعل التنفيذ يكمل إلى الحالات التي بعدها ⁦(fall-through)⁩.</li> <li><span class='m'>default</span> تنفذ إذا لم تطابق أي حالة.</li></ul><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>⁦switch⁩ تختار مسارًا بحسب قيمة واحدة، مثل لوحة المصعد: رقم الطابق يحدد الوجهة. وهي أوضح من سلسلة ⁦if⁩ حين تقارن متغيرًا واحدًا بقيم ثابتة.</p><h4>مثال محلول</h4><div class='ex'><p>عدد أيام الشهر في سنة بسيطة. هنا تُجمع حالات متعددة عمدًا في مخرج واحد.</p><pre class='code'>#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nint days(int m) {\n    switch (m) {\n        case 2: return 28;\n        case 4: case 6: case 9: case 11: return 30;\n        default: return (m &gt;= 1 &amp;&amp; m &lt;= 12) ? 31 : 0;\n    }\n}\nint main() {\n    cout &lt;&lt; days(1) &lt;&lt; &quot; &quot; &lt;&lt; days(2) &lt;&lt; &quot; &quot; &lt;&lt; days(11) &lt;&lt; &quot; &quot; &lt;&lt; days(13) &lt;&lt; endl;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>31 28 30 0</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Case label⁩</bdi>: وسم الحالة، <bdi class='ltr'>⁦Default⁩</bdi>: الحالة الافتراضية، <bdi class='ltr'>⁦Fall-through⁩</bdi>: السقوط إلى الحالة التالية، <bdi class='ltr'>⁦Enumeration⁩</bdi>: تعداد.</p><h4>أخطاء شائعة</h4><ul><li>نسيان <code>break</code> فيستمر التنفيذ في الحالة التالية.</li><li>كتابة مجال مثل <code>case 1-5</code>، وهو يُحسب طرحًا يساوي -4.</li><li>إهمال <code>default</code> فلا يُكتشف الإدخال غير المتوقع.</li></ul><h4>الخلاصة</h4><p>⁦switch⁩ لقيمة صحيحة أو حرف مع ثوابت، و⁦if⁩ للمجالات والشروط المركبة.</p><p class='refs'><b>المصادر:</b> <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "إذا نسينا ⁦break⁩ في ⁦case⁩، فإن:",
@@ -148,12 +258,34 @@
      ],
      "answer": 1,
      "why": "fall-through."
+    },
+    {
+     "q": "ماذا يطبع ⁦switch(2)⁩ إذا كانت الحالات 1 و2 و3 تطبع ⁦A⁩ و⁦B⁩ و⁦C⁩ دون أي ⁦break⁩؟",
+     "options": [
+      "B",
+      "ABC",
+      "BC",
+      "C"
+     ],
+     "answer": 2,
+     "why": "يبدأ من الحالة 2 ويسقط إلى 3."
+    },
+    {
+     "q": "أي تعبير لا يصلح في ⁦switch⁩؟",
+     "options": [
+      "متغير من نوع ⁦char⁩",
+      "متغير من نوع ⁦int⁩",
+      "قيمة من نوع ⁦enum⁩",
+      "متغير من نوع ⁦double⁩"
+     ],
+     "answer": 3,
+     "why": "التعبير يجب أن يكون صحيحًا أو تعدادًا."
     }
    ]
   },
   {
    "title": "التكرار: for وwhile وdo-while، وbreak وcontinue",
-   "html": "<pre class='code'>// for: عدد التكرارات معروف\nfor (int i = 1; i &lt;= 10; i++)\n    sum += i;\n\n// while: يفحص الشرط أولًا، وقد لا ينفذ أبدًا\nwhile (n &gt; 0) { s += n % 10; n /= 10; }   // مجموع أرقام n\n\n// do-while: ينفذ مرة واحدة على الأقل\ndo { cin &gt;&gt; x; } while (x &lt; 0);</pre><ul><li><span class='m'>break</span>: يخرج من الحلقة فورًا.</li><li><span class='m'>continue</span>: يتجاوز بقية الدورة الحالية وينتقل إلى الدورة التالية.</li></ul> <div class='ex'>طباعة الأعداد الزوجية من 1 إلى 20 مع تجاوز الفردية: <span class='m'>for(i=1;i&lt;=20;i++){ if(i%2) continue; cout&lt;&lt;i; }</span></div>",
+   "html": "<pre class='code'>// for: عدد التكرارات معروف\nfor (int i = 1; i &lt;= 10; i++)\n    sum += i;\n\n// while: يفحص الشرط أولًا، وقد لا ينفذ أبدًا\nwhile (n &gt; 0) { s += n % 10; n /= 10; }   // مجموع أرقام n\n\n// do-while: ينفذ مرة واحدة على الأقل\ndo { cin &gt;&gt; x; } while (x &lt; 0);</pre><ul><li><span class='m'>break</span>: يخرج من الحلقة فورًا.</li><li><span class='m'>continue</span>: يتجاوز بقية الدورة الحالية وينتقل إلى الدورة التالية.</li></ul> <div class='ex'>طباعة الأعداد الزوجية من 1 إلى 20 مع تجاوز الفردية: <span class='m'>for(i=1;i&lt;=20;i++){ if(i%2) continue; cout&lt;&lt;i; }</span></div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>كل حلقة فيها أربعة أجزاء: بداية، وشرط، وعمل، وتحديث. وأغلب أخطاء الحلقات من واحد منها.</p><h4>مثال محلول</h4><div class='ex'><p>القاسم المشترك الأكبر بخوارزمية إقليدس، ثم مثلث نجوم بحلقتين متداخلتين. تتبع 48 و18: الباقي 12، ثم 6، ثم 0، فالجواب 6.</p><pre class='code'>#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nint main() {\n    int a = 48, b = 18;\n    while (b != 0) { int r = a % b; a = b; b = r; }\n    cout &lt;&lt; a &lt;&lt; endl;\n    for (int i = 1; i &lt;= 3; i++) {\n        for (int j = 1; j &lt;= i; j++) cout &lt;&lt; &quot;*&quot;;\n        cout &lt;&lt; endl;\n    }\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>6\n*\n**\n***</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Loop⁩</bdi>: حلقة، <bdi class='ltr'>⁦Counter⁩</bdi>: عداد، <bdi class='ltr'>⁦Sentinel value⁩</bdi>: قيمة إنهاء، <bdi class='ltr'>⁦Nested loops⁩</bdi>: حلقات متداخلة، <bdi class='ltr'>⁦Off-by-one error⁩</bdi>: خطأ الزيادة بواحد.</p><h4>أخطاء شائعة</h4><ul><li>كتابة <code>i &lt;= n</code> والمطلوب <code>i &lt; n</code>، فتزيد الدورات واحدة.</li><li>فاصلة منقوطة بعد <code>for(...)</code> فتدور الحلقة فارغة.</li><li>إهمال تحديث متغير ⁦while⁩.</li></ul><h4>الخلاصة</h4><p>⁦for⁩ للعدد المعلوم، و⁦while⁩ للشرط قبل التنفيذ، و⁦do-while⁩ حين يلزم تنفيذ مرة واحدة على الأقل.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/6-096-introduction-to-c-january-iap-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 6.096, Introduction to C++⁩</bdi></a>؛ <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "الحلقة التي تنفذ مرة واحدة على الأقل:",
@@ -176,12 +308,34 @@
      ],
      "answer": 1,
      "why": "⁦i = 0⁩، 3، 6، 9."
+    },
+    {
+     "q": "كم نجمة تُطبع في مثلث من 5 أسطر، السطر ⁦i⁩ فيه ⁦i⁩ نجمة؟",
+     "options": [
+      "10",
+      "15",
+      "25",
+      "5"
+     ],
+     "answer": 1,
+     "why": "1 + 2 + 3 + 4 + 5 = 15."
+    },
+    {
+     "q": "كم مرة تُنفذ حلقة ⁦do-while⁩ إذا كان شرطها خاطئًا من البداية؟",
+     "options": [
+      "مرة واحدة",
+      "صفرًا",
+      "مرتين",
+      "بلا نهاية"
+     ],
+     "answer": 0,
+     "why": "الشرط يُفحص بعد التنفيذ الأول."
     }
    ]
   },
   {
    "title": "المصفوفات أحادية البعد وثنائية البعد",
-   "html": "<pre class='code'>int a[5] = {4, 8, 15, 16, 23};   // الفهارس من 0 إلى 4\nint sum = 0;\nfor (int i = 0; i &lt; 5; i++) sum += a[i];\n\nint m[3][3];                     // مصفوفة 3×3\nfor (int i = 0; i &lt; 3; i++)\n    for (int j = 0; j &lt; 3; j++)\n        m[i][j] = (i == j) ? 1 : 0;   // مصفوفة الوحدة</pre><ul><li>أول عنصر فهرسه 0 وآخر عنصر فهرسه <span class='m'>n − 1</span>.</li><li>الوصول إلى فهرس خارج الحدود لا يكتشفه المترجم، ويسبب سلوكًا غير محدد.</li><li>في الثنائية: الفهرس الأول للصف والثاني للعمود، وعناصر القطر الرئيس يتساوى فيها ⁦i⁩ و⁦j⁩.</li></ul>",
+   "html": "<pre class='code'>int a[5] = {4, 8, 15, 16, 23};   // الفهارس من 0 إلى 4\nint sum = 0;\nfor (int i = 0; i &lt; 5; i++) sum += a[i];\n\nint m[3][3];                     // مصفوفة 3×3\nfor (int i = 0; i &lt; 3; i++)\n    for (int j = 0; j &lt; 3; j++)\n        m[i][j] = (i == j) ? 1 : 0;   // مصفوفة الوحدة</pre><ul><li>أول عنصر فهرسه 0 وآخر عنصر فهرسه <span class='m'>n − 1</span>.</li><li>الوصول إلى فهرس خارج الحدود لا يكتشفه المترجم، ويسبب سلوكًا غير محدد.</li><li>في الثنائية: الفهرس الأول للصف والثاني للعمود، وعناصر القطر الرئيس يتساوى فيها ⁦i⁩ و⁦j⁩.</li></ul><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المصفوفة خانات متجاورة من نوع واحد، ورقم الخانة يبدأ من الصفر لأنه يعبر عن البعد عن أول المصفوفة.</p><h4>مثال محلول</h4><div class='ex'><p>أكبر عنصر وموضعه، ثم مجموع القطر الرئيس في مصفوفة ثنائية: ⁦1 + 5 + 9 = 15⁩.</p><pre class='code'>#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nint main() {\n    int a[5] = {-7, -2, -9, -4, -5};\n    int p = 0;\n    for (int i = 1; i &lt; 5; i++) if (a[i] &gt; a[p]) p = i;\n    cout &lt;&lt; a[p] &lt;&lt; &quot; at &quot; &lt;&lt; p &lt;&lt; endl;\n    int m[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}, s = 0;\n    for (int i = 0; i &lt; 3; i++) s += m[i][i];\n    cout &lt;&lt; s &lt;&lt; endl;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>-2 at 1\n15</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Array⁩</bdi>: مصفوفة، <bdi class='ltr'>⁦Index⁩</bdi>: فهرس، <bdi class='ltr'>⁦Element⁩</bdi>: عنصر، <bdi class='ltr'>⁦Row⁩</bdi>: صف، <bdi class='ltr'>⁦Column⁩</bdi>: عمود، <bdi class='ltr'>⁦Out of bounds⁩</bdi>: خارج الحدود.</p><h4>أخطاء شائعة</h4><ul><li>الوصول إلى <code>a[5]</code> في مصفوفة من خمسة عناصر، وآخرها <code>a[4]</code>.</li><li>بدء متغير الأكبر من 0 فيخطئ مع القيم السالبة؛ ابدأ من <code>a[0]</code>.</li><li>عكس ترتيب الصف والعمود.</li></ul><h4>الخلاصة</h4><p>الفهارس من 0 إلى ⁦n − 1⁩، ومسؤولية البقاء داخل الحدود على المبرمج.</p><p class='refs'><b>المصادر:</b> <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>؛ <a href='https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines' target='_blank' rel='noopener'><bdi class='ltr'>⁦C++ Core Guidelines⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "في ⁦int a[10]⁩، فهرس آخر عنصر:",
@@ -204,12 +358,34 @@
      ],
      "answer": 1,
      "why": "4 × 5."
+    },
+    {
+     "q": "ما قيمة ⁦a[3]⁩ في ⁦int a[5] = {4, 8};⁩؟",
+     "options": [
+      "8",
+      "غير معرفة",
+      "4",
+      "0"
+     ],
+     "answer": 3,
+     "why": "حين تُعطى بعض القيم تُملأ البقية أصفارًا."
+    },
+    {
+     "q": "كم عنصرًا في ⁦int m[3][4]⁩؟",
+     "options": [
+      "7",
+      "12",
+      "34",
+      "16"
+     ],
+     "answer": 1,
+     "why": "ثلاثة صفوف في أربعة أعمدة."
     }
    ]
   },
   {
    "title": "الدوال: التعريف والنموذج والاستدعاء وتمرير المعاملات",
-   "html": "<p>الدالة جزء مستقل من البرنامج يؤدي مهمة محددة، وتسهل إعادة الاستعمال والتنظيم. ومنها <b>دوال جاهزة</b> في المكتبات مثل <span class='m'>sqrt</span> و<span class='m'>pow</span> في <span class='m'>&lt;cmath&gt;</span>، و<b>دوال يعرفها المبرمج</b>.</p><pre class='code'>int maxOf(int a, int b);          // النموذج (Prototype)\n\nint main() {\n    cout &lt;&lt; maxOf(7, 3);          // الاستدعاء\n}\n\nint maxOf(int a, int b) {         // التعريف\n    return (a &gt; b) ? a : b;\n}</pre><h4>تمرير المعاملات</h4> <ul><li><b>بالقيمة:</b> تُنسخ القيمة، والتعديل داخل الدالة لا يؤثر في الأصل.</li><li><b>بالمرجع (&):</b> تعمل الدالة على المتغير الأصلي نفسه.</li></ul><pre class='code'>void swap(int &amp;x, int &amp;y) { int t = x; x = y; y = t; }</pre><h4>أنواع الدوال حسب المعاملات والقيمة المعادة</h4> <ul><li>بلا معاملات ولا قيمة معادة: <span class='m'>void show()</span>.</li><li>بلا معاملات وتعيد قيمة: <span class='m'>int readMark()</span>.</li><li>بمعاملات ولا تعيد قيمة: <span class='m'>void printLine(int n)</span>.</li><li>بمعاملات وتعيد قيمة: <span class='m'>double area(double r)</span>.</li></ul>",
+   "html": "<p>الدالة جزء مستقل من البرنامج يؤدي مهمة محددة، وتسهل إعادة الاستعمال والتنظيم. ومنها <b>دوال جاهزة</b> في المكتبات مثل <span class='m'>sqrt</span> و<span class='m'>pow</span> في <span class='m'>&lt;cmath&gt;</span>، و<b>دوال يعرفها المبرمج</b>.</p><pre class='code'>int maxOf(int a, int b);          // النموذج (Prototype)\n\nint main() {\n    cout &lt;&lt; maxOf(7, 3);          // الاستدعاء\n}\n\nint maxOf(int a, int b) {         // التعريف\n    return (a &gt; b) ? a : b;\n}</pre><h4>تمرير المعاملات</h4> <ul><li><b>بالقيمة:</b> تُنسخ القيمة، والتعديل داخل الدالة لا يؤثر في الأصل.</li><li><b>بالمرجع (&):</b> تعمل الدالة على المتغير الأصلي نفسه.</li></ul><pre class='code'>void swap(int &amp;x, int &amp;y) { int t = x; x = y; y = t; }</pre><h4>أنواع الدوال حسب المعاملات والقيمة المعادة</h4> <ul><li>بلا معاملات ولا قيمة معادة: <span class='m'>void show()</span>.</li><li>بلا معاملات وتعيد قيمة: <span class='m'>int readMark()</span>.</li><li>بمعاملات ولا تعيد قيمة: <span class='m'>void printLine(int n)</span>.</li><li>بمعاملات وتعيد قيمة: <span class='m'>double area(double r)</span>.</li></ul><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>التمرير بالقيمة إعطاء صورة من الورقة، والتمرير بالمرجع إعطاء الورقة نفسها: التعديل على الصورة لا يمس الأصل.</p><h4>مثال محلول</h4><div class='ex'><p>المقارنة بين الطريقتين، ثم دالة تكرارية ذاتية تحسب المضروب: ⁦5! = 120⁩.</p><pre class='code'>#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nvoid byValue(int x) { x++; }\nvoid byRef(int &amp;x) { x++; }\nlong long fact(int n) { return n &lt;= 1 ? 1 : n * fact(n - 1); }\nint main() {\n    int n = 5;\n    byValue(n); cout &lt;&lt; n &lt;&lt; &quot; &quot;;\n    byRef(n); cout &lt;&lt; n &lt;&lt; endl;\n    cout &lt;&lt; fact(5) &lt;&lt; endl;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>5 6\n120</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Prototype⁩</bdi>: نموذج الدالة، <bdi class='ltr'>⁦Pass by value⁩</bdi>: تمرير بالقيمة، <bdi class='ltr'>⁦Pass by reference⁩</bdi>: تمرير بالمرجع، <bdi class='ltr'>⁦Recursion⁩</bdi>: استدعاء ذاتي، <bdi class='ltr'>⁦Base case⁩</bdi>: حالة التوقف، <bdi class='ltr'>⁦Overloading⁩</bdi>: تحميل الدوال.</p><h4>أخطاء شائعة</h4><ul><li>دالة نوعها ⁦int⁩ لا تعيد قيمة في بعض المسارات.</li><li>استدعاء ذاتي بلا حالة توقف، فتمتلئ ذاكرة المكدس.</li><li>كتابة النوع عند الاستدعاء: <code>maxOf(int 7, int 3)</code>.</li></ul><h4>الخلاصة</h4><p>النموذج يعلن الدالة، والتعريف يبين عملها، والمرجع يسمح لها بتعديل متغير من استدعاها.</p><p class='refs'><b>المصادر:</b> <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>؛ <a href='https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines' target='_blank' rel='noopener'><bdi class='ltr'>⁦C++ Core Guidelines⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "الدالة التي لا تعيد قيمة يكون نوعها:",
@@ -232,12 +408,34 @@
      ],
      "answer": 1,
      "why": "باستعمال &."
+    },
+    {
+     "q": "دالة ⁦void inc(int x){ x++; }⁩ استُدعيت على ⁦n = 5⁩. ما قيمة ⁦n⁩ بعدها؟",
+     "options": [
+      "6",
+      "5",
+      "0",
+      "غير معرفة"
+     ],
+     "answer": 1,
+     "why": "التمرير بالقيمة يعدل نسخة."
+    },
+    {
+     "q": "ما حالة التوقف في المضروب؟",
+     "options": [
+      "⁦n &lt;= 1⁩ تعيد 1",
+      "n &gt; 100",
+      "⁦n⁩ زوجي",
+      "لا حاجة إليها"
+     ],
+     "answer": 0,
+     "why": "0! و1! يساويان 1، وعندهما يتوقف الاستدعاء."
     }
    ]
   },
   {
    "title": "سلاسل الحروف وجدول ASCII",
-   "html": "<p>في ⁦C++⁩ طريقتان: مصفوفة حروف تنتهي بالحرف الصفري <span class='m'>'\\0'</span>، أو النوع <span class='m'>string</span> من المكتبة <span class='m'>&lt;string&gt;</span> وهو الأسهل.</p><pre class='code'>string name;\ngetline(cin, name);              // يقرأ سطرًا كاملًا مع المسافات\ncout &lt;&lt; name.length();\nfor (char c : name)\n    if (c &gt;= &#x27;a&#x27; &amp;&amp; c &lt;= &#x27;z&#x27;) cout &lt;&lt; char(c - 32);   // تحويل إلى حروف كبيرة</pre><p>كل حرف يُخزن برقمه في جدول <b>⁦ASCII⁩</b>: الحرف ⁦'A' = 65⁩، و⁦'a' = 97⁩، و'0' = 48. والفرق بين الحرف الصغير والكبير 32. لذلك نحول الرقم المكتوب حرفًا إلى قيمته بطرح '0'.</p> <p>ومن دوال ⁦string⁩: <span class='m'>length()</span>، <span class='m'>substr(pos, len)</span>، <span class='m'>find()</span>، والدمج بالعامل +.</p>",
+   "html": "<p>في ⁦C++⁩ طريقتان: مصفوفة حروف تنتهي بالحرف الصفري <span class='m'>'\\0'</span>، أو النوع <span class='m'>string</span> من المكتبة <span class='m'>&lt;string&gt;</span> وهو الأسهل.</p><pre class='code'>string name;\ngetline(cin, name);              // يقرأ سطرًا كاملًا مع المسافات\ncout &lt;&lt; name.length();\nfor (char c : name)\n    if (c &gt;= &#x27;a&#x27; &amp;&amp; c &lt;= &#x27;z&#x27;) cout &lt;&lt; char(c - 32);   // تحويل إلى حروف كبيرة</pre><p>كل حرف يُخزن برقمه في جدول <b>⁦ASCII⁩</b>: الحرف ⁦'A' = 65⁩، و⁦'a' = 97⁩، و'0' = 48. والفرق بين الحرف الصغير والكبير 32. لذلك نحول الرقم المكتوب حرفًا إلى قيمته بطرح '0'.</p> <p>ومن دوال ⁦string⁩: <span class='m'>length()</span>، <span class='m'>substr(pos, len)</span>، <span class='m'>find()</span>، والدمج بالعامل +.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الحرف يُخزن رقمًا، والجدول يحدد الرقم لكل حرف. لذلك يمكن جمع الحروف وطرحها ومقارنتها كما الأعداد.</p><h4>مثال محلول</h4><div class='ex'><p>تحويل نص أرقام إلى عدد يدويًّا، ثم عد الحروف العلة في كلمة.</p><pre class='code'>#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nint main() {\n    string d = &quot;2026&quot;;\n    int n = 0;\n    for (char c : d) n = n * 10 + (c - &#x27;0&#x27;);\n    cout &lt;&lt; n + 1 &lt;&lt; endl;\n    string w = &quot;engineering&quot;; int v = 0;\n    for (char c : w) if (string(&quot;aeiou&quot;).find(c) != string::npos) v++;\n    cout &lt;&lt; v &lt;&lt; &quot; &quot; &lt;&lt; int(&#x27;A&#x27;) &lt;&lt; &quot; &quot; &lt;&lt; sizeof(&quot;Iraq&quot;) &lt;&lt; endl;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>2027\n5 65 5</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Character⁩</bdi>: حرف، <bdi class='ltr'>⁦Null terminator⁩</bdi>: حرف النهاية، <bdi class='ltr'>⁦ASCII code⁩</bdi>: شفرة الحرف، <bdi class='ltr'>⁦Concatenation⁩</bdi>: دمج، <bdi class='ltr'>⁦Unicode⁩</bdi>: الترميز الموحد.</p><h4>أخطاء شائعة</h4><ul><li>استعمال <code>cin &gt;&gt; name</code> لاسم من كلمتين، فيُقرأ الأول وحده؛ والصواب ⁦getline⁩.</li><li>الظن أن جدول ⁦⁦ASCII⁩⁩ يضم الحروف العربية؛ هي في ⁦⁦Unicode⁩⁩، والحرف العربي يشغل بايتين في ⁦⁦UTF-8⁩⁩.</li><li>حجز خمسة خانات لكلمة من خمسة حروف ونسيان خانة الحرف الصفري.</li></ul><h4>الخلاصة</h4><p>الحروف أرقام: طرح '0' يعطي قيمة الرقم، والفرق بين الكبير والصغير 32.</p><p class='refs'><b>المصادر:</b> <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>؛ <a href='https://home.unicode.org/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Unicode Consortium⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "قيمة ⁦'C'⁩ في جدول ⁦ASCII⁩:",
@@ -260,12 +458,34 @@
      ],
      "answer": 1,
      "why": "⁦cin⁩ يتوقف عند المسافة."
+    },
+    {
+     "q": "ما قيمة '7' - '0'؟",
+     "options": [
+      "55",
+      "7",
+      "48",
+      "0"
+     ],
+     "answer": 1,
+     "why": "55 − 48 = 7."
+    },
+    {
+     "q": "كم خانة تحتاج ⁦char s[]⁩ لتخزين ⁦\"Iraq\"⁩؟",
+     "options": [
+      "4",
+      "6",
+      "5",
+      "8"
+     ],
+     "answer": 2,
+     "why": "أربعة حروف وحرف النهاية."
     }
    ]
   },
   {
    "title": "التعامل مع الملفات النصية",
-   "html": "<p>نستعمل المكتبة <span class='m'>&lt;fstream&gt;</span>: <span class='m'>ofstream</span> للكتابة، و<span class='m'>ifstream</span> للقراءة.</p><pre class='code'>#include &lt;fstream&gt;\nofstream out(&quot;marks.txt&quot;);          // ينشئ الملف أو يمسح محتواه\nout &lt;&lt; &quot;Ali 85&quot; &lt;&lt; endl;\nout.close();\n\nifstream in(&quot;marks.txt&quot;);\nstring n; int m;\nif (!in) cout &lt;&lt; &quot;تعذر فتح الملف&quot;;\nwhile (in &gt;&gt; n &gt;&gt; m) cout &lt;&lt; n &lt;&lt; &quot; : &quot; &lt;&lt; m &lt;&lt; endl;\nin.close();</pre><p>لإضافة بيانات إلى نهاية ملف موجود دون مسحه: <span class='m'>ofstream out(\"marks.txt\", ios::app);</span>. ومن الضروري فحص نجاح فتح الملف قبل القراءة.</p>",
+   "html": "<p>نستعمل المكتبة <span class='m'>&lt;fstream&gt;</span>: <span class='m'>ofstream</span> للكتابة، و<span class='m'>ifstream</span> للقراءة.</p><pre class='code'>#include &lt;fstream&gt;\nofstream out(&quot;marks.txt&quot;);          // ينشئ الملف أو يمسح محتواه\nout &lt;&lt; &quot;Ali 85&quot; &lt;&lt; endl;\nout.close();\n\nifstream in(&quot;marks.txt&quot;);\nstring n; int m;\nif (!in) cout &lt;&lt; &quot;تعذر فتح الملف&quot;;\nwhile (in &gt;&gt; n &gt;&gt; m) cout &lt;&lt; n &lt;&lt; &quot; : &quot; &lt;&lt; m &lt;&lt; endl;\nin.close();</pre><p>لإضافة بيانات إلى نهاية ملف موجود دون مسحه: <span class='m'>ofstream out(\"marks.txt\", ios::app);</span>. ومن الضروري فحص نجاح فتح الملف قبل القراءة.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الملف في ⁦⁦C++⁩⁩ مجرى مثل ⁦cout⁩ و⁦cin⁩: تكتب إليه بالعلامة ⁦⁦&lt;&lt;⁩⁩ وتقرأ منه بالعلامة ⁦⁦&gt;&gt;⁩⁩، وتبقى بياناته بعد انتهاء البرنامج.</p><h4>مثال محلول</h4><div class='ex'><p>كتابة ثلاثة سجلات ثم قراءتها وحساب المعدل وأعلى درجة.</p><pre class='code'>#include &lt;fstream&gt;\n#include &lt;iostream&gt;\n#include &lt;string&gt;\nusing namespace std;\nint main() {\n    ofstream out(&quot;marks.txt&quot;);\n    out &lt;&lt; &quot;Ali 80\\nSara 95\\nOmar 65\\n&quot;;\n    out.close();\n    ifstream in(&quot;marks.txt&quot;);\n    if (!in) return 1;\n    string n, top; int m, s = 0, k = 0, mx = -1;\n    while (in &gt;&gt; n &gt;&gt; m) { s += m; k++; if (m &gt; mx) { mx = m; top = n; } }\n    cout &lt;&lt; k &lt;&lt; &quot; &quot; &lt;&lt; double(s) / k &lt;&lt; &quot; &quot; &lt;&lt; top &lt;&lt; endl;\n}</pre><p>الناتج عند التشغيل:</p><pre class='code'>3 80 Sara</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Stream⁩</bdi>: مجرى، <bdi class='ltr'>⁦ofstream⁩</bdi>: ملف للكتابة، <bdi class='ltr'>⁦ifstream⁩</bdi>: ملف للقراءة، <bdi class='ltr'>⁦Append mode⁩</bdi>: وضع الإلحاق، <bdi class='ltr'>⁦End of file⁩</bdi>: نهاية الملف.</p><h4>أخطاء شائعة</h4><ul><li>الحلقة <code>while (!in.eof())</code> تكرر آخر سجل؛ والصواب جعل القراءة نفسها شرطًا.</li><li>إهمال فحص نجاح الفتح.</li><li>فتح الملف للكتابة دون <code>ios::app</code> والمقصود الإضافة.</li></ul><h4>الخلاصة</h4><p>افتح، ثم افحص، ثم اقرأ بشرط <code>while (in &gt;&gt; ...)</code>.</p><p class='refs'><b>المصادر:</b> <a href='https://www.learncpp.com/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Learn C++⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "لإضافة سطر إلى نهاية ملف دون مسح محتواه نفتحه بالوضع:",
@@ -277,6 +497,28 @@
      ],
      "answer": 1,
      "why": "append."
+    },
+    {
+     "q": "لماذا نفضل ⁦while (in &gt;&gt; x)⁩ على ⁦while (!in.eof())⁩؟",
+     "options": [
+      "لأنها أقصر فقط",
+      "لأن ⁦eof⁩ لا تصبح صحيحة إلا بعد محاولة قراءة فاشلة",
+      "لأن ⁦eof⁩ محذوفة من اللغة",
+      "لأنها تغلق الملف"
+     ],
+     "answer": 1,
+     "why": "حالة نهاية الملف تُسجل بعد فشل القراءة، فيُعالج سجل وهمي."
+    },
+    {
+     "q": "ماذا يحدث لملف موجود عند فتحه بـ ⁦ofstream out(\"a.txt\")⁩؟",
+     "options": [
+      "يُضاف إلى نهايته",
+      "يرفض الفتح",
+      "يُقرأ",
+      "يُمسح محتواه"
+     ],
+     "answer": 3,
+     "why": "الوضع الافتراضي للكتابة يبدأ ملفًا جديدًا."
     }
    ]
   }

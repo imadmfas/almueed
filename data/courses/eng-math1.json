@@ -7,7 +7,7 @@
  "lectures": [
   {
    "title": "معادلة المستقيم والدائرة، والدوال",
-   "html": "<p>يبدأ حساب التفاضل والتكامل من فهم <span class='keyterm'>الدالة</span>: قاعدة تربط كل عنصر من مجموعة المدخلات بعنصر واحد فقط من مجموعة المخرجات.</p> <h4>المستقيم</h4> <p>ميل المستقيم المار بالنقطتين <span class='m'>(x₁, y₁)</span> و<span class='m'>(x₂, y₂)</span>:</p> <div class='eq'>m = (y₂ − y₁) / (x₂ − x₁)</div> <p>ومعادلته بصيغة الميل والنقطة:</p><div class='eq'>y − y₁ = m (x − x₁)</div> <p>المستقيمان المتوازيان ميلاهما متساويان، والمتعامدان حاصل ضرب ميليهما يساوي <span class='m'>−1</span>.</p> <h4>الدائرة</h4> <p>الدائرة التي مركزها <span class='m'>(h, k)</span> ونصف قطرها <span class='m'>r</span>:</p><div class='eq'>(x − h)² + (y − k)² = r²</div> <p>وإذا جاءت المعادلة بالصيغة العامة <span class='m'>x² + y² + Dx + Ey + F = 0</span> نُكمل المربع لنستخرج المركز ونصف القطر.</p> <h4>المجال والمدى</h4> <ul><li><b>المجال ⁦(Domain)⁩:</b> قيم <span class='m'>x</span> التي تكون الدالة معرفة عندها. نستبعد ما يجعل المقام صفرًا، وما يجعل ما تحت الجذر الزوجي سالبًا، وما يجعل مدخل اللوغاريتم صفرًا أو سالبًا.</li> <li><b>المدى ⁦(Range)⁩:</b> مجموعة القيم التي تخرجها الدالة فعلًا.</li></ul> <div class='ex'><b>مثال:</b> مجال <span class='m'>f(x) = √(x − 2)</span> هو <span class='m'>x ≥ 2</span>، ومداها <span class='m'>y ≥ 0</span>.</div> <h4>الدوال الزوجية والفردية</h4> <ul><li><b>زوجية:</b> <span class='m'>f(−x) = f(x)</span>، ومنحناها متناظر حول محور <span class='m'>y</span>، مثل <span class='m'>x²</span> و<span class='m'>cos x</span>.</li> <li><b>فردية:</b> <span class='m'>f(−x) = −f(x)</span>، ومنحناها متناظر حول نقطة الأصل، مثل <span class='m'>x³</span> و<span class='m'>sin x</span>.</li></ul> <p>ومن أنواع الدوال: كثيرات الحدود، والنسبية، والجذرية، والمثلثية، والأسية، واللوغاريتمية، والدوال المعرفة بأكثر من قاعدة.</p>",
+   "html": "<p>يبدأ حساب التفاضل والتكامل من فهم <span class='keyterm'>الدالة</span>: قاعدة تربط كل عنصر من مجموعة المدخلات بعنصر واحد فقط من مجموعة المخرجات.</p> <h4>المستقيم</h4> <p>ميل المستقيم المار بالنقطتين <span class='m'>(x₁, y₁)</span> و<span class='m'>(x₂, y₂)</span>:</p> <div class='eq'>m = (y₂ − y₁) / (x₂ − x₁)</div> <p>ومعادلته بصيغة الميل والنقطة:</p><div class='eq'>y − y₁ = m (x − x₁)</div> <p>المستقيمان المتوازيان ميلاهما متساويان، والمتعامدان حاصل ضرب ميليهما يساوي <span class='m'>−1</span>.</p> <h4>الدائرة</h4> <p>الدائرة التي مركزها <span class='m'>(h, k)</span> ونصف قطرها <span class='m'>r</span>:</p><div class='eq'>(x − h)² + (y − k)² = r²</div> <p>وإذا جاءت المعادلة بالصيغة العامة <span class='m'>x² + y² + Dx + Ey + F = 0</span> نُكمل المربع لنستخرج المركز ونصف القطر.</p> <h4>المجال والمدى</h4> <ul><li><b>المجال ⁦(Domain)⁩:</b> قيم <span class='m'>x</span> التي تكون الدالة معرفة عندها. نستبعد ما يجعل المقام صفرًا، وما يجعل ما تحت الجذر الزوجي سالبًا، وما يجعل مدخل اللوغاريتم صفرًا أو سالبًا.</li> <li><b>المدى ⁦(Range)⁩:</b> مجموعة القيم التي تخرجها الدالة فعلًا.</li></ul> <div class='ex'><b>مثال:</b> مجال <span class='m'>f(x) = √(x − 2)</span> هو <span class='m'>x ≥ 2</span>، ومداها <span class='m'>y ≥ 0</span>.</div> <h4>الدوال الزوجية والفردية</h4> <ul><li><b>زوجية:</b> <span class='m'>f(−x) = f(x)</span>، ومنحناها متناظر حول محور <span class='m'>y</span>، مثل <span class='m'>x²</span> و<span class='m'>cos x</span>.</li> <li><b>فردية:</b> <span class='m'>f(−x) = −f(x)</span>، ومنحناها متناظر حول نقطة الأصل، مثل <span class='m'>x³</span> و<span class='m'>sin x</span>.</li></ul> <p>ومن أنواع الدوال: كثيرات الحدود، والنسبية، والجذرية، والمثلثية، والأسية، واللوغاريتمية، والدوال المعرفة بأكثر من قاعدة.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الدالة آلة: تدخل عددًا فيخرج عدد واحد. والميل يخبرك كم يرتفع الخرج إذا تقدم الدخل خطوة.</p><h4>مثال محلول</h4><div class='ex'><p>جد معادلة المستقيم المار بـ (1، 2) و(4، 11)، ثم العمودي عليه عند النقطة الأولى.</p><ol><li>الميل ⁦(11 − 2)/(4 − 1) = 3⁩.</li><li>المعادلة ⁦y − 2 = 3(x − 1)⁩، أي ⁦y = 3x − 1⁩.</li><li>ميل العمودي ⁦−1/3⁩، ومعادلته ⁦y = −x/3 + 7/3⁩.</li></ol><p>الدائرة ⁦x² + y² − 6x + 4y − 12 = 0⁩ بإكمال المربع: ⁦(x − 3)² + (y + 2)² = 25⁩، مركزها (3، −2) ونصف قطرها 5.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Function⁩</bdi>: دالة، <bdi class='ltr'>⁦Domain⁩</bdi>: مجال، <bdi class='ltr'>⁦Range⁩</bdi>: مدى، <bdi class='ltr'>⁦Slope⁩</bdi>: ميل، <bdi class='ltr'>⁦Completing the square⁩</bdi>: إكمال المربع.</p><h4>أخطاء شائعة</h4><ul><li>نسيان أن المجال يستبعد ما يصفّر المقام وما يجعل تحت الجذر سالبًا.</li><li>كتابة ⁦f(a + b) = f(a) + f(b)⁩.</li><li>أخذ مركز الدائرة بإشارة معكوسة.</li></ul><h4>الخلاصة</h4><p>كل مستقيم غير رأسي يحدده ميل ونقطة، وكل دائرة يحددها مركز ونصف قطر.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/1-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 1⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "ميل المستقيم المار بالنقطتين (1, 2) و(3, 8) يساوي:",
@@ -41,12 +41,34 @@
      ],
      "answer": 1,
      "why": "f(−x) = −x³ + x = −(x³ − x) = −f(x)."
+    },
+    {
+     "q": "ما مجال ⁦√(x − 2)/(x − 5)⁩؟",
+     "options": [
+      "x &gt; 2",
+      "x ≥ 2",
+      "⁦x ≥ 2⁩ و⁦x ≠ 5⁩",
+      "x ≠ 5"
+     ],
+     "answer": 2,
+     "why": "تحت الجذر غير سالب والمقام غير صفري."
+    },
+    {
+     "q": "ما قيمة ⁦(f∘g)(2)⁩ إذا كان ⁦f(x) = x²⁩ و⁦g(x) = x + 1⁩؟",
+     "options": [
+      "9",
+      "5",
+      "6",
+      "4"
+     ],
+     "answer": 0,
+     "why": "⁦g(2) = 3⁩ ثم ⁦3² = 9⁩."
     }
    ]
   },
   {
    "title": "الغاية والاستمرارية",
-   "html": "<p>نكتب <span class='m'>lim<sub>x→a</sub> f(x) = L</span> إذا اقتربت قيم الدالة من <span class='m'>L</span> كلما اقتربت <span class='m'>x</span> من <span class='m'>a</span> من الجهتين. وتوجد الغاية إذا تساوت الغاية من اليمين والغاية من اليسار.</p> <h4>قوانين الغايات</h4> <p>غاية المجموع مجموع الغايات، وغاية الضرب ضرب الغايات، وغاية القسمة قسمة الغايات بشرط ألا تكون غاية المقام صفرًا. وعند ظهور الصيغة <span class='m'>0/0</span> نُبسط بالتحليل أو بالضرب في المرافق.</p> <div class='ex'><b>مثال:</b> <span class='m'>lim<sub>x→2</sub> (x² − 4)/(x − 2) = lim<sub>x→2</sub> (x + 2) = 4</span>.</div> <h4>الغاية عند اللانهاية</h4> <p>في الدوال النسبية نقسم البسط والمقام على أعلى قوة في المقام: إذا تساوت درجتا البسط والمقام فالغاية نسبة المعاملين الرئيسين، وإذا كانت درجة المقام أكبر فالغاية صفر.</p> <div class='ex'><span class='m'>lim<sub>x→∞</sub> (3x² + 1)/(2x² − 5) = 3/2</span></div> <h4>غايات خاصة</h4> <div class='eq'>lim<sub>x→0</sub> sin x / x = 1 &nbsp;&nbsp; lim<sub>x→0</sub> (1 − cos x)/x = 0 &nbsp;&nbsp; lim<sub>x→0</sub> (1 + x)<sup>1/x</sup> = e</div> <h4>شروط الاستمرارية</h4> <p>تكون الدالة مستمرة عند <span class='m'>x = a</span> إذا تحققت ثلاثة شروط:</p> <ol><li>أن تكون <span class='m'>f(a)</span> معرفة.</li><li>أن توجد <span class='m'>lim<sub>x→a</sub> f(x)</span>.</li><li>أن تتساوى الغاية مع <span class='m'>f(a)</span>.</li></ol> <p>كثيرات الحدود مستمرة في كل مكان، والدوال النسبية مستمرة حيثما كان المقام غير صفري.</p>",
+   "html": "<p>نكتب <span class='m'>lim<sub>x→a</sub> f(x) = L</span> إذا اقتربت قيم الدالة من <span class='m'>L</span> كلما اقتربت <span class='m'>x</span> من <span class='m'>a</span> من الجهتين. وتوجد الغاية إذا تساوت الغاية من اليمين والغاية من اليسار.</p> <h4>قوانين الغايات</h4> <p>غاية المجموع مجموع الغايات، وغاية الضرب ضرب الغايات، وغاية القسمة قسمة الغايات بشرط ألا تكون غاية المقام صفرًا. وعند ظهور الصيغة <span class='m'>0/0</span> نُبسط بالتحليل أو بالضرب في المرافق.</p> <div class='ex'><b>مثال:</b> <span class='m'>lim<sub>x→2</sub> (x² − 4)/(x − 2) = lim<sub>x→2</sub> (x + 2) = 4</span>.</div> <h4>الغاية عند اللانهاية</h4> <p>في الدوال النسبية نقسم البسط والمقام على أعلى قوة في المقام: إذا تساوت درجتا البسط والمقام فالغاية نسبة المعاملين الرئيسين، وإذا كانت درجة المقام أكبر فالغاية صفر.</p> <div class='ex'><span class='m'>lim<sub>x→∞</sub> (3x² + 1)/(2x² − 5) = 3/2</span></div> <h4>غايات خاصة</h4> <div class='eq'>lim<sub>x→0</sub> sin x / x = 1 &nbsp;&nbsp; lim<sub>x→0</sub> (1 − cos x)/x = 0 &nbsp;&nbsp; lim<sub>x→0</sub> (1 + x)<sup>1/x</sup> = e</div> <h4>شروط الاستمرارية</h4> <p>تكون الدالة مستمرة عند <span class='m'>x = a</span> إذا تحققت ثلاثة شروط:</p> <ol><li>أن تكون <span class='m'>f(a)</span> معرفة.</li><li>أن توجد <span class='m'>lim<sub>x→a</sub> f(x)</span>.</li><li>أن تتساوى الغاية مع <span class='m'>f(a)</span>.</li></ol> <p>كثيرات الحدود مستمرة في كل مكان، والدوال النسبية مستمرة حيثما كان المقام غير صفري.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الغاية تسأل: إلى أين تتجه الدالة؟ ولا يهمها أين تقف عند النقطة نفسها، ولا أهي معرفة هناك.</p><h4>مثال محلول</h4><div class='ex'><ol><li>⁦lim (x² − 9)/(x − 3)⁩ عندما ⁦x → 3⁩: نحلل فنجد ⁦x + 3⁩، والغاية 6.</li><li>⁦lim (√(x + 4) − 2)/x⁩ عندما ⁦x → 0⁩: نضرب في المرافق، والغاية ⁦1/4⁩.</li><li>⁦lim (3x² + 1)/(2x² − x)⁩ عندما ⁦x → ∞⁩: نسبة المعاملين ⁦3/2⁩.</li></ol><p>الاستمرارية: لتكون ⁦f(x) = kx + 1⁩ قبل 2 و⁦x²⁩ من 2 فما بعدها مستمرة نحتاج ⁦2k + 1 = 4⁩، أي ⁦k = 1.5⁩.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Limit⁩</bdi>: غاية، <bdi class='ltr'>⁦Continuity⁩</bdi>: استمرارية، <bdi class='ltr'>⁦One-sided limit⁩</bdi>: غاية من جهة، <bdi class='ltr'>⁦Indeterminate form⁩</bdi>: صيغة غير معينة، <bdi class='ltr'>⁦Removable discontinuity⁩</bdi>: انقطاع قابل للإزالة.</p><h4>أخطاء شائعة</h4><ul><li>إعلان أن ⁦0/0⁩ تعني عدم وجود الغاية؛ هي دعوة إلى التبسيط.</li><li>حذف كلمة ⁦lim⁩ قبل التعويض.</li><li>إهمال الغاية من الجهتين مع القيمة المطلقة.</li></ul><h4>الخلاصة</h4><p>عوّض أولًا، فإن ظهرت صيغة غير معينة فحلل أو اضرب في المرافق.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/2-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 2⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "قيمة ⁦lim x→0 (sin 3x)/x⁩ هي:",
@@ -80,12 +102,34 @@
      ],
      "answer": 2,
      "why": "قابلية الاشتقاق شرط أقوى من الاستمرارية، ولا يدخل في تعريفها؛ فالدالة ⁦|x|⁩ مستمرة عند الصفر وغير قابلة للاشتقاق عنده."
+    },
+    {
+     "q": "ما غاية ⁦sin(3x)/x⁩ عندما ⁦x → 0⁩؟",
+     "options": [
+      "1",
+      "3",
+      "0",
+      "1/3"
+     ],
+     "answer": 1,
+     "why": "3·sin(3x)/(3x) → 3."
+    },
+    {
+     "q": "أي شرط ليس من شروط الاستمرارية عند ⁦a⁩؟",
+     "options": [
+      "وجود ⁦f(a)⁩",
+      "وجود الغاية",
+      "تساوي الغاية و⁦f(a)⁩",
+      "قابلية الاشتقاق"
+     ],
+     "answer": 3,
+     "why": "الاشتقاق أقوى من الاستمرارية: القيمة المطلقة مستمرة عند الصفر ولا تشتق."
     }
    ]
   },
   {
    "title": "المشتقة: التعريف والقواعد",
-   "html": "<p>المشتقة معدل التغير اللحظي للدالة، وهندسيًّا هي ميل المماس للمنحنى عند نقطة. تعريفها بالغاية:</p> <div class='eq'>f′(x) = lim<sub>h→0</sub> [f(x + h) − f(x)] / h</div> <h4>القواعد الأساسية</h4> <ul> <li>مشتقة الثابت صفر، و<span class='m'>(xⁿ)′ = n xⁿ⁻¹</span>.</li> <li>الضرب: <span class='m'>(uv)′ = u′v + uv′</span>.</li> <li>القسمة: <span class='m'>(u/v)′ = (u′v − uv′)/v²</span>.</li> </ul> <h4>جدول مشتقات مهمة</h4> <ul> <li><span class='m'>(sin x)′ = cos x</span>، <span class='m'>(cos x)′ = −sin x</span>، <span class='m'>(tan x)′ = sec² x</span></li> <li><span class='m'>(sec x)′ = sec x tan x</span>، <span class='m'>(csc x)′ = −csc x cot x</span>، <span class='m'>(cot x)′ = −csc² x</span></li> <li><span class='m'>(eˣ)′ = eˣ</span>، <span class='m'>(aˣ)′ = aˣ ln a</span>، <span class='m'>(ln x)′ = 1/x</span></li> <li><span class='m'>(sin⁻¹ x)′ = 1/√(1 − x²)</span>، <span class='m'>(tan⁻¹ x)′ = 1/(1 + x²)</span></li> </ul> <div class='ex'><b>مثال:</b> <span class='m'>y = x² sin x ⇒ y′ = 2x sin x + x² cos x</span></div>",
+   "html": "<p>المشتقة معدل التغير اللحظي للدالة، وهندسيًّا هي ميل المماس للمنحنى عند نقطة. تعريفها بالغاية:</p> <div class='eq'>f′(x) = lim<sub>h→0</sub> [f(x + h) − f(x)] / h</div> <h4>القواعد الأساسية</h4> <ul> <li>مشتقة الثابت صفر، و<span class='m'>(xⁿ)′ = n xⁿ⁻¹</span>.</li> <li>الضرب: <span class='m'>(uv)′ = u′v + uv′</span>.</li> <li>القسمة: <span class='m'>(u/v)′ = (u′v − uv′)/v²</span>.</li> </ul> <h4>جدول مشتقات مهمة</h4> <ul> <li><span class='m'>(sin x)′ = cos x</span>، <span class='m'>(cos x)′ = −sin x</span>، <span class='m'>(tan x)′ = sec² x</span></li> <li><span class='m'>(sec x)′ = sec x tan x</span>، <span class='m'>(csc x)′ = −csc x cot x</span>، <span class='m'>(cot x)′ = −csc² x</span></li> <li><span class='m'>(eˣ)′ = eˣ</span>، <span class='m'>(aˣ)′ = aˣ ln a</span>، <span class='m'>(ln x)′ = 1/x</span></li> <li><span class='m'>(sin⁻¹ x)′ = 1/√(1 − x²)</span>، <span class='m'>(tan⁻¹ x)′ = 1/(1 + x²)</span></li> </ul> <div class='ex'><b>مثال:</b> <span class='m'>y = x² sin x ⇒ y′ = 2x sin x + x² cos x</span></div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>عداد السرعة مشتقة حية: المسافة دالة في الزمن، والعداد يعرض معدل تغيرها الآن لا متوسط الرحلة.</p><h4>مثال محلول</h4><div class='ex'><ol><li>من التعريف لـ ⁦f = x²: [(x + h)² − x²]/h = 2x + h⁩، وتؤول إلى ⁦2x⁩.</li><li>قاعدة الضرب: ⁦(x² sin x)′ = 2x sin x + x² cos x⁩.</li><li>قاعدة القسمة: ⁦(x/(x² + 1))′ = (1 − x²)/(x² + 1)²⁩.</li><li>المماس لـ ⁦x³ − 2x⁩ عند ⁦x = 1⁩: الميل ⁦3 − 2 = 1⁩، والنقطة (1، −1)، والمعادلة ⁦y = x − 2⁩.</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Derivative⁩</bdi>: مشتقة، <bdi class='ltr'>⁦Tangent line⁩</bdi>: مماس، <bdi class='ltr'>⁦Rate of change⁩</bdi>: معدل التغير، <bdi class='ltr'>⁦Product rule⁩</bdi>: قاعدة الضرب، <bdi class='ltr'>⁦Quotient rule⁩</bdi>: قاعدة القسمة.</p><h4>أخطاء شائعة</h4><ul><li>كتابة مشتقة الضرب ضربًا للمشتقتين.</li><li>عكس ترتيب الحدين في بسط قاعدة القسمة.</li><li>نسيان أن مشتقة ⁦cos⁩ سالبة.</li></ul><h4>الخلاصة</h4><p>المشتقة ميل ومعدل معًا، والقواعد تغني عن التعريف بعد فهمه.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/3-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 3⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "مشتقة ⁦y = x⁴ − 3x² + 7⁩ هي:",
@@ -108,12 +152,34 @@
      ],
      "answer": 1,
      "why": "قاعدة القسمة: ⁦[(1)(x − 1) − (x + 1)(1)]/(x − 1)² = −2/(x − 1)²⁩."
+    },
+    {
+     "q": "موضع جسم ⁦s = t³ − 6t² + 9t⁩. متى تكون سرعته صفرًا؟",
+     "options": [
+      "⁦t = 0⁩ و3",
+      "t = 2",
+      "⁦t = 1⁩ و3",
+      "t = 6"
+     ],
+     "answer": 2,
+     "why": "3t² − 12t + 9 = 3(t − 1)(t − 3)."
+    },
+    {
+     "q": "ما مشتقة ⁦1/x³⁩؟",
+     "options": [
+      "−3/x⁴",
+      "3/x²",
+      "1/(3x²)",
+      "−3/x²"
+     ],
+     "answer": 0,
+     "why": "⁦x⁻³⁩ تعطي ⁦−3x⁻⁴⁩."
     }
    ]
   },
   {
    "title": "طرائق الاشتقاق: قاعدة السلسلة والضمني واللوغاريتمي",
-   "html": "<h4>قاعدة السلسلة</h4> <p>لاشتقاق دالة داخل دالة: <span class='m'>dy/dx = (dy/du)(du/dx)</span>. نشتق الخارجية ونترك الداخلية كما هي، ثم نضرب في مشتقة الداخلية.</p> <div class='ex'><span class='m'>y = sin(x³) ⇒ y′ = cos(x³) · 3x²</span><br><span class='m'>y = e<sup>5x</sup> ⇒ y′ = 5e<sup>5x</sup></span></div> <h4>الاشتقاق الضمني</h4> <p>إذا تعذر عزل <span class='m'>y</span>، نشتق الطرفين بالنسبة إلى <span class='m'>x</span> ونعامل <span class='m'>y</span> دالة في <span class='m'>x</span>، فكل حد فيه <span class='m'>y</span> نضربه في <span class='m'>y′</span>، ثم نجمع حدود <span class='m'>y′</span> ونعزلها.</p> <div class='ex'><span class='m'>x² + y² = 25 ⇒ 2x + 2y y′ = 0 ⇒ y′ = −x/y</span></div> <h4>الاشتقاق اللوغاريتمي</h4> <p>نستعمله مع حواصل الضرب الطويلة أو الأسس المتغيرة مثل <span class='m'>xˣ</span>: نأخذ <span class='m'>ln</span> للطرفين ثم نشتق.</p> <div class='ex'><span class='m'>y = xˣ ⇒ ln y = x ln x ⇒ y′/y = ln x + 1 ⇒ y′ = xˣ(ln x + 1)</span></div>",
+   "html": "<h4>قاعدة السلسلة</h4> <p>لاشتقاق دالة داخل دالة: <span class='m'>dy/dx = (dy/du)(du/dx)</span>. نشتق الخارجية ونترك الداخلية كما هي، ثم نضرب في مشتقة الداخلية.</p> <div class='ex'><span class='m'>y = sin(x³) ⇒ y′ = cos(x³) · 3x²</span><br><span class='m'>y = e<sup>5x</sup> ⇒ y′ = 5e<sup>5x</sup></span></div> <h4>الاشتقاق الضمني</h4> <p>إذا تعذر عزل <span class='m'>y</span>، نشتق الطرفين بالنسبة إلى <span class='m'>x</span> ونعامل <span class='m'>y</span> دالة في <span class='m'>x</span>، فكل حد فيه <span class='m'>y</span> نضربه في <span class='m'>y′</span>، ثم نجمع حدود <span class='m'>y′</span> ونعزلها.</p> <div class='ex'><span class='m'>x² + y² = 25 ⇒ 2x + 2y y′ = 0 ⇒ y′ = −x/y</span></div> <h4>الاشتقاق اللوغاريتمي</h4> <p>نستعمله مع حواصل الضرب الطويلة أو الأسس المتغيرة مثل <span class='m'>xˣ</span>: نأخذ <span class='m'>ln</span> للطرفين ثم نشتق.</p> <div class='ex'><span class='m'>y = xˣ ⇒ ln y = x ln x ⇒ y′/y = ln x + 1 ⇒ y′ = xˣ(ln x + 1)</span></div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>قاعدة السلسلة تشبه تروسًا متصلة: إذا دار الأول ضعف الثاني والثاني ثلاثة أمثال الثالث، دار الأول ستة أمثال الثالث. المعدلات تُضرب.</p><h4>مثال محلول</h4><div class='ex'><ol><li>⁦(3x² + 1)⁵⁩: المشتقة ⁦5(3x² + 1)⁴ · 6x = 30x(3x² + 1)⁴⁩.</li><li>ضمنيًّا ⁦x² + xy + y² = 7⁩ عند (1، 2): 2x + y + xy′ + 2yy′ = 0، فتكون ⁦y′ = −(2x + y)/(x + 2y) = −4/5⁩.</li><li>لوغاريتميًّا ⁦y = xˣ: ln y = x ln x⁩، فتكون ⁦y′ = xˣ(ln x + 1)⁩.</li></ol><p>معدلات مرتبطة: بالون كروي يُنفخ بمعدل ⁦⁦100 cm³/s⁩⁩، فعند ⁦r = ⁦5 cm⁩: dr/dt = 100/(4π × 25) = ⁦0.318 cm/s⁩⁩.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Chain rule⁩</bdi>: قاعدة السلسلة، <bdi class='ltr'>⁦Implicit differentiation⁩</bdi>: اشتقاق ضمني، <bdi class='ltr'>⁦Logarithmic differentiation⁩</bdi>: اشتقاق لوغاريتمي، <bdi class='ltr'>⁦Related rates⁩</bdi>: معدلات مرتبطة.</p><h4>أخطاء شائعة</h4><ul><li>نسيان الضرب في مشتقة الداخلية.</li><li>اشتقاق ⁦y²⁩ ضمنيًّا على أنها ⁦2y⁩ دون ⁦y′⁩.</li><li>تطبيق قاعدة القوة على ⁦xˣ⁩.</li><li>تعويض القيم قبل الاشتقاق في المعدلات المرتبطة.</li></ul><h4>الخلاصة</h4><p>من الخارج إلى الداخل، ومع كل طبقة عامل ضرب.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/3-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 3⁩</bdi></a>؛ <a href='https://openstax.org/books/calculus-volume-1/pages/4-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 4⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "مشتقة ⁦y = (2x + 1)⁵⁩ هي:",
@@ -136,12 +202,34 @@
      ],
      "answer": 0,
      "why": "y + x y′ = 0 ⇒ y′ = −y/x."
+    },
+    {
+     "q": "ما مشتقة ⁦ln(cos x)⁩؟",
+     "options": [
+      "1/cos x",
+      "−tan x",
+      "tan x",
+      "−sin x"
+     ],
+     "answer": 1,
+     "why": "−sin x/cos x."
+    },
+    {
+     "q": "ما مشتقة ⁦sin²(3x)⁩؟",
+     "options": [
+      "2 sin 3x",
+      "6 sin 3x",
+      "3 cos² 3x",
+      "6 sin 3x cos 3x"
+     ],
+     "answer": 3,
+     "why": "2 sin(3x) · cos(3x) · 3."
     }
    ]
   },
   {
    "title": "تطبيقات الاشتقاق: رسم المنحنيات، ولوبيتال، ومتسلسلتا تايلور وماكلورين",
-   "html": "<h4>رسم المنحنيات</h4> <ul> <li><b>النقاط الحرجة:</b> حيث <span class='m'>f′(x) = 0</span> أو حيث لا توجد المشتقة.</li> <li><b>التزايد والتناقص:</b> الدالة متزايدة حيث <span class='m'>f′ &gt; 0</span> ومتناقصة حيث <span class='m'>f′ &lt; 0</span>.</li> <li><b>المشتقة الثانية:</b> إذا كانت <span class='m'>f″ &gt; 0</span> فالمنحنى مقعر إلى الأعلى والنقطة الحرجة صغرى محلية، وإذا كانت <span class='m'>f″ &lt; 0</span> فهو مقعر إلى الأسفل والنقطة عظمى محلية.</li> <li><b>نقطة الانقلاب:</b> حيث يتغير اتجاه التقعر.</li> </ul> <h4>قاعدة لوبيتال</h4> <p>إذا أعطت الغاية الصيغة <span class='m'>0/0</span> أو <span class='m'>∞/∞</span>، نشتق البسط والمقام كلًّا على حدة:</p> <div class='eq'>lim f(x)/g(x) = lim f′(x)/g′(x)</div> <div class='ex'><span class='m'>lim<sub>x→0</sub> (eˣ − 1)/x = lim<sub>x→0</sub> eˣ/1 = 1</span></div> <h4>متسلسلة تايلور وماكلورين</h4> <p>تقرب الدالة حول النقطة <span class='m'>a</span> بكثيرة حدود:</p> <div class='eq'>f(x) = Σ f⁽ⁿ⁾(a) (x − a)ⁿ / n!</div> <p>وإذا كانت <span class='m'>a = 0</span> سميت متسلسلة ماكلورين، ومنها:</p> <div class='eq'>eˣ = 1 + x + x²/2! + x³/3! + …&nbsp;&nbsp; sin x = x − x³/3! + x⁵/5! − …&nbsp;&nbsp; cos x = 1 − x²/2! + x⁴/4! − …</div>",
+   "html": "<h4>رسم المنحنيات</h4> <ul> <li><b>النقاط الحرجة:</b> حيث <span class='m'>f′(x) = 0</span> أو حيث لا توجد المشتقة.</li> <li><b>التزايد والتناقص:</b> الدالة متزايدة حيث <span class='m'>f′ &gt; 0</span> ومتناقصة حيث <span class='m'>f′ &lt; 0</span>.</li> <li><b>المشتقة الثانية:</b> إذا كانت <span class='m'>f″ &gt; 0</span> فالمنحنى مقعر إلى الأعلى والنقطة الحرجة صغرى محلية، وإذا كانت <span class='m'>f″ &lt; 0</span> فهو مقعر إلى الأسفل والنقطة عظمى محلية.</li> <li><b>نقطة الانقلاب:</b> حيث يتغير اتجاه التقعر.</li> </ul> <h4>قاعدة لوبيتال</h4> <p>إذا أعطت الغاية الصيغة <span class='m'>0/0</span> أو <span class='m'>∞/∞</span>، نشتق البسط والمقام كلًّا على حدة:</p> <div class='eq'>lim f(x)/g(x) = lim f′(x)/g′(x)</div> <div class='ex'><span class='m'>lim<sub>x→0</sub> (eˣ − 1)/x = lim<sub>x→0</sub> eˣ/1 = 1</span></div> <h4>متسلسلة تايلور وماكلورين</h4> <p>تقرب الدالة حول النقطة <span class='m'>a</span> بكثيرة حدود:</p> <div class='eq'>f(x) = Σ f⁽ⁿ⁾(a) (x − a)ⁿ / n!</div> <p>وإذا كانت <span class='m'>a = 0</span> سميت متسلسلة ماكلورين، ومنها:</p> <div class='eq'>eˣ = 1 + x + x²/2! + x³/3! + …&nbsp;&nbsp; sin x = x − x³/3! + x⁵/5! − …&nbsp;&nbsp; cos x = 1 − x²/2! + x⁴/4! − …</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المشتقة الأولى تقول أصاعد أنت أم نازل، والثانية تقول أينحني الطريق إلى أعلى أم إلى أسفل.</p><h4>مثال محلول</h4><div class='ex'><p>ادرس ⁦f = x³ − 3x² − 9x + 5⁩.</p><ol><li>⁦f′ = 3(x − 3)(x + 1)⁩، والحرجتان ⁦−1⁩ و3.</li><li>⁦f″ = 6x − 6⁩: عند ⁦−1⁩ سالبة فعظمى محلية قيمتها 10، وعند 3 موجبة فصغرى قيمتها ⁦−22⁩.</li><li>الانقلاب عند ⁦x = 1⁩ وقيمته ⁦−6⁩.</li></ol><p>تطبيق: علبة مفتوحة من ورقة ⁦12 × 12⁩ بقص مربعات من الأركان: ⁦V = x(12 − 2x)²⁩، وأعظم حجم عند ⁦x = 2⁩ يساوي 128.</p><p>لوبيتال: ⁦lim (eˣ − 1 − x)/x²⁩ عند الصفر ⁦= 1/2⁩. وماكلورين: ⁦e^0.1 ≈ 1 + 0.1 + 0.005 = 1.105⁩، والحقيقي 1.10517.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Critical point⁩</bdi>: نقطة حرجة، <bdi class='ltr'>⁦Inflection point⁩</bdi>: نقطة انقلاب، <bdi class='ltr'>⁦Concavity⁩</bdi>: تقعر، <bdi class='ltr'>⁦Optimization⁩</bdi>: إيجاد الأمثل، <bdi class='ltr'>⁦L'Hopital's rule⁩</bdi>: قاعدة لوبيتال، <bdi class='ltr'>⁦Maclaurin series⁩</bdi>: متسلسلة ماكلورين.</p><h4>أخطاء شائعة</h4><ul><li>تطبيق لوبيتال على صيغة معينة مثل ⁦1/0⁩.</li><li>اشتقاق الكسر بقاعدة القسمة في لوبيتال؛ يُشتق البسط والمقام كل على حدة.</li><li>عد كل نقطة حرجة قيمة قصوى: ⁦x³⁩ عند الصفر ليست كذلك.</li><li>إهمال أطراف الفترة.</li></ul><h4>الخلاصة</h4><p>الحرجة ثم الإشارة ثم الأطراف.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/4-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 4⁩</bdi></a>؛ <a href='https://openstax.org/books/calculus-volume-2/pages/3-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 2, ch. 3⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "النقطة الحرجة للدالة ⁦f(x) = x² − 6x + 1⁩ هي عند:",
@@ -175,12 +263,34 @@
      ],
      "answer": 1,
      "why": "⁦eˣ = 1 + x + x²/2! + …⁩، فالحد الثالث ⁦x²/2⁩."
+    },
+    {
+     "q": "ما الذي تدل عليه ⁦f′(a) = 0⁩ و⁦f″(a) &lt; 0⁩؟",
+     "options": [
+      "صغرى محلية",
+      "انقلاب",
+      "عظمى محلية",
+      "انقطاع"
+     ],
+     "answer": 2,
+     "why": "المنحنى مقعر إلى أسفل عند مماس أفقي."
+    },
+    {
+     "q": "مستطيل محيطه 40. ما أكبر مساحة له؟",
+     "options": [
+      "100",
+      "400",
+      "80",
+      "96"
+     ],
+     "answer": 0,
+     "why": "المربع الذي ضلعه 10."
     }
    ]
   },
   {
    "title": "التكامل غير المحدد: التعويض والتجزئة",
-   "html": "<p>التكامل غير المحدد عملية عكسية للاشتقاق: <span class='m'>∫ f(x) dx = F(x) + C</span> حيث <span class='m'>F′ = f</span>، والثابت <span class='m'>C</span> ضروري.</p> <h4>قواعد أساسية</h4> <ul><li><span class='m'>∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C</span> بشرط <span class='m'>n ≠ −1</span>، و<span class='m'>∫ dx/x = ln|x| + C</span>.</li> <li><span class='m'>∫ eˣ dx = eˣ + C</span>، <span class='m'>∫ sin x dx = −cos x + C</span>، <span class='m'>∫ cos x dx = sin x + C</span>، <span class='m'>∫ sec² x dx = tan x + C</span>.</li></ul> <h4>التعويض ⁦(u-substitution)⁩</h4> <p>نختار <span class='m'>u</span> دالة داخلية تظهر مشتقتها في المكامل، فنحول التكامل إلى صيغة أبسط.</p> <div class='ex'><span class='m'>∫ 2x cos(x²) dx</span>: نضع <span class='m'>u = x²</span> فيكون <span class='m'>du = 2x dx</span>، والناتج <span class='m'>sin(x²) + C</span>.</div> <h4>التكامل بالتجزئة</h4> <div class='eq'>∫ u dv = uv − ∫ v du</div> <p>نختار <span class='m'>u</span> بالترتيب المعروف <b>⁦LIATE⁩</b>: لوغاريتمية، ثم مثلثية عكسية، ثم جبرية، ثم مثلثية، ثم أسية.</p> <div class='ex'><span class='m'>∫ x eˣ dx</span>: <span class='m'>u = x</span>، <span class='m'>dv = eˣ dx</span> ⇒ <span class='m'>x eˣ − eˣ + C</span>.</div>",
+   "html": "<p>التكامل غير المحدد عملية عكسية للاشتقاق: <span class='m'>∫ f(x) dx = F(x) + C</span> حيث <span class='m'>F′ = f</span>، والثابت <span class='m'>C</span> ضروري.</p> <h4>قواعد أساسية</h4> <ul><li><span class='m'>∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C</span> بشرط <span class='m'>n ≠ −1</span>، و<span class='m'>∫ dx/x = ln|x| + C</span>.</li> <li><span class='m'>∫ eˣ dx = eˣ + C</span>، <span class='m'>∫ sin x dx = −cos x + C</span>، <span class='m'>∫ cos x dx = sin x + C</span>، <span class='m'>∫ sec² x dx = tan x + C</span>.</li></ul> <h4>التعويض ⁦(u-substitution)⁩</h4> <p>نختار <span class='m'>u</span> دالة داخلية تظهر مشتقتها في المكامل، فنحول التكامل إلى صيغة أبسط.</p> <div class='ex'><span class='m'>∫ 2x cos(x²) dx</span>: نضع <span class='m'>u = x²</span> فيكون <span class='m'>du = 2x dx</span>، والناتج <span class='m'>sin(x²) + C</span>.</div> <h4>التكامل بالتجزئة</h4> <div class='eq'>∫ u dv = uv − ∫ v du</div> <p>نختار <span class='m'>u</span> بالترتيب المعروف <b>⁦LIATE⁩</b>: لوغاريتمية، ثم مثلثية عكسية، ثم جبرية، ثم مثلثية، ثم أسية.</p> <div class='ex'><span class='m'>∫ x eˣ dx</span>: <span class='m'>u = x</span>، <span class='m'>dv = eˣ dx</span> ⇒ <span class='m'>x eˣ − eˣ + C</span>.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>التكامل اشتقاق بالعكس: أُعطيت السرعة وتريد الموضع. ولأن نقطة البدء مجهولة يبقى الثابت ⁦C⁩.</p><h4>مثال محلول</h4><div class='ex'><ol><li>التعويض: ⁦∫ 2x(x² + 3)⁴ dx⁩، نضع ⁦u = x² + 3⁩، والناتج ⁦(x² + 3)⁵/5 + C⁩.</li><li>التجزئة: ⁦∫ x eˣ dx⁩، نختار ⁦u = x⁩ و⁦dv = eˣ dx⁩، والناتج ⁦xeˣ − eˣ + C⁩.</li><li>⁦∫ ln x dx = x ln x − x + C⁩ بأخذ ⁦dv = dx⁩.</li></ol><p>التحقق دائمًا بالاشتقاق.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Antiderivative⁩</bdi>: دالة أصلية، <bdi class='ltr'>⁦Substitution⁩</bdi>: تعويض، <bdi class='ltr'>⁦Integration by parts⁩</bdi>: تكامل بالتجزئة، <bdi class='ltr'>⁦Constant of integration⁩</bdi>: ثابت التكامل، <bdi class='ltr'>⁦Integrand⁩</bdi>: الدالة المكاملة.</p><h4>أخطاء شائعة</h4><ul><li>نسيان ⁦C⁩.</li><li>ترك ⁦x⁩ بعد التعويض بـ ⁦u⁩.</li><li>كتابة تكامل الضرب ضربًا لتكاملين.</li><li>اختيار ⁦u⁩ في التجزئة بحيث يزداد التكامل تعقيدًا.</li></ul><h4>الخلاصة</h4><p>ابحث عن دالة ومشتقتها للتعويض، وعن ضرب نوعين مختلفين للتجزئة، واختبر الناتج بالاشتقاق.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/5-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 5⁩</bdi></a>؛ <a href='https://openstax.org/books/calculus-volume-2/pages/3-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 2, ch. 3⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "⁦∫ (3x² + 4) dx⁩ يساوي:",
@@ -203,12 +313,34 @@
      ],
      "answer": 1,
      "why": "حسب ترتيب ⁦LIATE⁩ تأتي اللوغاريتمية أولًا، فنضع ⁦u = ln x⁩ و⁦dv = x dx⁩."
+    },
+    {
+     "q": "ما ⁦∫ cos(5x) dx⁩؟",
+     "options": [
+      "5 sin 5x + C",
+      "sin(5x)/5 + C",
+      "−sin(5x)/5 + C",
+      "sin 5x + C"
+     ],
+     "answer": 1,
+     "why": "نقسم على مشتقة الداخلية."
+    },
+    {
+     "q": "أي طريقة تناسب ⁦∫ x cos x dx⁩؟",
+     "options": [
+      "التعويض",
+      "الكسور الجزئية",
+      "إكمال المربع",
+      "التجزئة"
+     ],
+     "answer": 3,
+     "why": "ضرب كثيرة حدود في دالة مثلثية."
     }
    ]
   },
   {
    "title": "تكاملات الدوال المثلثية والتعويض المثلثي",
-   "html": "<h4>قوى الجيب وجيب التمام</h4> <ul><li>إذا كانت إحدى القوتين فردية، نفصل عاملًا واحدًا منها ونحول الباقي بالمتطابقة <span class='m'>sin² x + cos² x = 1</span>.</li> <li>إذا كانت القوتان زوجيتين، نستعمل متطابقتي نصف الزاوية: <span class='m'>sin² x = (1 − cos 2x)/2</span> و<span class='m'>cos² x = (1 + cos 2x)/2</span>.</li></ul> <div class='ex'><span class='m'>∫ sin² x dx = x/2 − sin 2x / 4 + C</span></div> <h4>التعويض المثلثي</h4> <ul> <li><span class='m'>√(a² − x²)</span>: نضع <span class='m'>x = a sin θ</span>.</li> <li><span class='m'>√(a² + x²)</span>: نضع <span class='m'>x = a tan θ</span>.</li> <li><span class='m'>√(x² − a²)</span>: نضع <span class='m'>x = a sec θ</span>.</li> </ul> <p>بعد التكامل نرجع إلى <span class='m'>x</span> برسم مثلث قائم يوضح العلاقة.</p> <div class='ex'><span class='m'>∫ dx/√(4 − x²) = sin⁻¹(x/2) + C</span></div>",
+   "html": "<h4>قوى الجيب وجيب التمام</h4> <ul><li>إذا كانت إحدى القوتين فردية، نفصل عاملًا واحدًا منها ونحول الباقي بالمتطابقة <span class='m'>sin² x + cos² x = 1</span>.</li> <li>إذا كانت القوتان زوجيتين، نستعمل متطابقتي نصف الزاوية: <span class='m'>sin² x = (1 − cos 2x)/2</span> و<span class='m'>cos² x = (1 + cos 2x)/2</span>.</li></ul> <div class='ex'><span class='m'>∫ sin² x dx = x/2 − sin 2x / 4 + C</span></div> <h4>التعويض المثلثي</h4> <ul> <li><span class='m'>√(a² − x²)</span>: نضع <span class='m'>x = a sin θ</span>.</li> <li><span class='m'>√(a² + x²)</span>: نضع <span class='m'>x = a tan θ</span>.</li> <li><span class='m'>√(x² − a²)</span>: نضع <span class='m'>x = a sec θ</span>.</li> </ul> <p>بعد التكامل نرجع إلى <span class='m'>x</span> برسم مثلث قائم يوضح العلاقة.</p> <div class='ex'><span class='m'>∫ dx/√(4 − x²) = sin⁻¹(x/2) + C</span></div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المتطابقات المثلثية تحول تكاملًا لا نعرفه إلى آخر نعرفه، والتعويض المثلثي يزيل الجذر بفكرة فيثاغورس.</p><h4>مثال محلول</h4><div class='ex'><ol><li>⁦∫ sin³x dx = ∫ (1 − cos²x) sin x dx = −cos x + cos³x/3 + C⁩.</li><li>⁦∫ sin²x dx⁩ من 0 إلى π = π/2، بمتطابقة نصف الزاوية.</li><li>⁦∫ dx/√(9 − x²)⁩: نضع ⁦x = 3 sin θ⁩، والناتج ⁦sin⁻¹(x/3) + C⁩.</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Half-angle identity⁩</bdi>: متطابقة نصف الزاوية، <bdi class='ltr'>⁦Trigonometric substitution⁩</bdi>: تعويض مثلثي، <bdi class='ltr'>⁦Odd power⁩</bdi>: قوة فردية، <bdi class='ltr'>⁦Reference triangle⁩</bdi>: مثلث مرجعي.</p><h4>أخطاء شائعة</h4><ul><li>ترك الناتج بدلالة θ دون الرجوع إلى ⁦x⁩.</li><li>نسيان تبديل ⁦dx⁩ بـ ⁦3 cos θ dθ⁩.</li><li>تطبيق قاعدة القوة على ⁦sin²x⁩ فيكتب ⁦sin³x/3⁩.</li></ul><h4>الخلاصة</h4><p>⁦a² − x²⁩ تعوض بالجيب، و⁦a² + x²⁩ بالظل، و⁦x² − a²⁩ بالقاطع.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-2/pages/3-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 2, ch. 3⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "لإيجاد ⁦∫ dx/√(9 + x²)⁩ نستعمل التعويض:",
@@ -231,12 +363,34 @@
      ],
      "answer": 0,
      "why": "⁦cos² x = (1 + cos 2x)/2⁩، وتكامله ⁦x/2 + sin 2x/4⁩."
+    },
+    {
+     "q": "أي تعويض يناسب ⁦√(x² + 16)⁩؟",
+     "options": [
+      "x = 4 tan θ",
+      "x = 4 sin θ",
+      "x = 4 sec θ",
+      "x = 16 tan θ"
+     ],
+     "answer": 0,
+     "why": "1 + tan² = sec²."
+    },
+    {
+     "q": "ما ⁦∫ cos²x dx⁩ من 0 إلى 2π؟",
+     "options": [
+      "2π",
+      "0",
+      "π",
+      "π/2"
+     ],
+     "answer": 2,
+     "why": "متوسط مربع جيب التمام نصف."
     }
    ]
   },
   {
    "title": "تكامل الدوال النسبية بالكسور الجزئية",
-   "html": "<p>إذا كانت درجة البسط أصغر من درجة المقام، نفك الكسر إلى كسور أبسط وفق عوامل المقام:</p> <ul> <li><b>عامل خطي مكرر مرة واحدة</b> <span class='m'>(ax + b)</span>: يقابله <span class='m'>A/(ax + b)</span>.</li> <li><b>عامل خطي مكرر</b> <span class='m'>(ax + b)ⁿ</span>: يقابله <span class='m'>A₁/(ax + b) + A₂/(ax + b)² + … + Aₙ/(ax + b)ⁿ</span>.</li> <li><b>عامل تربيعي غير قابل للتحليل</b> <span class='m'>(ax² + bx + c)</span>: يقابله <span class='m'>(Ax + B)/(ax² + bx + c)</span>.</li> </ul> <p>إذا كانت درجة البسط مساوية لدرجة المقام أو أكبر منها، نقسم قسمة مطولة أولًا.</p> <div class='ex'><b>مثال:</b> <span class='m'>1/(x² − 1) = 1/[(x − 1)(x + 1)] = (1/2)/(x − 1) − (1/2)/(x + 1)</span><br>إذن <span class='m'>∫ dx/(x² − 1) = ½ ln|x − 1| − ½ ln|x + 1| + C = ½ ln|(x − 1)/(x + 1)| + C</span>.</div>",
+   "html": "<p>إذا كانت درجة البسط أصغر من درجة المقام، نفك الكسر إلى كسور أبسط وفق عوامل المقام:</p> <ul> <li><b>عامل خطي مكرر مرة واحدة</b> <span class='m'>(ax + b)</span>: يقابله <span class='m'>A/(ax + b)</span>.</li> <li><b>عامل خطي مكرر</b> <span class='m'>(ax + b)ⁿ</span>: يقابله <span class='m'>A₁/(ax + b) + A₂/(ax + b)² + … + Aₙ/(ax + b)ⁿ</span>.</li> <li><b>عامل تربيعي غير قابل للتحليل</b> <span class='m'>(ax² + bx + c)</span>: يقابله <span class='m'>(Ax + B)/(ax² + bx + c)</span>.</li> </ul> <p>إذا كانت درجة البسط مساوية لدرجة المقام أو أكبر منها، نقسم قسمة مطولة أولًا.</p> <div class='ex'><b>مثال:</b> <span class='m'>1/(x² − 1) = 1/[(x − 1)(x + 1)] = (1/2)/(x − 1) − (1/2)/(x + 1)</span><br>إذن <span class='m'>∫ dx/(x² − 1) = ½ ln|x − 1| − ½ ln|x + 1| + C = ½ ln|(x − 1)/(x + 1)| + C</span>.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>توحيد المقامات يجمع كسرين في واحد. والكسور الجزئية تعكس الطريق، فيصبح التكامل مجموع لوغاريتمات.</p><h4>مثال محلول</h4><div class='ex'><p>⁦∫ (5x + 1)/((x − 1)(x + 2)) dx⁩.</p><ol><li>⁦5x + 1 = A(x + 2) + B(x − 1)⁩.</li><li>⁦x = 1: 6 = 3A⁩، فتكون ⁦A = 2⁩. و⁦x = −2: −9 = −3B⁩، فتكون ⁦B = 3⁩.</li><li>الناتج ⁦2 ln|x − 1| + 3 ln|x + 2| + C⁩.</li></ol><p>عامل مكرر: ⁦(x + 3)/(x + 1)² = 1/(x + 1) + 2/(x + 1)²⁩.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Partial fractions⁩</bdi>: كسور جزئية، <bdi class='ltr'>⁦Rational function⁩</bdi>: دالة نسبية، <bdi class='ltr'>⁦Repeated factor⁩</bdi>: عامل مكرر، <bdi class='ltr'>⁦Irreducible quadratic⁩</bdi>: تربيعي غير قابل للتحليل، <bdi class='ltr'>⁦Long division⁩</bdi>: قسمة مطولة.</p><h4>أخطاء شائعة</h4><ul><li>إهمال القسمة المطولة إذا كانت درجة البسط أكبر أو تساوي المقام.</li><li>وضع ثابت وحده فوق عامل تربيعي؛ يلزم ⁦Bx + C⁩.</li><li>نسيان القيمة المطلقة في اللوغاريتم.</li></ul><h4>الخلاصة</h4><p>حلل المقام، واكتب الصيغة، وجد الثوابت بتعويض الجذور.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-2/pages/3-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 2, ch. 3⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "الصيغة المناسبة لتفكيك ⁦(x + 3)/[x(x − 2)²]⁩ هي:",
@@ -259,12 +413,34 @@
      ],
      "answer": 1,
      "why": "نجعل الكسر فعليًّا (درجة البسط أقل) بالقسمة المطولة ثم نفكك الباقي."
+    },
+    {
+     "q": "ما صيغة تجزئة ⁦1/(x(x² + 1))⁩؟",
+     "options": [
+      "A/x + B/(x² + 1)",
+      "A/x + (Bx + C)/(x² + 1)",
+      "A/x + B/x²",
+      "A/(x + 1) + B/x"
+     ],
+     "answer": 1,
+     "why": "فوق التربيعي حد خطي."
+    },
+    {
+     "q": "ما ⁦∫ dx/(x² − 1)⁩ من 2 إلى 3؟",
+     "options": [
+      "ln 2",
+      "½ ln 3",
+      "ln 1.5",
+      "½ ln 1.5"
+     ],
+     "answer": 3,
+     "why": "½ ln|(x − 1)/(x + 1)|: ½[ln ½ − ln ⅓]."
     }
    ]
   },
   {
    "title": "تكامل الدوال التي فيها جذور أو مقادير تربيعية",
-   "html": "<h4>الدوال التي فيها جذور</h4> <p>إذا ظهر جذر مثل <span class='m'>√(ax + b)</span> نعوض <span class='m'>u = √(ax + b)</span>، فيصبح <span class='m'>u² = ax + b</span> و<span class='m'>2u du = a dx</span>، ويتحول التكامل إلى دالة نسبية في <span class='m'>u</span>.</p> <div class='ex'><span class='m'>∫ x√(x + 1) dx</span>: نضع <span class='m'>u = x + 1</span> فيصبح <span class='m'>∫ (u − 1)u<sup>1/2</sup> du = (2/5)u<sup>5/2</sup> − (2/3)u<sup>3/2</sup> + C</span>.</div> <h4>المقادير التربيعية</h4> <p>نكمل المربع في <span class='m'>ax² + bx + c</span> ثم نعوض لنصل إلى صيغة معروفة:</p> <div class='eq'>∫ du/(u² + a²) = (1/a) tan⁻¹(u/a) + C</div> <div class='ex'><span class='m'>∫ dx/(x² + 2x + 5) = ∫ dx/[(x + 1)² + 4] = ½ tan⁻¹((x + 1)/2) + C</span></div>",
+   "html": "<h4>الدوال التي فيها جذور</h4> <p>إذا ظهر جذر مثل <span class='m'>√(ax + b)</span> نعوض <span class='m'>u = √(ax + b)</span>، فيصبح <span class='m'>u² = ax + b</span> و<span class='m'>2u du = a dx</span>، ويتحول التكامل إلى دالة نسبية في <span class='m'>u</span>.</p> <div class='ex'><span class='m'>∫ x√(x + 1) dx</span>: نضع <span class='m'>u = x + 1</span> فيصبح <span class='m'>∫ (u − 1)u<sup>1/2</sup> du = (2/5)u<sup>5/2</sup> − (2/3)u<sup>3/2</sup> + C</span>.</div> <h4>المقادير التربيعية</h4> <p>نكمل المربع في <span class='m'>ax² + bx + c</span> ثم نعوض لنصل إلى صيغة معروفة:</p> <div class='eq'>∫ du/(u² + a²) = (1/a) tan⁻¹(u/a) + C</div> <div class='ex'><span class='m'>∫ dx/(x² + 2x + 5) = ∫ dx/[(x + 1)² + 4] = ½ tan⁻¹((x + 1)/2) + C</span></div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الجذر عائق، فنسميه حرفًا جديدًا. والتربيعي بلا جذور حقيقية نكمل مربعه ليظهر الظل العكسي.</p><h4>مثال محلول</h4><div class='ex'><ol><li>⁦∫ dx/(1 + √x)⁩: نضع ⁦u = √x⁩، ⁦dx = 2u du⁩، فنجد ⁦2√x − 2 ln(1 + √x) + C⁩.</li><li>⁦∫ dx/(x² + 4x + 13): x² + 4x + 13 = (x + 2)² + 9⁩، والناتج ⁦⅓ tan⁻¹((x + 2)/3) + C⁩.</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Rationalizing substitution⁩</bdi>: تعويض مزيل للجذر، <bdi class='ltr'>⁦Completing the square⁩</bdi>: إكمال المربع، <bdi class='ltr'>⁦Inverse tangent⁩</bdi>: ظل عكسي، <bdi class='ltr'>⁦Discriminant⁩</bdi>: المميز.</p><h4>أخطاء شائعة</h4><ul><li>نسيان القسمة على ⁦a⁩ في صيغة الظل العكسي.</li><li>نسيان تحويل ⁦dx⁩ بعد التعويض بالجذر.</li></ul><h4>الخلاصة</h4><p>المميز السالب يعني ظلًّا عكسيًّا، والموجب يعني كسورًا جزئية.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-2/pages/3-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 2, ch. 3⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Thomas, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "بعد إكمال المربع يصبح ⁦x² − 4x + 13⁩ مساويًا:",
@@ -287,12 +463,34 @@
      ],
      "answer": 1,
      "why": "الصيغة ⁦(1/a) tan⁻¹(u/a)⁩ مع ⁦a = 3⁩."
+    },
+    {
+     "q": "ما ⁦∫ dx/(x² + 25)⁩؟",
+     "options": [
+      "tan⁻¹(x/5) + C",
+      "ln(x² + 25) + C",
+      "⅕ tan⁻¹(x/5) + C",
+      "5 tan⁻¹(5x) + C"
+     ],
+     "answer": 2,
+     "why": "a = 5."
+    },
+    {
+     "q": "ما مميز ⁦x² + 4x + 13⁩؟",
+     "options": [
+      "−36",
+      "36",
+      "−3",
+      "68"
+     ],
+     "answer": 0,
+     "why": "16 − 52."
     }
    ]
   },
   {
    "title": "التكامل المحدد والمساحة تحت المنحنى",
-   "html": "<p>التكامل المحدد عدد، يُحسب بالنظرية الأساسية في التفاضل والتكامل:</p> <div class='eq'>∫<sub>a</sub><sup>b</sup> f(x) dx = F(b) − F(a)</div> <h4>خواص</h4> <ul><li><span class='m'>∫<sub>a</sub><sup>a</sup> f dx = 0</span>، و<span class='m'>∫<sub>a</sub><sup>b</sup> f dx = −∫<sub>b</sub><sup>a</sup> f dx</span>.</li> <li>للدالة الفردية: <span class='m'>∫<sub>−a</sub><sup>a</sup> f dx = 0</span>، وللزوجية: <span class='m'>2∫<sub>0</sub><sup>a</sup> f dx</span>.</li></ul> <h4>المساحة تحت المنحنى</h4> <p>المساحة بين المنحنى ومحور <span class='m'>x</span> من <span class='m'>a</span> إلى <span class='m'>b</span> هي <span class='m'>∫ |f(x)| dx</span>؛ فإذا قطع المنحنى المحور نقسم الفترة عند نقاط القطع ونجمع القيم المطلقة.</p> <div class='ex'>مساحة المنطقة تحت <span class='m'>y = x²</span> من 0 إلى 3: <span class='m'>[x³/3]₀³ = 9</span> وحدات مربعة.</div>",
+   "html": "<p>التكامل المحدد عدد، يُحسب بالنظرية الأساسية في التفاضل والتكامل:</p> <div class='eq'>∫<sub>a</sub><sup>b</sup> f(x) dx = F(b) − F(a)</div> <h4>خواص</h4> <ul><li><span class='m'>∫<sub>a</sub><sup>a</sup> f dx = 0</span>، و<span class='m'>∫<sub>a</sub><sup>b</sup> f dx = −∫<sub>b</sub><sup>a</sup> f dx</span>.</li> <li>للدالة الفردية: <span class='m'>∫<sub>−a</sub><sup>a</sup> f dx = 0</span>، وللزوجية: <span class='m'>2∫<sub>0</sub><sup>a</sup> f dx</span>.</li></ul> <h4>المساحة تحت المنحنى</h4> <p>المساحة بين المنحنى ومحور <span class='m'>x</span> من <span class='m'>a</span> إلى <span class='m'>b</span> هي <span class='m'>∫ |f(x)| dx</span>؛ فإذا قطع المنحنى المحور نقسم الفترة عند نقاط القطع ونجمع القيم المطلقة.</p> <div class='ex'>مساحة المنطقة تحت <span class='m'>y = x²</span> من 0 إلى 3: <span class='m'>[x³/3]₀³ = 9</span> وحدات مربعة.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>قسّم المساحة شرائح رفيعة جدًّا واجمعها: هذا هو التكامل المحدد. والنظرية الأساسية تعطيك المجموع بطرح قيمتين.</p><h4>مثال محلول</h4><div class='ex'><ol><li>مجموع ريمان لـ ⁦x²⁩ على [0، 2] بأربعة مستطيلات من اليمين: ⁦0.5(0.25 + 1 + 2.25 + 4) = 3.75⁩، والقيمة الدقيقة ⁦8/3 ≈ 2.67⁩، ويقترب المجموع منها كلما زادت الشرائح.</li><li>∫ من 0 إلى 3 لـ ⁦(x² − 2x) dx = 9 − 9 = 0⁩، والمساحة الفعلية ⁦4/3 + 4/3 = 8/3⁩ لأن الدالة سالبة على [0، 2].</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Definite integral⁩</bdi>: تكامل محدد، <bdi class='ltr'>⁦Riemann sum⁩</bdi>: مجموع ريمان، <bdi class='ltr'>⁦Fundamental theorem⁩</bdi>: النظرية الأساسية، <bdi class='ltr'>⁦Signed area⁩</bdi>: مساحة بإشارة، <bdi class='ltr'>⁦Limits of integration⁩</bdi>: حدود التكامل.</p><h4>أخطاء شائعة</h4><ul><li>عد التكامل مساحة دائمًا؛ ما تحت المحور يُطرح.</li><li>إبقاء الحدود القديمة بعد التعويض.</li><li>تطبيق النظرية على دالة منقطعة داخل الفترة، مثل ⁦1/x²⁩ على ⁦[−1⁩، 1].</li></ul><h4>الخلاصة</h4><p>للمساحة قسّم عند الجذور وخذ القيمة المطلقة لكل جزء.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/5-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 5⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "قيمة ∫ من 0 إلى 2 للدالة ⁦3x² dx⁩ هي:",
@@ -315,12 +513,34 @@
      ],
      "answer": 2,
      "why": "⁦x³⁩ دالة فردية والفترة متناظرة، فالتكامل صفر."
+    },
+    {
+     "q": "ما ⁦∫ x³ dx⁩ من ⁦−2⁩ إلى 2؟",
+     "options": [
+      "8",
+      "0",
+      "4",
+      "16"
+     ],
+     "answer": 1,
+     "why": "الدالة فردية والفترة متناظرة."
+    },
+    {
+     "q": "ما مشتقة ∫ من 0 إلى ⁦x⁩ لـ ⁦cos(t²) dt⁩؟",
+     "options": [
+      "−sin(x²)",
+      "2x cos(x²)",
+      "sin(x²)",
+      "cos(x²)"
+     ],
+     "answer": 3,
+     "why": "النظرية الأساسية، الجزء الأول."
     }
    ]
   },
   {
    "title": "طول القوس، والقيمة المتوسطة، والمساحة بين منحنيين",
-   "html": "<h4>طول القوس</h4> <div class='eq'>L = ∫<sub>a</sub><sup>b</sup> √(1 + (dy/dx)²) dx</div> <h4>القيمة المتوسطة للدالة</h4> <div class='eq'>f<sub>avg</sub> = (1/(b − a)) ∫<sub>a</sub><sup>b</sup> f(x) dx</div> <div class='ex'>متوسط <span class='m'>f(x) = x²</span> على <span class='m'>[0, 3]</span> = <span class='m'>(1/3)(9) = 3</span>.</div> <h4>المساحة بين منحنيين</h4> <p>نجد نقاط التقاطع بحل <span class='m'>f(x) = g(x)</span>، ثم:</p> <div class='eq'>A = ∫<sub>a</sub><sup>b</sup> [f(x) − g(x)] dx</div> <p>حيث <span class='m'>f</span> المنحنى الأعلى في الفترة.</p> <div class='ex'>المساحة بين <span class='m'>y = x</span> و<span class='m'>y = x²</span>: يتقاطعان عند 0 و1، والأعلى <span class='m'>y = x</span>، فالمساحة <span class='m'>∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6</span>.</div>",
+   "html": "<h4>طول القوس</h4> <div class='eq'>L = ∫<sub>a</sub><sup>b</sup> √(1 + (dy/dx)²) dx</div> <h4>القيمة المتوسطة للدالة</h4> <div class='eq'>f<sub>avg</sub> = (1/(b − a)) ∫<sub>a</sub><sup>b</sup> f(x) dx</div> <div class='ex'>متوسط <span class='m'>f(x) = x²</span> على <span class='m'>[0, 3]</span> = <span class='m'>(1/3)(9) = 3</span>.</div> <h4>المساحة بين منحنيين</h4> <p>نجد نقاط التقاطع بحل <span class='m'>f(x) = g(x)</span>، ثم:</p> <div class='eq'>A = ∫<sub>a</sub><sup>b</sup> [f(x) − g(x)] dx</div> <p>حيث <span class='m'>f</span> المنحنى الأعلى في الفترة.</p> <div class='ex'>المساحة بين <span class='m'>y = x</span> و<span class='m'>y = x²</span>: يتقاطعان عند 0 و1، والأعلى <span class='m'>y = x</span>، فالمساحة <span class='m'>∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6</span>.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المساحة بين منحنيين مجموع أعمدة طول كل منها العلوي ناقص السفلي. وطول القوس مجموع أوتار صغيرة بفيثاغورس.</p><h4>مثال محلول</h4><div class='ex'><ol><li>بين ⁦y = x²⁩ و⁦y = x + 2⁩: التقاطع عند ⁦−1⁩ و2، والمساحة ⁦∫(x + 2 − x²) dx = 4.5⁩.</li><li>طول ⁦y = (2/3)x^(3/2)⁩ من 0 إلى ⁦3: ∫√(1 + x) dx = (2/3)(8 − 1) = 14/3 ≈ 4.67⁩.</li><li>حجم دوران ⁦y = √x⁩ حول محور ⁦x⁩ من 0 إلى 4 بالأقراص: ⁦π∫x dx = 8π⁩.</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Arc length⁩</bdi>: طول القوس، <bdi class='ltr'>⁦Average value⁩</bdi>: قيمة متوسطة، <bdi class='ltr'>⁦Area between curves⁩</bdi>: مساحة بين منحنيين، <bdi class='ltr'>⁦Disk method⁩</bdi>: طريقة الأقراص، <bdi class='ltr'>⁦Intersection⁩</bdi>: تقاطع.</p><h4>أخطاء شائعة</h4><ul><li>طرح العلوي من السفلي.</li><li>نسيان تربيع نصف القطر في الأقراص.</li><li>عدم رسم المنحنيين قبل الحساب.</li></ul><h4>الخلاصة</h4><p>ارسم، ثم جد التقاطع، ثم اكتب التكامل.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-2/pages/2-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 2, ch. 2⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "المساحة المحصورة بين ⁦y = 4⁩ و⁦y = x²⁩ هي:",
@@ -343,12 +563,34 @@
      ],
      "answer": 1,
      "why": "(1/4)∫₀⁴ 2x dx = (1/4)(16) = 4."
+    },
+    {
+     "q": "ما القيمة المتوسطة لـ ⁦sin x⁩ على [0، π]؟",
+     "options": [
+      "0",
+      "1/2",
+      "2/π",
+      "π/2"
+     ],
+     "answer": 2,
+     "why": "2 ÷ π."
+    },
+    {
+     "q": "ما المساحة بين ⁦y = x⁩ و⁦y = x²⁩ على [0، 1]؟",
+     "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "1"
+     ],
+     "answer": 0,
+     "why": "1/2 − 1/3."
     }
    ]
   },
   {
    "title": "الدوال الأسية واللوغاريتمية: الخواص والمشتقة والتكامل",
-   "html": "<p>الدالة <span class='m'>ln x</span> معكوس <span class='m'>e<sup>x</sup></span>: إحداهما تلغي الأخرى. ومجال اللوغاريتم الأعداد الموجبة وحدها.</p><h4>الخواص</h4><div class='eq'>ln(ab) = ln a + ln b</div><div class='eq'>ln(a/b) = ln a − ln b</div><div class='eq'>ln(aⁿ) = n ln a</div><div class='eq'>log<sub>a</sub> x = ln x / ln a</div><div class='eq'>aˣ = e<sup>x ln a</sup></div><h4>المشتقات</h4><div class='eq'>d/dx e<sup>u</sup> = e<sup>u</sup> · u′</div><div class='eq'>d/dx ln u = u′/u</div><div class='eq'>d/dx a<sup>u</sup> = a<sup>u</sup> · ln a · u′</div><div class='eq'>d/dx log<sub>a</sub> u = u′/(u ln a)</div><h4>التكاملات</h4><div class='eq'>∫ e<sup>x</sup> dx = e<sup>x</sup> + C</div><div class='eq'>∫ (1/x) dx = ln|x| + C</div><div class='eq'>∫ a<sup>x</sup> dx = a<sup>x</sup>/ln a + C</div><div class='eq'>∫ ln x dx = x ln x − x + C</div> <p>التكامل الأخير بالتجزئة: <span class='m'>u = ln x</span> و<span class='m'>dv = dx</span>.</p><h4>النمو والاضمحلال</h4><p>إذا كان معدل التغير يتناسب مع الكمية نفسها فالحل أسي:</p><div class='eq'>y = y₀ e<sup>kt</sup></div><p>موجب <span class='m'>k</span> نمو، وسالبه اضمحلال. وزمن التضاعف <span class='m'>ln 2 / k</span>.</p> <div class='ex'><b>مثال 1:</b> اشتق <span class='m'>y = ln(x² + 1)</span>.<div class='eq'>y′ = 2x/(x² + 1)</div><b>مثال 2:</b> كامل <span class='m'>x e<sup>x²</sup></span>. ضع <span class='m'>u = x²</span> فيكون <span class='m'>x dx = du/2</span>:<div class='eq'>∫ x e<sup>x²</sup> dx = ½ e<sup>x²</sup> + C</div><b>مثال 3:</b> كمية تنمو بمعدل 5٪ مستمر. متى تتضاعف؟<div class='eq'>t = ln 2 / 0.05 ≈ 13.86</div></div><p><b>خطأ شائع:</b> <span class='m'>ln(a + b)</span> لا يساوي <span class='m'>ln a + ln b</span>.</p>",
+   "html": "<p>الدالة <span class='m'>ln x</span> معكوس <span class='m'>e<sup>x</sup></span>: إحداهما تلغي الأخرى. ومجال اللوغاريتم الأعداد الموجبة وحدها.</p><h4>الخواص</h4><div class='eq'>ln(ab) = ln a + ln b</div><div class='eq'>ln(a/b) = ln a − ln b</div><div class='eq'>ln(aⁿ) = n ln a</div><div class='eq'>log<sub>a</sub> x = ln x / ln a</div><div class='eq'>aˣ = e<sup>x ln a</sup></div><h4>المشتقات</h4><div class='eq'>d/dx e<sup>u</sup> = e<sup>u</sup> · u′</div><div class='eq'>d/dx ln u = u′/u</div><div class='eq'>d/dx a<sup>u</sup> = a<sup>u</sup> · ln a · u′</div><div class='eq'>d/dx log<sub>a</sub> u = u′/(u ln a)</div><h4>التكاملات</h4><div class='eq'>∫ e<sup>x</sup> dx = e<sup>x</sup> + C</div><div class='eq'>∫ (1/x) dx = ln|x| + C</div><div class='eq'>∫ a<sup>x</sup> dx = a<sup>x</sup>/ln a + C</div><div class='eq'>∫ ln x dx = x ln x − x + C</div> <p>التكامل الأخير بالتجزئة: <span class='m'>u = ln x</span> و<span class='m'>dv = dx</span>.</p><h4>النمو والاضمحلال</h4><p>إذا كان معدل التغير يتناسب مع الكمية نفسها فالحل أسي:</p><div class='eq'>y = y₀ e<sup>kt</sup></div><p>موجب <span class='m'>k</span> نمو، وسالبه اضمحلال. وزمن التضاعف <span class='m'>ln 2 / k</span>.</p> <div class='ex'><b>مثال 1:</b> اشتق <span class='m'>y = ln(x² + 1)</span>.<div class='eq'>y′ = 2x/(x² + 1)</div><b>مثال 2:</b> كامل <span class='m'>x e<sup>x²</sup></span>. ضع <span class='m'>u = x²</span> فيكون <span class='m'>x dx = du/2</span>:<div class='eq'>∫ x e<sup>x²</sup> dx = ½ e<sup>x²</sup> + C</div><b>مثال 3:</b> كمية تنمو بمعدل 5٪ مستمر. متى تتضاعف؟<div class='eq'>t = ln 2 / 0.05 ≈ 13.86</div></div><p><b>خطأ شائع:</b> <span class='m'>ln(a + b)</span> لا يساوي <span class='m'>ln a + ln b</span>.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الأسية تصف ما ينمو بنسبة من نفسه: المال والبكتيريا وشحن المتسعة. واللوغاريتم يجيب عن سؤال: كم من الوقت؟</p><h4>مثال محلول</h4><div class='ex'><ol><li>⁦e^(2x) = 7: x = ln7/2 ≈ 0.973⁩.</li><li>مشتقة 2ˣ هي ⁦2ˣ ln2⁩.</li><li>مادة مشعة عمر نصفها 8 أيام: بعد 20 يومًا يبقى ⁦(1/2)^(2.5) = 17.7⁩٪.</li><li>متسعة تُشحن: ⁦v = E(1 − e^(−t/RC))⁩، وبعد ثابت زمني واحد تبلغ 63.2٪.</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Exponential growth⁩</bdi>: نمو أسي، <bdi class='ltr'>⁦Decay⁩</bdi>: اضمحلال، <bdi class='ltr'>⁦Natural logarithm⁩</bdi>: لوغاريتم طبيعي، <bdi class='ltr'>⁦Half-life⁩</bdi>: عمر النصف، <bdi class='ltr'>⁦Change of base⁩</bdi>: تغيير الأساس.</p><h4>أخطاء شائعة</h4><ul><li>كتابة ⁦ln(a + b) = ln a + ln b⁩.</li><li>اشتقاق ⁦eˣ⁩ بقاعدة القوة.</li><li>قبول حل يجعل اللوغاريتم لعدد سالب.</li></ul><h4>الخلاصة</h4><p>الأسية مشتقتها نفسها، واللوغاريتم يحول الضرب إلى جمع.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/1-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 1⁩</bdi></a>؛ <a href='https://openstax.org/books/calculus-volume-1/pages/6-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 6⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "مشتقة ⁦ln(3x)⁩:",
@@ -393,12 +635,34 @@
      ],
      "answer": 1,
      "why": "الأس متغير، فلا تُستعمل قاعدة القوة."
+    },
+    {
+     "q": "حل ⁦ln x + ln(x − 3) = ln 4⁩:",
+     "options": [
+      "⁦x = 4⁩ و⁦−1⁩",
+      "x = 4",
+      "x = −1",
+      "x = 7/2"
+     ],
+     "answer": 1,
+     "why": "⁦x² − 3x − 4 = 0⁩، ونرفض السالب."
+    },
+    {
+     "q": "كم ثابتًا زمنيًّا تقريبًا لتبلغ المتسعة 99.3٪؟",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": 3,
+     "why": "1 − e⁻⁵ = 0.9933."
     }
    ]
   },
   {
    "title": "الدوال المثلثية العكسية والدوال الزائدية",
-   "html": "<h4>المثلثية العكسية</h4><p><span class='m'>sin⁻¹x</span> هي الزاوية التي جيبها <span class='m'>x</span>، وهي غير <span class='m'>1/sin x</span>.</p><ul><li>مجال <span class='m'>sin⁻¹x</span> من −1 إلى 1، ومداها من <span class='m'>−π/2</span> إلى <span class='m'>π/2</span>.</li><li>مجال <span class='m'>cos⁻¹x</span> من −1 إلى 1، ومداها من 0 إلى <span class='m'>π</span>.</li><li>مجال <span class='m'>tan⁻¹x</span> كل الأعداد، ومداها بين <span class='m'>−π/2</span> و<span class='m'>π/2</span>.</li></ul><div class='eq'>d/dx sin⁻¹u = u′/√(1 − u²)</div><div class='eq'>d/dx cos⁻¹u = −u′/√(1 − u²)</div><div class='eq'>d/dx tan⁻¹u = u′/(1 + u²)</div><div class='eq'>∫ dx/√(a² − x²) = sin⁻¹(x/a) + C</div><div class='eq'>∫ dx/(a² + x²) = (1/a) tan⁻¹(x/a) + C</div><h4>الدوال الزائدية</h4><div class='eq'>sinh x = (e<sup>x</sup> − e<sup>−x</sup>)/2</div><div class='eq'>cosh x = (e<sup>x</sup> + e<sup>−x</sup>)/2</div><div class='eq'>tanh x = sinh x / cosh x</div><div class='eq'>cosh²x − sinh²x = 1</div><div class='eq'>1 − tanh²x = sech²x</div><h4>مشتقاتها وتكاملاتها</h4><div class='eq'>d/dx sinh u = cosh u · u′</div><div class='eq'>d/dx cosh u = sinh u · u′</div><div class='eq'>d/dx tanh u = sech²u · u′</div><div class='eq'>∫ sinh x dx = cosh x + C</div><p>لاحظ أن مشتقة <span class='m'>cosh</span> موجبة، بخلاف مشتقة <span class='m'>cos</span>.</p><h4>الزائدية العكسية</h4><div class='eq'>sinh⁻¹x = ln(x + √(x² + 1))</div><div class='eq'>cosh⁻¹x = ln(x + √(x² − 1)), x ≥ 1</div><div class='eq'>tanh⁻¹x = ½ ln((1 + x)/(1 − x)), |x| < 1</div><div class='eq'>d/dx sinh⁻¹x = 1/√(x² + 1)</div><h4>أين تظهر؟</h4><p>السلك المعلق بين عمودين تحت وزنه يأخذ شكل <span class='keyterm'>السلسلة</span> (Catenary):</p><div class='eq'>y = a cosh(x/a)</div><div class='ex'><b>مثال 1:</b> احسب <span class='m'>cosh(ln 2)</span>.<div class='eq'>(2 + ½)/2 = 1.25</div><b>مثال 2:</b><div class='eq'>∫ dx/(9 + x²) = (1/3) tan⁻¹(x/3) + C</div><b>مثال 3:</b> مشتقة <span class='m'>tan⁻¹(2x)</span>:<div class='eq'>2/(1 + 4x²)</div></div>",
+   "html": "<h4>المثلثية العكسية</h4><p><span class='m'>sin⁻¹x</span> هي الزاوية التي جيبها <span class='m'>x</span>، وهي غير <span class='m'>1/sin x</span>.</p><ul><li>مجال <span class='m'>sin⁻¹x</span> من −1 إلى 1، ومداها من <span class='m'>−π/2</span> إلى <span class='m'>π/2</span>.</li><li>مجال <span class='m'>cos⁻¹x</span> من −1 إلى 1، ومداها من 0 إلى <span class='m'>π</span>.</li><li>مجال <span class='m'>tan⁻¹x</span> كل الأعداد، ومداها بين <span class='m'>−π/2</span> و<span class='m'>π/2</span>.</li></ul><div class='eq'>d/dx sin⁻¹u = u′/√(1 − u²)</div><div class='eq'>d/dx cos⁻¹u = −u′/√(1 − u²)</div><div class='eq'>d/dx tan⁻¹u = u′/(1 + u²)</div><div class='eq'>∫ dx/√(a² − x²) = sin⁻¹(x/a) + C</div><div class='eq'>∫ dx/(a² + x²) = (1/a) tan⁻¹(x/a) + C</div><h4>الدوال الزائدية</h4><div class='eq'>sinh x = (e<sup>x</sup> − e<sup>−x</sup>)/2</div><div class='eq'>cosh x = (e<sup>x</sup> + e<sup>−x</sup>)/2</div><div class='eq'>tanh x = sinh x / cosh x</div><div class='eq'>cosh²x − sinh²x = 1</div><div class='eq'>1 − tanh²x = sech²x</div><h4>مشتقاتها وتكاملاتها</h4><div class='eq'>d/dx sinh u = cosh u · u′</div><div class='eq'>d/dx cosh u = sinh u · u′</div><div class='eq'>d/dx tanh u = sech²u · u′</div><div class='eq'>∫ sinh x dx = cosh x + C</div><p>لاحظ أن مشتقة <span class='m'>cosh</span> موجبة، بخلاف مشتقة <span class='m'>cos</span>.</p><h4>الزائدية العكسية</h4><div class='eq'>sinh⁻¹x = ln(x + √(x² + 1))</div><div class='eq'>cosh⁻¹x = ln(x + √(x² − 1)), x ≥ 1</div><div class='eq'>tanh⁻¹x = ½ ln((1 + x)/(1 − x)), |x| < 1</div><div class='eq'>d/dx sinh⁻¹x = 1/√(x² + 1)</div><h4>أين تظهر؟</h4><p>السلك المعلق بين عمودين تحت وزنه يأخذ شكل <span class='keyterm'>السلسلة</span> (Catenary):</p><div class='eq'>y = a cosh(x/a)</div><div class='ex'><b>مثال 1:</b> احسب <span class='m'>cosh(ln 2)</span>.<div class='eq'>(2 + ½)/2 = 1.25</div><b>مثال 2:</b><div class='eq'>∫ dx/(9 + x²) = (1/3) tan⁻¹(x/3) + C</div><b>مثال 3:</b> مشتقة <span class='m'>tan⁻¹(2x)</span>:<div class='eq'>2/(1 + 4x²)</div></div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الدالة العكسية تسأل بالمقلوب: ما الزاوية التي جيبها نصف؟ ولأن الجواب متعدد نحصر المدى ليبقى جواب واحد.</p><h4>مثال محلول</h4><div class='ex'><ol><li>⁦sin⁻¹(1/2) = π/6⁩، و⁦cos⁻¹(−1/2) = 2π/3⁩، و⁦tan⁻¹(−1) = −π/4⁩.</li><li>⁦cos(sin⁻¹(3/5))⁩: مثلث 3-4-5، والناتج ⁦4/5⁩.</li><li>مشتقة ⁦tan⁻¹(2x) = 2/(1 + 4x²)⁩.</li><li>⁦cosh²x − sinh²x = 1⁩، والسلك المعلق يأخذ شكل ⁦cosh⁩.</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Inverse function⁩</bdi>: دالة عكسية، <bdi class='ltr'>⁦Principal value⁩</bdi>: قيمة رئيسة، <bdi class='ltr'>⁦Hyperbolic sine⁩</bdi>: جيب زائدي، <bdi class='ltr'>⁦Catenary⁩</bdi>: منحنى السلسلة، <bdi class='ltr'>⁦Restricted domain⁩</bdi>: مجال مقيد.</p><h4>أخطاء شائعة</h4><ul><li>قراءة ⁦sin⁻¹x⁩ على أنها ⁦1/sin x⁩.</li><li>كتابة ⁦sin⁻¹(sin(2π/3)) = 2π/3⁩؛ الناتج π/3.</li><li>عكس الإشارة: مشتقة ⁦cosh⁩ هي ⁦sinh⁩ موجبة.</li></ul><h4>الخلاصة</h4><p>احفظ مدى كل دالة عكسية، واستعمل المثلث المرجعي.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/1-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 1⁩</bdi></a>؛ <a href='https://openstax.org/books/calculus-volume-1/pages/3-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 3⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "cosh²x − sinh²x =",
@@ -454,12 +718,34 @@
      ],
      "answer": 1,
      "why": "ليكون للدالة قيمة واحدة."
+    },
+    {
+     "q": "ما قيمة ⁦tan(cos⁻¹(5/13))⁩؟",
+     "options": [
+      "5/12",
+      "12/13",
+      "12/5",
+      "13/5"
+     ],
+     "answer": 2,
+     "why": "مثلث 5-12-13."
+    },
+    {
+     "q": "ما قيمة ⁦cosh(0)⁩؟",
+     "options": [
+      "1",
+      "0",
+      "e",
+      "1/2"
+     ],
+     "answer": 0,
+     "why": "(1 + 1)/2."
     }
    ]
   },
   {
    "title": "الطرائق العددية والتكامل المعتل",
-   "html": "<h4>طريقة نيوتن لإيجاد الجذور</h4><p>نبدأ بتخمين، ونتبع المماس إلى المحور، ثم نكرر:</p><div class='eq'>xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)</div><p>تسرع حين يكون التخمين قريبًا، وتفشل إذا اقترب <span class='m'>f′(xₙ)</span> من الصفر.</p><h4>قاعدة شبه المنحرف</h4><p>نقسم الفترة إلى <span class='m'>n</span> أقسام عرض كل منها <span class='m'>h = (b − a)/n</span>:</p><div class='eq'>∫ f dx ≈ (h/2)[y₀ + 2y₁ + 2y₂ + … + 2yₙ₋₁ + yₙ]</div><h4>قاعدة سمبسون</h4><p>أدق، وتشترط أن يكون <span class='m'>n</span> زوجيًّا:</p><div class='eq'>∫ f dx ≈ (h/3)[y₀ + 4y₁ + 2y₂ + 4y₃ + … + 4yₙ₋₁ + yₙ]</div><h4>التكامل المعتل</h4><p>حدّه لا نهائي، أو دالته غير محدودة داخل الفترة. نستبدل الحد بمتغير ثم نأخذ الغاية:</p><div class='eq'>∫₁^∞ f dx = lim(b→∞) ∫₁<sup>b</sup> f dx</div><p>إن كانت الغاية عددًا فالتكامل <b>متقارب</b>، وإلا فهو <b>متباعد</b>. والتكامل <span class='m'>∫₁^∞ dx/xᵖ</span> يتقارب إذا كان <span class='m'>p > 1</span>.</p><div class='ex'><b>مثال 1:</b> <span class='m'>√2</span> بطريقة نيوتن، <span class='m'>f = x² − 2</span>، والبداية 1.5:<div class='eq'>x₁ = 1.5 − 0.25/3 = 1.41667</div><div class='eq'>x₂ = 1.414216</div><b>مثال 2:</b> سمبسون للدالة <span class='m'>x²</span> من 0 إلى 2 مع <span class='m'>n = 4</span> و<span class='m'>h = 0.5</span>:<div class='eq'>(0.5/3)[0 + 4(0.25) + 2(1) + 4(2.25) + 4] = 2.6667</div>وهي القيمة المضبوطة 8/3، لأن سمبسون مضبوطة حتى الدرجة الثالثة.<br><b>مثال 3:</b><div class='eq'>∫₁^∞ dx/x² = lim(b→∞) (1 − 1/b) = 1</div></div>",
+   "html": "<h4>طريقة نيوتن لإيجاد الجذور</h4><p>نبدأ بتخمين، ونتبع المماس إلى المحور، ثم نكرر:</p><div class='eq'>xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)</div><p>تسرع حين يكون التخمين قريبًا، وتفشل إذا اقترب <span class='m'>f′(xₙ)</span> من الصفر.</p><h4>قاعدة شبه المنحرف</h4><p>نقسم الفترة إلى <span class='m'>n</span> أقسام عرض كل منها <span class='m'>h = (b − a)/n</span>:</p><div class='eq'>∫ f dx ≈ (h/2)[y₀ + 2y₁ + 2y₂ + … + 2yₙ₋₁ + yₙ]</div><h4>قاعدة سمبسون</h4><p>أدق، وتشترط أن يكون <span class='m'>n</span> زوجيًّا:</p><div class='eq'>∫ f dx ≈ (h/3)[y₀ + 4y₁ + 2y₂ + 4y₃ + … + 4yₙ₋₁ + yₙ]</div><h4>التكامل المعتل</h4><p>حدّه لا نهائي، أو دالته غير محدودة داخل الفترة. نستبدل الحد بمتغير ثم نأخذ الغاية:</p><div class='eq'>∫₁^∞ f dx = lim(b→∞) ∫₁<sup>b</sup> f dx</div><p>إن كانت الغاية عددًا فالتكامل <b>متقارب</b>، وإلا فهو <b>متباعد</b>. والتكامل <span class='m'>∫₁^∞ dx/xᵖ</span> يتقارب إذا كان <span class='m'>p > 1</span>.</p><div class='ex'><b>مثال 1:</b> <span class='m'>√2</span> بطريقة نيوتن، <span class='m'>f = x² − 2</span>، والبداية 1.5:<div class='eq'>x₁ = 1.5 − 0.25/3 = 1.41667</div><div class='eq'>x₂ = 1.414216</div><b>مثال 2:</b> سمبسون للدالة <span class='m'>x²</span> من 0 إلى 2 مع <span class='m'>n = 4</span> و<span class='m'>h = 0.5</span>:<div class='eq'>(0.5/3)[0 + 4(0.25) + 2(1) + 4(2.25) + 4] = 2.6667</div>وهي القيمة المضبوطة 8/3، لأن سمبسون مضبوطة حتى الدرجة الثالثة.<br><b>مثال 3:</b><div class='eq'>∫₁^∞ dx/x² = lim(b→∞) (1 − 1/b) = 1</div></div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>كثير من المعادلات بلا حل مكتوب، فنقترب من الجواب خطوة خطوة حتى تكفينا الدقة.</p><h4>مثال محلول</h4><div class='ex'><p>⁦√5⁩ بنيوتن من ⁦f = x² − 5⁩ ونقطة بدء ⁦2: x₁ = 2 + 1/4 = 2.25⁩، و⁦x₂ = 2.2361⁩، والحقيقي 2.23607.</p><p>⁦∫ eˣ dx⁩ من 0 إلى 1 بأربع فترات: شبه المنحرف 1.7272، وسمبسون 1.71832، والدقيق 1.71828.</p><p>تكامل معتل: ⁦∫ dx/x²⁩ من 1 إلى ∞ = 1 متقارب، و⁦∫ dx/x⁩ من 1 إلى ∞ متباعد.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Newton's method⁩</bdi>: طريقة نيوتن، <bdi class='ltr'>⁦Trapezoidal rule⁩</bdi>: قاعدة شبه المنحرف، <bdi class='ltr'>⁦Simpson's rule⁩</bdi>: قاعدة سمبسون، <bdi class='ltr'>⁦Improper integral⁩</bdi>: تكامل معتل، <bdi class='ltr'>⁦Convergence⁩</bdi>: تقارب.</p><h4>أخطاء شائعة</h4><ul><li>استعمال سمبسون بعدد فترات فردي.</li><li>بدء نيوتن من نقطة مشتقتها قريبة من الصفر.</li><li>التعامل مع اللانهاية كعدد دون غاية.</li></ul><h4>الخلاصة</h4><p>نيوتن للجذور، وسمبسون للتكامل، والغاية للحدود اللانهائية.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-1/pages/4-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 1, ch. 4⁩</bdi></a>؛ <a href='https://openstax.org/books/calculus-volume-2/pages/3-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 2, ch. 3⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "قاعدة سمبسون تشترط أن يكون عدد الأقسام:",
@@ -504,12 +790,34 @@
      ],
      "answer": 1,
      "why": "وتبدأ بأربعة بعد الطرف الأول."
+    },
+    {
+     "q": "متى يتقارب ⁦∫ dx/xᵖ⁩ من 1 إلى ∞؟",
+     "options": [
+      "p &lt; 1",
+      "p &gt; 1",
+      "p = 1",
+      "دائمًا"
+     ],
+     "answer": 1,
+     "why": "اختبار القوة."
+    },
+    {
+     "q": "ما معاملات سمبسون بأربع فترات؟",
+     "options": [
+      "1، 2، 2، 2، 1",
+      "1، 4، 4، 4، 1",
+      "1، 3، 3، 1",
+      "1، 4، 2، 4، 1"
+     ],
+     "answer": 3,
+     "why": "مضروبة في ⁦h/3⁩."
     }
    ]
   },
   {
    "title": "القيم القصوى لدوال متغيرين ومضاعفات لاغرانج",
-   "html": "<h4>النقاط الحرجة</h4><p>للدالة <span class='m'>f(x, y)</span> نحل معًا:</p><div class='eq'>fₓ = 0 ، f<sub>y</sub> = 0</div><h4>اختبار المشتقة الثانية</h4><div class='eq'>D = fₓₓ f<sub>y</sub>y − (f<sub>x</sub>y)²</div><ul><li><span class='m'>D &gt; 0</span> و<span class='m'>fₓₓ &gt; 0</span>: قيمة صغرى محلية.</li><li><span class='m'>D &gt; 0</span> و<span class='m'>fₓₓ &lt; 0</span>: قيمة عظمى محلية.</li><li><span class='m'>D &lt; 0</span>: <span class='keyterm'>نقطة سرج</span>، ترتفع في اتجاه وتنخفض في آخر.</li><li><span class='m'>D = 0</span>: الاختبار لا يحسم.</li></ul><h4>مضاعفات لاغرانج</h4><p>لإيجاد أكبر قيمة أو أصغرها مع قيد <span class='m'>g(x, y) = 0</span> نحل:</p><div class='eq'>∇f = λ ∇g ، g = 0</div><p>ومعناها الهندسي أن منحنى المستوى للدالة يمس منحنى القيد عند الحل.</p><div class='ex'><b>مثال 1:</b> <span class='m'>f = x² + y² − 4x − 6y</span>.<div class='eq'>fₓ = 2x − 4 = 0 → x = 2</div><div class='eq'>f<sub>y</sub> = 2y − 6 = 0 → y = 3</div><div class='eq'>D = 2·2 − 0 = 4</div>موجب و<span class='m'>fₓₓ = 2</span>، فهي قيمة صغرى مقدارها −13.<br><b>مثال 2:</b> أكبر مساحة لمستطيل محيطه 20. الدالة <span class='m'>f = xy</span> والقيد <span class='m'>x + y = 10</span>.<div class='eq'>y = λ ، x = λ → x = y = 5</div><div class='eq'>f = 25</div>فالمربع أكبرها مساحة.</div>",
+   "html": "<h4>النقاط الحرجة</h4><p>للدالة <span class='m'>f(x, y)</span> نحل معًا:</p><div class='eq'>fₓ = 0 ، f<sub>y</sub> = 0</div><h4>اختبار المشتقة الثانية</h4><div class='eq'>D = fₓₓ f<sub>y</sub>y − (f<sub>x</sub>y)²</div><ul><li><span class='m'>D &gt; 0</span> و<span class='m'>fₓₓ &gt; 0</span>: قيمة صغرى محلية.</li><li><span class='m'>D &gt; 0</span> و<span class='m'>fₓₓ &lt; 0</span>: قيمة عظمى محلية.</li><li><span class='m'>D &lt; 0</span>: <span class='keyterm'>نقطة سرج</span>، ترتفع في اتجاه وتنخفض في آخر.</li><li><span class='m'>D = 0</span>: الاختبار لا يحسم.</li></ul><h4>مضاعفات لاغرانج</h4><p>لإيجاد أكبر قيمة أو أصغرها مع قيد <span class='m'>g(x, y) = 0</span> نحل:</p><div class='eq'>∇f = λ ∇g ، g = 0</div><p>ومعناها الهندسي أن منحنى المستوى للدالة يمس منحنى القيد عند الحل.</p><div class='ex'><b>مثال 1:</b> <span class='m'>f = x² + y² − 4x − 6y</span>.<div class='eq'>fₓ = 2x − 4 = 0 → x = 2</div><div class='eq'>f<sub>y</sub> = 2y − 6 = 0 → y = 3</div><div class='eq'>D = 2·2 − 0 = 4</div>موجب و<span class='m'>fₓₓ = 2</span>، فهي قيمة صغرى مقدارها −13.<br><b>مثال 2:</b> أكبر مساحة لمستطيل محيطه 20. الدالة <span class='m'>f = xy</span> والقيد <span class='m'>x + y = 10</span>.<div class='eq'>y = λ ، x = λ → x = y = 5</div><div class='eq'>f = 25</div>فالمربع أكبرها مساحة.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>على سطح جبلي القمة نقطة لا تصعد منها في أي اتجاه. ولاغرانج يبحث عن أعلى نقطة في طريق مرسوم لا في الجبل كله.</p><h4>مثال محلول</h4><div class='ex'><p>⁦f = x² + xy + y² − 3x: f⁩<sub>⁦x⁩</sub> ⁦= 2x + y − 3⁩ و⁦f⁩<sub>⁦y⁩</sub> ⁦= x + 2y⁩. الحل ⁦x = 2⁩ و⁦y = −1⁩، و⁦D = 4 − 1 = 3⁩ موجب و⁦f⁩<sub>⁦xx⁩</sub> = 2، فهي صغرى قيمتها ⁦−3⁩.</p><p>لاغرانج: أكبر ⁦xy⁩ بشرط ⁦2x + y = 20: y = 2λ⁩ و⁦x = λ⁩، فتكون λ = 5، و⁦x = 5⁩ و⁦y = 10⁩، والقيمة 50.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Partial derivative⁩</bdi>: مشتقة جزئية، <bdi class='ltr'>⁦Saddle point⁩</bdi>: نقطة سرج، <bdi class='ltr'>⁦Constraint⁩</bdi>: قيد، <bdi class='ltr'>⁦Lagrange multiplier⁩</bdi>: مضاعف لاغرانج، <bdi class='ltr'>⁦Hessian⁩</bdi>: مصفوفة المشتقات الثانية.</p><h4>أخطاء شائعة</h4><ul><li>الحكم من المشتقات الجزئية الثانية المفردة وحدها دون حساب ⁦D⁩.</li><li>نسيان معادلة القيد بين المعادلات.</li><li>عد ⁦D = 0⁩ دليلًا؛ الاختبار عندها لا يحسم.</li></ul><h4>الخلاصة</h4><p>⁦D⁩ موجب: قصوى، وسالب: سرج، وصفر: لا يحسم.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-3/pages/4-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 3, ch. 4⁩</bdi></a>؛ <bdi class='ltr'>⁦J. Stewart, Calculus⁩</bdi>.</p>",
    "questions": [
     {
      "q": "إذا كان ⁦D⁩ سالبًا فالنقطة:",
@@ -554,12 +862,34 @@
      ],
      "answer": 1,
      "why": "التساوي يعطي 36."
+    },
+    {
+     "q": "ما نوع النقطة (0، 0) لـ ⁦x² − y²⁩؟",
+     "options": [
+      "عظمى",
+      "صغرى",
+      "سرج",
+      "لا تحسم"
+     ],
+     "answer": 2,
+     "why": "D = −4."
+    },
+    {
+     "q": "ما أصغر قيمة لـ ⁦x² + y²⁩ بشرط ⁦x + y = 4⁩؟",
+     "options": [
+      "8",
+      "16",
+      "4",
+      "2"
+     ],
+     "answer": 0,
+     "why": "عند ⁦x = y = 2⁩."
     }
    ]
   },
   {
    "title": "الرياضيات المالية: الفائدة والدفعات",
-   "html": "<p>موضوع حسابي يرد في مقررات الإدارة والزراعة. والرموز: <span class='m'>P</span> المبلغ الأصلي، و<span class='m'>r</span> المعدل لكل مدة، و<span class='m'>n</span> عدد المدد، و<span class='m'>A</span> الجملة.</p><h4>الفائدة البسيطة</h4><p>تُحسب على الأصل وحده:</p><div class='eq'>I = P r n</div><div class='eq'>A = P(1 + r n)</div><h4>الفائدة المركبة</h4><p>تُحسب على الأصل وما تراكم:</p><div class='eq'>A = P(1 + r)ⁿ</div><h4>القيمة الحالية</h4><p>قيمة مبلغ مستقبلي اليوم:</p><div class='eq'>P = A/(1 + r)ⁿ</div><h4>الدفعات المتساوية</h4><p>دفعة <span class='m'>R</span> في نهاية كل مدة:</p><div class='eq'>القيمة المستقبلية = R [(1 + r)ⁿ − 1]/r</div><div class='eq'>القيمة الحالية = R [1 − (1 + r)⁻ⁿ]/r</div><div class='ex'><b>مثال:</b> مبلغ 1000 بمعدل 10٪ سنويًّا لثلاث سنوات.<div class='eq'>بسيطة: 1000(1 + 0.3) = 1300</div><div class='eq'>مركبة: 1000(1.1)³ = 1331</div>ودفعة سنوية مقدارها 100 بالمعدل نفسه لثلاث سنوات:<div class='eq'>100(1.331 − 1)/0.1 = 331</div></div><p>انتبه إلى توحيد الوحدات: إذا كان المعدل سنويًّا والمدد أشهرًا فحوّل أحدهما قبل التعويض. والشرح هنا للحساب، وحكم المعاملة يُسأل عنه أهل الاختصاص الشرعي.</p>",
+   "html": "<p>موضوع حسابي يرد في مقررات الإدارة والزراعة. والرموز: <span class='m'>P</span> المبلغ الأصلي، و<span class='m'>r</span> المعدل لكل مدة، و<span class='m'>n</span> عدد المدد، و<span class='m'>A</span> الجملة.</p><h4>الفائدة البسيطة</h4><p>تُحسب على الأصل وحده:</p><div class='eq'>I = P r n</div><div class='eq'>A = P(1 + r n)</div><h4>الفائدة المركبة</h4><p>تُحسب على الأصل وما تراكم:</p><div class='eq'>A = P(1 + r)ⁿ</div><h4>القيمة الحالية</h4><p>قيمة مبلغ مستقبلي اليوم:</p><div class='eq'>P = A/(1 + r)ⁿ</div><h4>الدفعات المتساوية</h4><p>دفعة <span class='m'>R</span> في نهاية كل مدة:</p><div class='eq'>القيمة المستقبلية = R [(1 + r)ⁿ − 1]/r</div><div class='eq'>القيمة الحالية = R [1 − (1 + r)⁻ⁿ]/r</div><div class='ex'><b>مثال:</b> مبلغ 1000 بمعدل 10٪ سنويًّا لثلاث سنوات.<div class='eq'>بسيطة: 1000(1 + 0.3) = 1300</div><div class='eq'>مركبة: 1000(1.1)³ = 1331</div>ودفعة سنوية مقدارها 100 بالمعدل نفسه لثلاث سنوات:<div class='eq'>100(1.331 − 1)/0.1 = 331</div></div><p>انتبه إلى توحيد الوحدات: إذا كان المعدل سنويًّا والمدد أشهرًا فحوّل أحدهما قبل التعويض. والشرح هنا للحساب، وحكم المعاملة يُسأل عنه أهل الاختصاص الشرعي.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الفائدة المركبة كرة ثلج: تكبر لأنها تجمع على ما كبر من قبل. نعرض الحساب هنا لغرض الرياضيات، أما حكم الفائدة شرعًا فمسألة فقهية يُرجع فيها إلى أهلها.</p><h4>مثال محلول</h4><div class='ex'><p>مبلغ 1,000,000 دينار بمعدل 6٪ سنويًّا لخمس سنوات: بالبسيطة الجملة 1,300,000. وبالمركبة سنويًّا ⁦1,000,000 × 1.06⁵ = 1,338,226⁩. وبالمركبة شهريًّا ⁦1,000,000 × (1.005)⁶⁰ = 1,348,850⁩.</p><p>قاعدة 72: زمن التضاعف التقريبي ⁦72/6 = 12⁩ سنة، والدقيق ⁦ln2/ln1.06 = 11.9⁩.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Simple interest⁩</bdi>: فائدة بسيطة، <bdi class='ltr'>⁦Compound interest⁩</bdi>: فائدة مركبة، <bdi class='ltr'>⁦Present value⁩</bdi>: قيمة حالية، <bdi class='ltr'>⁦Annuity⁩</bdi>: دفعات متساوية، <bdi class='ltr'>⁦Compounding period⁩</bdi>: مدة التركيب.</p><h4>أخطاء شائعة</h4><ul><li>استعمال المعدل السنوي مع عدد الأشهر دون قسمته على 12.</li><li>الخلط بين القيمة الحالية والمستقبلية.</li></ul><h4>الخلاصة</h4><p>وحّد وحدة المعدل ووحدة الزمن قبل التعويض.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦R. Brealey, S. Myers & F. Allen, Principles of Corporate Finance⁩</bdi>.</p>",
    "questions": [
     {
      "q": "جملة 1000 بفائدة مركبة 10٪ لثلاث سنوات:",
@@ -593,6 +923,28 @@
      ],
      "answer": 0,
      "why": "1210/1.21 = 1000."
+    },
+    {
+     "q": "ما القيمة الحالية لمبلغ 1210 بعد سنتين بمعدل 10٪؟",
+     "options": [
+      "1100",
+      "1000",
+      "1089",
+      "990"
+     ],
+     "answer": 1,
+     "why": "1210/1.21."
+    },
+    {
+     "q": "أي تركيب يعطي أكبر جملة للمعدل الاسمي نفسه؟",
+     "options": [
+      "السنوي",
+      "النصف سنوي",
+      "الربعي",
+      "الشهري"
+     ],
+     "answer": 3,
+     "why": "كلما زاد عدد مرات التركيب زادت الجملة."
     }
    ]
   }

@@ -7,7 +7,7 @@
  "lectures": [
   {
    "title": "مقدمة في بايثون: المتغيرات وأنواع البيانات والعوامل",
-   "html": "<p>بايثون لغة عالية المستوى تُنفذ بمفسر، وتتميز بوضوح صياغتها، وتعتمد <b>المسافة البادئة</b> لتحديد الكتل بدل الأقواس المعقوفة. ولا يُعلن نوع المتغير، فالنوع يتحدد من القيمة (كتابة ديناميكية).</p><pre class='code'>name = &quot;Ali&quot;        # str\nage = 19            # int\ngpa = 88.5          # float\npassed = True       # bool\nprint(type(gpa))    # &lt;class &#x27;float&#x27;&gt;\nx = int(&quot;25&quot;)       # تحويل نص إلى عدد صحيح</pre><h4>العوامل</h4> <ul><li>الحسابية: <span class='m'>+ − * /</span> (القسمة تعطي عددًا حقيقيًّا دائمًا: <span class='m'>7/2 = 3.5</span>)، و<span class='m'>//</span> القسمة الصحيحة (<span class='m'>7//2 = 3</span>)، و<span class='m'>%</span> الباقي، و<span class='m'>**</span> الأس (<span class='m'>2**10 = 1024</span>).</li> <li>المقارنة: <span class='m'>== != &lt; &gt; &lt;= &gt;=</span>.</li><li>المنطقية: <span class='m'>and or not</span>.</li><li>العضوية: <span class='m'>in</span> و<span class='m'>not in</span>.</li></ul> <p>الإدخال بالدالة <span class='m'>input()</span> يعيد نصًّا دائمًا، فنحوله: <span class='m'>n = int(input())</span>.</p>",
+   "html": "<p>بايثون لغة عالية المستوى تُنفذ بمفسر، وتتميز بوضوح صياغتها، وتعتمد <b>المسافة البادئة</b> لتحديد الكتل بدل الأقواس المعقوفة. ولا يُعلن نوع المتغير، فالنوع يتحدد من القيمة (كتابة ديناميكية).</p><pre class='code'>name = &quot;Ali&quot;        # str\nage = 19            # int\ngpa = 88.5          # float\npassed = True       # bool\nprint(type(gpa))    # &lt;class &#x27;float&#x27;&gt;\nx = int(&quot;25&quot;)       # تحويل نص إلى عدد صحيح</pre><h4>العوامل</h4> <ul><li>الحسابية: <span class='m'>+ − * /</span> (القسمة تعطي عددًا حقيقيًّا دائمًا: <span class='m'>7/2 = 3.5</span>)، و<span class='m'>//</span> القسمة الصحيحة (<span class='m'>7//2 = 3</span>)، و<span class='m'>%</span> الباقي، و<span class='m'>**</span> الأس (<span class='m'>2**10 = 1024</span>).</li> <li>المقارنة: <span class='m'>== != &lt; &gt; &lt;= &gt;=</span>.</li><li>المنطقية: <span class='m'>and or not</span>.</li><li>العضوية: <span class='m'>in</span> و<span class='m'>not in</span>.</li></ul> <p>الإدخال بالدالة <span class='m'>input()</span> يعيد نصًّا دائمًا، فنحوله: <span class='m'>n = int(input())</span>.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المتغير اسم يشير إلى قيمة في الذاكرة. حين تكتب <code>x = 5</code> تنشأ القيمة 5 ويرتبط بها الاسم ⁦x⁩، ويمكن أن يرتبط الاسم نفسه لاحقًا بقيمة من نوع آخر.</p><h4>مثال محلول</h4><div class='ex'><p>برنامج يحول 3725 ثانية إلى ساعات ودقائق وثوانٍ. الفكرة: القسمة الصحيحة تعطي عدد الساعات، والباقي يُقسم مرة ثانية.</p><pre class='code'>total = 3725\nh = total // 3600\nm = total % 3600 // 60\ns = total % 60\nprint(h, m, s)\nprint(7 / 2, 7 // 2, 7 % 2, -7 // 2)</pre><p>الناتج عند التشغيل:</p><pre class='code'>1 2 5\n3.5 3 1 -4</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Variable⁩</bdi>: متغير، <bdi class='ltr'>⁦Data type⁩</bdi>: نوع البيانات، <bdi class='ltr'>⁦Dynamic typing⁩</bdi>: كتابة ديناميكية، <bdi class='ltr'>⁦Floor division⁩</bdi>: قسمة صحيحة، <bdi class='ltr'>⁦Remainder⁩</bdi>: الباقي.</p><h4>أخطاء شائعة</h4><ul><li>جمع نص وعدد: <code>\"5\" + 3</code> يعطي ⁦TypeError⁩، والصواب <code>int(\"5\") + 3</code>.</li><li>الظن أن <code>input()</code> تعيد عددًا؛ هي تعيد نصًّا دائمًا.</li><li>الخلط بين <code>=</code> للإسناد و<code>==</code> للمقارنة.</li></ul><h4>الخلاصة</h4><p>النوع يتبع القيمة. القسمة <code>/</code> تعطي عددًا حقيقيًّا، و<code>//</code> مع <code>%</code> تفككان العدد إلى أجزائه.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/introduction.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: An Informal Introduction⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "ناتج 17 // 5 في بايثون:",
@@ -30,12 +30,34 @@
      ],
      "answer": 2,
      "why": "تعيد نصًّا دائمًا."
+    },
+    {
+     "q": "ما قيمة ⁦-7 // 2⁩ في بايثون؟",
+     "options": [
+      "-3",
+      "-4",
+      "-3.5",
+      "3"
+     ],
+     "answer": 1,
+     "why": "القسمة الصحيحة تقرب نحو سالب ما لا نهاية: -3.5 تصبح -4."
+    },
+    {
+     "q": "ما ناتج ⁦\"3\" * 4⁩؟",
+     "options": [
+      "12",
+      "خطأ في النوع",
+      "3333",
+      "\"3\" \"4\""
+     ],
+     "answer": 2,
+     "why": "ضرب النص في عدد صحيح يكرر النص، فالناتج 3333."
     }
    ]
   },
   {
    "title": "التحكم في سير البرنامج: الجمل الشرطية",
-   "html": "<pre class='code'>mark = int(input(&quot;الدرجة: &quot;))\nif mark &gt;= 90:\n    print(&quot;امتياز&quot;)\nelif mark &gt;= 50:\n    print(&quot;ناجح&quot;)\nelse:\n    print(&quot;راسب&quot;)\n\nstatus = &quot;ناجح&quot; if mark &gt;= 50 else &quot;راسب&quot;   # التعبير الشرطي</pre><p>القيم التي تعد خاطئة في الشروط: <span class='m'>0</span> و<span class='m'>\"\"</span> والقائمة الفارغة و<span class='m'>None</span>؛ وكل ما سواها صحيح.</p>",
+   "html": "<pre class='code'>mark = int(input(&quot;الدرجة: &quot;))\nif mark &gt;= 90:\n    print(&quot;امتياز&quot;)\nelif mark &gt;= 50:\n    print(&quot;ناجح&quot;)\nelse:\n    print(&quot;راسب&quot;)\n\nstatus = &quot;ناجح&quot; if mark &gt;= 50 else &quot;راسب&quot;   # التعبير الشرطي</pre><p>القيم التي تعد خاطئة في الشروط: <span class='m'>0</span> و<span class='m'>\"\"</span> والقائمة الفارغة و<span class='m'>None</span>؛ وكل ما سواها صحيح.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الشرط سؤال جوابه صحيح أو خطأ، وعلى الجواب يُنفذ مسار من مسارات البرنامج. وفي سلسلة ⁦if⁩ و⁦elif⁩ يُنفذ أول شرط يصدق وحده.</p><h4>مثال محلول</h4><div class='ex'><p>السنة الكبيسة تقبل القسمة على 4، ويستثنى ما يقبل القسمة على 100 إلا إذا قبلها على 400.</p><pre class='code'>def leap(y):\n    return y % 4 == 0 and (y % 100 != 0 or y % 400 == 0)\nfor y in (1900, 2000, 2024, 2026):\n    print(y, leap(y))</pre><p>الناتج عند التشغيل:</p><pre class='code'>1900 False\n2000 True\n2024 True\n2026 False</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Condition⁩</bdi>: شرط، <bdi class='ltr'>⁦Branch⁩</bdi>: فرع، <bdi class='ltr'>⁦Nested if⁩</bdi>: شرط متداخل، <bdi class='ltr'>⁦Logical operator⁩</bdi>: عامل منطقي، <bdi class='ltr'>⁦Truthy⁩</bdi>: قيمة تعد صحيحة.</p><h4>أخطاء شائعة</h4><ul><li>ترتيب الشروط من الأوسع إلى الأضيق: إذا بدأت بـ <code>mark &gt;= 50</code> فلن يصل البرنامج إلى فرع الامتياز.</li><li>كتابة <code>if x == 1 or 2</code>، وهي صحيحة دائمًا لأن 2 قيمة صحيحة؛ والصواب <code>x in (1, 2)</code>.</li><li>نسيان النقطتين أو اختلاف المسافة البادئة.</li></ul><h4>الخلاصة</h4><p>رتب الشروط من الأضيق إلى الأوسع، واستعمل ⁦and⁩ و⁦or⁩ و⁦not⁩ لتركيبها.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/controlflow.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: More Control Flow Tools⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "الكلمة المستعملة في بايثون مقابل ⁦else if⁩:",
@@ -47,12 +69,34 @@
      ],
      "answer": 1,
      "why": "elif."
+    },
+    {
+     "q": "ما الذي يُنفذ إذا كانت ⁦mark = 95⁩ والشروط بالترتيب: ⁦mark &gt;= 50⁩ ثم ⁦mark &gt;= 90⁩؟",
+     "options": [
+      "الفرع الثاني وحده",
+      "الفرعان معًا",
+      "الفرع الأول وحده",
+      "لا شيء"
+     ],
+     "answer": 2,
+     "why": "أول شرط يصدق يُنفذ، ثم تُترك بقية السلسلة."
+    },
+    {
+     "q": "أي السنوات الآتية ليست كبيسة؟",
+     "options": [
+      "2000",
+      "2024",
+      "2028",
+      "1900"
+     ],
+     "answer": 3,
+     "why": "1900 تقبل القسمة على 100 ولا تقبلها على 400."
     }
    ]
   },
   {
    "title": "الحلقات والتكرار",
-   "html": "<pre class='code'>for i in range(1, 6):        # 1، 2، 3، 4، 5\n    print(i * i)\n\nfor ch in &quot;Python&quot;:          # المرور على حروف النص\n    print(ch)\n\nn = 1234; s = 0\nwhile n &gt; 0:\n    s += n % 10\n    n //= 10\nprint(s)                     # 10</pre><p><span class='m'>range(start, stop, step)</span> تتوقف قبل <span class='m'>stop</span>. و<span class='m'>break</span> يخرج من الحلقة، و<span class='m'>continue</span> ينتقل للدورة التالية. وللحلقة في بايثون جزء <span class='m'>else</span> يُنفذ إذا انتهت الحلقة دون <span class='m'>break</span>.</p>",
+   "html": "<pre class='code'>for i in range(1, 6):        # 1، 2، 3، 4، 5\n    print(i * i)\n\nfor ch in &quot;Python&quot;:          # المرور على حروف النص\n    print(ch)\n\nn = 1234; s = 0\nwhile n &gt; 0:\n    s += n % 10\n    n //= 10\nprint(s)                     # 10</pre><p><span class='m'>range(start, stop, step)</span> تتوقف قبل <span class='m'>stop</span>. و<span class='m'>break</span> يخرج من الحلقة، و<span class='m'>continue</span> ينتقل للدورة التالية. وللحلقة في بايثون جزء <span class='m'>else</span> يُنفذ إذا انتهت الحلقة دون <span class='m'>break</span>.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الحلقة تكرر عملًا. إذا عرفت عدد المرات أو كان لديك مجموعة تمر عليها فاستعمل ⁦for⁩، وإذا كان التكرار مرهونًا بشرط فاستعمل ⁦while⁩.</p><h4>مثال محلول</h4><div class='ex'><p>اختبار العدد الأولي: نجرب القواسم من 2 إلى الجذر التربيعي، فإن لم نجد قاسمًا نُفذ جزء ⁦else⁩.</p><pre class='code'>for n in (15, 17):\n    for d in range(2, int(n ** 0.5) + 1):\n        if n % d == 0:\n            print(n, &quot;divisible by&quot;, d)\n            break\n    else:\n        print(n, &quot;prime&quot;)\nprint(list(range(2, 11, 3)))</pre><p>الناتج عند التشغيل:</p><pre class='code'>15 divisible by 3\n17 prime\n[2, 5, 8]</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Loop⁩</bdi>: حلقة، <bdi class='ltr'>⁦Iteration⁩</bdi>: دورة، <bdi class='ltr'>⁦Infinite loop⁩</bdi>: حلقة لا تنتهي، <bdi class='ltr'>⁦Nested loop⁩</bdi>: حلقة متداخلة، <bdi class='ltr'>⁦Accumulator⁩</bdi>: متغير تجميع.</p><h4>أخطاء شائعة</h4><ul><li>الظن أن <code>range(1, 5)</code> تشمل 5؛ آخر قيمة فيها 4.</li><li>نسيان تحديث المتغير داخل ⁦while⁩ فتستمر الحلقة بلا نهاية.</li><li>حذف عناصر من قائمة أثناء المرور عليها، فتُتجاوز عناصر دون فحص.</li></ul><h4>الخلاصة</h4><p>⁦for⁩ للمرور على مجموعة، و⁦while⁩ للتكرار بشرط، و⁦else⁩ بعد الحلقة تُنفذ إذا لم يقع ⁦break⁩.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/controlflow.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: More Control Flow Tools⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "القيم التي تولدها ⁦range(2, 10, 3)⁩:",
@@ -64,12 +108,34 @@
      ],
      "answer": 0,
      "why": "تبدأ من 2 بخطوة 3 وتتوقف قبل 10."
+    },
+    {
+     "q": "كم مرة تتكرر الحلقة ⁦for i in range(2, 11, 3)⁩؟",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "9"
+     ],
+     "answer": 1,
+     "why": "القيم 2 و5 و8، والقيمة التالية 11 لا تدخل."
+    },
+    {
+     "q": "متى يُنفذ ⁦else⁩ المرافق للحلقة ⁦for⁩؟",
+     "options": [
+      "عند وقوع ⁦break⁩",
+      "دائمًا قبل الحلقة",
+      "إذا كانت القائمة فارغة وحدها",
+      "إذا انتهت الحلقة دون ⁦break⁩"
+     ],
+     "answer": 3,
+     "why": "وقوع ⁦break⁩ يتجاوز ⁦else⁩، وانتهاء الحلقة طبيعيًّا ينفذه، ومنه حالة القائمة الفارغة."
     }
    ]
   },
   {
    "title": "النصوص ومعالجتها",
-   "html": "<pre class='code'>s = &quot;Almueed Platform&quot;\nprint(s[0], s[-1])       # A m\nprint(s[0:7])            # Almueed  (التقطيع: من 0 حتى 6)\nprint(s[::-1])           # قلب النص\nprint(s.upper(), s.lower(), len(s))\nprint(s.split())         # [&#x27;Almueed&#x27;, &#x27;Platform&#x27;]\nprint(&quot;-&quot;.join([&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]))   # a-b-c\nprint(s.replace(&quot;Platform&quot;, &quot;App&quot;))\nprint(f&quot;المعدل: {88.456:.2f}&quot;)      # f-string: المعدل: 88.46</pre><p>النصوص <b>غير قابلة للتعديل</b> ⁦(immutable)⁩: لا يمكن تغيير حرف في موضعه، وكل دالة تعيد نصًّا جديدًا.</p>",
+   "html": "<pre class='code'>s = &quot;Almueed Platform&quot;\nprint(s[0], s[-1])       # A m\nprint(s[0:7])            # Almueed  (التقطيع: من 0 حتى 6)\nprint(s[::-1])           # قلب النص\nprint(s.upper(), s.lower(), len(s))\nprint(s.split())         # [&#x27;Almueed&#x27;, &#x27;Platform&#x27;]\nprint(&quot;-&quot;.join([&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]))   # a-b-c\nprint(s.replace(&quot;Platform&quot;, &quot;App&quot;))\nprint(f&quot;المعدل: {88.456:.2f}&quot;)      # f-string: المعدل: 88.46</pre><p>النصوص <b>غير قابلة للتعديل</b> ⁦(immutable)⁩: لا يمكن تغيير حرف في موضعه، وكل دالة تعيد نصًّا جديدًا.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>النص سلسلة حروف مرقمة من الصفر، والعد من النهاية يبدأ من -1. والتقطيع <code>s[a:b]</code> يأخذ من ⁦a⁩ ويقف قبل ⁦b⁩.</p><h4>مثال محلول</h4><div class='ex'><p>عد الكلمات في جملة وفحص كلمة تُقرأ من الجهتين.</p><pre class='code'>s = &quot;to be or not to be&quot;\nw = s.split()\nprint(len(w), w.count(&quot;be&quot;))\nx = &quot;level&quot;\nprint(x == x[::-1])\nprint(&quot;Baghdad&quot;[1:4], &quot;Baghdad&quot;.find(&quot;z&quot;))</pre><p>الناتج عند التشغيل:</p><pre class='code'>6 2\nTrue\nagh -1</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦String⁩</bdi>: سلسلة حروف، <bdi class='ltr'>⁦Index⁩</bdi>: فهرس، <bdi class='ltr'>⁦Slicing⁩</bdi>: تقطيع، <bdi class='ltr'>⁦Immutable⁩</bdi>: غير قابل للتعديل، <bdi class='ltr'>⁦Method⁩</bdi>: دالة تابعة للكائن.</p><h4>أخطاء شائعة</h4><ul><li>كتابة <code>s.upper()</code> دون إسناد الناتج، فيبقى ⁦s⁩ كما كان.</li><li>محاولة <code>s[0] = \"B\"</code>، وهي تعطي ⁦TypeError⁩.</li><li>الخلط بين <code>find</code> التي تعيد -1 عند الغياب و<code>index</code> التي ترفع ⁦ValueError⁩.</li></ul><h4>الخلاصة</h4><p>كل دالة نصية تعيد نصًّا جديدًا، فأسند الناتج إلى متغير.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/introduction.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: An Informal Introduction⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "ناتج ⁦\"engineer\"[1:4]⁩:",
@@ -92,12 +158,34 @@
      ],
      "answer": 1,
      "why": "TypeError."
+    },
+    {
+     "q": "ما ناتج ⁦\"Baghdad\"[1:4]⁩؟",
+     "options": [
+      "Bag",
+      "agh",
+      "aghd",
+      "ghd"
+     ],
+     "answer": 1,
+     "why": "الفهارس 1 و2 و3 هي ⁦a⁩ و⁦g⁩ و⁦h⁩."
+    },
+    {
+     "q": "بعد ⁦s = \"abc\"⁩ ثم ⁦s.upper()⁩، ما قيمة ⁦s⁩؟",
+     "options": [
+      "ABC",
+      "None",
+      "abc",
+      "خطأ"
+     ],
+     "answer": 2,
+     "why": "النص لا يتغير، والدالة أعادت نصًّا جديدًا لم يُسند."
     }
    ]
   },
   {
    "title": "القوائم ومعالجتها",
-   "html": "<pre class='code'>marks = [70, 85, 92]\nmarks.append(60)          # إضافة في النهاية\nmarks.insert(0, 100)      # إضافة في موضع\nmarks.remove(85)          # حذف أول قيمة مطابقة\nlast = marks.pop()        # حذف آخر عنصر وإعادته\nmarks.sort()              # ترتيب تصاعدي في المكان نفسه\nprint(sum(marks), max(marks), len(marks))\n\nsquares = [x * x for x in range(1, 6)]           # [1, 4, 9, 16, 25]\nevens = [x for x in range(20) if x % 2 == 0]</pre><p>القائمة مرتبة وقابلة للتعديل، وتقبل أنواعًا مختلطة. و<b>الصف ⁦(tuple)⁩</b> مثلها لكنه غير قابل للتعديل: <span class='m'>p = (3, 4)</span>. وإسناد قائمة إلى متغير آخر لا ينسخها، فكلاهما يشير إلى القائمة نفسها؛ وللنسخ نستعمل <span class='m'>copy()</span> أو <span class='m'>[:]</span>.</p>",
+   "html": "<pre class='code'>marks = [70, 85, 92]\nmarks.append(60)          # إضافة في النهاية\nmarks.insert(0, 100)      # إضافة في موضع\nmarks.remove(85)          # حذف أول قيمة مطابقة\nlast = marks.pop()        # حذف آخر عنصر وإعادته\nmarks.sort()              # ترتيب تصاعدي في المكان نفسه\nprint(sum(marks), max(marks), len(marks))\n\nsquares = [x * x for x in range(1, 6)]           # [1, 4, 9, 16, 25]\nevens = [x for x in range(20) if x % 2 == 0]</pre><p>القائمة مرتبة وقابلة للتعديل، وتقبل أنواعًا مختلطة. و<b>الصف ⁦(tuple)⁩</b> مثلها لكنه غير قابل للتعديل: <span class='m'>p = (3, 4)</span>. وإسناد قائمة إلى متغير آخر لا ينسخها، فكلاهما يشير إلى القائمة نفسها؛ وللنسخ نستعمل <span class='m'>copy()</span> أو <span class='m'>[:]</span>.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>القائمة صف من الخانات يحفظ الترتيب ويقبل التعديل. والاسم يشير إلى القائمة، فإذا كتبت <code>b = a</code> صار الاسمان لقائمة واحدة.</p><h4>مثال محلول</h4><div class='ex'><p>الفرق بين الإشارة والنسخ، ثم حساب المعدل بعد حذف أقل درجة.</p><pre class='code'>a = [70, 45, 90, 85]\nb = a\nc = a.copy()\nb.append(60)\nprint(len(a), len(c))\nbest = sorted(a)[1:]\nprint(best, sum(best) / len(best))</pre><p>الناتج عند التشغيل:</p><pre class='code'>5 4\n[60, 70, 85, 90] 76.25</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦List⁩</bdi>: قائمة، <bdi class='ltr'>⁦Tuple⁩</bdi>: صف ثابت، <bdi class='ltr'>⁦Append⁩</bdi>: إضافة في النهاية، <bdi class='ltr'>⁦List comprehension⁩</bdi>: توليد القوائم، <bdi class='ltr'>⁦Reference⁩</bdi>: إشارة.</p><h4>أخطاء شائعة</h4><ul><li>كتابة <code>m = m.sort()</code>، فتصبح ⁦m⁩ مساوية ⁦None⁩ لأن ⁦sort⁩ تعدل القائمة نفسها ولا تعيد شيئًا.</li><li>الظن أن <code>b = a</code> نسخة؛ النسخ بـ <code>a.copy()</code> أو <code>a[:]</code>.</li><li>الوصول إلى <code>a[len(a)]</code>، وهو خارج الحدود.</li></ul><h4>الخلاصة</h4><p>⁦sort⁩ تعدل القائمة، و⁦sorted⁩ تعيد قائمة جديدة. والنسخ يحتاج ⁦copy⁩.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/datastructures.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: Data Structures⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "ناتج ⁦[x*2 for x in [1, 2, 3]]⁩:",
@@ -120,12 +208,34 @@
      ],
      "answer": 1,
      "why": "⁦a⁩ و⁦b⁩ يشيران إلى القائمة نفسها."
+    },
+    {
+     "q": "ما قيمة ⁦a⁩ بعد: ⁦a = [1, 2]; b = a; b.append(3)⁩؟",
+     "options": [
+      "[1, 2]",
+      "[3]",
+      "[1, 2, 3]",
+      "خطأ"
+     ],
+     "answer": 2,
+     "why": "الاسمان يشيران إلى القائمة نفسها."
+    },
+    {
+     "q": "أي عبارة تعيد قائمة مرتبة جديدة وتترك الأصل كما هو؟",
+     "options": [
+      "sorted(a)",
+      "a.sort()",
+      "a.reverse()",
+      "a.append(0)"
+     ],
+     "answer": 0,
+     "why": "⁦sorted⁩ تنشئ قائمة جديدة، والثلاث الباقيات تعدل الأصل."
     }
    ]
   },
   {
    "title": "القواميس والمجموعات",
-   "html": "<pre class='code'>student = {&quot;name&quot;: &quot;Sara&quot;, &quot;stage&quot;: 2, &quot;gpa&quot;: 91.2}\nprint(student[&quot;name&quot;])\nstudent[&quot;dept&quot;] = &quot;CTE&quot;                 # إضافة مفتاح\nprint(student.get(&quot;phone&quot;, &quot;غير موجود&quot;))\nfor k, v in student.items():\n    print(k, v)\n\ns1 = {1, 2, 3}; s2 = {3, 4}\nprint(s1 | s2, s1 &amp; s2, s1 - s2)        # الاتحاد والتقاطع والفرق\nunique = set([1, 1, 2, 2, 3])           # {1, 2, 3}</pre><p>القاموس أزواج مفتاح وقيمة، والمفاتيح فريدة ومن نوع غير قابل للتعديل. والمجموعة غير مرتبة ولا تكرر عناصرها، وهي سريعة في فحص العضوية.</p>",
+   "html": "<pre class='code'>student = {&quot;name&quot;: &quot;Sara&quot;, &quot;stage&quot;: 2, &quot;gpa&quot;: 91.2}\nprint(student[&quot;name&quot;])\nstudent[&quot;dept&quot;] = &quot;CTE&quot;                 # إضافة مفتاح\nprint(student.get(&quot;phone&quot;, &quot;غير موجود&quot;))\nfor k, v in student.items():\n    print(k, v)\n\ns1 = {1, 2, 3}; s2 = {3, 4}\nprint(s1 | s2, s1 &amp; s2, s1 - s2)        # الاتحاد والتقاطع والفرق\nunique = set([1, 1, 2, 2, 3])           # {1, 2, 3}</pre><p>القاموس أزواج مفتاح وقيمة، والمفاتيح فريدة ومن نوع غير قابل للتعديل. والمجموعة غير مرتبة ولا تكرر عناصرها، وهي سريعة في فحص العضوية.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>القاموس يصل إلى القيمة بمفتاحها كما تصل إلى رقم الهاتف بالاسم. والمجموعة تحفظ عناصر دون تكرار، وتجيب بسرعة عن سؤال: أهذا العنصر موجود؟</p><h4>مثال محلول</h4><div class='ex'><p>عد تكرار الحروف في كلمة، وهو نمط يتكرر في معالجة النصوص والبيانات.</p><pre class='code'>count = {}\nfor ch in &quot;banana&quot;:\n    count[ch] = count.get(ch, 0) + 1\nprint(count)\nprint(max(count, key=count.get))\nprint(type({}).__name__, sorted({1, 2, 3} &amp; {2, 3, 4}))</pre><p>الناتج عند التشغيل:</p><pre class='code'>{&#x27;b&#x27;: 1, &#x27;a&#x27;: 3, &#x27;n&#x27;: 2}\na\ndict [2, 3]</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Dictionary⁩</bdi>: قاموس، <bdi class='ltr'>⁦Key⁩</bdi>: مفتاح، <bdi class='ltr'>⁦Value⁩</bdi>: قيمة، <bdi class='ltr'>⁦Set⁩</bdi>: مجموعة، <bdi class='ltr'>⁦Hashable⁩</bdi>: قابل للتجزئة.</p><h4>أخطاء شائعة</h4><ul><li>قراءة مفتاح غير موجود بـ <code>d[k]</code> ترفع ⁦KeyError⁩؛ استعمل <code>d.get(k, 0)</code>.</li><li>كتابة <code>{}</code> لإنشاء مجموعة فارغة، وهي قاموس فارغ؛ والصواب <code>set()</code>.</li><li>استعمال قائمة مفتاحًا للقاموس، والمفتاح يجب أن يكون من نوع ثابت.</li></ul><h4>الخلاصة</h4><p>القاموس للربط بين مفتاح وقيمة، والمجموعة للتفرد وعمليات الاتحاد والتقاطع والفرق.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/datastructures.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: Data Structures⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "لإزالة التكرار من قائمة بسرعة نحولها إلى:",
@@ -137,12 +247,34 @@
      ],
      "answer": 2,
      "why": "المجموعة لا تكرر العناصر."
+    },
+    {
+     "q": "ما نوع القيمة {}؟",
+     "options": [
+      "مجموعة فارغة",
+      "قائمة فارغة",
+      "صف فارغ",
+      "قاموس فارغ"
+     ],
+     "answer": 3,
+     "why": "القوسان المعقوفان الفارغان قاموس، والمجموعة الفارغة ⁦set()⁩."
+    },
+    {
+     "q": "ما ناتج ⁦len({1, 2, 2, 3, 3, 3})⁩؟",
+     "options": [
+      "3",
+      "6",
+      "1",
+      "خطأ"
+     ],
+     "answer": 0,
+     "why": "المجموعة لا تكرر العناصر."
     }
    ]
   },
   {
    "title": "الدوال ومعاملاتها",
-   "html": "<pre class='code'>def area(r, pi=3.14159):        # معامل بقيمة افتراضية\n    return pi * r ** 2\n\nprint(area(2))\nprint(area(r=2, pi=3.14))       # معاملات مسماة\n\ndef total(*nums):               # عدد متغير من المعاملات\n    return sum(nums)\n\ndef info(**data):               # معاملات مسماة متغيرة\n    for k, v in data.items(): print(k, v)\n\nsquare = lambda x: x * x        # دالة مختصرة</pre><p>المتغيرات داخل الدالة <b>محلية</b>، وللوصول إلى متغير عام وتعديله نستعمل <span class='m'>global</span>. والدالة التي لا تكتب فيها <span class='m'>return</span> تعيد <span class='m'>None</span>.</p>",
+   "html": "<pre class='code'>def area(r, pi=3.14159):        # معامل بقيمة افتراضية\n    return pi * r ** 2\n\nprint(area(2))\nprint(area(r=2, pi=3.14))       # معاملات مسماة\n\ndef total(*nums):               # عدد متغير من المعاملات\n    return sum(nums)\n\ndef info(**data):               # معاملات مسماة متغيرة\n    for k, v in data.items(): print(k, v)\n\nsquare = lambda x: x * x        # دالة مختصرة</pre><p>المتغيرات داخل الدالة <b>محلية</b>، وللوصول إلى متغير عام وتعديله نستعمل <span class='m'>global</span>. والدالة التي لا تكتب فيها <span class='m'>return</span> تعيد <span class='m'>None</span>.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الدالة عمل له اسم: تعطيه مدخلات فيعيد ناتجًا. وفائدتها أن تكتب العمل مرة وتستعمله مرات، وأن تختبره وحده.</p><h4>مثال محلول</h4><div class='ex'><p>دالة تعيد قيمتين، وبيان الخطأ الشهير في القيمة الافتراضية القابلة للتعديل.</p><pre class='code'>def stats(xs):\n    return min(xs), sum(xs) / len(xs)\nlow, avg = stats([4, 8, 9])\nprint(low, avg)\ndef bad(x, a=[]):\n    a.append(x)\n    return a\nbad(1)\nprint(bad(2))</pre><p>الناتج عند التشغيل:</p><pre class='code'>4 7.0\n[1, 2]</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Function⁩</bdi>: دالة، <bdi class='ltr'>⁦Parameter⁩</bdi>: معامل في التعريف، <bdi class='ltr'>⁦Argument⁩</bdi>: قيمة في الاستدعاء، <bdi class='ltr'>⁦Return value⁩</bdi>: قيمة معادة، <bdi class='ltr'>⁦Local scope⁩</bdi>: نطاق محلي.</p><h4>أخطاء شائعة</h4><ul><li>الطباعة داخل الدالة في موضع يحتاج ⁦return⁩، فتعيد الدالة ⁦None⁩.</li><li>جعل القائمة قيمة افتراضية <code>def f(x, a=[])</code>؛ فالقائمة تُنشأ مرة واحدة وتبقى بين الاستدعاءات.</li><li>تعريف الدالة بعد استدعائها في الملف نفسه.</li></ul><h4>الخلاصة</h4><p>⁦return⁩ تعيد الناتج إلى من استدعى الدالة، و⁦print⁩ تعرضه على الشاشة، والفرق بينهما أساس كتابة دوال قابلة للاختبار.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/controlflow.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: More Control Flow Tools⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "ما الذي تعيده دالة لا تحتوي ⁦return⁩؟",
@@ -165,12 +297,34 @@
      ],
      "answer": 1,
      "why": "⁦*nums⁩ تجمع المعاملات في صف ثم ⁦sum⁩."
+    },
+    {
+     "q": "ماذا تعيد دالة ليس فيها ⁦return⁩؟",
+     "options": [
+      "0",
+      "None",
+      "نصًّا فارغًا",
+      "خطأ"
+     ],
+     "answer": 1,
+     "why": "بايثون تعيد ⁦None⁩ تلقائيًّا."
+    },
+    {
+     "q": "لماذا نكتب ⁦def f(x, a=None)⁩ ثم ننشئ القائمة داخل الدالة؟",
+     "options": [
+      "ليزداد التنفيذ سرعة",
+      "لأن القوائم ممنوعة معاملات",
+      "لتقليل الذاكرة",
+      "حتى تبدأ كل دعوة بقائمة جديدة"
+     ],
+     "answer": 3,
+     "why": "القيمة الافتراضية تُحسب مرة واحدة عند التعريف، فتتراكم التعديلات فيها."
     }
    ]
   },
   {
    "title": "الملفات والإدخال والإخراج، والتعامل مع المجلدات",
-   "html": "<pre class='code'>with open(&quot;marks.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f:   # يغلق الملف تلقائيًّا\n    f.write(&quot;Ali,85\\nSara,92\\n&quot;)\n\nwith open(&quot;marks.txt&quot;, encoding=&quot;utf-8&quot;) as f:\n    for line in f:\n        name, mark = line.strip().split(&quot;,&quot;)\n        print(name, int(mark))\n\nimport os\nprint(os.listdir(&quot;.&quot;))           # محتوى المجلد الحالي\nos.makedirs(&quot;reports&quot;, exist_ok=True)\nprint(os.path.exists(&quot;marks.txt&quot;))</pre><p>الأوضاع: <span class='m'>\"r\"</span> قراءة، <span class='m'>\"w\"</span> كتابة مع مسح المحتوى، <span class='m'>\"a\"</span> إضافة إلى النهاية، و<span class='m'>\"b\"</span> للملفات الثنائية. والأفضل دائمًا استعمال <span class='m'>with</span>.</p>",
+   "html": "<pre class='code'>with open(&quot;marks.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f:   # يغلق الملف تلقائيًّا\n    f.write(&quot;Ali,85\\nSara,92\\n&quot;)\n\nwith open(&quot;marks.txt&quot;, encoding=&quot;utf-8&quot;) as f:\n    for line in f:\n        name, mark = line.strip().split(&quot;,&quot;)\n        print(name, int(mark))\n\nimport os\nprint(os.listdir(&quot;.&quot;))           # محتوى المجلد الحالي\nos.makedirs(&quot;reports&quot;, exist_ok=True)\nprint(os.path.exists(&quot;marks.txt&quot;))</pre><p>الأوضاع: <span class='m'>\"r\"</span> قراءة، <span class='m'>\"w\"</span> كتابة مع مسح المحتوى، <span class='m'>\"a\"</span> إضافة إلى النهاية، و<span class='m'>\"b\"</span> للملفات الثنائية. والأفضل دائمًا استعمال <span class='m'>with</span>.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الملف يحفظ البيانات بعد إغلاق البرنامج. والعمل معه ثلاث خطوات: فتح، ثم قراءة أو كتابة، ثم إغلاق، وعبارة ⁦with⁩ تتولى الإغلاق ولو وقع خطأ.</p><h4>مثال محلول</h4><div class='ex'><p>كتابة درجات في ملف ثم قراءتها وحساب المعدل.</p><pre class='code'>with open(&quot;m.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f:\n    f.write(&quot;Ali,80\\nSara,95\\n&quot;)\nwith open(&quot;m.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;) as f:\n    f.write(&quot;Omar,65\\n&quot;)\ntotal = n = 0\nwith open(&quot;m.txt&quot;, encoding=&quot;utf-8&quot;) as f:\n    for line in f:\n        name, mark = line.strip().split(&quot;,&quot;)\n        total += int(mark); n += 1\nprint(n, total / n)</pre><p>الناتج عند التشغيل:</p><pre class='code'>3 80.0</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦File mode⁩</bdi>: وضع الفتح، <bdi class='ltr'>⁦Encoding⁩</bdi>: ترميز، <bdi class='ltr'>⁦Path⁩</bdi>: مسار، <bdi class='ltr'>⁦Append⁩</bdi>: إلحاق، <bdi class='ltr'>⁦Context manager⁩</bdi>: مدير السياق.</p><h4>أخطاء شائعة</h4><ul><li>فتح ملف موجود بالوضع <code>\"w\"</code> فيُمحى محتواه فورًا.</li><li>إهمال <code>encoding=\"utf-8\"</code> مع النص العربي، فتظهر رموز مشوهة في بعض الأنظمة.</li><li>نسيان <code>strip()</code> فيبقى رمز السطر الجديد ملتصقًا بالنص.</li></ul><h4>الخلاصة</h4><p>افتح بـ ⁦with⁩، وحدد الترميز، واختر الوضع بعناية: ⁦r⁩ للقراءة، و⁦w⁩ للكتابة من جديد، و⁦a⁩ للإلحاق.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/inputoutput.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: Input and Output⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "فتح ملف بالوضع ⁦\"w\"⁩ وهو موجود يؤدي إلى:",
@@ -182,12 +336,34 @@
      ],
      "answer": 1,
      "why": "⁦w⁩ يبدأ ملفًا فارغًا."
+    },
+    {
+     "q": "أي وضع يضيف إلى نهاية الملف دون مسحه؟",
+     "options": [
+      "r",
+      "w",
+      "a",
+      "x"
+     ],
+     "answer": 2,
+     "why": "⁦a⁩ اختصار ⁦append⁩، أي الإلحاق."
+    },
+    {
+     "q": "ما فائدة ⁦with⁩ عند فتح الملف؟",
+     "options": [
+      "يغلق الملف تلقائيًّا ولو وقع استثناء",
+      "يسرع القراءة",
+      "يمنع الكتابة",
+      "يشفر الملف"
+     ],
+     "answer": 0,
+     "why": "مدير السياق يستدعي الإغلاق عند الخروج من الكتلة بأي سبب."
     }
    ]
   },
   {
    "title": "معالجة الاستثناءات، والوحدات والحزم",
-   "html": "<pre class='code'>try:\n    n = int(input(&quot;عدد: &quot;))\n    print(100 / n)\nexcept ValueError:\n    print(&quot;أدخل عددًا صحيحًا&quot;)\nexcept ZeroDivisionError:\n    print(&quot;لا يمكن القسمة على صفر&quot;)\nelse:\n    print(&quot;تم بنجاح&quot;)\nfinally:\n    print(&quot;انتهى&quot;)\n\nimport math\nfrom random import randint\nprint(math.sqrt(16), randint(1, 6))</pre><p>نرفع استثناءً بأنفسنا بـ <span class='m'>raise ValueError(\"...\")</span>. والوحدة ⁦(module)⁩ ملف <span class='m'>.py</span> فيه دوال وأصناف، والحزمة ⁦(package)⁩ مجلد وحدات. وتثبيت الحزم الخارجية بالأداة <span class='m'>pip install numpy</span>.</p>",
+   "html": "<pre class='code'>try:\n    n = int(input(&quot;عدد: &quot;))\n    print(100 / n)\nexcept ValueError:\n    print(&quot;أدخل عددًا صحيحًا&quot;)\nexcept ZeroDivisionError:\n    print(&quot;لا يمكن القسمة على صفر&quot;)\nelse:\n    print(&quot;تم بنجاح&quot;)\nfinally:\n    print(&quot;انتهى&quot;)\n\nimport math\nfrom random import randint\nprint(math.sqrt(16), randint(1, 6))</pre><p>نرفع استثناءً بأنفسنا بـ <span class='m'>raise ValueError(\"...\")</span>. والوحدة ⁦(module)⁩ ملف <span class='m'>.py</span> فيه دوال وأصناف، والحزمة ⁦(package)⁩ مجلد وحدات. وتثبيت الحزم الخارجية بالأداة <span class='m'>pip install numpy</span>.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الاستثناء إشارة إلى أن العملية تعذرت. والمعالجة تعني أن تقرر سلفًا ما يفعله البرنامج عند العطل المتوقع عوضًا عن توقفه.</p><h4>مثال محلول</h4><div class='ex'><p>دالة قسمة تعالج نوعين من الأخطاء، وتبين ترتيب تنفيذ ⁦else⁩ و⁦finally⁩.</p><pre class='code'>def div(a, b):\n    try:\n        r = int(a) / int(b)\n    except ValueError:\n        return &quot;not a number&quot;\n    except ZeroDivisionError:\n        return &quot;zero&quot;\n    else:\n        return r\n    finally:\n        print(&quot;done&quot;, end=&quot; &quot;)\nprint(div(&quot;9&quot;, &quot;2&quot;))\nprint(div(&quot;x&quot;, &quot;2&quot;))\nprint(div(&quot;9&quot;, &quot;0&quot;))</pre><p>الناتج عند التشغيل:</p><pre class='code'>done 4.5\ndone not a number\ndone zero</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Exception⁩</bdi>: استثناء، <bdi class='ltr'>⁦Raise⁩</bdi>: رفع، <bdi class='ltr'>⁦Handle⁩</bdi>: معالجة، <bdi class='ltr'>⁦Module⁩</bdi>: وحدة، <bdi class='ltr'>⁦Package⁩</bdi>: حزمة.</p><h4>أخطاء شائعة</h4><ul><li>كتابة <code>except:</code> عارية تخفي كل الأخطاء ومنها أخطاء البرمجة؛ سمِّ النوع المتوقع.</li><li>وضع شفرة طويلة داخل ⁦try⁩، فيصعب تحديد مصدر الخطأ.</li><li>تسمية ملفك <code>random.py</code> أو <code>math.py</code>، فيُستورد ملفك مكان المكتبة.</li></ul><h4>الخلاصة</h4><p>عالج الاستثناء المتوقع باسمه، واترك غير المتوقع يظهر لتصلحه.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/errors.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: Errors and Exceptions⁩</bdi></a>؛ <a href='https://docs.python.org/3/tutorial/modules.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: Modules⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "الجزء الذي يُنفذ دائمًا سواء حدث استثناء أم لا:",
@@ -199,12 +375,34 @@
      ],
      "answer": 2,
      "why": "finally."
+    },
+    {
+     "q": "أي جزء يُنفذ دائمًا، وقع استثناء أو لم يقع؟",
+     "options": [
+      "else",
+      "except",
+      "finally",
+      "raise"
+     ],
+     "answer": 2,
+     "why": "⁦finally⁩ مخصص لأعمال التنظيف التي لا بد منها."
+    },
+    {
+     "q": "أي استثناء ترفعه ⁦int(\"abc\")⁩؟",
+     "options": [
+      "TypeError",
+      "ValueError",
+      "KeyError",
+      "IndexError"
+     ],
+     "answer": 1,
+     "why": "النوع مقبول (نص)، لكن القيمة لا تصلح عددًا."
     }
    ]
   },
   {
    "title": "البرمجة الكيانية: الأصناف والكائنات والوراثة وتعدد الأشكال",
-   "html": "<pre class='code'>class Device:\n    count = 0                         # متغير صنف مشترك\n    def __init__(self, name, power):  # الباني\n        self.name = name              # متغيرات الكائن\n        self.power = power\n        Device.count += 1\n    def info(self):\n        return f&quot;{self.name}: {self.power} W&quot;\n\nclass Sensor(Device):                 # الوراثة\n    def __init__(self, name, power, unit):\n        super().__init__(name, power)\n        self.unit = unit\n    def info(self):                   # إعادة تعريف (تعدد الأشكال)\n        return super().info() + f&quot; [{self.unit}]&quot;\n\nfor d in [Device(&quot;Router&quot;, 12), Sensor(&quot;DHT22&quot;, 1, &quot;°C&quot;)]:\n    print(d.info())</pre><p><span class='m'>self</span> يشير إلى الكائن نفسه. والتغليف في بايثون اصطلاحي: الاسم الذي يبدأ بشرطة سفلية <span class='m'>_x</span> للاستعمال الداخلي، وبشرطتين <span class='m'>__x</span> يُغير اسمه داخليًّا لحمايته من الوصول المباشر.</p>",
+   "html": "<pre class='code'>class Device:\n    count = 0                         # متغير صنف مشترك\n    def __init__(self, name, power):  # الباني\n        self.name = name              # متغيرات الكائن\n        self.power = power\n        Device.count += 1\n    def info(self):\n        return f&quot;{self.name}: {self.power} W&quot;\n\nclass Sensor(Device):                 # الوراثة\n    def __init__(self, name, power, unit):\n        super().__init__(name, power)\n        self.unit = unit\n    def info(self):                   # إعادة تعريف (تعدد الأشكال)\n        return super().info() + f&quot; [{self.unit}]&quot;\n\nfor d in [Device(&quot;Router&quot;, 12), Sensor(&quot;DHT22&quot;, 1, &quot;°C&quot;)]:\n    print(d.info())</pre><p><span class='m'>self</span> يشير إلى الكائن نفسه. والتغليف في بايثون اصطلاحي: الاسم الذي يبدأ بشرطة سفلية <span class='m'>_x</span> للاستعمال الداخلي، وبشرطتين <span class='m'>__x</span> يُغير اسمه داخليًّا لحمايته من الوصول المباشر.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>الصنف مخطط، والكائن بناء شُيِّد منه. كل كائن يحمل بياناته الخاصة، ويشارك غيره من كائنات الصنف في الدوال.</p><h4>مثال محلول</h4><div class='ex'><p>حساب مصرفي يحمي رصيده، وحساب توفير يرثه ويضيف الربح.</p><pre class='code'>class Account:\n    def __init__(self, owner, balance=0):\n        self.owner, self._b = owner, balance\n    def withdraw(self, x):\n        if x &gt; self._b:\n            raise ValueError(&quot;insufficient&quot;)\n        self._b -= x\n    def balance(self):\n        return self._b\nclass Savings(Account):\n    def add_profit(self, rate):\n        self._b += self._b * rate\ns = Savings(&quot;Ali&quot;, 200)\ns.withdraw(50)\ns.add_profit(0.1)\nprint(s.balance(), isinstance(s, Account))\ntry:\n    s.withdraw(1000)\nexcept ValueError as e:\n    print(e)</pre><p>الناتج عند التشغيل:</p><pre class='code'>165.0 True\ninsufficient</pre></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Class⁩</bdi>: صنف، <bdi class='ltr'>⁦Object⁩</bdi>: كائن، <bdi class='ltr'>⁦Constructor⁩</bdi>: بانٍ، <bdi class='ltr'>⁦Inheritance⁩</bdi>: وراثة، <bdi class='ltr'>⁦Polymorphism⁩</bdi>: تعدد الأشكال، <bdi class='ltr'>⁦Encapsulation⁩</bdi>: تغليف.</p><h4>أخطاء شائعة</h4><ul><li>نسيان <code>self</code> أول معامل في دوال الصنف.</li><li>نسيان <code>super().__init__</code> في الصنف الابن، فلا تُنشأ متغيرات الأب.</li><li>جعل قائمة متغيرًا للصنف وهي بيانات تخص كل كائن، فتتشاركها الكائنات كلها.</li></ul><h4>الخلاصة</h4><p>البيانات في الكائن، والسلوك في الصنف، والوراثة تعيد استعمال السلوك وتعدله.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/classes.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial: Classes⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "الدالة التي تُستدعى تلقائيًّا عند إنشاء كائن:",
@@ -227,12 +425,34 @@
      ],
      "answer": 1,
      "why": "لإكمال تهيئة الجزء الموروث."
+    },
+    {
+     "q": "ما الذي يشير إليه ⁦self⁩؟",
+     "options": [
+      "الكائن الذي استُدعيت عليه الدالة",
+      "الصنف الأب",
+      "الوحدة الحالية",
+      "أول كائن أُنشئ"
+     ],
+     "answer": 0,
+     "why": "عند استدعاء ⁦a.f()⁩ يمرر بايثون ⁦a⁩ في ⁦self⁩."
+    },
+    {
+     "q": "استدعاء ⁦info()⁩ على ⁦Device⁩ و⁦Sensor⁩ يعطي سلوكين مختلفين. ما اسم هذا المفهوم؟",
+     "options": [
+      "التغليف",
+      "التكرار",
+      "تعدد الأشكال",
+      "الاستيراد"
+     ],
+     "answer": 2,
+     "why": "الاسم واحد، والسلوك يتبع نوع الكائن."
     }
    ]
   },
   {
    "title": "NumPy وPandas: التعامل مع البيانات",
-   "html": "<p><b>مدخل:</b> حلقة تجمع مليون عدد في بايثون تأخذ وقتًا محسوسًا، وسطر واحد في ⁦NumPy⁩ ينهيها في لحظة. السر أن الحساب يجري بلغة ⁦C⁩ على مصفوفة متجاورة.</p><h4>⁦NumPy⁩</h4><p>المصفوفة ⁦ndarray⁩ عناصرها من نوع واحد، والعمليات عليها تجري عنصرًا عنصرًا.</p><pre class='code'>import numpy as np\na = np.array([[1, 2, 3], [4, 5, 6]])\nprint(a.shape, a.mean())\nprint(a * 10)\nprint(a[:, 1])\nprint(a.sum(axis=0))</pre><p>الناتج:</p><pre class='code'>(2, 3) 3.5\n[[10 20 30]\n [40 50 60]]\n[2 5]\n[5 7 9]</pre><p><span class='m'>axis=0</span> يجمع نزولًا فيعطي قيمة لكل عمود، و<span class='m'>axis=1</span> يعطي قيمة لكل صف.</p> <h4>⁦Pandas⁩</h4><p>⁦DataFrame⁩ جدول بأسماء أعمدة. ونقرأ الملفات بـ <span class='m'>pd.read_csv(\"file.csv\")</span>.</p><pre class='code'>import pandas as pd\ndf = pd.DataFrame({&quot;name&quot;: [&quot;Ali&quot;, &quot;Sara&quot;, &quot;Omar&quot;, &quot;Noor&quot;],\n                   &quot;dept&quot;: [&quot;AI&quot;, &quot;AI&quot;, &quot;CY&quot;, &quot;CY&quot;],\n                   &quot;mark&quot;: [70, 90, None, 80]})\nprint(df[&quot;mark&quot;].isna().sum())\ndf[&quot;mark&quot;] = df[&quot;mark&quot;].fillna(df[&quot;mark&quot;].mean())\nprint(df[df[&quot;mark&quot;] &gt;= 80][&quot;name&quot;].tolist())\nprint(df.groupby(&quot;dept&quot;)[&quot;mark&quot;].mean())</pre><p>الناتج:</p><pre class='code'>1\n[&#x27;Sara&#x27;, &#x27;Omar&#x27;, &#x27;Noor&#x27;]\ndept\nAI    80.0\nCY    80.0\nName: mark, dtype: float64</pre><div class='ex'><b>قراءة محلولة:</b> درجة عمر ناقصة، فملأناها بمتوسط الموجود (70 + 90 + 80)/3 = 80، فظهر بين الناجحين بـ 80. هنا يجب السؤال: هل يصح أن نعطي طالبًا درجة لم ينلها؟ في التحليل الإحصائي قد يصح مع التصريح، وفي سجل الدرجات لا يصح.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Array⁩</bdi>: المصفوفة، <bdi class='ltr'>⁦Vectorization⁩</bdi>: الحساب المتجهي، <bdi class='ltr'>⁦Axis⁩</bdi>: المحور، <bdi class='ltr'>⁦DataFrame⁩</bdi>: إطار البيانات، <bdi class='ltr'>⁦Missing Value⁩</bdi>: القيمة الناقصة، <bdi class='ltr'>⁦Group By⁩</bdi>: التجميع بحسب، <bdi class='ltr'>⁦Boolean Mask⁩</bdi>: القناع المنطقي.</p><h4>أخطاء شائعة</h4><ul><li>توقع أن <span class='m'>[1, 2] * 2</span> تضاعف القيم؛ في القائمة تكرر العناصر، وفي مصفوفة ⁦NumPy⁩ تضاعف القيم.</li><li>الخلط بين ⁦axis=0⁩ و⁦axis=1⁩.</li><li>تعديل شريحة من المصفوفة ثم التعجب من تغير الأصل؛ الشريحة نافذة عليه، واستعمل ⁦copy()⁩.</li></ul><h4>الخلاصة</h4><p>⁦NumPy⁩ للحساب، و⁦Pandas⁩ للجداول. وافحص القيم الناقصة قبل أي متوسط.</p><p class='refs'><b>المصادر:</b> <a href='https://numpy.org/doc/stable/user/absolute_beginners.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦NumPy: the absolute basics for beginners⁩</bdi></a>؛ <a href='https://pandas.pydata.org/docs/user_guide/10min.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦10 minutes to pandas⁩</bdi></a>.</p>",
+   "html": "<p><b>مدخل:</b> حلقة تجمع مليون عدد في بايثون تأخذ وقتًا محسوسًا، وسطر واحد في ⁦NumPy⁩ ينهيها في لحظة. السر أن الحساب يجري بلغة ⁦C⁩ على مصفوفة متجاورة.</p><h4>⁦NumPy⁩</h4><p>المصفوفة ⁦ndarray⁩ عناصرها من نوع واحد، والعمليات عليها تجري عنصرًا عنصرًا.</p><pre class='code'>import numpy as np\na = np.array([[1, 2, 3], [4, 5, 6]])\nprint(a.shape, a.mean())\nprint(a * 10)\nprint(a[:, 1])\nprint(a.sum(axis=0))</pre><p>الناتج:</p><pre class='code'>(2, 3) 3.5\n[[10 20 30]\n [40 50 60]]\n[2 5]\n[5 7 9]</pre><p><span class='m'>axis=0</span> يجمع نزولًا فيعطي قيمة لكل عمود، و<span class='m'>axis=1</span> يعطي قيمة لكل صف.</p> <h4>⁦Pandas⁩</h4><p>⁦DataFrame⁩ جدول بأسماء أعمدة. ونقرأ الملفات بـ <span class='m'>pd.read_csv(\"file.csv\")</span>.</p><pre class='code'>import pandas as pd\ndf = pd.DataFrame({&quot;name&quot;: [&quot;Ali&quot;, &quot;Sara&quot;, &quot;Omar&quot;, &quot;Noor&quot;],\n                   &quot;dept&quot;: [&quot;AI&quot;, &quot;AI&quot;, &quot;CY&quot;, &quot;CY&quot;],\n                   &quot;mark&quot;: [70, 90, None, 80]})\nprint(df[&quot;mark&quot;].isna().sum())\ndf[&quot;mark&quot;] = df[&quot;mark&quot;].fillna(df[&quot;mark&quot;].mean())\nprint(df[df[&quot;mark&quot;] &gt;= 80][&quot;name&quot;].tolist())\nprint(df.groupby(&quot;dept&quot;)[&quot;mark&quot;].mean())</pre><p>الناتج:</p><pre class='code'>1\n[&#x27;Sara&#x27;, &#x27;Omar&#x27;, &#x27;Noor&#x27;]\ndept\nAI    80.0\nCY    80.0\nName: mark, dtype: float64</pre><div class='ex'><b>قراءة محلولة:</b> درجة عمر ناقصة، فملأناها بمتوسط الموجود ⁦(70 + 90 + 80)/3 = 80⁩، فظهر بين الناجحين بـ 80. هنا يجب السؤال: هل يصح أن نعطي طالبًا درجة لم ينلها؟ في التحليل الإحصائي قد يصح مع التصريح، وفي سجل الدرجات لا يصح.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Array⁩</bdi>: المصفوفة، <bdi class='ltr'>⁦Vectorization⁩</bdi>: الحساب المتجهي، <bdi class='ltr'>⁦Axis⁩</bdi>: المحور، <bdi class='ltr'>⁦DataFrame⁩</bdi>: إطار البيانات، <bdi class='ltr'>⁦Missing Value⁩</bdi>: القيمة الناقصة، <bdi class='ltr'>⁦Group By⁩</bdi>: التجميع بحسب، <bdi class='ltr'>⁦Boolean Mask⁩</bdi>: القناع المنطقي.</p><h4>أخطاء شائعة</h4><ul><li>توقع أن <span class='m'>[1, 2] * 2</span> تضاعف القيم؛ في القائمة تكرر العناصر، وفي مصفوفة ⁦NumPy⁩ تضاعف القيم.</li><li>الخلط بين ⁦axis=0⁩ و⁦axis=1⁩.</li><li>تعديل شريحة من المصفوفة ثم التعجب من تغير الأصل؛ الشريحة نافذة عليه، واستعمل ⁦copy()⁩.</li></ul><h4>الخلاصة</h4><p>⁦NumPy⁩ للحساب، و⁦Pandas⁩ للجداول. وافحص القيم الناقصة قبل أي متوسط.</p><p class='refs'><b>المصادر:</b> <a href='https://numpy.org/doc/stable/user/absolute_beginners.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦NumPy: the absolute basics for beginners⁩</bdi></a>؛ <a href='https://pandas.pydata.org/docs/user_guide/10min.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦10 minutes to pandas⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "⁦np.array([1, 2, 3]) * 2⁩ تعطي:",
@@ -335,7 +555,7 @@
    "html": "<p><b>مدخل:</b> تعلمت ⁦C⁩ في الفصل الأول وبايثون في الثاني. المنطق واحد، واللباس مختلف. من يرى التشابه يختصر نصف الطريق.</p><h4>المهمة نفسها بلغتين</h4><p>⁦C⁩:</p><pre class='code'>int s = 0;\nfor (int i = 1; i &lt;= 10; i++) {\n    if (i % 2 == 0) s += i;\n}\nprintf(&quot;%d\\n&quot;, s);</pre><p>بايثون:</p><pre class='code'>s = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        s += i\nprint(s)\nprint(sum(i for i in range(1, 11) if i % 2 == 0))</pre><p>الناتج:</p><pre class='code'>30\n30</pre><h4>فروق جوهرية</h4><ul><li>⁦C⁩ تعلن الأنواع، وبايثون تحددها عند التشغيل.</li><li>الكتلة أقواس معقوفة في ⁦C⁩، ومسافة بادئة في بايثون.</li><li><span class='m'>5/2</span> تساوي 2 في ⁦C⁩ و2.5 في بايثون.</li><li>العدد الصحيح محدود في ⁦C⁩، وغير محدود في بايثون.</li><li>⁦C⁩ أسرع تنفيذًا، وبايثون أسرع كتابة.</li><li><span class='m'>range(1, 11)</span> لا يشمل 11.</li></ul> <h4>الوحدات</h4><p>كل ملف <span class='m'>.py</span> وحدة تستورد. والشرط الآتي يمنع تشغيل الاختبار عند الاستيراد:</p><pre class='code'># geometry.py\ndef area(w, h):\n    return w * h\n\nif __name__ == &quot;__main__&quot;:\n    print(area(2, 3))\n\n# main.py\nfrom geometry import area\nprint(area(4, 5))      # 20</pre><div class='ex'><b>اختيار محلول:</b> متحكم يقرأ حساسًا كل ميكروثانية بذاكرة 32 كيلوبايت: ⁦C⁩. تحليل ملف قراءات ورسمه: بايثون. نموذج رؤية على حاسوب الروبوت: بايثون تستدعي مكتبات مكتوبة بـ ⁦C++⁩. كثير من الروبوتات يجمع اللغتين.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Static Typing⁩</bdi>: الكتابة الساكنة، <bdi class='ltr'>⁦Dynamic Typing⁩</bdi>: الكتابة الديناميكية، <bdi class='ltr'>⁦Indentation⁩</bdi>: المسافة البادئة، <bdi class='ltr'>⁦Module⁩</bdi>: الوحدة، <bdi class='ltr'>⁦Import⁩</bdi>: الاستيراد، <bdi class='ltr'>⁦Interpreter⁩</bdi>: المفسر، <bdi class='ltr'>⁦List Comprehension⁩</bdi>: توليد القوائم.</p><h4>أخطاء شائعة</h4><ul><li>ترك الأقواس المعقوفة ونسيان المسافة البادئة في بايثون.</li><li>تسمية ملفك <span class='m'>numpy.py</span> فيحجب المكتبة.</li><li>افتراض أن ⁦range⁩ يشمل نهايته.</li></ul><h4>الخلاصة</h4><p>المنطق ينتقل بين اللغات. واختر الأداة بحسب السرعة والذاكرة وزمن التطوير.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/index.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial⁩</bdi></a>؛ <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
    "questions": [
     {
-     "q": "5 / 2 في بايثون و⁦C (int)⁩ على الترتيب:",
+     "q": "⁦5 / 2⁩ في بايثون و⁦C (int)⁩ على الترتيب:",
      "options": [
       "2 و2",
       "2.5 و2",
@@ -368,7 +588,7 @@
      "why": "ينفذ عند التشغيل المباشر فقط."
     },
     {
-     "q": "2**100 في بايثون:",
+     "q": "⁦2**100⁩ في بايثون:",
      "options": [
       "فيض",
       "نتيجة صحيحة كاملة",
@@ -382,7 +602,7 @@
   },
   {
    "title": "تقسيم البيانات والشبكات العصبية بـ Keras",
-   "html": "<p><b>مدخل:</b> في المدرسة يعطيك المعلم أسئلة تدريب ثم امتحانًا بأسئلة لم ترها. النموذج يحتاج المعاملة نفسها.</p><h4>ثلاث مجموعات</h4><ul><li><b>التدريب</b> (نحو 70٪): يتعلم منها النموذج.</li><li><b>التحقق</b> (نحو 15٪): نختار بها الإعدادات.</li><li><b>الاختبار</b> (نحو 15٪): تُستعمل مرة واحدة في النهاية.</li></ul><p>اخلط البيانات قبل التقسيم، واحفظ نسب الأصناف. وفي السلاسل الزمنية لا تخلط: درّب على الماضي واختبر على المستقبل.</p> <h4>نموذج بـ ⁦Keras⁩</h4><pre class='code'>import keras\nfrom keras import layers\n\nmodel = keras.Sequential([\n    keras.Input(shape=(4,)),\n    layers.Dense(8, activation=&quot;relu&quot;),\n    layers.Dense(3, activation=&quot;softmax&quot;),\n])\nmodel.compile(optimizer=&quot;adam&quot;,\n              loss=&quot;sparse_categorical_crossentropy&quot;,\n              metrics=[&quot;accuracy&quot;])\n# model.fit(X_train, y_train, validation_split=0.2, epochs=50)\n# model.evaluate(X_test, y_test)</pre><p>طبقة ⁦Dense⁩ تصل كل مدخل بكل خلية. و⁦relu⁩ تعطي ⁦max(0, x)⁩، و⁦softmax⁩ تحول النواتج إلى احتمالات مجموعها 1. و⁦TensorFlow⁩ أحد المحركات التي تعمل ⁦Keras⁩ فوقها.</p> <h4>متى نتوقف؟</h4><p>إذا نقصت خسارة التدريب وارتفعت خسارة التحقق فقد بدأ فرط التخصيص. أوقف التدريب مبكرًا أو بسّط النموذج.</p><div class='ex'><b>مثال محلول: عدد المعاملات.</b> الطبقة الأولى: 4 مدخلات × 8 خلايا + 8 انحيازات = 40. الثانية: 8 × 3 + 3 = 27. المجموع 67. إن كانت لديك 100 عينة فقط فالنموذج قريب من حجم بياناتك، فراقب التحقق.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Training Set⁩</bdi>: مجموعة التدريب، <bdi class='ltr'>⁦Validation Set⁩</bdi>: مجموعة التحقق، <bdi class='ltr'>⁦Test Set⁩</bdi>: مجموعة الاختبار، <bdi class='ltr'>⁦Dense Layer⁩</bdi>: الطبقة الكثيفة، <bdi class='ltr'>⁦Activation Function⁩</bdi>: دالة التنشيط، <bdi class='ltr'>⁦Epoch⁩</bdi>: الدورة الكاملة، <bdi class='ltr'>⁦Loss Function⁩</bdi>: دالة الخسارة، <bdi class='ltr'>⁦Early Stopping⁩</bdi>: الإيقاف المبكر.</p><h4>أخطاء شائعة</h4><ul><li>اختيار الإعدادات بحسب نتيجة الاختبار.</li><li>خلط بيانات زمنية قبل التقسيم.</li><li>نسيان توحيد المقاييس قبل الشبكة.</li><li>عدّ زيادة الدورات تحسينًا دائمًا.</li></ul><h4>الخلاصة</h4><p>درّب، وتحقق، واختبر مرة واحدة. واحسب معاملاتك قبل أن تلوم البيانات.</p><p class='refs'><b>المصادر:</b> <a href='https://keras.io/getting_started/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Getting started with Keras⁩</bdi></a>؛ <a href='https://scikit-learn.org/stable/modules/cross_validation.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦scikit-learn: Cross-validation⁩</bdi></a>.</p>",
+   "html": "<p><b>مدخل:</b> في المدرسة يعطيك المعلم أسئلة تدريب ثم امتحانًا بأسئلة لم ترها. النموذج يحتاج المعاملة نفسها.</p><h4>ثلاث مجموعات</h4><ul><li><b>التدريب</b> (نحو 70٪): يتعلم منها النموذج.</li><li><b>التحقق</b> (نحو 15٪): نختار بها الإعدادات.</li><li><b>الاختبار</b> (نحو 15٪): تُستعمل مرة واحدة في النهاية.</li></ul><p>اخلط البيانات قبل التقسيم، واحفظ نسب الأصناف. وفي السلاسل الزمنية لا تخلط: درّب على الماضي واختبر على المستقبل.</p> <h4>نموذج بـ ⁦Keras⁩</h4><pre class='code'>import keras\nfrom keras import layers\n\nmodel = keras.Sequential([\n    keras.Input(shape=(4,)),\n    layers.Dense(8, activation=&quot;relu&quot;),\n    layers.Dense(3, activation=&quot;softmax&quot;),\n])\nmodel.compile(optimizer=&quot;adam&quot;,\n              loss=&quot;sparse_categorical_crossentropy&quot;,\n              metrics=[&quot;accuracy&quot;])\n# model.fit(X_train, y_train, validation_split=0.2, epochs=50)\n# model.evaluate(X_test, y_test)</pre><p>طبقة ⁦Dense⁩ تصل كل مدخل بكل خلية. و⁦relu⁩ تعطي ⁦max(0, x)⁩، و⁦softmax⁩ تحول النواتج إلى احتمالات مجموعها 1. و⁦TensorFlow⁩ أحد المحركات التي تعمل ⁦Keras⁩ فوقها.</p> <h4>متى نتوقف؟</h4><p>إذا نقصت خسارة التدريب وارتفعت خسارة التحقق فقد بدأ فرط التخصيص. أوقف التدريب مبكرًا أو بسّط النموذج.</p><div class='ex'><b>مثال محلول: عدد المعاملات.</b> الطبقة الأولى: 4 مدخلات × 8 خلايا + 8 انحيازات = 40. الثانية: ⁦8 × 3 + 3 = 27⁩. المجموع 67. إن كانت لديك 100 عينة فقط فالنموذج قريب من حجم بياناتك، فراقب التحقق.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Training Set⁩</bdi>: مجموعة التدريب، <bdi class='ltr'>⁦Validation Set⁩</bdi>: مجموعة التحقق، <bdi class='ltr'>⁦Test Set⁩</bdi>: مجموعة الاختبار، <bdi class='ltr'>⁦Dense Layer⁩</bdi>: الطبقة الكثيفة، <bdi class='ltr'>⁦Activation Function⁩</bdi>: دالة التنشيط، <bdi class='ltr'>⁦Epoch⁩</bdi>: الدورة الكاملة، <bdi class='ltr'>⁦Loss Function⁩</bdi>: دالة الخسارة، <bdi class='ltr'>⁦Early Stopping⁩</bdi>: الإيقاف المبكر.</p><h4>أخطاء شائعة</h4><ul><li>اختيار الإعدادات بحسب نتيجة الاختبار.</li><li>خلط بيانات زمنية قبل التقسيم.</li><li>نسيان توحيد المقاييس قبل الشبكة.</li><li>عدّ زيادة الدورات تحسينًا دائمًا.</li></ul><h4>الخلاصة</h4><p>درّب، وتحقق، واختبر مرة واحدة. واحسب معاملاتك قبل أن تلوم البيانات.</p><p class='refs'><b>المصادر:</b> <a href='https://keras.io/getting_started/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Getting started with Keras⁩</bdi></a>؛ <a href='https://scikit-learn.org/stable/modules/cross_validation.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦scikit-learn: Cross-validation⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "طبقة ⁦Dense⁩ بـ 10 خلايا بعد 20 مدخلًا. معاملاتها:",

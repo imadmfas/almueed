@@ -1,12 +1,12 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798148126';
-import { initShell, settingsView } from './shell.js?v=1798148126';
-import { upgradeIcons, icon, iconName } from './icons.js?v=1798148126';
-import { counters, enter } from './visual.js?v=1798148126';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798148126';
-import * as ret from './retrieval.js?v=1798148126';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798148126';
-import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798148126';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798368712';
+import { initShell, settingsView } from './shell.js?v=1798368712';
+import { upgradeIcons, icon, iconName } from './icons.js?v=1798368712';
+import { counters, enter } from './visual.js?v=1798368712';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798368712';
+import * as ret from './retrieval.js?v=1798368712';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798368712';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798368712';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';

@@ -18,7 +18,7 @@
 - `data/quality.json` يُبنى بالأمر `python3 tools/audit_content.py` (ويستدعيه المستورد). الحالة الآلية لا تتجاوز «فُحص آليًّا»؛ المراجعة الأكاديمية تُسجَّل يدويًّا في `data/source/reviews.json`.
 - `assets/js/life.js` و`assets/js/shell.js` (لوحة «المزيد» والإعدادات ولوحة المفاتيح وحالة الاتصال) يُستوردان في `app.js` برقم الإصدار نفسه.
 - نسخة المعاينة: `bash tools/preview/build_rc.sh <فرع>` على `main` يبني `rc/` من فرع المرشح دون المساس بملفات الإنتاج؛ تُحذف بعد اعتماد الدمج. (دُمج المرشح `rc/mobile-premium` في 14 كانون الأول 2026 وحُذفت معاينته.)
-- **مزامنة المناهج آلية**: لا تستورد يدويًّا. المجمِّع (ويندوز) يدفع لقطة إلى فرع `curriculum-sync` عبر `tools/sync/windows/SYNC_TO_ALMUEED.bat`، وGitHub Actions (`.github/workflows/curriculum-sync.yml`) يطبقها بـ `tools/sync/apply.py`. بعد تعديل `lesson-links.json` أو أسماء المقررات أو الشروح: `python3 tools/sync/apply.py --rebuild` (يرفض أي تعديل يفك ربط شرح قائم). التراجع: `--rollback <snapshot_id>`، والسجل: `--list`.
+- **مزامنة المناهج** (كانت آلية، وهي الآن يدوية التشغيل): المجمِّع (ويندوز) يدفع لقطة إلى فرع `curriculum-sync` عبر `tools/sync/windows/SYNC_TO_ALMUEED.bat`، وGitHub Actions (`.github/workflows/curriculum-sync.yml`) يطبقها بـ `tools/sync/apply.py`. بعد تعديل `lesson-links.json` أو أسماء المقررات أو الشروح: `python3 tools/sync/apply.py --rebuild` (يرفض أي تعديل يفك ربط شرح قائم). التراجع: `--rollback <snapshot_id>`، والسجل: `--list`.
 - معرّفات المفردات والبرامج ثابتة من المجمِّع؛ المعرّفات القديمة محفوظة (`x` للمفردة، `alias` للبرنامج) ويرحّل `learn.js` تقدم الطلبة تلقائيًّا. لا تحذفها.
 - `data/syllabi/` و`sync/` بيانات رسمية تُنقل بنصها، فهي مستثناة من فحص الألفاظ.
 - **بنك الاختبارات الوطنية**: الدفعات الواردة تُحفظ كما هي في `data/source/national/batches/` ولا تُعدَّل؛ قرارات المراجعة العلمية (استبعاد، تصحيح، عائلات القوالب، محاور فرعية) في `review.json`، والاعتماد الأكاديمي في `approvals.json` وحده (يُصدَّر من `#/national/review`). أعد البناء بـ `python3 tools/national/build_bank.py`، وهو يرفض أي مفتاح يخالف الحساب الآلي أو خيارات مكررة. لا تُستورد أسئلة من مصدر حالته في `permissions.json` غير granted. أعداد الأسئلة والمدة ودرجات النجاح في `exams.json` من الصفحات الرسمية مع تاريخ المراجعة. لا يوصف سؤال بأنه وزاري إلا بمصدر رسمي موثق (origin: ministry_verified).
@@ -34,3 +34,12 @@
 - لتوسيع شرح قائم استعمل `extend()` من `tools/lessons/extend.py`: يلحق المحاضرات في الآخر فلا تتغير أرقامها، ثم حدّث كلمات المحاضرة في `data/source/lecture-keys.json` (بعدد المحاضرات وترتيبها) وأعد البناء. لا تضع كلمة عامة (introduction، data، bone) مفتاحًا، فهي تربط مفردات لا يشرحها النص.
 - المقررات الشقيقة في `data/source/related.json`: إذا لم تجد المفردة محاضرة في الشرح المربوط بُحث في شقيقاته، ويُسجَّل الشقيق في `lessons` بالعلامة `rel`. لا تجعل مقررين شقيقين إلا إذا كانت كلماتهما لا تلتبس (التيار المستمر والمتناوب مثلًا يلتبسان).
 - الآيات الطويلة تُدرج من `data/source/ayat.json` بالصنف `aya`، ولا تُكتب باليد.
+
+## الإطلاق (27 كانون الأول 2026)
+
+- اقرأ `LAUNCH_PROGRESS.md` أولًا: فيه ما أُنجز وما بقي.
+- المزامنة الآلية متوقفة بقرار صاحب المشروع؛ يُشغَّل `curriculum-sync.yml` يدويًّا فقط.
+- قبل كل دفع: `python3 tools/check.py` و`python3 tools/lint_ar.py .`. الفهرس `data/catalog.json` مصدر الأعداد الوحيد.
+- المفردات المنقولة يدويًّا من وثائق الجامعات في `data/source/manual-syllabi/`، والخطط بلا مفردات أسبوعية في `data/source/plans/` وتُبنى بـ `tools/build_plans.py`.
+- استبعاد مقررات جرائم البعث في موضع واحد: `tools/excluded.py`.
+- إكمال محاضرة موجزة: `deep()` في `tools/lessons/deep.py`، ولا يُكتب عدد في مثال دون `chk` ولا شفرة دون `code`.

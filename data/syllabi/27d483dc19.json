@@ -534,7 +534,11 @@
 "t": "Temperature effect of the resistance",
 "k": "theoretical",
 "id": "dbd42dbc3add",
-"x": "edf0ec88bbca"
+"x": "edf0ec88bbca",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "1",

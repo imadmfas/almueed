@@ -311,7 +311,12 @@
 "t": "Coordinate method (Direct distance method, Absolute coordinate, Relative coordinate, Polar coordinate)",
 "k": "theoretical",
 "id": "62f63998820b",
-"x": "b9a44c6efac5"
+"x": "b9a44c6efac5",
+"L": [
+"engineering-drawing-autocad",
+2
+],
+"m": "auto"
 },
 {
 "w": "2",
@@ -978,7 +983,12 @@
 "t": "Balanced Three-Phase Loads (Star and Delta)",
 "k": "practical",
 "id": "1251cda0d9df",
-"x": "235af52df79f"
+"x": "235af52df79f",
+"L": [
+"elec-circuits-ac",
+7
+],
+"m": "auto"
 },
 {
 "w": "9",
@@ -996,7 +1006,12 @@
 "t": "Unbalanced Three-Phase Loads and Neutral Current",
 "k": "practical",
 "id": "7c965be52dae",
-"x": "3c8ff72cf35c"
+"x": "3c8ff72cf35c",
+"L": [
+"elec-circuits-ac",
+7
+],
+"m": "auto"
 },
 {
 "w": "10",
@@ -1360,7 +1375,12 @@
 "t": "Vectors: rectangular components, unit vectors, position vectors, dot product and cross product",
 "k": "theoretical",
 "id": "ba7379b13fdd",
-"x": "960848839c87"
+"x": "960848839c87",
+"L": [
+"engineering-mechanics",
+5
+],
+"m": "auto"
 },
 {
 "w": "3",
@@ -1392,7 +1412,12 @@
 "t": "Free-body diagrams; types of supports and their reactions; equilibrium of rigid bodies in 2D",
 "k": "theoretical",
 "id": "c772de7ed152",
-"x": "70bfbe23ce8e"
+"x": "70bfbe23ce8e",
+"L": [
+"engineering-mechanics",
+3
+],
+"m": "auto"
 },
 {
 "w": "8",

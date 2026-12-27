@@ -7,7 +7,7 @@
  "lectures": [
   {
    "title": "المتجهات: التعريف والعمليات",
-   "html": "<p>المتجه كمية لها مقدار واتجاه، ويكتب مجموعة مرتبة <span class='m'>v = (v₁, v₂, v₃)</span> أو مصفوفة عمود، أو بدلالة متجهات الوحدة <span class='m'>v = v₁i + v₂j + v₃k</span>.</p> <ul> <li><b>المقدار:</b> <span class='m'>|v| = √(v₁² + v₂² + v₃²)</span>.</li> <li><b>متجه الوحدة:</b> <span class='m'>u = v/|v|</span>، مقداره 1 واتجاهه اتجاه ⁦v⁩.</li> <li><b>المتجه الصفري:</b> كل مركباته صفر. <b>والسالب:</b> <span class='m'>−v</span> بالمقدار نفسه وعكس الاتجاه.</li> <li><b>الجمع والطرح:</b> مركبة بمركبة. <b>الضرب في عدد:</b> يضرب كل مركبة.</li> </ul> <div class='ex'>إذا كان <span class='m'>v = (3, 4, 0)</span> فإن <span class='m'>|v| = 5</span> ومتجه الوحدة <span class='m'>(0.6, 0.8, 0)</span>.</div>",
+   "html": "<p>المتجه كمية لها مقدار واتجاه، ويكتب مجموعة مرتبة <span class='m'>v = (v₁, v₂, v₃)</span> أو مصفوفة عمود، أو بدلالة متجهات الوحدة <span class='m'>v = v₁i + v₂j + v₃k</span>.</p> <ul> <li><b>المقدار:</b> <span class='m'>|v| = √(v₁² + v₂² + v₃²)</span>.</li> <li><b>متجه الوحدة:</b> <span class='m'>u = v/|v|</span>، مقداره 1 واتجاهه اتجاه ⁦v⁩.</li> <li><b>المتجه الصفري:</b> كل مركباته صفر. <b>والسالب:</b> <span class='m'>−v</span> بالمقدار نفسه وعكس الاتجاه.</li> <li><b>الجمع والطرح:</b> مركبة بمركبة. <b>الضرب في عدد:</b> يضرب كل مركبة.</li> </ul> <div class='ex'>إذا كان <span class='m'>v = (3, 4, 0)</span> فإن <span class='m'>|v| = 5</span> ومتجه الوحدة <span class='m'>(0.6, 0.8, 0)</span>.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المتجه سهم: طوله المقدار ورأسه الاتجاه. وجمع سهمين أن تبدأ الثاني من حيث انتهى الأول.</p><h4>مثال محلول</h4><div class='ex'><p>a = (2، ⁦−1⁩، 2) وb = (1، 3، 0). المجموع (3، 2، 2)، و2a − b = (3، ⁦−5⁩، 4). مقدار ⁦a⁩ يساوي ⁦√9 = 3⁩، ومتجه وحدته (2/3، ⁦−1/3⁩، 2/3). والمسافة بين طرفيهما |a − b| = |(1، ⁦−4⁩، 2)| = √21 ≈ 4.58.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Vector⁩</bdi>: متجه، <bdi class='ltr'>⁦Scalar⁩</bdi>: كمية قياسية، <bdi class='ltr'>⁦Magnitude⁩</bdi>: مقدار، <bdi class='ltr'>⁦Unit vector⁩</bdi>: متجه وحدة، <bdi class='ltr'>⁦Component⁩</bdi>: مركبة.</p><h4>أخطاء شائعة</h4><ul><li>جمع المقادير مكان جمع المتجهات.</li><li>نسيان تربيع الإشارة السالبة: ⁦(−1)² = 1⁩.</li><li>جمع متجهين مختلفي البعد.</li></ul><h4>الخلاصة</h4><p>كل عملية تجري على المركبات، والمقدار بفيثاغورس.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-3/pages/2-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 3, ch. 2⁩</bdi></a>؛ <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "مقدار المتجه (2, −1, 2):",
@@ -30,12 +30,34 @@
      ],
      "answer": 0,
      "why": "(1, 2 + 2, 3 − 2)."
+    },
+    {
+     "q": "ما متجه الوحدة باتجاه (3، 4)؟",
+     "options": [
+      "(3، 4)",
+      "(0.6، 0.8)",
+      "(1، 1)",
+      "(0.75، 1)"
+     ],
+     "answer": 1,
+     "why": "نقسم على 5."
+    },
+    {
+     "q": "إذا كان ⁦|v| = 6⁩ فما ⁦|−2v|⁩؟",
+     "options": [
+      "−12",
+      "6",
+      "12",
+      "3"
+     ],
+     "answer": 2,
+     "why": "المقدار لا يكون سالبًا."
     }
    ]
   },
   {
    "title": "الضرب النقطي والاتجاهي والتعامد",
-   "html": "<h4>الضرب النقطي ⁦(Dot) —⁩ ناتجه عدد</h4> <div class='eq'>a · b = a₁b₁ + a₂b₂ + a₃b₃ = |a||b| cos θ</div> <p>إذا كان <span class='m'>a · b = 0</span> فالمتجهان متعامدان ⁦(Orthogonal)⁩. وإذا كانا متعامدين وكل منهما متجه وحدة فهما متعامدان ومنتظمان ⁦(Orthonormal)⁩، مثل <span class='m'>i, j, k</span>.</p> <h4>الضرب الاتجاهي ⁦(Cross) —⁩ ناتجه متجه</h4> <div class='eq'>a × b = (a₂b₃ − a₃b₂, a₃b₁ − a₁b₃, a₁b₂ − a₂b₁)</div> <p>ناتجه عمودي على المتجهين، ومقداره <span class='m'>|a||b| sin θ</span> وهو مساحة متوازي الأضلاع المنشأ عليهما. وهو غير إبدالي: <span class='m'>a × b = −(b × a)</span>.</p> <div class='ex'><span class='m'>i × j = k</span>، <span class='m'>j × k = i</span>، <span class='m'>k × i = j</span>.</div>",
+   "html": "<h4>الضرب النقطي ⁦(Dot) —⁩ ناتجه عدد</h4> <div class='eq'>a · b = a₁b₁ + a₂b₂ + a₃b₃ = |a||b| cos θ</div> <p>إذا كان <span class='m'>a · b = 0</span> فالمتجهان متعامدان ⁦(Orthogonal)⁩. وإذا كانا متعامدين وكل منهما متجه وحدة فهما متعامدان ومنتظمان ⁦(Orthonormal)⁩، مثل <span class='m'>i, j, k</span>.</p> <h4>الضرب الاتجاهي ⁦(Cross) —⁩ ناتجه متجه</h4> <div class='eq'>a × b = (a₂b₃ − a₃b₂, a₃b₁ − a₁b₃, a₁b₂ − a₂b₁)</div> <p>ناتجه عمودي على المتجهين، ومقداره <span class='m'>|a||b| sin θ</span> وهو مساحة متوازي الأضلاع المنشأ عليهما. وهو غير إبدالي: <span class='m'>a × b = −(b × a)</span>.</p> <div class='ex'><span class='m'>i × j = k</span>، <span class='m'>j × k = i</span>، <span class='m'>k × i = j</span>.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>النقطي يقيس كم يسير متجه في اتجاه آخر. والاتجاهي يعطي سهمًا عموديًّا عليهما وطوله مساحة متوازي الأضلاع.</p><h4>مثال محلول</h4><div class='ex'><p>a = (1، 2، 3) وb = (4، 0، −1).</p><ol><li>النقطي ⁦4 + 0 − 3 = 1⁩، والزاوية ⁦cos⁻¹(1/√(14 × 17)) = 86.3°⁩.</li><li>الاتجاهي (2·(−1) − 3·0، ⁦3·4 − 1·(−1)⁩، ⁦1·0 − 2·4) = (−2⁩، 13، −8).</li><li>التحقق: ⁦(−2) + 26 − 24 = 0⁩، فهو عمودي على ⁦a⁩.</li><li>مساحة المثلث نصف ⁦√237 = 7.70⁩.</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Dot product⁩</bdi>: ضرب نقطي، <bdi class='ltr'>⁦Cross product⁩</bdi>: ضرب اتجاهي، <bdi class='ltr'>⁦Orthogonal⁩</bdi>: متعامد، <bdi class='ltr'>⁦Projection⁩</bdi>: إسقاط، <bdi class='ltr'>⁦Orthonormal⁩</bdi>: متعامد معياري.</p><h4>أخطاء شائعة</h4><ul><li>نسيان الإشارة السالبة للمركبة الوسطى عند فك المحدد.</li><li>الظن أن ⁦a × b = b × a⁩؛ الإشارة تنعكس.</li><li>الخلط بين ناتج عددي وناتج متجهي.</li></ul><h4>الخلاصة</h4><p>النقطي للزوايا والشغل، والاتجاهي للعزوم والمساحات.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/calculus-volume-3/pages/2-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, Calculus Volume 3, ch. 2⁩</bdi></a>؛ <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>.</p>",
    "questions": [
     {
      "q": "حاصل (1, 2, 3)·(4, −2, 0):",
@@ -58,12 +80,34 @@
      ],
      "answer": 1,
      "why": "عكس ⁦i × j⁩."
+    },
+    {
+     "q": "ما قيمة ⁦k⁩ ليتعامد (2، ⁦k⁩، 1) و(3، ⁦−1⁩، 4)؟",
+     "options": [
+      "−10",
+      "2",
+      "0",
+      "10"
+     ],
+     "answer": 3,
+     "why": "6 − k + 4 = 0."
+    },
+    {
+     "q": "ما ⁦i × j⁩؟",
+     "options": [
+      "k",
+      "0",
+      "−k",
+      "1"
+     ],
+     "answer": 0,
+     "why": "قاعدة اليد اليمنى."
     }
    ]
   },
   {
    "title": "المصفوفات: الأنواع والعمليات",
-   "html": "<p>المصفوفة ترتيب مستطيل من الأعداد بـ ⁦m⁩ صف و⁦n⁩ عمود.</p> <ul><li><b>المربعة:</b> ⁦m = n⁩. <b>القطرية:</b> كل العناصر خارج القطر الرئيس صفر. <b>الوحدة ⁦I⁩:</b> قطرية وعناصر قطرها 1.</li> <li><b>المثلثية العليا:</b> ما تحت القطر صفر، و<b>السفلى:</b> ما فوقه صفر.</li> <li><b>المدورة ⁦(Transpose) Aᵀ⁩:</b> نبدل الصفوف بالأعمدة. <b>المتناظرة:</b> <span class='m'>Aᵀ = A</span>.</li></ul> <h4>العمليات</h4> <ul><li>الجمع والطرح لمصفوفتين بالبعدين نفسيهما عنصرًا بعنصر.</li> <li>الضرب: <span class='m'>A<sub>m×n</sub> · B<sub>n×p</sub> = C<sub>m×p</sub></span>، والعنصر <span class='m'>c<sub>ij</sub></span> = حاصل الضرب النقطي للصف ⁦i⁩ من ⁦A⁩ في العمود ⁦j⁩ من ⁦B⁩.</li> <li>الضرب غير إبدالي غالبًا: <span class='m'>AB ≠ BA</span>.</li></ul>",
+   "html": "<p>المصفوفة ترتيب مستطيل من الأعداد بـ ⁦m⁩ صف و⁦n⁩ عمود.</p> <ul><li><b>المربعة:</b> ⁦m = n⁩. <b>القطرية:</b> كل العناصر خارج القطر الرئيس صفر. <b>الوحدة ⁦I⁩:</b> قطرية وعناصر قطرها 1.</li> <li><b>المثلثية العليا:</b> ما تحت القطر صفر، و<b>السفلى:</b> ما فوقه صفر.</li> <li><b>المدورة ⁦(Transpose) Aᵀ⁩:</b> نبدل الصفوف بالأعمدة. <b>المتناظرة:</b> <span class='m'>Aᵀ = A</span>.</li></ul> <h4>العمليات</h4> <ul><li>الجمع والطرح لمصفوفتين بالبعدين نفسيهما عنصرًا بعنصر.</li> <li>الضرب: <span class='m'>A<sub>m×n</sub> · B<sub>n×p</sub> = C<sub>m×p</sub></span>، والعنصر <span class='m'>c<sub>ij</sub></span> = حاصل الضرب النقطي للصف ⁦i⁩ من ⁦A⁩ في العمود ⁦j⁩ من ⁦B⁩.</li> <li>الضرب غير إبدالي غالبًا: <span class='m'>AB ≠ BA</span>.</li></ul><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المصفوفة جدول أعداد يعمل كآلة. وضرب مصفوفتين تركيب آلتين، ولهذا يهم الترتيب: لبس الجورب ثم الحذاء لا يساوي العكس.</p><h4>مثال محلول</h4><div class='ex'><p>⁦A = [1 2⁩؛ 3 4] و⁦B = [0 1⁩؛ ⁦5 −1]⁩.</p><p>⁦AB⁩: الصف الأول (1·0 + 2·5، ⁦1·1 + 2·(−1)) = (10⁩، −1)، والثاني (20، −1). و⁦BA = [3 4⁩؛ 2 6]. الناتجان مختلفان.</p><p>وتحقق: ⁦(AB)ᵀ = BᵀAᵀ⁩.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Matrix⁩</bdi>: مصفوفة، <bdi class='ltr'>⁦Transpose⁩</bdi>: منقولة، <bdi class='ltr'>⁦Identity matrix⁩</bdi>: مصفوفة الوحدة، <bdi class='ltr'>⁦Symmetric⁩</bdi>: متناظرة، <bdi class='ltr'>⁦Conformable⁩</bdi>: قابلة للضرب.</p><h4>أخطاء شائعة</h4><ul><li>ضرب العناصر المتقابلة.</li><li>ضرب مصفوفتين أعمدة الأولى لا تساوي صفوف الثانية.</li><li>استنتاج ⁦A = 0⁩ أو ⁦B = 0⁩ من ⁦AB = 0⁩.</li></ul><h4>الخلاصة</h4><p>صف في عمود، والأبعاد ⁦(m×n)(n×p)⁩ تعطي ⁦m×p⁩.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "إذا كانت ⁦A⁩ من الرتبة 2×3 و⁦B⁩ من الرتبة 3×4 فرتبة ⁦AB⁩:",
@@ -86,12 +130,34 @@
      ],
      "answer": 1,
      "why": "تساوي مدورتها."
+    },
+    {
+     "q": "ما أبعاد حاصل ضرب ⁦2×3⁩ في ⁦3×5⁩؟",
+     "options": [
+      "3×3",
+      "2×5",
+      "5×2",
+      "لا يصح"
+     ],
+     "answer": 1,
+     "why": "البعدان الداخليان متساويان ويختفيان."
+    },
+    {
+     "q": "أي خاصية لا تصح للمصفوفات عمومًا؟",
+     "options": [
+      "A(BC) = (AB)C",
+      "A(B + C) = AB + AC",
+      "AB = BA",
+      "A + B = B + A"
+     ],
+     "answer": 2,
+     "why": "الضرب غير تبديلي."
     }
    ]
   },
   {
    "title": "المحدد والمعكوس",
-   "html": "<h4>المحدد</h4> <div class='eq'>|a b; c d| = ad − bc</div> <p>وللمصفوفة 3×3 نفك على صف أو عمود باستعمال المرافقات ⁦(Cofactors)⁩ مع إشارات <span class='m'>(−1)<sup>i+j</sup></span>، أو بقاعدة ساروس.</p> <h4>المعكوس</h4> <p>توجد <span class='m'>A⁻¹</span> فقط إذا كان <span class='m'>det A ≠ 0</span> (مصفوفة غير منفردة)، وتحقق <span class='m'>AA⁻¹ = I</span>.</p> <div class='eq'>A⁻¹ = (1/det A) · adj(A) &nbsp;&nbsp;&nbsp; وللمصفوفة 2×2: A⁻¹ = (1/(ad − bc)) [d −b; −c a]</div> <div class='ex'>إذا كانت <span class='m'>A = [2 1; 5 3]</span> فإن <span class='m'>det A = 1</span> و<span class='m'>A⁻¹ = [3 −1; −5 2]</span>.</div>",
+   "html": "<h4>المحدد</h4> <div class='eq'>|a b; c d| = ad − bc</div> <p>وللمصفوفة 3×3 نفك على صف أو عمود باستعمال المرافقات ⁦(Cofactors)⁩ مع إشارات <span class='m'>(−1)<sup>i+j</sup></span>، أو بقاعدة ساروس.</p> <h4>المعكوس</h4> <p>توجد <span class='m'>A⁻¹</span> فقط إذا كان <span class='m'>det A ≠ 0</span> (مصفوفة غير منفردة)، وتحقق <span class='m'>AA⁻¹ = I</span>.</p> <div class='eq'>A⁻¹ = (1/det A) · adj(A) &nbsp;&nbsp;&nbsp; وللمصفوفة 2×2: A⁻¹ = (1/(ad − bc)) [d −b; −c a]</div> <div class='ex'>إذا كانت <span class='m'>A = [2 1; 5 3]</span> فإن <span class='m'>det A = 1</span> و<span class='m'>A⁻¹ = [3 −1; −5 2]</span>.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المحدد عدد يخبرك كم تكبر الآلة المساحات. فإذا كان صفرًا فقد سحقت المستوى على خط، ولا يمكن الرجوع، أي لا معكوس.</p><h4>مثال محلول</h4><div class='ex'><p>محدد [2 0 1؛ 1 3 2؛ 0 1 1] بالفك على الصف الأول: ⁦2(3 − 2) − 0 + 1(1 − 0) = 3⁩.</p><p>معكوس [4 7؛ 2 6]: المحدد 10، والمعكوس ⁦(1/10)[6 −7⁩؛ ⁦−2 4]⁩. التحقق: ⁦4 × 0.6 + 7 × (−0.2) = 1⁩.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Determinant⁩</bdi>: محدد، <bdi class='ltr'>⁦Inverse⁩</bdi>: معكوس، <bdi class='ltr'>⁦Cofactor⁩</bdi>: مرافق، <bdi class='ltr'>⁦Adjoint⁩</bdi>: مصفوفة المرافقات المنقولة، <bdi class='ltr'>⁦Singular matrix⁩</bdi>: مصفوفة شاذة.</p><h4>أخطاء شائعة</h4><ul><li>تطبيق قاعدة ساروس على ⁦4×4⁩.</li><li>كتابة ⁦det(A + B) = det A + det B⁩.</li><li>كتابة ⁦det(2A) = 2 det A⁩ لمصفوفة ⁦3×3⁩؛ الصواب ⁦8 det A⁩.</li></ul><h4>الخلاصة</h4><p>المحدد غير الصفري شرط المعكوس، و⁦det(AB) = det A · det B⁩.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "محدد [4 2; 3 1]:",
@@ -114,12 +180,34 @@
      ],
      "answer": 1,
      "why": "مصفوفة منفردة."
+    },
+    {
+     "q": "إذا كان ⁦det A = 4⁩ فما ⁦det A⁻¹⁩؟",
+     "options": [
+      "−4",
+      "4",
+      "16",
+      "1/4"
+     ],
+     "answer": 3,
+     "why": "حاصل الضرب محدد الوحدة، أي 1."
+    },
+    {
+     "q": "ما قيمة ⁦k⁩ التي تجعل ⁦[k 2⁩؛ 8 4] شاذة؟",
+     "options": [
+      "4",
+      "2",
+      "16",
+      "0"
+     ],
+     "answer": 0,
+     "why": "4k − 16 = 0."
     }
    ]
   },
   {
    "title": "أنظمة المعادلات الخطية والصيغة المصفوفية",
-   "html": "<p>نظام المعادلات الخطية يكتب بالصيغة <span class='m'>AX = B</span>، حيث ⁦A⁩ مصفوفة المعاملات و⁦X⁩ متجه المجاهيل و⁦B⁩ متجه الثوابت. والمصفوفة الموسعة <span class='m'>[A | B]</span>.</p> <h4>أنواع الحل</h4> <ul><li>حل وحيد: إذا كانت <span class='m'>rank A = rank [A|B] = n</span> (عدد المجاهيل).</li><li>عدد لا نهائي من الحلول: إذا تساوت الرتبتان وكانتا أقل من ⁦n⁩.</li><li>لا حل: إذا كانت <span class='m'>rank A &lt; rank [A|B]</span>.</li></ul> <h4>العمليات الصفية الأولية</h4> <ol><li>تبديل صفين.</li><li>ضرب صف في عدد غير صفري.</li><li>إضافة مضاعف صف إلى صف آخر.</li></ol> <p>نحول المصفوفة إلى <b>الصيغة الدرجية</b> (مثلثية: تحت كل عنصر قائد أصفار)، أو <b>الدرجية المختزلة</b> (كل عنصر قائد 1 وما فوقه وتحته أصفار). و<b>الرتبة</b> عدد الصفوف غير الصفرية في الصيغة الدرجية.</p>",
+   "html": "<p>نظام المعادلات الخطية يكتب بالصيغة <span class='m'>AX = B</span>، حيث ⁦A⁩ مصفوفة المعاملات و⁦X⁩ متجه المجاهيل و⁦B⁩ متجه الثوابت. والمصفوفة الموسعة <span class='m'>[A | B]</span>.</p> <h4>أنواع الحل</h4> <ul><li>حل وحيد: إذا كانت <span class='m'>rank A = rank [A|B] = n</span> (عدد المجاهيل).</li><li>عدد لا نهائي من الحلول: إذا تساوت الرتبتان وكانتا أقل من ⁦n⁩.</li><li>لا حل: إذا كانت <span class='m'>rank A &lt; rank [A|B]</span>.</li></ul> <h4>العمليات الصفية الأولية</h4> <ol><li>تبديل صفين.</li><li>ضرب صف في عدد غير صفري.</li><li>إضافة مضاعف صف إلى صف آخر.</li></ol> <p>نحول المصفوفة إلى <b>الصيغة الدرجية</b> (مثلثية: تحت كل عنصر قائد أصفار)، أو <b>الدرجية المختزلة</b> (كل عنصر قائد 1 وما فوقه وتحته أصفار). و<b>الرتبة</b> عدد الصفوف غير الصفرية في الصيغة الدرجية.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>كل معادلة خط، والحل نقطة تقاطع الخطوط: إما نقطة واحدة، أو لا تقاطع لأنها متوازية، أو خط واحد مكرر بحلول لا نهائية.</p><h4>مثال محلول</h4><div class='ex'><p>ادرس ⁦x + 2y = 3⁩ مع ⁦2x + ky = m⁩.</p><ul><li>⁦k ≠ 4⁩: حل وحيد.</li><li>⁦k = 4⁩ و⁦m ≠ 6⁩: لا حل، فالمستقيمان متوازيان.</li><li>⁦k = 4⁩ و⁦m = 6⁩: حلول لا نهائية.</li></ul></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦System of equations⁩</bdi>: نظام معادلات، <bdi class='ltr'>⁦Augmented matrix⁩</bdi>: مصفوفة موسعة، <bdi class='ltr'>⁦Rank⁩</bdi>: رتبة، <bdi class='ltr'>⁦Consistent⁩</bdi>: متسق، <bdi class='ltr'>⁦Homogeneous⁩</bdi>: متجانس، <bdi class='ltr'>⁦Free variable⁩</bdi>: متغير حر.</p><h4>أخطاء شائعة</h4><ul><li>الظن أن محددًا صفريًّا يعني لا حل دائمًا؛ قد تكون الحلول لا نهائية.</li><li>الظن أن النظام المتجانس قد يكون بلا حل؛ الصفر حل له دائمًا.</li></ul><h4>الخلاصة</h4><p>قارن رتبة المعاملات برتبة الموسعة وبعدد المجاهيل.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "رتبة المصفوفة [1 2; 2 4]:",
@@ -142,12 +230,34 @@
      ],
      "answer": 2,
      "why": "غير متسق."
+    },
+    {
+     "q": "نظام فيه 4 مجاهيل، ورتبته ورتبة الموسعة 3. كم متغيرًا حرًّا؟",
+     "options": [
+      "0",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "why": "4 − 3."
+    },
+    {
+     "q": "متى يكون للمتجانس حل غير الصفر في نظام مربع؟",
+     "options": [
+      "دائمًا",
+      "إذا كان المحدد 1",
+      "إذا كان المحدد صفرًا",
+      "أبدًا"
+     ],
+     "answer": 2,
+     "why": "الأعمدة مرتبطة خطيًّا."
     }
    ]
   },
   {
    "title": "حذف غاوس وغاوس-جوردان والحل بالمعكوس",
-   "html": "<h4>حذف غاوس</h4><p>نحول المصفوفة الموسعة إلى صيغة درجية، ثم نحل بالتعويض الخلفي من آخر معادلة.</p> <h4>غاوس-جوردان</h4><p>نكمل حتى الصيغة الدرجية المختزلة فيظهر الحل مباشرة في العمود الأخير.</p> <div class='ex'><b>مثال:</b> <span class='m'>x + y = 3</span>، <span class='m'>2x − y = 0</span>.<br> <span class='m'>[1 1 | 3; 2 −1 | 0]</span> ← <span class='m'>R₂ − 2R₁</span> ← <span class='m'>[1 1 | 3; 0 −3 | −6]</span> ⇒ <span class='m'>y = 2</span> ثم <span class='m'>x = 1</span>.</div> <h4>الحل بالمعكوس</h4><div class='eq'>X = A⁻¹ B</div> <p>ولإيجاد المعكوس بغاوس-جوردان نختزل <span class='m'>[A | I]</span> حتى تصبح <span class='m'>[I | A⁻¹]</span>.</p>",
+   "html": "<h4>حذف غاوس</h4><p>نحول المصفوفة الموسعة إلى صيغة درجية، ثم نحل بالتعويض الخلفي من آخر معادلة.</p> <h4>غاوس-جوردان</h4><p>نكمل حتى الصيغة الدرجية المختزلة فيظهر الحل مباشرة في العمود الأخير.</p> <div class='ex'><b>مثال:</b> <span class='m'>x + y = 3</span>، <span class='m'>2x − y = 0</span>.<br> <span class='m'>[1 1 | 3; 2 −1 | 0]</span> ← <span class='m'>R₂ − 2R₁</span> ← <span class='m'>[1 1 | 3; 0 −3 | −6]</span> ⇒ <span class='m'>y = 2</span> ثم <span class='m'>x = 1</span>.</div> <h4>الحل بالمعكوس</h4><div class='eq'>X = A⁻¹ B</div> <p>ولإيجاد المعكوس بغاوس-جوردان نختزل <span class='m'>[A | I]</span> حتى تصبح <span class='m'>[I | A⁻¹]</span>.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>نحذف المجاهيل بترتيب حتى تبقى معادلة بمجهول واحد، ثم نرجع صاعدين. وهذه هي الطريقة التي يستعملها الحاسوب.</p><h4>مثال محلول</h4><div class='ex'><p>⁦x + y + z = 6⁩، و⁦2x + 3y + z = 11⁩، و⁦x − y + 2z = 5⁩.</p><ol><li>الصف 2 ناقص ضعف الأول: ⁦y − z = −1⁩.</li><li>الصف 3 ناقص الأول: ⁦−2y + z = −1⁩.</li><li>الصف 3 زائد ضعف الثاني: ⁦−z = −3⁩، فتكون ⁦z = 3⁩.</li><li>⁦y = 2⁩ و⁦x = 1⁩.</li></ol><p>التحقق في الأصل: ⁦1 + 2 + 3 = 6⁩، و⁦2 + 6 + 3 = 11⁩، و⁦1 − 2 + 6 = 5⁩.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Gaussian elimination⁩</bdi>: حذف غاوس، <bdi class='ltr'>⁦Pivot⁩</bdi>: عنصر محوري، <bdi class='ltr'>⁦Row echelon form⁩</bdi>: صيغة درجية، <bdi class='ltr'>⁦Back substitution⁩</bdi>: تعويض خلفي، <bdi class='ltr'>⁦Row operation⁩</bdi>: عملية صفية.</p><h4>أخطاء شائعة</h4><ul><li>نسيان تطبيق العملية على عمود الثوابت.</li><li>القسمة على محور صفري؛ بدّل الصفوف.</li><li>عدم التحقق في المعادلات الأصلية.</li></ul><h4>الخلاصة</h4><p>ثلاث عمليات صفية: تبديل، وضرب في عدد غير صفري، وإضافة مضاعف صف.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "في طريقة غاوس-جوردان نصل بالمصفوفة إلى:",
@@ -159,12 +269,34 @@
      ],
      "answer": 1,
      "why": "عناصر قائدة 1 وأصفار فوقها وتحتها."
+    },
+    {
+     "q": "ظهر الصف (0 0 0 | 5). ما معناه؟",
+     "options": [
+      "حلول لا نهائية",
+      "z = 5",
+      "حل وحيد",
+      "لا حل"
+     ],
+     "answer": 3,
+     "why": "⁦0 = 5⁩ تناقض."
+    },
+    {
+     "q": "كيف نجد ⁦A⁻¹⁩ بغاوس-جوردان؟",
+     "options": [
+      "نختزل ⁦[A | I]⁩ حتى ⁦[I | A⁻¹]⁩",
+      "نقلب عناصر ⁦A⁩",
+      "نحسب ⁦det A⁩ وحده",
+      "نضرب ⁦A⁩ في نفسها"
+     ],
+     "answer": 0,
+     "why": "العمليات نفسها تحول الوحدة إلى المعكوس."
     }
    ]
   },
   {
    "title": "قاعدة كرامر",
-   "html": "<p>لنظام مربع <span class='m'>AX = B</span> محدده غير صفري:</p> <div class='eq'>x<sub>i</sub> = det A<sub>i</sub> / det A</div> <p>حيث <span class='m'>A<sub>i</sub></span> المصفوفة ⁦A⁩ بعد استبدال العمود ⁦i⁩ بمتجه الثوابت ⁦B⁩.</p> <div class='ex'><span class='m'>2x + y = 5</span>، <span class='m'>x − y = 1</span>: <span class='m'>det A = −3</span>، <span class='m'>det A<sub>x</sub> = |5 1; 1 −1| = −6</span> ⇒ <span class='m'>x = 2</span>، <span class='m'>det A<sub>y</sub> = |2 5; 1 1| = −3</span> ⇒ <span class='m'>y = 1</span>.</div> <p>تصلح للأنظمة الصغيرة، وتكلفتها الحسابية كبيرة مع الأنظمة الكبيرة.</p>",
+   "html": "<p>لنظام مربع <span class='m'>AX = B</span> محدده غير صفري:</p> <div class='eq'>x<sub>i</sub> = det A<sub>i</sub> / det A</div> <p>حيث <span class='m'>A<sub>i</sub></span> المصفوفة ⁦A⁩ بعد استبدال العمود ⁦i⁩ بمتجه الثوابت ⁦B⁩.</p> <div class='ex'><span class='m'>2x + y = 5</span>، <span class='m'>x − y = 1</span>: <span class='m'>det A = −3</span>، <span class='m'>det A<sub>x</sub> = |5 1; 1 −1| = −6</span> ⇒ <span class='m'>x = 2</span>، <span class='m'>det A<sub>y</sub> = |2 5; 1 1| = −3</span> ⇒ <span class='m'>y = 1</span>.</div> <p>تصلح للأنظمة الصغيرة، وتكلفتها الحسابية كبيرة مع الأنظمة الكبيرة.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>كرامر يعطي كل مجهول بمحددين دون حذف. أنيق مع مجهولين أو ثلاثة، وبطيء جدًّا مع الأنظمة الكبيرة.</p><h4>مثال محلول</h4><div class='ex'><p>⁦3x + 2y = 7⁩ و⁦5x − 4y = −3. det A = −12 − 10 = −22⁩. و⁦det Aₓ = 7(−4) − 2(−3) = −22⁩، فتكون ⁦x = 1⁩. و⁦det A⁩<sub>⁦y⁩</sub> ⁦= 3(−3) − 5(7) = −44⁩، فتكون ⁦y = 2⁩.</p><p>تطبيق كهربائي: معادلتا الحلقات ⁦8i₁ − 6i₂ = 12⁩ و⁦−6i₁ + 9i₂ = −6⁩: المحدد 36، و⁦i₁ = (108 − 36)/36 = 2⁩، و⁦i₂ = (−48 + 72)/36 = 0.667⁩.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Cramer's rule⁩</bdi>: قاعدة كرامر، <bdi class='ltr'>⁦Coefficient matrix⁩</bdi>: مصفوفة المعاملات، <bdi class='ltr'>⁦Column replacement⁩</bdi>: استبدال العمود، <bdi class='ltr'>⁦Unique solution⁩</bdi>: حل وحيد.</p><h4>أخطاء شائعة</h4><ul><li>استبدال صف عوضًا عن عمود.</li><li>استعمالها مع محدد صفري.</li><li>ترك المعادلات غير مرتبة المجاهيل.</li></ul><h4>الخلاصة</h4><p>العمود ⁦i⁩ يحل محله عمود الثوابت لإيجاد المجهول ⁦i⁩.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "في قاعدة كرامر، إذا كان ⁦det A = 0⁩ فإن:",
@@ -176,12 +308,34 @@
      ],
      "answer": 1,
      "why": "القسمة على صفر غير ممكنة."
+    },
+    {
+     "q": "⁦det A = 5⁩ و⁦det A₂ = −15⁩. ما المجهول الثاني؟",
+     "options": [
+      "3",
+      "−3",
+      "−1/3",
+      "−75"
+     ],
+     "answer": 1,
+     "why": "−15/5."
+    },
+    {
+     "q": "كم محددًا نحسب لنظام بثلاثة مجاهيل؟",
+     "options": [
+      "3",
+      "9",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "why": "واحد للمعاملات وثلاثة للمجاهيل."
     }
    ]
   },
   {
    "title": "الفضاءات المتجهية: التركيب الخطي والمدى والتحويلات الخطية",
-   "html": "<p><b>التركيب الخطي</b> للمتجهات <span class='m'>v₁, …, vₖ</span> هو <span class='m'>c₁v₁ + … + cₖvₖ</span>. و<b>المدى ⁦(Span)⁩</b> مجموعة كل التراكيب الخطية الممكنة.</p> <div class='ex'>مدى <span class='m'>(1, 0)</span> و<span class='m'>(0, 1)</span> هو المستوى كله ⁦R²⁩.</div> <h4>التحويل الخطي</h4> <p>الدالة <span class='m'>T</span> خطية إذا حققت: <span class='m'>T(u + v) = T(u) + T(v)</span> و<span class='m'>T(cu) = cT(u)</span>. وكل تحويل خطي بين فضاءين منتهيي البعد يمثَّل بمصفوفة: <span class='m'>T(x) = Ax</span>.</p> <div class='ex'>الدوران بزاوية θ في المستوى: <span class='m'>A = [cos θ −sin θ; sin θ cos θ]</span>.</div>",
+   "html": "<p><b>التركيب الخطي</b> للمتجهات <span class='m'>v₁, …, vₖ</span> هو <span class='m'>c₁v₁ + … + cₖvₖ</span>. و<b>المدى ⁦(Span)⁩</b> مجموعة كل التراكيب الخطية الممكنة.</p> <div class='ex'>مدى <span class='m'>(1, 0)</span> و<span class='m'>(0, 1)</span> هو المستوى كله ⁦R²⁩.</div> <h4>التحويل الخطي</h4> <p>الدالة <span class='m'>T</span> خطية إذا حققت: <span class='m'>T(u + v) = T(u) + T(v)</span> و<span class='m'>T(cu) = cT(u)</span>. وكل تحويل خطي بين فضاءين منتهيي البعد يمثَّل بمصفوفة: <span class='m'>T(x) = Ax</span>.</p> <div class='ex'>الدوران بزاوية θ في المستوى: <span class='m'>A = [cos θ −sin θ; sin θ cos θ]</span>.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>من لونين أساسيين تمزج ألوانًا كثيرة. المدى كل ما يمكن مزجه، والتحويل الخطي آلة تحافظ على المزج.</p><h4>مثال محلول</h4><div class='ex'><p>أيقع (7، 4) في مدى (1، 2) و(3، −1)؟ ⁦c₁ + 3c₂ = 7⁩ و⁦2c₁ − c₂ = 4⁩، والحل ⁦c₂ = 10/7⁩ و⁦c₁ = 19/7⁩، فنعم.</p><p>T(x، ⁦y) = (x + y⁩، 2x): مصفوفته [1 1؛ 2 0]، وأعمدتها صورتا متجهي الأساس. وT(x، ⁦y) = (x + 1⁩، y) ليست خطية لأن T(0، 0) ≠ (0، 0).</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Vector space⁩</bdi>: فضاء متجهي، <bdi class='ltr'>⁦Linear combination⁩</bdi>: تركيب خطي، <bdi class='ltr'>⁦Span⁩</bdi>: مدى، <bdi class='ltr'>⁦Linear transformation⁩</bdi>: تحويل خطي، <bdi class='ltr'>⁦Kernel⁩</bdi>: نواة، <bdi class='ltr'>⁦Subspace⁩</bdi>: فضاء جزئي.</p><h4>أخطاء شائعة</h4><ul><li>عد كل مستقيم فضاءً جزئيًّا؛ يجب أن يمر بالأصل.</li><li>نسيان اختبار ⁦T(0) = 0⁩ السريع.</li></ul><h4>الخلاصة</h4><p>الخطي يحافظ على الجمع والضرب في عدد، وأعمدة مصفوفته صور الأساس.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "أي الدوال الآتية تحويل خطي؟",
@@ -193,12 +347,34 @@
      ],
      "answer": 1,
      "why": "تحقق الجمع والضرب في عدد."
+    },
+    {
+     "q": "ما مدى (1، 2) و(2، 4)؟",
+     "options": [
+      "المستوى كله",
+      "نقطة",
+      "الفضاء",
+      "مستقيم يمر بالأصل"
+     ],
+     "answer": 3,
+     "why": "الثاني مضاعف الأول."
+    },
+    {
+     "q": "ما نواة التحويل؟",
+     "options": [
+      "المتجهات التي صورتها الصفر",
+      "مجموعة الصور",
+      "أعمدة المصفوفة",
+      "القيم الذاتية"
+     ],
+     "answer": 0,
+     "why": "وهي فضاء جزئي من المجال."
     }
    ]
   },
   {
    "title": "الاستقلال الخطي والأساس والبعد",
-   "html": "<p>المتجهات <b>مستقلة خطيًّا</b> إذا كان الحل الوحيد لـ <span class='m'>c₁v₁ + … + cₖvₖ = 0</span> هو أن تكون كل المعاملات صفرًا. وإذا وُجد حل آخر فهي <b>مرتبطة خطيًّا</b>.</p> <p>اختبار عملي: نضع المتجهات أعمدة مصفوفة؛ إذا كانت رتبتها تساوي عدد المتجهات فهي مستقلة. ولمصفوفة مربعة: مستقلة إذا كان المحدد غير صفري.</p> <h4>الأساس والبعد</h4> <p><b>الأساس</b> مجموعة مستقلة خطيًّا تولد الفضاء كله. و<b>البعد</b> عدد متجهات الأساس: بعد <span class='m'>Rⁿ</span> يساوي ⁦n⁩.</p> <p>ورتبة المصفوفة = عدد الأعمدة المستقلة = عدد الصفوف المستقلة.</p>",
+   "html": "<p>المتجهات <b>مستقلة خطيًّا</b> إذا كان الحل الوحيد لـ <span class='m'>c₁v₁ + … + cₖvₖ = 0</span> هو أن تكون كل المعاملات صفرًا. وإذا وُجد حل آخر فهي <b>مرتبطة خطيًّا</b>.</p> <p>اختبار عملي: نضع المتجهات أعمدة مصفوفة؛ إذا كانت رتبتها تساوي عدد المتجهات فهي مستقلة. ولمصفوفة مربعة: مستقلة إذا كان المحدد غير صفري.</p> <h4>الأساس والبعد</h4> <p><b>الأساس</b> مجموعة مستقلة خطيًّا تولد الفضاء كله. و<b>البعد</b> عدد متجهات الأساس: بعد <span class='m'>Rⁿ</span> يساوي ⁦n⁩.</p> <p>ورتبة المصفوفة = عدد الأعمدة المستقلة = عدد الصفوف المستقلة.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>المتجهات مستقلة إذا أضاف كل منها اتجاهًا جديدًا. والأساس أقل عدد من الاتجاهات يكفي للوصول إلى كل مكان.</p><h4>مثال محلول</h4><div class='ex'><p>أهذه مستقلة: (1، 0، 2) و(0، 1، 1) و(1، 1، 3)؟ الثالث مجموع الأولين، والمحدد صفر، فهي مرتبطة، ومداها بُعده 2.</p><p>ولو صار الثالث (1، 1، 4) لكان المحدد 1، وهي أساس للفضاء الثلاثي.</p></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Linear independence⁩</bdi>: استقلال خطي، <bdi class='ltr'>⁦Basis⁩</bdi>: أساس، <bdi class='ltr'>⁦Dimension⁩</bdi>: بعد، <bdi class='ltr'>⁦Coordinates⁩</bdi>: إحداثيات، <bdi class='ltr'>⁦Rank-nullity theorem⁩</bdi>: نظرية الرتبة والصفرية.</p><h4>أخطاء شائعة</h4><ul><li>الظن أن أربعة متجهات في الفضاء الثلاثي قد تكون مستقلة.</li><li>الظن أن كل مجموعة تولد الفضاء أساس؛ يلزم الاستقلال أيضًا.</li></ul><h4>الخلاصة</h4><p>الأساس مستقل ومولد معًا، وعدد عناصره ثابت هو البعد.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "المتجهان (1, 2) و(2, 4):",
@@ -221,12 +397,34 @@
      ],
      "answer": 2,
      "why": "أساسه ⁦i, j, k⁩."
+    },
+    {
+     "q": "مصفوفة ⁦3×5⁩ رتبتها 2. ما بعد نواتها؟",
+     "options": [
+      "1",
+      "3",
+      "2",
+      "5"
+     ],
+     "answer": 1,
+     "why": "5 − 2."
+    },
+    {
+     "q": "أي مجموعة أساس للمستوى؟",
+     "options": [
+      "(1، 1) وحده",
+      "(1، 2) و(2، 4)",
+      "(1، 0) و(1، 1)",
+      "(1، 0) و(0، 1) و(1، 1)"
+     ],
+     "answer": 2,
+     "why": "مستقلان وعددهما 2."
     }
    ]
   },
   {
    "title": "كثيرة الحدود المميزة ونظرية كيلي-هاملتون",
-   "html": "<p>كثيرة الحدود المميزة للمصفوفة المربعة ⁦A⁩:</p> <div class='eq'>p(λ) = det(A − λI)</div> <p>وجذورها القيم الذاتية. وللمصفوفة 2×2: <span class='m'>p(λ) = λ² − (tr A)λ + det A</span>، حيث <span class='m'>tr A</span> مجموع عناصر القطر.</p> <h4>نظرية كيلي-هاملتون</h4> <p>كل مصفوفة مربعة تحقق معادلتها المميزة: <span class='m'>p(A) = 0</span>.</p> <div class='ex'>إذا كان <span class='m'>A² − 5A + 6I = 0</span> فإن <span class='m'>A⁻¹ = (5I − A)/6</span>، فنحصل على المعكوس والقوى العليا دون حساب مباشر.</div>",
+   "html": "<p>كثيرة الحدود المميزة للمصفوفة المربعة ⁦A⁩:</p> <div class='eq'>p(λ) = det(A − λI)</div> <p>وجذورها القيم الذاتية. وللمصفوفة 2×2: <span class='m'>p(λ) = λ² − (tr A)λ + det A</span>، حيث <span class='m'>tr A</span> مجموع عناصر القطر.</p> <h4>نظرية كيلي-هاملتون</h4> <p>كل مصفوفة مربعة تحقق معادلتها المميزة: <span class='m'>p(A) = 0</span>.</p> <div class='ex'>إذا كان <span class='m'>A² − 5A + 6I = 0</span> فإن <span class='m'>A⁻¹ = (5I − A)/6</span>، فنحصل على المعكوس والقوى العليا دون حساب مباشر.</div><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>لكل مصفوفة معادلة خاصة بها، والعجيب أن المصفوفة نفسها تحقق معادلتها. وهذا يختصر حساب القوى والمعكوس.</p><h4>مثال محلول</h4><div class='ex'><p>⁦A = [2 1⁩؛ 1 2]: الأثر 4 والمحدد 3، و⁦p(λ) = λ² − 4λ + 3⁩.</p><ol><li>كيلي-هاملتون: ⁦A² = 4A − 3I = [5 4⁩؛ 4 5]، وهو ما يعطيه الضرب المباشر.</li><li>المعكوس: ⁦A⁻¹ = (4I − A)/3 = (1/3)[2 −1⁩؛ ⁦−1 2]⁩.</li><li>⁦A³ = 4A² − 3A = [14 13⁩؛ 13 14].</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Characteristic polynomial⁩</bdi>: كثيرة حدود مميزة، <bdi class='ltr'>⁦Trace⁩</bdi>: أثر، <bdi class='ltr'>⁦Cayley-Hamilton theorem⁩</bdi>: نظرية كيلي-هاملتون، <bdi class='ltr'>⁦Matrix power⁩</bdi>: قوة المصفوفة.</p><h4>أخطاء شائعة</h4><ul><li>تعويض الثابت دون ضربه في ⁦I⁩.</li><li>كتابة ⁦λ² + (tr A)λ + det A⁩ بإشارة خاطئة.</li></ul><h4>الخلاصة</h4><p>مجموع القيم الذاتية يساوي الأثر، وحاصل ضربها يساوي المحدد.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "كثيرة الحدود المميزة لـ [2 1; 1 2]:",
@@ -238,12 +436,34 @@
      ],
      "answer": 0,
      "why": "⁦tr = 4⁩ و⁦det = 3⁩."
+    },
+    {
+     "q": "أثر مصفوفة ⁦2×2⁩ يساوي 7 ومحددها 10. ما قيمها الذاتية؟",
+     "options": [
+      "7 و10",
+      "⁦−2⁩ و⁦−5⁩",
+      "1 و10",
+      "2 و5"
+     ],
+     "answer": 3,
+     "why": "مجموعهما 7 وضربهما 10."
+    },
+    {
+     "q": "إذا كانت ⁦A² = 5A − 6I⁩ فما ⁦A⁻¹⁩؟",
+     "options": [
+      "(5I − A)/6",
+      "(A − 5I)/6",
+      "6A",
+      "(5A − I)/6"
+     ],
+     "answer": 0,
+     "why": "نضرب في ⁦A⁻¹⁩ ونرتب."
     }
    ]
   },
   {
    "title": "القيم الذاتية والمتجهات الذاتية والتقطير",
-   "html": "<p>العدد λ قيمة ذاتية والمتجه غير الصفري ⁦v⁩ متجه ذاتي إذا تحقق:</p> <div class='eq'>A v = λ v</div> <ol><li>نحل <span class='m'>det(A − λI) = 0</span> لإيجاد القيم الذاتية.</li><li>لكل λ نحل <span class='m'>(A − λI)v = 0</span> لإيجاد المتجه الذاتي.</li></ol> <div class='ex'><span class='m'>A = [2 1; 1 2]</span>: القيم الذاتية 1 و3. لـ λ = 3: <span class='m'>v = (1, 1)</span>، ولـ λ = 1: <span class='m'>v = (1, −1)</span>.</div> <h4>التقطير</h4> <p>إذا كان للمصفوفة ⁦n×n⁩ عدد ⁦n⁩ من المتجهات الذاتية المستقلة فإن <span class='m'>A = PDP⁻¹</span>، حيث أعمدة ⁦P⁩ المتجهات الذاتية و⁦D⁩ قطرية عناصرها القيم الذاتية. فائدته حساب القوى بسهولة: <span class='m'>Aᵏ = PDᵏP⁻¹</span>.</p> <p>مجموع القيم الذاتية = أثر المصفوفة، وحاصل ضربها = المحدد.</p>",
+   "html": "<p>العدد λ قيمة ذاتية والمتجه غير الصفري ⁦v⁩ متجه ذاتي إذا تحقق:</p> <div class='eq'>A v = λ v</div> <ol><li>نحل <span class='m'>det(A − λI) = 0</span> لإيجاد القيم الذاتية.</li><li>لكل λ نحل <span class='m'>(A − λI)v = 0</span> لإيجاد المتجه الذاتي.</li></ol> <div class='ex'><span class='m'>A = [2 1; 1 2]</span>: القيم الذاتية 1 و3. لـ λ = 3: <span class='m'>v = (1, 1)</span>، ولـ λ = 1: <span class='m'>v = (1, −1)</span>.</div> <h4>التقطير</h4> <p>إذا كان للمصفوفة ⁦n×n⁩ عدد ⁦n⁩ من المتجهات الذاتية المستقلة فإن <span class='m'>A = PDP⁻¹</span>، حيث أعمدة ⁦P⁩ المتجهات الذاتية و⁦D⁩ قطرية عناصرها القيم الذاتية. فائدته حساب القوى بسهولة: <span class='m'>Aᵏ = PDᵏP⁻¹</span>.</p> <p>مجموع القيم الذاتية = أثر المصفوفة، وحاصل ضربها = المحدد.</p><hr class=\"more\"><h4>الفكرة ببساطة</h4><p>أغلب المتجهات تدور حين تمر في الآلة. والمتجه الذاتي اتجاه خاص لا يدور، يطول أو يقصر فقط، والقيمة الذاتية نسبة ذلك.</p><h4>مثال محلول</h4><div class='ex'><p>⁦A = [4 1⁩؛ ⁦2 3]: λ² − 7λ + 10 = 0⁩، والقيمتان 5 و2.</p><ol><li>⁦λ = 5: −x + y = 0⁩، والمتجه (1، 1). التحقق: A(1، ⁦1) = (5⁩، 5).</li><li>⁦λ = 2: 2x + y = 0⁩، والمتجه (1، −2). التحقق: A(1، ⁦−2) = (2⁩، −4).</li><li>⁦P = [1 1⁩؛ ⁦1 −2]⁩، و⁦P⁻¹AP⁩ قطرية عناصرها 5 و2.</li></ol></div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Eigenvalue⁩</bdi>: قيمة ذاتية، <bdi class='ltr'>⁦Eigenvector⁩</bdi>: متجه ذاتي، <bdi class='ltr'>⁦Diagonalization⁩</bdi>: تقطير، <bdi class='ltr'>⁦Algebraic multiplicity⁩</bdi>: تكرار جبري، <bdi class='ltr'>⁦Similar matrices⁩</bdi>: مصفوفتان متشابهتان.</p><h4>أخطاء شائعة</h4><ul><li>قبول المتجه الصفري متجهًا ذاتيًّا.</li><li>ترتيب أعمدة ⁦P⁩ مخالفًا لترتيب القيم في القطرية.</li><li>الظن أن كل مصفوفة تقطر؛ [1 1؛ 0 1] لا تقطر.</li></ul><h4>الخلاصة</h4><p>المحدد أولًا، ثم المتجه لكل قيمة، ثم التحقق بالضرب.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 18.06SC, Linear Algebra⁩</bdi></a>؛ <bdi class='ltr'>⁦G. Strang, Introduction to Linear Algebra⁩</bdi>.</p>",
    "questions": [
     {
      "q": "القيم الذاتية للمصفوفة المثلثية [3 5; 0 7]:",
@@ -266,6 +486,28 @@
      ],
      "answer": 1,
      "why": "حاصل ضرب القيم الذاتية."
+    },
+    {
+     "q": "ما القيم الذاتية لمصفوفة مثلثية؟",
+     "options": [
+      "عناصر الصف الأول",
+      "عناصر قطرها",
+      "أصفار",
+      "محددها وحده"
+     ],
+     "answer": 1,
+     "why": "المحدد حاصل ضرب عناصر القطر بعد طرح λ."
+    },
+    {
+     "q": "إذا كانت λ = 3 قيمة ذاتية لـ ⁦A⁩ فما المقابلة لـ ⁦A²⁩؟",
+     "options": [
+      "6",
+      "3",
+      "9",
+      "√3"
+     ],
+     "answer": 2,
+     "why": "A²v = 3Av = 9v."
     }
    ]
   }

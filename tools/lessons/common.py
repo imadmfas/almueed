@@ -3,9 +3,11 @@ OUT = pathlib.Path(__file__).resolve().parents[2] / "data" / "courses"
 
 import re
 SUB = {"Th": "ₜₕ", "N": "ₙ", "L": "ₗ", "max": "ₘₐₓ", "T": "ₜ", "s": "ₛ", "p": "ₚ", "x": "ₓ", "avg": "ₐᵥ₉", "m": "ₘ", "ph": "ₚₕ", "ref": "ref", "clk": "clk", "A": "A", "B": "B"}
+# عبارة عددية فيها عملية أو إشارة سالبة: تُعزل حتى تُقرأ من اليسار إلى اليمين
+NUM = re.compile(r"\d[^\u0600-\u06FF]*[×÷=+−*/√≈^<>≤≥][^\u0600-\u06FF]*\d|[−√]\s*\(?\d|\d[²³⁰¹⁴-⁹⁻]")
 def _iso(m):
     t = m.group(0)
-    if not re.search(r"[A-Za-z]", t) or not re.search(r"[\u0600-\u06FF]", ORIG[0]):
+    if not (re.search(r"[A-Za-z]", t) or NUM.search(t)) or not re.search(r"[\u0600-\u06FF]", ORIG[0]):
         return t
     core = t.strip().lstrip(":.").strip().rstrip(":.").strip()
     while core.count("(") > core.count(")") and core.endswith(("(", " ")): core = core[:-1].rstrip()
