@@ -1,15 +1,15 @@
 {
 "generated": "2026-12-27",
 "totals": {
-"courses": 135,
-"lectures": 1092,
-"questions": 2955,
-"words": 98255,
+"courses": 143,
+"lectures": 1181,
+"questions": 3363,
+"words": 120722,
 "brief_lectures": 913,
-"detailed_lectures": 4
+"detailed_lectures": 10
 },
 "status": {
-"auto": 135
+"auto": 143
 },
 "courses": {
 "adv-eng-math": {
@@ -55,6 +55,34 @@
 79
 ],
 "brief": 10,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
+"ai-fundamentals": {
+"status": "auto",
+"lectures": 15,
+"questions": 70,
+"words": 4327,
+"cited": 15,
+"depth": [
+337,
+293,
+292,
+320,
+269,
+301,
+292,
+285,
+303,
+263,
+283,
+269,
+259,
+269,
+292
+],
+"brief": 0,
 "issues": [],
 "field": "general",
 "sensitive": false
@@ -586,6 +614,26 @@
 "field": "general",
 "sensitive": false
 },
+"critical-thinking": {
+"status": "auto",
+"lectures": 7,
+"questions": 32,
+"words": 1550,
+"cited": 7,
+"depth": [
+208,
+211,
+221,
+224,
+232,
+239,
+215
+],
+"brief": 0,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
 "crypto-security": {
 "status": "auto",
 "lectures": 7,
@@ -602,6 +650,54 @@
 96
 ],
 "brief": 5,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
+"cyber-ethics-law": {
+"status": "auto",
+"lectures": 10,
+"questions": 46,
+"words": 2553,
+"cited": 10,
+"depth": [
+235,
+235,
+285,
+252,
+296,
+237,
+272,
+211,
+269,
+261
+],
+"brief": 0,
+"issues": [],
+"field": "law",
+"sensitive": true
+},
+"cybersecurity-fundamentals": {
+"status": "auto",
+"lectures": 12,
+"questions": 56,
+"words": 3150,
+"cited": 12,
+"depth": [
+249,
+284,
+258,
+253,
+290,
+245,
+254,
+286,
+264,
+241,
+256,
+270
+],
+"brief": 0,
 "issues": [],
 "field": "general",
 "sensitive": false
@@ -1021,19 +1117,68 @@
 "field": "general",
 "sensitive": false
 },
+"engineering-chemistry": {
+"status": "auto",
+"lectures": 11,
+"questions": 50,
+"words": 2566,
+"cited": 11,
+"depth": [
+193,
+217,
+245,
+226,
+222,
+214,
+240,
+229,
+232,
+282,
+266
+],
+"brief": 0,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
 "engineering-drawing-autocad": {
 "status": "auto",
-"lectures": 6,
-"questions": 32,
-"words": 1320,
-"cited": 0,
+"lectures": 10,
+"questions": 48,
+"words": 2243,
+"cited": 4,
 "depth": [
 201,
 240,
 211,
 221,
 217,
-230
+230,
+207,
+241,
+224,
+251
+],
+"brief": 0,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
+"engineering-dynamics": {
+"status": "auto",
+"lectures": 8,
+"questions": 37,
+"words": 1827,
+"cited": 8,
+"depth": [
+222,
+212,
+216,
+208,
+236,
+238,
+246,
+249
 ],
 "brief": 0,
 "issues": [],
@@ -1142,16 +1287,19 @@
 },
 "engineering-workshops": {
 "status": "auto",
-"lectures": 5,
-"questions": 13,
-"words": 312,
-"cited": 0,
+"lectures": 8,
+"questions": 25,
+"words": 1056,
+"cited": 3,
 "depth": [
 76,
 50,
 56,
 65,
-65
+65,
+252,
+238,
+254
 ],
 "brief": 5,
 "issues": [],
@@ -2399,12 +2547,35 @@
 "field": "general",
 "sensitive": false
 },
-"python-programming": {
+"programming-c": {
 "status": "auto",
 "lectures": 10,
-"questions": 29,
-"words": 773,
-"cited": 0,
+"questions": 48,
+"words": 2661,
+"cited": 10,
+"depth": [
+248,
+235,
+289,
+239,
+313,
+259,
+235,
+255,
+283,
+305
+],
+"brief": 0,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
+"python-programming": {
+"status": "auto",
+"lectures": 14,
+"questions": 45,
+"words": 1793,
+"cited": 4,
 "depth": [
 125,
 46,
@@ -2415,7 +2586,11 @@
 73,
 57,
 60,
-94
+94,
+273,
+218,
+278,
+251
 ],
 "brief": 9,
 "issues": [],
@@ -2702,6 +2877,24 @@
 76
 ],
 "brief": 7,
+"issues": [],
+"field": "general",
+"sensitive": false
+},
+"thermodynamics-basics": {
+"status": "auto",
+"lectures": 5,
+"questions": 25,
+"words": 1146,
+"cited": 5,
+"depth": [
+226,
+202,
+256,
+238,
+224
+],
+"brief": 0,
 "issues": [],
 "field": "general",
 "sensitive": false

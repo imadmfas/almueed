@@ -180,7 +180,9 @@ function bindFind(root) {
 }
 
 /* ---------- الصفحات ---------- */
-const courseCard = c => `<a class="card" href="#/course/${c.id}"><div class="tile-icon">${c.icon}</div><h3>${esc(c.title)}</h3><p>${cnt(c.lectures.length, ['محاضرة واحدة', 'محاضرتان', 'محاضرات', 'محاضرة'])} · ${cnt(c.quiz.length + c.lectures.reduce((n, l) => n + (l.questions ? l.questions.length : 0), 0), ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا'])}</p></a>`;
+// العدد من الفهرس data/catalog.json وحده، وهو محسوب من ملفات الشروح ويتحقق منه tools/check.py
+const courseCard = (c, tag = '') => `<a class="card" href="#/course/${c.id}"><div class="tile-icon">${c.i || '📘'}</div><h3>${esc(c.t)}</h3><p>${tag}${cnt(c.L.length, ['محاضرة واحدة', 'محاضرتان', 'محاضرات', 'محاضرة'])} · ${cnt(c.n, ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا'])}</p></a>`;
+const catCourses = async ids => { const C = await catalog(); return ids.map(i => C.courses.find(c => c.id === i)).filter(Boolean); };
 
 async function common(params) {
   const C = await catalog(), S = St(), mine = new Set((await myCourses()).flatMap(c => (c.lessons || []).map(l => l.id))); let g = params.get('g') || (mine.size ? 'mine' : 'all'), q = '';
@@ -398,31 +400,40 @@ async function collegeView(id) {
   view(`${pagenav('#/colleges', 'الكليات')}<div class="crumbs"><a href="#/colleges">الكليات</a> / ${esc(c.name)}</div><h1>${c.icon} ${esc(c.name)}</h1>
   <div class="grid">${c.departments.map(d => `<a class="card" href="#/dept/${d.id}"><h3>${esc(d.name)}</h3><p>${d.stages} مراحل دراسية</p></a>`).join('')}</div>`, 'colleges', c.name);
 }
+// الخطط الرسمية المنشورة: ما نُشر منها وما لم نجده، دون نسبة منهج إلى جامعة لم تنشره
+const planSources = P => `<section class="section"><h2>ما نشرته الجامعات لهذا القسم</h2><p class="meta">آخر بحث في مواقع الجامعات: ${new Date(P.checked).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' })}. ترتيب المواد في المراحل أدناه يجمع هذه الوثائق، وقد يختلف توزيعها في جامعتك.</p>
+  <ul class="mini">${P.plans.map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.university)}</a><small>${esc(p.department)} · ${esc(p.year)} · ${p.weekly ? `مفردات أسبوعية: ${esc(p.weekly)}` : esc(p.note)}</small></li>`).join('')}
+  ${P.none.map(([u, d]) => `<li><b>${esc(u)}</b><small>${esc(d)} · لم نجد مفردات رسمية منشورة، فلم ننسب إليها منهجًا.</small></li>`).join('')}</ul></section>`;
+function planStage(P, st) {
+  const rows = P.plans.map(p => ({ p, c: p.courses.filter(c => c[0] === st) })).filter(x => x.c.length);
+  return rows.length ? `<details class="panel"><summary>مقررات هذه المرحلة كما وردت في وثائق ${rows.length === 1 ? 'جامعة واحدة' : 'الجامعات'}</summary>${rows.map(({ p, c }) => `<h3>${esc(p.university)}</h3><ul class="mini">${c.map(x => `<li>${x[5] ? `<a href="#/course/${x[5]}"><bdi class="ltr">${esc(x[2])}</bdi></a>` : `<b><bdi class="ltr">${esc(x[2])}</bdi></b>`}<small>الفصل ${x[1]}${x[3] ? ` · <bdi class="ltr">${esc(x[3])}</bdi>` : ''}${x[4] ? ` · ${esc(x[4])} ECTS` : ''} · ${x[5] ? 'له شرح قريب في المعيد' : p.note.includes('نقلها') ? 'لم تُنقل مفرداته ولم يُشرح بعد' : 'لا شرح بعد، ولم تُنشر مفرداته الأسبوعية'}</small></li>`).join('')}</ul>`).join('')}</details>` : '';
+}
 async function deptView(id) {
   const s = await structure();
   const f = findDept(s, id); if (!f) return notFound();
   const { c, d } = f;
-  const cs = await Promise.all(s.common.map(course));
-  const own = await Promise.all((d.courses || []).map(x => course(x.id).then(cc => ({ ...x, c: cc })).catch(() => null)));
-  const unis = (d.universities || []).map(u => (s.universities || []).find(x => x.id === u)?.name).filter(Boolean);
+  const cs = await catCourses(s.common), all = await catalog();
+  const own = (d.courses || []).map(x => ({ ...x, c: all.courses.find(c => c.id === x.id) })).filter(x => x.c);
+  const plans = (await load('data/plans.json').catch(() => ({})))[id];
   let comp = null; if (d.competitive) try { comp = await competitive(id); } catch {}
   const { sp } = await dirIdx();
   const places = [d.name, ...(d.aliases || [])].map(spKey).filter((k, i, a) => a.indexOf(k) === i).flatMap(k => sp.get(k)?.places || []);
   view(`${pagenav('#/universities', 'الجامعات')}<div class="crumbs"><a href="#/universities">الجامعات</a> / <a href="#/specialties">التخصصات</a> / ${esc(d.name)}</div>
   <h1>${esc(d.name)}</h1>
-  ${unis.length ? `<p>المفردات المعتمدة: ${unis.map(u => `<span class="pill">${esc(u)}</span>`).join(' ')}</p>` : ''}
   <div class="grid">
     <a class="card" href="#/competitive/${d.id}"><div class="tile-icon">🎓</div><h3>الامتحان التنافسي للدراسات العليا</h3><p>${comp ? `${comp.items.length} إعلان رسمي بمواده ومصادره` : 'مواد الامتحان ومصادره عند صدور إعلان القسم'}</p></a>
     <a class="card" href="#/national"><div class="tile-icon">🎯</div><h3>الامتحان الوطني للكفاءة</h3><p>الحاسوب والعربية والإنكليزية.</p></a>
     <a class="card" href="#/upload?d=${d.id}"><div class="tile-icon">📤</div><h3>أرسل مفردات أو ملزمة</h3><p>للأساتذة والطلبة: ارفع الملفات المجانية لمواد القسم.</p></a>
   </div>
   ${places.length ? `<section class="section"><h2>أين يُدرَّس هذا التخصص</h2>${placesHtml(places)}</section>` : ''}
+  ${plans ? planSources(plans) : ''}
   ${await sylSection(p => [d.name, ...(d.aliases || [])].map(spKey).some(k => k === spKey(p.department) || (p.dir && k === spKey(p.dir))))}
   ${Array.from({ length: d.stages }, (_, i) => {
     const mine = own.filter(x => x && x.stage === i + 1);
     return `<section class="section"><h2>المرحلة ${ORD[i]}</h2>
-    ${mine.length ? `<div class="grid">${mine.map(x => `<a class="card" href="#/course/${x.c.id}"><div class="tile-icon">${x.c.icon || '📘'}</div><h3>${esc(x.c.title)}</h3><p>${x.semester ? `الفصل ${x.semester === 1 ? 'الأول' : 'الثاني'} · ` : ''}${x.c.lectures.length} محاضرة</p></a>`).join('')}</div>` : ''}
-    ${i === 0 ? `<h3 class="section">المواد المشتركة</h3><div class="grid">${cs.map(courseCard).join('')}</div>` : ''}
+    ${mine.length ? `<div class="grid">${mine.map(x => courseCard(x.c, x.semester ? `الفصل ${x.semester === 1 ? 'الأول' : 'الثاني'} · ` : '')).join('')}</div>` : ''}
+    ${i === 0 ? `<h3 class="section">المواد المشتركة</h3><div class="grid">${cs.map(c => courseCard(c)).join('')}</div>` : ''}
+    ${plans ? planStage(plans, i + 1, mine.map(x => x.id)) : ''}
     ${!mine.length ? `<div class="empty" style="margin-top:12px">مواد التخصص لهذه المرحلة تُضاف تباعًا. <a href="#/upload?d=${d.id}">أرسل مفردات أو ملزمة</a>.</div>` : ''}</section>`;
   }).join('')}`, 'universities', d.name);
 }
@@ -537,7 +548,7 @@ async function spView(key) {
   if (linked) { history.replaceState(null, '', '#/dept/' + linked.d.id); return deptView(linked.d.id); }
   let x = X.sp.get(key);
   if (!x) { const idx = await syllabi().catch(() => null); const pr = idx && idx.programmes.find(p => spKey(p.department) === key); if (!pr) return notFound(); x = { key, name: pr.department, places: [] }; }
-  const cs = await Promise.all(s.common.map(course));
+  const cs = await catCourses(s.common);
   const rel = relatedSp(X.sp, key);
   view(`${pagenav('#/specialties', 'التخصصات')}<div class="crumbs"><a href="#/specialties">التخصصات</a> / ${esc(x.name)}</div>
   <h1>${esc(x.name)}</h1>
@@ -548,7 +559,7 @@ async function spView(key) {
   </div>
   ${x.places.length ? `<section class="section"><h2>أين يُدرَّس</h2>${placesHtml(x.places)}</section>` : ''}
   ${await sylSection(p => spKey(p.department) === key || (p.dir && spKey(p.dir) === key))}
-  <section class="section"><h2>المرحلة الأولى: المواد المشتركة</h2><div class="grid">${cs.map(courseCard).join('')}</div>
+  <section class="section"><h2>المرحلة الأولى: المواد المشتركة</h2><div class="grid">${cs.map(c => courseCard(c)).join('')}</div>
   <div class="empty" style="margin-top:12px">مواد التخصص تُضاف تباعًا، وكذلك مواد الامتحان التنافسي للدراسات العليا.</div></section>
   ${rel.length ? `<section class="section"><h2>تخصصات قريبة</h2><div class="grid">${rel.map(spCard).join('')}</div></section>` : ''}`, 'universities', x.name);
 }

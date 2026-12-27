@@ -1,0 +1,572 @@
+{
+ "dept": "eng-cyber",
+ "checked": "2026-12-27",
+ "plans": [
+  {
+   "university": "جامعة ديالى",
+   "college": "كلية هندسة تكنولوجيا الذكاء الاصطناعي",
+   "department": "هندسة الأمن السيبراني",
+   "year": "2025-2026",
+   "url": "https://ceait.uodiyala.edu.iq/",
+   "weekly": "المرحلتان الأولى والثانية",
+   "note": "",
+   "courses": []
+  },
+  {
+   "university": "جامعة النهرين",
+   "college": "كلية هندسة المعلومات",
+   "department": "هندسة الأمن السيبراني",
+   "year": "2024-2025",
+   "url": "https://coie-nahrain.edu.iq/wp-content/uploads/2025/07/وصف_البرنامج_الاكاديمي_الامن_السيبراني_2024_2025_المرحلة_الاولى1.pdf",
+   "weekly": "",
+   "note": "نشرت الكلية قائمة مقررات المرحلة الأولى دون مفردات أسبوعية.",
+   "courses": [
+    [
+     1,
+     1,
+     "Democracy and Human Rights",
+     "URDEM",
+     "",
+     "human-rights"
+    ],
+    [
+     1,
+     1,
+     "Arabic Language 1",
+     "URARA",
+     "",
+     "arabic"
+    ],
+    [
+     1,
+     1,
+     "Computer Fundamentals",
+     "URCOM",
+     "",
+     "computer"
+    ],
+    [
+     1,
+     1,
+     "Calculus 1",
+     "CALC102",
+     "",
+     "eng-math1"
+    ],
+    [
+     1,
+     1,
+     "Physics",
+     "PHYS103",
+     "",
+     ""
+    ],
+    [
+     1,
+     1,
+     "Biology",
+     "BIOL104",
+     "",
+     ""
+    ],
+    [
+     1,
+     1,
+     "Digital Logic Design",
+     "DLDE105",
+     "",
+     "digital-logic"
+    ],
+    [
+     1,
+     2,
+     "English Language 1",
+     "URENG1",
+     "",
+     "english"
+    ],
+    [
+     1,
+     2,
+     "Calculus 2",
+     "CALC151",
+     "",
+     "eng-math1"
+    ],
+    [
+     1,
+     2,
+     "Electrical Circuit Analysis",
+     "ECAN152",
+     "",
+     "elec-fund-dc"
+    ],
+    [
+     1,
+     2,
+     "Computer Networks 1",
+     "CONE153",
+     "",
+     "computer-networks"
+    ],
+    [
+     1,
+     2,
+     "Computer Programming",
+     "COPR155",
+     "",
+     "prog-cpp-essentials"
+    ],
+    [
+     1,
+     2,
+     "Introduction to Cybersecurity Engineering",
+     "ICSE154",
+     "",
+     "cybersecurity-fundamentals"
+    ]
+   ]
+  },
+  {
+   "university": "جامعة الكرخ للعلوم",
+   "college": "كلية الهندسة",
+   "department": "هندسة الأمن السيبراني",
+   "year": "2025-2026",
+   "url": "https://kus.edu.iq/storage/32q9pTvPJvdCSXyS.pdf",
+   "weekly": "",
+   "note": "نشرت الجامعة قائمة المقررات ووصفها العام دون مفردات أسبوعية.",
+   "courses": [
+    [
+     1,
+     1,
+     "Mathematics I",
+     "KUS11001",
+     "5",
+     "eng-math1"
+    ],
+    [
+     1,
+     1,
+     "Fundamental of computer science",
+     "KUS11002",
+     "3",
+     "computer"
+    ],
+    [
+     1,
+     1,
+     "Democracy and Human Rights",
+     "KUS11003",
+     "2",
+     "human-rights"
+    ],
+    [
+     1,
+     1,
+     "Engineering Drawing",
+     "CEN11004",
+     "5",
+     "engineering-drawing-autocad"
+    ],
+    [
+     1,
+     1,
+     "Physics",
+     "CEN11005",
+     "",
+     ""
+    ],
+    [
+     1,
+     1,
+     "Biology",
+     "CYE11006",
+     "4",
+     ""
+    ],
+    [
+     1,
+     1,
+     "Digital Logic Design",
+     "CYE11007",
+     "6",
+     "digital-logic"
+    ],
+    [
+     1,
+     2,
+     "Mathematics II",
+     "CYE12008",
+     "4",
+     "eng-math2"
+    ],
+    [
+     1,
+     2,
+     "Networks Fundamentals",
+     "CYE11009",
+     "5",
+     "computer-networks"
+    ],
+    [
+     1,
+     2,
+     "Arabic Language I",
+     "KUS12010",
+     "2",
+     "arabic"
+    ],
+    [
+     1,
+     2,
+     "English Language I",
+     "KUS12011",
+     "",
+     "english"
+    ],
+    [
+     1,
+     2,
+     "Electrical Circuits Analysis",
+     "CYE12012",
+     "5",
+     "elec-fund-dc"
+    ],
+    [
+     1,
+     2,
+     "Cybersecurity Fundamentals",
+     "CYE11014",
+     "",
+     "cybersecurity-fundamentals"
+    ],
+    [
+     1,
+     2,
+     "Computer Programming",
+     "CYE11015",
+     "7",
+     "prog-cpp-essentials"
+    ],
+    [
+     2,
+     3,
+     "Crimes of Baath Regime in Iraq",
+     "KUS23016",
+     "2",
+     ""
+    ],
+    [
+     2,
+     3,
+     "Engineering Mathematics I",
+     "",
+     "4",
+     "adv-eng-math"
+    ],
+    [
+     2,
+     3,
+     "Probability and Statistics",
+     "",
+     "3",
+     "prob-stats-eng"
+    ],
+    [
+     2,
+     3,
+     "Computer Networks",
+     "",
+     "7",
+     "computer-networks"
+    ],
+    [
+     2,
+     3,
+     "Object Oriented Programming",
+     "",
+     "6",
+     "oop-cpp"
+    ],
+    [
+     2,
+     3,
+     "Digital Systems Design",
+     "",
+     "6",
+     "digital-systems"
+    ],
+    [
+     2,
+     3,
+     "English Language 2",
+     "KUS24021",
+     "",
+     "english"
+    ],
+    [
+     2,
+     4,
+     "Database Systems",
+     "",
+     "6",
+     "database-systems"
+    ],
+    [
+     2,
+     4,
+     "Engineering Mathematics II",
+     "",
+     "4",
+     ""
+    ],
+    [
+     2,
+     4,
+     "Arabic Language 2",
+     "KUS24020",
+     "2",
+     "arabic"
+    ],
+    [
+     2,
+     4,
+     "Information Theory and Coding",
+     "",
+     "2",
+     ""
+    ],
+    [
+     2,
+     4,
+     "Applications of Computer Sceince",
+     "KUS24022",
+     "3",
+     ""
+    ],
+    [
+     2,
+     4,
+     "Secure Network Protocols",
+     "",
+     "7",
+     ""
+    ],
+    [
+     2,
+     4,
+     "Web Programming",
+     "",
+     "6",
+     "web-php-mysql"
+    ],
+    [
+     3,
+     5,
+     "Principles of Management",
+     "",
+     "2",
+     "principles-management"
+    ],
+    [
+     3,
+     5,
+     "Numerical Methods",
+     "",
+     "5",
+     ""
+    ],
+    [
+     3,
+     5,
+     "Cryptography",
+     "",
+     "7",
+     "crypto-security"
+    ],
+    [
+     3,
+     5,
+     "Data Communications",
+     "",
+     "6",
+     ""
+    ],
+    [
+     3,
+     5,
+     "Computer Architecture",
+     "",
+     "4",
+     "computer-architecture"
+    ],
+    [
+     3,
+     5,
+     "Networks Programming",
+     "",
+     "6",
+     ""
+    ],
+    [
+     3,
+     6,
+     "Information Security",
+     "",
+     "6",
+     ""
+    ],
+    [
+     3,
+     6,
+     "Network Security",
+     "",
+     "7",
+     ""
+    ],
+    [
+     3,
+     6,
+     "Secure Software Design",
+     "",
+     "7",
+     ""
+    ],
+    [
+     3,
+     6,
+     "Operating Systems",
+     "",
+     "6",
+     "operating-systems"
+    ],
+    [
+     3,
+     6,
+     "Cybersecurity Law and Policy",
+     "",
+     "4",
+     "cyber-ethics-law"
+    ],
+    [
+     3,
+     6,
+     "Elective or unnamed in the source",
+     "",
+     "6",
+     ""
+    ],
+    [
+     4,
+     7,
+     "Professional Ethics",
+     "",
+     "2",
+     ""
+    ],
+    [
+     4,
+     7,
+     "Graduation Project I",
+     "",
+     "4",
+     ""
+    ],
+    [
+     4,
+     7,
+     "Digital Forensics",
+     "",
+     "7",
+     ""
+    ],
+    [
+     4,
+     7,
+     "Artificial Intelligence",
+     "",
+     "6",
+     "ai-fundamentals"
+    ],
+    [
+     4,
+     7,
+     "Security Threats and Risk Analysis",
+     "",
+     "6",
+     ""
+    ],
+    [
+     4,
+     7,
+     "Cloud Computing and Security",
+     "",
+     "5",
+     ""
+    ],
+    [
+     4,
+     8,
+     "Ethical Hacking",
+     "",
+     "6",
+     ""
+    ],
+    [
+     4,
+     8,
+     "Graduation Project II",
+     "",
+     "4",
+     ""
+    ],
+    [
+     4,
+     8,
+     "Mobile and Wireless Security",
+     "",
+     "5",
+     ""
+    ],
+    [
+     4,
+     8,
+     "Web Security",
+     "",
+     "5",
+     ""
+    ],
+    [
+     4,
+     8,
+     "Network Forensics",
+     "",
+     "5",
+     ""
+    ],
+    [
+     4,
+     8,
+     "Cyber Physical Security",
+     "",
+     "5",
+     ""
+    ]
+   ]
+  }
+ ],
+ "none": [
+  [
+   "الجامعة العراقية",
+   "هندسة الشبكات والأمن السيبراني"
+  ],
+  [
+   "جامعة بغداد",
+   "هندسة الأمن السيبراني (لا يرد القسم في دليل القبول 2026-2027)"
+  ],
+  [
+   "الجامعة المستنصرية",
+   "هندسة الأمن السيبراني (لا يرد القسم في دليل القبول 2026-2027)"
+  ]
+ ]
+}

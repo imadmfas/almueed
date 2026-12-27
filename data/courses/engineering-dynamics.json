@@ -1,0 +1,467 @@
+{
+ "id": "engineering-dynamics",
+ "title": "الميكانيك الهندسي: الديناميك",
+ "icon": "⚙️",
+ "summary": "حركة الجسيم والجسم الجاسئ: الكينماتيك، وقوانين نيوتن، والطاقة، والزخم والتصادم، والدوران، وعزم القصور، والاهتزاز، بأمثلة من الروبوتات.",
+ "kind": "syllabus",
+ "lectures": [
+  {
+   "title": "حركة الجسيم على خط مستقيم",
+   "html": "<p><b>مدخل:</b> سيارة خضراء الإشارة أمامها على بعد 40 مترًا. هل تكفي المسافة للتوقف؟ معادلة واحدة تجيب.</p><h4>فرعا الديناميك</h4><p><b>الكينماتيك</b> يصف الحركة دون قوى، و<b>الكيناتيك</b> يربطها بالقوى.</p><div class='eq'>v = ds/dt &nbsp;&nbsp; a = dv/dt &nbsp;&nbsp; a·ds = v·dv</div><h4>التعجيل الثابت</h4><div class='eq'>v = v₀ + at</div><div class='eq'>s = v₀t + ½at²</div><div class='eq'>v² = v₀² + 2as</div><p>اختر المعادلة التي لا تحوي المجهول غير المطلوب. وإن كان التعجيل متغيرًا فارجع إلى التكامل.</p> <h4>قراءة المنحنيات</h4><p>ميل منحنى الموضع هو السرعة، وميل منحنى السرعة هو التعجيل، والمساحة تحت منحنى السرعة هي الإزاحة.</p><div class='ex'><b>مثال محلول:</b> سيارة سرعتها ⁦72 km/h = 20 m/s⁩، وتباطؤها ⁦6 m/s²⁩: مسافة الكبح ⁦= 400/12 = 33.3 m⁩. وزمن رد فعل السائق ⁦1 s⁩ يضيف ⁦20 m⁩، فالمجموع ⁦53.3 m⁩. لا تكفي 40 مترًا.<br><b>تعجيل متغير:</b> ⁦s = t³ − 6t² + 9t: v = 3t² − 12t + 9 =⁩ صفر عند ⁦t = 1⁩ و3، و⁦a = 6t − 12⁩.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Kinematics⁩</bdi>: الكينماتيك، <bdi class='ltr'>⁦Kinetics⁩</bdi>: الكيناتيك، <bdi class='ltr'>⁦Displacement⁩</bdi>: الإزاحة، <bdi class='ltr'>⁦Velocity⁩</bdi>: السرعة المتجهة، <bdi class='ltr'>⁦Acceleration⁩</bdi>: التعجيل، <bdi class='ltr'>⁦Rectilinear Motion⁩</bdi>: الحركة المستقيمة.</p><h4>أخطاء شائعة</h4><ul><li>نسيان التحويل: اقسم ⁦km/h⁩ على 3.6.</li><li>استعمال معادلات التعجيل الثابت مع تعجيل متغير.</li><li>الخلط بين الإزاحة والمسافة المقطوعة عند انعكاس الاتجاه.</li></ul><h4>الخلاصة</h4><p>حدد الاتجاه الموجب، واكتب المعلوم والمجهول، ثم اختر المعادلة.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/university-physics-volume-1/pages/4-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, University Physics Volume 1⁩</bdi></a>؛ <bdi class='ltr'>⁦Beer, Johnston et al., Vector Mechanics for Engineers: Dynamics, McGraw-Hill⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "⁦108 km/h⁩ تساوي:",
+     "options": [
+      "30 m/s",
+      "38.9 m/s",
+      "10.8 m/s",
+      "300 m/s"
+     ],
+     "answer": 0,
+     "why": "108 ÷ 3.6."
+    },
+    {
+     "q": "جسم سقط من السكون ⁦2 s (g = 9.81)⁩. المسافة:",
+     "options": [
+      "9.81 m",
+      "19.62 m",
+      "39.24 m",
+      "4.9 m"
+     ],
+     "answer": 1,
+     "why": "½ × 9.81 × 4."
+    },
+    {
+     "q": "المساحة تحت منحنى السرعة–الزمن:",
+     "options": [
+      "التعجيل",
+      "الإزاحة",
+      "القوة",
+      "القدرة"
+     ],
+     "answer": 1,
+     "why": "تكامل ⁦v⁩."
+    },
+    {
+     "q": "⁦s = 2t² + 3t⁩. السرعة عند ⁦t = 4⁩:",
+     "options": [
+      "16",
+      "19",
+      "44",
+      "11"
+     ],
+     "answer": 1,
+     "why": "4t + 3."
+    }
+   ]
+  },
+  {
+   "title": "الحركة المنحنية: المقذوفات والمركبتان المماسية والعمودية",
+   "html": "<p><b>مدخل:</b> ترمي كرة إلى صديقك فترسم قوسًا. أفقيًّا لا شيء يغير سرعتها، وعموديًّا تشدها الأرض. حركتان في وقت واحد.</p><h4>المقذوف</h4><div class='eq'>x = v₀cosθ·t &nbsp;&nbsp; y = v₀sinθ·t − ½gt²</div><div class='eq'>H = v₀²sin²θ / 2g &nbsp;&nbsp; R = v₀²sin2θ / g</div><p>صيغة المدى ⁦R⁩ لسقوط على مستوى الرمي نفسه، وبإهمال مقاومة الهواء.</p> <h4>المركبتان المماسية والعمودية</h4><div class='eq'>a_t = dv/dt &nbsp;&nbsp; a_n = v²/ρ &nbsp;&nbsp; a = √(a_t² + a_n²)</div><p>المماسية تغير <b>مقدار</b> السرعة، والعمودية تغير <b>اتجاهها</b> وتشير إلى مركز الانحناء.</p><div class='ex'><b>مثال محلول:</b> ⁦v₀ = 20 m/s⁩ وθ = 30°: زمن التحليق ⁦= 2 × 20 × 0.5/9.81 = 2.04 s⁩، والارتفاع ⁦= 100/19.62 = 5.10 m⁩، والمدى ⁦= 400 × 0.866/9.81 = 35.3 m⁩.<br><b>منعطف:</b> سيارة ⁦15 m/s⁩ في منعطف نصف قطره ⁦45 m⁩ وتزيد سرعتها ⁦2 m/s²: a_n = 5⁩، و⁦a = √(25 + 4) = 5.39 m/s²⁩.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Projectile⁩</bdi>: المقذوف، <bdi class='ltr'>⁦Range⁩</bdi>: المدى، <bdi class='ltr'>⁦Tangential Acceleration⁩</bdi>: التعجيل المماسي، <bdi class='ltr'>⁦Normal Acceleration⁩</bdi>: التعجيل العمودي، <bdi class='ltr'>⁦Radius of Curvature⁩</bdi>: نصف قطر الانحناء، <bdi class='ltr'>⁦Trajectory⁩</bdi>: المسار.</p><h4>أخطاء شائعة</h4><ul><li>القول إن التعجيل صفر في قمة المسار؛ يبقى ⁦g⁩.</li><li>تطبيق صيغة المدى والهدف أعلى أو أدنى.</li><li>إهمال ⁦a_n⁩ لأن مقدار السرعة ثابت.</li></ul><h4>الخلاصة</h4><p>افصل المحورين واربطهما بالزمن. وفي المنعطف اجمع المركبتين بفيثاغورس.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/university-physics-volume-1/pages/4-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, University Physics Volume 1⁩</bdi></a>؛ <bdi class='ltr'>⁦Beer, Johnston et al., Vector Mechanics for Engineers: Dynamics, McGraw-Hill⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "زاوية أقصى مدى على أرض مستوية دون هواء:",
+     "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+     ],
+     "answer": 1,
+     "why": "sin2θ = 1."
+    },
+    {
+     "q": "⁦v = 10 m/s⁩ في دائرة نصف قطرها ⁦20 m⁩ بسرعة ثابتة. التعجيل:",
+     "options": [
+      "0",
+      "5 m/s²",
+      "0.5 m/s²",
+      "200 m/s²"
+     ],
+     "answer": 1,
+     "why": "100 ÷ 20."
+    },
+    {
+     "q": "في قمة مسار المقذوف:",
+     "options": [
+      "السرعة صفر",
+      "المركبة العمودية للسرعة صفر",
+      "التعجيل صفر",
+      "المركبة الأفقية صفر"
+     ],
+     "answer": 1,
+     "why": "وتبقى الأفقية."
+    },
+    {
+     "q": "زاويتان لهما المدى نفسه:",
+     "options": [
+      "20° و70°",
+      "20° و40°",
+      "45° و90°",
+      "10° و45°"
+     ],
+     "answer": 0,
+     "why": "مجموعهما 90°."
+    }
+   ]
+  },
+  {
+   "title": "قوانين نيوتن في الحركة: كيناتيك الجسيم",
+   "html": "<p><b>مدخل:</b> المصعد يبدأ الصعود فتشعر أنك أثقل. وزنك لم يتغير، والذي تغير دفع الأرضية لك.</p><h4>القانون الثاني</h4><div class='eq'>ΣF = m·a</div><h4>طريقة الحل</h4><ol><li>اعزل الجسم وارسم <b>مخطط الجسم الحر</b>.</li><li>ارسم بجانبه مخطط ⁦ma⁩.</li><li>اختر محورًا باتجاه الحركة.</li><li>اكتب معادلة لكل محور.</li><li>أضف علاقة الاحتكاك <span class='m'>f = μN</span> أو قيد الحبل.</li></ol> <h4>في المنعطف</h4><div class='eq'>ΣF_n = m·v²/ρ</div><p>هذه محصلة قوى حقيقية نحو المركز كالاحتكاك أو الشد، وليست قوة إضافية ترسم على المخطط.</p><div class='ex'><b>مثال محلول:</b> صندوق ⁦10 kg⁩ يُسحب أفقيًّا بقوة ⁦50 N⁩ ومعامل الاحتكاك الحركي ⁦0.2: N = 98.1⁩، و⁦f = 19.62⁩، و⁦a = 30.38/10 = 3.04 m/s²⁩.<br><b>مصعد:</b> شخص ⁦70 kg⁩ والتعجيل ⁦2 m/s²⁩ إلى الأعلى: ⁦N = 70(9.81 + 2) = 826.7 N⁩.<br><b>منعطف مستوٍ:</b> μ = 0.7 و⁦r = 50 m⁩: أقصى سرعة ⁦= √(0.7 × 9.81 × 50) = 18.5 m/s⁩.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Free-Body Diagram⁩</bdi>: مخطط الجسم الحر، <bdi class='ltr'>⁦Normal Force⁩</bdi>: القوة العمودية، <bdi class='ltr'>⁦Friction⁩</bdi>: الاحتكاك، <bdi class='ltr'>⁦Net Force⁩</bdi>: المحصلة، <bdi class='ltr'>⁦Centripetal Force⁩</bdi>: القوة المركزية، <bdi class='ltr'>⁦Constraint⁩</bdi>: القيد.</p><h4>أخطاء شائعة</h4><ul><li>جعل ⁦N = mg⁩ دائمًا؛ تتغير بميل السطح وبقوة مائلة وبتعجيل عمودي.</li><li>رسم ⁦ma⁩ قوةً بين القوى.</li><li>نسيان أن الحبل الواحد يجعل التعجيلين متساويين مقدارًا.</li></ul><h4>الخلاصة</h4><p>مخطط سليم نصف الحل. ثم ⁦ΣF = ma⁩ لكل محور.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/university-physics-volume-1/pages/4-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, University Physics Volume 1⁩</bdi></a>؛ <bdi class='ltr'>⁦Beer, Johnston et al., Vector Mechanics for Engineers: Dynamics, McGraw-Hill⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "قوة ⁦24 N⁩ على كتلة ⁦6 kg⁩ بلا احتكاك. التعجيل:",
+     "options": [
+      "144",
+      "4 m/s²",
+      "0.25",
+      "18"
+     ],
+     "answer": 1,
+     "why": "24 ÷ 6."
+    },
+    {
+     "q": "مصعد يتباطأ أثناء صعوده. القراءة على الميزان:",
+     "options": [
+      "أكبر من الوزن",
+      "أصغر من الوزن",
+      "تساوي الوزن",
+      "صفر"
+     ],
+     "answer": 1,
+     "why": "التعجيل إلى الأسفل."
+    },
+    {
+     "q": "جسم على سطح مائل بزاوية θ. القوة العمودية:",
+     "options": [
+      "mg",
+      "mg cosθ",
+      "mg sinθ",
+      "mg tanθ"
+     ],
+     "answer": 1,
+     "why": "مركبة الوزن العمودية على السطح."
+    },
+    {
+     "q": "مضاعفة السرعة في المنعطف نفسه تجعل القوة المركزية المطلوبة:",
+     "options": [
+      "ضعفين",
+      "أربعة أضعاف",
+      "نصفًا",
+      "ثابتة"
+     ],
+     "answer": 1,
+     "why": "تتناسب مع ⁦v²⁩."
+    }
+   ]
+  },
+  {
+   "title": "الشغل والطاقة والقدرة",
+   "html": "<p><b>مدخل:</b> كم محركًا يحتاج رافع يرفع 200 كيلوغرام طابقين؟ لا تحتاج التعجيل ولا الزمن التفصيلي. تحتاج الطاقة.</p><h4>مبدأ الشغل والطاقة</h4><div class='eq'>T₁ + U₁₋₂ = T₂ &nbsp;&nbsp; T = ½mv²</div><ul><li>قوة ثابتة: <span class='m'>U = F·d·cosθ</span>.</li><li>الوزن: <span class='m'>U = −mgΔh</span>.</li><li>النابض: <span class='m'>U = ½k(x₁² − x₂²)</span>.</li></ul> <h4>حفظ الطاقة</h4><p>إن لم تعمل إلا قوى محافظة:</p><div class='eq'>T₁ + V₁ = T₂ + V₂ &nbsp;&nbsp; V = mgh + ½kx²</div><h4>القدرة والكفاءة</h4><div class='eq'>P = F·v &nbsp;&nbsp; η = P_خارج / P_داخل</div><div class='ex'><b>مثال محلول:</b> رافع يرفع ⁦200 kg⁩ بسرعة ثابتة ⁦0.5 m/s⁩ وكفاءته 0.8: القدرة المفيدة ⁦= 1962 × 0.5 = 981 W⁩، والداخلة ⁦= 981/0.8 = 1226 W⁩.<br><b>نابض:</b> ⁦k = 800 N/m⁩ مضغوط ⁦0.1 m⁩ يدفع ⁦0.5 kg⁩ على سطح أملس: ⁦½ × 800 × 0.01 = 4 J⁩، فـ ⁦v = √(8/0.5) = 4 m/s⁩.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Work⁩</bdi>: الشغل، <bdi class='ltr'>⁦Kinetic Energy⁩</bdi>: الطاقة الحركية، <bdi class='ltr'>⁦Potential Energy⁩</bdi>: الطاقة الكامنة، <bdi class='ltr'>⁦Conservative Force⁩</bdi>: القوة المحافظة، <bdi class='ltr'>⁦Power⁩</bdi>: القدرة، <bdi class='ltr'>⁦Efficiency⁩</bdi>: الكفاءة.</p><h4>أخطاء شائعة</h4><ul><li>تطبيق حفظ الطاقة مع وجود احتكاك دون إضافة شغله.</li><li>عدّ شغل القوة العمودية على الحركة غير صفر.</li><li>عكس النسبة في الكفاءة.</li></ul><h4>الخلاصة</h4><p>استعمل الطاقة حين يربط السؤال السرعة بالمسافة دون زمن.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/university-physics-volume-1/pages/4-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, University Physics Volume 1⁩</bdi></a>؛ <bdi class='ltr'>⁦Beer, Johnston et al., Vector Mechanics for Engineers: Dynamics, McGraw-Hill⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "كتلة ⁦2 kg⁩ بسرعة ⁦3 m/s⁩. الطاقة الحركية:",
+     "options": [
+      "6 J",
+      "9 J",
+      "18 J",
+      "3 J"
+     ],
+     "answer": 1,
+     "why": "½ × 2 × 9."
+    },
+    {
+     "q": "كرة تسقط من ⁦5 m⁩ من السكون ⁦(g = 9.81)⁩. سرعتها:",
+     "options": [
+      "9.9 m/s",
+      "49 m/s",
+      "5 m/s",
+      "7 m/s"
+     ],
+     "answer": 0,
+     "why": "√(2 × 9.81 × 5)."
+    },
+    {
+     "q": "قوة ⁦100 N⁩ بسرعة ⁦4 m/s⁩ باتجاهها. القدرة:",
+     "options": [
+      "25 W",
+      "104 W",
+      "400 W",
+      "1600 W"
+     ],
+     "answer": 2,
+     "why": "F·v."
+    },
+    {
+     "q": "مضاعفة انضغاط النابض تجعل طاقته:",
+     "options": [
+      "ضعفين",
+      "أربعة أضعاف",
+      "ثمانية",
+      "ثابتة"
+     ],
+     "answer": 1,
+     "why": "تتناسب مع ⁦x²⁩."
+    }
+   ]
+  },
+  {
+   "title": "الدفع والزخم والتصادم",
+   "html": "<p><b>مدخل:</b> وسادة الهواء لا تلغي القوة. تطيل زمن التوقف فتصغر. هذا هو الدفع والزخم.</p><h4>المبدأ</h4><div class='eq'>m·v₁ + ∫F dt = m·v₂</div><p>ومنه متوسط القوة: <span class='m'>F = mΔv / Δt</span>.</p> <h4>حفظ الزخم</h4><p>إذا انعدم الدفع الخارجي:</p><div class='eq'>m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′</div><h4>التصادم</h4><div class='eq'>e = (v₂′ − v₁′) / (v₁ − v₂)</div><ul><li>⁦e = 1⁩: مرن تمامًا، والطاقة الحركية محفوظة.</li><li>⁦e = 0⁩: لدن تمامًا، ويتحرك الجسمان معًا.</li><li>بينهما: الواقع.</li></ul> <h4>نظام الجسيمات</h4><div class='eq'>x̄ = Σmᵢxᵢ / Σmᵢ &nbsp;&nbsp; ΣF_خارجية = M·a_G</div><p>القوى الداخلية تتلاشى أزواجًا، فلا تحرك مركز الكتلة.</p><div class='ex'><b>مثال محلول:</b> ⁦2 kg⁩ بسرعة ⁦6 m/s⁩ تصدم ⁦1 kg⁩ ساكنة. لدن: ⁦v = 12/3 = 4 m/s⁩، والطاقة من 36 إلى ⁦24 J⁩. وإن كان ⁦e = 0.5: 2v₁′ + v₂′ = 12⁩، و⁦v₂′ − v₁′ = 3⁩، فـ ⁦v₁′ = 3⁩ و⁦v₂′ = 6 m/s⁩.<br><b>وسادة:</b> رأس ⁦5 kg⁩ يتوقف من ⁦12 m/s⁩: في ⁦5 ms⁩ القوة ⁦12 kN⁩، وفي ⁦60 ms⁩ تصير ⁦1 kN⁩.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Impulse⁩</bdi>: الدفع، <bdi class='ltr'>⁦Momentum⁩</bdi>: الزخم، <bdi class='ltr'>⁦Coefficient of Restitution⁩</bdi>: معامل الارتداد، <bdi class='ltr'>⁦Elastic Collision⁩</bdi>: التصادم المرن، <bdi class='ltr'>⁦Inelastic Collision⁩</bdi>: التصادم غير المرن، <bdi class='ltr'>⁦Center of Mass⁩</bdi>: مركز الكتلة.</p><h4>أخطاء شائعة</h4><ul><li>افتراض حفظ الطاقة الحركية في كل تصادم.</li><li>إهمال إشارة السرعة عند تعاكس الاتجاه.</li><li>جمع الزخم مقاديرَ لا متجهات في المستوى.</li></ul><h4>الخلاصة</h4><p>الزخم محفوظ في التصادم، والطاقة محفوظة في المرن وحده.</p><p class='refs'><b>المصادر:</b> <a href='https://openstax.org/books/university-physics-volume-1/pages/4-introduction' target='_blank' rel='noopener'><bdi class='ltr'>⁦OpenStax, University Physics Volume 1⁩</bdi></a>؛ <bdi class='ltr'>⁦Beer, Johnston et al., Vector Mechanics for Engineers: Dynamics, McGraw-Hill⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "كرة ⁦0.5 kg⁩ تصدم جدارًا بـ ⁦8 m/s⁩ وترتد بـ ⁦6 m/s⁩. مقدار الدفع:",
+     "options": [
+      "1 N·s",
+      "7 N·s",
+      "4 N·s",
+      "14 N·s"
+     ],
+     "answer": 1,
+     "why": "0.5 × (8 + 6)."
+    },
+    {
+     "q": "في التصادم اللدن تمامًا:",
+     "options": [
+      "الطاقة الحركية محفوظة",
+      "يلتصق الجسمان والزخم محفوظ",
+      "الزخم يضيع",
+      "e = 1"
+     ],
+     "answer": 1,
+     "why": "e = 0."
+    },
+    {
+     "q": "مضاعفة زمن التوقف مع الدفع نفسه تجعل متوسط القوة:",
+     "options": [
+      "ضعفين",
+      "نصفًا",
+      "ثابتًا",
+      "ربعًا"
+     ],
+     "answer": 1,
+     "why": "⁦F =⁩ الدفع ÷ الزمن."
+    },
+    {
+     "q": "⁦3 kg⁩ عند ⁦x = 0⁩ و⁦1 kg⁩ عند ⁦x = 4⁩. مركز الكتلة:",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "why": "4 ÷ 4."
+    }
+   ]
+  },
+  {
+   "title": "حركة الجسم الجاسئ: الدوران والحركة المستوية",
+   "html": "<p><b>مدخل:</b> عجلة روبوت تتدحرج دون انزلاق. النقطة الملامسة للأرض ساكنة لحظيًّا، وأعلى العجلة يسير بضعف سرعة المركز.</p><h4>الدوران حول محور ثابت</h4><div class='eq'>ω = dθ/dt &nbsp;&nbsp; α = dω/dt &nbsp;&nbsp; v = ωr &nbsp;&nbsp; a_t = αr &nbsp;&nbsp; a_n = ω²r</div><p>ومعادلات α الثابت تشبه الخطية: <span class='m'>ω = ω₀ + αt</span>، و<span class='m'>ω² = ω₀² + 2αθ</span>.</p> <h4>الحركة المستوية العامة</h4><div class='eq'>v_B = v_A + ω × r_B/A</div><p>انتقال مع ⁦A⁩ ودوران حولها. و<b>المركز الآني للدوران</b> نقطة سرعتها صفر لحظيًّا، ومنها <span class='m'>v = ω·r</span> لأي نقطة. وللعجلة المتدحرجة هو نقطة التماس، فـ <span class='m'>v_G = ωR</span>.</p> <h4>التروس والسيور</h4><div class='eq'>ω₁·r₁ = ω₂·r₂</div><div class='ex'><b>مثال محلول:</b> عجلة نصف قطرها ⁦5 cm⁩ تدور 120 دورة في الدقيقة: ⁦ω = 120 × 2π/60 = 12.57 rad/s⁩، وسرعة الروبوت ⁦0.628 m/s⁩، وأعلى العجلة ⁦1.257 m/s⁩.<br><b>تروس:</b> محرك ⁦3000 rpm⁩ على ترس 10 أسنان يدير ترسًا 50 سنًّا: ⁦600 rpm⁩، والعزم النظري خمسة أضعاف.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Rigid Body⁩</bdi>: الجسم الجاسئ، <bdi class='ltr'>⁦Angular Velocity⁩</bdi>: السرعة الزاوية، <bdi class='ltr'>⁦Angular Acceleration⁩</bdi>: التعجيل الزاوي، <bdi class='ltr'>⁦Plane Motion⁩</bdi>: الحركة المستوية، <bdi class='ltr'>⁦Instantaneous Center⁩</bdi>: المركز الآني، <bdi class='ltr'>⁦Rolling Without Slipping⁩</bdi>: التدحرج دون انزلاق، <bdi class='ltr'>⁦Gear Ratio⁩</bdi>: نسبة التروس.</p><h4>أخطاء شائعة</h4><ul><li>استعمال ⁦rpm⁩ مباشرة في ⁦v = ωr⁩؛ حوّل إلى ⁦rad/s⁩.</li><li>الظن أن كل نقاط العجلة سرعتها واحدة.</li><li>عدّ المركز الآني ثابتًا؛ تعجيله ليس صفرًا في العادة.</li></ul><h4>الخلاصة</h4><p>حوّل إلى راديان، ثم استعمل المركز الآني كلما أمكن.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 2.003SC, Engineering Dynamics⁩</bdi></a>؛ <bdi class='ltr'>⁦Beer, Johnston et al., Vector Mechanics for Engineers: Dynamics, McGraw-Hill⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "⁦300 rpm⁩ تساوي:",
+     "options": [
+      "31.4 rad/s",
+      "5 rad/s",
+      "300 rad/s",
+      "1885 rad/s"
+     ],
+     "answer": 0,
+     "why": "300 × 2π ÷ 60."
+    },
+    {
+     "q": "عجلة ⁦R = 0.3 m⁩ تتدحرج بـ ⁦ω = 10 rad/s⁩. سرعة مركزها:",
+     "options": [
+      "3 m/s",
+      "33 m/s",
+      "6 m/s",
+      "0.03 m/s"
+     ],
+     "answer": 0,
+     "why": "ωR."
+    },
+    {
+     "q": "سرعة نقطة التماس في التدحرج دون انزلاق:",
+     "options": [
+      "ωR",
+      "2ωR",
+      "صفر",
+      "ω²R"
+     ],
+     "answer": 2,
+     "why": "هي المركز الآني."
+    },
+    {
+     "q": "ترس 20 سنًّا يدير ترس 60 سنًّا. سرعة الثاني مقارنة بالأول:",
+     "options": [
+      "3 أضعاف",
+      "الثلث",
+      "متساوية",
+      "التسع"
+     ],
+     "answer": 1,
+     "why": "تتناسب عكسيًّا مع الأسنان."
+    }
+   ]
+  },
+  {
+   "title": "كيناتيك الجسم الجاسئ وعزم القصور",
+   "html": "<p><b>مدخل:</b> متزلجة تضم ذراعيها فتسرع في الدوران. لم يدفعها أحد. تغير توزيع كتلتها فحسب.</p><h4>عزم القصور الكتلي</h4><div class='eq'>I = ∫r² dm &nbsp;&nbsp; I = I_G + m·d²</div><ul><li>قرص أو أسطوانة حول محورها: <span class='m'>½mR²</span>.</li><li>حلقة رقيقة: <span class='m'>mR²</span>.</li><li>قضيب حول منتصفه: <span class='m'>mL²/12</span>، وحول طرفه: <span class='m'>mL²/3</span>.</li><li>كرة مصمتة: <span class='m'>⅖mR²</span>.</li></ul> <h4>معادلات الحركة المستوية</h4><div class='eq'>ΣF_x = m·a_Gx &nbsp;&nbsp; ΣF_y = m·a_Gy &nbsp;&nbsp; ΣM_G = I_G·α</div><p>وحول محور ثابت ⁦O⁩: <span class='m'>ΣM_O = I_O·α</span>.</p> <h4>الطاقة والزخم الزاوي</h4><div class='eq'>T = ½m·v_G² + ½I_G·ω² &nbsp;&nbsp; H = I·ω</div><p>إذا انعدم العزم الخارجي حُفظ ⁦H⁩، وهذا سر المتزلجة.</p><div class='ex'><b>مثال محلول:</b> ذراع روبوت قضيب ⁦2 kg⁩ طوله ⁦0.6 m⁩ يدور حول طرفه أفقيًّا بمحرك عزمه ⁦1.2 N·m: I = 2 × 0.36/3 = 0.24⁩، فـ ⁦α = 5 rad/s²⁩. وإن حمل ⁦0.5 kg⁩ في نهايته: ⁦I = 0.24 + 0.18 = 0.42⁩، وα = 2.86. حمل صغير بعيد يبطئ كثيرًا.<br><b>متزلجة:</b> ⁦I⁩ من 4 إلى 1.6 وω من ⁦2: ω = 8/1.6 = 5 rad/s⁩.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Mass Moment of Inertia⁩</bdi>: عزم القصور الكتلي، <bdi class='ltr'>⁦Parallel-Axis Theorem⁩</bdi>: نظرية المحور الموازي، <bdi class='ltr'>⁦Torque⁩</bdi>: العزم، <bdi class='ltr'>⁦Angular Momentum⁩</bdi>: الزخم الزاوي، <bdi class='ltr'>⁦Rolling⁩</bdi>: التدحرج، <bdi class='ltr'>⁦Payload⁩</bdi>: الحمولة.</p><h4>أخطاء شائعة</h4><ul><li>الخلط بين عزم القصور الكتلي ⁦(kg·m²)⁩ وعزم المساحة ⁦(m⁴)⁩.</li><li>تطبيق نظرية المحور الموازي بين محورين لا يمر أحدهما بمركز الكتلة.</li><li>أخذ العزوم حول نقطة متعجلة مع استعمال ⁦I_G·α⁩ وحدها.</li></ul><h4>الخلاصة</h4><p>البعد عن المحور يدخل مربعًا، فقرّب الكتلة من المحور لتسريع الذراع.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 2.003SC, Engineering Dynamics⁩</bdi></a>؛ <bdi class='ltr'>⁦Beer, Johnston et al., Vector Mechanics for Engineers: Dynamics, McGraw-Hill⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "قرص ⁦4 kg⁩ ونصف قطره ⁦0.5 m. I⁩ حول محوره:",
+     "options": [
+      "1",
+      "0.5",
+      "2",
+      "0.25"
+     ],
+     "answer": 1,
+     "why": "½ × 4 × 0.25."
+    },
+    {
+     "q": "عزم ⁦6 N·m⁩ على ⁦I = 0.3⁩. التعجيل الزاوي:",
+     "options": [
+      "1.8",
+      "20 rad/s²",
+      "0.05",
+      "6.3"
+     ],
+     "answer": 1,
+     "why": "6 ÷ 0.3."
+    },
+    {
+     "q": "قرص وحلقة بالكتلة ونصف القطر نفسيهما يتدحرجان من السكون على منحدر. يصل أولًا:",
+     "options": [
+      "الحلقة",
+      "القرص",
+      "معًا",
+      "الأثقل"
+     ],
+     "answer": 1,
+     "why": "عزم قصوره أصغر فتذهب طاقة أقل إلى الدوران."
+    },
+    {
+     "q": "ضم الكتلة إلى المحور دون عزم خارجي:",
+     "options": [
+      "ω ثابتة",
+      "ω تزداد",
+      "ω تنقص",
+      "⁦H⁩ يزداد"
+     ],
+     "answer": 1,
+     "why": "⁦Iω⁩ محفوظ."
+    }
+   ]
+  },
+  {
+   "title": "مبادئ الاهتزاز: الحركة التوافقية البسيطة",
+   "html": "<p><b>مدخل:</b> كاميرا على ذراع آلية تهتز بعد كل توقف فتضيع الصورة. كم ثانية ننتظر؟ وكيف نخفف الاهتزاز؟</p><h4>كتلة ونابض</h4><div class='eq'>m·ẍ + k·x = 0 &nbsp;&nbsp; x = A·cos(ω_n·t + φ)</div><div class='eq'>ω_n = √(k/m) &nbsp;&nbsp; f = ω_n/2π &nbsp;&nbsp; T = 1/f</div><p>التردد لا يعتمد على السعة. وأقصى سرعة <span class='m'>Aω_n</span> عند الاتزان، وأقصى تعجيل <span class='m'>Aω_n²</span> عند الطرفين. والبندول البسيط بزوايا صغيرة: <span class='m'>T = 2π√(L/g)</span>.</p> <h4>التخميد</h4><div class='eq'>m·ẍ + c·ẋ + k·x = 0 &nbsp;&nbsp; ζ = c / (2√(km))</div><ul><li>⁦ζ &lt; 1⁩: يتذبذب ويتناقص.</li><li>ζ = 1: حرج، أسرع رجوع بلا تذبذب.</li><li>⁦ζ &gt; 1⁩: بطيء بلا تذبذب.</li></ul> <h4>الرنين</h4><p>إذا اقترب تردد القوة الخارجية من التردد الطبيعي كبرت السعة كثيرًا. فأبعد أحدهما عن الآخر بتغيير الجساءة أو الكتلة، أو أضف تخميدًا.</p><div class='ex'><b>مثال محلول:</b> كاميرا ⁦0.5 kg⁩ على حامل جساءته ⁦2000 N/m: ω_n = √4000 = 63.2 rad/s⁩، و⁦f = 10.07 Hz⁩. محرك يدور ⁦600 rpm = 10 Hz⁩، وهذا رنين. الحل: مضاعفة الجساءة أربع مرات ترفع التردد إلى ⁦20.1 Hz⁩.<br>وللتخميد الحرج: ⁦c = 2√(2000 × 0.5) = 63.2 N·s/m⁩.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Simple Harmonic Motion⁩</bdi>: الحركة التوافقية البسيطة، <bdi class='ltr'>⁦Natural Frequency⁩</bdi>: التردد الطبيعي، <bdi class='ltr'>⁦Amplitude⁩</bdi>: السعة، <bdi class='ltr'>⁦Damping Ratio⁩</bdi>: نسبة التخميد، <bdi class='ltr'>⁦Critical Damping⁩</bdi>: التخميد الحرج، <bdi class='ltr'>⁦Resonance⁩</bdi>: الرنين.</p><h4>أخطاء شائعة</h4><ul><li>خلط ω بوحدة ⁦rad/s⁩ مع ⁦f⁩ بوحدة ⁦Hz⁩.</li><li>توقع تضاعف التردد عند مضاعفة الجساءة؛ يزداد بجذر 2.</li><li>تطبيق صيغة البندول على زوايا كبيرة.</li></ul><h4>الخلاصة</h4><p>التردد الطبيعي جذر الجساءة على الكتلة. ابتعد عن الرنين وأضف تخميدًا.</p><p class='refs'><b>المصادر:</b> <a href='https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/' target='_blank' rel='noopener'><bdi class='ltr'>⁦MIT OpenCourseWare 2.003SC, Engineering Dynamics⁩</bdi></a>؛ <bdi class='ltr'>⁦Beer, Johnston et al., Vector Mechanics for Engineers: Dynamics, McGraw-Hill⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "⁦k = 100 N/m⁩ و⁦m = 1 kg. ω_n⁩:",
+     "options": [
+      "100",
+      "10 rad/s",
+      "0.1",
+      "1.59"
+     ],
+     "answer": 1,
+     "why": "√100."
+    },
+    {
+     "q": "لمضاعفة التردد الطبيعي نجعل الجساءة:",
+     "options": [
+      "ضعفين",
+      "أربعة أضعاف",
+      "نصفًا",
+      "ثمانية أضعاف"
+     ],
+     "answer": 1,
+     "why": "جذر أربعة اثنان."
+    },
+    {
+     "q": "أسرع رجوع إلى الاتزان بلا تذبذب عند ζ:",
+     "options": [
+      "0",
+      "0.2",
+      "1",
+      "3"
+     ],
+     "answer": 2,
+     "why": "التخميد الحرج."
+    },
+    {
+     "q": "آلة تهتز بشدة عند سرعة معينة وتهدأ فوقها. السبب:",
+     "options": [
+      "زيادة الوزن",
+      "المرور بالرنين",
+      "نقص الوقود",
+      "انعدام الاحتكاك"
+     ],
+     "answer": 1,
+     "why": "تطابق تردد الدوران والتردد الطبيعي."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "سيارة من السكون بتعجيل ⁦3 m/s²⁩ لمدة ⁦5 s⁩. المسافة:",
+   "options": [
+    "15 m",
+    "37.5 m",
+    "75 m",
+    "45 m"
+   ],
+   "answer": 1,
+   "why": "½ × 3 × 25."
+  },
+  {
+   "q": "متى نفضل طريقة الدفع والزخم؟",
+   "options": [
+    "حين يربط السؤال القوة بالزمن والسرعة",
+    "حين يطلب المسافة وحدها",
+    "حين لا كتلة",
+    "في السكون"
+   ],
+   "answer": 0,
+   "why": "تكامل القوة في الزمن."
+  },
+  {
+   "q": "روبوت يحتاج دورانًا أسرع لذراعه بالمحرك نفسه. الأجدى:",
+   "options": [
+    "إبعاد الكتلة عن المحور",
+    "تقريب المحرك والحمولة من المحور",
+    "إطالة الذراع",
+    "زيادة الاحتكاك"
+   ],
+   "answer": 1,
+   "why": "يقل عزم القصور."
+  },
+  {
+   "q": "الطاقة الحركية لقرص يتدحرج نسبتها إلى الانتقالية وحدها:",
+   "options": [
+    "1",
+    "1.5",
+    "2",
+    "0.5"
+   ],
+   "answer": 1,
+   "why": "½mv² + ¼mv²."
+  },
+  {
+   "q": "محصلة القوى الخارجية على نظام جسيمات صفر. مركز كتلته:",
+   "options": [
+    "ساكن حتمًا",
+    "سرعته ثابتة",
+    "يتسارع",
+    "يدور"
+   ],
+   "answer": 1,
+   "why": "a_G = 0."
+  }
+ ],
+ "terms": []
+}

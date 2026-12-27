@@ -25,168 +25,270 @@
 "t": "Course orientation and overview; Introduction to computers and programming concepts",
 "k": "theoretical",
 "id": "ab57a8e296ab",
-"x": "04f469655c8a"
+"x": "04f469655c8a",
+"L": [
+"programming-c",
+0
+]
 },
 {
 "w": "1",
 "t": "Lab Orientation and Introduction to C Environment & Computer Hardware",
 "k": "practical",
 "id": "4153124bafe7",
-"x": "22ed7bc05f59"
+"x": "22ed7bc05f59",
+"L": [
+"programming-c",
+0
+]
 },
 {
 "w": "2",
 "t": "Basic Computer Organization; Components of hardware and software interaction",
 "k": "theoretical",
 "id": "512441b1fd8a",
-"x": "1986997223a9"
+"x": "1986997223a9",
+"L": [
+"programming-c",
+0
+]
 },
 {
 "w": "2",
 "t": "Variable declaration & input/output",
 "k": "practical",
 "id": "2a157b0711f0",
-"x": "8bc8184fb6fa"
+"x": "8bc8184fb6fa",
+"L": [
+"programming-c",
+2
+]
 },
 {
 "w": "3",
 "t": "Introduction to Algorithms & Problem Solving; Algorithmic logic and computational thinking",
 "k": "theoretical",
 "id": "5ff8c48a594b",
-"x": "0dbc2fdf71a5"
+"x": "0dbc2fdf71a5",
+"L": [
+"programming-c",
+1
+]
 },
 {
 "w": "3",
 "t": "Writing the first C program and Debugging",
 "k": "practical",
 "id": "11714f4a3418",
-"x": "c29e9b9fcc63"
+"x": "c29e9b9fcc63",
+"L": [
+"programming-c",
+0
+]
 },
 {
 "w": "4",
 "t": "Algorithms & Flowcharts; Visual representation of problem solutions",
 "k": "theoretical",
 "id": "772b8a72b220",
-"x": "76f3d010518a"
+"x": "76f3d010518a",
+"L": [
+"programming-c",
+1
+]
 },
 {
 "w": "4",
 "t": "Translating flowcharts into a program",
 "k": "practical",
 "id": "39dbb2f74203",
-"x": "d14e18e199a0"
+"x": "d14e18e199a0",
+"L": [
+"programming-c",
+1
+]
 },
 {
 "w": "5",
 "t": "Introduction to Programming in C: Syntax, Structure, and Tools",
 "k": "theoretical",
 "id": "ddbcfffd8481",
-"x": "f614af22d7ce"
+"x": "f614af22d7ce",
+"L": [
+"programming-c",
+0
+]
 },
 {
 "w": "5",
 "t": "Conditional statements practice (if, if-else.end…)",
 "k": "practical",
 "id": "6746bb81f3d3",
-"x": "cde6c1d74dfd"
+"x": "cde6c1d74dfd",
+"L": [
+"programming-c",
+5
+]
 },
 {
 "w": "6",
 "t": "Variables, Constants, and Data Types; Input/Output in C",
 "k": "theoretical",
 "id": "6ccc6fcf2ca7",
-"x": "1ed5db565eab"
+"x": "1ed5db565eab",
+"L": [
+"programming-c",
+2
+]
 },
 {
 "w": "6",
 "t": "Switch-case practice",
 "k": "practical",
 "id": "547294e6922b",
-"x": "bcc59ce601aa"
+"x": "bcc59ce601aa",
+"L": [
+"programming-c",
+5
+]
 },
 {
 "w": "7",
 "t": "Introduction to Decision Making: Sequential, Conditional, Iteration",
 "k": "theoretical",
 "id": "66824d6d4ced",
-"x": "b154c487010e"
+"x": "b154c487010e",
+"L": [
+"programming-c",
+5
+]
 },
 {
 "w": "7",
 "t": "Loop Control Structures (For, while.end)",
 "k": "practical",
 "id": "e14de687ab13",
-"x": "2ee4e3269ff7"
+"x": "2ee4e3269ff7",
+"L": [
+"programming-c",
+7
+]
 },
 {
 "w": "8",
 "t": "Nested Loops",
 "k": "practical",
 "id": "2b0eeb72596a",
-"x": "4f7bf9a5e5e5"
+"x": "4f7bf9a5e5e5",
+"L": [
+"programming-c",
+7
+]
 },
 {
 "w": "9",
 "t": "Control Flow I: Conditional Statements (if, if–else); Decision logic examples",
 "k": "theoretical",
 "id": "038ae63cc5e9",
-"x": "4f1c3e4afbfc"
+"x": "4f1c3e4afbfc",
+"L": [
+"programming-c",
+5
+]
 },
 {
 "w": "9",
 "t": "Loop control statements (Break & Continue)",
 "k": "practical",
 "id": "33dd861a4fc2",
-"x": "f2192f74f052"
+"x": "f2192f74f052",
+"L": [
+"programming-c",
+7
+]
 },
 {
 "w": "10",
 "t": "Control Flow II: Nested if & Switch Statements; branching logic",
 "k": "theoretical",
 "id": "955a434d75da",
-"x": "d4bf16b3cb28"
+"x": "d4bf16b3cb28",
+"L": [
+"programming-c",
+5
+]
 },
 {
 "w": "10",
 "t": "Apply previously learned concepts (variables, loops, conditionals, operators, input/output) to a comprehensive mini-project and practice debugging techniques.",
 "k": "practical",
 "id": "3fa44d349db4",
-"x": "0d9830965a05"
+"x": "0d9830965a05",
+"L": [
+"programming-c",
+9
+]
 },
 {
 "w": "11",
 "t": "Iteration I: While & Do-While Loops",
 "k": "theoretical",
 "id": "ce98e78eea48",
-"x": "8a097a1c6073"
+"x": "8a097a1c6073",
+"L": [
+"programming-c",
+6
+]
 },
 {
 "w": "12",
 "t": "Iteration II: For Loops & Nested Loops",
 "k": "theoretical",
 "id": "473e88475f27",
-"x": "47bd857e642d"
+"x": "47bd857e642d",
+"L": [
+"programming-c",
+7
+]
 },
 {
 "w": "13",
 "t": "Iteration II: For Loops & Nested Loops",
 "k": "theoretical",
 "id": "8ac69265f8d2",
-"x": "73df15154af6"
+"x": "73df15154af6",
+"L": [
+"programming-c",
+7
+]
 },
 {
 "w": "14",
 "t": "Structured Programming Techniques; Debugging and Testing",
 "k": "theoretical",
 "id": "de9cb6a994c7",
-"x": "25768d2bea76"
+"x": "25768d2bea76",
+"L": [
+"programming-c",
+9
+]
 },
 {
 "w": "15",
 "t": "Overview of AI and Robotics, and C Programming",
 "k": "theoretical",
 "id": "a4e4e5764920",
-"x": "6ea443b227eb"
+"x": "6ea443b227eb",
+"L": [
+"programming-c",
+9
+]
+}
+],
+"lessons": [
+{
+"id": "programming-c",
+"title": "الحاسوب والبرمجة بلغة C"
 }
 ]
 },
@@ -207,119 +309,193 @@
 "t": "Principle of engineering drawing",
 "k": "theoretical",
 "id": "e08a4868e45f",
-"x": "4bb395977e6f"
+"x": "4bb395977e6f",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "2",
 "t": "Sketching techniques and line types & Scaling, dimensioning, and labeling",
 "k": "theoretical",
 "id": "5b8a3aa7b7a0",
-"x": "2ef06a8f3680"
+"x": "2ef06a8f3680",
+"L": [
+"engineering-drawing-autocad",
+6
+]
 },
 {
 "w": "3",
 "t": "Principles of orthographic projection",
 "k": "theoretical",
 "id": "dedb21bc9e59",
-"x": "348970460409"
+"x": "348970460409",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "4",
 "t": "Multiview drawings in orthographic projection",
 "k": "theoretical",
 "id": "4458a5cbd2fc",
-"x": "ba0cc4ecec84"
+"x": "ba0cc4ecec84",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "5",
 "t": "Sectional views and conventions",
 "k": "theoretical",
 "id": "2157ac9eed8e",
-"x": "0e065793525b"
+"x": "0e065793525b",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "6",
 "t": "Introduction to isometric projections",
 "k": "theoretical",
 "id": "35fb7a120903",
-"x": "f32331da999b"
+"x": "f32331da999b",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "7",
 "t": "Isometric drawing techniques and isometric scales",
 "k": "theoretical",
 "id": "02ec1bc584c4",
-"x": "7244eb8dd41a"
+"x": "7244eb8dd41a",
+"L": [
+"engineering-drawing-autocad",
+7
+]
 },
 {
 "w": "8",
 "t": "Isometric views of objects and assemblies Extracting 2D Drawings form Isometric drawing",
 "k": "theoretical",
 "id": "071fce1a9dcb",
-"x": "711e0a5832d7"
+"x": "711e0a5832d7",
+"L": [
+"engineering-drawing-autocad",
+7
+]
 },
 {
 "w": "10",
 "t": "Auxiliary Views",
 "k": "theoretical",
 "id": "46e52edfd0c2",
-"x": "c591b48584cf"
+"x": "c591b48584cf",
+"L": [
+"engineering-drawing-autocad",
+8
+]
 },
 {
 "w": "10",
 "t": "Introduction - Theory lectures on history of AutoCAD program",
 "k": "practical",
 "id": "0b6b184836ef",
-"x": "28ceb6b9ee7b"
+"x": "28ceb6b9ee7b",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "11",
 "t": "Advanced Sections & Developments",
 "k": "theoretical",
 "id": "de29ff0fef71",
-"x": "a3d11222b5f1"
+"x": "a3d11222b5f1",
+"L": [
+"engineering-drawing-autocad",
+8
+]
 },
 {
 "w": "11",
 "t": "draw orders (line and construction line with types of lines (hidden and center lines)",
 "k": "practical",
 "id": "72f22ee6e03f",
-"x": "3ff0f42a2dad"
+"x": "3ff0f42a2dad",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "12",
 "t": "Assembly Drawings & Fasteners",
 "k": "theoretical",
 "id": "24f20162a10c",
-"x": "289a84d2339b"
+"x": "289a84d2339b",
+"L": [
+"engineering-drawing-autocad",
+9
+]
 },
 {
 "w": "12",
 "t": "Layer order (how to change color, name, type and thickness of line by layer)",
 "k": "practical",
 "id": "cbe12860a79b",
-"x": "e1e6bc4f0ef8"
+"x": "e1e6bc4f0ef8",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "13",
 "t": "Intro to GD&T",
 "k": "theoretical",
 "id": "32ae7ccd08f3",
-"x": "6f7bd103cdf5"
+"x": "6f7bd103cdf5",
+"L": [
+"engineering-drawing-autocad",
+9
+]
 },
 {
 "w": "13",
 "t": "Explanation of construction and architectural plans and types of lines",
 "k": "practical",
 "id": "abf124cf40aa",
-"x": "e1386ec52752"
+"x": "e1386ec52752",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "14",
 "t": "Schematics",
 "k": "theoretical",
 "id": "5c52f19b1cc1",
-"x": "eb93c750b09e"
+"x": "eb93c750b09e",
+"L": [
+"engineering-drawing-autocad",
+9
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -340,98 +516,168 @@
 "t": "Matrices: introduction, operation",
 "k": "theoretical",
 "id": "43ca3508a727",
-"x": "3bd24f9c4120"
+"x": "3bd24f9c4120",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "2",
 "t": "Matrix determination and Matrix inverse",
 "k": "theoretical",
 "id": "6f7c195d88c1",
-"x": "eaead3c8226f"
+"x": "eaead3c8226f",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "3",
 "t": "Systems of linear equations.",
 "k": "theoretical",
 "id": "0e05991a46f4",
-"x": "cdf6940d4c54"
+"x": "cdf6940d4c54",
+"L": [
+"eng-math2",
+4
+]
 },
 {
 "w": "4",
 "t": "Eigenvalues and eigenvectors.",
 "k": "theoretical",
 "id": "0ef368322a0a",
-"x": "85fc3424cff3"
+"x": "85fc3424cff3",
+"L": [
+"eng-math2",
+10
+]
 },
 {
 "w": "5",
 "t": "Functions of multiple variables: trigonometric, exponential, logarithmic.",
 "k": "theoretical",
 "id": "5625d400c461",
-"x": "35ef60ee57e5"
+"x": "35ef60ee57e5",
+"L": [
+"eng-math1",
+11
+]
 },
 {
 "w": "6",
 "t": "Limits and continuity.",
 "k": "theoretical",
 "id": "98246f97e8f8",
-"x": "b4ec7ac04270"
+"x": "b4ec7ac04270",
+"L": [
+"eng-math1",
+1
+]
 },
 {
 "w": "8",
 "t": "Differentiation: introduction and basic rules.",
 "k": "theoretical",
 "id": "3d5325524e92",
-"x": "65387f2b3849"
+"x": "65387f2b3849",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "9",
 "t": "Chain rule, implicit Differentiation",
 "k": "theoretical",
 "id": "ca1d31dab97a",
-"x": "30c30f5b595f"
+"x": "30c30f5b595f",
+"L": [
+"eng-math1",
+3
+]
 },
 {
 "w": "10",
 "t": "Differentiation of trigonometric functions and Differentiation of logarithmic, exponential, and power functions.",
 "k": "theoretical",
 "id": "1a181231a7c2",
-"x": "644785a3ec5f"
+"x": "644785a3ec5f",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "11",
 "t": "Application of derivatives: maxima, minima, optimization.",
 "k": "theoretical",
 "id": "e9ce8bff69b8",
-"x": "15336dabe520"
+"x": "15336dabe520",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "12",
 "t": "Rules of integration, Definite and indefinite integrals",
 "k": "theoretical",
 "id": "0ae1a75ff374",
-"x": "41797b85f370"
+"x": "41797b85f370",
+"L": [
+"eng-math1",
+9
+]
 },
 {
 "w": "13",
 "t": "trigonometric logarithmic, exponential, and power functions.",
 "k": "theoretical",
 "id": "c0dbf5ec569d",
-"x": "ce244a90e714"
+"x": "ce244a90e714",
+"L": [
+"eng-math1",
+11
+]
 },
 {
 "w": "14",
 "t": "Applications of integration – area between curves and volume of revolution.",
 "k": "theoretical",
 "id": "d95e7f824290",
-"x": "0a9736a5bb81"
+"x": "0a9736a5bb81",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "15",
 "t": "Vectors and scalars: addition, subtraction, scalar multiplication.",
 "k": "theoretical",
 "id": "3eb160f6c069",
-"x": "a67e481e1134"
+"x": "a67e481e1134",
+"L": [
+"eng-math2",
+0
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
 }
 ]
 },
@@ -452,84 +698,150 @@
 "t": "Introduction to Physics, Units, and Measurements",
 "k": "theoretical",
 "id": "4de1ed21e563",
-"x": "5c80f28d243e"
+"x": "5c80f28d243e",
+"L": [
+"engineering-mechanics",
+0
+]
 },
 {
 "w": "2",
 "t": "Vectors and Scalars: Components, Addition, and Dot Product",
 "k": "theoretical",
 "id": "f528aa01d3c1",
-"x": "8795a832f125"
+"x": "8795a832f125",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "3",
 "t": "Forces and Equilibrium: Newton’s Laws and Free Body Diagrams",
 "k": "theoretical",
 "id": "18efed741788",
-"x": "263ef9b7cdd8"
+"x": "263ef9b7cdd8",
+"L": [
+"engineering-mechanics",
+3
+]
 },
 {
 "w": "4",
 "t": "Moments, Couples, and Center of Gravity",
 "k": "theoretical",
 "id": "8c30cc5b6db5",
-"x": "20c11f9aba8e"
+"x": "20c11f9aba8e",
+"L": [
+"engineering-mechanics",
+7
+]
 },
 {
 "w": "5",
 "t": "Friction and Applications in Static Systems",
 "k": "theoretical",
 "id": "3c3c13e30072",
-"x": "1b6079bccbfa"
+"x": "1b6079bccbfa",
+"L": [
+"engineering-mechanics",
+6
+]
 },
 {
 "w": "6",
 "t": "Work, Energy, and Power in Mechanical Systems",
 "k": "theoretical",
 "id": "4e28abb99928",
-"x": "d6a7297963bb"
+"x": "d6a7297963bb",
+"L": [
+"engineering-dynamics",
+3
+]
 },
 {
 "w": "7",
 "t": "Introduction to Thermodynamics and Systems",
 "k": "theoretical",
 "id": "9431698587e4",
-"x": "5a9516a86fa9"
+"x": "5a9516a86fa9",
+"L": [
+"thermodynamics-basics",
+0
+]
 },
 {
 "w": "9",
 "t": "Zeroth Law and Temperature Measurement",
 "k": "theoretical",
 "id": "c54d22ca8918",
-"x": "450358f14f99"
+"x": "450358f14f99",
+"L": [
+"thermodynamics-basics",
+0
+]
 },
 {
 "w": "10",
 "t": "First Law of Thermodynamics and Energy Transfer",
 "k": "theoretical",
 "id": "75f2453b00f4",
-"x": "e6776f9e8604"
+"x": "e6776f9e8604",
+"L": [
+"thermodynamics-basics",
+2
+]
 },
 {
 "w": "11",
 "t": "Work and Heat in Closed Systems",
 "k": "theoretical",
 "id": "8f9800f57399",
-"x": "ae64c7e18c79"
+"x": "ae64c7e18c79",
+"L": [
+"thermodynamics-basics",
+2
+]
 },
 {
 "w": "12",
 "t": "Second Law of Thermodynamics and Heat Engines",
 "k": "theoretical",
 "id": "307c0d668464",
-"x": "1fcb7f5faa72"
+"x": "1fcb7f5faa72",
+"L": [
+"thermodynamics-basics",
+3
+]
 },
 {
 "w": "13",
 "t": "Entropy and Reversible/Irreversible Processes",
 "k": "theoretical",
 "id": "7ccc12fa98fc",
-"x": "2f2e48a86181"
+"x": "2f2e48a86181",
+"L": [
+"thermodynamics-basics",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
+},
+{
+"id": "thermodynamics-basics",
+"title": "مبادئ الديناميكا الحرارية"
+},
+{
+"id": "engineering-dynamics",
+"title": "الميكانيك الهندسي: الديناميك"
+},
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
 }
 ]
 },
@@ -550,98 +862,160 @@
 "t": "Introduction to Engineering Chemistry • Course overview and objectives • Basic concepts of chemistry • Importance of chemistry for engineering applications ( Relevance of chemistry in AI hardware and robotics).",
 "k": "theoretical",
 "id": "6d28aa53fe2a",
-"x": "07d4a6720c72"
+"x": "07d4a6720c72",
+"L": [
+"engineering-chemistry",
+0
+]
 },
 {
 "w": "2",
 "t": "Periodic table of elements. • Periodic Table Groups Classification/Elements physical and chemical properties • Chemical bonding, molecular structure",
 "k": "theoretical",
 "id": "3af7d295b9e2",
-"x": "cc3035794be2"
+"x": "cc3035794be2",
+"L": [
+"engineering-chemistry",
+1
+]
 },
 {
 "w": "3",
 "t": "Chemical Reactions and Reaction Stoichiometry • Types of Chemical Reactions • Reaction Stoichiometry; Limiting Reagents, Theoretical, Actual and Percent Yields",
 "k": "theoretical",
 "id": "e1f35a2af81f",
-"x": "47e034d1f9e1"
+"x": "47e034d1f9e1",
+"L": [
+"engineering-chemistry",
+2
+]
 },
 {
 "w": "4",
 "t": "Materials Chemistry • Classification of materials • Metals, Ceramics",
 "k": "theoretical",
 "id": "dc5687733362",
-"x": "6e3bc9eaf08e"
+"x": "6e3bc9eaf08e",
+"L": [
+"engineering-chemistry",
+3
+]
 },
 {
 "w": "5",
 "t": "Materials Chemistry • Polymers • Composites",
 "k": "theoretical",
 "id": "517568924294",
-"x": "12ac7daa45c5"
+"x": "12ac7daa45c5",
+"L": [
+"engineering-chemistry",
+4
+]
 },
 {
 "w": "6",
 "t": "Smart materials Application of smart materials.",
 "k": "theoretical",
 "id": "5b6cc90b537c",
-"x": "09b45110980e"
+"x": "09b45110980e",
+"L": [
+"engineering-chemistry",
+5
+]
 },
 {
 "w": "7",
 "t": "Smart materials Application of smart materials.",
 "k": "theoretical",
 "id": "16b306103785",
-"x": "2391419f8c37"
+"x": "2391419f8c37",
+"L": [
+"engineering-chemistry",
+5
+]
 },
 {
 "w": "8",
 "t": "Equilibrium and Le Chatelier’s Principle",
 "k": "theoretical",
 "id": "affcec0a65a5",
-"x": "cf11b2bb56e0"
+"x": "cf11b2bb56e0",
+"L": [
+"engineering-chemistry",
+6
+]
 },
 {
 "w": "9",
 "t": "Electrochemistry Electrochemical Cells",
 "k": "theoretical",
 "id": "d67db51cc566",
-"x": "92292cd02142"
+"x": "92292cd02142",
+"L": [
+"engineering-chemistry",
+7
+]
 },
 {
 "w": "10",
 "t": "Electrochemistry • Battery",
 "k": "theoretical",
 "id": "429bb4f0fdce",
-"x": "899d99e2d650"
+"x": "899d99e2d650",
+"L": [
+"engineering-chemistry",
+8
+]
 },
 {
 "w": "11",
 "t": "Corrosion and its Prevention • Introduction to corrosion Classification of Corrosion",
 "k": "theoretical",
 "id": "f915deac2f1c",
-"x": "b38ebc899430"
+"x": "b38ebc899430",
+"L": [
+"engineering-chemistry",
+9
+]
 },
 {
 "w": "12",
 "t": "Corrosion and its Prevention • Types of Corrosion Damage Corrosion elimination and Control",
 "k": "theoretical",
 "id": "79fd6efea741",
-"x": "049ac5520617"
+"x": "049ac5520617",
+"L": [
+"engineering-chemistry",
+9
+]
 },
 {
 "w": "13",
 "t": "Green Chemistry • Introduction to Green Chemistry Tools and metrics of green chemistry",
 "k": "theoretical",
 "id": "049446021fc0",
-"x": "c328caa97d9d"
+"x": "c328caa97d9d",
+"L": [
+"engineering-chemistry",
+10
+]
 },
 {
 "w": "14",
 "t": "Green Chemistry Applications of Green Chemistry in Industry",
 "k": "theoretical",
 "id": "6034a2b7f9cc",
-"x": "fc398e26525b"
+"x": "fc398e26525b",
+"L": [
+"engineering-chemistry",
+10
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-chemistry",
+"title": "الكيمياء الهندسية"
 }
 ]
 },
@@ -662,14 +1036,22 @@
 "t": "الميزان الصرفي والمعلقات",
 "k": "theoretical",
 "id": "3747821df9d0",
-"x": "d6ea8500ecb4"
+"x": "d6ea8500ecb4",
+"L": [
+"arabic",
+12
+]
 },
 {
 "w": "2",
 "t": "الجموع العربية",
 "k": "theoretical",
 "id": "304363a9f719",
-"x": "c86af2f8955c"
+"x": "c86af2f8955c",
+"L": [
+"arabic",
+12
+]
 },
 {
 "w": "3",
@@ -690,63 +1072,105 @@
 "t": "المشتقات وحديث إتمام مكارم الأخلاق",
 "k": "theoretical",
 "id": "2260b06c0f0b",
-"x": "dd76c1a63444"
+"x": "dd76c1a63444",
+"L": [
+"arabic",
+21
+]
 },
 {
 "w": "6",
 "t": "الحروف الهجائية (الشمسية والقمرية) وعلامات الترقيم",
 "k": "theoretical",
 "id": "7b1a24c9375d",
-"x": "f9938c5c7321"
+"x": "f9938c5c7321",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "7",
 "t": "أحكام كتابة الهمزة (همزة الوصل وهمزة القطع، والهمزة المتوسطة، والهمزة المتطرفة)",
 "k": "theoretical",
 "id": "74425268478d",
-"x": "2507d830e62c"
+"x": "2507d830e62c",
+"L": [
+"arabic",
+0
+]
 },
 {
 "w": "8",
 "t": "المدارس المعجمية ومعاني الألفاظ الغريبة في القرآن الكريم كلفظة تفهم وفرشا ونقيرا",
 "k": "theoretical",
 "id": "09860fc0c0cb",
-"x": "fd469eacbd18"
+"x": "fd469eacbd18",
+"L": [
+"arabic",
+13
+]
 },
 {
 "w": "10",
 "t": "منهج مدرستي العين والأساس والتمرين على استخراج الألفاظ وكذلك موضوع الأخطاء اللغوية الشائعة",
 "k": "theoretical",
 "id": "2b1120db6f14",
-"x": "8cd3ecec48bb"
+"x": "8cd3ecec48bb",
+"L": [
+"arabic",
+6
+]
 },
 {
 "w": "11",
 "t": "أقسام الكلام وعلامة إعرابها",
 "k": "theoretical",
 "id": "595fe67e0d26",
-"x": "1100155ced89"
+"x": "1100155ced89",
+"L": [
+"arabic",
+7
+]
 },
 {
 "w": "12",
 "t": "المعرب والمبني والمعرفة والنكرة",
 "k": "theoretical",
 "id": "11e7a01ffaa9",
-"x": "59cec7cca615"
+"x": "59cec7cca615",
+"L": [
+"arabic",
+7
+]
 },
 {
 "w": "13",
 "t": "المبتدأ والخبر والنواسخ",
 "k": "theoretical",
 "id": "a3a66daeab28",
-"x": "b8ba247d2b69"
+"x": "b8ba247d2b69",
+"L": [
+"arabic",
+8
+]
 },
 {
 "w": "14",
 "t": "مقدمة عامة في البلاغة العربية",
 "k": "theoretical",
 "id": "e5c434d8eeb5",
-"x": "bd0ae4cf7282"
+"x": "bd0ae4cf7282",
+"L": [
+"arabic",
+14
+]
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -767,21 +1191,33 @@
 "t": "Introduction to the basics occupational Safety and importance and understanding the rules of Electrical Safety Principles.",
 "k": "theoretical",
 "id": "d29e864d188b",
-"x": "07febbba13ed"
+"x": "07febbba13ed",
+"L": [
+"engineering-workshops",
+5
+]
 },
 {
 "w": "1",
 "t": "occupational Safety in workshop",
 "k": "practical",
 "id": "2acfaf10be36",
-"x": "329daa4df290"
+"x": "329daa4df290",
+"L": [
+"engineering-workshops",
+5
+]
 },
 {
 "w": "2",
 "t": "Understanding the principles of resistors and ohms law and design circuits.",
 "k": "theoretical",
 "id": "ce8b33339bab",
-"x": "b114d000fcdc"
+"x": "b114d000fcdc",
+"L": [
+"engineering-workshops",
+6
+]
 },
 {
 "w": "2",
@@ -795,35 +1231,55 @@
 "t": "Understanding the principles of capacitors and the methods of test.",
 "k": "theoretical",
 "id": "9f4aa8a83426",
-"x": "517ea7e92f74"
+"x": "517ea7e92f74",
+"L": [
+"engineering-workshops",
+6
+]
 },
 {
 "w": "3",
 "t": "how to use AVO meter",
 "k": "practical",
 "id": "d042f744e379",
-"x": "49700399a35e"
+"x": "49700399a35e",
+"L": [
+"engineering-workshops",
+5
+]
 },
 {
 "w": "4",
 "t": "Design and supplying charging and dis-charging circuits with required data.",
 "k": "theoretical",
 "id": "26e57b62a28d",
-"x": "fa6dbe746259"
+"x": "fa6dbe746259",
+"L": [
+"engineering-workshops",
+6
+]
 },
 {
 "w": "4",
 "t": "checking the resistors and coding",
 "k": "practical",
 "id": "4ab40fe8fe90",
-"x": "7ce5da85fc75"
+"x": "7ce5da85fc75",
+"L": [
+"engineering-workshops",
+6
+]
 },
 {
 "w": "5",
 "t": "Understanding and learning all about AVO meter and how it’s used.",
 "k": "theoretical",
 "id": "f120d2aec597",
-"x": "3d729089ae4e"
+"x": "3d729089ae4e",
+"L": [
+"engineering-workshops",
+5
+]
 },
 {
 "w": "5",
@@ -837,56 +1293,88 @@
 "t": "Understanding the principles of transformer and the methods of test.",
 "k": "theoretical",
 "id": "e516049dc395",
-"x": "6be23847bc09"
+"x": "6be23847bc09",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "6",
 "t": "checking the transformers",
 "k": "practical",
 "id": "8f85a1ad7175",
-"x": "d0a3bcf76dc7"
+"x": "d0a3bcf76dc7",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "7",
 "t": "Design and supplying the rectification circuits.",
 "k": "theoretical",
 "id": "834f13629444",
-"x": "de522830e69e"
+"x": "de522830e69e",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "7",
 "t": "designing the rectification circuits part 1",
 "k": "practical",
 "id": "ee025679d0c8",
-"x": "16fb720b6fc1"
+"x": "16fb720b6fc1",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "8",
 "t": "Introduction to; Semiconductors, diode, power diode, zener diode, LED diode; learning about every means",
 "k": "theoretical",
 "id": "5d249e614f3d",
-"x": "c7bb771bd60c"
+"x": "c7bb771bd60c",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "8",
 "t": "designing the rectification circuits part 2",
 "k": "practical",
 "id": "cd9cddd23fc2",
-"x": "7dedd879fc4c"
+"x": "7dedd879fc4c",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "9",
 "t": "Testing all diode types and designing circuits",
 "k": "theoretical",
 "id": "799ef4209240",
-"x": "c215584c2d02"
+"x": "c215584c2d02",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "9",
 "t": "welding processes: practical exercises",
 "k": "practical",
 "id": "043390d5ea7c",
-"x": "41c13b594c6a"
+"x": "41c13b594c6a",
+"L": [
+"engineering-workshops",
+1
+]
 },
 {
 "w": "10",
@@ -900,7 +1388,11 @@
 "t": "soldering processes: practical exercises",
 "k": "practical",
 "id": "be66b14c9316",
-"x": "66defc258809"
+"x": "66defc258809",
+"L": [
+"engineering-workshops",
+4
+]
 },
 {
 "w": "11",
@@ -914,7 +1406,11 @@
 "t": "testing diode and zener diode",
 "k": "practical",
 "id": "2ee67f483534",
-"x": "a066fbf60194"
+"x": "a066fbf60194",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "12",
@@ -928,28 +1424,44 @@
 "t": "testing LED diode",
 "k": "practical",
 "id": "ff18a43244c8",
-"x": "2ee8fbe57f4e"
+"x": "2ee8fbe57f4e",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "13",
 "t": "practical work of welding process",
 "k": "theoretical",
 "id": "ff6f49187528",
-"x": "bbfcd62d41b0"
+"x": "bbfcd62d41b0",
+"L": [
+"engineering-workshops",
+1
+]
 },
 {
 "w": "13",
 "t": "supplying the mini power supply made by students as a small project",
 "k": "practical",
 "id": "8c592c38289b",
-"x": "734d895ffe1f"
+"x": "734d895ffe1f",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "14",
 "t": "Work on small mini projects such as design a mini power supply",
 "k": "theoretical",
 "id": "1f8f289252e7",
-"x": "03730ceb373b"
+"x": "03730ceb373b",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "15",
@@ -957,6 +1469,16 @@
 "k": "theoretical",
 "id": "2862e1be0678",
 "x": "926edb7d5be9"
+}
+],
+"lessons": [
+{
+"id": "engineering-workshops",
+"title": "الورش الهندسية"
+},
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)"
 }
 ]
 },
@@ -977,168 +1499,270 @@
 "t": "Course orientation and overview; Introduction to Python",
 "k": "theoretical",
 "id": "2a98832165a9",
-"x": "77f9cf61dbb6"
+"x": "77f9cf61dbb6",
+"L": [
+"python-programming",
+0
+]
 },
 {
 "w": "1",
 "t": "Exploring Python Environment and Editors",
 "k": "practical",
 "id": "87cb837c0844",
-"x": "6fb782e02f92"
+"x": "6fb782e02f92",
+"L": [
+"python-programming",
+0
+]
 },
 {
 "w": "2",
 "t": "Basic Python Concepts: Variables, data types.",
 "k": "theoretical",
 "id": "636e359a09ea",
-"x": "e768d5aaff24"
+"x": "e768d5aaff24",
+"L": [
+"python-programming",
+0
+]
 },
 {
 "w": "2",
 "t": "Working with Variables, Data Types, and Math Application Practice",
 "k": "practical",
 "id": "b9897361ae98",
-"x": "a8188970842d"
+"x": "a8188970842d",
+"L": [
+"python-programming",
+0
+]
 },
 {
 "w": "3",
 "t": "Functions in Python: What is a Function Benefits, Defining, types, and how Functions work",
 "k": "theoretical",
 "id": "1df8f2c71509",
-"x": "f4d6e7ccdc9a"
+"x": "f4d6e7ccdc9a",
+"L": [
+"python-programming",
+6
+]
 },
 {
 "w": "3",
 "t": "Conditional Statements and a Review of the Comparison Between C and Python",
 "k": "practical",
 "id": "6457c2c1dcf4",
-"x": "048c26c0d6d8"
+"x": "048c26c0d6d8",
+"L": [
+"python-programming",
+12
+]
 },
 {
 "w": "4",
 "t": "Python for Mathematics Applications (Basic Math Functions)",
 "k": "theoretical",
 "id": "645182948e57",
-"x": "690205ea3704"
+"x": "690205ea3704",
+"L": [
+"python-programming",
+0
+]
 },
 {
 "w": "4",
 "t": "Loops and a Review of the Comparison Between C and Python",
 "k": "practical",
 "id": "483a055db5df",
-"x": "e108488ff229"
+"x": "e108488ff229",
+"L": [
+"python-programming",
+12
+]
 },
 {
 "w": "5",
 "t": "Comparative Programming Python and C: Conditional Statements (if)",
 "k": "theoretical",
 "id": "ebdaca3675d9",
-"x": "ec23ceb6616f"
+"x": "ec23ceb6616f",
+"L": [
+"python-programming",
+12
+]
 },
 {
 "w": "5",
 "t": "Exploring Python Standard Libraries(NumPy and Pandas) and Packages",
 "k": "practical",
 "id": "ffbd01262c6d",
-"x": "4888218d630f"
+"x": "4888218d630f",
+"L": [
+"python-programming",
+10
+]
 },
 {
 "w": "6",
 "t": "Comparative Programming Python and C: Loop Statements",
 "k": "theoretical",
 "id": "f42a3c1ba5a9",
-"x": "298f60b9598c"
+"x": "298f60b9598c",
+"L": [
+"python-programming",
+12
+]
 },
 {
 "w": "6",
 "t": "Visualizing Data with Matplotlib: Creating Simple Charts",
 "k": "practical",
 "id": "592182db6f19",
-"x": "a8626becc76e"
+"x": "a8626becc76e",
+"L": [
+"python-programming",
+11
+]
 },
 {
 "w": "7",
 "t": "Working with Python Libraries: Introduction to libraries, installing and importing library packages, and built-in functions.",
 "k": "theoretical",
 "id": "1f8551ec82e9",
-"x": "b16c17e25ddc"
+"x": "b16c17e25ddc",
+"L": [
+"python-programming",
+6
+]
 },
 {
 "w": "7",
 "t": "Defining and Using Functions in Python",
 "k": "practical",
 "id": "bd49c0aa23f5",
-"x": "1adad1c99555"
+"x": "1adad1c99555",
+"L": [
+"python-programming",
+6
+]
 },
 {
 "w": "8",
 "t": "Exception Handling and Programming",
 "k": "practical",
 "id": "2eb47e8d2f88",
-"x": "8c5f4ac0684f"
+"x": "8c5f4ac0684f",
+"L": [
+"python-programming",
+8
+]
 },
 {
 "w": "9",
 "t": "Introduction to Basic Data Handling with NumPy and Pandas",
 "k": "theoretical",
 "id": "6439689193ba",
-"x": "915f05f3c4c2"
+"x": "915f05f3c4c2",
+"L": [
+"python-programming",
+10
+]
 },
 {
 "w": "9",
 "t": "Using TensorFlow and Keras libraries; Overview on using libraries with AI Model",
 "k": "practical",
 "id": "96bf1e344420",
-"x": "98d8902510d0"
+"x": "98d8902510d0",
+"L": [
+"python-programming",
+13
+]
 },
 {
 "w": "10",
 "t": "Visualizing Data with Matplotlib Creating simple charts and graphs to understand data.",
 "k": "theoretical",
 "id": "94333044ef94",
-"x": "58db0c8199a4"
+"x": "58db0c8199a4",
+"L": [
+"python-programming",
+11
+]
 },
 {
 "w": "10",
 "t": "Building a Simple AI Model using TensorFlow & Keras",
 "k": "practical",
 "id": "f29149732d45",
-"x": "06fa4fa5b803"
+"x": "06fa4fa5b803",
+"L": [
+"python-programming",
+13
+]
 },
 {
 "w": "11",
 "t": "Creating Classes in Python",
 "k": "theoretical",
 "id": "c48a571837fd",
-"x": "4eb2d200c08c"
+"x": "4eb2d200c08c",
+"L": [
+"python-programming",
+9
+]
 },
 {
 "w": "12",
 "t": "Modular Programming in Python: how to organize code into modules",
 "k": "theoretical",
 "id": "3fc9f083b741",
-"x": "818116eb3734"
+"x": "818116eb3734",
+"L": [
+"python-programming",
+12
+]
 },
 {
 "w": "13",
 "t": "Error and Exception Handling in Python: Syntax Errors, Try and Except",
 "k": "theoretical",
 "id": "b5c1d8b5cf50",
-"x": "d3e236281a66"
+"x": "d3e236281a66",
+"L": [
+"python-programming",
+8
+]
 },
 {
 "w": "14",
 "t": "Introduction to TensorFlow and Keras libraries",
 "k": "theoretical",
 "id": "4f5882214e09",
-"x": "d68511f579ff"
+"x": "d68511f579ff",
+"L": [
+"python-programming",
+13
+]
 },
 {
 "w": "15",
 "t": "Overview on AI Model Concepts (Data Splitting & Performance Metrics)",
 "k": "theoretical",
 "id": "697366aed1f0",
-"x": "9f78c6731423"
+"x": "9f78c6731423",
+"L": [
+"python-programming",
+13
+]
+}
+],
+"lessons": [
+{
+"id": "python-programming",
+"title": "البرمجة بلغة بايثون"
 }
 ]
 },
@@ -1159,140 +1783,230 @@
 "t": "Basic concepts, systems of units, Electric charge, current, voltage, power and Ohm's law",
 "k": "theoretical",
 "id": "6f118a0454bb",
-"x": "853927c245ef"
+"x": "853927c245ef",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "1",
 "t": "Basic information and ohm’s law",
 "k": "practical",
 "id": "2b72201dc18f",
-"x": "e659b737be3a"
+"x": "e659b737be3a",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "2",
 "t": "Kirchhoff's Laws, Kirchhoff’s Voltage Law, Kirchhoff’s Current Law (Series dc Circuits and Parallel dc Circuits)",
 "k": "theoretical",
 "id": "626da8197dc2",
-"x": "c7982d5a78ff"
+"x": "c7982d5a78ff",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "2",
 "t": "Series and parallel circuits",
 "k": "practical",
 "id": "7190e104e586",
-"x": "aec0f6dd346d"
+"x": "aec0f6dd346d",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "3",
 "t": "Conversion of delta - connected resistance into an equivalent Wye connection & Vic versa",
 "k": "theoretical",
 "id": "69d576aea16d",
-"x": "f288bbdefc89"
+"x": "f288bbdefc89",
+"L": [
+"elec-fund-dc",
+7
+]
 },
 {
 "w": "3",
 "t": "Voltage and Current divider",
 "k": "practical",
 "id": "cd5fd001ebcc",
-"x": "95af14651fad"
+"x": "95af14651fad",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "4",
 "t": "Nodal Analysis and Mesh Analysis Superposition theorem and its application.",
 "k": "theoretical",
 "id": "7d3793198806",
-"x": "261ebcb2fe49"
+"x": "261ebcb2fe49",
+"L": [
+"elec-fund-dc",
+8
+]
 },
 {
 "w": "4",
 "t": "Delta-Star connection",
 "k": "practical",
 "id": "b1fbcb8829db",
-"x": "fe44d42343ea"
+"x": "fe44d42343ea",
+"L": [
+"elec-fund-dc",
+7
+]
 },
 {
 "w": "5",
 "t": "Thevenin's and Norton's theorems and maximum power transfer theorem",
 "k": "theoretical",
 "id": "6c8d6404558e",
-"x": "4f2b0e93d3ff"
+"x": "4f2b0e93d3ff",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "5",
 "t": "Mesh and Nodal",
 "k": "practical",
 "id": "3d835596548f",
-"x": "68d6459c83f0"
+"x": "68d6459c83f0",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "6",
 "t": "1. Definition and characteristics of alternating current. 2. Generation and waveform representation of AC. 3. Relationships and definitions of RMS value, average value, and their significance.",
 "k": "theoretical",
 "id": "c3c188d09d75",
-"x": "cb2d9b605eba"
+"x": "cb2d9b605eba",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "6",
 "t": "Superposition, Thevinen, and Norton theorems",
 "k": "practical",
 "id": "7179165dbd43",
-"x": "10b12381aa64"
+"x": "10b12381aa64",
+"L": [
+"elec-circuits-ac",
+6
+]
 },
 {
 "w": "7",
 "t": "Maximum Power Transfer",
 "k": "practical",
 "id": "1a7b9c7fa17b",
-"x": "da6d560ab1c8"
+"x": "da6d560ab1c8",
+"L": [
+"elec-fund-dc",
+10
+]
 },
 {
 "w": "8",
 "t": "Analyses of Alternating Current Circuits",
 "k": "theoretical",
 "id": "0498b46807d9",
-"x": "42e3b6a38336"
+"x": "42e3b6a38336",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "9",
 "t": "Phasor Relationships for AC Circuit Elements, voltage and current relations in pure resistive inductive and capacitive circuits.",
 "k": "theoretical",
 "id": "f47f8ebb8815",
-"x": "d3e4010477a2"
+"x": "d3e4010477a2",
+"L": [
+"elec-circuits-ac",
+2
+]
 },
 {
 "w": "10",
 "t": "Series and Parallel Configuration in AC Circuit",
 "k": "theoretical",
 "id": "9cbe06825428",
-"x": "c20a6e709e9c"
+"x": "c20a6e709e9c",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "11",
 "t": "Network Theorems in AC circuits, Superposition, Thevenin’s Theorem, Norton’s Theorem.",
 "k": "theoretical",
 "id": "89a2d9bcbe0e",
-"x": "25e977469013"
+"x": "25e977469013",
+"L": [
+"elec-circuits-ac",
+6
+]
 },
 {
 "w": "12",
 "t": "Power in AC circuits, Average power and power factor, Power Factor.",
 "k": "theoretical",
 "id": "f36a8eebcdfb",
-"x": "be94ef7f2278"
+"x": "be94ef7f2278",
+"L": [
+"elec-circuits-ac",
+5
+]
 },
 {
 "w": "13",
 "t": "Apparent power, Reactive Power",
 "k": "theoretical",
 "id": "69ef6a74a0ce",
-"x": "7993249e486e"
+"x": "7993249e486e",
+"L": [
+"elec-circuits-ac",
+5
+]
 },
 {
 "w": "14",
 "t": "complex power and power triangle:",
 "k": "theoretical",
 "id": "e5fee7f54e08",
-"x": "035f78004249"
+"x": "035f78004249",
+"L": [
+"elec-fund-dc",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "elec-fund-dc",
+"title": "أساسيات الهندسة الكهربائية (التيار المستمر)"
+},
+{
+"id": "elec-circuits-ac",
+"title": "الدوائر الكهربائية (التيار المتناوب)"
 }
 ]
 },
@@ -1313,28 +2027,44 @@
 "t": "Fundamental Concepts of complex numbers.",
 "k": "theoretical",
 "id": "b197491bf7d9",
-"x": "495ae462de1c"
+"x": "495ae462de1c",
+"L": [
+"adv-eng-math",
+0
+]
 },
 {
 "w": "2",
 "t": "Complex numbers properties- power and roots",
 "k": "theoretical",
 "id": "ed98d6bc5e90",
-"x": "1740840a5da2"
+"x": "1740840a5da2",
+"L": [
+"adv-eng-math",
+0
+]
 },
 {
 "w": "3",
 "t": "Introduction to Inverse Trigonometric function and their differentiation",
 "k": "theoretical",
 "id": "eb70b90d6a21",
-"x": "2c034707b75a"
+"x": "2c034707b75a",
+"L": [
+"eng-math1",
+12
+]
 },
 {
 "w": "4",
 "t": "Inverse Trigonometric function Integration",
 "k": "theoretical",
 "id": "48e83f67920a",
-"x": "a92667d8955f"
+"x": "a92667d8955f",
+"L": [
+"eng-math1",
+12
+]
 },
 {
 "w": "5",
@@ -1348,28 +2078,44 @@
 "t": "Methods of integration – Integration using Partial fraction method",
 "k": "theoretical",
 "id": "eb1e5507e0d8",
-"x": "9da52ec909d8"
+"x": "9da52ec909d8",
+"L": [
+"eng-math1",
+7
+]
 },
 {
 "w": "8",
 "t": "Methods of integration – Integration by substitution,",
 "k": "theoretical",
 "id": "324deba8de9f",
-"x": "d8416ee2b2ad"
+"x": "d8416ee2b2ad",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "9",
 "t": "Methods of integration –Powers of sine and cosine.",
 "k": "theoretical",
 "id": "a929cfdfb1c6",
-"x": "6e09a8165de9"
+"x": "6e09a8165de9",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "10",
 "t": "Integration applications – Area under curve and Area between two curves",
 "k": "theoretical",
 "id": "4f9733fbc655",
-"x": "4b4e72191c5b"
+"x": "4b4e72191c5b",
+"L": [
+"eng-math1",
+9
+]
 },
 {
 "w": "11",
@@ -1383,21 +2129,47 @@
 "t": "Integration applications – Volume of solid using Disk and Washer methods",
 "k": "theoretical",
 "id": "ec0973abf14f",
-"x": "4efa2d1caa0d"
+"x": "4efa2d1caa0d",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "13",
 "t": "Introduction to polar coordinates and its properties",
 "k": "theoretical",
 "id": "967061f8a615",
-"x": "613795a3dba2"
+"x": "613795a3dba2",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "14",
 "t": "Integral applications using polar coordinates – Area and length of curve",
 "k": "theoretical",
 "id": "ecfff20f2883",
-"x": "d824a4866637"
+"x": "d824a4866637",
+"L": [
+"calculus-supplement",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
+},
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة"
 }
 ]
 },
@@ -1418,63 +2190,99 @@
 "t": "Grammer (1) (tenses: present, past, future), question, questions word, Everyday English (social expression)",
 "k": "theoretical",
 "id": "2e4983071b68",
-"x": "de55e4e51fcb"
+"x": "de55e4e51fcb",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "2",
 "t": "Grammer (2): Present tenses (present simpl, present continuous (have and have got) Everyday English (Making conversation)",
 "k": "theoretical",
 "id": "01c188a6cf05",
-"x": "960f4b62955b"
+"x": "960f4b62955b",
+"L": [
+"english",
+8
+]
 },
 {
 "w": "3",
 "t": "Grammer (3) Past tenses (past simple, past continuous) Vocabulary (Regular and Irregular verbs), Adverbs Everyday English (Saying when)",
 "k": "theoretical",
 "id": "d68d38ad0286",
-"x": "656592e424e2"
+"x": "656592e424e2",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "4",
 "t": "Grammer (4): Quantity, articles Everyday English (Can you came for dinner, Requests",
 "k": "theoretical",
 "id": "5a7ad6fc9fa1",
-"x": "c54b84c359eb"
+"x": "c54b84c359eb",
+"L": [
+"english",
+3
+]
 },
 {
 "w": "5",
 "t": "Grammer (5) : Verbs patterns, future forms Vocabulary: Phrasal verb (literal, Idiomatic) Everyday English (Expressing doubt and certainty)",
 "k": "theoretical",
 "id": "23688f3ddd57",
-"x": "476bc69c0349"
+"x": "476bc69c0349",
+"L": [
+"english",
+12
+]
 },
 {
 "w": "6",
 "t": "Grammer (6): what like, Comparative and superlative adjective Everyday English: What's on",
 "k": "theoretical",
 "id": "cba3954ad2d8",
-"x": "5f144d15f860"
+"x": "5f144d15f860",
+"L": [
+"english",
+7
+]
 },
 {
 "w": "7",
 "t": "Grammer (7): Present perfect, Indefinite past, ever and never Everyday English: Agree with me, word with two meaning, go together, prepositions.",
 "k": "theoretical",
 "id": "68b0f351e15d",
-"x": "655fa4eb6a17"
+"x": "655fa4eb6a17",
+"L": [
+"english",
+10
+]
 },
 {
 "w": "8",
 "t": "Vocabulary (right word, wrong word, verbs with similar meaning, adjective and noun that go together, Synonyms, Antonyms",
 "k": "theoretical",
 "id": "ba1ac481b8c3",
-"x": "915097394236"
+"x": "915097394236",
+"L": [
+"english",
+14
+]
 },
 {
 "w": "9",
 "t": "Writing practice: narrative or descriptive essays",
 "k": "theoretical",
 "id": "304381b7171b",
-"x": "cd3e145d533a"
+"x": "cd3e145d533a",
+"L": [
+"english",
+13
+]
 },
 {
 "w": "11",
@@ -1488,7 +2296,11 @@
 "t": "Grammar review: passive voice and relative clauses.",
 "k": "theoretical",
 "id": "20a6e14f7fae",
-"x": "54af1e88ae0c"
+"x": "54af1e88ae0c",
+"L": [
+"english",
+12
+]
 },
 {
 "w": "13",
@@ -1503,6 +2315,12 @@
 "k": "theoretical",
 "id": "21b795413f6b",
 "x": "2ebb728f349f"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -1523,91 +2341,143 @@
 "t": "Introduction to Dynamics – Concepts, motion types, coordinate systems",
 "k": "theoretical",
 "id": "aa3c08a4c43e",
-"x": "5e07405f316c"
+"x": "5e07405f316c",
+"L": [
+"engineering-dynamics",
+0
+]
 },
 {
 "w": "2",
 "t": "Kinematics of Particles – Rectilinear & curvilinear motion",
 "k": "theoretical",
 "id": "efe87039f5b9",
-"x": "945bfdcb27d9"
+"x": "945bfdcb27d9",
+"L": [
+"engineering-dynamics",
+0
+]
 },
 {
 "w": "3",
 "t": "Kinetics of Particles (Newton’s Laws) – F = ma applications",
 "k": "theoretical",
 "id": "1337e2353374",
-"x": "2148dcfa1b6a"
+"x": "2148dcfa1b6a",
+"L": [
+"engineering-dynamics",
+2
+]
 },
 {
 "w": "4",
 "t": "Work–Energy Principle – Kinetic & potential energy, power",
 "k": "theoretical",
 "id": "e2c0828db5f8",
-"x": "51bc479ef64a"
+"x": "51bc479ef64a",
+"L": [
+"engineering-dynamics",
+3
+]
 },
 {
 "w": "5",
 "t": "Impulse–Momentum Principle – Linear momentum, collisions",
 "k": "theoretical",
 "id": "7d6cc39c711f",
-"x": "2e8980a9e126"
+"x": "2e8980a9e126",
+"L": [
+"fluid-mechanics",
+6
+]
 },
 {
 "w": "6",
 "t": "Systems of Particles – Mass center, linear & angular momentum",
 "k": "theoretical",
 "id": "98888436b5a8",
-"x": "4ad70910fd72"
+"x": "4ad70910fd72",
+"L": [
+"engineering-dynamics",
+4
+]
 },
 {
 "w": "7",
 "t": "Rigid Body Kinematics – Rotation about axes, plane motion",
 "k": "theoretical",
 "id": "aa68edb2d8f5",
-"x": "c32bb1923663"
+"x": "c32bb1923663",
+"L": [
+"engineering-dynamics",
+5
+]
 },
 {
 "w": "8",
 "t": "Rigid Body Kinetics – Moments of inertia, equations of motion",
 "k": "theoretical",
 "id": "2423fba49019",
-"x": "591661db86ab"
+"x": "591661db86ab",
+"L": [
+"engineering-dynamics",
+6
+]
 },
 {
 "w": "9",
 "t": "Vibration Fundamentals – Simple harmonic motion (SHM)",
 "k": "theoretical",
 "id": "a04f453ab0d1",
-"x": "963e3514feea"
+"x": "963e3514feea",
+"L": [
+"engineering-dynamics",
+7
+]
 },
 {
 "w": "10",
 "t": "Introduction to Fluids – Fluid properties, pressure, density",
 "k": "theoretical",
 "id": "4d94a31eb515",
-"x": "fe61e6a63340"
+"x": "fe61e6a63340",
+"L": [
+"fluid-mechanics",
+0
+]
 },
 {
 "w": "11",
 "t": "Fluid Statics – Pascal’s law, buoyancy, manometry",
 "k": "theoretical",
 "id": "1ea2cf7e83e0",
-"x": "1f90523efb7b"
+"x": "1f90523efb7b",
+"L": [
+"fluid-mechanics",
+1
+]
 },
 {
 "w": "12",
 "t": "Fluid Dynamics – Continuity & Bernoulli equations",
 "k": "theoretical",
 "id": "81a9aeb68bed",
-"x": "0a89ed189981"
+"x": "0a89ed189981",
+"L": [
+"fluid-mechanics",
+4
+]
 },
 {
 "w": "13",
 "t": "Internal Flow & Losses – Reynolds number, laminar vs turbulent flow",
 "k": "theoretical",
 "id": "c10f19c12ff6",
-"x": "4c2125fba689"
+"x": "4c2125fba689",
+"L": [
+"fluid-mechanics",
+7
+]
 },
 {
 "w": "14",
@@ -1615,6 +2485,16 @@
 "k": "theoretical",
 "id": "1cae5f88efd8",
 "x": "af2c28fbeeec"
+}
+],
+"lessons": [
+{
+"id": "engineering-dynamics",
+"title": "الميكانيك الهندسي: الديناميك"
+},
+{
+"id": "fluid-mechanics",
+"title": "ميكانيك الموائع"
 }
 ]
 },
@@ -1635,98 +2515,154 @@
 "t": "Introduction to Digital Systems and Number Systems overview of digital systems, binary representation, number-base conversions, octal and hexadecimal numbers.",
 "k": "theoretical",
 "id": "34fd2a3eb9ee",
-"x": "d8d3caa30c96"
+"x": "d8d3caa30c96",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "1",
 "t": "logic gates",
 "k": "practical",
 "id": "15f292936238",
-"x": "0aa4f8dad87e"
+"x": "0aa4f8dad87e",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "2",
 "t": "Complements and Signed Numbers 1’s and 2’s complements, signed binary arithmetic, binary codes (BCD, Gray).",
 "k": "theoretical",
 "id": "53273686ab0f",
-"x": "935826442678"
+"x": "935826442678",
+"L": [
+"digital-logic",
+1
+]
 },
 {
 "w": "2",
 "t": "logic gates",
 "k": "practical",
 "id": "76f061d93706",
-"x": "17ba72b9c736"
+"x": "17ba72b9c736",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "3",
 "t": "Logic Gates and Binary Logic basic logic operations, truth tables, AND/OR/NOT/NAND/NOR/XOR/XNOR gates, circuit implementation.",
 "k": "theoretical",
 "id": "8ba0d6c237be",
-"x": "fcd43f3ee27a"
+"x": "fcd43f3ee27a",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "3",
 "t": "Basic Combinational Logic Circuits",
 "k": "practical",
 "id": "3c8d08ba035e",
-"x": "f0f9b3dee77a"
+"x": "f0f9b3dee77a",
+"L": [
+"digital-logic",
+6
+]
 },
 {
 "w": "4",
 "t": "Boolean Algebra and Simplification basic laws and theorems, DeMorgan’s laws, canonical forms, Boolean simplification.",
 "k": "theoretical",
 "id": "a888ec0c7912",
-"x": "6840aee91d19"
+"x": "6840aee91d19",
+"L": [
+"digital-logic",
+4
+]
 },
 {
 "w": "4",
 "t": "Implementing Combinational Logic.",
 "k": "practical",
 "id": "9ed07c358d8d",
-"x": "b9507e3a1dc3"
+"x": "b9507e3a1dc3",
+"L": [
+"digital-logic",
+6
+]
 },
 {
 "w": "5",
 "t": "Karnaugh Map Minimization K-map simplification (2, 3, 4 variables), SOP/POS expressions, don’t-care conditions, NAND/NOR implementation.",
 "k": "theoretical",
 "id": "07fb8293ee14",
-"x": "c365d9f5779f"
+"x": "c365d9f5779f",
+"L": [
+"digital-logic",
+5
+]
 },
 {
 "w": "5",
 "t": "Combinational Logic NOR Gates",
 "k": "practical",
 "id": "50bbce0cf3d7",
-"x": "2aa56f2d70db"
+"x": "2aa56f2d70db",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "6",
 "t": "Combinational Logic Design I design and analysis of adders, subtractors, decoders, and encoders.",
 "k": "theoretical",
 "id": "d4560df134a7",
-"x": "a6ce2410b312"
+"x": "a6ce2410b312",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "6",
 "t": "Combinational Logic Using NAND gates",
 "k": "practical",
 "id": "28a41edbb59e",
-"x": "e7c9ec398e8e"
+"x": "e7c9ec398e8e",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "7",
 "t": "Combinational Logic Design II multiplexers, demultiplexers, magnitude comparators, and design practice.",
 "k": "theoretical",
 "id": "1fd61625a5ac",
-"x": "95eb9f4e0470"
+"x": "95eb9f4e0470",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "8",
 "t": "adders",
 "k": "practical",
 "id": "f88d4758773a",
-"x": "e6a31ec00104"
+"x": "e6a31ec00104",
+"L": [
+"digital-logic",
+7
+]
 },
 {
 "w": "9",
@@ -1740,35 +2676,55 @@
 "t": "Comparator",
 "k": "practical",
 "id": "e5c3227ae7ea",
-"x": "0fde2c138eb8"
+"x": "0fde2c138eb8",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "10",
 "t": "Latches SR latch, D latch, gated latch, timing characteristics, and circuit implementation.",
 "k": "theoretical",
 "id": "075c6bf43a19",
-"x": "41553a096844"
+"x": "41553a096844",
+"L": [
+"digital-systems",
+0
+]
 },
 {
 "w": "10",
 "t": "Decoders",
 "k": "practical",
 "id": "92d4582af8a3",
-"x": "e89a31dd1234"
+"x": "e89a31dd1234",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "11",
 "t": "Flip-Flops D, JK, T, and SR flip-flops; edge-triggered operation; truth tables; timing and setup/hold analysis.",
 "k": "theoretical",
 "id": "56fbb74ce9bb",
-"x": "76b1264ebdad"
+"x": "76b1264ebdad",
+"L": [
+"digital-systems",
+1
+]
 },
 {
 "w": "11",
 "t": "Encoders",
 "k": "practical",
 "id": "578e9ab49e50",
-"x": "3fc881b59369"
+"x": "3fc881b59369",
+"L": [
+"digital-logic",
+8
+]
 },
 {
 "w": "12",
@@ -1782,7 +2738,11 @@
 "t": "Multiplexers",
 "k": "practical",
 "id": "5d79368f07bc",
-"x": "8618940e1f7d"
+"x": "8618940e1f7d",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "13",
@@ -1796,7 +2756,11 @@
 "t": "Demultiplexers",
 "k": "practical",
 "id": "e0aa9fe9e678",
-"x": "b6f2bed99104"
+"x": "b6f2bed99104",
+"L": [
+"digital-logic",
+9
+]
 },
 {
 "w": "14",
@@ -1804,6 +2768,16 @@
 "k": "theoretical",
 "id": "cbb18d39a58f",
 "x": "caa2188f5a6c"
+}
+],
+"lessons": [
+{
+"id": "digital-logic",
+"title": "المنطق الرقمي والدوائر التوافقية"
+},
+{
+"id": "digital-systems",
+"title": "الأنظمة الرقمية (الدوائر التتابعية والمحولات)"
 }
 ]
 },
@@ -1824,42 +2798,66 @@
 "t": "Meaning of right in the Arabic language and The concept of human rights",
 "k": "theoretical",
 "id": "af35efa35b32",
-"x": "4906b83f6263"
+"x": "4906b83f6263",
+"L": [
+"human-rights",
+0
+]
 },
 {
 "w": "2",
 "t": "Definition of human rights and the Universal Declaration of Human Rights",
 "k": "theoretical",
 "id": "93c8f5acbe2f",
-"x": "3167a216c649"
+"x": "3167a216c649",
+"L": [
+"human-rights",
+3
+]
 },
 {
 "w": "3",
 "t": "The wisdom of God Almighty granting human rights and the French Declaration of Human and Citizen Rights",
 "k": "theoretical",
 "id": "79422b48580f",
-"x": "60c436705b7a"
+"x": "60c436705b7a",
+"L": [
+"human-rights",
+6
+]
 },
 {
 "w": "4",
 "t": "Human rights in the Mesopotamian civilization",
 "k": "theoretical",
 "id": "3e3391c2d064",
-"x": "e1c96812bcbf"
+"x": "e1c96812bcbf",
+"L": [
+"human-rights",
+6
+]
 },
 {
 "w": "5",
 "t": "The Social System in Mesopotamia Civilization",
 "k": "theoretical",
 "id": "20ef62ebee8e",
-"x": "26c61b83d127"
+"x": "26c61b83d127",
+"L": [
+"human-rights",
+6
+]
 },
 {
 "w": "6",
 "t": "the Universal Declaration of Human Rights",
 "k": "theoretical",
 "id": "1d95be47dca7",
-"x": "087b938175d8"
+"x": "087b938175d8",
+"L": [
+"human-rights",
+3
+]
 },
 {
 "w": "7",
@@ -1873,49 +2871,83 @@
 "t": "Fundamental rights and freedoms: the right to life and the right to dignity, liberty and personal safety",
 "k": "theoretical",
 "id": "9ba8b6769f5a",
-"x": "a1325402d3f1"
+"x": "a1325402d3f1",
+"L": [
+"human-rights",
+1
+]
 },
 {
 "w": "10",
 "t": "The right to privacy, freedom of residence and movement, and the right to nationality",
 "k": "theoretical",
 "id": "83361ed40b2f",
-"x": "cb26b6640ecc"
+"x": "cb26b6640ecc",
+"L": [
+"human-rights",
+1
+]
 },
 {
 "w": "11",
 "t": "Intellectual rights and freedoms: freedom of belief and religion, freedom of opinion and expression, the right to assembly and assembly, and the right not to assemble",
 "k": "theoretical",
 "id": "f53ba46b31c1",
-"x": "81ca6bf158be"
+"x": "81ca6bf158be",
+"L": [
+"human-rights",
+1
+]
 },
 {
 "w": "12",
 "t": "Freedom of the press, freedom of radio, television, cinema and theatre, freedom of education and the right to form associations and political parties",
 "k": "theoretical",
 "id": "60752075fda3",
-"x": "ced8dd43fc6a"
+"x": "ced8dd43fc6a",
+"L": [
+"human-rights",
+1
+]
 },
 {
 "w": "13",
 "t": "Political rights: the right to equality and election",
 "k": "theoretical",
 "id": "922ba8e1c105",
-"x": "fcbf6437d566"
+"x": "fcbf6437d566",
+"L": [
+"human-rights",
+1
+]
 },
 {
 "w": "14",
 "t": "Democracy concept and definition",
 "k": "theoretical",
 "id": "a372236e0cff",
-"x": "98ccb24ceb41"
+"x": "98ccb24ceb41",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "15",
 "t": "Types of democracy",
 "k": "theoretical",
 "id": "35fc87d91aed",
-"x": "2bcd30f9a0ba"
+"x": "2bcd30f9a0ba",
+"L": [
+"human-rights",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 }

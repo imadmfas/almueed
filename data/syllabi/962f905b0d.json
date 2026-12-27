@@ -123,14 +123,22 @@
 "t": "Construction and application of ellipses and ogee curves; introduction to drawing scales and scale selection.",
 "k": "theoretical",
 "id": "0a4ba8b30e60",
-"x": "0eff3b4d8d37"
+"x": "0eff3b4d8d37",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "6",
 "t": "Drawing ellipses and ogee curves; application of appropriate drawing scales in a prepared exercise.",
 "k": "practical",
 "id": "584dafd04fed",
-"x": "9b57435ffc67"
+"x": "9b57435ffc67",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "7",
@@ -173,7 +181,11 @@
 "t": "Preparation of three orthographic views of selected objects, including visible and hidden details.",
 "k": "practical",
 "id": "26fc765fffe5",
-"x": "f8c8dc60b6b8"
+"x": "f8c8dc60b6b8",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "9",
@@ -280,14 +292,22 @@
 "t": "Introduction to engineering mechanics; scope and fundamental concepts; Newton’s laws; SI units and unit conversions; scalar and vector quantities.",
 "k": "theoretical",
 "id": "7c31575b0267",
-"x": "842e613b4067"
+"x": "842e613b4067",
+"L": [
+"engineering-mechanics",
+0
+]
 },
 {
 "w": "2",
 "t": "Force vectors; parallelogram law; resolution of forces into rectangular components; composition of forces.",
 "k": "theoretical",
 "id": "acc89d84535d",
-"x": "7e51ff53aa46"
+"x": "7e51ff53aa46",
+"L": [
+"engineering-mechanics",
+2
+]
 },
 {
 "w": "3",
@@ -837,9 +857,8 @@
 "x": "92730fc8b3f6",
 "L": [
 "human-rights",
-8
-],
-"m": "auto"
+7
+]
 },
 {
 "w": "2",
@@ -849,7 +868,7 @@
 "x": "c2638997b1ff",
 "L": [
 "human-rights",
-3
+9
 ]
 },
 {
@@ -1593,8 +1612,7 @@
 "L": [
 "engineering-drawing-autocad",
 3
-],
-"m": "auto"
+]
 },
 {
 "w": "4",
@@ -1627,8 +1645,7 @@
 "L": [
 "engineering-drawing-autocad",
 3
-],
-"m": "auto"
+]
 },
 {
 "w": "6",

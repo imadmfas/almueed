@@ -32,7 +32,11 @@
 "t": "Intervals and Absolute Values Study of interval notation and absolute values, as well as strategies for solving inequality problems.",
 "k": "theoretical",
 "id": "62e0eb7bb1e6",
-"x": "901895f101c5"
+"x": "901895f101c5",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "3",
@@ -46,49 +50,77 @@
 "t": "Functions Definition, classification, and operations involving functions, including their domain and range.",
 "k": "theoretical",
 "id": "fdc0e38c74c6",
-"x": "0d371c512ac1"
+"x": "0d371c512ac1",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "5",
 "t": "Properties of Limits Examination of limits, basic limit laws, and their applications.",
 "k": "theoretical",
 "id": "5000fdd04653",
-"x": "7f1442d9983e"
+"x": "7f1442d9983e",
+"L": [
+"eng-math1",
+1
+]
 },
 {
 "w": "6",
 "t": "Continuity Analysis of function continuity and criteria for assessing it.",
 "k": "theoretical",
 "id": "f4ca28e7d729",
-"x": "ab99dda3717b"
+"x": "ab99dda3717b",
+"L": [
+"eng-math1",
+1
+]
 },
 {
 "w": "8",
 "t": "Trigonometric Functions Overview of trigonometric functions, their identities, and applications.",
 "k": "theoretical",
 "id": "386b3a9536dc",
-"x": "57d67d075d60"
+"x": "57d67d075d60",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "9",
 "t": "Derivative Rules Review differentiation rules for polynomials, exponential, and logarithmic functions.",
 "k": "theoretical",
 "id": "bc376b129e0a",
-"x": "dedd106f11d3"
+"x": "dedd106f11d3",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "10",
 "t": "Trigonometric Derivatives Exploration of differentiation rules for trigonometric functions and their inverses.",
 "k": "theoretical",
 "id": "94471c016bd5",
-"x": "b79f71c77213"
+"x": "b79f71c77213",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "11",
 "t": "Applications of Derivatives Introduction to L'Hôpital's Rule, understanding increasing and decreasing functions, and concavity.",
 "k": "theoretical",
 "id": "efb71ec50e58",
-"x": "de07c844c526"
+"x": "de07c844c526",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "12",
@@ -109,7 +141,11 @@
 "t": "The First Fundamental Theorem of Calculus An explanation of the relationship between integrals and derivatives is illustrated with examples.",
 "k": "theoretical",
 "id": "df3b3b41037d",
-"x": "644adebe9b04"
+"x": "644adebe9b04",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "15",
@@ -117,6 +153,12 @@
 "k": "theoretical",
 "id": "a3ef0583de0d",
 "x": "c727a84ef006"
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
 }
 ]
 },
@@ -137,154 +179,242 @@
 "t": "Introduction to Critical Thinking Introduction and motivation Definitions and origins Mental and behavioral traits Common cognitive biases Reading, argument, and evidence Real-world analysis Reading: - Critical Thinking Skills: Effective Analysis, Argument and Reflection , by: Stella Cottrell - @ 2024 , 4th ed..",
 "k": "theoretical",
 "id": "0303eff038c4",
-"x": "e69897ef8b36"
+"x": "e69897ef8b36",
+"L": [
+"critical-thinking",
+0
+]
 },
 {
 "w": "1",
 "t": "Introduction to Critical Thinking - Practical Application - Cognitive Bias Identification Exercise: Students analyze real-world examples (news articles, advertisements) to identify cognitive biases such as confirmation bias, anchoring bias, and availability heuristic - Argument vs. Non-Argument Classification: Interactive exercises where students distinguish between arguments and mere assertions - Group Discussion: Analyzing case studies demonstrating the importance of critical thinking in everyday decision-making - Self-Assessment Tool: Students complete a critical thinking skills inventory to identify their baseline strengths and areas for development",
 "k": "practical",
 "id": "81b8cc561b9f",
-"x": "2900a9d7fa2b"
+"x": "2900a9d7fa2b",
+"L": [
+"critical-thinking",
+0
+]
 },
 {
 "w": "2",
 "t": "Rules for Constructing Logical Arguments General Rules for Good Arguments Examples and Statistics Arguing by Analogy From Short Argument to Full Essay Reading: - Weston, A Rulebook for Arguments, Chapters 1–3.",
 "k": "theoretical",
 "id": "633ef24e192a",
-"x": "59359bf9d96d"
+"x": "59359bf9d96d",
+"L": [
+"critical-thinking",
+1
+]
 },
 {
 "w": "2",
 "t": "Constructing and Analyzing Arguments - Argument Mapping Workshop: Students practice creating visual argument maps (premise-conclusion diagrams) for complex arguments from various sources - Examples and Statistics Analysis: Evaluating the strength and relevance of examples",
 "k": "practical",
 "id": "81f0a983eb17",
-"x": "34541546b180"
+"x": "34541546b180",
+"L": [
+"critical-thinking",
+1
+]
 },
 {
 "w": "3",
 "t": "Logic and Fundamentals of Reasoning Reasoning Inference Comparison of Reasoning and Inference Types of Inference Deductive and Inductive Logic Structure of Logical Arguments Common Logical Fallacies Reading: - Critical Thinking in the Age of Artificial Intelligence, Chapter 1&2",
 "k": "theoretical",
 "id": "bfff5963d053",
-"x": "9ecefd7c36ad"
+"x": "9ecefd7c36ad",
+"L": [
+"critical-thinking",
+2
+]
 },
 {
 "w": "3",
 "t": "Logic Fundamentals - Hands-on Practice - Deductive Reasoning Exercises: Solving syllogisms and identifying valid/invalid argument forms (Modus Ponens, Modus Tollens, etc.) - Inductive Reasoning Practice: Analyzing patterns and making probabilistic inferences from data sets - Logical Fallacy Hunt: Students examine opinion pieces, political speeches, or social media posts to identify and categorize common logical fallacies (ad hominem, straw man, false dilemma, slippery slope, etc.) - Truth Tables Construction: Practicing formal logic through truth table exercises for basic logical operators - Case Study Analysis: Evaluating the logical structure of arguments in AI-related ethical debates",
 "k": "practical",
 "id": "062640d540e1",
-"x": "433493f1d1cf"
+"x": "433493f1d1cf",
+"L": [
+"critical-thinking",
+2
+]
 },
 {
 "w": "4",
 "t": "Analyzing and Evaluating Arguments Argument Analysis Evaluation Criteria Evaluating Information Sources Applications in AI Advanced Skills and Practical Tips Real-World Case Studies Reading: - Critical Thinking: Tools for Taking Charge of Your Professional and Personal Life",
 "k": "theoretical",
 "id": "b343891f494c",
-"x": "49dc6c10c16a"
+"x": "49dc6c10c16a",
+"L": [
+"critical-thinking",
+1
+]
 },
 {
 "w": "4",
 "t": "Evaluating Arguments and Sources - Source Credibility Assessment: Students evaluate multiple online sources on the same topic using CRAAP test (Currency, Relevance, Authority, Accuracy, Purpose) - Fact-Checking Exercise: Using fact-checking tools and techniques to verify claims from news articles and social media - AI-Generated Content Analysis: Identifying potential biases, inaccuracies, or limitations in AI-generated text - Comparative Analysis: Students compare treatment of the same topic across different media outlets to identify bias and perspective - Group Presentation Preparation: Begin working on critical analysis projects",
 "k": "practical",
 "id": "d930c5d6c958",
-"x": "6333033377db"
+"x": "6333033377db",
+"L": [
+"critical-thinking",
+3
+]
 },
 {
 "w": "5",
 "t": "Cognitive and Data Biases Cognitive biases: confirmation bias, anchoring. Data and algorithmic biases.",
 "k": "theoretical",
 "id": "a9626c18a0a3",
-"x": "fba0c1d5b286"
+"x": "fba0c1d5b286",
+"L": [
+"critical-thinking",
+0
+]
 },
 {
 "w": "5",
 "t": "Cognitive and Data Biases Workshop - Cognitive Bias Simulation Games: Interactive activities demonstrating confirmation bias, anchoring effect, and availability heuristic - Dataset Bias Detection: Students analyze real datasets to identify sampling bias, selection bias, and measurement bias - Algorithmic Bias Case Studies: Examining documented cases of algorithmic bias (facial recognition, hiring algorithms, credit scoring) - Debiasing Strategies Practice: Applying techniques to minimize cognitive biases in decision-making",
 "k": "practical",
 "id": "37eb4bd636d9",
-"x": "3a7b86fe6e12"
+"x": "3a7b86fe6e12",
+"L": [
+"critical-thinking",
+0
+]
 },
 {
 "w": "6",
 "t": "Creative Thinking and Problem Solving Accuracy vs. Precision/Recall. Overfitting and Underfitting. Reading: Absolute Essentials of Creative Thinking and Problem Solving\" Tony Proctor",
 "k": "theoretical",
 "id": "1465c72daed5",
-"x": "5e5bb911330e"
+"x": "5e5bb911330e",
+"L": [
+"ai-fundamentals",
+8
+]
 },
 {
 "w": "6",
 "t": "Creative Problem-Solving Workshop - Brainstorming Session: Using structured techniques (mind mapping, SCAMPER, six thinking hats) to generate creative solutions - Lateral Thinking Puzzles: Solving non-traditional problems requiring creative approaches - Overfitting/Underfitting Exercise: Analyzing machine learning model performance scenarios and determining appropriate model complexity - Precision vs. Recall Trade-offs: Practical exercises on balancing different performance metrics in AI systems - Innovation Challenge: Students apply creative thinking to propose solutions for real- world problems - Quiz 1 Review and Discussion",
 "k": "practical",
 "id": "1bec916a6a15",
-"x": "100b92dc3fe3"
+"x": "100b92dc3fe3",
+"L": [
+"critical-thinking",
+6
+]
 },
 {
 "w": "8",
 "t": "Statistical Thinking and Decision-Making Statistical thinking Principles Probability and Uncertainty Reading: Critical Thinking and Creative Analogies in Statistics, Science, and Technology Essential Skills for the AI Era",
 "k": "theoretical",
 "id": "d1bf62dc822e",
-"x": "53667e61a4c1"
+"x": "53667e61a4c1",
+"L": [
+"critical-thinking",
+4
+]
 },
 {
 "w": "8",
 "t": "Statistical Thinking - Principles and Probability - Descriptive Statistics Exercise: Students analyze real datasets, calculating and interpreting measures of central tendency and variability - Probability Scenarios: Solving real-world probability problems (medical testing, risk assessment) - Bayesian Reasoning Practice: Applying Bayes' theorem to update beliefs based on new evidence - Uncertainty Quantification: Exercises on expressing and communicating uncertainty appropriately - Data Visualization Critique: Evaluating the effectiveness and potential misleading aspects of various data visualizations",
 "k": "practical",
 "id": "d19a22ec9312",
-"x": "78b7777cee58"
+"x": "78b7777cee58",
+"L": [
+"critical-thinking",
+4
+]
 },
 {
 "w": "9",
 "t": "Statistical Thinking and Decision-Making Correlation and Casual Data – Driven Decision Reading: Critical Thinking and Creative Analogies in Statistics, Science, and Technology Essential Skills for the AI Era",
 "k": "theoretical",
 "id": "114a4c049d0a",
-"x": "c9cd03ed176e"
+"x": "c9cd03ed176e",
+"L": [
+"critical-thinking",
+4
+]
 },
 {
 "w": "9",
 "t": "Correlation, Causation, and Data-Driven Decisions - Correlation Analysis: Using real datasets to calculate and interpret correlation coefficients - Causation vs. Correlation Exercises: Analyzing scenarios to distinguish between",
 "k": "practical",
 "id": "86791667a9d9",
-"x": "1b326bf280a0"
+"x": "1b326bf280a0",
+"L": [
+"critical-thinking",
+4
+]
 },
 {
 "w": "10",
 "t": "Effective Communication The Logical Structure of Communication",
 "k": "theoretical",
 "id": "af54468cb1f1",
-"x": "15d322da1eea"
+"x": "15d322da1eea",
+"L": [
+"critical-thinking",
+6
+]
 },
 {
 "w": "10",
 "t": "Effective Communication - Logical Structure - Argument Structuring Workshop: Students practice organizing complex ideas into clear, logical presentations - Thesis Statement Development: Crafting strong, defensible thesis statements for argumentative essays - Counterargument Integration: Exercises on acknowledging and refuting opposing viewpoints effectively - Logical Flow Analysis: Students evaluate and improve the coherence and logical progression of sample texts - Presentation Skills Practice: Short individual presentations on course-related topics with peer feedback on logical structure",
 "k": "practical",
 "id": "d1846e974dbf",
-"x": "fcd7dab1757e"
+"x": "fcd7dab1757e",
+"L": [
+"critical-thinking",
+6
+]
 },
 {
 "w": "11",
 "t": "Effective Communication Psychological Barriers to Effective Communication Reading: Paul, R & ,.Elder, L. (2006 .)Critical Thinking: Tools for Taking Charge of Your Learning and Your Life(",
 "k": "theoretical",
 "id": "6474f361e6a2",
-"x": "e47f6094098e"
+"x": "e47f6094098e",
+"L": [
+"critical-thinking",
+6
+]
 },
 {
 "w": "11",
 "t": "Overcoming Communication Barriers - Active Listening Exercise: Paired activities focusing on understanding before responding - Assumption Identification: Students analyze their own and others' unstated assumptions in arguments - Emotional Reasoning Recognition: Identifying when emotions override logic in decision-making and communication - Framing Effects Demonstration: Interactive exercises showing how message framing influences interpretation - Difficult Conversations Role-Play: Practicing critical thinking in emotionally charged discussions - Reflective Writing: Students analyze a personal communication challenge through a critical thinking lens",
 "k": "practical",
 "id": "fbcf78662e8d",
-"x": "b88a0b8a2a82"
+"x": "b88a0b8a2a82",
+"L": [
+"critical-thinking",
+6
+]
 },
 {
 "w": "12",
 "t": "Decisions Under Uncertainty Expected Utility. Value of Information. Reading: Decision Making Under Uncertainty: Theory and Application",
 "k": "theoretical",
 "id": "8e668df3a8da",
-"x": "248be85af045"
+"x": "248be85af045",
+"L": [
+"critical-thinking",
+5
+]
 },
 {
 "w": "12",
 "t": "Decision-Making Under Uncertainty - Expected Utility Calculations: Students solve decision problems using expected value and expected utility - Decision Trees Construction: Creating and analyzing decision trees for multi-stage decisions under uncertainty - Value of Information Analysis: Calculating how much it's worth to obtain additional",
 "k": "practical",
 "id": "6173348a4dc8",
-"x": "b16297050e0f"
+"x": "b16297050e0f",
+"L": [
+"critical-thinking",
+5
+]
 },
 {
 "w": "13",
@@ -305,14 +435,22 @@
 "t": "Ethics and Responsibility in AI Issues of privacy, transparency, and fairness. Principles of AI ethics. Reading: The Ethics of Artificial Intelligence",
 "k": "theoretical",
 "id": "9d8c1f392c7e",
-"x": "3c4ef7596cc3"
+"x": "3c4ef7596cc3",
+"L": [
+"ai-fundamentals",
+14
+]
 },
 {
 "w": "14",
 "t": "AI Ethics - Privacy, Transparency, and Fairness - Ethical Dilemma Analysis: Students analyze real-world AI ethics case studies (facial recognition, autonomous vehicles, algorithmic hiring) - Privacy Impact Assessment: Evaluating privacy implications of AI systems and data collection practices - Fairness Metrics Workshop: Understanding and calculating different definitions of algorithmic fairness - Transparency Audit: Students assess the transparency and explainability of AI systems in real applications - Ethical Framework Application: Applying different ethical frameworks (consequentialism, deontology, virtue ethics) to AI scenarios - Debate Session: Structured debate on controversial AI ethics topics",
 "k": "practical",
 "id": "6883e5525750",
-"x": "3c4cda9dfa3e"
+"x": "3c4cda9dfa3e",
+"L": [
+"ai-fundamentals",
+14
+]
 },
 {
 "w": "15",
@@ -320,6 +458,16 @@
 "k": "practical",
 "id": "8e38e043e6a6",
 "x": "a2c7ab2f900c"
+}
+],
+"lessons": [
+{
+"id": "ai-fundamentals",
+"title": "أساسيات الذكاء الاصطناعي وخوارزمياته"
+},
+{
+"id": "critical-thinking",
+"title": "التفكير النقدي"
 }
 ]
 },
@@ -340,77 +488,127 @@
 "t": "معنى الحق لغة واصطلاحًا، معنى الحق في القانون والمواثيق الدولية، حقوق الإنسان والمواطنة",
 "k": "theoretical",
 "id": "5d3688864871",
-"x": "fb02809b4f8f"
+"x": "fb02809b4f8f",
+"L": [
+"human-rights",
+3
+]
 },
 {
 "w": "2",
 "t": "أنواع الحقوق: الحقوق المدنية، الحقوق السياسية، الحقوق الاقتصادية والاجتماعية والثقافية",
 "k": "theoretical",
 "id": "475453402353",
-"x": "104dcd9d9ed0"
+"x": "104dcd9d9ed0",
+"L": [
+"human-rights",
+1
+]
 },
 {
 "w": "3",
 "t": "خصائص حقوق الإنسان، تطور حقوق الإنسان عبر المراحل التاريخية، حقوق الإنسان في مرحلة العصور القديمة",
 "k": "theoretical",
 "id": "d512cb932c84",
-"x": "2098245829c2"
+"x": "2098245829c2",
+"L": [
+"human-rights",
+6
+]
 },
 {
 "w": "4",
 "t": "حقوق الإنسان في العصور الوسطى، حقوق الإنسان في العصر الحديث",
 "k": "theoretical",
 "id": "d5cfc07d0c33",
-"x": "f2daaaa67951"
+"x": "f2daaaa67951",
+"L": [
+"human-rights",
+6
+]
 },
 {
 "w": "6",
 "t": "الآليات الوطنية والإجرائية لحقوق الإنسان",
 "k": "theoretical",
 "id": "6a9ccc6d1c1f",
-"x": "b599cf4d1b6a"
+"x": "b599cf4d1b6a",
+"L": [
+"human-rights",
+7
+]
 },
 {
 "w": "8",
 "t": "مفهوم الشرعة الدولية لحقوق الإنسان، الإعلان العالمي لحقوق الإنسان والقيمة القانونية له، العهد الدولي للحقوق المدنية والسياسية 1966 والعهد الدولي الخاص بالحقوق الاقتصادية والاجتماعية والثقافية 1966",
 "k": "theoretical",
 "id": "47884ec9c0ec",
-"x": "e04e240d9e59"
+"x": "e04e240d9e59",
+"L": [
+"human-rights",
+3
+]
 },
 {
 "w": "10",
 "t": "الحقوق الفئوية والخاصة، التمييز الإيجابي لصالح الفئات المستضعفة، حقوق المرأة والطفل في المواثيق الدولية",
 "k": "theoretical",
 "id": "cf211192eaf4",
-"x": "791a18e739a1"
+"x": "791a18e739a1",
+"L": [
+"human-rights",
+9
+]
 },
 {
 "w": "11",
 "t": "الحقوق الفئوية والخاصة، حقوق ذوي الإعاقة والأقليات والاتفاقية الدولية للقضاء على جميع أشكال التمييز العنصري",
 "k": "theoretical",
 "id": "1145ee82f042",
-"x": "12a8caa7e1e1"
+"x": "12a8caa7e1e1",
+"L": [
+"human-rights",
+9
+]
 },
 {
 "w": "12",
 "t": "الديمقراطية: المفاهيم التاريخية لنشأة الديمقراطية، أسس الديمقراطية، الجذور التاريخية للديمقراطية",
 "k": "theoretical",
 "id": "447fcc749598",
-"x": "11ed1336ca8e"
+"x": "11ed1336ca8e",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "13",
 "t": "تطور الديمقراطية في العصر الحديث",
 "k": "theoretical",
 "id": "ad351dfc9ec7",
-"x": "aa4a6c2b4f7a"
+"x": "aa4a6c2b4f7a",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "14",
 "t": "المتلازمات المؤسسية للديمقراطية: الدستور المكتوب، الانتخابات الدورية، التداول السلمي للسلطة، الفصل بين السلطات، المتلازمات المجتمعية والسياسية للديمقراطية",
 "k": "theoretical",
 "id": "a93c8d46ec3b",
-"x": "0bc23eb7cfbc"
+"x": "0bc23eb7cfbc",
+"L": [
+"human-rights",
+11
+]
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -431,63 +629,99 @@
 "t": "Introduction to verb to Be, Possessive, making plural nouns",
 "k": "theoretical",
 "id": "583e39ec9e5a",
-"x": "380ca2d886de"
+"x": "380ca2d886de",
+"L": [
+"english",
+4
+]
 },
 {
 "w": "2",
 "t": "Present simple, Adverbs of frequency, adjectives, Question words,",
 "k": "theoretical",
 "id": "b1fad818287c",
-"x": "17d07f1f95c8"
+"x": "17d07f1f95c8",
+"L": [
+"english",
+7
+]
 },
 {
 "w": "3",
 "t": "Pronouns, this/that, there, indefinite & definite articles, Expression of quantity",
 "k": "theoretical",
 "id": "083539f4706e",
-"x": "24bb38e77907"
+"x": "24bb38e77907",
+"L": [
+"english",
+4
+]
 },
 {
 "w": "4",
 "t": "Was/ were, Past simple, irregular verbs, Prepositions",
 "k": "theoretical",
 "id": "48cf004fca88",
-"x": "1dbf3730eab2"
+"x": "1dbf3730eab2",
+"L": [
+"english",
+1
+]
 },
 {
 "w": "6",
 "t": "Present continuous, Present simple and Present continuous, Future plans.",
 "k": "theoretical",
 "id": "8cd9b7ead6b2",
-"x": "f1a9b85502a5"
+"x": "f1a9b85502a5",
+"L": [
+"english",
+8
+]
 },
 {
 "w": "8",
 "t": "Future, adverbs.",
 "k": "theoretical",
 "id": "c9b6266ac28d",
-"x": "d7dbaa0aa29c"
+"x": "d7dbaa0aa29c",
+"L": [
+"english",
+7
+]
 },
 {
 "w": "10",
 "t": "Time clauses, Conditionals, Participles",
 "k": "theoretical",
 "id": "07497607bb9f",
-"x": "5641fd76e631"
+"x": "5641fd76e631",
+"L": [
+"english",
+11
+]
 },
 {
 "w": "11",
 "t": "Present perfect continuous, verb Patterns, infinitives.",
 "k": "theoretical",
 "id": "059f7d0db634",
-"x": "b064d7829d94"
+"x": "b064d7829d94",
+"L": [
+"english",
+12
+]
 },
 {
 "w": "12",
 "t": "Past perfect, Noun phrases, Reflexive pronouns",
 "k": "theoretical",
 "id": "10ffd1297806",
-"x": "6202877be2b6"
+"x": "6202877be2b6",
+"L": [
+"english",
+9
+]
 },
 {
 "w": "13",
@@ -495,6 +729,12 @@
 "k": "theoretical",
 "id": "65c8b01dfc1e",
 "x": "31b241d4c741"
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -529,7 +769,11 @@
 "t": "Data Representation",
 "k": "theoretical",
 "id": "875a048e0297",
-"x": "99c7b6568183"
+"x": "99c7b6568183",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "2",
@@ -634,7 +878,11 @@
 "t": "Pipelining processing",
 "k": "theoretical",
 "id": "52295abb96df",
-"x": "111e1a251cb3"
+"x": "111e1a251cb3",
+"L": [
+"computer-architecture",
+5
+]
 },
 {
 "w": "11",
@@ -676,7 +924,11 @@
 "t": "RISC and CISC pipeline, SISD, MIMD, SIMD, SPMD, and Vector",
 "k": "theoretical",
 "id": "8f0e83d55c72",
-"x": "e0d583339185"
+"x": "e0d583339185",
+"L": [
+"computer-architecture",
+4
+]
 },
 {
 "w": "14",
@@ -699,6 +951,16 @@
 "id": "03cd209148af",
 "x": "609950a64cad"
 }
+],
+"lessons": [
+{
+"id": "digital-logic",
+"title": "المنطق الرقمي والدوائر التوافقية"
+},
+{
+"id": "computer-architecture",
+"title": "معمارية الحاسوب وتنظيمه"
+}
 ]
 },
 {
@@ -718,7 +980,11 @@
 "t": "The Concept of Artificial Intelligence",
 "k": "theoretical",
 "id": "49b65244d32c",
-"x": "9ca1610e8382"
+"x": "9ca1610e8382",
+"L": [
+"ai-fundamentals",
+0
+]
 },
 {
 "w": "1",
@@ -732,7 +998,11 @@
 "t": "The Technologies of AI",
 "k": "theoretical",
 "id": "626706ab4760",
-"x": "713c4f0c8c31"
+"x": "713c4f0c8c31",
+"L": [
+"ai-fundamentals",
+0
+]
 },
 {
 "w": "2",
@@ -746,21 +1016,33 @@
 "t": "The Applications of AI",
 "k": "theoretical",
 "id": "8d23503de9d6",
-"x": "cb7266f2a4d8"
+"x": "cb7266f2a4d8",
+"L": [
+"ai-fundamentals",
+0
+]
 },
 {
 "w": "3",
 "t": "Introduction to Agent-Based Modeling (ABM) using NetLogo",
 "k": "practical",
 "id": "326c73b708e3",
-"x": "26fec1a1eb49"
+"x": "26fec1a1eb49",
+"L": [
+"ai-fundamentals",
+1
+]
 },
 {
 "w": "4",
 "t": "The Controversy of AI",
 "k": "theoretical",
 "id": "d9f0d66908bd",
-"x": "0bf82ba55929"
+"x": "0bf82ba55929",
+"L": [
+"ai-fundamentals",
+14
+]
 },
 {
 "w": "4",
@@ -774,7 +1056,11 @@
 "t": "The Development Trends for AI",
 "k": "theoretical",
 "id": "4b620fa40997",
-"x": "03da4ce1b035"
+"x": "03da4ce1b035",
+"L": [
+"ai-fundamentals",
+0
+]
 },
 {
 "w": "5",
@@ -788,7 +1074,11 @@
 "t": "Introduction to Machine Learning",
 "k": "theoretical",
 "id": "1d044d1e4fb5",
-"x": "f33f625de084"
+"x": "f33f625de084",
+"L": [
+"ai-fundamentals",
+7
+]
 },
 {
 "w": "6",
@@ -802,7 +1092,11 @@
 "t": "Types of Machine Learning",
 "k": "theoretical",
 "id": "3371c5e33ebb",
-"x": "51a954176ce9"
+"x": "51a954176ce9",
+"L": [
+"ai-fundamentals",
+7
+]
 },
 {
 "w": "7",
@@ -816,49 +1110,77 @@
 "t": "The Overall Process of Machine Learning: Data Collection and Cleaning",
 "k": "theoretical",
 "id": "6fdeca00ebb8",
-"x": "030c3064c5fc"
+"x": "030c3064c5fc",
+"L": [
+"ai-fundamentals",
+7
+]
 },
 {
 "w": "10",
 "t": "Data Conversion and Feature Selection",
 "k": "theoretical",
 "id": "54f812b2bc2e",
-"x": "5481244507df"
+"x": "5481244507df",
+"L": [
+"ai-fundamentals",
+7
+]
 },
 {
 "w": "11",
 "t": "Model Evaluation",
 "k": "theoretical",
 "id": "62aa9af54ad0",
-"x": "ac61b0d55fcc"
+"x": "ac61b0d55fcc",
+"L": [
+"ai-fundamentals",
+8
+]
 },
 {
 "w": "12",
 "t": "Common Algorithms of Machine Learning: Linear Regression and Logistic Regression",
 "k": "theoretical",
 "id": "b9691324afa2",
-"x": "f8d870372253"
+"x": "f8d870372253",
+"L": [
+"ai-fundamentals",
+9
+]
 },
 {
 "w": "13",
 "t": "Decision Tree and Support Vector Machine",
 "k": "theoretical",
 "id": "b2b15b49a7d7",
-"x": "55376c18d535"
+"x": "55376c18d535",
+"L": [
+"ai-fundamentals",
+11
+]
 },
 {
 "w": "14",
 "t": "k-Nearest Neighbors Algorithm",
 "k": "theoretical",
 "id": "b62b781a5d1a",
-"x": "969aff114279"
+"x": "969aff114279",
+"L": [
+"ai-fundamentals",
+10
+]
 },
 {
 "w": "15",
 "t": "Naive Bayes and Clustering Algorithm",
 "k": "theoretical",
 "id": "686bd584f6db",
-"x": "fe874e7717bc"
+"x": "fe874e7717bc",
+"L": [
+"ai-fundamentals",
+11
+]
 },
 {
 "w": "16",
@@ -866,6 +1188,12 @@
 "k": "theoretical",
 "id": "51a254f383c3",
 "x": "394eba0b03bc"
+}
+],
+"lessons": [
+{
+"id": "ai-fundamentals",
+"title": "أساسيات الذكاء الاصطناعي وخوارزمياته"
 }
 ]
 },
@@ -893,49 +1221,77 @@
 "t": "Construction of frequency distributions (grouped data and ungrouped data ) Relative frequency distributions and cumulative frequency distributions (less than & more than)",
 "k": "theoretical",
 "id": "db7d69c16b1f",
-"x": "ac73326f0ff0"
+"x": "ac73326f0ff0",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "3",
 "t": "Frequency Distribution Charts : Histogram, Polygon, curve and Pie charts.",
 "k": "theoretical",
 "id": "69259d2fba0b",
-"x": "271659d86088"
+"x": "271659d86088",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "4",
 "t": "Measures of Central Tendency , Measures of Variation",
 "k": "theoretical",
 "id": "4aab4c55f1b3",
-"x": "7283d254a41d"
+"x": "7283d254a41d",
+"L": [
+"prob-stats-eng",
+7
+]
 },
 {
 "w": "5",
 "t": "Introduction to probability and counting rules",
 "k": "theoretical",
 "id": "3fa7ccf209bd",
-"x": "69503cdf651c"
+"x": "69503cdf651c",
+"L": [
+"prob-stats-eng",
+1
+]
 },
 {
 "w": "6",
 "t": "Combinations and Permutation",
 "k": "theoretical",
 "id": "bc822269926b",
-"x": "591ef60659bc"
+"x": "591ef60659bc",
+"L": [
+"prob-stats-eng",
+11
+]
 },
 {
 "w": "8",
 "t": "Probability of discrete random variable",
 "k": "theoretical",
 "id": "6fc9a84ec58b",
-"x": "cc1f8489919a"
+"x": "cc1f8489919a",
+"L": [
+"prob-stats-eng",
+3
+]
 },
 {
 "w": "9",
 "t": "Probability of continuous discrete random",
 "k": "theoretical",
 "id": "b6e3d8077181",
-"x": "6e3e3b12f001"
+"x": "6e3e3b12f001",
+"L": [
+"prob-stats-eng",
+3
+]
 },
 {
 "w": "10",
@@ -949,7 +1305,11 @@
 "t": "Discrete probability distribution: (Uniform -Binomial)",
 "k": "theoretical",
 "id": "8aa901d8d23d",
-"x": "5cfadbfa5007"
+"x": "5cfadbfa5007",
+"L": [
+"prob-stats-eng",
+3
+]
 },
 {
 "w": "12",
@@ -964,6 +1324,12 @@
 "k": "theoretical",
 "id": "55fe221baa41",
 "x": "19739db89811"
+}
+],
+"lessons": [
+{
+"id": "prob-stats-eng",
+"title": "الرياضيات الهندسية (الاحتمالات والإحصاء)"
 }
 ]
 },
@@ -984,112 +1350,176 @@
 "t": "Introduction to OOP Paradigm vs. Object-Oriented Programming, Classes, Objects, Attributes, and Methods",
 "k": "theoretical",
 "id": "3eb16ef98155",
-"x": "183483669764"
+"x": "183483669764",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "1",
 "t": "Introduction to the Programming Environment and IDE Setup",
 "k": "practical",
 "id": "ad7d0c335eff",
-"x": "f4b5e96936f0"
+"x": "f4b5e96936f0",
+"L": [
+"oop-cpp",
+0
+]
 },
 {
 "w": "2",
 "t": "Encapsulation: Access Modifiers (private, protected, public), Constructors and Destructors",
 "k": "theoretical",
 "id": "0d0978119fac",
-"x": "1ccca72e598a"
+"x": "1ccca72e598a",
+"L": [
+"oop-cpp",
+4
+]
 },
 {
 "w": "2",
 "t": "Defining Classes and Objects with Attributes and Methods",
 "k": "practical",
 "id": "9fd2404e401a",
-"x": "b5c0520e438a"
+"x": "b5c0520e438a",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "3",
 "t": "Encapsulation (cont’d) Getters/Setters, Data Validation within Classes",
 "k": "theoretical",
 "id": "0642fc1ce50c",
-"x": "90d34b6f8e8b"
+"x": "90d34b6f8e8b",
+"L": [
+"oop-cpp",
+4
+]
 },
 {
 "w": "3",
 "t": "Encapsulation (Access Modifiers, Getters/Setters, Constructors)",
 "k": "practical",
 "id": "b65987f03651",
-"x": "a00ba0eb4ba5"
+"x": "a00ba0eb4ba5",
+"L": [
+"oop-cpp",
+4
+]
 },
 {
 "w": "4",
 "t": "Abstraction: Abstract Classes vs. Concrete Classes, Interfaces and Contracts",
 "k": "theoretical",
 "id": "9c8074d84e2e",
-"x": "9cb9fed20d65"
+"x": "9cb9fed20d65",
+"L": [
+"oop-cpp",
+4
+]
 },
 {
 "w": "4",
 "t": "Abstraction (Abstract Classes and Interfaces)",
 "k": "practical",
 "id": "6c9e59dbb581",
-"x": "ceacbd9802b9"
+"x": "ceacbd9802b9",
+"L": [
+"oop-cpp",
+4
+]
 },
 {
 "w": "5",
 "t": "Inheritance: Single and Multi-level Inheritance",
 "k": "theoretical",
 "id": "859e9f048b85",
-"x": "88540303285d"
+"x": "88540303285d",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "5",
 "t": "Inheritance (Building Class Hierarchies)",
 "k": "practical",
 "id": "b265d8a23062",
-"x": "d2ace911797a"
+"x": "d2ace911797a",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "6",
 "t": "Inheritance (cont’d) Method Overriding, Super/Base Class Mechanisms",
 "k": "theoretical",
 "id": "4c1136bc00f9",
-"x": "1d991acc8fa4"
+"x": "1d991acc8fa4",
+"L": [
+"oop-cpp",
+2
+]
 },
 {
 "w": "6",
 "t": "Polymorphism (Method Overloading and Overriding)",
 "k": "practical",
 "id": "f52242f313a1",
-"x": "2e3c9652543b"
+"x": "2e3c9652543b",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "7",
 "t": "UML Class Diagrams and Class Relationships",
 "k": "practical",
 "id": "3aeaceeb6a86",
-"x": "4aa8f09888f8"
+"x": "4aa8f09888f8",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "8",
 "t": "Polymorphism (cont’d) Runtime Polymorphism (Overriding), Dynamic Method Dispatch",
 "k": "theoretical",
 "id": "ff8982fc1876",
-"x": "150d72475dc2"
+"x": "150d72475dc2",
+"L": [
+"oop-cpp",
+3
+]
 },
 {
 "w": "8",
 "t": "Exception Handling (Custom Exceptions and Try/Catch)",
 "k": "practical",
 "id": "d35b2dd6530b",
-"x": "d37135969fa5"
+"x": "d37135969fa5",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "9",
 "t": "Class Relationships & UML: Association, Aggregation, Composition",
 "k": "theoretical",
 "id": "9d002da53cc6",
-"x": "c7a60f38773b"
+"x": "c7a60f38773b",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "9",
@@ -1103,7 +1533,11 @@
 "t": "Class Relationships & UML (cont’d) Class/Object Diagrams, Translating Problem Statements into Designs",
 "k": "theoretical",
 "id": "4c09919fca88",
-"x": "e37b83fa223c"
+"x": "e37b83fa223c",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "10",
@@ -1117,7 +1551,11 @@
 "t": "Exception Handling in OOP Context: Custom Exception Classes, Try/Catch/Finally",
 "k": "theoretical",
 "id": "70fc135e83f1",
-"x": "2cd79dd29420"
+"x": "2cd79dd29420",
+"L": [
+"oop-cpp",
+6
+]
 },
 {
 "w": "11",
@@ -1131,21 +1569,33 @@
 "t": "File/Data Persistence with Objects: Object Serialization/Deserialization, Basic File I/O",
 "k": "theoretical",
 "id": "caed6c2e3744",
-"x": "f0d25a056443"
+"x": "f0d25a056443",
+"L": [
+"oop-cpp",
+1
+]
 },
 {
 "w": "13",
 "t": "Design Principles & Best Practices: SOLID Principles (Intro), Design Patterns (Singleton, Factory, Observer)",
 "k": "theoretical",
 "id": "1b4233882454",
-"x": "b09bb9143923"
+"x": "b09bb9143923",
+"L": [
+"oop-cpp",
+5
+]
 },
 {
 "w": "14",
 "t": "Testing & Debugging OOP Code: Unit Testing Basics, Debugging Object Interactions",
 "k": "theoretical",
 "id": "652703846b82",
-"x": "b40ef5e7fd70"
+"x": "b40ef5e7fd70",
+"L": [
+"oop-cpp",
+8
+]
 },
 {
 "w": "15",
@@ -1153,6 +1603,12 @@
 "k": "theoretical",
 "id": "de1a3e780d89",
 "x": "9ab6c9b46aa9"
+}
+],
+"lessons": [
+{
+"id": "oop-cpp",
+"title": "البرمجة الكيانية بلغة C++‎"
 }
 ]
 },
@@ -1180,35 +1636,55 @@
 "t": "The Definite Integral",
 "k": "theoretical",
 "id": "2f5dde010eab",
-"x": "c8765b8debc8"
+"x": "c8765b8debc8",
+"L": [
+"eng-math1",
+9
+]
 },
 {
 "w": "3",
 "t": "The Fundamental Theorem of Calculus, Indefinite Integrals, Substitution Method",
 "k": "theoretical",
 "id": "fb88374f06f7",
-"x": "fcd86bdf3405"
+"x": "fcd86bdf3405",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "4",
 "t": "Definite Integral Substitution, Area Between Curves",
 "k": "theoretical",
 "id": "96d93abe3ff0",
-"x": "896a913ff488"
+"x": "896a913ff488",
+"L": [
+"eng-math1",
+9
+]
 },
 {
 "w": "5",
 "t": "Volumes Using Cross-Sections, Volumes Using Cylindrical Shells",
 "k": "theoretical",
 "id": "91053e64b14b",
-"x": "c382b086e9f1"
+"x": "c382b086e9f1",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "6",
 "t": "Arc Length, Areas of Surfaces of Revolution",
 "k": "theoretical",
 "id": "3d63dd509252",
-"x": "9889d4cda544"
+"x": "9889d4cda544",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "7",
@@ -1222,35 +1698,55 @@
 "t": "The Logarithm Defined as an Integral",
 "k": "theoretical",
 "id": "119cefceab37",
-"x": "1248bd48c2a7"
+"x": "1248bd48c2a7",
+"L": [
+"eng-math1",
+11
+]
 },
 {
 "w": "10",
 "t": "Hyperbolic Functions",
 "k": "theoretical",
 "id": "31dea02f4933",
-"x": "7e2aa3fea1f0"
+"x": "7e2aa3fea1f0",
+"L": [
+"eng-math1",
+12
+]
 },
 {
 "w": "11",
 "t": "Basic Integration Formulas, Integrating by Parts",
 "k": "theoretical",
 "id": "5993bfee45c1",
-"x": "6d5e70c57a58"
+"x": "6d5e70c57a58",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "12",
 "t": "Trigonometric Substitutions, Integration by Partial Fractions",
 "k": "theoretical",
 "id": "474175f732db",
-"x": "d691d2a73963"
+"x": "d691d2a73963",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "13",
 "t": "Improper Integrals",
 "k": "theoretical",
 "id": "f6894ddf3d2c",
-"x": "44bb1edf46e8"
+"x": "44bb1edf46e8",
+"L": [
+"eng-math1",
+13
+]
 },
 {
 "w": "14",
@@ -1264,7 +1760,21 @@
 "t": "Polar Coordinates, Graphing Polar Coordinate Equations, Areas and Lengths",
 "k": "theoretical",
 "id": "b269a225638d",
-"x": "5878c483f5f4"
+"x": "5878c483f5f4",
+"L": [
+"calculus-supplement",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
 }
 ]
 },
@@ -1285,7 +1795,11 @@
 "t": "Introduction to Engineering Drawing, drawing standards (ISO), drawing instruments, sheet layout, line types, and lettering",
 "k": "theoretical",
 "id": "85c4cbe2e327",
-"x": "6782e5a8c057"
+"x": "6782e5a8c057",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "1",
@@ -1299,49 +1813,77 @@
 "t": "Scales, geometric constructions, and dimensioning principles",
 "k": "theoretical",
 "id": "95d8e926acce",
-"x": "7e9e1be11810"
+"x": "7e9e1be11810",
+"L": [
+"engineering-drawing-autocad",
+6
+]
 },
 {
 "w": "2",
 "t": "Basic 2D sketching: Lines, circles, arcs, rectangles, polygons, trim, offset, and sketch constraints",
 "k": "practical",
 "id": "b0c4d1edc5e4",
-"x": "916293aeafe8"
+"x": "916293aeafe8",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
 "t": "Orthographic projection: Principles, projection of points and lines",
 "k": "theoretical",
 "id": "baec3ffd1be9",
-"x": "8b7a9cdaa106"
+"x": "8b7a9cdaa106",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "3",
 "t": "Advanced sketching: Smart dimensions, geometric relations, sketch editing, and fully defined sketches",
 "k": "practical",
 "id": "ae0093e98356",
-"x": "da90ad11c95b"
+"x": "da90ad11c95b",
+"L": [
+"engineering-drawing-autocad",
+0
+]
 },
 {
 "w": "4",
 "t": "Projection of planes and true shapes",
 "k": "theoretical",
 "id": "ed1b251dae0a",
-"x": "9b14f01515ad"
+"x": "9b14f01515ad",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "4",
 "t": "Basic 3D modeling: Extruded Boss/Base, Extruded Cut, Revolved Boss/Base, and Revolved Cut",
 "k": "practical",
 "id": "4d74a40e9f6c",
-"x": "7291dbc171bc"
+"x": "7291dbc171bc",
+"L": [
+"engineering-drawing-autocad",
+5
+]
 },
 {
 "w": "5",
 "t": "Projection of solids (prisms, pyramids, cylinders, cones)",
 "k": "theoretical",
 "id": "c019c758d6dd",
-"x": "d64d2daecd38"
+"x": "d64d2daecd38",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "5",
@@ -1355,7 +1897,11 @@
 "t": "Advanced projection of solids in different positions",
 "k": "theoretical",
 "id": "49fb67f83c06",
-"x": "082f97294c8d"
+"x": "082f97294c8d",
+"L": [
+"engineering-drawing-autocad",
+1
+]
 },
 {
 "w": "6",
@@ -1369,7 +1915,11 @@
 "t": "Sectional views: Full, half, offset, and broken sections",
 "k": "theoretical",
 "id": "7c83c40159fb",
-"x": "fd9d30e4b88b"
+"x": "fd9d30e4b88b",
+"L": [
+"engineering-drawing-autocad",
+8
+]
 },
 {
 "w": "7",
@@ -1383,14 +1933,22 @@
 "t": "Auxiliary views and visualization techniques",
 "k": "theoretical",
 "id": "e70e0712df78",
-"x": "d4371778773f"
+"x": "d4371778773f",
+"L": [
+"engineering-drawing-autocad",
+8
+]
 },
 {
 "w": "9",
 "t": "Isometric projection: Principles and methods",
 "k": "theoretical",
 "id": "af96293dde36",
-"x": "e9d5264016d3"
+"x": "e9d5264016d3",
+"L": [
+"engineering-drawing-autocad",
+7
+]
 },
 {
 "w": "9",
@@ -1404,49 +1962,78 @@
 "t": "Isometric drawing from orthographic views",
 "k": "theoretical",
 "id": "5b678a9e9e42",
-"x": "346762ae2a31"
+"x": "346762ae2a31",
+"L": [
+"engineering-drawing-autocad",
+7
+]
 },
 {
 "w": "10",
 "t": "Advanced assemblies: Exploded views, interference detection, and assembly management",
 "k": "practical",
 "id": "fd9968bd24ed",
-"x": "5bcac5ea51ff"
+"x": "5bcac5ea51ff",
+"L": [
+"engineering-drawing-autocad",
+9
+],
+"m": "auto"
 },
 {
 "w": "11",
 "t": "Orthographic drawing from isometric views",
 "k": "theoretical",
 "id": "411106dc884a",
-"x": "689b4771750e"
+"x": "689b4771750e",
+"L": [
+"engineering-drawing-autocad",
+7
+]
 },
 {
 "w": "11",
 "t": "Engineering drawings: Standard views, projected views, dimensions, annotations, and centerlines",
 "k": "practical",
 "id": "dbd36a304e2a",
-"x": "b8e4dc7a444f"
+"x": "b8e4dc7a444f",
+"L": [
+"engineering-drawing-autocad",
+4
+]
 },
 {
 "w": "12",
 "t": "Development of surfaces of common solids",
 "k": "theoretical",
 "id": "9d16059e4ec3",
-"x": "6ab5b63984ab"
+"x": "6ab5b63984ab",
+"L": [
+"engineering-drawing-autocad",
+8
+]
 },
 {
 "w": "12",
 "t": "Advanced drawings: Section views, detail views, auxiliary views, broken views, and Bill of Materials (BOM)",
 "k": "practical",
 "id": "831bf85b9eb3",
-"x": "d430f177874d"
+"x": "d430f177874d",
+"L": [
+"engineering-drawing-autocad",
+8
+]
 },
 {
 "w": "13",
 "t": "Working drawings, dimensioning, and engineering symbols",
 "k": "theoretical",
 "id": "46fba0c77d8b",
-"x": "206ec83becff"
+"x": "206ec83becff",
+"L": [
+"engineering-drawing-autocad",
+6
+]
 },
 {
 "w": "13",
@@ -1460,7 +2047,11 @@
 "t": "Assembly and detail drawings of simple mechanical components",
 "k": "theoretical",
 "id": "cc343c120e87",
-"x": "93468307aed9"
+"x": "93468307aed9",
+"L": [
+"engineering-drawing-autocad",
+9
+]
 },
 {
 "w": "14",
@@ -1468,6 +2059,12 @@
 "k": "practical",
 "id": "19d805d380cc",
 "x": "277d11da82ba"
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -1488,35 +2085,55 @@
 "t": "Introduction to Engineering Mechanics, fundamental concepts, units, vectors and scalars, Newton's laws, and free-body diagrams.",
 "k": "theoretical",
 "id": "6fac0608e15e",
-"x": "960090b4a4a2"
+"x": "960090b4a4a2",
+"L": [
+"engineering-mechanics",
+0
+]
 },
 {
 "w": "2",
 "t": "Force vectors, vector operations, Cartesian vectors, and applications.",
 "k": "theoretical",
 "id": "0e8f95abba55",
-"x": "0921df4aae7d"
+"x": "0921df4aae7d",
+"L": [
+"engineering-mechanics",
+2
+]
 },
 {
 "w": "3",
 "t": "Equilibrium of a particle in two and three dimensions.",
 "k": "theoretical",
 "id": "d834307bae53",
-"x": "a635389b50b5"
+"x": "a635389b50b5",
+"L": [
+"engineering-mechanics",
+3
+]
 },
 {
 "w": "4",
 "t": "Force system resultants, moment of a force, couple moments, and equivalent force systems.",
 "k": "theoretical",
 "id": "e5718b4d89fd",
-"x": "66932bd763ba"
+"x": "66932bd763ba",
+"L": [
+"engineering-mechanics",
+2
+]
 },
 {
 "w": "6",
 "t": "Structural analysis: Trusses, method of joints, and method of sections.",
 "k": "theoretical",
 "id": "c3c3a216a69e",
-"x": "3b496f3de11d"
+"x": "3b496f3de11d",
+"L": [
+"engineering-mechanics",
+4
+]
 },
 {
 "w": "8",
@@ -1530,14 +2147,22 @@
 "t": "Centroids and centers of gravity of lines, areas, and composite bodies.",
 "k": "theoretical",
 "id": "21e97e80461d",
-"x": "c884e3b93a60"
+"x": "c884e3b93a60",
+"L": [
+"engineering-mechanics",
+7
+]
 },
 {
 "w": "11",
 "t": "Area moments of inertia and the parallel-axis theorem.",
 "k": "theoretical",
 "id": "d2f082ec7c47",
-"x": "27e4a5c79c2d"
+"x": "27e4a5c79c2d",
+"L": [
+"engineering-mechanics",
+8
+]
 },
 {
 "w": "12",
@@ -1552,6 +2177,12 @@
 "k": "theoretical",
 "id": "80973d4f1d7f",
 "x": "653546f8b619"
+}
+],
+"lessons": [
+{
+"id": "engineering-mechanics",
+"title": "الميكانيك الهندسي (الاستاتيكا)"
 }
 ]
 },
@@ -1586,140 +2217,220 @@
 "t": "Units and Notations & Resistance, Ohm’s Law",
 "k": "theoretical",
 "id": "d74277f9e881",
-"x": "09c84f93e8e0"
+"x": "09c84f93e8e0",
+"L": [
+"elec-fund-dc",
+0
+]
 },
 {
 "w": "2",
 "t": "ohm’s law",
 "k": "practical",
 "id": "c034b8ce129f",
-"x": "601f1059a10a"
+"x": "601f1059a10a",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "3",
 "t": "D.C. Series Circuits, D.C. Parallel Circuits",
 "k": "theoretical",
 "id": "c8eb78b6e262",
-"x": "cc36d1601f81"
+"x": "cc36d1601f81",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "3",
 "t": "Kirchhoff's Laws",
 "k": "practical",
 "id": "a86efc5cd2e1",
-"x": "8cb2f3bad5f8"
+"x": "8cb2f3bad5f8",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "4",
 "t": "Kirchhoff’s Voltage Law, voltage divider rule, Kirchhoff’s Current Law, current divider rule",
 "k": "theoretical",
 "id": "7a4252e9af91",
-"x": "1e40569029c3"
+"x": "1e40569029c3",
+"L": [
+"elec-fund-dc",
+2
+]
 },
 {
 "w": "4",
 "t": "delta -star conversion",
 "k": "practical",
 "id": "58cdac77a5e5",
-"x": "3de31cfb5f9f"
+"x": "3de31cfb5f9f",
+"L": [
+"elec-fund-dc",
+7
+]
 },
 {
 "w": "5",
 "t": "Current Sources, Sources Conversion",
 "k": "theoretical",
 "id": "d766b1b53a43",
-"x": "a77676c3b647"
+"x": "a77676c3b647",
+"L": [
+"elec-fund-dc",
+4
+]
 },
 {
 "w": "5",
 "t": "superposition theory",
 "k": "practical",
 "id": "24b922f4d9ea",
-"x": "708bcd752b41"
+"x": "708bcd752b41",
+"L": [
+"elec-fund-dc",
+8
+]
 },
 {
 "w": "6",
 "t": "Mesh and Nodal Analysis",
 "k": "theoretical",
 "id": "216c40659614",
-"x": "3ecc46b29b2b"
+"x": "3ecc46b29b2b",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "6",
 "t": "Norton theory",
 "k": "practical",
 "id": "14fbda17c633",
-"x": "38f0c9eb9af0"
+"x": "38f0c9eb9af0",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "7",
 "t": "∆-Y and Y-∆ conversions",
 "k": "theoretical",
 "id": "d3a87b0a3cb1",
-"x": "58a7a4f8bfd3"
+"x": "58a7a4f8bfd3",
+"L": [
+"elec-fund-dc",
+7
+]
 },
 {
 "w": "7",
 "t": "Thevenin’s theory",
 "k": "practical",
 "id": "93c821d598c9",
-"x": "10957a6d05c3"
+"x": "10957a6d05c3",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "9",
 "t": "Superposition Theorem",
 "k": "theoretical",
 "id": "ec12e8cbea36",
-"x": "f8315e894808"
+"x": "f8315e894808",
+"L": [
+"elec-fund-dc",
+8
+]
 },
 {
 "w": "9",
 "t": "ac signals oscilloscope",
 "k": "practical",
 "id": "b805e4206492",
-"x": "706a60735352"
+"x": "706a60735352",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "10",
 "t": "Thevenin’s Theorem , Norton’s Theorem , Maximum Power Transfer Theorem",
 "k": "theoretical",
 "id": "7626225ddc5a",
-"x": "bb5177aa5013"
+"x": "bb5177aa5013",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "10",
 "t": "passive element connection (series and parallel)",
 "k": "practical",
 "id": "0d577c01bd7c",
-"x": "20fddc8669e2"
+"x": "20fddc8669e2",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "11",
 "t": "Sinusoidal and Alternating Waves",
 "k": "theoretical",
 "id": "057ffe3406bd",
-"x": "85c5525ffdba"
+"x": "85c5525ffdba",
+"L": [
+"elec-circuits-ac",
+0
+]
 },
 {
 "w": "12",
 "t": "Response of basic resistor,inductor and capacitor elements to sin voltage",
 "k": "theoretical",
 "id": "fc06e4f1af19",
-"x": "f0821d7b6b2e"
+"x": "f0821d7b6b2e",
+"L": [
+"elec-fund-dc",
+0
+]
 },
 {
 "w": "13",
 "t": "Complex Numbers",
 "k": "theoretical",
 "id": "49af03f64015",
-"x": "a1ab380e9b3b"
+"x": "a1ab380e9b3b",
+"L": [
+"elec-circuits-ac",
+3
+]
 },
 {
 "w": "14",
 "t": "Series and Parallel A.C. Circuits",
 "k": "theoretical",
 "id": "879a1914ffe4",
-"x": "89fb6581e2e2"
+"x": "89fb6581e2e2",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "15",
@@ -1727,6 +2438,16 @@
 "k": "theoretical",
 "id": "43bd07c5862b",
 "x": "a146bcb1bca4"
+}
+],
+"lessons": [
+{
+"id": "elec-fund-dc",
+"title": "أساسيات الهندسة الكهربائية (التيار المستمر)"
+},
+{
+"id": "elec-circuits-ac",
+"title": "الدوائر الكهربائية (التيار المتناوب)"
 }
 ]
 }

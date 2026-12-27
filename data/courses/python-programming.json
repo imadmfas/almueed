@@ -229,6 +229,206 @@
      "why": "لإكمال تهيئة الجزء الموروث."
     }
    ]
+  },
+  {
+   "title": "NumPy وPandas: التعامل مع البيانات",
+   "html": "<p><b>مدخل:</b> حلقة تجمع مليون عدد في بايثون تأخذ وقتًا محسوسًا، وسطر واحد في ⁦NumPy⁩ ينهيها في لحظة. السر أن الحساب يجري بلغة ⁦C⁩ على مصفوفة متجاورة.</p><h4>⁦NumPy⁩</h4><p>المصفوفة ⁦ndarray⁩ عناصرها من نوع واحد، والعمليات عليها تجري عنصرًا عنصرًا.</p><pre class='code'>import numpy as np\na = np.array([[1, 2, 3], [4, 5, 6]])\nprint(a.shape, a.mean())\nprint(a * 10)\nprint(a[:, 1])\nprint(a.sum(axis=0))</pre><p>الناتج:</p><pre class='code'>(2, 3) 3.5\n[[10 20 30]\n [40 50 60]]\n[2 5]\n[5 7 9]</pre><p><span class='m'>axis=0</span> يجمع نزولًا فيعطي قيمة لكل عمود، و<span class='m'>axis=1</span> يعطي قيمة لكل صف.</p> <h4>⁦Pandas⁩</h4><p>⁦DataFrame⁩ جدول بأسماء أعمدة. ونقرأ الملفات بـ <span class='m'>pd.read_csv(\"file.csv\")</span>.</p><pre class='code'>import pandas as pd\ndf = pd.DataFrame({&quot;name&quot;: [&quot;Ali&quot;, &quot;Sara&quot;, &quot;Omar&quot;, &quot;Noor&quot;],\n                   &quot;dept&quot;: [&quot;AI&quot;, &quot;AI&quot;, &quot;CY&quot;, &quot;CY&quot;],\n                   &quot;mark&quot;: [70, 90, None, 80]})\nprint(df[&quot;mark&quot;].isna().sum())\ndf[&quot;mark&quot;] = df[&quot;mark&quot;].fillna(df[&quot;mark&quot;].mean())\nprint(df[df[&quot;mark&quot;] &gt;= 80][&quot;name&quot;].tolist())\nprint(df.groupby(&quot;dept&quot;)[&quot;mark&quot;].mean())</pre><p>الناتج:</p><pre class='code'>1\n[&#x27;Sara&#x27;, &#x27;Omar&#x27;, &#x27;Noor&#x27;]\ndept\nAI    80.0\nCY    80.0\nName: mark, dtype: float64</pre><div class='ex'><b>قراءة محلولة:</b> درجة عمر ناقصة، فملأناها بمتوسط الموجود (70 + 90 + 80)/3 = 80، فظهر بين الناجحين بـ 80. هنا يجب السؤال: هل يصح أن نعطي طالبًا درجة لم ينلها؟ في التحليل الإحصائي قد يصح مع التصريح، وفي سجل الدرجات لا يصح.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Array⁩</bdi>: المصفوفة، <bdi class='ltr'>⁦Vectorization⁩</bdi>: الحساب المتجهي، <bdi class='ltr'>⁦Axis⁩</bdi>: المحور، <bdi class='ltr'>⁦DataFrame⁩</bdi>: إطار البيانات، <bdi class='ltr'>⁦Missing Value⁩</bdi>: القيمة الناقصة، <bdi class='ltr'>⁦Group By⁩</bdi>: التجميع بحسب، <bdi class='ltr'>⁦Boolean Mask⁩</bdi>: القناع المنطقي.</p><h4>أخطاء شائعة</h4><ul><li>توقع أن <span class='m'>[1, 2] * 2</span> تضاعف القيم؛ في القائمة تكرر العناصر، وفي مصفوفة ⁦NumPy⁩ تضاعف القيم.</li><li>الخلط بين ⁦axis=0⁩ و⁦axis=1⁩.</li><li>تعديل شريحة من المصفوفة ثم التعجب من تغير الأصل؛ الشريحة نافذة عليه، واستعمل ⁦copy()⁩.</li></ul><h4>الخلاصة</h4><p>⁦NumPy⁩ للحساب، و⁦Pandas⁩ للجداول. وافحص القيم الناقصة قبل أي متوسط.</p><p class='refs'><b>المصادر:</b> <a href='https://numpy.org/doc/stable/user/absolute_beginners.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦NumPy: the absolute basics for beginners⁩</bdi></a>؛ <a href='https://pandas.pydata.org/docs/user_guide/10min.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦10 minutes to pandas⁩</bdi></a>.</p>",
+   "questions": [
+    {
+     "q": "⁦np.array([1, 2, 3]) * 2⁩ تعطي:",
+     "options": [
+      "[1 2 3 1 2 3]",
+      "[2 4 6]",
+      "[3 4 5]",
+      "خطأ"
+     ],
+     "answer": 1,
+     "why": "ضرب عنصرًا عنصرًا."
+    },
+    {
+     "q": "⁦a⁩ شكلها ⁦(4, 3). a.sum(axis=0)⁩ شكلها:",
+     "options": [
+      "(4,)",
+      "(3,)",
+      "(4, 3)",
+      "عدد واحد"
+     ],
+     "answer": 1,
+     "why": "قيمة لكل عمود."
+    },
+    {
+     "q": "⁦df[df['mark'] >= 50]⁩ تعيد:",
+     "options": [
+      "عدد الناجحين",
+      "صفوف الناجحين",
+      "عمود الدرجات فقط",
+      "⁦True⁩ أو ⁦False⁩"
+     ],
+     "answer": 1,
+     "why": "ترشيح بالقناع المنطقي."
+    },
+    {
+     "q": "ملء القيم الناقصة بالمتوسط قرار:",
+     "options": [
+      "بلا أثر",
+      "يغير توزيع البيانات ويجب التصريح به",
+      "إلزامي دائمًا",
+      "يحذف الصفوف"
+     ],
+     "answer": 1,
+     "why": "يقلل التشتت الظاهر."
+    }
+   ]
+  },
+  {
+   "title": "Matplotlib: رسم البيانات",
+   "html": "<p><b>مدخل:</b> أربع مجموعات بيانات لها المتوسط والارتباط نفسهما، ورسومها مختلفة تمامًا. تسمى رباعية أنسكومب، ودرسها: ارسم قبل أن تحكم.</p><h4>البنية</h4><p><b>⁦Figure⁩</b> الورقة، و<b>⁦Axes⁩</b> منطقة الرسم.</p><pre class='code'>import matplotlib.pyplot as plt\n\nh = [1, 2, 3, 4]\nm = [52, 58, 66, 72]\nfig, ax = plt.subplots(figsize=(5, 3))\nax.plot(h, m, marker=&quot;o&quot;, label=&quot;class A&quot;)\nax.set_xlabel(&quot;study hours&quot;)\nax.set_ylabel(&quot;mark&quot;)\nax.set_title(&quot;Marks vs. study time&quot;)\nax.legend()\nfig.tight_layout()\nfig.savefig(&quot;marks.png&quot;, dpi=150)</pre><h4>أي رسم أختار؟</h4><ul><li><b>خطي</b> <span class='m'>plot</span>: تغير مع الزمن.</li><li><b>نقطي</b> <span class='m'>scatter</span>: علاقة بين متغيرين.</li><li><b>أعمدة</b> <span class='m'>bar</span>: مقارنة أصناف.</li><li><b>مدرج تكراري</b> <span class='m'>hist</span>: توزيع متغير واحد.</li><li><b>صندوقي</b> <span class='m'>boxplot</span>: الوسيط والتشتت والقيم الشاذة.</li></ul> <h4>قواعد الرسم الأمين</h4><p>سمّ المحورين والوحدات، وابدأ محور الأعمدة من الصفر، ولا تستعمل أبعادًا ثلاثية للزينة، واختر ألوانًا يميزها ضعيف تمييز الألوان.</p><div class='ex'><b>نقد محلول:</b> رسم أعمدة لقسمين 81 و84 يبدأ محوره من 80. يظهر الثاني أطول أربع مرات، مع أن الفرق 3.7٪. الإصلاح: ابدأ من الصفر، أو استعمل نقاطًا مع كتابة القيم.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Figure⁩</bdi>: الشكل، <bdi class='ltr'>⁦Axes⁩</bdi>: منطقة الرسم، <bdi class='ltr'>⁦Scatter Plot⁩</bdi>: الرسم النقطي، <bdi class='ltr'>⁦Histogram⁩</bdi>: المدرج التكراري، <bdi class='ltr'>⁦Bar Chart⁩</bdi>: رسم الأعمدة، <bdi class='ltr'>⁦Legend⁩</bdi>: مفتاح الرسم، <bdi class='ltr'>⁦Box Plot⁩</bdi>: الرسم الصندوقي.</p><h4>أخطاء شائعة</h4><ul><li>استعمال الخط بين أصناف لا ترتيب بينها.</li><li>نسيان ⁦savefig⁩ قبل ⁦show⁩، فتُحفظ صورة فارغة أحيانًا.</li><li>محور أعمدة لا يبدأ من الصفر.</li></ul><h4>الخلاصة</h4><p>السؤال يحدد الرسم. والرسم بلا أسماء محاور ناقص.</p><p class='refs'><b>المصادر:</b> <a href='https://matplotlib.org/stable/users/explain/quick_start.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦Matplotlib: Quick start guide⁩</bdi></a>.</p>",
+   "questions": [
+    {
+     "q": "لعرض توزيع أعمار 500 طالب:",
+     "options": [
+      "خطي",
+      "مدرج تكراري",
+      "نقطي",
+      "دائري"
+     ],
+     "answer": 1,
+     "why": "متغير واحد كمي."
+    },
+    {
+     "q": "لعرض العلاقة بين الطول والوزن:",
+     "options": [
+      "أعمدة",
+      "نقطي",
+      "مدرج",
+      "خطي"
+     ],
+     "answer": 1,
+     "why": "متغيران كميان."
+    },
+    {
+     "q": "الدالة التي تحفظ الرسم في ملف:",
+     "options": [
+      "show",
+      "savefig",
+      "print",
+      "close"
+     ],
+     "answer": 1,
+     "why": "تأخذ اسم الملف ودقته."
+    },
+    {
+     "q": "محور أعمدة يبدأ من 80 بدل الصفر:",
+     "options": [
+      "أدق دائمًا",
+      "يضخم الفرق بصريًّا",
+      "يصغر الفرق",
+      "لا أثر له"
+     ],
+     "answer": 1,
+     "why": "طول العمود يجب أن يناسب القيمة."
+    }
+   ]
+  },
+  {
+   "title": "من C إلى بايثون: مقارنة القرار والتكرار، وتنظيم الوحدات",
+   "html": "<p><b>مدخل:</b> تعلمت ⁦C⁩ في الفصل الأول وبايثون في الثاني. المنطق واحد، واللباس مختلف. من يرى التشابه يختصر نصف الطريق.</p><h4>المهمة نفسها بلغتين</h4><p>⁦C⁩:</p><pre class='code'>int s = 0;\nfor (int i = 1; i &lt;= 10; i++) {\n    if (i % 2 == 0) s += i;\n}\nprintf(&quot;%d\\n&quot;, s);</pre><p>بايثون:</p><pre class='code'>s = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        s += i\nprint(s)\nprint(sum(i for i in range(1, 11) if i % 2 == 0))</pre><p>الناتج:</p><pre class='code'>30\n30</pre><h4>فروق جوهرية</h4><ul><li>⁦C⁩ تعلن الأنواع، وبايثون تحددها عند التشغيل.</li><li>الكتلة أقواس معقوفة في ⁦C⁩، ومسافة بادئة في بايثون.</li><li><span class='m'>5/2</span> تساوي 2 في ⁦C⁩ و2.5 في بايثون.</li><li>العدد الصحيح محدود في ⁦C⁩، وغير محدود في بايثون.</li><li>⁦C⁩ أسرع تنفيذًا، وبايثون أسرع كتابة.</li><li><span class='m'>range(1, 11)</span> لا يشمل 11.</li></ul> <h4>الوحدات</h4><p>كل ملف <span class='m'>.py</span> وحدة تستورد. والشرط الآتي يمنع تشغيل الاختبار عند الاستيراد:</p><pre class='code'># geometry.py\ndef area(w, h):\n    return w * h\n\nif __name__ == &quot;__main__&quot;:\n    print(area(2, 3))\n\n# main.py\nfrom geometry import area\nprint(area(4, 5))      # 20</pre><div class='ex'><b>اختيار محلول:</b> متحكم يقرأ حساسًا كل ميكروثانية بذاكرة 32 كيلوبايت: ⁦C⁩. تحليل ملف قراءات ورسمه: بايثون. نموذج رؤية على حاسوب الروبوت: بايثون تستدعي مكتبات مكتوبة بـ ⁦C++⁩. كثير من الروبوتات يجمع اللغتين.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Static Typing⁩</bdi>: الكتابة الساكنة، <bdi class='ltr'>⁦Dynamic Typing⁩</bdi>: الكتابة الديناميكية، <bdi class='ltr'>⁦Indentation⁩</bdi>: المسافة البادئة، <bdi class='ltr'>⁦Module⁩</bdi>: الوحدة، <bdi class='ltr'>⁦Import⁩</bdi>: الاستيراد، <bdi class='ltr'>⁦Interpreter⁩</bdi>: المفسر، <bdi class='ltr'>⁦List Comprehension⁩</bdi>: توليد القوائم.</p><h4>أخطاء شائعة</h4><ul><li>ترك الأقواس المعقوفة ونسيان المسافة البادئة في بايثون.</li><li>تسمية ملفك <span class='m'>numpy.py</span> فيحجب المكتبة.</li><li>افتراض أن ⁦range⁩ يشمل نهايته.</li></ul><h4>الخلاصة</h4><p>المنطق ينتقل بين اللغات. واختر الأداة بحسب السرعة والذاكرة وزمن التطوير.</p><p class='refs'><b>المصادر:</b> <a href='https://docs.python.org/3/tutorial/index.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦The Python Tutorial⁩</bdi></a>؛ <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "5 / 2 في بايثون و⁦C (int)⁩ على الترتيب:",
+     "options": [
+      "2 و2",
+      "2.5 و2",
+      "2 و2.5",
+      "2.5 و2.5"
+     ],
+     "answer": 1,
+     "why": "القسمة في بايثون حقيقية."
+    },
+    {
+     "q": "list(range(2, 6)):",
+     "options": [
+      "[2, 3, 4, 5, 6]",
+      "[2, 3, 4, 5]",
+      "[3, 4, 5]",
+      "[2, 6]"
+     ],
+     "answer": 1,
+     "why": "النهاية غير مشمولة."
+    },
+    {
+     "q": "فائدة ⁦if __name__ == '__main__'⁩:",
+     "options": [
+      "تسريع الملف",
+      "منع تنفيذ الجزء عند الاستيراد",
+      "إخفاء الشيفرة",
+      "ترجمة الملف"
+     ],
+     "answer": 1,
+     "why": "ينفذ عند التشغيل المباشر فقط."
+    },
+    {
+     "q": "2**100 في بايثون:",
+     "options": [
+      "فيض",
+      "نتيجة صحيحة كاملة",
+      "0",
+      "خطأ"
+     ],
+     "answer": 1,
+     "why": "الأعداد الصحيحة غير محدودة الحجم."
+    }
+   ]
+  },
+  {
+   "title": "تقسيم البيانات والشبكات العصبية بـ Keras",
+   "html": "<p><b>مدخل:</b> في المدرسة يعطيك المعلم أسئلة تدريب ثم امتحانًا بأسئلة لم ترها. النموذج يحتاج المعاملة نفسها.</p><h4>ثلاث مجموعات</h4><ul><li><b>التدريب</b> (نحو 70٪): يتعلم منها النموذج.</li><li><b>التحقق</b> (نحو 15٪): نختار بها الإعدادات.</li><li><b>الاختبار</b> (نحو 15٪): تُستعمل مرة واحدة في النهاية.</li></ul><p>اخلط البيانات قبل التقسيم، واحفظ نسب الأصناف. وفي السلاسل الزمنية لا تخلط: درّب على الماضي واختبر على المستقبل.</p> <h4>نموذج بـ ⁦Keras⁩</h4><pre class='code'>import keras\nfrom keras import layers\n\nmodel = keras.Sequential([\n    keras.Input(shape=(4,)),\n    layers.Dense(8, activation=&quot;relu&quot;),\n    layers.Dense(3, activation=&quot;softmax&quot;),\n])\nmodel.compile(optimizer=&quot;adam&quot;,\n              loss=&quot;sparse_categorical_crossentropy&quot;,\n              metrics=[&quot;accuracy&quot;])\n# model.fit(X_train, y_train, validation_split=0.2, epochs=50)\n# model.evaluate(X_test, y_test)</pre><p>طبقة ⁦Dense⁩ تصل كل مدخل بكل خلية. و⁦relu⁩ تعطي ⁦max(0, x)⁩، و⁦softmax⁩ تحول النواتج إلى احتمالات مجموعها 1. و⁦TensorFlow⁩ أحد المحركات التي تعمل ⁦Keras⁩ فوقها.</p> <h4>متى نتوقف؟</h4><p>إذا نقصت خسارة التدريب وارتفعت خسارة التحقق فقد بدأ فرط التخصيص. أوقف التدريب مبكرًا أو بسّط النموذج.</p><div class='ex'><b>مثال محلول: عدد المعاملات.</b> الطبقة الأولى: 4 مدخلات × 8 خلايا + 8 انحيازات = 40. الثانية: 8 × 3 + 3 = 27. المجموع 67. إن كانت لديك 100 عينة فقط فالنموذج قريب من حجم بياناتك، فراقب التحقق.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Training Set⁩</bdi>: مجموعة التدريب، <bdi class='ltr'>⁦Validation Set⁩</bdi>: مجموعة التحقق، <bdi class='ltr'>⁦Test Set⁩</bdi>: مجموعة الاختبار، <bdi class='ltr'>⁦Dense Layer⁩</bdi>: الطبقة الكثيفة، <bdi class='ltr'>⁦Activation Function⁩</bdi>: دالة التنشيط، <bdi class='ltr'>⁦Epoch⁩</bdi>: الدورة الكاملة، <bdi class='ltr'>⁦Loss Function⁩</bdi>: دالة الخسارة، <bdi class='ltr'>⁦Early Stopping⁩</bdi>: الإيقاف المبكر.</p><h4>أخطاء شائعة</h4><ul><li>اختيار الإعدادات بحسب نتيجة الاختبار.</li><li>خلط بيانات زمنية قبل التقسيم.</li><li>نسيان توحيد المقاييس قبل الشبكة.</li><li>عدّ زيادة الدورات تحسينًا دائمًا.</li></ul><h4>الخلاصة</h4><p>درّب، وتحقق، واختبر مرة واحدة. واحسب معاملاتك قبل أن تلوم البيانات.</p><p class='refs'><b>المصادر:</b> <a href='https://keras.io/getting_started/' target='_blank' rel='noopener'><bdi class='ltr'>⁦Getting started with Keras⁩</bdi></a>؛ <a href='https://scikit-learn.org/stable/modules/cross_validation.html' target='_blank' rel='noopener'><bdi class='ltr'>⁦scikit-learn: Cross-validation⁩</bdi></a>.</p>",
+   "questions": [
+    {
+     "q": "طبقة ⁦Dense⁩ بـ 10 خلايا بعد 20 مدخلًا. معاملاتها:",
+     "options": [
+      "200",
+      "210",
+      "30",
+      "220"
+     ],
+     "answer": 1,
+     "why": "20 × 10 + 10."
+    },
+    {
+     "q": "خسارة التدريب تنقص والتحقق يزداد:",
+     "options": [
+      "نقص تخصيص",
+      "فرط تخصيص",
+      "نموذج جاهز",
+      "خطأ في القرص"
+     ],
+     "answer": 1,
+     "why": "أوقف مبكرًا."
+    },
+    {
+     "q": "تُستعمل مجموعة الاختبار:",
+     "options": [
+      "في كل دورة",
+      "مرة في النهاية",
+      "لاختيار عدد الطبقات",
+      "لملء القيم الناقصة"
+     ],
+     "answer": 1,
+     "why": "لتبقى حكمًا محايدًا."
+    },
+    {
+     "q": "مجموع نواتج ⁦softmax⁩:",
+     "options": [
+      "0",
+      "1",
+      "عدد الأصناف",
+      "غير محدد"
+     ],
+     "answer": 1,
+     "why": "احتمالات متكاملة."
+    }
+   ]
   }
  ],
  "quiz": [

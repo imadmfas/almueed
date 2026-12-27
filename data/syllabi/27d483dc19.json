@@ -25,35 +25,55 @@
 "t": "Introduction to computer system",
 "k": "theoretical",
 "id": "5dae2aa6c86a",
-"x": "9efde59f9a22"
+"x": "9efde59f9a22",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Computer Assembly and parts Characteristics DOS commands",
 "k": "practical",
 "id": "743a40e7895e",
-"x": "314685ab614e"
+"x": "314685ab614e",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "2",
 "t": "Classification of programming languages",
 "k": "theoretical",
 "id": "519aaa969277",
-"x": "5afeacd33a0f"
+"x": "5afeacd33a0f",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "2",
 "t": "Computer formatting and OS installation Handling operating system(windows)",
 "k": "practical",
 "id": "f817835e3a7e",
-"x": "37903d459e86"
+"x": "37903d459e86",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "3",
 "t": "Introduction to problem solving",
 "k": "theoretical",
 "id": "a06edcd0a8e5",
-"x": "b99d7983b41c"
+"x": "b99d7983b41c",
+"L": [
+"prog-cpp-essentials",
+2
+]
 },
 {
 "w": "3",
@@ -67,56 +87,88 @@
 "t": "Computers and Programming Languages",
 "k": "theoretical",
 "id": "63d10eebf6ae",
-"x": "0d1a311655e5"
+"x": "0d1a311655e5",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "4",
 "t": "Handling MS Excel Handling MS power point",
 "k": "practical",
 "id": "1805f8f05513",
-"x": "74f9580f4c19"
+"x": "74f9580f4c19",
+"L": [
+"computer",
+11
+]
 },
 {
 "w": "5",
 "t": "Processing a C++ Program",
 "k": "theoretical",
 "id": "0e2f67640850",
-"x": "6dd1b13e9271"
+"x": "6dd1b13e9271",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "5",
 "t": "Computer maintenance and troubleshooting BIOS Setting",
 "k": "practical",
 "id": "1ac9e638bd58",
-"x": "120641885049"
+"x": "120641885049",
+"L": [
+"computer",
+6
+]
 },
 {
 "w": "6",
 "t": "Basics of a C++ Program , Data Types ,Variables, Arithmetic Operators",
 "k": "theoretical",
 "id": "4a73be2449c1",
-"x": "6b3c7ced6a17"
+"x": "6b3c7ced6a17",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "6",
 "t": "Introduction to C++ computer program? Editing, compiling and executing a simple program Overview of program structure and syntax",
 "k": "practical",
 "id": "903df313aa81",
-"x": "d95bdad35947"
+"x": "d95bdad35947",
+"L": [
+"prog-cpp-essentials",
+0
+]
 },
 {
 "w": "7",
 "t": "Assignment and Input Statements",
 "k": "theoretical",
 "id": "0b030c47068f",
-"x": "fbd2e0313cc5"
+"x": "fbd2e0313cc5",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "7",
 "t": "Variables and constants Variable types, Declaration of a variable Storage of variables in computer memory, Assignment of variables",
 "k": "practical",
 "id": "1863776fc985",
-"x": "94fdc66745fb"
+"x": "94fdc66745fb",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "8",
@@ -130,105 +182,175 @@
 "t": "Assignment of variables Assignment statements ,Arithmetic expressions ,Initialization of variables Declaration and initialization of symbolic constants",
 "k": "practical",
 "id": "54a3bde206c8",
-"x": "df0606e03270"
+"x": "df0606e03270",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "9",
 "t": "Predefined Functions , Output Formatting",
 "k": "theoretical",
 "id": "2c0bda80c1bd",
-"x": "a44c25a19a1c"
+"x": "a44c25a19a1c",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "9",
 "t": "Simple input and output Printing to the screen using output stream, Input of data from the keyboard using input stream",
 "k": "practical",
 "id": "5e934c655d1c",
-"x": "ef7f2bde48d5"
+"x": "ef7f2bde48d5",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "10",
 "t": "Control Structures I (Selection) Relational Operators ,Logical Expressions",
 "k": "theoretical",
 "id": "00c0d8cefa25",
-"x": "f3fc70542e06"
+"x": "f3fc70542e06",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "10",
 "t": "Control Statements Boolean expressions and relational operators. Compound Boolean expressions using logical operators",
 "k": "practical",
 "id": "032c31bc7907",
-"x": "08b5586f36bb"
+"x": "08b5586f36bb",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "11",
 "t": "If/If…else ,Block Statements",
 "k": "theoretical",
 "id": "1ecc0644fcf4",
-"x": "250f3331fe16"
+"x": "250f3331fe16",
+"L": [
+"prog-cpp-essentials",
+4
+]
 },
 {
 "w": "11",
 "t": "The IF selection control statement The IF/ELSE selection control statement ELSE IF multiple selection statement",
 "k": "practical",
 "id": "c46521210e5e",
-"x": "e5875603d497"
+"x": "e5875603d497",
+"L": [
+"prog-cpp-essentials",
+4
+]
 },
 {
 "w": "12",
 "t": "Switch Structures",
 "k": "theoretical",
 "id": "1767d0f785d1",
-"x": "c108cb723eb7"
+"x": "c108cb723eb7",
+"L": [
+"prog-cpp-essentials",
+5
+]
 },
 {
 "w": "12",
 "t": "SWITCH multiple selection statement",
 "k": "practical",
 "id": "8e6c0e6e21e4",
-"x": "a46fda9563b6"
+"x": "a46fda9563b6",
+"L": [
+"prog-cpp-essentials",
+5
+]
 },
 {
 "w": "13",
 "t": "Control Structures I (Repetition) While Looping, Do…while Looping",
 "k": "theoretical",
 "id": "59fb833ea288",
-"x": "cddfadadf72b"
+"x": "cddfadadf72b",
+"L": [
+"prog-cpp-essentials",
+4
+]
 },
 {
 "w": "13",
 "t": "Control Statements The WHILE repetition control statement Increment and decrement operators",
 "k": "practical",
 "id": "7c743ddbd099",
-"x": "9b29782ba295"
+"x": "9b29782ba295",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "14",
 "t": "For Looping",
 "k": "theoretical",
 "id": "19645a2457a8",
-"x": "794c0123afa7"
+"x": "794c0123afa7",
+"L": [
+"prog-cpp-essentials",
+6
+]
 },
 {
 "w": "14",
 "t": "The DO. . .WHILE repetition control statement Break and continue Statements",
 "k": "practical",
 "id": "4b91f82868c0",
-"x": "4e0f3b419efe"
+"x": "4e0f3b419efe",
+"L": [
+"prog-cpp-essentials",
+6
+]
 },
 {
 "w": "15",
 "t": "Break and continue Statements",
 "k": "theoretical",
 "id": "8cd0f9f2e387",
-"x": "bc5fe736ca12"
+"x": "bc5fe736ca12",
+"L": [
+"prog-cpp-essentials",
+6
+]
 },
 {
 "w": "15",
 "t": "The FOR-repetition control statement",
 "k": "practical",
 "id": "db4bc3615111",
-"x": "97bd319e9611"
+"x": "97bd319e9611",
+"L": [
+"prog-cpp-essentials",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "prog-cpp-essentials",
+"title": "أساسيات البرمجة بلغة C++‎"
+},
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 },
@@ -249,91 +371,149 @@
 "t": "Introduction to Artificial Intelligence, foundations of AI, the historical evolution of AI, and AI classification",
 "k": "theoretical",
 "id": "c8af980e029a",
-"x": "c2765aaebe3b"
+"x": "c2765aaebe3b",
+"L": [
+"ai-fundamentals",
+0
+]
 },
 {
 "w": "2",
 "t": "Intelligent Agents; types of agents, intelligent agents, and agent environment",
 "k": "theoretical",
 "id": "64187d1eb8be",
-"x": "0b7fdb63e087"
+"x": "0b7fdb63e087",
+"L": [
+"ai-fundamentals",
+1
+]
 },
 {
 "w": "3",
 "t": "Problem-solving using search algorithms",
 "k": "theoretical",
 "id": "520b21459f42",
-"x": "c6065cfece11"
+"x": "c6065cfece11",
+"L": [
+"ai-fundamentals",
+2
+]
 },
 {
 "w": "4",
 "t": "Problem-solving using Uninformed (Blind) search including; Breadth-first Search and Depth-first Search",
 "k": "theoretical",
 "id": "af03e0b783d3",
-"x": "c921d89929d6"
+"x": "c921d89929d6",
+"L": [
+"ai-fundamentals",
+3
+]
 },
 {
 "w": "5",
 "t": "Problem-solving using Uninformed (Blind) search including; Depth-limited Search",
 "k": "theoretical",
 "id": "4801389fcf2e",
-"x": "bac49adcdb56"
+"x": "bac49adcdb56",
+"L": [
+"ai-fundamentals",
+4
+]
 },
 {
 "w": "7",
 "t": "Problem-solving using Informed search (Heuristic search) using; Best first search, A* search, and Greedy search",
 "k": "theoretical",
 "id": "ec0c67b967dc",
-"x": "e97874d273da"
+"x": "e97874d273da",
+"L": [
+"ai-fundamentals",
+5
+]
 },
 {
 "w": "8",
 "t": "Problem-solving using Informed search (Heuristic search) using; Graph Search",
 "k": "theoretical",
 "id": "04008679e02f",
-"x": "f82be91a1574"
+"x": "f82be91a1574",
+"L": [
+"ai-fundamentals",
+6
+]
 },
 {
 "w": "9",
 "t": "Machine Learning: Supervised machine learning including; Decision tree and KNN",
 "k": "theoretical",
 "id": "d3389870efc6",
-"x": "7ca110e974f8"
+"x": "7ca110e974f8",
+"L": [
+"ai-fundamentals",
+10
+]
 },
 {
 "w": "10",
 "t": "Unsupervised machine learning, including; K-means clustering",
 "k": "theoretical",
 "id": "d3566d2116ec",
-"x": "fb6df9848d21"
+"x": "fb6df9848d21",
+"L": [
+"ai-fundamentals",
+12
+]
 },
 {
 "w": "11",
 "t": "Classification clustering",
 "k": "theoretical",
 "id": "4c49d2687a70",
-"x": "14c2d5fa7cac"
+"x": "14c2d5fa7cac",
+"L": [
+"ai-fundamentals",
+12
+]
 },
 {
 "w": "12",
 "t": "Regression and decomposition",
 "k": "theoretical",
 "id": "33affe6e294f",
-"x": "ee077f3d469f"
+"x": "ee077f3d469f",
+"L": [
+"ai-fundamentals",
+9
+]
 },
 {
 "w": "13",
 "t": "Advanced AI; Fuzzy systems, Natural language processing, Artificial vision, and Robotics",
 "k": "theoretical",
 "id": "fc8d51ea01ef",
-"x": "da8bf1a0c173"
+"x": "da8bf1a0c173",
+"L": [
+"ai-fundamentals",
+13
+]
 },
 {
 "w": "16",
 "t": "AI and Societal/ethical concerns",
 "k": "theoretical",
 "id": "571210c945e5",
-"x": "6d1fc4741c83"
+"x": "6d1fc4741c83",
+"L": [
+"ai-fundamentals",
+14
+]
+}
+],
+"lessons": [
+{
+"id": "ai-fundamentals",
+"title": "أساسيات الذكاء الاصطناعي وخوارزمياته"
 }
 ]
 },
@@ -368,196 +548,314 @@
 "t": "Ohm's law",
 "k": "theoretical",
 "id": "991426df0706",
-"x": "f41de8e6892c"
+"x": "f41de8e6892c",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "2",
 "t": "Using an Ohmmeter & Resistor Characteristics",
 "k": "practical",
 "id": "e359f98b4db6",
-"x": "28dafccd3626"
+"x": "28dafccd3626",
+"L": [
+"elec-fund-dc",
+0
+]
 },
 {
 "w": "3",
 "t": "Resistor in series",
 "k": "theoretical",
 "id": "053b08dc0ce1",
-"x": "df818341df5d"
+"x": "df818341df5d",
+"L": [
+"elec-fund-dc",
+2
+]
 },
 {
 "w": "3",
 "t": "Ohm’s Law",
 "k": "practical",
 "id": "c9fa2ba84866",
-"x": "2c390e060fa5"
+"x": "2c390e060fa5",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "4",
 "t": "Resistor in parallel",
 "k": "theoretical",
 "id": "dc24e8f8ff11",
-"x": "e777f7ca8c1f"
+"x": "e777f7ca8c1f",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "4",
 "t": "Power in DC Circuit",
 "k": "practical",
 "id": "970e0bb3e1c1",
-"x": "401bb9b6f15c"
+"x": "401bb9b6f15c",
+"L": [
+"elec-fund-dc",
+1
+]
 },
 {
 "w": "5",
 "t": "Kirchhoff 's voltage law",
 "k": "theoretical",
 "id": "ae61a4a10204",
-"x": "8a6f398b8448"
+"x": "8a6f398b8448",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "5",
 "t": "Series Circuits",
 "k": "practical",
 "id": "f997f6590461",
-"x": "5e559f07cf48"
+"x": "5e559f07cf48",
+"L": [
+"elec-fund-dc",
+2
+]
 },
 {
 "w": "6",
 "t": "Kirchhoff 's current law",
 "k": "theoretical",
 "id": "d53c452de0da",
-"x": "069664a4026a"
+"x": "069664a4026a",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "6",
 "t": "Parallel Circuits",
 "k": "practical",
 "id": "536cbd8f2490",
-"x": "88ce167dec2b"
+"x": "88ce167dec2b",
+"L": [
+"elec-fund-dc",
+3
+]
 },
 {
 "w": "7",
 "t": "Delta and Star connection",
 "k": "theoretical",
 "id": "f87e46780722",
-"x": "0cc7dfc9424a"
+"x": "0cc7dfc9424a",
+"L": [
+"elec-fund-dc",
+7
+]
 },
 {
 "w": "7",
 "t": "Combined Series-Parallel Circuits",
 "k": "practical",
 "id": "bbd28bac000f",
-"x": "faf908d88009"
+"x": "faf908d88009",
+"L": [
+"elec-fund-dc",
+5
+]
 },
 {
 "w": "8",
 "t": "(Delta to Star) and (Star to Delta) Transformation",
 "k": "theoretical",
 "id": "82b1eb8f2bdb",
-"x": "ee7ccc103c43"
+"x": "ee7ccc103c43",
+"L": [
+"elec-fund-dc",
+7
+]
 },
 {
 "w": "8",
 "t": "Kirchhoff’s voltage Law",
 "k": "practical",
 "id": "9f6f733646b9",
-"x": "0d08273c40d1"
+"x": "0d08273c40d1",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "9",
 "t": "Current and Voltage Sources",
 "k": "theoretical",
 "id": "106abeb6fc5d",
-"x": "bdfef9348117"
+"x": "bdfef9348117",
+"L": [
+"elec-fund-dc",
+4
+]
 },
 {
 "w": "9",
 "t": "Kirchoff’s current Law",
 "k": "practical",
 "id": "c7d3899eb0ad",
-"x": "fb2b462d2c5f"
+"x": "fb2b462d2c5f",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "10",
 "t": "The principle of Superposition",
 "k": "theoretical",
 "id": "e982e7e251cf",
-"x": "c46fff4baf35"
+"x": "c46fff4baf35",
+"L": [
+"elec-fund-dc",
+8
+]
 },
 {
 "w": "10",
 "t": "Superposition Theorem",
 "k": "practical",
 "id": "3b5984293a73",
-"x": "d1e440f239b7"
+"x": "d1e440f239b7",
+"L": [
+"elec-fund-dc",
+8
+]
 },
 {
 "w": "11",
 "t": "The Thevenin equivalent circuit",
 "k": "theoretical",
 "id": "95e5da392c33",
-"x": "51a1bcd7aefd"
+"x": "51a1bcd7aefd",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "11",
 "t": "Thevenin’s Theorems",
 "k": "practical",
 "id": "4be7ecbcbf13",
-"x": "9281d1ff43fb"
+"x": "9281d1ff43fb",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "12",
 "t": "The Norton equivalent circuit",
 "k": "theoretical",
 "id": "bbe45e9d8d18",
-"x": "33cf9381139f"
+"x": "33cf9381139f",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "12",
 "t": "Norton’s Theorems",
 "k": "practical",
 "id": "8ec5877e32aa",
-"x": "b92a222f20ef"
+"x": "b92a222f20ef",
+"L": [
+"elec-fund-dc",
+9
+]
 },
 {
 "w": "13",
 "t": "Maximum power transfer",
 "k": "theoretical",
 "id": "98929f0ddbaa",
-"x": "c8d10be21d81"
+"x": "c8d10be21d81",
+"L": [
+"elec-fund-dc",
+10
+]
 },
 {
 "w": "13",
 "t": "Maximum Power Transfer Theorem",
 "k": "practical",
 "id": "e8a0a0560b24",
-"x": "036aab5e927d"
+"x": "036aab5e927d",
+"L": [
+"elec-fund-dc",
+10
+]
 },
 {
 "w": "14",
 "t": "The Node Voltage Method",
 "k": "theoretical",
 "id": "0f24a4e228c4",
-"x": "d45e28fb9824"
+"x": "d45e28fb9824",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "14",
 "t": "The Node Voltage Method",
 "k": "practical",
 "id": "d951d4bff7e6",
-"x": "4afb5c081ad9"
+"x": "4afb5c081ad9",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "15",
 "t": "The Mesh Current Method",
 "k": "theoretical",
 "id": "c48b70ee1d46",
-"x": "0a53b36c9a08"
+"x": "0a53b36c9a08",
+"L": [
+"elec-fund-dc",
+6
+]
 },
 {
 "w": "15",
 "t": "The Mesh Current Method",
 "k": "practical",
 "id": "a841f0bf9071",
-"x": "b951788694b6"
+"x": "b951788694b6",
+"L": [
+"elec-fund-dc",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "elec-fund-dc",
+"title": "أساسيات الهندسة الكهربائية (التيار المستمر)"
 }
 ]
 },
@@ -578,28 +876,44 @@
 "t": "The use of CAD in engineering drawing",
 "k": "theoretical",
 "id": "bf319dea7bd3",
-"x": "28bbf25eb39d"
+"x": "28bbf25eb39d",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "2",
 "t": "description of menu Bar and toolbars",
 "k": "theoretical",
 "id": "1c8553ef20ca",
-"x": "c97939b0f836"
+"x": "c97939b0f836",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "3",
 "t": "Line, point",
 "k": "theoretical",
 "id": "14743fe1f54c",
-"x": "1e74359ffe6d"
+"x": "1e74359ffe6d",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "4",
 "t": "Rectangle",
 "k": "theoretical",
 "id": "0f2c712553fa",
-"x": "78ee5cedfb11"
+"x": "78ee5cedfb11",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "5",
@@ -613,70 +927,116 @@
 "t": "drawing Ellipse",
 "k": "theoretical",
 "id": "c4c3ee2b08f0",
-"x": "371bd60a59c3"
+"x": "371bd60a59c3",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "7",
 "t": "Arc, ---------- etc.",
 "k": "theoretical",
 "id": "bb9daaaf39ca",
-"x": "dbda986ba310"
+"x": "dbda986ba310",
+"L": [
+"engineering-drawing-autocad",
+2
+]
 },
 {
 "w": "8",
 "t": "editing commands",
 "k": "theoretical",
 "id": "6f6de0f34c03",
-"x": "589e32dd092c"
+"x": "589e32dd092c",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "9",
 "t": "copy, cut",
 "k": "theoretical",
 "id": "af561c9b752f",
-"x": "ea24b69a9a5c"
+"x": "ea24b69a9a5c",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "10",
 "t": "paste, erase",
 "k": "theoretical",
 "id": "4003b4175306",
-"x": "3b4bb15bbabb"
+"x": "3b4bb15bbabb",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "11",
 "t": "move",
 "k": "theoretical",
 "id": "d56759a45073",
-"x": "9947d9380fe6"
+"x": "9947d9380fe6",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "12",
 "t": "selecting objects",
 "k": "theoretical",
 "id": "d342663a76ff",
-"x": "514049308180"
+"x": "514049308180",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "13",
 "t": "selecting objects",
 "k": "theoretical",
 "id": "356aeabee73e",
-"x": "c412a785043b"
+"x": "c412a785043b",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "14",
 "t": "CAD Electrical selecting objects",
 "k": "theoretical",
 "id": "5439331aed3d",
-"x": "033097172d97"
+"x": "033097172d97",
+"L": [
+"engineering-drawing-autocad",
+3
+]
 },
 {
 "w": "15",
 "t": "Mechanical/ Special features The use of various layers selecting objects",
 "k": "theoretical",
 "id": "ca73b0d7d697",
-"x": "1278012a76fa"
+"x": "1278012a76fa",
+"L": [
+"engineering-drawing-autocad",
+3
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-drawing-autocad",
+"title": "الرسم الهندسي والأوتوكاد"
 }
 ]
 },
@@ -697,14 +1057,22 @@
 "t": "Cartesian coordinates, slope of lines, angle of inclination, functions, types of functions, graph of the functions, domain and range ,identifying functions, Circles and parabolas",
 "k": "theoretical",
 "id": "c081f4f583b7",
-"x": "8e24480d3c10"
+"x": "8e24480d3c10",
+"L": [
+"calculus-supplement",
+0
+]
 },
 {
 "w": "2",
 "t": "Introduction to vectors",
 "k": "theoretical",
 "id": "3c4ff551716e",
-"x": "df8eed3459a0"
+"x": "df8eed3459a0",
+"L": [
+"eng-math2",
+0
+]
 },
 {
 "w": "3",
@@ -718,49 +1086,77 @@
 "t": "•Review of trigonometric function graph of trigonometric function, range and domain, identities",
 "k": "theoretical",
 "id": "85a50d6d5f2e",
-"x": "57f6e3c218c9"
+"x": "57f6e3c218c9",
+"L": [
+"eng-math1",
+0
+]
 },
 {
 "w": "5",
 "t": "•Limits and Continuity Properties, limits involving infinity, continuity",
 "k": "theoretical",
 "id": "946e72f98a8f",
-"x": "5a61294ab8f3"
+"x": "5a61294ab8f3",
+"L": [
+"eng-math1",
+1
+]
 },
 {
 "w": "6",
 "t": "•Transcendental functions Inverse function, graph of inverse function, Logarithmic and exponential functions, trigonometric functions , inverse trigonometric functions, hyperbolic functions, inverse hyperbolic functions",
 "k": "theoretical",
 "id": "5b1459621cf8",
-"x": "ade2c6adb05c"
+"x": "ade2c6adb05c",
+"L": [
+"eng-math1",
+12
+]
 },
 {
 "w": "7",
 "t": "•Derivatives Definition, rules of derivative, slopes , tangent lines, chain rule, derivative of trigonometric functions, Implicit differentiation, L hospital’s rule",
 "k": "theoretical",
 "id": "7741572cbddd",
-"x": "8e519d3580c3"
+"x": "8e519d3580c3",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "8",
 "t": "derivative of inverse trigonometric functions, derivative of exponential and logarithmic functions",
 "k": "theoretical",
 "id": "936393ae27a9",
-"x": "6596aa2eef54"
+"x": "6596aa2eef54",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "9",
 "t": "•Applications of derivatives Speed and acceleration, Relative maximum and relative minimum",
 "k": "theoretical",
 "id": "f56259408f73",
-"x": "cb2fbe25f64b"
+"x": "cb2fbe25f64b",
+"L": [
+"eng-math1",
+2
+]
 },
 {
 "w": "10",
 "t": "Curve sketching with 1st and 2nd derivative",
 "k": "theoretical",
 "id": "1c73ba3d4d59",
-"x": "8ceaf20cbefb"
+"x": "8ceaf20cbefb",
+"L": [
+"eng-math1",
+4
+]
 },
 {
 "w": "11",
@@ -788,14 +1184,41 @@
 "t": "Complex numbers: Basic definitions. The geometric representations of the complex numbers, argand diagram",
 "k": "theoretical",
 "id": "7d1ab8b4f6b4",
-"x": "ff5e9d142e5c"
+"x": "ff5e9d142e5c",
+"L": [
+"adv-eng-math",
+0
+]
 },
 {
 "w": "15",
 "t": "Basic operations with complex numbers, Euler's Formula",
 "k": "theoretical",
 "id": "9e2aeeff1a28",
-"x": "3fc5f30ce2d1"
+"x": "3fc5f30ce2d1",
+"L": [
+"adv-eng-math",
+0
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "adv-eng-math",
+"title": "الرياضيات الهندسية المتقدمة"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية",
+"rel": 1
 }
 ]
 },
@@ -816,105 +1239,171 @@
 "t": "GRAMMAR, READING , MAIN COURSE SPEAKING, LISTENING ,VOCABULARY am/is/are my/your This is… Introduction dialogues, Everyday English dialogues Introductions, Good morning! Practicing introduction dialogues. People meet each other and introduce someone else. How are you? What’s this in English? Numbers 1-10 and plurals.",
 "k": "theoretical",
 "id": "f49e20e5a05d",
-"x": "92d63f771eb5"
+"x": "92d63f771eb5",
+"L": [
+"english",
+14
+]
 },
 {
 "w": "2",
 "t": "He/she/they His/her. Questions Where are they from?, Two people are on holiday in New York. Students ask and answer questions about where people are from. Countries, Numbers 10-20 A set of cities and countries: Brazil, Spain… Adjectives: awful, really good, fantastic, beautiful Nouns: centre, hospital, building, park",
 "k": "theoretical",
 "id": "bec8193888b7",
-"x": "f3d728d8ed0c"
+"x": "f3d728d8ed0c",
+"L": [
+"english",
+7
+]
 },
 {
 "w": "3",
 "t": "Verb to be is recycled and extended to include negative and question forms. We’re in Las Vegas! Roleplay: in a band. An interview with the band Metro 5. Jobs: a nurse, a doctor.. Personal information: surname, first name, address, married … Social expressions: I’m sorry, thanks, please…",
 "k": "theoretical",
 "id": "16f4aad12b02",
-"x": "ad7ee0db7e3f"
+"x": "ad7ee0db7e3f",
+"L": [
+"english",
+5
+]
 },
 {
 "w": "4",
 "t": "Possessive adjectives. Possessive ‘s. Has/ have Adjective + noun Irregular Plurals Paddy McNab and his family, My best friend. The alphabet, On the phone, Saying email addresses. Who are they? Listen and identify the people. The family: mother, son.. Describing a friend: very beautiful, really funny…",
 "k": "theoretical",
 "id": "cf6b1e51c515",
-"x": "8e0abeb9091c"
+"x": "8e0abeb9091c",
+"L": [
+"english",
+4
+]
 },
 {
 "w": "5",
 "t": "Present Simple: I/you/we/they a/an Adjective + noun Colin Brodie from Dundee. Role play: At a party. Where is Colin? Who is he with? At a party: Flavia and Terry are at a party in London. The lexical set of sports/food/drinks. Languages and nationalities.",
 "k": "theoretical",
 "id": "b3fe096159db",
-"x": "abeeccf9a873"
+"x": "abeeccf9a873",
+"L": [
+"english",
+8
+]
 },
 {
 "w": "6",
 "t": "Present Simple: He/she Question and negatives Adverbs of frequency Prepositions of time Lois Maddox Talking about daily routines, Asking and answering questions about daily routines, Lifestyle questionnaire Listening a phone conversation between Lois and Elliot. Days of the week. The time. Words that go together: watch TV, get up early…",
 "k": "theoretical",
 "id": "bf006b10583b",
-"x": "8e77f4570f36"
+"x": "8e77f4570f36",
+"L": [
+"english",
+7
+]
 },
 {
 "w": "7",
 "t": "Question words Subject pronouns Object pronouns Possessive pronouns This and that A postcard from San Francisco, A holiday postcard. Describing lifestyles, preferences and places, Roleplay: conversations in town. Listening the requests with Can I……..? Adjectives: lovely, terrible, comfortable, friendly… Opposite adjectives: new/old, big/small Places: chemist, post office",
 "k": "theoretical",
 "id": "dbaf6cb1d604",
-"x": "0302d9f7433f"
+"x": "0302d9f7433f",
+"L": [
+"english",
+4
+]
 },
 {
 "w": "8",
 "t": "There is /are Prepositions: in, on, under, next to Vancouver-the best city in the world, What to do and where to go. Talking and asking about rooms and furniture, Giving directions. My home town, Steve talks about living in Vancouver. Rooms and furniture: living room, bedroom … In and out of town: beach, mountain, sailing,…",
 "k": "theoretical",
 "id": "a06a9f5a3bf8",
-"x": "ce051bf19b77"
+"x": "ce051bf19b77",
+"L": [
+"english",
+7
+]
 },
 {
 "w": "9",
 "t": "Was/were born Past simple: irregular verbs It’s a Jackson Pollock. Telling a story from pictures, Saying the dates in English. Magalie Dromand, Magalie dromand talks about her family. Saying",
 "k": "theoretical",
 "id": "bafdf8ebcce6",
-"x": "1f9929a3c09c"
+"x": "1f9929a3c09c",
+"L": [
+"english",
+5
+]
 },
 {
 "w": "10",
 "t": "Past simple: regular and irregular Questions Negatives Ago Dialogues with simple past. Did you have a good weekend? Asking about holidays, A questionnaire, My last holiday, Roleplay: asking and giving directions. Angie and Rick are at work, Jack and Millie’s holiday. Weekend activities: go to the cinema, have a meal… Time expressions: on Monday, last night… Sports and leisure: tennis, skiing, windsurfing… Play or go: play tennis, go skiing… Seasons: winter, summer…",
 "k": "theoretical",
 "id": "3a4b9fd49b40",
-"x": "022b48292447"
+"x": "022b48292447",
+"L": [
+"english",
+9
+]
 },
 {
 "w": "11",
 "t": "Can / can’t, Adverbs, Adjective + noun Requests and offers The Internet, What can you do on the internet? Talking about what you can do, Talking about everyday problems, Five people talk about what they do on the internet. Verbs: draw, run, drive… Verb+noun: Listen to the radio, chat to friends Adjective+noun: fast car, busy city, dangerous sport Opposite adjectives: dangerous/ safe, old/modern, old/young.",
 "k": "theoretical",
 "id": "8165cd4318e6",
-"x": "9d0959d646dc"
+"x": "9d0959d646dc",
+"L": [
+"english",
+7
+]
 },
 {
 "w": "12",
 "t": "I’d like, You are what you eat, Discussion-what is a good diet? Conversation with Adam, Shopping: bread, milk, fruit, Please and thank you Some /any, Like and would like People from different parts of the world describe what they eat. Roleplay: Ordering a meal. Birthday wishes, What people want on their birthday. stamps, cheese, ham… Food: cereal, salad, pasta, fish… In a restaurant: menu, starter, desert, soup, salmon",
 "k": "theoretical",
 "id": "924d7c8fb881",
-"x": "0abd1365b27e"
+"x": "0abd1365b27e",
+"L": [
+"english",
+6
+]
 },
 {
 "w": "13",
 "t": "Present continuous, Present simple and present continuous. This week is different, Colin, a millionaire, gives money to homeless teenagers What’s the matter? Why don’t you ….? What is Nigel wearing? Nigel is on holiday, What’s the matter. Colours: blue, red, green… Clothes: jacket, trousers, shoes and socks… Opposite verbs: buy/sell, love/hate, open/close…",
 "k": "theoretical",
 "id": "138de35519eb",
-"x": "1b3600f05660"
+"x": "1b3600f05660",
+"L": [
+"english",
+8
+]
 },
 {
 "w": "14",
 "t": "Future plans, Revision: question words, tenses. Seven countries in seven days, Life’s big events: three people talk about their family, education, work and ambitions. A mini autobiography. Eddie is talking to a friend about his holiday plans, social expressions Transport: travel by bus, coach, motorbike, plane… Revision",
 "k": "theoretical",
 "id": "efabc742c6f3",
-"x": "520892481b73"
+"x": "520892481b73",
+"L": [
+"english",
+11
+]
 },
 {
 "w": "15",
 "t": "Irregular verbs, phonetic symbols, consonants and vowels.",
 "k": "theoretical",
 "id": "f87c54938ff8",
-"x": "13d82abf0748"
+"x": "13d82abf0748",
+"L": [
+"english",
+1
+]
+}
+],
+"lessons": [
+{
+"id": "english",
+"title": "اللغة الإنكليزية"
 }
 ]
 },
@@ -942,42 +1431,66 @@
 "t": "تعريف الحق والإنسان وحقوق الإنسان وأهمية حقوق الإنسان، حقوق الإنسان في الدين الإسلامي والحضارات القديمة",
 "k": "theoretical",
 "id": "68bc4756c036",
-"x": "20c879e4be4d"
+"x": "20c879e4be4d",
+"L": [
+"human-rights",
+6
+]
 },
 {
 "w": "3",
 "t": "مصادر حقوق الإنسان الدولية والإقليمية والمحلية",
 "k": "theoretical",
 "id": "52a1e69705e2",
-"x": "86a569b140de"
+"x": "86a569b140de",
+"L": [
+"human-rights",
+6
+]
 },
 {
 "w": "4",
 "t": "ضمانات حقوق الإنسان الدستورية والقانونية وضمانات حقوق الإنسان على الصعيد الدولي",
 "k": "theoretical",
 "id": "4d324006e96e",
-"x": "704db5ebff21"
+"x": "704db5ebff21",
+"L": [
+"human-rights",
+7
+]
 },
 {
 "w": "5",
 "t": "ضمانات حقوق الإنسان في الإسلام",
 "k": "theoretical",
 "id": "63c7ffe2be19",
-"x": "e4e4df4c4aa3"
+"x": "e4e4df4c4aa3",
+"L": [
+"human-rights",
+2
+]
 },
 {
 "w": "6",
 "t": "دور المنظمات الإقليمية في حماية حقوق الإنسان",
 "k": "theoretical",
 "id": "3eca44557d79",
-"x": "c0d25808286b"
+"x": "c0d25808286b",
+"L": [
+"human-rights",
+8
+]
 },
 {
 "w": "7",
 "t": "خصائص حقوق الإنسان وتعريف الحريات العامة وأنواعها والمقارنة بينها وبين الحقوق، القانون الدولي لحقوق الإنسان والقانون الدولي الإنساني ومنظمة الصليب الأحمر",
 "k": "theoretical",
 "id": "2e6b0d882b76",
-"x": "628cf6b12666"
+"x": "628cf6b12666",
+"L": [
+"human-rights",
+10
+]
 },
 {
 "w": "8",
@@ -998,42 +1511,72 @@
 "t": "تعريف الديمقراطية وتطورها التاريخي ومبادئها، الديمقراطية بين العالمية والخصوصية، أشكال الديمقراطية: الديمقراطية المباشرة",
 "k": "theoretical",
 "id": "149353afe74e",
-"x": "9cd5bfd59adf"
+"x": "9cd5bfd59adf",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "11",
 "t": "الديمقراطية شبه المباشرة والديمقراطية التمثيلية، أركان النظام التمثيلي، أشكال النظام التمثيلي",
 "k": "theoretical",
 "id": "bc8499a98adc",
-"x": "6b2dfb669b28"
+"x": "6b2dfb669b28",
+"L": [
+"human-rights",
+5
+]
 },
 {
 "w": "12",
 "t": "المجلس النيابي وأنواعه، الانتخاب وشروطه، هيئة الناخبين",
 "k": "theoretical",
 "id": "8102f743165c",
-"x": "1ecc231ba964"
+"x": "1ecc231ba964",
+"L": [
+"human-rights",
+11
+]
 },
 {
 "w": "13",
 "t": "تنظيم عملية الانتخاب، تحديد الدوائر الانتخابية، القوائم الانتخابية، المرشحون، الحملة الانتخابية، التصويت",
 "k": "theoretical",
 "id": "b20dacdb2084",
-"x": "fdde46a9ee70"
+"x": "fdde46a9ee70",
+"L": [
+"human-rights",
+11
+]
 },
 {
 "w": "14",
 "t": "نظم الانتخابات",
 "k": "theoretical",
 "id": "aca002d8b6d8",
-"x": "fa9a177ee02d"
+"x": "fa9a177ee02d",
+"L": [
+"human-rights",
+11
+]
 },
 {
 "w": "15",
 "t": "علاقة الديمقراطية بحقوق الإنسان وكيفية التأثير والتأثر فيما بينها",
 "k": "theoretical",
 "id": "562073377cae",
-"x": "6143d04603d5"
+"x": "6143d04603d5",
+"L": [
+"human-rights",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "human-rights",
+"title": "حقوق الإنسان والديمقراطية"
 }
 ]
 },
@@ -1054,84 +1597,138 @@
 "t": "Introduction to digital quantities and numbering systems",
 "k": "theoretical",
 "id": "0b427115dfb3",
-"x": "b19f38ae138e"
+"x": "b19f38ae138e",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "2",
 "t": "Binary and decimal numbers",
 "k": "theoretical",
 "id": "5b2333d96a68",
-"x": "5115a2bfec92"
+"x": "5115a2bfec92",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "3",
 "t": "Octal and hexadecimal numbers",
 "k": "theoretical",
 "id": "b136781ea29b",
-"x": "da80858ddb8b"
+"x": "da80858ddb8b",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "4-5",
 "t": "Conversions between Numbering Systems",
 "k": "theoretical",
 "id": "7188fd782a1b",
-"x": "48d8a7dbd685"
+"x": "48d8a7dbd685",
+"L": [
+"digital-logic",
+0
+]
 },
 {
 "w": "6",
 "t": "Arithmetic operations with different number systems, complements of number systems",
 "k": "theoretical",
 "id": "5a1c04d27b99",
-"x": "ebecde8b572a"
+"x": "ebecde8b572a",
+"L": [
+"digital-logic",
+1
+]
 },
 {
 "w": "7",
 "t": "Binary codes, BCD codes, Ex-3 code, and gray code.",
 "k": "theoretical",
 "id": "4f61c179f883",
-"x": "fc200f8d97ef"
+"x": "fc200f8d97ef",
+"L": [
+"digital-logic",
+2
+]
 },
 {
 "w": "8",
 "t": "Logic Gates and its applications",
 "k": "theoretical",
 "id": "54c186066819",
-"x": "89b9d582dc92"
+"x": "89b9d582dc92",
+"L": [
+"digital-logic",
+3
+]
 },
 {
 "w": "9-10",
 "t": "Boolean Algebra and Logic Simplification",
 "k": "theoretical",
 "id": "b455c81ff533",
-"x": "1aa36fdee749"
+"x": "1aa36fdee749",
+"L": [
+"digital-logic",
+4
+]
 },
 {
 "w": "11",
 "t": "Simplification with karnaugh Map",
 "k": "theoretical",
 "id": "04c93f96a432",
-"x": "5074c65f0a87"
+"x": "5074c65f0a87",
+"L": [
+"digital-logic",
+5
+]
 },
 {
 "w": "12-13",
 "t": "The karnaugh Map (two, Three, Four and Five- Variable Kamaugh Maps)",
 "k": "theoretical",
 "id": "aacfa5348a57",
-"x": "2b97b60c597b"
+"x": "2b97b60c597b",
+"L": [
+"digital-logic",
+5
+]
 },
 {
 "w": "14",
 "t": "Introduction to Combinational Logic circuit and circuit analysis",
 "k": "theoretical",
 "id": "8c94416397f7",
-"x": "14b70fd5ebe3"
+"x": "14b70fd5ebe3",
+"L": [
+"digital-logic",
+6
+]
 },
 {
 "w": "15",
 "t": "Functions of Combinational Logic",
 "k": "theoretical",
 "id": "6304c8e6d082",
-"x": "2ee652e63bc1"
+"x": "2ee652e63bc1",
+"L": [
+"digital-logic",
+6
+]
+}
+],
+"lessons": [
+{
+"id": "digital-logic",
+"title": "المنطق الرقمي والدوائر التوافقية"
 }
 ]
 },
@@ -1152,105 +1749,179 @@
 "t": "Integration: Definition, antiderivative, definite and indefinite integral",
 "k": "theoretical",
 "id": "a535e3060346",
-"x": "c8349a14ba2f"
+"x": "c8349a14ba2f",
+"L": [
+"eng-math1",
+9
+]
 },
 {
 "w": "2",
 "t": "Integration and transcendental functions: (trigonometric and inverse trigonometric functions, exponential and logarithmic functions)",
 "k": "theoretical",
 "id": "b188f4bfdc95",
-"x": "a70984e02462"
+"x": "a70984e02462",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "3",
 "t": "Integration and transcendental functions: Integration and transcendental functions (hyperbolic and inverse hyperbolic functions)",
 "k": "theoretical",
 "id": "34ce89806e00",
-"x": "2071d671e199"
+"x": "2071d671e199",
+"L": [
+"eng-math1",
+12
+]
 },
 {
 "w": "4",
 "t": "Numerical integration Introduction, trapezoidal rule and Simpson’s rule",
 "k": "theoretical",
 "id": "bb4f622fb0e4",
-"x": "95c6aaa7dd04"
+"x": "95c6aaa7dd04",
+"L": [
+"eng-math1",
+13
+]
 },
 {
 "w": "5",
 "t": "Methods of integration Substitution method, integration by parts",
 "k": "theoretical",
 "id": "9e373e574ef8",
-"x": "ea378ab65987"
+"x": "ea378ab65987",
+"L": [
+"eng-math1",
+5
+]
 },
 {
 "w": "6",
 "t": "Methods of integration Trigonometric substitution method",
 "k": "theoretical",
 "id": "fd42a767e3ae",
-"x": "08b2123f5d4f"
+"x": "08b2123f5d4f",
+"L": [
+"eng-math1",
+6
+]
 },
 {
 "w": "7",
 "t": "Methods of integration Integration by partial fraction method.",
 "k": "theoretical",
 "id": "c9c681553ea6",
-"x": "79ed3363b12a"
+"x": "79ed3363b12a",
+"L": [
+"eng-math1",
+7
+]
 },
 {
 "w": "8",
 "t": "Application of definite integrals Areas under the curve, area between curves,",
 "k": "theoretical",
 "id": "d0f9c1b3cad9",
-"x": "e77d564c1793"
+"x": "e77d564c1793",
+"L": [
+"eng-math1",
+9
+]
 },
 {
 "w": "9",
 "t": "Application of definite integrals Volume by revolution",
 "k": "theoretical",
 "id": "c064b996de61",
-"x": "cdfba3e1599a"
+"x": "cdfba3e1599a",
+"L": [
+"eng-math1",
+9
+]
 },
 {
 "w": "10",
 "t": "Application of definite integrals Length of curve in the plane, Area of surface of revolution",
 "k": "theoretical",
 "id": "d61757572ab7",
-"x": "af4f0ddaaacb"
+"x": "af4f0ddaaacb",
+"L": [
+"calculus-supplement",
+6
+]
 },
 {
 "w": "11",
 "t": "Application of definite integrals Center of mass, moment of inertia",
 "k": "theoretical",
 "id": "2c211cd8067f",
-"x": "a1269e464f02"
+"x": "a1269e464f02",
+"L": [
+"eng-math1",
+9
+]
 },
 {
 "w": "12",
 "t": "Application of definite integrals Area by polar coordinates",
 "k": "theoretical",
 "id": "26d85f19622d",
-"x": "80da494a7bea"
+"x": "80da494a7bea",
+"L": [
+"calculus-supplement",
+1
+]
 },
 {
 "w": "13",
 "t": "Matrix Definition, matrix algebra",
 "k": "theoretical",
 "id": "153cd1336fe6",
-"x": "35c582d666d3"
+"x": "35c582d666d3",
+"L": [
+"eng-math2",
+2
+]
 },
 {
 "w": "14",
 "t": "Matrix Determinant of matrix, Grammar’s rule",
 "k": "theoretical",
 "id": "56a1a62e453e",
-"x": "732e04ce6ec7"
+"x": "732e04ce6ec7",
+"L": [
+"eng-math2",
+3
+]
 },
 {
 "w": "15",
 "t": "Matrix Inverse of matrix, Gauss Elimination Method",
 "k": "theoretical",
 "id": "e635b254886b",
-"x": "26c51fafd99f"
+"x": "26c51fafd99f",
+"L": [
+"eng-math2",
+3
+]
+}
+],
+"lessons": [
+{
+"id": "eng-math2",
+"title": "الرياضيات 2 (المتجهات والمصفوفات والجبر الخطي)"
+},
+{
+"id": "eng-math1",
+"title": "الرياضيات 1 (التفاضل والتكامل)"
+},
+{
+"id": "calculus-supplement",
+"title": "موضوعات مكملة في التفاضل والتكامل والرياضيات الهندسية"
 }
 ]
 },
@@ -1271,42 +1942,66 @@
 "t": "Overview about Insulators, Conductors, Semiconductors",
 "k": "theoretical",
 "id": "9c757eaa3d61",
-"x": "d498fb743ed1"
+"x": "d498fb743ed1",
+"L": [
+"electronics-fundamentals",
+0
+]
 },
 {
 "w": "2",
 "t": "Intrinsic and Extrinsic Semiconductors.",
 "k": "theoretical",
 "id": "866c511e065a",
-"x": "a7c9a93dbf7c"
+"x": "a7c9a93dbf7c",
+"L": [
+"electronics-fundamentals",
+0
+]
 },
 {
 "w": "3",
 "t": "PN Junction; Forward and Reverse Biasing",
 "k": "theoretical",
 "id": "38d4db924f61",
-"x": "56f1f4b8f199"
+"x": "56f1f4b8f199",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "4",
 "t": "Physical Operation of Diodes (Diode Characteristics)",
 "k": "theoretical",
 "id": "253a7fb435f9",
-"x": "07aae78fda8c"
+"x": "07aae78fda8c",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "5",
 "t": "The DC Analysis of the Diode",
 "k": "theoretical",
 "id": "44e625ecf726",
-"x": "42c27377bf4b"
+"x": "42c27377bf4b",
+"L": [
+"electronics-fundamentals",
+3
+]
 },
 {
 "w": "6",
 "t": "The Small Signal Diode Model",
 "k": "theoretical",
 "id": "3932f41225ea",
-"x": "b8e575d1e033"
+"x": "b8e575d1e033",
+"L": [
+"electronics-fundamentals",
+9
+]
 },
 {
 "w": "7",
@@ -1320,56 +2015,102 @@
 "t": "Half Wave Rectifiers",
 "k": "theoretical",
 "id": "5c80a55e7f32",
-"x": "415a928afd02"
+"x": "415a928afd02",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "9",
 "t": "Full Wave Rectifiers",
 "k": "theoretical",
 "id": "af884765735a",
-"x": "6d1a6313045b"
+"x": "6d1a6313045b",
+"L": [
+"electronics-fundamentals",
+4
+]
 },
 {
 "w": "10",
 "t": "Clipping Circuits",
 "k": "theoretical",
 "id": "bdd8b0637e25",
-"x": "d8016de16022"
+"x": "d8016de16022",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "11",
 "t": "Clamping Circuits",
 "k": "theoretical",
 "id": "9e1d0137c077",
-"x": "7a9076369626"
+"x": "7a9076369626",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "12",
 "t": "Operation and analysis of the AND & OR Logic Gates using Diodes",
 "k": "theoretical",
 "id": "c7a890204486",
-"x": "bc2d1e701a5b"
+"x": "bc2d1e701a5b",
+"L": [
+"electronics-fundamentals",
+3
+]
 },
 {
 "w": "13",
 "t": "Power Supply Construction",
 "k": "theoretical",
 "id": "da66302a3bd0",
-"x": "a792c8b27a7d"
+"x": "a792c8b27a7d",
+"L": [
+"engineering-workshops",
+7
+]
 },
 {
 "w": "14",
 "t": "Zener Diode Construction and Operation",
 "k": "theoretical",
 "id": "27a2fc6ca1f7",
-"x": "a22455aeb244"
+"x": "a22455aeb244",
+"L": [
+"electronics-fundamentals",
+1
+]
 },
 {
 "w": "15",
 "t": "Zener Diodes Applications and Circuits",
 "k": "theoretical",
 "id": "a7257774ce7f",
-"x": "1f8f70ed5e97"
+"x": "1f8f70ed5e97",
+"L": [
+"electronics-fundamentals",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "engineering-workshops",
+"title": "الورش الهندسية"
+},
+{
+"id": "electronics-fundamentals",
+"title": "أساسيات الإلكترونيات (الثنائيات والترانزستور)"
+},
+{
+"id": "engineering-physics",
+"title": "الفيزياء الهندسية (الإلكترونات وأشباه الموصلات)"
 }
 ]
 },
@@ -1390,42 +2131,66 @@
 "t": "توضيح أهمية اللغة العربية وفوائدها بالنسبة للطالب الجامعي، تفسير وتحليل أول عشر آيات من سورة الكهف مع بيان فضل السورة وسبب تسميتها وأهم الأوجه البلاغية والنحوية",
 "k": "theoretical",
 "id": "249b6e52d4fd",
-"x": "eae3eb7f17cb"
+"x": "eae3eb7f17cb",
+"L": [
+"arabic",
+13
+]
 },
 {
 "w": "2",
 "t": "تفسير وتحليل ثلاث آيات من سورة الحجرات مع بيان فضل السورة وسبب تسميتها وأهم الأوجه البلاغية والنحوية",
 "k": "theoretical",
 "id": "03f2086df139",
-"x": "7ddcad89040a"
+"x": "7ddcad89040a",
+"L": [
+"arabic",
+20
+]
 },
 {
 "w": "3",
 "t": "الأدب، تحليل ثلاثة عشر سطرًا من قصيدة سفر أيوب في الشعر الحر للشاعر العراقي بدر شاكر السياب مع حياة الشاعر وأهم الأوجه البلاغية والنحوية في القصيدة",
 "k": "theoretical",
 "id": "dbdcab7b60e6",
-"x": "3196ec250416"
+"x": "3196ec250416",
+"L": [
+"arabic",
+18
+]
 },
 {
 "w": "4",
 "t": "الأدب، تحليل ثمانية أبيات في الحماس للشاعر أبي الطيب المتنبي مع حياة الشاعر وأهم الأوجه البلاغية والنحوية في القصيدة",
 "k": "theoretical",
 "id": "157b319c9e75",
-"x": "30b97917187e"
+"x": "30b97917187e",
+"L": [
+"arabic",
+17
+]
 },
 {
 "w": "5",
 "t": "قواعد اللغة العربية وأهميتها، معرفة أقسام الكلام (الاسم والفعل والحرف) وأهم علاماتها",
 "k": "theoretical",
 "id": "25b691007078",
-"x": "1819b51bc309"
+"x": "1819b51bc309",
+"L": [
+"arabic",
+7
+]
 },
 {
 "w": "6",
 "t": "قواعد اللغة العربية: النكرة والمعرفة، أنواع المعارف (العلم)، اسم العلم والاسم المركب مع الأمثلة",
 "k": "theoretical",
 "id": "6636e0f187d5",
-"x": "7b840653b455"
+"x": "7b840653b455",
+"L": [
+"arabic",
+7
+]
 },
 {
 "w": "7",
@@ -1446,49 +2211,83 @@
 "t": "الأدب، تحليل ثمانية أبيات من قصيدة (كن بلسمًا) للشاعر إيليا أبي ماضي مع حياة الشاعر وأهم الحالات الإعرابية والبلاغية",
 "k": "theoretical",
 "id": "b8d6271a8b1b",
-"x": "0d758bddc5f8"
+"x": "0d758bddc5f8",
+"L": [
+"arabic",
+10
+]
 },
 {
 "w": "10",
 "t": "قواعد اللغة العربية: أسماء الإشارة مع الأمثلة وحالات الإعراب، المعرف بالإضافة مع الأمثلة وحالات الإعراب",
 "k": "theoretical",
 "id": "35ca1632c937",
-"x": "b2bf92ab1e1c"
+"x": "b2bf92ab1e1c",
+"L": [
+"arabic",
+11
+]
 },
 {
 "w": "11",
 "t": "قواعد اللغة العربية: الحال وصاحبها وأنواع الحال مع الأمثلة وحالات الإعراب",
 "k": "theoretical",
 "id": "b741c4fda70b",
-"x": "35191abf735f"
+"x": "35191abf735f",
+"L": [
+"arabic",
+10
+]
 },
 {
 "w": "12",
 "t": "الإملاء في اللغة العربية: علامات الترقيم وأهميتها",
 "k": "theoretical",
 "id": "64e3199b8a57",
-"x": "31d97cc8154c"
+"x": "31d97cc8154c",
+"L": [
+"arabic",
+3
+]
 },
 {
 "w": "13",
 "t": "قواعد اللغة العربية: العدد وتمييزه وأقسام العدد مع الأمثلة وحالات الإعراب",
 "k": "theoretical",
 "id": "5a5a30fdbafe",
-"x": "53b626cd0b51"
+"x": "53b626cd0b51",
+"L": [
+"arabic",
+2
+]
 },
 {
 "w": "14",
 "t": "الإملاء في اللغة العربية: أحكام الهمزة (همزة الوصل، همزة القطع، كتابة الهمزة في وسط الكلمة)",
 "k": "theoretical",
 "id": "74d7571f6373",
-"x": "4ca946add135"
+"x": "4ca946add135",
+"L": [
+"arabic",
+0
+]
 },
 {
 "w": "15",
 "t": "الإملاء في اللغة العربية: أحكام كتابة التاء المربوطة والمفتوحة والألف الممدودة والمقصورة",
 "k": "theoretical",
 "id": "f1ea77243b3f",
-"x": "52c0c5263a9f"
+"x": "52c0c5263a9f",
+"L": [
+"arabic",
+5
+]
+}
+],
+"lessons": [
+{
+"id": "arabic",
+"title": "اللغة العربية"
 }
 ]
 },
@@ -1523,28 +2322,44 @@
 "t": "User-Defined Functions",
 "k": "theoretical",
 "id": "55ff7fdff999",
-"x": "c63751b0f7bd"
+"x": "c63751b0f7bd",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "3",
 "t": "Void Functions ,Parameters",
 "k": "theoretical",
 "id": "a381a5a6af34",
-"x": "e7c7fd123b85"
+"x": "e7c7fd123b85",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "3",
 "t": "Math library and system library built-in functions, Mathematical functions , How can I find out what library a function is in?",
 "k": "practical",
 "id": "a43219876123",
-"x": "7950a19daec5"
+"x": "7950a19daec5",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "4",
 "t": "Enumeration Type, Functions and Enumeration Types",
 "k": "theoretical",
 "id": "b9a2e270659d",
-"x": "59ab336b3fb4"
+"x": "59ab336b3fb4",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "4",
@@ -1558,56 +2373,88 @@
 "t": "String Type, Additional string Operations",
 "k": "theoretical",
 "id": "bdd8360ff298",
-"x": "ef4e8144b9e5"
+"x": "ef4e8144b9e5",
+"L": [
+"prog-cpp-essentials",
+9
+]
 },
 {
 "w": "5",
 "t": "Explore the string data type and learn how to use the various string functions to manipulate strings",
 "k": "practical",
 "id": "d91810720bf4",
-"x": "b5b03d85b731"
+"x": "b5b03d85b731",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "6",
 "t": "Arrays and strings One-Dimensional Array ,Indexing",
 "k": "theoretical",
 "id": "d1d24e073d20",
-"x": "a7cb7c9c5bd3"
+"x": "a7cb7c9c5bd3",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "6",
 "t": "Arrays Declaration ,Array elements and indexing , Assigning values to array elements",
 "k": "practical",
 "id": "9c07329ffbf2",
-"x": "f549e7a24614"
+"x": "f549e7a24614",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "7",
 "t": "Array Searching , c-Strings",
 "k": "theoretical",
 "id": "f5c86d197e7b",
-"x": "238073df7fdb"
+"x": "238073df7fdb",
+"L": [
+"prog-cpp-essentials",
+9
+]
 },
 {
 "w": "7",
 "t": "Passing arrays to functions , Character arrays",
 "k": "practical",
 "id": "12fa82b547de",
-"x": "1b675a403289"
+"x": "1b675a403289",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "8",
 "t": "Parallel Arrays ,Multidimensional Arrays",
 "k": "theoretical",
 "id": "ae5d664e8da9",
-"x": "85abe12dfd5c"
+"x": "85abe12dfd5c",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "8",
 "t": "Multi-dimensional arrays",
 "k": "practical",
 "id": "b8400bdcaadf",
-"x": "7b6cb38d7d53"
+"x": "7b6cb38d7d53",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "9",
@@ -1628,84 +2475,146 @@
 "t": "Arrays vs Structs",
 "k": "theoretical",
 "id": "daf3bfebecc5",
-"x": "62816e7a3ece"
+"x": "62816e7a3ece",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "10",
 "t": "Explore ways to manipulate data using a struct, Learn about the relationship between a struct and functions, Discover how arrays are used in a struct, Learn how to create an array of struct items",
 "k": "practical",
 "id": "614c94b9f9ec",
-"x": "24e4355dfe51"
+"x": "24e4355dfe51",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "11",
 "t": "Pointers, Classes Pointer data types , Address of Operator (&) ,Pointer Variables",
 "k": "theoretical",
 "id": "12483ebed7a9",
-"x": "c2ddac3fa4e7"
+"x": "c2ddac3fa4e7",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "11",
 "t": "Learn about the pointer data type and pointer variables , Explore how to declare and manipulate pointer variables , Learn about the address of operator and the dereferencing operator, Discover dynamic arrays,",
 "k": "practical",
 "id": "bfb3277f7d2c",
-"x": "fadfea7f7557"
+"x": "fadfea7f7557",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "12",
 "t": "Dynamic Arrays",
 "k": "theoretical",
 "id": "956896ffba0c",
-"x": "e2c2aea37c00"
+"x": "e2c2aea37c00",
+"L": [
+"prog-cpp-essentials",
+7
+]
 },
 {
 "w": "12",
 "t": "Discover the peculiarities of classes with pointer member variables Examine the relationship between the address of operator and classes",
 "k": "practical",
 "id": "a05c8faee2b1",
-"x": "6787cfa34fa9"
+"x": "6787cfa34fa9",
+"L": [
+"prog-cpp-essentials",
+3
+]
 },
 {
 "w": "13",
 "t": "Recursion Direct Recursion , Indirect Recursion ,Recursion vs Iteration",
 "k": "theoretical",
 "id": "a63663983071",
-"x": "f6e2e2a6678e"
+"x": "f6e2e2a6678e",
+"L": [
+"data-structures",
+1
+]
 },
 {
 "w": "13",
 "t": "Learn about recursive definitions, Explore the base case and the general case of a recursive definition Learn about recursive functions",
 "k": "practical",
 "id": "d0b3bfb279b9",
-"x": "2d2b3396838f"
+"x": "2d2b3396838f",
+"L": [
+"prog-cpp-essentials",
+8
+]
 },
 {
 "w": "14",
 "t": "File Input",
 "k": "theoretical",
 "id": "380fb08eaa99",
-"x": "c5a5b4915b7b"
+"x": "c5a5b4915b7b",
+"L": [
+"prog-cpp-essentials",
+10
+]
 },
 {
 "w": "14",
 "t": "Reading files",
 "k": "practical",
 "id": "3a03d43ae174",
-"x": "da97f404528c"
+"x": "da97f404528c",
+"L": [
+"prog-cpp-essentials",
+10
+]
 },
 {
 "w": "15",
 "t": "File Output",
 "k": "theoretical",
 "id": "f8e166343dfd",
-"x": "8fb1678b194c"
+"x": "8fb1678b194c",
+"L": [
+"prog-cpp-essentials",
+10
+]
 },
 {
 "w": "15",
 "t": "writing to files",
 "k": "practical",
 "id": "f619ceb20dd7",
-"x": "44dff753ffdc"
+"x": "44dff753ffdc",
+"L": [
+"prog-cpp-essentials",
+10
+]
+}
+],
+"lessons": [
+{
+"id": "prog-cpp-essentials",
+"title": "أساسيات البرمجة بلغة C++‎"
+},
+{
+"id": "oop-cpp",
+"title": "البرمجة الكيانية بلغة C++‎"
+},
+{
+"id": "data-structures",
+"title": "هياكل البيانات"
 }
 ]
 },
@@ -1726,210 +2635,336 @@
 "t": "Overview of computers and their basic components and applications",
 "k": "theoretical",
 "id": "fbe6fcac46ef",
-"x": "a1fde40a1c82"
+"x": "a1fde40a1c82",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "1",
 "t": "Overview of computers and their basic components and applications",
 "k": "practical",
 "id": "87a0621f5c82",
-"x": "1177fc8b765a"
+"x": "1177fc8b765a",
+"L": [
+"computer",
+0
+]
 },
 {
 "w": "2",
 "t": "Introduction to windows operations system",
 "k": "theoretical",
 "id": "8d42dc12dd31",
-"x": "986a9deee3e5"
+"x": "986a9deee3e5",
+"L": [
+"computer",
+5
+]
 },
 {
 "w": "2",
 "t": "Introduction to windows operations system",
 "k": "practical",
 "id": "79081e77856a",
-"x": "abcad8590ef2"
+"x": "abcad8590ef2",
+"L": [
+"computer",
+5
+]
 },
 {
 "w": "3",
 "t": "Operation System properties, Difference between OS,program ,software , application",
 "k": "theoretical",
 "id": "5304efc057a8",
-"x": "b3da4fee009b"
+"x": "b3da4fee009b",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "3",
 "t": "Operation System properties, Difference between OS,program ,software , application",
 "k": "practical",
 "id": "9d19cc5fbccd",
-"x": "5a503641354c"
+"x": "5a503641354c",
+"L": [
+"computer",
+1
+]
 },
 {
 "w": "4",
 "t": "Network and internet (setting ,www, Email, search Engine)",
 "k": "theoretical",
 "id": "dceabc91ac3f",
-"x": "701e39330e85"
+"x": "701e39330e85",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "4",
 "t": "Network and internet (setting ,www, Email, search Engine)",
 "k": "practical",
 "id": "9603be8d0c1d",
-"x": "7b85d0c79c85"
+"x": "7b85d0c79c85",
+"L": [
+"computer",
+2
+]
 },
 {
 "w": "5",
 "t": "Microsoft Office Word: Editing a Document and Formatting Text and Paragraphs",
 "k": "theoretical",
 "id": "f1fae05ba603",
-"x": "17355cef434f"
+"x": "17355cef434f",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "5",
 "t": "Microsoft Office Word: Editing a Document and Formatting Text and Paragraphs",
 "k": "practical",
 "id": "2e0bf105a6b1",
-"x": "886d403a13dc"
+"x": "886d403a13dc",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "6",
 "t": "Microsoft Office Word: Adding Tables and Inserting Graphic Objects",
 "k": "theoretical",
 "id": "4b654ecdcee3",
-"x": "30a96d1ad4be"
+"x": "30a96d1ad4be",
+"L": [
+"computer",
+8
+]
 },
 {
 "w": "6",
 "t": "Microsoft Office Word: Adding Tables and Inserting Graphic Objects",
 "k": "practical",
 "id": "60ed3b2c4af0",
-"x": "abe5d4a25494"
+"x": "abe5d4a25494",
+"L": [
+"computer",
+8
+]
 },
 {
 "w": "7",
 "t": "Microsoft Office Word: Controlling Page Appearance and Proofing a Document",
 "k": "theoretical",
 "id": "2d165dac231f",
-"x": "f975e95cb4ee"
+"x": "f975e95cb4ee",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "7",
 "t": "Microsoft Office Word: Controlling Page Appearance and Proofing a Document",
 "k": "practical",
 "id": "b0f6732cab81",
-"x": "fd7a6dadc861"
+"x": "fd7a6dadc861",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Microsoft Office Excel: Getting Started with Excel",
 "k": "theoretical",
 "id": "9f3fd8563ff4",
-"x": "e2f4452127a2"
+"x": "e2f4452127a2",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "8",
 "t": "Microsoft Office Excel: Getting Started with Excel",
 "k": "practical",
 "id": "56fa2bf2dc87",
-"x": "7f6364e5d0b4"
+"x": "7f6364e5d0b4",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Microsoft Office Excel: Sorting, Selecting and Sub totaling data",
 "k": "theoretical",
 "id": "f157ec187f53",
-"x": "ab134e9f8add"
+"x": "ab134e9f8add",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "9",
 "t": "Microsoft Office Excel: Sorting, Selecting and Sub totaling data",
 "k": "practical",
 "id": "447937834940",
-"x": "42dceedb1bce"
+"x": "42dceedb1bce",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "10",
 "t": "Microsoft Office Excel: Formulas and Functions",
 "k": "theoretical",
 "id": "b308dddc8d64",
-"x": "b852313e556a"
+"x": "b852313e556a",
+"L": [
+"computer",
+9
+]
 },
 {
 "w": "10",
 "t": "Microsoft Office Excel: Formulas and Functions",
 "k": "practical",
 "id": "c9ff5bcaf379",
-"x": "9b50b3335052"
+"x": "9b50b3335052",
+"L": [
+"computer",
+9
+]
 },
 {
 "w": "11",
 "t": "Microsoft Office Excel: Worksheet Formatting and Presentation",
 "k": "theoretical",
 "id": "67b78a5f9062",
-"x": "52f1c56dbf18"
+"x": "52f1c56dbf18",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "11",
 "t": "Microsoft Office Excel: Worksheet Formatting and Presentation",
 "k": "practical",
 "id": "1c760e41e911",
-"x": "2ad58265eeeb"
+"x": "2ad58265eeeb",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "Microsoft Office Power Point: Getting Started with Power Point",
 "k": "theoretical",
 "id": "be2d6d014127",
-"x": "2cfcdc019d15"
+"x": "2cfcdc019d15",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "12",
 "t": "Microsoft Office Power Point: Getting Started with Power Point",
 "k": "practical",
 "id": "10f07b591871",
-"x": "571744a7f5b9"
+"x": "571744a7f5b9",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "13",
 "t": "Microsoft Office Power Point: Developing a PowerPoint Presentation, Adding Graphical Elements to Your Presentation and Modifying Objects in Your Presentation",
 "k": "theoretical",
 "id": "593d029ebe2e",
-"x": "47d03bacf4c7"
+"x": "47d03bacf4c7",
+"L": [
+"computer",
+11
+]
 },
 {
 "w": "13",
 "t": "Microsoft Office Power Point: Developing a PowerPoint Presentation, Adding Graphical Elements to Your Presentation and Modifying Objects in Your Presentation",
 "k": "practical",
 "id": "c292bbb918b7",
-"x": "34dbc9fff055"
+"x": "34dbc9fff055",
+"L": [
+"computer",
+11
+]
 },
 {
 "w": "14",
 "t": "Microsoft Office Power Point: Adding Graphical Elements, tables and charts to Your Presentation and Modifying Objects in Your Presentation",
 "k": "theoretical",
 "id": "4d193dc50826",
-"x": "f9610eda6bc8"
+"x": "f9610eda6bc8",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "14",
 "t": "Microsoft Office Power Point: Adding Graphical Elements, tables and charts to Your Presentation and Modifying Objects in Your Presentation",
 "k": "practical",
 "id": "03803a1c4de2",
-"x": "dd3b675f6e88"
+"x": "dd3b675f6e88",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "15",
 "t": "Microsoft Office Power Point: Prepare to deliver your presentation",
 "k": "theoretical",
 "id": "d31346cf2d45",
-"x": "3599903cae37"
+"x": "3599903cae37",
+"L": [
+"computer",
+4
+]
 },
 {
 "w": "15",
 "t": "Microsoft Office Power Point: Prepare to deliver your presentation",
 "k": "practical",
 "id": "8db8ebb16fde",
-"x": "4a37464262d7"
+"x": "4a37464262d7",
+"L": [
+"computer",
+4
+]
+}
+],
+"lessons": [
+{
+"id": "computer",
+"title": "الحاسوب"
 }
 ]
 }

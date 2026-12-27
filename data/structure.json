@@ -1,1 +1,709 @@
-{"common": ["human-rights", "computer", "arabic", "english"], "colleges": [{"id": "med", "name": "كلية الطب", "icon": "🩺", "field": "علمي", "departments": [{"id": "med-general", "name": "الطب العام", "stages": 6, "aliases": ["الطب"]}]}, {"id": "dent", "name": "كلية طب الأسنان", "icon": "🦷", "field": "علمي", "departments": [{"id": "dent-general", "name": "طب الأسنان", "stages": 5, "aliases": ["طب الأسنان"]}]}, {"id": "pharm", "name": "كلية الصيدلة", "icon": "💊", "field": "علمي", "departments": [{"id": "pharm-general", "name": "الصيدلة", "stages": 5, "aliases": ["الصيدلة"]}]}, {"id": "eng", "name": "كلية الهندسة", "icon": "📐", "field": "علمي", "departments": [{"id": "eng-ai", "name": "هندسة الذكاء الاصطناعي", "stages": 4, "universities": ["mustansiriyah", "iraqia", "baghdad", "nahrain"], "courses": [], "aliases": ["هندسة الذكاء الاصطناعي", "هندسة الحاسوب والذكاء الاصطناعي", "هندسة الذكاء الاصطناعي والإنسان الآلي"], "competitive": true}, {"id": "eng-cyber", "name": "هندسة الأمن السيبراني", "stages": 4, "universities": ["mustansiriyah", "iraqia", "baghdad", "nahrain"], "courses": [], "aliases": ["هندسة الأمن السيبراني", "هندسة الشبكات والأمن السيبراني"]}, {"id": "eng-civil", "name": "الهندسة المدنية", "stages": 4}, {"id": "eng-elec", "name": "الهندسة الكهربائية", "stages": 4}, {"id": "eng-mech", "name": "الهندسة الميكانيكية", "stages": 4}, {"id": "eng-comp", "name": "هندسة الحاسوب", "stages": 4}]}, {"id": "sci", "name": "كلية العلوم", "icon": "🔬", "field": "علمي", "departments": [{"id": "sci-phys", "name": "الفيزياء", "stages": 4}, {"id": "sci-chem", "name": "الكيمياء", "stages": 4}, {"id": "sci-bio", "name": "علوم الحياة", "stages": 4}, {"id": "sci-math", "name": "الرياضيات", "stages": 4}, {"id": "sci-geo", "name": "علوم الأرض", "stages": 4}]}, {"id": "cs", "name": "كلية علوم الحاسوب وتكنولوجيا المعلومات", "icon": "💻", "field": "علمي", "departments": [{"id": "cs-cs", "name": "علوم الحاسوب", "stages": 4}, {"id": "cs-is", "name": "نظم المعلومات", "stages": 4}]}, {"id": "agri", "name": "كلية الزراعة", "icon": "🌾", "field": "علمي", "departments": [{"id": "agri-crops", "name": "المحاصيل الحقلية", "stages": 4}, {"id": "agri-soil", "name": "علوم التربة والموارد المائية", "stages": 4}]}, {"id": "edu", "name": "كلية التربية", "icon": "🎓", "field": "إنساني وعلمي", "departments": [{"id": "edu-arabic", "name": "اللغة العربية", "stages": 4}, {"id": "edu-english", "name": "اللغة الإنكليزية", "stages": 4}, {"id": "edu-history", "name": "التاريخ", "stages": 4}, {"id": "edu-geo", "name": "الجغرافية", "stages": 4}, {"id": "edu-psych", "name": "العلوم التربوية والنفسية", "stages": 4}, {"id": "edu-math", "name": "الرياضيات", "stages": 4}]}, {"id": "isl", "name": "كلية العلوم الإسلامية", "icon": "📖", "field": "إنساني", "departments": [{"id": "isl-sharia", "name": "الشريعة", "stages": 4}, {"id": "isl-usul", "name": "أصول الدين", "stages": 4}, {"id": "isl-quran", "name": "علوم القرآن", "stages": 4}]}, {"id": "law", "name": "كلية القانون", "icon": "⚖️", "field": "إنساني", "departments": [{"id": "law-law", "name": "القانون", "stages": 4, "aliases": ["القانون"]}]}, {"id": "adm", "name": "كلية الإدارة والاقتصاد", "icon": "📊", "field": "إنساني", "departments": [{"id": "adm-bus", "name": "إدارة الأعمال", "stages": 4}, {"id": "adm-eco", "name": "الاقتصاد", "stages": 4}, {"id": "adm-acc", "name": "المحاسبة", "stages": 4}, {"id": "adm-fin", "name": "العلوم المالية والمصرفية", "stages": 4}]}, {"id": "arts", "name": "كلية الآداب", "icon": "🏛️", "field": "إنساني", "departments": [{"id": "arts-phil", "name": "الفلسفة", "stages": 4}, {"id": "arts-arabic", "name": "اللغة العربية", "stages": 4}, {"id": "arts-history", "name": "التاريخ", "stages": 4}, {"id": "arts-soc", "name": "علم الاجتماع", "stages": 4}]}], "universities": [{"id": "mustansiriyah", "name": "الجامعة المستنصرية"}, {"id": "iraqia", "name": "الجامعة العراقية"}, {"id": "baghdad", "name": "جامعة بغداد"}, {"id": "nahrain", "name": "جامعة النهرين"}], "featured": ["eng-ai", "eng-cyber"], "explained": ["eng-math1", "eng-math2", "elec-fund-dc", "elec-circuits-ac", "digital-systems", "prog-cpp-essentials", "python-programming", "oop-cpp", "prob-stats-eng", "microprocessors-8085", "operating-systems", "computer-networks", "instrumentation-measurement", "communication-fundamentals", "digital-logic", "electronics-fundamentals", "engineering-mechanics", "adv-eng-math", "analog-communications", "control-fundamentals", "advanced-control", "pic-microcontrollers", "realtime-systems", "parallel-computing", "iot-lab", "eng-analysis-lab", "dip-lab", "electronic-circuits", "calculus-supplement", "em-fields", "power-electronics", "engineering-physics", "iot-sensors-devices", "plc-automation", "iot-programming", "iot-networks-protocols", "industrial-iot", "embedded-fpga", "wireless-sensor-networks", "matlab-programming", "diff-equations-series", "visual-basic-intro", "engineering-drawing-autocad", "engineering-workshops", "nahw-taysir", "arabic-old-criticism", "quran-text-analysis", "signals-systems", "database-systems", "computer-architecture", "ai-soft-computing"], "explainedOther": ["financial-accounting", "cost-accounting", "intermediate-accounting", "company-accounting", "auditing", "unified-accounting-system", "government-specialized-accounting", "economics-public-finance", "principles-management", "nahw-taysir", "arabic-old-criticism", "quran-text-analysis"], "explainedMedical": ["medical-physics", "anatomy-physiology", "biomedical-sensors", "medical-lab-instruments", "clinical-chem-instruments", "diagnostic-instruments", "medical-imaging", "medical-communications", "medical-chemistry-lab"], "explainedEnv": ["water-treatment-1", "water-treatment-2", "water-quality", "industrial-wastewater", "air-pollution", "solid-hazardous-waste", "noise-pollution", "soil-pollution", "radioactive-pollution", "climate-change", "eia-legislation", "env-chemistry", "env-microbiology", "engineering-geology", "fluid-mechanics", "soil-mechanics", "strength-of-materials", "structural-analysis", "surveying", "hydrology", "gis-remote-sensing", "building-materials", "engineering-economics", "engineering-ethics"], "explainedMedLab": ["medical-bacteriology", "immunology", "virology-mycology", "medical-parasitology", "hematology", "blood-transfusion", "histology", "histopathology", "clinical-biochemistry", "clinical-enzymology", "medical-genetics", "stem-cells-embryology", "lab-management-ethics", "ophthalmic-dispensing", "strabismus-orthoptics", "ocular-prosthetics", "eye-diseases-imaging"], "explainedAgri": ["plant-botany-anatomy", "plant-chemistry", "field-crops-principles", "animal-production", "soil-pollution"]}
+{
+ "common": [
+  "human-rights",
+  "computer",
+  "arabic",
+  "english"
+ ],
+ "colleges": [
+  {
+   "id": "med",
+   "name": "كلية الطب",
+   "icon": "🩺",
+   "field": "علمي",
+   "departments": [
+    {
+     "id": "med-general",
+     "name": "الطب العام",
+     "stages": 6,
+     "aliases": [
+      "الطب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dent",
+   "name": "كلية طب الأسنان",
+   "icon": "🦷",
+   "field": "علمي",
+   "departments": [
+    {
+     "id": "dent-general",
+     "name": "طب الأسنان",
+     "stages": 5,
+     "aliases": [
+      "طب الأسنان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharm",
+   "name": "كلية الصيدلة",
+   "icon": "💊",
+   "field": "علمي",
+   "departments": [
+    {
+     "id": "pharm-general",
+     "name": "الصيدلة",
+     "stages": 5,
+     "aliases": [
+      "الصيدلة"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eng",
+   "name": "كلية الهندسة",
+   "icon": "📐",
+   "field": "علمي",
+   "departments": [
+    {
+     "id": "eng-ai",
+     "name": "هندسة الذكاء الاصطناعي",
+     "stages": 4,
+     "courses": [
+      {
+       "id": "programming-c",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "ai-fundamentals",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "critical-thinking",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "eng-math1",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "engineering-chemistry",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "engineering-mechanics",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "thermodynamics-basics",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "engineering-drawing-autocad",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "engineering-workshops",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "digital-logic",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "python-programming",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "prog-cpp-essentials",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "eng-math2",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "elec-fund-dc",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "elec-circuits-ac",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "digital-systems",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "engineering-dynamics",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "electronics-fundamentals",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "oop-cpp",
+       "stage": 2,
+       "semester": 1
+      },
+      {
+       "id": "prob-stats-eng",
+       "stage": 2,
+       "semester": 1
+      },
+      {
+       "id": "signals-systems",
+       "stage": 2,
+       "semester": 1
+      },
+      {
+       "id": "data-structures",
+       "stage": 2,
+       "semester": 2
+      },
+      {
+       "id": "database-systems",
+       "stage": 2,
+       "semester": 2
+      },
+      {
+       "id": "computer-networks",
+       "stage": 2,
+       "semester": 2
+      },
+      {
+       "id": "control-fundamentals",
+       "stage": 2,
+       "semester": 2
+      },
+      {
+       "id": "ai-soft-computing",
+       "stage": 3,
+       "semester": 1
+      },
+      {
+       "id": "operating-systems",
+       "stage": 3,
+       "semester": 2
+      },
+      {
+       "id": "embedded-fpga",
+       "stage": 4,
+       "semester": 2
+      }
+     ],
+     "aliases": [
+      "هندسة الذكاء الاصطناعي",
+      "هندسة الحاسوب والذكاء الاصطناعي",
+      "هندسة الذكاء الاصطناعي والإنسان الآلي",
+      "هندسة الأتمتة والذكاء الاصطناعي",
+      "التطبيقات الهندسية"
+     ],
+     "competitive": true
+    },
+    {
+     "id": "eng-cyber",
+     "name": "هندسة الأمن السيبراني",
+     "stages": 4,
+     "courses": [
+      {
+       "id": "cyber-ethics-law",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "prog-cpp-essentials",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "eng-math1",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "digital-logic",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "engineering-drawing-autocad",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "elec-fund-dc",
+       "stage": 1,
+       "semester": 1
+      },
+      {
+       "id": "cybersecurity-fundamentals",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "computer-networks",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "eng-math2",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "electronics-fundamentals",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "digital-systems",
+       "stage": 1,
+       "semester": 2
+      },
+      {
+       "id": "discrete-math",
+       "stage": 2,
+       "semester": 1
+      },
+      {
+       "id": "oop-cpp",
+       "stage": 2,
+       "semester": 1
+      },
+      {
+       "id": "prob-stats-eng",
+       "stage": 2,
+       "semester": 1
+      },
+      {
+       "id": "operating-systems",
+       "stage": 2,
+       "semester": 1
+      },
+      {
+       "id": "data-structures",
+       "stage": 2,
+       "semester": 2
+      },
+      {
+       "id": "database-systems",
+       "stage": 2,
+       "semester": 2
+      },
+      {
+       "id": "computer-architecture",
+       "stage": 2,
+       "semester": 2
+      },
+      {
+       "id": "crypto-security",
+       "stage": 3,
+       "semester": 1
+      }
+     ],
+     "aliases": [
+      "هندسة الأمن السيبراني",
+      "هندسة الشبكات والأمن السيبراني"
+     ]
+    },
+    {
+     "id": "eng-civil",
+     "name": "الهندسة المدنية",
+     "stages": 4
+    },
+    {
+     "id": "eng-elec",
+     "name": "الهندسة الكهربائية",
+     "stages": 4
+    },
+    {
+     "id": "eng-mech",
+     "name": "الهندسة الميكانيكية",
+     "stages": 4
+    },
+    {
+     "id": "eng-comp",
+     "name": "هندسة الحاسوب",
+     "stages": 4
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "name": "كلية العلوم",
+   "icon": "🔬",
+   "field": "علمي",
+   "departments": [
+    {
+     "id": "sci-phys",
+     "name": "الفيزياء",
+     "stages": 4
+    },
+    {
+     "id": "sci-chem",
+     "name": "الكيمياء",
+     "stages": 4
+    },
+    {
+     "id": "sci-bio",
+     "name": "علوم الحياة",
+     "stages": 4
+    },
+    {
+     "id": "sci-math",
+     "name": "الرياضيات",
+     "stages": 4
+    },
+    {
+     "id": "sci-geo",
+     "name": "علوم الأرض",
+     "stages": 4
+    }
+   ]
+  },
+  {
+   "id": "cs",
+   "name": "كلية علوم الحاسوب وتكنولوجيا المعلومات",
+   "icon": "💻",
+   "field": "علمي",
+   "departments": [
+    {
+     "id": "cs-cs",
+     "name": "علوم الحاسوب",
+     "stages": 4
+    },
+    {
+     "id": "cs-is",
+     "name": "نظم المعلومات",
+     "stages": 4
+    }
+   ]
+  },
+  {
+   "id": "agri",
+   "name": "كلية الزراعة",
+   "icon": "🌾",
+   "field": "علمي",
+   "departments": [
+    {
+     "id": "agri-crops",
+     "name": "المحاصيل الحقلية",
+     "stages": 4
+    },
+    {
+     "id": "agri-soil",
+     "name": "علوم التربة والموارد المائية",
+     "stages": 4
+    }
+   ]
+  },
+  {
+   "id": "edu",
+   "name": "كلية التربية",
+   "icon": "🎓",
+   "field": "إنساني وعلمي",
+   "departments": [
+    {
+     "id": "edu-arabic",
+     "name": "اللغة العربية",
+     "stages": 4
+    },
+    {
+     "id": "edu-english",
+     "name": "اللغة الإنكليزية",
+     "stages": 4
+    },
+    {
+     "id": "edu-history",
+     "name": "التاريخ",
+     "stages": 4
+    },
+    {
+     "id": "edu-geo",
+     "name": "الجغرافية",
+     "stages": 4
+    },
+    {
+     "id": "edu-psych",
+     "name": "العلوم التربوية والنفسية",
+     "stages": 4
+    },
+    {
+     "id": "edu-math",
+     "name": "الرياضيات",
+     "stages": 4
+    }
+   ]
+  },
+  {
+   "id": "isl",
+   "name": "كلية العلوم الإسلامية",
+   "icon": "📖",
+   "field": "إنساني",
+   "departments": [
+    {
+     "id": "isl-sharia",
+     "name": "الشريعة",
+     "stages": 4
+    },
+    {
+     "id": "isl-usul",
+     "name": "أصول الدين",
+     "stages": 4
+    },
+    {
+     "id": "isl-quran",
+     "name": "علوم القرآن",
+     "stages": 4
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "name": "كلية القانون",
+   "icon": "⚖️",
+   "field": "إنساني",
+   "departments": [
+    {
+     "id": "law-law",
+     "name": "القانون",
+     "stages": 4,
+     "aliases": [
+      "القانون"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adm",
+   "name": "كلية الإدارة والاقتصاد",
+   "icon": "📊",
+   "field": "إنساني",
+   "departments": [
+    {
+     "id": "adm-bus",
+     "name": "إدارة الأعمال",
+     "stages": 4
+    },
+    {
+     "id": "adm-eco",
+     "name": "الاقتصاد",
+     "stages": 4
+    },
+    {
+     "id": "adm-acc",
+     "name": "المحاسبة",
+     "stages": 4
+    },
+    {
+     "id": "adm-fin",
+     "name": "العلوم المالية والمصرفية",
+     "stages": 4
+    }
+   ]
+  },
+  {
+   "id": "arts",
+   "name": "كلية الآداب",
+   "icon": "🏛️",
+   "field": "إنساني",
+   "departments": [
+    {
+     "id": "arts-phil",
+     "name": "الفلسفة",
+     "stages": 4
+    },
+    {
+     "id": "arts-arabic",
+     "name": "اللغة العربية",
+     "stages": 4
+    },
+    {
+     "id": "arts-history",
+     "name": "التاريخ",
+     "stages": 4
+    },
+    {
+     "id": "arts-soc",
+     "name": "علم الاجتماع",
+     "stages": 4
+    }
+   ]
+  }
+ ],
+ "universities": [
+  {
+   "id": "mustansiriyah",
+   "name": "الجامعة المستنصرية"
+  },
+  {
+   "id": "iraqia",
+   "name": "الجامعة العراقية"
+  },
+  {
+   "id": "baghdad",
+   "name": "جامعة بغداد"
+  },
+  {
+   "id": "nahrain",
+   "name": "جامعة النهرين"
+  }
+ ],
+ "featured": [
+  "eng-ai",
+  "eng-cyber"
+ ],
+ "explained": [
+  "eng-math1",
+  "eng-math2",
+  "elec-fund-dc",
+  "elec-circuits-ac",
+  "digital-systems",
+  "prog-cpp-essentials",
+  "python-programming",
+  "oop-cpp",
+  "prob-stats-eng",
+  "microprocessors-8085",
+  "operating-systems",
+  "computer-networks",
+  "instrumentation-measurement",
+  "communication-fundamentals",
+  "digital-logic",
+  "electronics-fundamentals",
+  "engineering-mechanics",
+  "adv-eng-math",
+  "analog-communications",
+  "control-fundamentals",
+  "advanced-control",
+  "pic-microcontrollers",
+  "realtime-systems",
+  "parallel-computing",
+  "iot-lab",
+  "eng-analysis-lab",
+  "dip-lab",
+  "electronic-circuits",
+  "calculus-supplement",
+  "em-fields",
+  "power-electronics",
+  "engineering-physics",
+  "iot-sensors-devices",
+  "plc-automation",
+  "iot-programming",
+  "iot-networks-protocols",
+  "industrial-iot",
+  "embedded-fpga",
+  "wireless-sensor-networks",
+  "matlab-programming",
+  "diff-equations-series",
+  "visual-basic-intro",
+  "engineering-drawing-autocad",
+  "engineering-workshops",
+  "nahw-taysir",
+  "arabic-old-criticism",
+  "quran-text-analysis",
+  "signals-systems",
+  "database-systems",
+  "computer-architecture",
+  "ai-soft-computing",
+  "ai-fundamentals",
+  "cybersecurity-fundamentals",
+  "cyber-ethics-law",
+  "programming-c",
+  "engineering-chemistry",
+  "thermodynamics-basics",
+  "engineering-dynamics",
+  "critical-thinking"
+ ],
+ "explainedOther": [
+  "financial-accounting",
+  "cost-accounting",
+  "intermediate-accounting",
+  "company-accounting",
+  "auditing",
+  "unified-accounting-system",
+  "government-specialized-accounting",
+  "economics-public-finance",
+  "principles-management",
+  "nahw-taysir",
+  "arabic-old-criticism",
+  "quran-text-analysis"
+ ],
+ "explainedMedical": [
+  "medical-physics",
+  "anatomy-physiology",
+  "biomedical-sensors",
+  "medical-lab-instruments",
+  "clinical-chem-instruments",
+  "diagnostic-instruments",
+  "medical-imaging",
+  "medical-communications",
+  "medical-chemistry-lab"
+ ],
+ "explainedEnv": [
+  "water-treatment-1",
+  "water-treatment-2",
+  "water-quality",
+  "industrial-wastewater",
+  "air-pollution",
+  "solid-hazardous-waste",
+  "noise-pollution",
+  "soil-pollution",
+  "radioactive-pollution",
+  "climate-change",
+  "eia-legislation",
+  "env-chemistry",
+  "env-microbiology",
+  "engineering-geology",
+  "fluid-mechanics",
+  "soil-mechanics",
+  "strength-of-materials",
+  "structural-analysis",
+  "surveying",
+  "hydrology",
+  "gis-remote-sensing",
+  "building-materials",
+  "engineering-economics",
+  "engineering-ethics"
+ ],
+ "explainedMedLab": [
+  "medical-bacteriology",
+  "immunology",
+  "virology-mycology",
+  "medical-parasitology",
+  "hematology",
+  "blood-transfusion",
+  "histology",
+  "histopathology",
+  "clinical-biochemistry",
+  "clinical-enzymology",
+  "medical-genetics",
+  "stem-cells-embryology",
+  "lab-management-ethics",
+  "ophthalmic-dispensing",
+  "strabismus-orthoptics",
+  "ocular-prosthetics",
+  "eye-diseases-imaging"
+ ],
+ "explainedAgri": [
+  "plant-botany-anatomy",
+  "plant-chemistry",
+  "field-crops-principles",
+  "animal-production",
+  "soil-pollution"
+ ]
+}

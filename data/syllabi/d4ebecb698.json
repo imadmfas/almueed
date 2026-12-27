@@ -373,8 +373,7 @@
 "L": [
 "engineering-drawing-autocad",
 2
-],
-"m": "auto"
+]
 },
 {
 "w": "5",
@@ -1368,7 +1367,11 @@
 "t": "Force systems: resultant of concurrent forces in 2D and 3D; equilibrium of a particle",
 "k": "theoretical",
 "id": "9f6524ddb879",
-"x": "61f67c86a343"
+"x": "61f67c86a343",
+"L": [
+"engineering-mechanics",
+3
+]
 },
 {
 "w": "4",
@@ -2862,7 +2865,11 @@
 "t": "Clipping Circuits",
 "k": "practical",
 "id": "2c3ff275b9bd",
-"x": "be2d8aa86035"
+"x": "be2d8aa86035",
+"L": [
+"electronics-fundamentals",
+5
+]
 },
 {
 "w": "8",
@@ -3881,7 +3888,7 @@
 "x": "4d436933a7bd",
 "L": [
 "digital-logic",
-9
+8
 ]
 },
 {
