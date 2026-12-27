@@ -58,8 +58,8 @@ a.card:hover{transform:translateY(-2px);border-color:var(--brass)}
 
 /* tabs */
 .tabs{display:flex;gap:6px;border-bottom:2px solid var(--line);margin:18px 0;flex-wrap:wrap}
-.tabs button{font:inherit;background:none;border:none;padding:8px 16px;cursor:pointer;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-2px}
-.tabs button.on{color:var(--ink);border-color:var(--brass);font-weight:600}
+.tabs :is(button,a){font:inherit;background:none;border:none;padding:8px 16px;cursor:pointer;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-2px}
+.tabs :is(button,a).on{color:var(--ink);border-color:var(--brass);font-weight:600}
 
 /* lecture */
 .lecture{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
@@ -233,7 +233,7 @@ pre.code{direction:ltr;text-align:left;background:#14233c;color:#f7f3ea;border-r
 .toast.show{opacity:1;transform:translate(50%,0)}
 @media (max-width:600px){.dash-stats{width:100%}.dash-stats div{flex:1;min-width:0}.prow{grid-template-columns:1fr;gap:4px}.wk{grid-template-columns:52px 1fr}.hero2 h1{font-size:1.8rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-@media (max-width:600px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tabs button{white-space:nowrap;flex:none}.course-head{align-items:flex-start}.course-head h1{font-size:1.6rem}}
+@media (max-width:600px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tabs :is(button,a){white-space:nowrap;flex:none}.course-head{align-items:flex-start}.course-head h1{font-size:1.6rem}}
 .dash-grid{margin-top:18px}
 .flash{position:relative;min-height:190px;border-radius:18px;cursor:pointer;perspective:1000px;margin:10px 0}
 .flash>div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;padding:18px;border-radius:18px;border:1px solid var(--line);backface-visibility:hidden;transition:transform .5s;font-size:1.1rem}

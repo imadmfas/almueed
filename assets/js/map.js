@@ -2,7 +2,7 @@
 // الأسماء بحجم ثابت على الشاشة، ولا يُرسم اسم يلامس اسمًا آخر؛ يظهر المزيد مع التكبير. والقائمة بديل كامل للخريطة.
 let X; export function initMap(ctx) { X = ctx; }
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const nf = n => Number(n || 0).toLocaleString('ar-IQ'); const pc = (e, w) => w ? Math.round(e * 100 / w) : 0;
+const nf = n => Number(n || 0).toLocaleString('en'); const pc = (e, w) => w ? Math.round(e * 100 / w) : 0;
 export async function mapView(params) {
   const [I, ST, D] = await Promise.all([X.load('data/syllabi/index.json'), X.load('data/syllabi/stats.json'), X.dirIdx()]); const by = new Map();
   D.D.universities.forEach(u => by.set(X.norm(u.name), { name: u.name, id: u.id, kind: u.kind, gov: u.gov, ps: [] }));
@@ -14,7 +14,7 @@ export async function mapView(params) {
   <div class="mapx"><div class="mstage"><svg id="ms" role="group" aria-label="خريطة تفاعلية للمؤسسات؛ القائمة المجاورة تعرض المعلومات نفسها"></svg><div class="mzoom"><button id="zi" aria-label="تكبير">+</button><button id="zo" aria-label="تصغير">−</button><button id="zr" aria-label="عرض الخريطة كاملة">${X.icon('network')}</button></div>
     <div class="mleg"><span><i class="l1"></i>لها منهج موثق</span><span><i class="l2"></i>مدرجة فقط</span><span><i class="l3"></i>برنامج، يغمق كلما زاد المشروح</span></div><div class="mdet" id="md" role="status" aria-live="polite" hidden></div></div>
   <aside class="mlist"><input type="search" id="mq" placeholder="ابحث عن مؤسسة أو قسم…" aria-label="ابحث في الخريطة"><div class="segbar" id="mk"><button data-k="doc">موثقة <b>${doc.length}</b></button><button data-k="only">مدرجة فقط <b>${only.length}</b></button></div><div id="ml"></div></aside></div></div>
-  <p class="meta">آخر تحديث للمناهج ${new Date(ST.collector_generated_at).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' })}. <a href="#/quality">الجودة وسجل المزامنة</a></p>`, 'universities', 'خريطة المعرفة');
+  <p class="meta">آخر تحديث للمناهج ${new Date(ST.collector_generated_at).toLocaleDateString('ar-IQ-u-nu-latn', { year: 'numeric', month: 'long', day: 'numeric' })}. <a href="#/quality">الجودة وسجل المزامنة</a></p>`, 'universities', 'خريطة المعرفة');
   X.counters(document.getElementById('app'));
   const $ = i => document.getElementById(i), svg = $('ms');
   // توزيع الدوائر حلزونيًّا مع منع التلامس: الموثقة في الوسط بحسب حجم منهجها، والمدرجة فقط حولها
@@ -33,7 +33,7 @@ export async function mapView(params) {
     for (const o of list) { const sx = (o.x - G[0]) * k, sy = (o.y - G[1]) * k; if (sx < -40 || sx > W + 40 || sy < -20 || sy > H + 20) continue; const t = o.n.name.replace(/^جامعة |^كلية (?=.* الجامعة)/, ''); const w = cv.measureText(t).width + 8; for (const y of [sy + o.r * k + 11, sy - o.r * k - 11]) { const b = [sx - w / 2, y - 9, sx + w / 2, y + 9]; if (b[0] < 2 || b[2] > W - 2 || b[3] > H - 2) continue; if (boxes.some(q => b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1])) continue;
       if (placed.some(q => q !== o && q.n.ps.length && Math.hypot(Math.max(b[0], Math.min((q.x - G[0]) * k, b[2])) - (q.x - G[0]) * k, y - (q.y - G[1]) * k) < q.r * k - 2)) { if (o !== sel) continue; }
       boxes.push(b); out.push(`<text x="${(G[0] + sx / k).toFixed(2)}" y="${(G[1] + (y + 4) / k).toFixed(2)}" font-size="${(fs / k).toFixed(3)}" stroke-width="${(4 / k).toFixed(3)}">${esc(t)}</text>`); break; } } $('mt').innerHTML = out.join(''); };
-  const paint = () => { G = geo(); svg.setAttribute('viewBox', G.map(v => v.toFixed(2)).join(' ')); if (!tq) tq = requestAnimationFrame(() => { tq = 0; if (svg.isConnected) labels(); }); };
+  const paint = () => { if (!svg.isConnected) return; G = geo(); svg.setAttribute('viewBox', G.map(v => v.toFixed(2)).join(' ')); if (!tq) tq = requestAnimationFrame(() => { tq = 0; if (svg.isConnected) labels(); }); };
   new ResizeObserver(e => { W = e[0].contentRect.width; H = e[0].contentRect.height; paint(); }).observe(svg);
   let an = 0; const fly = to => { cancelAnimationFrame(an); if (document.documentElement.classList.contains('calm') || matchMedia('(prefers-reduced-motion: reduce)').matches) { V = to; return paint(); } const a = V.slice(), t0 = performance.now(); const f = t => { const p = Math.min(1, (t - t0) / 260), q = 1 - (1 - p) ** 3; V = a.map((v, i) => v + (to[i] - v) * q); paint(); if (p < 1 && svg.isConnected) an = requestAnimationFrame(f); }; an = requestAnimationFrame(f); };
   const zoom = (z, cx = G[0] + G[2] / 2, cy = G[1] + G[3] / 2, now) => { const w = Math.max(60, Math.min(full[2] * 1.3, G[2] / z)), r = w / G[2]; const to = [cx - (cx - G[0]) * r, cy - (cy - G[1]) * r, w, G[3] * r]; if (now) { V = to; paint(); } else fly(to); };

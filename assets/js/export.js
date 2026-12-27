@@ -83,7 +83,7 @@ export async function keepOffline(paths) {
 }
 // شريط أزرار موحد يُستعمل في صفحة المقرر وصفحة المفردات
 export function bindDownload(el, { build, name, offline }) {
-  el.innerHTML = `<button type="button" class="btn small" data-dl>⬇ نزّل المقرر</button><button type="button" class="btn small ghost" data-pr>اطبع أو احفظ PDF</button>${offline ? '<button type="button" class="btn small ghost" data-off>احفظه للعمل دون اتصال</button>' : ''}<span class="meta" data-st role="status"></span>`;
+  el.innerHTML = `<button type="button" class="btn small" data-dl>نزّل المقرر</button><button type="button" class="btn small ghost" data-pr>اطبع أو احفظ PDF</button>${offline ? '<button type="button" class="btn small ghost" data-off>احفظه للعمل دون اتصال</button>' : ''}<span class="meta" data-st role="status"></span>`;
   const st = el.querySelector('[data-st]');
   const run = async f => { st.textContent = 'يُجهَّز الملف…'; try { const h = await build(n => { st.textContent = `يُجهَّز… ${n}`; }); f(h); st.textContent = 'جاهز.'; } catch (e) { console.error(e); st.textContent = 'تعذر تجهيز الملف، أعد المحاولة.'; } };
   el.querySelector('[data-dl]').onclick = () => run(h => save(h, name));

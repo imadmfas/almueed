@@ -42,7 +42,7 @@ export async function bookView(id, params) {
   const S = X.St(); const fs = S.bookFs || 1;
   X.view(`<div class="book" style="--bfs:${fs}">
     <header class="bk-bar"><a class="ibtn" href="#/common" aria-label="المكتبة">${X.icon('library')}</a><div class="bk-t"><b>${esc(C.title)}</b><small id="bkp"></small></div>
-      <button class="ibtn" id="bkM" aria-label="العلامات والملاحظات">${X.icon('pen')}</button><button class="ibtn" id="bkA" aria-label="حجم الخط">أ+</button><button class="ibtn" id="bkS" aria-pressed="false" aria-label="ضع علامة على هذه الصفحة">${X.icon('bookmark')}</button></header>
+      <button class="ibtn" id="bkM" aria-label="العلامات والملاحظات">${X.icon('pen')}</button><button class="ibtn" id="bkA" aria-label="أ+ حجم الخط">أ+</button><button class="ibtn" id="bkS" aria-pressed="false" aria-label="ضع علامة على هذه الصفحة">${X.icon('bookmark')}</button></header>
     <div class="bk-track" aria-hidden="true"><i id="bkI"></i></div>
     <div class="bk-stage" id="bks" tabindex="-1" aria-live="polite"></div>
     <nav class="bk-nav"><button class="btn ghost" id="bkP">→ السابقة</button><button class="btn ghost bk-help" id="bkH">لم أفهم</button><button class="btn" id="bkN">التالية ←</button></nav></div>`, 'common', C.title);

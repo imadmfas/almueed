@@ -57,6 +57,8 @@ for f in (ROOT / "data/syllabi").glob("*.json"):
                 bad.append(f"{f.stem}: ربط بمحاضرة غير موجودة {w['L']}")
 bad += [f"الطابور فيه مقرر مستبعد: {x['course']}" for x in J("data/syllabi/queue.json")["items"] if excluded(x["course"])]
 bad += [f"شرح لمقرر مستبعد: {i}" for i, c in C.items() if excluded(c["title"])]
+import subprocess
+if subprocess.run([sys.executable, str(pathlib.Path(__file__).parent / "ui/build_css.py"), "--check"]).returncode: bad.append("app.css أقدم من assets/css/src")
 t = [counts(c) for c in C.values()]
 print(f"{len(C)} شرحًا، {sum(a for a, _ in t)} محاضرة، {sum(b for _, b in t)} سؤالًا، {nex} مقررًا مستبعدًا من الشرح")
 print("\n".join(bad[:60]) if bad else "سليم")

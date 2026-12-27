@@ -9,8 +9,8 @@
 - مبدأ «المجاني أولًا»: لا خدمة مدفوعة ولا ذكاء اصطناعي مدفوع إلا بموافقة صريحة.
 - كل صفحة فيها ثلاثة أزرار: رجوع، والعودة إلى القسم، والرئيسة.
 - النشر على `main` مباشرة بعد الفحص.
-- عند كل تعديل على الملفات حدّث رقم الإصدار `?v=` في `index.html` و`app.js` و`icons.js` و`visual.js` : `sed -i -E "s/\?v=[0-9]+/?v=$(date +%s)/g" index.html assets/js/app.js assets/js/icons.js assets/js/visual.js`.
-- أيقونات الخدمات المجسمة تُولَّد من `tools/icons/build_art.py` إلى `assets/js/art.js` و`assets/icons/svg/`؛ لا تعدّل `art.js` يدويًّا. السجل في `assets/icons/REGISTRY.md`. بعد التوليد أعد نسخ الرسم الثابت للبطل في `index.html` بالسكربت `tools/icons/sync_hero.mjs`.
+- عند كل تعديل على الملفات حدّث رقم الإصدار `?v=` في `tools/ui/shell.html` و`app.js` و`icons.js` و`visual.js` : `sed -i -E "s/\?v=[0-9]+/?v=$(date +%s)/g" tools/ui/shell.html assets/js/app.js assets/js/icons.js assets/js/visual.js` ثم `python3 tools/ui/build_css.py && node tools/ui/build_shell.mjs`.
+- أيقونات الخدمات المجسمة تُولَّد من `tools/icons/build_art.py` إلى `assets/js/art.js` و`assets/icons/svg/`؛ لا تعدّل `art.js` يدويًّا. السجل في `assets/icons/REGISTRY.md`.
 - ملفات `data/` تُحمَّل برقم الإصدار نفسه، فيكفي تحديثه في `index.html` و`app.js`.
 - `data/directory.json` و`data/source/` مستثنيان من فحص الألفاظ، لأنهما ينقلان أسماء الأقسام الرسمية بنصها من دليل الوزارة.
 - مقرر «جرائم نظام البعث في العراق» لا يُشرح ولا يُربط بأي شرح في كل الجامعات، بقرار صاحب المشروع.
@@ -26,8 +26,10 @@
 
 ## الواجهة الثالثة (24 كانون الأول 2026)
 
-- الرموز والمكونات كلها في `assets/css/v3.css` وتُحمَّل أخيرًا؛ العناوين بخط Alexandria والمتن IBM Plex Sans Arabic. لا توهج ولا ظلال ثقيلة ولا دخول متتابع للبطاقات. الأيقونات خطية من `icons.js`. (`art.js` و`tools/icons/` لم تعد الواجهة تحمّلهما، و`sync_hero.mjs` لا يُشغَّل).
-- تحية الرئيسة والبحث وبطاقة الزائر الجديد مرسومة ثابتة في `index.html` لسرعة الظهور؛ إن تغيّر نصها في `homeView` فغيّره هناك أيضًا.
+- **الواجهة الرابعة (27 كانون الأول 2026) تحل محل قواعد المظهر السابقة.** الأنماط في `assets/css/src/` بالترتيب: fonts ثم style ثم design ثم v3 ثم v4، والتعديل الجديد في `v4.css`. يجمعها `python3 tools/ui/build_css.py` في `assets/css/app.css` ويحذف غير المستعمل؛ لا يُعدَّل `app.css` يدويًّا، و`tools/check.py` يرفضه إذا تقادم.
+- `index.html` يُولَّد من `tools/ui/shell.html` بالأمر `node tools/ui/build_shell.mjs`، ويأخذ رقم الإصدار من `app.js`. الترتيب عند كل تعديل: `sed` على `tools/ui/shell.html assets/js/app.js assets/js/icons.js assets/js/visual.js`، ثم build_css، ثم build_shell. اختلاف الإصدار بين `index.html` و`app.js` يحمّل الوحدات مرتين.
+- `assets/js/brand.js`: شخصية المعيد (`mueed`)، ومئذنة التقدم (`malwiya`)، وأغلفة الكتب (`coverNo`)، والمستوى المحسوب من نقاط الخبرة (`level`). ألوان المجموعات: الدراسة نيلي، والاختبار ذهبي، والبحث والتجربة فيروزي، والدليل بنفسجي. الأرقام غربية في كل الواجهة.
+- الحركة transform وopacity وحدهما، وتتوقف مع «تقليل الحركة» في الجهاز ومع خيار الإعدادات.
 - وحدات تُحمَّل عند الحاجة من `app.js` بالدالة `mod()` وتأخذ سياقها من `CTX`: `lab.js` و`book.js` و`exams.js` و`map.js` و`national.js`.
 - مختبر الإنبيق: التجارب في `assets/js/lab.js`، وفهرسها وربطها بالمحاضرات («مقرر:رقم المحاضرة») في `data/labs.json`. المجهر الثلاثي الأبعاد نسخة من مستودع imadlab في `assets/lab3d/`.
 - المسائل العددية في `assets/js/problems.js`، وجوابها محسوب من القانون. و`data/catalog.json` يبنيه `tools/build_catalog.py` مع كل استيراد.

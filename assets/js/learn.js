@@ -257,12 +257,16 @@ export async function dashboardView() {
   if (!p) { location.hash = S.life && !['undergrad', 'final'].includes(S.life) ? '#/hub' : S.life ? '#/start' : '#/life'; return; }
   const cs = await myCourses();
   const I = await idx(); const P = I.programmes.find(x => x.id === p.prog);
+  const G0 = cs.map(courseProgress), gd = G0.reduce((n, g) => n + g.done, 0), gt = G0.reduce((n, g) => n + g.total, 0), gp = gt ? Math.round(gd * 100 / gt) : 0, lv = X.level(S.xp);
+  const stk = S.streak.d === today() || daysAgo(S.streak.d || '2000-01-01') <= 1 ? S.streak.n : 0;
   const head = `${X.pagenav('', '')}<section class="dash-head">
-    <div><p class="meta">أهلًا بك في رحلتك الجامعية</p><h1>${esc(p.department)}</h1>
-    <p>${esc(p.university)} — ${esc(p.college)}<br>${stageLabel(p.stage)} · ${p.period === '*' ? 'كل فصول المرحلة' : periodLabel(p.period, p.system)}${p.year ? ` · منهج <bdi class="ltr">${esc(p.year)}</bdi>` : ''}${p.system ? ` · ${SYS[p.system] || esc(p.system)}` : ''}</p></div>
-    <div class="dash-stats"><div><b>${S.streak.d === today() || daysAgo(S.streak.d || '2000-01-01') <= 1 ? S.streak.n : 0}</b><small>أيام متتالية</small></div><div><b>${S.xp}</b><small>نقطة خبرة</small></div><div><b>${S.ach.length}</b><small>إنجازًا</small></div></div>
+    <div class="dh-t"><p class="meta">منهجي</p><h1>${esc(p.department)}</h1>
+    <p>${esc(p.university)}، ${esc(p.college)}<br>${stageLabel(p.stage)}، ${p.period === '*' ? 'كل فصول المرحلة' : periodLabel(p.period, p.system)}${p.year ? `<br><small>منهج <bdi class="ltr">${esc(p.year)}</bdi>${p.system ? `، ${SYS[p.system] || esc(p.system)}` : ''}</small>` : ''}</p>
+    <div class="dh-a"><a class="btn ghost small" href="#/start?reset=1">غيّر القسم أو المرحلة</a></div></div>
+    <div class="f-art">${X.malwiya(gt ? gp : null)}${gt ? `<b>${gp}٪</b>` : ''}</div>
+    <div class="dash-stats"><div><b>${nf(lv.n)}</b><small>المستوى</small></div><div><b>${nf(S.xp)}</b><small>نقطة خبرة</small></div><div><b>${nf(stk)}</b><small>أيام متتالية</small></div><div><b>${nf(S.ach.length)}</b><small>من ${ACH.length} إنجازات</small></div></div>
   </section>
-  <div class="row-links"><a class="btn ghost small" href="#/start?reset=1">تغيير ملفي الدراسي</a><a class="btn ghost small" href="#/progress">تقدمي</a><a class="btn ghost small" href="#/plan">منظِّمي</a>${S.life === 'final' ? '<a class="btn ghost small" href="#/project">مساحة بحث التخرج</a>' : ''}<a class="btn ghost small" href="#/life">مرحلتي</a><a class="btn ghost small" href="#/services">الخدمات المساندة</a>${cs.some(c => c.lessons) && 'serviceWorker' in navigator ? '<button class="btn ghost small" id="offl">احفظ شروح مقرراتي للقراءة دون اتصال</button>' : ''}</div>`;
+  <nav class="hscroll" aria-label="روابط منهجي"><a href="#/plan">${X.icon('organizer')}منظِّمي</a><a href="#/progress">${X.icon('progress')}تقدمي</a>${S.life === 'final' ? `<a href="#/project">${X.icon('research')}بحث التخرج</a>` : ''}<a href="#/life">${X.icon('life')}مرحلتي</a>${cs.some(c => c.lessons) && 'serviceWorker' in navigator ? `<button type="button" id="offl">${X.icon('library')}احفظ الشروح للعمل دون اتصال</button>` : ''}</nav>`;
 
   if (!p.prog || !cs.length) {
     X.view(`${head}${coverageGap(p, P)}`, 'me', 'منهجي');
@@ -288,18 +292,18 @@ export async function dashboardView() {
 
   X.view(`${head}
   ${lastW ? `<a class="continue" href="${tHref(last, lastW)}"><small>أكمل من حيث توقفت</small><b>${esc(lastW.t.slice(0, 90))}</b><span>${esc(last.name)} · ${wkL(lastW.w)}</span></a>` : ''}
-  <section class="panel today"><h2 class="hic" data-hicon="organizer">نشاطات اليوم</h2><p class="meta">نشاطك اليوم: ${todayDone} مفردة. المراجعات تُجدول تلقائيًّا بعد يوم ثم ثلاثة ثم أسبوع ثم أطول، بحسب نتيجتك.</p>
-    <div class="today-grid">
-      ${nextT ? `<a class="tcard" href="${tHref(nextT.c, nextT.w)}"><small>تعلّم مفردة جديدة</small><b>${esc(nextT.w.t.slice(0, 70))}</b><span>${esc(nextT.c.name)}</span></a>` : ''}
-      <a class="tcard${revise.length ? '' : ' off'}" href="${revise[0] ? tHref(revise[0].c, revise[0].w) : '#/me'}"><small>مراجعات مستحقة اليوم</small><b>${revise.length}</b><span>${revise.length ? 'ابدأ بأقدمها' : 'لا مراجعات مستحقة'}</span></a>
-      <a class="tcard${missN ? '' : ' off'}" href="#/review"><small>مراجعة أخطائي</small><b>${missN}</b><span>${missN ? 'أسئلة أخطأت فيها سابقًا' : 'لا أخطاء مسجلة'}</span></a>
+  <section class="today"><h2>اليوم</h2>
+    <div class="today-grid t3">
+      ${nextT ? `<a class="tcard new" href="${tHref(nextT.c, nextT.w)}"><small>المفردة التالية في ${esc(nextT.c.name)}</small><b dir="auto">${esc(nextT.w.t.slice(0, 90))}</b></a>` : ''}
+      <a class="tcard num${revise.length ? '' : ' off'}" href="${revise[0] ? tHref(revise[0].c, revise[0].w) : '#/me'}"><b>${nf(revise.length)}</b><small>${revise.length ? 'مراجعات حان وقتها' : 'لا مراجعات مستحقة'}</small></a>
+      <a class="tcard num${missN ? '' : ' off'}" href="#/review"><b>${nf(missN)}</b><small>${missN ? 'أسئلة أخطأت فيها' : 'لا أخطاء مسجلة'}</small></a>
     </div>
     ${(() => { const d = new Date().getDay(); const lec = (S.org?.tt || []).filter(x => +x.d === d).sort((a, b) => a.h.localeCompare(b.h)); const tk = (S.org?.tasks || []).filter(t => !t.done).sort((a, b) => (a.due || '9').localeCompare(b.due || '9')).slice(0, 4);
-      return `<div class="today-grid two"><div><h3>محاضرات اليوم</h3>${lec.length ? `<ul class="mini">${lec.map(x => `<li><b><bdi>${esc(x.h)}</bdi> ${esc(x.c)}</b><small>${esc(x.r || '')}</small></li>`).join('')}</ul>` : `<p class="meta">${S.org?.tt?.length ? 'لا محاضرات اليوم.' : 'أضف جدولك من <a href="#/plan">منظِّمي</a>.'}</p>`}</div>
-      <div><h3>واجبات ومهام</h3>${tk.length ? `<ul class="mini">${tk.map(t => `<li><b>${esc(t.t)}</b><small>${t.due ? (t.due < today() ? 'متأخرة · ' : '') + esc(t.due) : 'دون موعد'}${t.c ? ' · ' + esc(t.c) : ''}</small></li>`).join('')}</ul>` : '<p class="meta">لا مهام قائمة. <a href="#/plan">أضف مهمة</a>.</p>'}</div></div>`; })()}
+      if (!lec.length && !tk.length) return `<p class="tnote">${S.org?.tt?.length ? 'لا محاضرات ولا مهام اليوم.' : 'أضف جدول محاضراتك وواجباتك من <a href="#/plan">منظِّمي</a>، فتظهر هنا كل يوم.'}</p>`; return `<div class="today-grid two"><div class="panel"><h3>محاضرات اليوم</h3>${lec.length ? `<ul class="mini">${lec.map(x => `<li><b><bdi>${esc(x.h)}</bdi> ${esc(x.c)}</b><small>${esc(x.r || '')}</small></li>`).join('')}</ul>` : `<p class="meta">${S.org?.tt?.length ? 'لا محاضرات اليوم.' : 'أضف جدولك من <a href="#/plan">منظِّمي</a>.'}</p>`}</div>
+      <div class="panel"><h3>واجبات ومهام</h3>${tk.length ? `<ul class="mini">${tk.map(t => `<li><b>${esc(t.t)}</b><small>${t.due ? (t.due < today() ? 'متأخرة · ' : '') + esc(t.due) : 'دون موعد'}${t.c ? ' · ' + esc(t.c) : ''}</small></li>`).join('')}</ul>` : '<p class="meta">لا مهام قائمة. <a href="#/plan">أضف مهمة</a>.</p>'}</div></div>`; })()}
   </section>
-  <section class="section"><div class="section-head"><h2 class="hic" data-hicon="curriculum">مقرراتي</h2><span class="meta">${cs.length} مقررًا رسميًّا${lessonsN ? ` · ${lessonsN} منها مشروح` : ''}</span></div>
-  <div class="grid">${cs.map(c => { const g = courseProgress(c); return `<a class="card ccard" href="#/my/c/${p.prog}/${c.oid}">${ring(g.pct)}<div><h3>${esc(c.name)}</h3><p class="meta">${c.nameEn ? `<bdi class="ltr">${esc(c.nameEn)}</bdi><br>` : ''}${g.done} من ${g.total} مفردة${c.lessons ? ' · <span class="pill">مشروح</span>' : ' · <span class="pill muted">مفردات فقط</span>'}</p></div></a>`; }).join('')}</div></section>
+  <section class="section"><div class="section-head"><h2>مقرراتي</h2><span class="meta">${cs.length} مقررات رسمية، ${lessonsN} منها مشروح</span></div>
+  <div class="grid cgrid">${cs.map(c => { const g = courseProgress(c); return `<a class="card ccard" href="#/my/c/${p.prog}/${c.oid}">${ring(g.pct, 58)}<div><h3>${esc(c.name)}</h3><p class="meta">${c.nameEn ? `<bdi class="ltr">${esc(c.nameEn)}</bdi><br>` : ''}${g.done} من ${g.total} مفردة${c.lessons ? '' : ' <span class="pill muted">مفردات بلا شرح</span>'}</p></div></a>`; }).join('')}</div></section>
 
   <div class="dash-grid">
   <section class="panel"><h2 class="hic" data-hicon="paths">خطتي لهذا الأسبوع</h2>
@@ -316,8 +320,6 @@ export async function dashboardView() {
     ${exams.length ? `<ul class="mini">${exams.map((e, k) => `<li><b>${esc(e.course)}</b><small>${esc(e.date)} · بعد ${-daysAgo(e.date)} يومًا</small> <button class="linkbtn" data-delx="${esc(e.date + e.course)}">حذف</button></li>`).join('')}</ul>` : '<p class="meta">أضف مواعيد امتحاناتك لتراها هنا.</p>'}
     <form id="exf" class="exf"><select name="c" aria-label="المقرر">${cs.map(c => `<option>${esc(c.name)}</option>`).join('')}</select><input name="d" type="date" required min="${today()}" aria-label="موعد الامتحان"><button class="btn small">إضافة</button></form>
   </section>
-  <section class="panel"><h2 class="hic" data-hicon="tutor">اسأل المعيد</h2><p>اكتب سؤالك، فيبحث المعيد في شروح مقرراتك ويعرض لك الفقرات المطابقة مع مصدرها.</p>
-    <a class="btn small" href="#/ask">افتح المعيد</a></section>
   </div>
   ${P && P.courses > cs.length ? `<p class="meta">لقسمك في قاعدة المناهج ${P.courses} مقررًا موثقًا في مراحل أخرى؛ غيّر المرحلة أو الفصل من «تغيير ملفي الدراسي».</p>` : ''}`, 'me', 'منهجي');
 
@@ -637,12 +639,12 @@ export async function progressView() {
   const avg = attempted ? Math.round(all.filter(t => t.att).reduce((n, t) => n + t.best, 0) / attempted) : null;
   const days = new Set(all.flatMap(t => [t.seen, t.done].filter(Boolean)));
   X.view(`${X.pagenav('#/me', 'منهجي')}<h1>تقدمي</h1>
-  <div class="row-links"><a class="btn small" href="#/review">مراجعة أخطائي (${Object.keys(S.miss || {}).length})</a></div>
-  <div class="stats4"><div><b>${S.xp}</b><small>نقطة خبرة</small></div><div><b>${S.streak.n}</b><small>أطول سلسلة حالية</small></div><div><b>${done}</b><small>مفردة مدروسة</small></div><div><b>${mastered}</b><small>مفردة متقنة</small></div></div>
+  <section class="lvl"><div class="lv-n"><small>المستوى</small><b>${nf(X.level(S.xp).n)}</b></div><div class="lv-b"><p>الخبرة: <b>${nf(S.xp)}</b></p><div class="cbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${X.level(S.xp).pct}" aria-label="التقدم إلى المستوى التالي"><u style="width:${X.level(S.xp).pct}%"></u></div><small>بقي ${nf(X.level(S.xp).need - X.level(S.xp).have)} نقطة إلى المستوى ${nf(X.level(S.xp).n + 1)}</small></div></section>
+  <div class="stats4"><div class="n3"><b>${nf(done)}</b><small>مفردة مدروسة</small></div><div class="n4"><b>${nf(mastered)}</b><small>مفردة متقنة</small></div><div class="n1"><b>${nf(S.streak.n)}</b><small>أيام متتالية</small></div><div class="n2"><b>${nf(days.size)}</b><small>يوم تعلّم</small></div></div>
+  <div class="row-links"><a class="btn small" href="#/review">مراجعة أخطائي (${nf(Object.keys(S.miss || {}).length)})</a><a class="btn ghost small" href="#/exams">اختبر نفسك</a></div>
   ${avg != null ? `<p class="meta">متوسط أفضل نتائجك في ${attempted} مفردة مختبرة: ${avg}٪. هذه المؤشرات تقيس ما أنجزته في المعيد فقط.</p>` : ''}
   ${p && cs.length ? `<section class="section"><h2 class="hic" data-hicon="curriculum">مقرراتي</h2>${cs.map(c => { const g = courseProgress(c); const ms = topicsOf(c).filter(w => (S.topics[w.id]?.best || 0) >= 80).length; return `<a class="prow" href="#/my/c/${p.prog}/${c.oid}"><span>${esc(c.name)}</span>${bar(g.pct)}<small>${g.done}/${g.total} مدروسة · ${ms} متقنة</small></a>`; }).join('')}</section>` : ''}
-  <section class="section"><h2 class="hic" data-hicon="achievements">إنجازاتي</h2><div class="achs">${ACH.map(([id, n, d]) => `<div class="ach ${S.ach.includes(id) ? 'got' : ''}"><b>${X.icon(S.ach.includes(id) ? 'achievements' : 'shield', 'ic achic')} ${n}</b><small>${d}</small></div>`).join('')}</div></section>
-  <section class="section"><h2 class="hic" data-hicon="progress">أيام التعلم</h2><p class="meta">تعلمت في ${days.size} يومًا مختلفًا.</p></section>
+  <section class="section"><div class="section-head"><h2>إنجازاتي</h2><span class="meta">${nf(S.ach.length)} من ${nf(ACH.length)}</span></div><div class="achs">${ACH.map(([id, n, d]) => { const g = S.ach.includes(id); return `<div class="ach ${g ? 'got' : ''}"><span class="ach-m">${X.icon(g ? 'achievements' : 'shield')}</span><b>${n}</b><small>${d}</small>${g ? '' : '<em>لم يتحقق بعد</em>'}</div>`; }).join('')}</div></section>
   <p class="meta">${forumReady ? 'تقدمك محفوظ في هذا المتصفح، ويُزامَن مع حسابك إذا سجلت الدخول من المنتدى فتجده على أي جهاز.' : 'تقدمك محفوظ في هذا المتصفح.'}</p>
   <section class="panel"><h2 class="hic" data-hicon="profile">بياناتي</h2><p class="meta">سجل تعلمك ملكك: صدّره ملفًّا، أو استورده على جهاز آخر، أو امسحه.</p>
   <div class="row-links"><button class="btn ghost small" id="exp">تصدير سجلي (JSON)</button><label class="btn ghost small">استيراد سجل<input type="file" id="imp" accept="application/json" hidden></label>
@@ -677,17 +679,17 @@ function hl(text, qt) {
   return words.map(w => { const k = X.ret.stem(X.ret.anorm(w.replace(/[^\p{L}\p{N}]/gu, ''))); return k.length > 1 && qt.some(q => k === q || (q.length >= 4 && k.startsWith(q))) ? `<mark>${w}</mark>` : w; }).join('');
 }
 function askBox(ph = 'اكتب سؤالك: ما الفرق بين…؟ عرّف…؟ اشرح…') {
-  return `<form class="askf" id="askf"><input name="q" type="search" required maxlength="300" placeholder="${esc(ph)}" autocomplete="off"><button class="btn small">اسأل</button></form>
-  <p class="meta">يبحث المعيد في الشروح المكتوبة على المنصة، ويعرض الفقرات الأقرب إلى سؤالك مع مصدرها. لا يولّد نصًّا جديدًا، فإن لم يجد جوابًا صرّح بذلك.</p><div id="askr"></div>`;
+  return `<form class="askf" id="askf"><input name="q" type="search" required maxlength="300" placeholder="${esc(ph)}" autocomplete="off"><button class="btn">اسأل</button></form>
+  <p class="meta askn">يعرض فقرات من الشروح المكتوبة كما هي، ومعها مصدرها. لا يولّد نصًّا جديدًا.</p><div id="askr" aria-live="polite"></div>`;
 }
 function bindAsk(root, { only = null, hint = '', links = null } = {}) {
-  const f = root.querySelector('#askf'), out = root.querySelector('#askr');
+  const f = root.querySelector('#askf'), out = root.querySelector('#askr'); const bub = q => `<p class="bub" dir="auto">${esc(q)}</p>`;
   if (hint) f.q.value = '';
   f.onsubmit = async e => {
     e.preventDefault(); const q = f.q.value.trim(); if (!q) return;
     // مقرر جرائم نظام البعث لا يُشرح ولا يُربط بأي شرح
-    if (/(نظام|حزب|جرائم)\s*(ال)?بعث|\bba'?a?th\b/i.test(q)) { out.innerHTML = '<p>لا يقدّم المعيد شرحًا لهذا المقرر. ارجع إلى كتاب المقرر وأستاذه.</p>'; return; }
-    out.innerHTML = '<p class="meta">جارٍ البحث في الشروح…</p>';
+    if (/(نظام|حزب|جرائم)\s*(ال)?بعث|\bba'?a?th\b/i.test(q)) { out.innerHTML = `<div class="chat">${bub(q)}<div class="ans">${X.mueed('idle')}<div><p>لا يقدّم المعيد شرحًا لهذا المقرر. ارجع إلى كتاب المقرر وأستاذه.</p></div></div></div>`; return; }
+    out.innerHTML = `<div class="chat">${bub(q)}<div class="ans">${X.mueed('think')}<div aria-busy="true"><p class="meta">أبحث في الشروح…</p><div class="skel sk-h"></div><div class="skel sk-h"></div></div></div></div>`;
     const sv = root.querySelector('#askScope')?.value;
     const scope = only || (sv === 'all' ? null : sv?.startsWith('c:') ? sv.slice(2).split(',').filter(Boolean) : root.querySelector('#askScope')?.dataset.mine?.split(',').filter(Boolean)) || null;
     S.askHist = [q, ...(S.askHist || []).filter(x => x !== q)].slice(0, 8);
@@ -696,10 +698,13 @@ function bindAsk(root, { only = null, hint = '', links = null } = {}) {
     const G = await X.load('data/glossary.json'); const nq = anorm(q);
     const terms = G.terms.filter(t => { const en = t.en.replace(/\s*\(.*\)/, '').toLowerCase(); return (en.length > 2 && nq.includes(en)) || (anorm(t.ar).length > 2 && nq.includes(anorm(t.ar))); }).slice(0, 3);
     S.asks = (S.asks || 0) + 1; save();
-    out.innerHTML = (terms.length ? `<h3>في الترجمان</h3><div class="grid">${terms.map(X.termCard).join('')}</div>` : '')
-      + (hits.length ? `<h3>أقرب ما في الشروح إلى سؤالك</h3><p class="meta conf conf-${level}">مطابقة السؤال: ${{ high: 'عالية', mid: 'متوسطة', low: 'منخفضة، فتحقق من المحاضرة كاملة' }[level] || ''}</p>${widened ? '<p class="meta">لم نجد جوابًا في شروح مقرراتك، فبحثنا في كل شروح المعيد.</p>' : ''}${labelGen}${hits.map(h => `<div class="hit"><p>${hl(h.d.t, qt)}</p><a class="meta" href="#/course/${h.d.c}/lectures?l=${h.d.l}">${esc(D.courses[h.d.c])} — ${esc(D.lectures[h.d.c][h.d.l])} ←</a></div>`).join('')}
-        <p class="meta">هذه فقرات مسترجعة كما هي من الشروح؛ اقرأ المحاضرة كاملة من الرابط لفهم السياق.</p>`
-        : `<div class="panel gap"><p>لم يجد المعيد في الشروح المتاحة${scope ? ' لمقرراتك' : ''} فقرة تجيب عن سؤالك. ${scope && !only ? 'جرّب البحث في كل الشروح، أو ' : ''}أعد صياغة السؤال بمصطلح المقرر، أو اطرحه على الزملاء والأساتذة.</p><a class="btn small" href="#/forum">اسأل في المنتدى</a></div>`);
+    out.innerHTML = `<div class="chat">${bub(q)}<div class="ans">${X.mueed(hits.length ? 'happy' : 'rest')}<div>`
+      + (hits.length ? `<p class="ans-h"><b>${hits.length === 1 ? 'وجدت فقرة واحدة قريبة' : hits.length === 2 ? 'وجدت فقرتين قريبتين' : `وجدت ${hits.length} فقرات قريبة`} من سؤالك.</b> <span class="conf conf-${level}">تطابق الكلمات: ${{ high: 'عالٍ', mid: 'متوسط', low: 'منخفض، فتحقق من المحاضرة كاملة' }[level] || ''}</span></p>${widened ? '<p class="meta">لم أجد جوابًا في شروح مقرراتك، فبحثت في كل شروح المعيد.</p>' : ''}${hits.map((h, i) => `<article class="hit${i ? '' : ' top'}"><p>${hl(h.d.t, qt)}</p><footer><a href="#/course/${h.d.c}/lectures?l=${h.d.l}"><b>${esc(D.lectures[h.d.c][h.d.l])}</b><small>${esc(D.courses[h.d.c])}</small></a><button type="button" class="ibtn" data-cp="${i}" aria-label="انسخ الفقرة مع مصدرها" title="انسخ">${X.icon('copy')}</button></footer></article>`).join('')}
+        <p class="meta">شرح من إعداد المعيد، غير رسمي. افتح المحاضرة لتفهم السياق كاملًا.</p>`
+        : `<p><b>لم أجد في الشروح${scope ? ' المختارة' : ''} فقرة تجيب عن سؤالك.</b></p><ul class="tips"><li>اكتب السؤال بمصطلح المقرر، مثل «مجزئ الجهد».</li>${scope && !only ? '<li>وسّع نطاق البحث إلى كل الشروح.</li>' : ''}<li>اسأل زملاءك وأساتذتك في المنتدى.</li></ul><div class="row-links">${scope && !only ? '<button type="button" class="btn small" data-all>ابحث في كل الشروح</button>' : ''}<a class="btn ghost small" href="#/forum">اسأل في المنتدى</a></div>`)
+      + (terms.length ? `<h3>في الترجمان</h3><div class="grid">${terms.map(X.termCard).join('')}</div>` : '') + '</div></div></div>';
+    out.querySelectorAll('[data-cp]').forEach(b => b.onclick = async () => { const h = hits[+b.dataset.cp]; try { await navigator.clipboard.writeText(`${h.d.t}\n\nالمصدر: ${D.courses[h.d.c]}، ${D.lectures[h.d.c][h.d.l]} — المعيد`); toast('نُسخت الفقرة مع مصدرها'); } catch { toast('تعذر النسخ من هذا المتصفح'); } });
+    out.querySelector('[data-all]')?.addEventListener('click', () => { const sc = root.querySelector('#askScope'); if (sc) sc.value = 'all'; f.requestSubmit(); });
     if (links && hits.length) { const seen = new Set(); const fl = hits.map(h => links[`${h.d.c}:${h.d.l}`]).filter(x => x && !seen.has(x.href) && seen.add(x.href)).slice(0, 3);
       if (fl.length) out.insertAdjacentHTML('beforeend', `<section class="followup"><h3>تابع من هنا</h3><p class="meta">المفردة في منهجك فيها الشرح كاملًا، والملخص، والأمثلة، وأسئلة التدريب.</p><ul class="uplist">${fl.map(x => `<li><a href="${x.href}">${X.icon('curriculum')}<span><b dir="auto">${esc(x.t)}</b><small>افتح المفردة وتدرّب عليها</small></span></a></li>`).join('')}</ul></section>`); }
     bindSay(out);
@@ -714,18 +719,16 @@ export async function askView(params = new URLSearchParams()) {
   const sugg = p ? withL.map(c => topicsOf(c).find(w => w.L && !S.topics[w.id]?.done) || topicsOf(c).find(w => w.L)).filter(Boolean).slice(0, 4).map(w => ({ q: w.t.slice(0, 90), t: `اشرح لي: ${w.t.slice(0, 42)}${w.t.length > 42 ? '…' : ''}` })) : [];
   // روابط المتابعة: من فقرة الشرح إلى المفردة نفسها في منهج الطالب (الملخص والأمثلة وأسئلة التدريب)
   const links = {}; if (p) cs.forEach(c => topicsOf(c).forEach(w => { if (w.L) links[w.L.join(':')] = { href: `#/my/t/${p.prog}/${c.oid}/${w.id}`, t: w.t.slice(0, 60) }; }));
-  X.view(`${X.pagenav('#/me', 'منهجي')}<div class="askhead"><span class="mueed-avatar" aria-hidden="true">${X.icon('spark')}</span><div><h1>اسأل المعيد</h1><p>يبحث في شروح المعيد، ويذكر لك مصدر كل فقرة.</p></div></div>
-  <section class="panel">${askBox()}
-  ${sugg.length ? `<h2 class="ask-sub">مقترحة من مقرراتك</h2>` : ''}<div class="chips" aria-label="أسئلة مقترحة">${(sugg.length ? sugg : ['ما الفرق بين التيار المتناوب والمستمر؟', 'عرّف الترخيم', 'ما قانون أوم؟', 'ما عمود الشعر عند المرزوقي؟'].map(q => ({ q, t: q }))).map(x => `<button type="button" data-q="${esc(x.q)}">${esc(x.t)}</button>`).join('')}</div>
-  ${(S.askHist || []).length ? `<div class="askhist"><h2 class="ask-sub">أسئلتك السابقة</h2><div class="chips">${S.askHist.map(q => `<button type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div><button type="button" class="btn ghost small" id="askClr">امسح السجل</button></div>` : ''}
-  <label class="meta">نطاق البحث <select id="askScope" data-mine="${mine.join(',')}">${mine.length ? '<option value="mine">شروح مقرراتي</option>' : ''}${withL.map(c => `<option value="c:${esc((c.lessons || []).map(l => l.id).join(','))}">${esc(c.name)}</option>`).join('')}<option value="all">كل شروح المعيد</option></select></label></section>
-  ${p && mine.length ? `<h2>أو ادرس من مفردات مقرراتك</h2><div class="grid">${cs.filter(c => c.lessons).map(c => { const w = topicsOf(c).find(w => w.L && !S.topics[w.id]?.done) || topicsOf(c).find(w => w.L); return w ? `<a class="card" href="#/my/t/${p.prog}/${c.oid}/${w.id}"><h3>${esc(c.name)}</h3><p class="meta">${esc(w.t.slice(0, 70))}</p></a>` : ''; }).join('')}</div>` : p ? '' : `<p><a class="btn" href="#/start">أنشئ ملفك الدراسي ليبحث المعيد في مقرراتك أولًا</a></p>`}
-  <details class="panel limits"><summary>حدود هذه الخدمة</summary><p>هذا بحث في شروح مكتوبة، وليس محادثة مع نموذج ذكاء اصطناعي. يعرض الفقرات كما هي مع مصدرها، ولا يرسل سؤالك إلى أي خدمة خارجية. الشرح باللهجة العراقية وتصحيح الإجابات المكتوبة والمحاورة المفتوحة غير متاحة الآن لأنها تحتاج خدمة مدفوعة.</p></details>`, 'ask', 'اسأل المعيد');
-  bindAsk(app, { links });
+  X.view(`${X.pagenav('#/me', 'منهجي')}<div class="askhead">${X.mueed('idle')}<div><h1>اسأل المعيد</h1><p>يبحث في الشروح ويذكر لك المصدر</p></div></div>
+  <section class="askp">${askBox()}</section>
+  <label class="scope"><span>ابحث في</span><select id="askScope" data-mine="${mine.join(',')}">${mine.length ? '<option value="mine">شروح مقرراتي</option>' : ''}${withL.map(c => `<option value="c:${esc((c.lessons || []).map(l => l.id).join(','))}">${esc(c.name)}</option>`).join('')}<option value="all">كل شروح المعيد</option></select></label>
+  <section class="asks"><h2>${sugg.length ? 'من مقرراتك' : 'جرّب أن تسأل'}</h2><div class="chips" aria-label="أسئلة مقترحة">${(sugg.length ? sugg : ['ما الفرق بين التيار المتناوب والمستمر؟', 'عرّف الترخيم', 'ما قانون أوم؟', 'ما عمود الشعر عند المرزوقي؟'].map(q => ({ q, t: q }))).map(x => `<button type="button" data-q="${esc(x.q)}">${esc(x.t)}</button>`).join('')}</div></section>
+  ${(S.askHist || []).length ? `<section class="asks"><div class="section-head"><h2>أسئلتك السابقة</h2><button type="button" class="linkb" id="askClr">امسح السجل</button></div><div class="chips">${S.askHist.map(q => `<button type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div></section>` : ''}
+  ${p ? '' : `<p><a class="btn" href="#/start">أنشئ ملفك الدراسي ليبحث المعيد في مقرراتك أولًا</a></p>`}
+  <details class="panel limits"><summary>حدود هذه الخدمة</summary><p>هذا بحث في شروح مكتوبة، ولا يستعمل نموذج ذكاء اصطناعي للرد. يعرض الفقرات كما هي مع مصدرها، ولا يرسل سؤالك إلى أي خدمة خارجية.</p></details>`, 'ask', 'اسأل المعيد');
+  app.querySelector('#askr').before(app.querySelector('.scope')); bindAsk(app, { links });
   document.getElementById('askClr')?.addEventListener('click', () => { S.askHist = []; save(); askView(); });
-  app.querySelectorAll('.chips [data-q]').forEach(b => b.onclick = () => { const f = app.querySelector('#askf'); f.q.value = b.dataset.q; f.requestSubmit(); });
-  const av = app.querySelector('.mueed-avatar'); const f0 = app.querySelector('#askf');
-  f0.addEventListener('submit', () => { av.classList.add('busy'); setTimeout(() => av.classList.remove('busy'), 900); });
+  app.querySelectorAll('.chips [data-q]').forEach(b => b.onclick = () => { const f = app.querySelector('#askf'); f.q.value = b.dataset.q; f.requestSubmit(); f.scrollIntoView({ block: 'start', behavior: 'smooth' }); });
   const q0 = params.get('q'); if (q0) { app.querySelector('#askf').q.value = q0; app.querySelector('#askf').requestSubmit(); }
 }
 
@@ -736,7 +739,7 @@ export async function reviewView() {
   <p class="meta">أسئلة أخطأت فيها سابقًا، مرتبة بعدد مرات الخطأ. كل إجابة صحيحة تُنقص عدّاد السؤال، ويخرج من القائمة عند وصوله إلى الصفر.</p>
   <div id="rv" class="panel"></div>`, 'progress', 'مراجعة أخطائي');
   const el = document.getElementById('rv');
-  if (!qs.length) { el.innerHTML = '<p>لا أخطاء مسجلة الآن. حين تخطئ في اختبار أو امتحان تجريبي يظهر السؤال هنا لتعود إليه.</p><a class="btn small" href="#/me">عودة إلى منهجي</a>'; return; }
+  if (!qs.length) { el.className = 'empty'; el.innerHTML = `${X.mueed('happy')}<h2>لا أخطاء تنتظرك</h2><p>حين تخطئ في اختبار يظهر السؤال هنا لتعود إليه.</p><a class="btn" href="#/exams">اختبر نفسك</a>`; return; }
   quizBox(el, qs, pct => { award(Math.round(pct / 10)); save(); el.insertAdjacentHTML('beforeend', '<button class="btn small" id="rvAgain">جولة أخرى</button>'); document.getElementById('rvAgain').onclick = reviewView; }, { title: `${qs.length === 1 ? 'سؤال واحد' : qs.length === 2 ? 'سؤالان' : qs.length <= 10 ? `${qs.length} أسئلة` : `${qs.length} سؤالًا`} للمراجعة` });
   el.querySelectorAll('.q').forEach((b, i) => b.querySelector('b').insertAdjacentHTML('afterend', `<small class="meta"> — ${esc(qs[i].__src)} · عدد مرات الخطأ: ${S.miss[qKey(qs[i])]?.n || 1}</small>`));
   el.insertAdjacentHTML('afterbegin', labelGen);
@@ -747,49 +750,63 @@ export function servicesView() {
   // الخدمات الرئيسة تأخذ بطاقات أكبر، والأدلة والأدوات بطاقات مدمجة تحتها
   const major = [['#/common', 'library', 'الكتب التفاعلية', 'شروح المقررات بأسئلة وملاحظات وعلامات'], ['#/exams', 'exam', 'مركز الاختبارات', 'امتحانات بتوقيت ومسائل وتحديات'], ['#/lab', 'flask', 'مختبر الإنبيق', 'تجارب تفاعلية تستنتج فيها قيمة مجهولة'], ['#/project', 'research', 'مساحة البحث', 'بحث التخرج والرسالة والمصادر وتوثيقها'], ['#/national', 'national', 'الامتحان الوطني للكفاءة', 'الحاسوب والعربية والإنكليزية'], ['#/plan', 'organizer', 'منظِّمي الأكاديمي', 'جدول المحاضرات والواجبات والأهداف']];
   const minor = [['#/glossary', 'translator', 'الترجمان', 'المصطلحات ونطقها ومعانيها'], ['#/postgrad', 'postgrad', 'الدراسات العليا', 'خطة الاستعداد والتعليمات'], ['#/career', 'career', 'المسار المهني', 'الملف والسيرة والمقابلة'], ['#/universities', 'directory', 'دليل الجامعات', 'الجامعات والكليات والأقسام'], ['#/map', 'network', 'خريطة المعرفة', 'المؤسسات وتغطية مناهجها'], ['#/specialties', 'specialties', 'التخصصات', 'وأماكن تدريسها'], ['#/guides', 'guides', 'التعليمات الجامعية', 'المعدل والغياب والدور الثاني'], ['#/tools', 'calculator', 'الحاسبات', 'المعدل الموزون ونسبة الغياب'], ['#/forum', 'community', 'المنتدى', 'اسأل الزملاء والأساتذة'], ['#/review', 'revision', 'مراجعة أخطائي', 'الأسئلة التي أخطأت فيها'], ['#/progress', 'progress', 'تقدمي', 'النقاط والإنجازات وبياناتي'], ['#/explore', 'explore', 'استكشف اهتماماتك', 'للمقبلين على الجامعة'], ['#/learn-paths', 'paths', 'التعلم المستمر', 'مسارات من مقررات المعيد'], ['#/upload', 'upload', 'أرسل وثيقة', 'مفردات قسمك أو ملزمة'], ['#/life', 'life', 'مرحلتي', 'غيّر مرحلتك الأكاديمية أو المهنية'], ['#/quality', 'quality', 'الجودة والمزامنة', 'التغطية الحقيقية وسجل المزامنة'], ['#/settings', 'theme', 'الإعدادات', 'المظهر والحركة والملف الدراسي'], ['#/about', 'shield', 'عن المنصة', 'والخصوصية وشروط الاستخدام']];
-  const card = cls => ([h, i, t, d]) => `<a class="card ${cls}" href="${h}"><div class="tile-icon" data-icon="${i}"></div><div class="svc-t"><h3>${t}</h3><p>${d}</p></div></a>`;
-  X.view(`${X.pagenav('', '')}<h1>الخدمات الجامعية المساندة</h1>
-  <h2 class="svc-h">خدمات رئيسة</h2><div class="grid svc major">${major.map(card('svc-major')).join('')}</div>
-  <h2 class="svc-h">أدلة وأدوات</h2><div class="grid svc minor">${minor.map(card('svc-minor')).join('')}</div>`, 'services', 'الخدمات');
+  const by = Object.fromEntries([...major, ...minor].map(x => [x[0], x])); const G = [['الدراسة', 'study', ['#/common', '#/glossary', '#/learn-paths', '#/progress', '#/plan']], ['الاختبار', 'test', ['#/exams', '#/national', '#/review', '#/tools']], ['البحث والتجربة', 'lab', ['#/lab', '#/project', '#/postgrad', '#/career']], ['الدليل والتواصل', 'guide', ['#/universities', '#/specialties', '#/map', '#/guides', '#/forum', '#/explore', '#/upload']]];
+  const lead = ([h, i, t, d]) => `<a class="tile lead" href="${h}"><span class="t-ic">${X.icon(i)}</span><b>${t}</b><small>${d}</small></a>`, row = ([h, i, t, d]) => `<a class="srow" href="${h}">${X.icon(i)}<span><b>${t}</b><small>${d}</small></span></a>`;
+  X.view(`${X.pagenav('', '')}<header class="pg"><h1>الخدمات</h1></header>
+  <a class="tile ask" href="#/ask">${X.mueed('happy')}<span class="w-t"><b>اسأل المعيد</b><small>يبحث في الشروح ويذكر لك المصدر</small></span></a>
+  <div class="svcs">${G.map(([t, k, hs]) => `<section class="svcg k-${k}"><h2>${t}</h2>${lead(by[hs[0]])}<div class="srows">${hs.slice(1).map(h => row(by[h])).join('')}</div></section>`).join('')}</div>
+  <nav class="hscroll" aria-label="المنصة">${['#/life', '#/settings', '#/quality', '#/about'].map(h => `<a href="${h}">${X.icon(by[h][1])}${by[h][2]}</a>`).join('')}</nav>`, 'services', 'الخدمات');
 }
 
 /* ---------------- الرئيسة ---------------- */
-// بطاقة التركيز: خطوة واحدة واضحة بحسب حالة الطالب، والنسبة من سجله الفعلي فقط
-const CAP = '<svg class="f-cap" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="44" fill="#fff" fill-opacity=".09"/><path d="M26 49v15q22 15 44 0V49L48 59z" fill="#A79BFF"/><path d="M8 41l40-18 40 18-40 18z" fill="#DDD8FF"/><path d="M84 43v20" stroke="#D5B36A" stroke-width="3.4" stroke-linecap="round"/><circle cx="84" cy="67" r="4.4" fill="#D5B36A"/></svg>';
+// بطاقة التركيز: خطوة واحدة واضحة بحسب حالة الطالب، والملوية ترتفع بقدر نسبة إنجازه الفعلية
 function focusCard({ k, t, d, h, b, h2, b2, pct, note }) {
-  return `<section class="focus" aria-labelledby="fT"><div class="f-top"><div><p class="f-k">${esc(k)}</p><h2 id="fT" dir="auto">${esc(t)}</h2><p class="f-d">${esc(d)}</p></div>${CAP}</div>
-    ${pct != null ? `<div class="f-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="نسبة إنجازك"><i style="width:${pct}%"></i></div>` : ''}${note ? `<p class="f-n">${esc(note)}</p>` : ''}
-    <div class="f-cta"><a class="btn" href="${h}">${esc(b)}</a>${h2 ? `<a class="btn ghost" href="${h2}">${esc(b2)}</a>` : ''}</div></section>`;
+  return `<section class="focus b-hero" aria-labelledby="fT"><div class="f-x"><p class="f-k">${esc(k)}</p><h2 id="fT" dir="auto">${esc(t)}</h2><p class="f-d">${esc(d)}</p>${note ? `<p class="f-n">${esc(note)}</p>` : ''}
+    <div class="f-cta"><a class="btn" href="${h}">${esc(b)}</a>${h2 ? `<a class="btn ghost" href="${h2}">${esc(b2)}</a>` : ''}</div></div>
+    <div class="f-art"${pct != null ? ` role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="نسبة إنجازك"` : ' aria-hidden="true"'}>${X.malwiya(pct)}${pct != null ? `<b>${pct}٪</b>` : ''}</div></section>`;
 }
-// خدمات الرئيسة: ثمان بطاقات دائمًا، فتكتمل الشبكة على عمودين وأربعة بلا فراغ. تحت كل اسم معلومة من سجل المستخدم حين توجد.
-function homeTiles(life, p, cs) {
+// خدمات الرئيسة: بطاقة طويلة للأهم، وعريضة للكتب بأغلفة حقيقية، وست بطاقات قصيرة. الترتيب بحسب مرحلة المستخدم.
+function homeTiles(life, p, cs, C) {
   const w = S.work || {}; const lab = Object.keys(S.labs || {}).length; const bk = Object.values(S.book || {}).filter(b => b.p > 1).length;
   const tk = (X.pendingTasks ? X.pendingTasks() : []).length; const ms = w.project?.ms || []; const sc = (S.examLog || []).slice(-1)[0];
   const T = {
-    cur: ['#/me', 'curriculum', 'violet', 'المناهج', cs.length ? `${nf(cs.length)} مقررات في فصلك` : 'مفردات قسمك الرسمية'], uni: ['#/universities', 'directory', 'violet', 'الجامعات', 'الكليات والأقسام'],
-    nat: ['#/national', 'national', 'gold', 'الكفاءة', 'الحاسوب واللغتان'], res: ['#/project', 'research', 'green', 'مساحة البحث', ms.length ? `${nf(ms.filter(m => m.done).length)} من ${nf(ms.length)} مراحل` : 'الخطة والمصادر'],
-    plan: ['#/plan', 'organizer', 'blue', 'منظِّمي', tk ? `${nf(tk)} مهام قائمة` : 'الجدول والواجبات'], book: ['#/common', 'library', 'blue', 'الكتب التفاعلية', bk ? `تقرأ ${nf(bk)} منها` : 'شرح وأسئلة وملاحظات'],
-    exam: ['#/exams', 'exam', 'gold', 'الاختبارات', sc ? `آخر نتيجة ${nf(sc.pct)}٪` : 'امتحانات ومسائل وتحديات'], lab: ['#/lab', 'flask', 'green', 'مختبر الإنبيق', lab ? `أنجزت ${nf(lab)} تجارب` : 'تجارب بقيم مجهولة'],
-    glo: ['#/glossary', 'translator', 'violet', 'الترجمان', 'المصطلح ونطقه ومعناه'], pg: ['#/postgrad', 'postgrad', 'violet', 'الدراسات العليا', 'الخطة والتعليمات'], cv: ['#/career', 'cv', 'blue', 'السيرة الأكاديمية', 'ملف قابل للتصدير'],
-    car: ['#/career', 'career', 'blue', 'المسار المهني', 'ملفك وأهدافك'], intv: ['#/career/interview', 'interview', 'gold', 'المقابلة', 'أسئلة بمؤقت'], pth: ['#/learn-paths', 'paths', 'green', 'التعلم المستمر', 'مسارات من الشروح'],
-    exp: ['#/explore', 'explore', 'violet', 'اكتشف ميولك', 'والتخصصات القريبة منها'], spc: ['#/specialties', 'specialties', 'blue', 'التخصصات', 'وأماكن تدريسها'], gui: ['#/guides', 'guides', 'gold', 'التعليمات', 'المعدل والغياب والقبول'], frm: ['#/forum', 'community', 'green', 'المنتدى', 'اسأل الطلبة والأساتذة'] };
-  const set = !life || ['undergrad', 'final'].includes(life) ? ['cur', 'nat', 'res', 'plan', 'book', 'exam', 'lab', 'glo'] : ['graduate', 'professional'].includes(life) ? ['car', 'intv', 'pth', 'pg', 'plan', 'nat', 'book', 'glo'] : life === 'prospective' ? ['exp', 'uni', 'spc', 'gui', 'book', 'lab', 'glo', 'frm'] : ['res', 'pg', 'nat', 'plan', 'cv', 'glo', 'book', 'exam'];
-  return `<div class="tiles">${set.map(k => { const [h, i, c, t, d] = T[k]; return `<a class="tile k-${c}" href="${h}">${X.icon(i)}<b>${t}</b><small>${esc(d)}</small></a>`; }).join('')}</div>`;
+    cur: ['#/me', 'curriculum', 'study', 'منهجي', cs.length ? `${nf(cs.length)} مقررات في فصلك` : 'المفردات الرسمية لقسمك'], uni: ['#/universities', 'directory', 'guide', 'الجامعات', 'الكليات والأقسام'],
+    nat: ['#/national', 'national', 'test', 'الكفاءة الوطنية', 'الحاسوب واللغتان'], res: ['#/project', 'research', 'lab', 'مساحة البحث', ms.length ? `${nf(ms.filter(m => m.done).length)} من ${nf(ms.length)} مراحل` : 'الخطة والمصادر'],
+    plan: ['#/plan', 'organizer', 'guide', 'منظِّمي', tk ? `${nf(tk)} مهام قائمة` : 'الجدول والواجبات'], book: ['#/common', 'library', 'study', 'الكتب التفاعلية', bk ? `تقرأ ${nf(bk)} منها` : 'شرح وأسئلة وملاحظات'],
+    exam: ['#/exams', 'exam', 'test', 'الاختبارات', sc ? `آخر نتيجة ${nf(sc.pct)}٪` : 'امتحانات ومسائل'], lab: ['#/lab', 'flask', 'lab', 'المختبر', lab ? `أنجزت ${nf(lab)} تجارب` : 'تجارب بقيم مجهولة'],
+    glo: ['#/glossary', 'translator', 'guide', 'الترجمان', 'المصطلح ونطقه ومعناه'], pg: ['#/postgrad', 'postgrad', 'guide', 'الدراسات العليا', 'الخطة والتعليمات'], cv: ['#/career', 'cv', 'guide', 'السيرة الأكاديمية', 'ملف قابل للتصدير'],
+    car: ['#/career', 'career', 'guide', 'المسار المهني', 'ملفك وأهدافك'], intv: ['#/career/interview', 'interview', 'test', 'المقابلة', 'أسئلة بمؤقت'], pth: ['#/learn-paths', 'paths', 'lab', 'التعلم المستمر', 'مسارات من الشروح'],
+    exp: ['#/explore', 'explore', 'guide', 'اكتشف ميولك', 'والتخصصات القريبة منها'], spc: ['#/specialties', 'specialties', 'guide', 'التخصصات', 'وأماكن تدريسها'], gui: ['#/guides', 'guides', 'test', 'التعليمات', 'المعدل والغياب'], frm: ['#/forum', 'community', 'lab', 'المنتدى', 'اسأل الزملاء والأساتذة'] };
+  // الأول هو البطاقة الطويلة
+  const set = !life || ['undergrad', 'final'].includes(life) ? ['cur', 'exam', 'lab', 'plan', 'nat', 'glo', 'res'] : ['graduate', 'professional'].includes(life) ? ['car', 'intv', 'pth', 'plan', 'pg', 'nat', 'glo'] : life === 'prospective' ? ['exp', 'uni', 'spc', 'gui', 'lab', 'glo', 'frm'] : ['res', 'pg', 'nat', 'plan', 'cv', 'glo', 'exam'];
+  const s = k => { const [h, i, c, t, d] = T[k]; return `<a class="tile k-${c}" href="${h}"><span class="t-ic">${X.icon(i)}</span><b>${t}</b><small>${esc(d)}</small></a>`; };
+  const tall = (() => { const k = set[0], [h, i, c, t, d] = T[k];
+    const rows = k === 'cur' && cs.length ? cs.slice(0, 3).map(x => { const g = courseProgress(x); return `<li><i style="--p:${g.pct}"></i>${esc(x.name)}</li>`; }) : k === 'res' && ms.length ? ms.slice(0, 3).map(m => `<li class="${m.done ? 'ok' : ''}"><i style="--p:${m.done ? 100 : 0}"></i>${esc(m.t)}</li>`)
+      : { cur: ['اختر جامعتك وقسمك', 'تظهر مفردات كل أسبوع', 'ولكل مفردة شرحها إن وُجد'], res: ['عنوان ومراحل ومواعيد', 'مصادر بتوثيقها', 'لقاءات المشرف'], exp: ['أسئلة قصيرة عن ميولك', 'تخصصات قريبة منها', 'الجامعات التي تدرّسها'], car: ['ملفك وسيرتك', 'أهدافك ومواعيدها', 'التدرب على المقابلة'] }[k].map(x => `<li><i></i>${x}</li>`);
+    return `<a class="tile tall k-${c}" href="${h}"><span class="t-ic">${X.icon(i)}</span><b>${t}</b><small>${esc(d)}</small><ul>${rows.join('')}</ul></a>`; })();
+  // أغلفة حقيقية: كتب مقررات الطالب، وإلا كتب من المواد المشتركة والهندسة
+  const ids = [...new Set(cs.flatMap(c => (c.lessons || []).map(l => l.id)))]; const bs = (ids.length ? ids : ['python-programming', 'arabic', 'elec-fund-dc', 'human-rights']).map(i => C?.courses.find(c => c.id === i)).filter(Boolean).slice(0, 4);
+  const wide = `<a class="tile wide k-study" href="#/common"><span class="covers" aria-hidden="true">${bs.map(c => `<i class="cv cv${X.coverNo(c.id)} g-${c.g}">${X.icon(X.iconName(c.i))}</i>`).join('')}</span><span class="w-t"><b>الكتب التفاعلية</b><small>${bk ? `تقرأ ${nf(bk)} منها` : C ? `${nf(C.courses.length)} كتابًا بالشرح والأسئلة` : 'شرح وأسئلة وملاحظات'}</small></span></a>`;
+  const ask = `<a class="tile ask" href="#/ask">${X.mueed('happy')}<span class="w-t"><b>اسأل المعيد</b><small>يبحث في الشروح ويذكر لك المصدر</small></span></a>`;
+  return `${ask}${tall}${set.slice(1, 3).map(s).join('')}${wide}${set.slice(3).map(s).join('')}`;
 }
 export async function homeView() {
   const p = S.profile; const life = S.life || (p ? 'undergrad' : ''); const acad = !life || ['undergrad', 'final'].includes(life);
-  const cs = p ? await myCourses() : []; const ST = await X.load('data/syllabi/stats.json').catch(() => null);
+  const cs = p ? await myCourses() : []; const [ST, C] = await Promise.all([X.load('data/syllabi/stats.json').catch(() => null), X.catalog().catch(() => null)]);
   const parts = p && acad ? returningHtml(p, cs) : PG_LIFE.includes(life) ? pgHtml(life) : focusCard(
     ['graduate', 'professional'].includes(life) ? { k: 'مسارك المهني', t: 'ملفك وسيرتك وأهدافك', d: 'والتعلم المستمر من شروح المعيد', h: '#/hub', b: 'ادخل إلى لوحتي', h2: '#/life', b2: 'غيّر مرحلتي' }
     : life === 'prospective' ? { k: 'قبل الجامعة', t: 'اعرف التخصص الذي يشبهك', d: 'ثم انظر أين يُدرَّس', h: '#/explore', b: 'اكتشف ميولك', h2: '#/life', b2: 'غيّر مرحلتي' }
-    : { k: 'مساحتك الدراسية', t: 'ابدأ رحلتك الجامعية', d: 'اختر قسمك، فتظهر مقرراتك ومفرداتها الرسمية', h: '#/start', b: 'اختر جامعتك وقسمك', h2: '#/life', b2: 'لست طالبًا جامعيًّا' }) + '<!--BENTO-->';
+    : { k: 'مساحتك الدراسية', t: 'ابدأ رحلتك الجامعية', d: 'اختر قسمك، فتظهر مقرراتك ومفرداتها الرسمية', h: '#/start', b: 'اختر قسمك', h2: '#/life', b2: 'لست طالبًا' }) + '<!--BENTO-->';
   const [focus, more = ''] = parts.split('<!--BENTO-->');
   const missN = Object.keys(S.miss || {}).length;
-  const chips = [['#/progress', 'progress', `تقدمي · ${nf(S.xp)} نقطة`], ['#/review', 'revision', missN ? `أخطائي · ${nf(missN)}` : 'مراجعة أخطائي'], ['#/universities', 'directory', 'الجامعات'], ['#/forum', 'community', 'المنتدى'], ['#/tools', 'calculator', 'الحاسبات'], ['#/guides', 'guides', 'التعليمات'], ['#/career', 'career', 'المسار المهني'], ['#/postgrad', 'postgrad', 'الدراسات العليا'], ['#/services', 'menu', 'كل الخدمات']];
-  const map = ST ? `<a class="mapc" href="#/map"><div class="mc-h"><h2>خريطة المعرفة الوطنية</h2>${X.icon('network')}</div><div class="mc-n"><div class="gold"><b data-count="${ST.course_identities}">${nf(ST.course_identities)}</b><small>مقررًا دراسيًّا موثقًا</small></div><div class="green"><b data-count="${ST.questions}">${nf(ST.questions)}</b><small>سؤالًا تفاعليًّا</small></div><div><b data-count="${ST.institutions}">${nf(ST.institutions)}</b><small>مؤسسة لها منهج موثق</small></div><div><b data-count="${ST.explanation_files}">${nf(ST.explanation_files)}</b><small>كتاب شرح</small></div></div><p>تغطية جزئية · آخر تحديث ${fdate(ST.collector_generated_at)}</p></a>`
+  const chips = [['#/review', 'revision', missN ? `مراجعة أخطائي (${nf(missN)})` : 'مراجعة أخطائي'], ...(life === 'prospective' ? [] : [['#/universities', 'directory', 'الجامعات']]), ...(life === 'prospective' ? [] : [['#/forum', 'community', 'المنتدى']]), ['#/tools', 'calculator', 'الحاسبات'], ...(life === 'prospective' ? [] : [['#/guides', 'guides', 'التعليمات']]), ...(acad ? [['#/postgrad', 'postgrad', 'الدراسات العليا'], ['#/career', 'career', 'المسار المهني']] : []), ['#/services', 'list', 'كل الخدمات']];
+  const cov = ST?.teaching_rows ? Math.round(ST.rows_with_explanations * 100 / ST.teaching_rows) : null;
+  const map = ST ? `<a class="mapc" href="#/map"><div class="mc-h"><h2>خريطة المعرفة الوطنية</h2><span class="mc-d">آخر تحديث ${fdate(ST.collector_generated_at)}</span></div>
+    <div class="mc-n"><div class="n1"><b data-count="${ST.course_identities}">${nf(ST.course_identities)}</b><small>مقررًا دراسيًّا موثقًا</small></div><div class="n2"><b data-count="${ST.institutions}">${nf(ST.institutions)}</b><small>مؤسسة لها منهج موثق</small></div><div class="n3"><b data-count="${ST.explanation_files}">${nf(ST.explanation_files)}</b><small>كتاب شرح</small></div><div class="n4"><b data-count="${ST.questions}">${nf(ST.questions)}</b><small>سؤالًا معللًا</small></div></div>
+    ${cov != null ? `<div class="mc-c"><span>المفردات التي لها شرح</span><i><u style="width:${cov}%"></u></i><b>${cov}٪</b></div>` : ''}<p>التغطية جزئية، وتتسع كلما وُثّق منهج جديد.</p></a>`
     : `<section class="mapc"><h2>خريطة المعرفة الوطنية</h2><p>تعذّر تحميل أرقام قاعدة المناهج الآن.</p><button type="button" class="btn small ghost" data-retry>أعد المحاولة</button></section>`;
-  const rest = `<div class="homew"><div class="home-top">${focus}<section class="dayq" id="dayq" aria-label="تحدي اليوم"><div class="dq-sk"><i></i><i></i><i></i></div></section></div>
-  <section class="sec"><h2>خدماتك الجامعية</h2>${homeTiles(life, p, cs)}<nav class="hscroll" aria-label="خدمات أخرى">${chips.map(([h, i, t]) => `<a href="${h}">${X.icon(i)}${t}</a>`).join('')}</nav></section>
+  const rest = `<div class="homew"><div class="bento">${focus}<section class="dayq b-day" id="dayq" aria-label="تحدي اليوم"><div class="dq-sk"><i></i><i></i><i></i></div></section>${homeTiles(life, p, cs, C)}</div>
+  <nav class="hscroll" aria-label="خدمات أخرى">${chips.map(([h, i, t]) => `<a href="${h}">${X.icon(i)}${t}</a>`).join('')}</nav>
   ${more.trim() ? `<div class="home-more">${more}</div>` : ''}${map}</div>`;
   if (!X.viewHome(rest)) return;
   X.counters(app);
@@ -827,8 +844,8 @@ function returningHtml(p, cs) {
   <section class="weekly" aria-label="خلاصة أسبوعك"><b>هذا الأسبوع</b>${weekSeen || weekDone ? `<span>فتحت ${nf(weekSeen)} مفردة</span><span>أنجزت ${nf(weekDone)}</span><span>${nf(S.xp)} نقطة إجمالًا</span>` : '<span>ابدأ أول مفردة من منهجك، فتظهر خلاصة أسبوعك هنا.</span>'}</section>`;
 }
 const streakTxt = n => n === 1 ? 'بدأت سلسلتك اليوم' : n === 2 ? 'يومان متتاليان' : n <= 10 ? `${nf(n)} أيام متتالية` : `${nf(n)} يومًا متتاليًا`;
-const nf = n => Number(n || 0).toLocaleString('ar-IQ');
-const fdate = iso => { try { return new Date(iso).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' }); } catch { return iso; } };
+const nf = n => Number(n || 0).toLocaleString('en');
+const fdate = iso => { try { return new Date(iso).toLocaleDateString('ar-IQ-u-nu-latn', { year: 'numeric', month: 'long', day: 'numeric' }); } catch { return iso; } };
 function coverageHtml(ST, I) {
   if (!ST) return '';
   const pct = ST.teaching_rows ? Math.round(ST.rows_with_explanations * 100 / ST.teaching_rows) : 0;

@@ -20,7 +20,7 @@ const COURSE_NAMES = {
   general: 'عام', guides: 'التعليمات الجامعية', glossary: 'المصطلحات', request: 'طلب مادة أو ملزمة'
 };
 const courseName = id => COURSE_NAMES[id] || id;
-const when = d => new Date(d).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' });
+const when = d => new Date(d).toLocaleDateString('ar-IQ-u-nu-latn', { year: 'numeric', month: 'long', day: 'numeric' });
 const fmt = t => esc(t).replace(/\n/g, '<br>');
 const badge = r => r.author_role === 'admin' ? ` <span class="badge" style="background:var(--brass);color:var(--ink)">مشرف المنصة</span>`
   : r.author_verified ? ` <span class="badge">أستاذ موثّق</span>` : '';
