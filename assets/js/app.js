@@ -1,12 +1,14 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798369964';
-import { initShell, settingsView } from './shell.js?v=1798369964';
-import { upgradeIcons, icon, iconName } from './icons.js?v=1798369964';
-import { counters, enter } from './visual.js?v=1798369964';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798369964';
-import * as ret from './retrieval.js?v=1798369964';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798369964';
-import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798369964';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798384514';
+import { initShell, settingsView } from './shell.js?v=1798384514';
+import { upgradeIcons, icon, iconName } from './icons.js?v=1798384514';
+import * as B from './brand.js?v=1798384514';
+const { mueed, art, iconArt, nameArt, cover, level } = B;
+import { counters, enter } from './visual.js?v=1798384514';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798384514';
+import * as ret from './retrieval.js?v=1798384514';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798384514';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798384514';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -129,11 +131,34 @@ const ORD = ['الأولى', 'الثانية', 'الثالثة', 'الرابعة
 function findDept(s, id) { for (const c of s.colleges) { const d = c.departments.find(x => x.id === id); if (d) return { c, d }; } return null; }
 
 export function pagenav(sectionHref, sectionLabel) {
-  const sec = sectionHref ? `<a href="${sectionHref}">↩ ${esc(sectionLabel)}</a>` : '';
-  return `<div class="pagenav"><button type="button" onclick="history.length>1?history.back():location.hash='#/'">→ رجوع</button>${sec}<a href="#/">⌂ الرئيسة</a></div>`;
+  const sec = sectionHref ? `<a class="pn-up" href="${sectionHref}">${esc(sectionLabel)}</a>` : '';
+  return `<nav class="pagenav" aria-label="مسار الصفحة"><button type="button" class="pn-back" onclick="history.length>1?history.back():location.hash='#/'">${icon('back')}<span>رجوع</span></button>${sec}<a class="pn-home" href="#/" aria-label="الرئيسة" title="الرئيسة">${icon('home')}</a></nav>`;
+}
+// رأس الصفحة: عنوانها ومقدمتها مع مجسم الخدمة ولونها
+const HEAD = { common: ['ebook', 'v'], exams: ['exam', 'p'], review: ['review', 'p'], lab: ['lab', 't'], universities: ['university', 'g'], u: ['university', 'g'], college: ['university', 'g'], dept: ['university', 'g'], sp: ['university', 'g'], syl: ['university', 'g'], specialties: ['compass', 's'], glossary: ['translator', 's'], national: ['national', 'o'],
+  plan: ['planner', 'p'], project: ['research', 't'], career: ['career', 'o'], postgrad: ['cap', 'v'], tools: ['calc', 's'], guides: ['guides', 'g'], guide: ['guides', 'g'], forum: ['forum', 'v'], map: ['globe', 's'], 'learn-paths': ['gem', 'v'], explore: ['compass', 's'], quality: ['shield', 'v'], privacy: ['shield', 'v'], upload: ['upload', 'o'],
+  search: ['m_think', 'p'], settings: ['m_hello', 'v'], life: ['m_hello', 'v'], about: ['m_hello', 'v'], start: ['m_hello', 's'], hub: ['m_hello', 'v'], progress: ['trophy', 'g'], competitive: ['trophy', 'g'], services: ['courses', 'v'] };
+function head5(sec) {
+  let H = HEAD[sec]; const h = app.querySelector('h1'); if (!h) return;
+  if (sec === 'course') { const id = location.hash.split('/')[2]?.split('?')[0]; H = [courseArt[id] || nameArt(h.textContent), 'v']; }
+  if (!H) return; let box = h.closest('.pg,.ob-head');
+  if (!box) { if (h.parentElement !== app && !h.parentElement.matches('.onboard')) return; box = document.createElement('header'); h.before(box); let n = h; const pre = box.previousElementSibling; if (pre?.matches('p.meta')) box.append(pre); do { const x = n.nextElementSibling; box.append(n); n = x; } while (n && n.matches('p') && !n.matches('.unrev,.errline') && n.textContent.length < 135 && box.children.length < 3); }
+  if (box.querySelector('.ph-a')) return; const w = document.createElement('div'); w.className = 'ph-t'; w.append(...box.childNodes); box.append(w); box.classList.add('ph5', 'to-' + H[1]); w.insertAdjacentHTML('afterend', art(H[0], 'ph-a', { lazy: false, low: true }));
+}
+const courseArt = {};   // معرّف الكتاب ← مجسمه، يُملأ من الفهرس
+const artOf = c => courseArt[c.id] ||= (a => a === 'courses' ? iconArt(iconName(c.i)) : a)(nameArt(c.t));
+// ما يتبدل حول المحتوى: القائمة الجانبية والتحية ومستوى الطالب وأقرب امتحان. لا يظهر رقم إلا من سجل الطالب
+const DAYN = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+function sync5() {
+  const S = St(), sec = (location.hash.split('/')[1] || '').split('?')[0] || 'home', d = new Date();
+  document.querySelectorAll('.zsn').forEach(a => { const on = a.dataset.r.split(' ').includes(sec); a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
+  const hi = document.getElementById('zhi'); hi.innerHTML = `<small>${DAYN[d.getDay()]} ${esc(d.toLocaleDateString('ar-IQ-u-nu-latn', { day: 'numeric', month: 'long' }))}</small><b>${d.getHours() < 12 ? 'صباح الخير' : 'مساء الخير'}</b>`;
+  const w = document.getElementById('zwho'), lv = level(S.xp || 0); w.hidden = !S.xp; if (S.xp) w.innerHTML = `${art('m_hello', '', { small: true })}<span><b>المستوى ${lv.n}</b><small>${lv.have} من ${lv.need} نقطة</small></span>`;
+  const t = d.toLocaleDateString('en-CA'), ex = (S.exams || []).filter(e => e.date >= t).sort((a, b) => a.date.localeCompare(b.date))[0], n = ex && Math.round((new Date(ex.date) - new Date(t)) / 864e5);
+  document.getElementById('sideX').innerHTML = ex ? `<a class="zexd" href="#/me">${art('courses')}<small>امتحان ${esc(ex.course)}</small>${n === 0 ? '<b>اليوم</b>' : n === 1 ? '<b>غدًا</b>' : `<b>${n}</b><span>${n <= 10 ? 'أيام متبقية' : 'يومًا متبقيًا'}</span>`}</a>` : '';
 }
 function setActive(key) {
-  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === key));
+  document.querySelectorAll('[data-nav]').forEach(a => { const on = a.dataset.nav === key; a.classList.toggle('active', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
 }
 function view(html, navKey, title) {
   document.body.classList.remove('reading');
@@ -142,21 +167,23 @@ function view(html, navKey, title) {
   upgradeIcons(app); window.scrollTo(0, 0);
   const sec = (location.hash.split('/')[1] || '').split('?')[0];
   if (view.sec !== undefined && sec !== view.sec) enter(app); view.sec = sec;
-  setActive(navKey);
+  setActive(navKey); head5(sec); sync5();
   document.title = title ? `${title} — المعيد` : 'المعيد — رفيق الطالب الجامعي';
 }
 
-// الرئيسة: التحية والبحث مرسومان مسبقًا في index.html، فيظهران قبل وصول أي بيانات ولا يُعاد رسمهما
-const HELLO = () => `<section class="hello" id="hello0"><p>أهلًا بك في المُعيد</p><h1>ماذا ستتعلم اليوم؟</h1><form class="find" role="search" data-find><input name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="ابحث عن محاضرة أو تخصص…" aria-label="ابحث في المعيد"><button aria-label="بحث">${icon('search')}</button><div class="sugg" hidden></div></form></section>`;
-function viewHome(rest) {
+function viewHome(html) {
   if ((location.hash.slice(1) || '/') !== '/') return false;
-  const h0 = document.getElementById('hello0');
-  if (h0 && h0.parentNode === app) { [...app.children].forEach(n => { if (n !== h0) n.remove(); }); h0.insertAdjacentHTML('afterend', rest); setActive('home'); document.title = 'المعيد — رفيق الطالب الجامعي'; upgradeIcons(app); view.sec = ''; document.body.classList.remove('reading'); }
-  else view(HELLO() + rest, 'home');
-  bindFind(app); return true;
+  view(html, 'home'); return true;
+}
+// اقتراحات بحث من عناوين المحاضرات الحقيقية، تتبدل كل يوم
+async function tryQs() {
+  const C = await catalog().catch(() => null), el = document.getElementById('tryq'); if (!C || !el) return;
+  const ids = new Set((await myCourses()).flatMap(c => (c.lessons || []).map(l => l.id))); const cs = C.courses.filter(c => ids.size ? ids.has(c.id) : ['computer', 'python-programming', 'elec-fund-dc', 'human-rights', 'english', 'arabic'].includes(c.id));
+  const d = Math.floor(Date.now() / 864e5), L = cs.map(c => c.L.map(x => x.split(/[:،(]/)[0].trim()).filter(x => x.length > 5 && x.length < 24)).filter(a => a.length);
+  el.innerHTML = [0, 1, 2, 3, 4, 5].map(i => L.length ? L[(d + i) % L.length][(d * 3 + i) % L[(d + i) % L.length].length] : '').filter((x, i, a) => x && a.indexOf(x) === i).map(q => `<a href="#/search?q=${encodeURIComponent(q)}">${esc(q)}</a>`).join('');
 }
 /* ---------- البحث الموحد: الكتب ومحاضراتها، والجامعات والتخصصات، والمصطلحات، والتجارب، والتعليمات ---------- */
-const catalog = () => load('data/catalog.json');
+const catalog = () => load('data/catalog.json').then(C => { C.courses.forEach(artOf); return C; });
 async function findAll(q, lim = 5) {
   const n = anorm(q.trim()); if (n.length < 2) return null; const has = t => anorm(t).includes(n);
   const [C, X, G, L, gd] = await Promise.all([catalog(), dirIdx(), glossary(), load('data/labs.json'), guides()]); const d = dirSearch(X, q);
@@ -164,7 +191,7 @@ async function findAll(q, lim = 5) {
   return [['الكتب', 'library', st(C.courses.filter(c => has(c.t)).map(c => ({ t: c.t, s: `${cnt(c.L.length, ['فصل واحد', 'فصلان', 'فصول', 'فصلًا'])}`, h: `#/book/${c.id}` })))],
     ['المحاضرات', 'curriculum', st(lec.map(([c, t, i]) => ({ t, s: c.t, h: `#/book/${c.id}?l=${i}` })))],
     ['التخصصات', 'directory', st((d?.sps || []).map(x => ({ t: x.name, s: x.places.length ? cnt(x.places.length, W_PLACE) + ' تدرّسه' : '', h: spHref(x.key) })))],
-    ['الجامعات', 'directory', st((d?.unis || []).map(u => ({ t: u.name, s: [u.kind, u.gov].filter(Boolean).join(' · '), h: '#/u/' + u.id })))],
+    ['الجامعات', 'directory', st((d?.unis || []).map(u => ({ t: u.name, s: [u.kind, govOf(u.gov)].filter(Boolean).join(' · '), h: '#/u/' + u.id })))],
     ['الكليات', 'directory', (d?.cols || []).map(({ u, c }) => ({ t: c.name, s: u.name, h: '#/u/' + u.id }))],
     ['المصطلحات', 'translator', G.terms.filter(t => t.en.toLowerCase().includes(q.trim().toLowerCase()) || has(t.ar)).map(t => ({ t: `${t.ar} — ${t.en}`, s: t.def, h: '#/glossary?q=' + encodeURIComponent(t.en.replace(/\s*\(.*\)/, '')) }))],
     ['التجارب', 'flask', L.labs.filter(l => has(l.t + ' ' + l.d)).map(l => ({ t: l.t, s: l.d, h: '#/lab/' + l.id }))],
@@ -181,7 +208,7 @@ function bindFind(root) {
 
 /* ---------- الصفحات ---------- */
 // العدد من الفهرس data/catalog.json وحده، وهو محسوب من ملفات الشروح ويتحقق منه tools/check.py
-const courseCard = (c, tag = '') => `<a class="card" href="#/course/${c.id}"><div class="tile-icon">${c.i || '📘'}</div><h3>${esc(c.t)}</h3><p>${tag}${cnt(c.L.length, ['محاضرة واحدة', 'محاضرتان', 'محاضرات', 'محاضرة'])} · ${cnt(c.n, ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا'])}</p></a>`;
+const courseCard = (c, tag = '') => `<a class="card bk g-${c.g}" href="#/course/${c.id}">${cover(artOf(c), c.id)}<h3>${esc(c.t)}</h3><p>${tag}${cnt(c.L.length, ['محاضرة واحدة', 'محاضرتان', 'محاضرات', 'محاضرة'])} · ${cnt(c.n, ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا'])}</p></a>`;
 const catCourses = async ids => { const C = await catalog(); return ids.map(i => C.courses.find(c => c.id === i)).filter(Boolean); };
 
 async function common(params) {
@@ -191,7 +218,7 @@ async function common(params) {
   view(`${pagenav('#/services', 'الخدمات')}<header class="pg"><h1>الكتب التفاعلية</h1><p>شروح المقررات في كتب تقلب صفحاتها، وتميّز فقراتها، وتختبر نفسك بين فصولها.</p></header>
   ${lb && lb.p > 1 ? `<a class="rowcard" href="#/book/${last.id}">${icon(iconName(last.i))}<span><small>تابع القراءة</small><b>${esc(last.t)}</b><small>الصفحة ${lb.p + 1}${lb.n ? ` من ${lb.n}` : ''}</small></span></a>` : ''}
   <input type="search" id="lq" placeholder="ابحث باسم الكتاب أو الفصل…" aria-label="ابحث في الكتب"><div class="segbar" id="lg">${seg.map(([k, t, n]) => `<button data-g="${k}">${t} <b>${n}</b></button>`).join('')}</div><div class="grid books" id="lb"></div>`, 'common', 'الكتب التفاعلية');
-  const card = c => { const b = S.book?.[c.id], p = b?.n ? Math.min(100, Math.round(Object.keys(b.read).length * 100 / b.n)) : 0; return `<a class="card bk g-${c.g}" href="#/book/${c.id}">${icon(iconName(c.i))}<h3>${esc(c.t)}</h3><p>${cnt(c.L.length, ['فصل واحد', 'فصلان', 'فصول', 'فصلًا'])} · ${cnt(c.n, ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا'])}</p>${p ? `<div class="pbar"><span style="width:${p}%"></span></div>` : ''}</a>`; };
+  const card = c => { const b = S.book?.[c.id], p = b?.n ? Math.min(100, Math.round(Object.keys(b.read).length * 100 / b.n)) : 0; return `<a class="card bk g-${c.g}" href="#/book/${c.id}">${cover(artOf(c), c.id)}<h3>${esc(c.t)}</h3><p>${cnt(c.L.length, ['فصل واحد', 'فصلان', 'فصول', 'فصلًا'])} · ${cnt(c.n, ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا'])}</p>${p ? `<div class="pbar"><span style="width:${p}%"></span></div>` : ''}</a>`; };
   const draw = () => { const n = anorm(q.trim()); const r = C.courses.filter(c => n ? anorm(c.t + ' ' + c.L.join(' ')).includes(n) : g === 'all' || (g === 'mine' ? mine.has(c.id) : c.g === g)); document.getElementById('lb').innerHTML = r.map(card).join('') || '<div class="empty">لا كتاب بهذا الاسم. جرّب كلمة أخرى، أو <a href="#/ask">اسأل المعيد</a>.</div>'; app.querySelectorAll('#lg button').forEach(b => { const on = !n && b.dataset.g === g; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
   document.getElementById('lq').oninput = e => { q = e.target.value; draw(); }; app.querySelectorAll('#lg button').forEach(b => b.onclick = () => { g = b.dataset.g; q = document.getElementById('lq').value = ''; draw(); }); draw();
 }
@@ -231,9 +258,9 @@ async function courseView(id, tab = 'lectures', openL = 0) {
     history.replaceState(null, '', `#/course/${id}/${k}`);
     if (k === 'syllabus') body.innerHTML = `<div class="card"><ol>${c.syllabus.map(x => `<li>${esc(x)}</li>`).join('')}</ol>${c.syllabusSource ? `<p class="meta">المصدر: ${esc(c.syllabusSource)}</p>` : ''}</div>`;
     if (k === 'lectures') {
-      body.innerHTML = c.lectures.map((l, i) => `<details class="lecture" id="lec${i}" ${i === openL ? 'open' : ''}><summary><span class="num">${i + 1}</span>${esc(l.title)}</summary><div class="body">${l.html}${l.questions ? `<h4>أسئلة المحاضرة</h4><div data-lq="${i}"></div>` : ''}${errBtn(id, i)}</div></details>`).join('');
+      body.innerHTML = c.lectures.map((l, i) => `<details class="lecture" id="lec${i}" ${i === openL ? 'open' : ''}><summary><span class="num">${i + 1}</span><h2 class="lt">${esc(l.title)}</h2></summary><div class="body"><div class="lx">${l.html}</div>${l.questions ? `<h3>أسئلة المحاضرة</h3><div data-lq="${i}"></div>` : ''}${errBtn(id, i)}</div></details>`).join('');
       body.querySelectorAll('[data-lq]').forEach(d => quiz(d, { id: `${c.id}-l${d.dataset.lq}`, quiz: c.lectures[+d.dataset.lq].questions }));
-      if (openL) setTimeout(() => document.getElementById('lec' + openL)?.scrollIntoView({ block: 'start' }), 50);
+      lectureTools(body, c); if (openL) setTimeout(() => document.getElementById('lec' + openL)?.scrollIntoView({ block: 'start' }), 50);
     }
     if (k === 'quiz') quiz(body, c);
     if (k === 'terms') body.innerHTML = `<div class="grid">${terms.map(termCard).join('')}</div>`;
@@ -243,6 +270,17 @@ async function courseView(id, tab = 'lectures', openL = 0) {
   show(tabs.some(t => t[0] === tab) ? tab : (c.syllabus ? 'syllabus' : 'lectures'));
 }
 
+// أدوات القراءة: حجم الخط المحفوظ، وانتقال بين المحاضرات، وتمييز أقسام القالب (مثال، ومصطلحات، وأخطاء شائعة، وخلاصة)
+const SEC = [[/^(الفكرة ببساطة|مدخل)/, 'idea'], [/^(مثال|تطبيق)/, 'exm'], [/المصطلحات/, 'trm'], [/أخطاء شائعة/, 'err'], [/^(الخلاصة|خلاصة)/, 'sum']];
+function lectureTools(body, c) {
+  const fs = () => +store.get('lfs', 1) || 1; const set = v => { v = Math.max(.9, Math.min(1.4, Math.round(v * 10) / 10)); store.set('lfs', v); body.style.setProperty('--lfs', v); }; body.style.setProperty('--lfs', fs());
+  body.insertAdjacentHTML('afterbegin', `<div class="lbar"><span>${cnt(c.lectures.length, ['محاضرة واحدة', 'محاضرتان', 'محاضرات', 'محاضرة'])}</span><button type="button" class="ibtn" data-fs="-.1" aria-label="أ− صغّر الخط">أ−</button><button type="button" class="ibtn" data-fs=".1" aria-label="أ+ كبّر الخط">أ+</button></div>`);
+  body.querySelectorAll('[data-fs]').forEach(b => b.onclick = () => set(fs() + +b.dataset.fs));
+  const L = [...body.querySelectorAll('.lecture')];
+  L.forEach((d, i) => { d.querySelectorAll('.lx h3,.lx h4').forEach(h => { const k = SEC.find(([r]) => r.test(h.textContent.trim())); if (!k) return; const w = document.createElement('section'); w.className = 'ls ls-' + k[1]; h.before(w); w.append(h); while (w.nextSibling && !(w.nextSibling.nodeType === 1 && /^(H3|H4|HR)$/.test(w.nextSibling.tagName)) && !w.nextSibling.classList?.contains('refs')) w.append(w.nextSibling); });
+    d.querySelector('.body').insertAdjacentHTML('beforeend', `<nav class="lnav" aria-label="التنقل بين المحاضرات">${i ? `<button type="button" class="btn ghost" data-go="${i - 1}"><small>السابقة</small><span>${esc(c.lectures[i - 1].title)}</span></button>` : '<span></span>'}${i < L.length - 1 ? `<button type="button" class="btn" data-go="${i + 1}"><small>التالية</small><span>${esc(c.lectures[i + 1].title)}</span></button>` : ''}</nav>`); });
+  body.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (!b) return; const i = +b.dataset.go; L.forEach((d, k) => { d.open = k === i; }); L[i].scrollIntoView({ block: 'start' }); L[i].querySelector('summary').focus({ preventScroll: true }); });
+}
 function quiz(el, c) {
   let answered = 0, right = 0;
   const best = store.get('best:' + c.id, null);
@@ -370,7 +408,7 @@ function toolsView(params) {
   };
   const addRow = (d = { n: '', u: 3, g: '' }) => {
     const r = document.createElement('div'); r.className = 'calc-row';
-    r.innerHTML = `<input class="n" type="text" placeholder="اسم المادة" value="${esc(d.n)}"><input class="u" type="number" min="0" placeholder="الوحدات" value="${esc(d.u)}"><input class="g" type="number" min="0" max="100" placeholder="الدرجة" value="${esc(d.g)}"><button type="button" class="btn ghost small" aria-label="حذف">✕</button>`;
+    r.innerHTML = `<input class="n" type="text" placeholder="اسم المادة" aria-label="اسم المادة" value="${esc(d.n)}"><input class="u" type="number" min="0" placeholder="الوحدات" aria-label="الوحدات" value="${esc(d.u)}"><input class="g" type="number" min="0" max="100" placeholder="الدرجة" aria-label="الدرجة" value="${esc(d.g)}"><button type="button" class="btn ghost small" aria-label="حذف">✕</button>`;
     r.querySelector('button').onclick = () => { r.remove(); calc(); };
     r.oninput = calc; rows.appendChild(r);
   };
@@ -384,7 +422,7 @@ function toolsView(params) {
     if (!(T > 0)) { out.textContent = ''; return; }
     const hrs = n => n === 1 ? 'ساعة واحدة' : n === 2 ? 'ساعتان' : n >= 3 && n <= 10 ? `${n} ساعات` : `${n} ساعة`;
     const pct = A / T * 100, left = Math.floor(T * L / 100) - A;
-    out.innerHTML = `نسبة غيابك: ${pct.toFixed(1)}٪ — ` + (left >= 0 ? `<span style="color:var(--ok)">يبقى لك ${hrs(left)} قبل بلوغ ${L}٪</span>` : `<span style="color:var(--bad)">تجاوزت الحد بـ ${hrs(-left)}</span>`);
+    out.innerHTML = `نسبة غيابك: ${pct.toFixed(1)}٪ — ` + (left >= 0 ? `<span style="color:var(--c-research)">يبقى لك ${hrs(left)} قبل بلوغ ${L}٪</span>` : `<span style="color:var(--c-error)">تجاوزت الحد بـ ${hrs(-left)}</span>`);
   };
   const hTotal = document.getElementById('hTotal'), hAbs = document.getElementById('hAbs'), hLim = document.getElementById('hLim');
   [hTotal, hAbs, hLim].forEach(i => i.oninput = abs); abs();
@@ -403,7 +441,7 @@ async function collegeView(id) {
   <div class="grid">${c.departments.map(d => `<a class="card" href="#/dept/${d.id}"><h3>${esc(d.name)}</h3><p>${d.stages} مراحل دراسية</p></a>`).join('')}</div>`, 'colleges', c.name);
 }
 // الخطط الرسمية المنشورة: ما نُشر منها وما لم نجده، دون نسبة منهج إلى جامعة لم تنشره
-const planSources = P => `<section class="section"><h2>ما نشرته الجامعات لهذا القسم</h2><p class="meta">آخر بحث في مواقع الجامعات: ${new Date(P.checked).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' })}. ترتيب المواد في المراحل أدناه يجمع هذه الوثائق، وقد يختلف توزيعها في جامعتك.</p>
+const planSources = P => `<section class="section"><h2>ما نشرته الجامعات لهذا القسم</h2><p class="meta">آخر بحث في مواقع الجامعات: ${new Date(P.checked).toLocaleDateString('ar-IQ-u-nu-latn', { year: 'numeric', month: 'long', day: 'numeric' })}. ترتيب المواد في المراحل أدناه يجمع هذه الوثائق، وقد يختلف توزيعها في جامعتك.</p>
   <ul class="mini">${P.plans.map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.university)}</a><small>${esc(p.department)} · ${esc(p.year)} · ${p.weekly ? `مفردات أسبوعية: ${esc(p.weekly)}` : esc(p.note)}</small></li>`).join('')}
   ${P.none.map(([u, d]) => `<li><b>${esc(u)}</b><small>${esc(d)} · لم نجد مفردات رسمية منشورة، فلم ننسب إليها منهجًا.</small></li>`).join('')}</ul></section>`;
 function planStage(P, st) {
@@ -479,26 +517,31 @@ const uniCard = u => {
 
 // توافر المناهج الفعلي لكل مؤسسة: من فهرس المفردات الموثقة وحده
 async function availability() { const I = await syllabi().catch(() => ({ programmes: [] })); const m = new Map(); I.programmes.forEach(p => { const k = norm(p.university); const o = m.get(k) || { name: p.university, n: 0, w: 0, e: 0, c: 0 }; o.n++; o.w += p.weeks; o.e += p.explained || 0; o.c += p.courses; m.set(k, o); }); return m; }
+// أسماء المحافظات موحدة على صيغتها الرسمية مهما اختلفت كتابتها في دليل القبول
+const GOV = { 'بصرة': 'البصرة', 'انبار': 'الأنبار', 'أنبار': 'الأنبار', 'نجف': 'النجف', 'مثنى': 'المثنى' }; const govOf = g => { g = String(g || '').trim(); return GOV[g] || g; };
 async function universitiesView(params) {
   const X = await dirIdx(), A = await availability(); const U = X.D.universities.map(u => ({ u, a: A.get(norm(u.name)) })); const inD = new Set(U.map(x => norm(x.u.name)));
   // مؤسسات وُثقت مناهجها وغابت عن دليل القبول
   const I = await syllabi().catch(() => ({ programmes: [] })); A.forEach((a, k) => { if (!inD.has(k)) U.push({ u: { id: '', name: a.name, kind: 'خارج الدليل', gov: '', colleges: [] }, a, pid: I.programmes.find(p => norm(p.university) === k)?.id }); });
-  const KINDS = [['all', 'الكل'], ['حكومية', 'حكومية'], ['أهلية', 'أهلية'], ['إقليم كردستان', 'إقليم كردستان'], ['وقف', 'ديوانا الوقف'], ['خارج الدليل', 'خارج الدليل']].filter(([k]) => k === 'all' || U.some(x => x.u.kind === k)); const govs = [...new Set(U.map(x => x.u.gov).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ar'));
+  const KINDS = [['all', 'الكل'], ['حكومية', 'حكومية'], ['أهلية', 'أهلية'], ['إقليم كردستان', 'إقليم كردستان'], ['وقف', 'ديوانا الوقف'], ['خارج الدليل', 'خارج الدليل']].filter(([k]) => k === 'all' || U.some(x => x.u.kind === k)); U.forEach(x => { x.g = govOf(x.u.gov); }); const govs = [...new Set(U.map(x => x.g).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ar'));
   const F = { q: params.get('q') || '', k: params.get('k') || 'all', g: params.get('g') || '', a: params.get('a') === '1' };
   const withA = U.filter(x => x.a).length;
   view(`${pagenav('#/services', 'الخدمات')}<header class="pg"><h1>الجامعات</h1><p>${cnt(X.D.universities.length, W_PLACE)} في دليل القبول المركزي، و${cnt(withA, ['مؤسسة واحدة', 'مؤسستان', 'مؤسسات', 'مؤسسة'])} منها ومن خارجه وُثّق لها منهج في المعيد.</p></header>
-  <div class="ufil"><input type="search" id="dq" value="${esc(F.q)}" placeholder="جامعة أو كلية أو قسم أو تخصص…" aria-label="ابحث في الجامعات"><label class="chk"><input type="checkbox" id="ua" ${F.a ? 'checked' : ''}> لها منهج موثق</label><select id="ug" aria-label="المحافظة"><option value="">كل المحافظات</option>${govs.map(g => `<option ${g === F.g ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select></div>
+  <div class="ufil"><input type="search" id="dq" value="${esc(F.q)}" placeholder="جامعة أو كلية أو قسم أو تخصص…" aria-label="ابحث في الجامعات"><label class="switch2"><input type="checkbox" id="ua" ${F.a ? 'checked' : ''}><i></i><span>لها منهج موثق</span></label><select id="ug" aria-label="المحافظة"><option value="">كل المحافظات</option>${govs.map(g => `<option ${g === F.g ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select></div>
   <div class="segbar" id="uk">${KINDS.map(([k, t]) => `<button data-k="${esc(k)}">${t} <b>${k === 'all' ? U.length : U.filter(x => x.u.kind === k).length}</b></button>`).join('')}</div>
   <p class="meta" id="un" role="status"></p><div class="ulist" id="ul"></div><div id="dres"></div>
   <div class="row-links section"><a class="btn ghost" href="#/map">خريطة المعرفة</a><a class="btn ghost" href="#/specialties">فهرس التخصصات</a></div>
   <details class="more"><summary>المفردات الأسبوعية الموثقة: كل البرامج</summary><div id="allsyl"></div></details>`, 'universities', 'الجامعات');
   const $ = i => document.getElementById(i);
-  const card = ({ u, a, pid }) => { const nd = u.colleges.reduce((n, c) => n + Math.max(1, c.departments.length), 0), pc = a && a.w ? Math.round(a.e * 100 / a.w) : 0; return `<a class="uc${a ? ' has' : ''}" href="${u.id ? '#/u/' + u.id : pid ? '#/syl/' + pid : '#/map'}"><h3>${esc(u.name)}</h3><p>${[u.kind, u.gov, u.colleges.length ? `${cnt(u.colleges.length, W_COL)} و${cnt(nd, W_DEPT)}` : ''].filter(Boolean).map(esc).join(' · ')}</p>${a ? `<div class="av"><span>${cnt(a.c, ['مقرر موثق', 'مقرران موثقان', 'مقررات موثقة', 'مقررًا موثقًا'])}</span><i><u style="width:${pc}%"></u></i><span>${pc}٪ مشروح</span></div>` : '<div class="av off">مدرجة في الدليل، ولم يُوثّق منهجها بعد</div>'}</a>`; };
-  const draw = () => { const n = norm(F.q.trim()); const r = U.filter(x => (F.k === 'all' || x.u.kind === F.k) && (!F.g || x.u.gov === F.g) && (!F.a || x.a) && (!n || norm(x.u.name).includes(n))).sort((x, y) => (y.a?.c || 0) - (x.a?.c || 0) || x.u.name.localeCompare(y.u.name, 'ar'));
-    $('ul').innerHTML = r.map(card).join(''); $('un').textContent = r.length ? `${cnt(r.length, ['مؤسسة واحدة', 'مؤسستان', 'مؤسسات', 'مؤسسة'])}${F.a || F.k !== 'all' || F.g || n ? ' تطابق اختيارك' : ''}` : 'لا جامعة بهذا الاسم مع المرشحات المختارة.';
+  const card = ({ u, a, pid, g }) => { const nd = u.colleges.reduce((n, c) => n + Math.max(1, c.departments.length), 0), pc = a && a.w ? Math.round(a.e * 100 / a.w) : 0;
+    const mark = esc((u.name.replace(/^(ال)?(جامعة|كلية|معهد|ديوان)\s*/, '').replace(/^ال/, '') || u.name).slice(0, 1));
+    return `<a class="uc${a ? ' has' : ''}" href="${u.id ? '#/u/' + u.id : pid ? '#/syl/' + pid : '#/map'}"><span class="u-m" style="--p:${pc}" aria-hidden="true"><b>${mark}</b></span><span class="u-t"><b>${esc(u.name)}</b><small>${[u.kind, g, u.colleges.length ? `${cnt(u.colleges.length, W_COL)} و${cnt(nd, W_DEPT)}` : ''].filter(Boolean).map(esc).join('، ')}</small>${a ? `<span class="u-c">${cnt(a.c, ['مقرر موثق', 'مقرران موثقان', 'مقررات موثقة', 'مقررًا موثقًا'])}، ${pc}٪ منها مشروح</span>` : '<span class="u-c off">لم يُوثّق منهجها بعد</span>'}</span></a>`; };
+  let shown = Math.max(24, Math.min(200, +params.get('n') || 24));
+  const draw = () => { const n = norm(F.q.trim()); const r = U.filter(x => (F.k === 'all' || x.u.kind === F.k) && (!F.g || x.g === F.g) && (!F.a || x.a) && (!n || norm(x.u.name).includes(n))).sort((x, y) => (y.a?.c || 0) - (x.a?.c || 0) || x.u.name.localeCompare(y.u.name, 'ar'));
+    $('ul').innerHTML = r.slice(0, shown).map(card).join('') + (r.length > shown ? `<button type="button" class="btn ghost" id="umore">اعرض ${Math.min(24, r.length - shown)} أخرى من ${r.length - shown}</button>` : ''); const mo = $('umore'); if (mo) mo.onclick = () => { shown += 24; draw(); }; $('un').textContent = r.length ? `${cnt(r.length, ['مؤسسة واحدة', 'مؤسستان', 'مؤسسات', 'مؤسسة'])}${F.a || F.k !== 'all' || F.g || n ? ' تطابق اختيارك' : ''}` : 'لا جامعة بهذا الاسم مع المرشحات المختارة.';
     const d = n ? dirSearch(X, F.q) : null; $('dres').innerHTML = d && (d.sps.length || d.cols.length) ? dirResultsHtml({ unis: [], cols: d.cols, sps: d.sps }) : ''; upgradeIcons($('dres'));
     app.querySelectorAll('#uk button').forEach(b => { const on = b.dataset.k === F.k; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
-    const h = new URLSearchParams(); if (F.q.trim()) h.set('q', F.q.trim()); if (F.k !== 'all') h.set('k', F.k); if (F.g) h.set('g', F.g); if (F.a) h.set('a', '1'); history.replaceState(null, '', '#/universities' + (h.size ? '?' + h : '')); };
+    const h = new URLSearchParams(); if (F.q.trim()) h.set('q', F.q.trim()); if (F.k !== 'all') h.set('k', F.k); if (F.g) h.set('g', F.g); if (F.a) h.set('a', '1'); if (shown > 24) h.set('n', shown); history.replaceState(null, '', '#/universities' + (h.size ? '?' + h : '')); };
   $('dq').oninput = e => { F.q = e.target.value; draw(); }; $('ua').onchange = e => { F.a = e.target.checked; draw(); }; $('ug').onchange = e => { F.g = e.target.value; draw(); }; app.querySelectorAll('#uk button').forEach(b => b.onclick = () => { F.k = b.dataset.k; draw(); });
   app.querySelector('details.more').addEventListener('toggle', async e => { const t = $('allsyl'); if (e.target.open && !t.innerHTML) t.innerHTML = await sylSection(() => true, 'البرامج الموثقة'); }); draw();
 }
@@ -578,8 +621,9 @@ async function specialtiesView() {
 async function searchView(params) {
   const q = params.get('q') || ''; const R = await findAll(q, 12);
   view(`${pagenav('', '')}<header class="pg"><h1>البحث</h1></header><form class="find" role="search" data-find><input name="q" type="search" value="${esc(q)}" autocomplete="off" aria-label="ابحث في المعيد"><button aria-label="بحث">${icon('search')}</button><div class="sugg" hidden></div></form>
-  ${R === null ? '<p class="meta">اكتب حرفين على الأقل.</p>' : `<a class="rowcard" href="#/ask?q=${encodeURIComponent(q)}">${icon('spark')}<span><b>اسأل المعيد: ${esc(q)}</b><small>يبحث داخل نصوص الشروح ويعرض الفقرات ومصدرها</small></span></a>
+  ${R === null ? '<p class="meta">اكتب اسم محاضرة أو مقرر أو جامعة أو مصطلح، أو جرّب:</p><div class="chips" id="tryq"></div>' : `<a class="rowcard" href="#/ask?q=${encodeURIComponent(q)}">${icon('spark')}<span><b>اسأل المعيد: ${esc(q)}</b><small>يبحث داخل نصوص الشروح ويعرض الفقرات ومصدرها</small></span></a>
   ${R.length ? R.map(g => `<section class="sec"><h2>${g.g} <small>${g.n}</small></h2><div class="rows">${g.r.map(r => rowHtml(g.i, r)).join('')}</div>${g.n > g.r.length ? `<p class="meta">تظهر أول ${g.r.length} نتيجة. زد كلمة لتضييق البحث.</p>` : ''}</section>`).join('') : `<div class="empty">لا نتائج بالاسم لـ «${esc(q)}». جرّب اسأل المعيد، أو اطرح سؤالك في <a href="#/forum">المنتدى</a>.</div>`}`}`, '', 'البحث'); bindFind(app);
+  bindFind(app); if (R === null) { tryQs(); app.querySelector('.find input').focus({ preventScroll: true }); }
 }
 
 function about() {
@@ -613,8 +657,8 @@ function privacyView() {
     <li>الوثائق المرفوعة تُراجع قبل نشرها، ولا يُنشر منها إلا ما ثبت أنه رسمي ومسموح بنشره.</li></ul></section>`, '', 'الخصوصية وشروط الاستخدام');
 }
 function notFound() {
-  if (!navigator.onLine) return view(`${pagenav('', '')}<div class="empty"><h2>هذه الصفحة تحتاج اتصالًا</h2><p>أنت غير متصل بالإنترنت، وهذه الصفحة لم تُحفظ على جهازك من قبل. الصفحات التي فتحتها سابقًا تعمل دون اتصال.</p><p><button class="btn" onclick="location.reload()">أعد المحاولة</button></p></div>`, '', 'دون اتصال');
-  view(`${pagenav('', '')}<div class="empty"><h2>الصفحة غير موجودة</h2><p>ربما تغير الرابط. ارجع إلى <a href="#/">الرئيسة</a>.</p></div>`, '', 'غير موجودة');
+  if (!navigator.onLine) return view(`${pagenav('', '')}<div class="empty">${mueed('rest')}<h2>هذه الصفحة تحتاج اتصالًا</h2><p>أنت غير متصل بالإنترنت، وهذه الصفحة لم تُحفظ على جهازك من قبل. الصفحات التي فتحتها سابقًا تعمل دون اتصال.</p><p><button class="btn" onclick="location.reload()">أعد المحاولة</button></p></div>`, '', 'دون اتصال');
+  view(`${pagenav('', '')}<div class="empty">${mueed('think')}<h2>الصفحة غير موجودة</h2><p>ربما تغير الرابط. ارجع إلى <a href="#/">الرئيسة</a>.</p></div>`, '', 'غير موجودة');
 }
 
 /* ---------- الموجّه ---------- */
@@ -707,11 +751,13 @@ function syncThemeBtn() { const b = document.getElementById('themeBtn'); if (!b)
 document.getElementById('themeBtn').onclick = () => { const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; store.set('theme', t); applyTheme(t); };
 // ما دام الطالب لم يختر وضعًا بنفسه، يتبع المعيد إعداد جهازه حتى لو تغيّر أثناء التصفح
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', e => { if (store.get('theme', null) == null) applyTheme(e.matches ? 'dark' : 'light'); });
-syncThemeBtn();
-initShell({ icon, store, applyTheme, view, pagenav });
-const CTX = { sb, currentUser, forumReady, errBtn, UNREV, VER, load, view, pagenav, notFound, icon, iconFor: r => icon(iconName(r)), St, persist, giveXP, toast, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm, sensWarn, store, termCard, mixQ, dirIdx, norm, counters };
-initLearn({ ret, bindDownload, courseHtml, view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, pendingTasks, upgrade: upgradeIcons, counters, viewHome, lessonExtras, errBtn, dayQ: async el => { try { await (await examM()).dailyCard(el); } catch { el?.remove(); } } });
-initLife({ view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
+syncThemeBtn(); bindFind(document.querySelector('.topbar'));
+const foldBtn = document.getElementById('foldBtn'), syncFold = () => { const m = document.documentElement.classList.contains('zmini'); foldBtn.setAttribute('aria-expanded', String(!m)); foldBtn.setAttribute('aria-label', m ? 'توسيع القائمة' : 'طي القائمة'); document.querySelectorAll('.zsn').forEach(a => { m ? a.title = a.textContent.trim() : a.removeAttribute('title'); }); };
+foldBtn.onclick = () => { const m = document.documentElement.classList.toggle('zmini'); try { localStorage.setItem('almueed:fold', m ? '1' : '0'); } catch {} syncFold(); }; syncFold();
+initShell({ ...B, icon, store, applyTheme, view, pagenav });
+const CTX = { ...B, artOf, iconName, sb, currentUser, forumReady, errBtn, UNREV, VER, load, view, pagenav, notFound, icon, iconFor: r => icon(iconName(r)), St, persist, giveXP, toast, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm, sensWarn, store, termCard, mixQ, dirIdx, norm, counters };
+initLearn({ ...B, artOf, iconName, catalog, ret, bindDownload, courseHtml, view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, pendingTasks, upgrade: upgradeIcons, counters, viewHome, lessonExtras, errBtn, dayQ: async el => { try { await (await examM()).dailyCard(el); } catch { el?.remove(); } } });
+initLife({ ...B, view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
 initExport({ load });
 // نرسم الصفحة فورًا، ثم نزامن الحساب في الخلفية ونعيد الرسم إن وصل سجل أحدث
 finishLogin().finally(() => { route(); pullRemote().then(changed => { if (changed) route(); }).catch(() => {}); });

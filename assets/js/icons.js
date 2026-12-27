@@ -1,6 +1,10 @@
 // «المعيد» — منظومة الأيقونات: رسم أصلي على شبكة 24×24، خط 1.75، زوايا مدوّرة، وطبقة ثنائية اللون.
+import { art, iconArt } from './brand.js?v=1798384514';
 // كل أيقونة: طبقة تعبئة شفافة (.d) + خطوط (.s). اللون من متغير --ic في الحاوية.
 const P = {
+  back: '<path class="s" d="M9.500 5.500L16 12l-6.500 6.500"/>',
+  copy: '<path class="d" d="M8 8h11v12H8z"/><path class="s" d="M9.500 8h8A1.500 1.500 0 0 1 19 9.500v9a1.500 1.500 0 0 1-1.500 1.500h-8A1.500 1.500 0 0 1 8 18.500v-9A1.500 1.500 0 0 1 9.500 8zM5 15.500V6a2 2 0 0 1 2-2h8"/>',
+  list: '<path class="s" d="M9 6.500h11M9 12h11M9 17.500h11M4.500 6.500h.01M4.500 12h.01M4.500 17.500h.01"/>',
   network: '<path class="d" d="M12 7.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM5 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM19 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/><path class="s" d="M12 7.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM5 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM19 21a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM12 7.5V12M5 16v-1.5A2.5 2.5 0 0 1 7.5 12h9a2.5 2.5 0 0 1 2.5 2.5V16"/>',
   bookmark: '<path class="d" d="M6.5 3.5h11v17L12 16.5l-5.5 4z"/><path class="s" d="M6.5 3.5h11v17L12 16.5l-5.5 4z"/>',
   curriculum: '<path class="d" d="M3 5.5c3-1.2 6-1.2 9 .8v13c-3-2-6-2-9-.8z"/><path class="s" d="M12 6.3c3-2 6-2 9-.8v13c-3-1.2-6-1.2-9 .8M12 6.3c-3-2-6-2-9-.8v13c3-1.2 6-1.2 9 .8M12 6.3v13"/>',
@@ -63,7 +67,7 @@ const EMO = {
   '⚡': 'circuit', '🔋': 'circuit', '🔊': 'circuit', '📡': 'circuit', '📶': 'circuit', '💻': 'code', '🖥': 'code', '📲': 'code', '🐍': 'code', '🔣': 'code', '🗂': 'code', '🕸': 'code',
   '📐': 'engineering', '📏': 'engineering', '🏗': 'engineering', '🏭': 'engineering', '🪨': 'engineering',
   '🌾': 'earth', '🌿': 'earth', '🍃': 'earth', '🌊': 'earth', '🌫': 'earth', '🛰': 'earth', '🗺': 'earth', '⚖': 'scale', '🕊': 'scale',
-  '💹': 'ledger', '✒': 'pen', '🖼': 'pen', '🔁': 'revision', '🔀': 'revision', '⏸': 'revision', 'abc': 'translator',
+  '💹': 'ledger', '✒': 'pen', '🖼': 'pen', '🔁': 'revision', '🔀': 'explore', '⏸': 'organizer', 'abc': 'translator',
 };
 let sprite = false;
 function ensureSprite() {
@@ -92,6 +96,6 @@ export function upgradeIcons(root = document) {
   root.querySelectorAll('.tile-icon:not([data-ic]), .li-ic:not([data-ic])').forEach(el => {
     const raw = el.textContent.trim().replace(/️/g, '');
     const name = el.dataset.icon || EMO[raw] || EMO[[...raw][0]] || 'curriculum';
-    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); el.innerHTML = icon(name); el.closest('.card')?.classList.add(`tc-${tone(name)}`);
+    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); el.innerHTML = art(iconArt(name)); el.closest('.card')?.classList.add(`tc-${tone(name)}`);
   });
 }

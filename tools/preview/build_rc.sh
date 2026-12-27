@@ -4,7 +4,7 @@
 set -euo pipefail
 BR="${1:-rc/mobile-premium}"
 rm -rf rc && mkdir -p rc
-git archive "$BR" index.html manifest.webmanifest assets/css assets/js assets/fonts assets/img | tar -x -C rc
+git archive "$BR" index.html manifest.webmanifest assets/css assets/js assets/fonts assets/img assets/art | tar -x -C rc
 cd rc
 # البيانات تُقرأ من مجلد الإنتاج، والمعاينة لا تُفهرس ولا تسجّل عامل خدمة
 python3 - <<'PY'

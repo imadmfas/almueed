@@ -5,14 +5,14 @@ export function initShell(ctx) { K = ctx; bindSheet(); bindKeyboard(); bindNetwo
 /* ---------- لوحة «المزيد» السفلية (الهاتف) ---------- */
 // الوجهات الرئيسة في الشريط السفلي؛ هنا الوجهات الثانوية والإعدادات فقط، بلا تكرار.
 const MORE = [['#/common', 'library', 'الكتب'], ['#/exams', 'exam', 'الاختبارات'], ['#/lab', 'flask', 'المختبر'], ['#/universities', 'directory', 'الجامعات'], ['#/map', 'network', 'خريطة المعرفة'], ['#/glossary', 'translator', 'الترجمان'],
-  ['#/forum', 'community', 'المنتدى'], ['#/plan', 'organizer', 'منظِّمي'], ['#/life', 'profile', 'مرحلتي'], ['#/guides', 'guides', 'التعليمات'], ['#/settings', 'menu', 'الإعدادات'], ['#/about', 'quality', 'عن المنصة']];
+  ['#/forum', 'community', 'المنتدى'], ['#/plan', 'organizer', 'منظِّمي'], ['#/life', 'profile', 'مرحلتي'], ['#/guides', 'guides', 'التعليمات'], ['#/services', 'list', 'كل الخدمات'], ['#/settings', 'profile', 'الإعدادات']];
 let lastFocus = null, kbd = false;
 addEventListener('keydown', () => { kbd = true; }, true); addEventListener('pointerdown', () => { kbd = false; }, true);
 function sheetHtml() {
   return `<div class="sheet-back" data-close></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetT">
     <div class="sheet-grab" aria-hidden="true"></div>
-    <div class="sheet-head"><h2 id="sheetT">المزيد</h2><button type="button" class="sheet-x" data-close aria-label="إغلاق">${K.icon('close', 'ic')}</button></div>
+    <div class="sheet-head"><h2 id="sheetT">خدمات المعيد</h2><button type="button" class="sheet-x" data-close aria-label="إغلاق">${K.icon('close', 'ic')}</button></div>
     <nav class="sheet-grid" aria-label="وجهات أخرى">${MORE.map(([h, i, t]) => `<a href="${h}" data-close>${K.icon(i)}<span>${t}</span></a>`).join('')}</nav>
     ${themeControl()}
   </div>`;
@@ -60,8 +60,7 @@ export function closeSheet() {
 function bindSheet() {
   const btn = document.getElementById('menuBtn');
   btn.onclick = () => {
-    if (matchMedia('(max-width: 860px)').matches) return document.documentElement.classList.contains('sheet-open') ? closeSheet() : openSheet();
-    const n = document.getElementById('mainnav'); n.classList.toggle('open'); btn.setAttribute('aria-expanded', n.classList.contains('open'));
+    return document.documentElement.classList.contains('sheet-open') ? closeSheet() : openSheet();
   };
   addEventListener('hashchange', closeSheet);
 }

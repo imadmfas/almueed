@@ -213,7 +213,7 @@ export function careerView(sub) {
   }
   const sc = cvScore(c);
   X.view(`${X.pagenav(back, 'لوحتي')}<h1>المسار المهني</h1>
-  <div class="tabs"><button class="on">الملف المهني والسيرة</button><a class="btn ghost small" href="#/career/interview">التدريب على المقابلة</a></div>
+  <div class="tabs"><button class="on">الملف المهني والسيرة</button><a href="#/career/interview">التدريب على المقابلة</a></div>
   <section class="panel"><h2>جاهزية السيرة</h2>${meter(sc)}
   <form id="cvf">${CVK.map(([k, l]) => `<label class="fld"><b>${l}</b>${['name', 'headline', 'contact'].includes(k) ? `<input name="${k}" value="${esc(c[k] || '')}" maxlength="200">` : `<textarea name="${k}" rows="${k === 'summary' ? 3 : 4}" maxlength="3000" placeholder="${k === 'exp' || k === 'edu' ? 'سطر لكل عنصر: السنوات — الجهة — الدور أو الشهادة' : k === 'skills' ? 'افصل بينها بفاصلة' : ''}">${esc(c[k] || '')}</textarea>`}</label>`).join('')}
   <label class="fld"><b>لغة السيرة</b><select name="lang"><option value="ar">العربية</option><option value="en">English</option></select></label>
