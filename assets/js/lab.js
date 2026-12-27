@@ -163,7 +163,7 @@ function plotSvg(d, rows, small) {
 const LX = () => X.load('data/labs.json');
 export const labsFor = async (cid, li) => (await LX()).labs.filter(l => l.c.some(k => k === cid || k === `${cid}:${li}` || (li == null && k.split(':')[0] === cid)));
 const done = id => (X.St().labs || {})[id];
-export const labCard = l => { const d = done(l.id); return `<a class="card labc f-${l.f}" href="#/lab/${l.id}"><span class="lab-ic">${X.icon('flask')}</span><h3>${esc(l.t)}</h3><p>${esc(l.d)}</p><span class="lab-m"><span>${l.min} دقيقة</span>${l.x3d ? '<span>ثلاثي الأبعاد</span>' : ''}${d ? `<span class="okk">أفضل نتيجة ${d.best}٪</span>` : ''}</span></a>`; };
+export const labCard = l => { const d = done(l.id); return `<a class="card labc f-${l.f}" href="#/lab/${l.id}"><span class="lab-ic">${X.art(X.LAB_ART[l.f])}</span><h3>${esc(l.t)}</h3><p>${esc(l.d)}</p><span class="lab-m"><span>${l.min} دقيقة</span>${l.x3d ? '<span>ثلاثي الأبعاد</span>' : ''}${d ? `<span class="okk">أفضل نتيجة ${d.best}٪</span>` : ''}</span></a>`; };
 export async function labIndex(params) {
   const D = await LX(); let f = params.get('f') || 'all'; const n = Object.keys(X.St().labs || {}).length;
   X.view(`${X.pagenav('#/services', 'الخدمات')}<header class="pg"><h1>مختبر الإنبيق</h1><p>جرّب قبل أن تدخل المختبر: غيّر المتغيرات، وسجّل القراءات، وارسم، واستنتج قيمة مجهولة تتبدل في كل مرة.</p></header>

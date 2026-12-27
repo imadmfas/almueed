@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>المعيد — رفيق الطالب الجامعي</title>
 <meta name="description" content="المعيد: منصة الطالب الجامعي العراقي في كل الاختصاصات: مواد وشروح وبنك أسئلة وترجمان مصطلحات وتعليمات جامعية ومنتدى.">
-<meta name="theme-color" content="#0D1220">
+<meta name="theme-color" content="#0C0C14">
 <link rel="canonical" href="https://almueed.murshiduk.com/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="المعيد"><meta property="og:locale" content="ar_IQ">
 <meta property="og:title" content="المعيد — رفيق الطالب الجامعي"><meta property="og:description" content="منصة مجانية للطالب الجامعي العراقي: شروح المقررات، واختبارات معللة، ومختبر افتراضي، ومفردات من وثائق الجامعات.">
@@ -16,67 +16,51 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="المعيد">
-<script>try{var d=document.documentElement,t=localStorage.getItem("almueed:theme");try{t=JSON.parse(t)}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.dataset.theme=t;if(localStorage.getItem("almueed:calm")==="1")d.classList.add("calm")}catch(e){}
-(function(){var m=/^#\/(course|book)\/([\w-]+)/.exec(location.hash);if(!m)return;["courses/"+m[2],"glossary","structure","quality","labs"].forEach(function(n){var l=document.createElement("link");l.rel="preload";l.as="fetch";l.crossOrigin="anonymous";l.href="data/"+n+".json?v=1798377097";document.head.appendChild(l)})})()</script>
+<script>try{var d=document.documentElement,t=localStorage.getItem("almueed:theme");try{t=JSON.parse(t)}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.dataset.theme=t;if(localStorage.getItem("almueed:calm")==="1")d.classList.add("calm");if(localStorage.getItem("almueed:fold")==="1")d.classList.add("zmini")}catch(e){}
+(function(){var m=/^#\/(course|book)\/([\w-]+)/.exec(location.hash);if(!m)return;["courses/"+m[2],"glossary","structure","quality","labs"].forEach(function(n){var l=document.createElement("link");l.rel="preload";l.as="fetch";l.crossOrigin="anonymous";l.href="data/"+n+".json?v=1798384514";document.head.appendChild(l)})})()</script>
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/plex-ar-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/alexandria-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/app.css?v=1798377097">
-<link rel="modulepreload" href="assets/js/shell.js?v=1798377097"><link rel="modulepreload" href="assets/js/app.js?v=1798377097"><link rel="modulepreload" href="assets/js/learn.js?v=1798377097"><link rel="modulepreload" href="assets/js/export.js?v=1798377097"><link rel="modulepreload" href="assets/js/retrieval.js?v=1798377097"><link rel="modulepreload" href="assets/js/brand.js?v=1798377097"><link rel="modulepreload" href="assets/js/life.js?v=1798377097"><link rel="modulepreload" href="assets/js/forum.js?v=1798377097"><link rel="modulepreload" href="assets/js/icons.js?v=1798377097"><link rel="modulepreload" href="assets/js/visual.js?v=1798377097">
+<link rel="stylesheet" href="assets/css/app.css?v=1798384514">
+<link rel="modulepreload" href="assets/js/shell.js?v=1798384514"><link rel="modulepreload" href="assets/js/app.js?v=1798384514"><link rel="modulepreload" href="assets/js/learn.js?v=1798384514"><link rel="modulepreload" href="assets/js/export.js?v=1798384514"><link rel="modulepreload" href="assets/js/retrieval.js?v=1798384514"><link rel="modulepreload" href="assets/js/brand.js?v=1798384514"><link rel="modulepreload" href="assets/js/life.js?v=1798384514"><link rel="modulepreload" href="assets/js/forum.js?v=1798384514"><link rel="modulepreload" href="assets/js/icons.js?v=1798384514"><link rel="modulepreload" href="assets/js/visual.js?v=1798384514">
 </head>
 <body>
+<a class="skip" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">تجاوز القائمة إلى المحتوى</a>
+<div class="zshell">
+<aside class="zside" id="side"><a class="zbrand" href="#/" aria-label="المعيد، الرئيسة"><img class="a3" src="assets/art/s/m_hello.webp" width="32" height="32" alt="" loading="lazy" decoding="async"><b>المُعيد</b></a>
+<nav id="mainnav" aria-label="الخدمات"><a class="zsn" href="#/" data-r="home"><span class="zsic" data-icon="home"></span><b>الرئيسة</b></a><a class="zsn zask" href="#/ask" data-r="ask"><span class="zsic"><img class="a3" src="assets/art/s/m_think.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>اسأل المعيد</b></a><h2>الدراسة</h2><a class="zsn" href="#/me" data-r="me my start"><span class="zsic"><img class="a3" src="assets/art/s/courses.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>منهجي</b></a><a class="zsn" href="#/common" data-r="common course book"><span class="zsic"><img class="a3" src="assets/art/s/ebook.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>الكتب التفاعلية</b></a><a class="zsn" href="#/plan" data-r="plan"><span class="zsic"><img class="a3" src="assets/art/s/planner.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>منظِّمي</b></a><a class="zsn" href="#/progress" data-r="progress"><span class="zsic"><img class="a3" src="assets/art/s/trophy.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>تقدمي</b></a><h2>الاختبار</h2><a class="zsn" href="#/exams" data-r="exams review"><span class="zsic"><img class="a3" src="assets/art/s/exam.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>الاختبارات</b></a><a class="zsn" href="#/national" data-r="national"><span class="zsic"><img class="a3" src="assets/art/s/national.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>الكفاءة الوطنية</b></a><h2>البحث والتجربة</h2><a class="zsn" href="#/lab" data-r="lab"><span class="zsic"><img class="a3" src="assets/art/s/lab.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>مختبر الإنبيق</b></a><a class="zsn" href="#/project" data-r="project"><span class="zsic"><img class="a3" src="assets/art/s/research.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>مساحة البحث</b></a><a class="zsn" href="#/glossary" data-r="glossary"><span class="zsic"><img class="a3" src="assets/art/s/translator.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>الترجمان</b></a><h2>الدليل</h2><a class="zsn" href="#/universities" data-r="universities u college dept sp syl specialties map"><span class="zsic"><img class="a3" src="assets/art/s/university.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>الجامعات</b></a><a class="zsn" href="#/career" data-r="career"><span class="zsic"><img class="a3" src="assets/art/s/career.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>السيرة الأكاديمية</b></a><a class="zsn" href="#/forum" data-r="forum"><span class="zsic"><img class="a3" src="assets/art/s/forum.webp" width="32" height="32" alt="" loading="lazy" decoding="async"></span><b>المنتدى</b></a><h2>المزيد</h2><a class="zsn" href="#/services" data-r="services tools guides guide postgrad learn-paths explore upload quality about privacy"><span class="zsic" data-icon="list"></span><b>كل الخدمات</b></a></nav>
+<div id="sideX"></div></aside>
+<div class="zbody">
 <header class="topbar">
-  <a class="brand" href="#/">
-    <svg class="mu mu-idle " viewBox="0 0 96 96" aria-hidden="true" focusable="false">
-  <path class="mu-b" d="M42 32h12c18 0 27 9 27 25s-9 25-27 25H42c-3 0-6-.2-8.500-.8L20 90l3.200-13.500C17.500 72 15 65.500 15 57c0-16 9-25 27-25z"/>
-  <rect class="mu-f" x="24" y="42" width="48" height="31" rx="15"/>
-  <g class="mu-e"><ellipse cx="38" cy="56" rx="3.6" ry="4.8"/><ellipse cx="58" cy="56" rx="3.6" ry="4.8"/><path d="M43 65q5 4 10 0" fill="none" stroke-width="2.600" stroke-linecap="round"/></g>
-  <g transform="translate(-1 5) rotate(3 48 30)"><path class="mu-c" d="M14 41C15 30 20 22 29 16 41 8 58 4 73 5c5 .4 8 3.500 8.500 8L83 35C61 26 36 28 14 41z"/><path class="mu-c2" d="M14 41C22 28 38 19 82 17.500L83 35C61 26 36 28 14 41z"/><path class="mu-l" d="M16.500 37.500C27 26 45 18.500 81.500 17.300" fill="none" stroke-width="1.800" stroke-linecap="round"/></g>
-  <g class="mu-p"><path d="M88 46L77 77" stroke-width="4.600" stroke-linecap="round"/><path class="mu-n" d="M78.800 72l-4 11.500 7.600-9.700z"/></g></svg>
-    <span class="brand-name">المُعِيد</span>
-  </a>
-  <nav class="mainnav" id="mainnav" aria-label="الأقسام">
-    <a href="#/" data-nav="home">الرئيسة</a>
-    <a href="#/me" data-nav="me">منهجي</a>
-    <a href="#/ask" data-nav="ask">اسأل المعيد</a>
-    <a href="#/common" data-nav="common">الكتب</a>
-    <a href="#/exams" data-nav="exams">الاختبارات</a>
-    <a href="#/progress" data-nav="progress">تقدمي</a>
-  </nav>
-  <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي" data-icon="theme"></button>
-  <a class="set-btn" href="#/settings" aria-label="الإعدادات والملف الدراسي"><span data-icon="profile"></span></a>
-  <button class="menu-btn" id="menuBtn" aria-label="كل الخدمات" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 15h11"/></svg></button>
+  <a class="brand" href="#/"><span class="brand-name">المُعيد</span></a>
+  <button class="zib zfold" id="foldBtn" type="button" aria-controls="side" aria-expanded="true" aria-label="طي القائمة"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round" d="M4 5h16v14H4zM15 5v14"/></svg></button>
+  <div class="zhi" id="zhi"><small></small><b>أهلًا بك</b></div>
+  <form class="find ztf" role="search" data-find><input name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="ابحث عن محاضرة أو مقرر أو جامعة" aria-label="ابحث في المعيد"><button aria-label="بحث"><span data-icon="search"></span></button><div class="sugg" hidden></div></form>
+  <a class="zib zmob" href="#/search" aria-label="بحث"><span data-icon="search"></span></a>
+  <button class="zib theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي" data-icon="theme"></button>
+  <a class="zib set-btn" href="#/settings" aria-label="الإعدادات والملف الدراسي"><span data-icon="profile"></span></a>
+  <button class="zib menu-btn" id="menuBtn" aria-label="كل الخدمات" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 15h11"/></svg></button>
+  <a class="zwho" id="zwho" href="#/progress" hidden></a>
 </header>
-
 <div class="topbusy" aria-hidden="true"></div>
-<main id="app" tabindex="-1"><section class="hello" id="hello0"><div class="hi"><svg class="mu mu-idle " viewBox="0 0 96 96" aria-hidden="true" focusable="false">
-  <path class="mu-b" d="M42 32h12c18 0 27 9 27 25s-9 25-27 25H42c-3 0-6-.2-8.500-.8L20 90l3.200-13.500C17.500 72 15 65.500 15 57c0-16 9-25 27-25z"/>
-  <rect class="mu-f" x="24" y="42" width="48" height="31" rx="15"/>
-  <g class="mu-e"><ellipse cx="38" cy="56" rx="3.6" ry="4.8"/><ellipse cx="58" cy="56" rx="3.6" ry="4.8"/><path d="M43 65q5 4 10 0" fill="none" stroke-width="2.600" stroke-linecap="round"/></g>
-  <g transform="translate(-1 5) rotate(3 48 30)"><path class="mu-c" d="M14 41C15 30 20 22 29 16 41 8 58 4 73 5c5 .4 8 3.500 8.500 8L83 35C61 26 36 28 14 41z"/><path class="mu-c2" d="M14 41C22 28 38 19 82 17.500L83 35C61 26 36 28 14 41z"/><path class="mu-l" d="M16.500 37.500C27 26 45 18.500 81.500 17.300" fill="none" stroke-width="1.800" stroke-linecap="round"/></g>
-  <g class="mu-p"><path d="M88 46L77 77" stroke-width="4.600" stroke-linecap="round"/><path class="mu-n" d="M78.800 72l-4 11.500 7.600-9.700z"/></g></svg><div><p id="hiT">أهلًا بك في المُعيد</p><h1>ماذا ستتعلم اليوم؟</h1></div></div><form class="find" role="search" data-find><input name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="ابحث عن محاضرة أو تخصص…" aria-label="ابحث في المعيد"><button aria-label="بحث"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"/></svg></button><div class="sugg" hidden></div></form><div class="tryq" id="tryq"></div></section><div class="homew" aria-busy="true"><div class="bento"><section class="focus b-hero" aria-labelledby="fT"><div class="f-x"><p class="f-k">مساحتك الدراسية</p><h2 id="fT" dir="auto">ابدأ رحلتك الجامعية</h2><p class="f-d">اختر قسمك، فتظهر مقرراتك ومفرداتها الرسمية</p><div class="f-cta"><a class="btn" href="#/start">اختر قسمك</a><a class="btn ghost" href="#/life">لست طالبًا</a></div></div><div class="f-art" aria-hidden="true"><svg class="mw" viewBox="0 0 108 104" aria-hidden="true" focusable="false"><path class="mw-s" d="M8 84h92v12H8z"/><path class="mw-s" d="M0 96h108v8H0z"/><path class="mw-b" d="M14 78L22 64H86L94 78z"/><path class="mw-r" d="M94 78L14 71"/><path class="mw-b" d="M22 62L30 49H78L86 62z"/><path class="mw-r" d="M86 62L22 55"/><path class="mw-b" d="M30 47L37 35H71L78 47z"/><path class="mw-r" d="M78 47L30 40"/><path class="mw-b" d="M37 33L43 22H65L71 33z"/><path class="mw-r" d="M71 33L37 26"/><path class="mw-b" d="M43 20L46 11H62L65 20z"/><path class="mw-r" d="M65 20L43 13"/><path class="mw-s" d="M49 1h10v9H49z"/></svg></div></section><div class="skel sk-d b-day"></div></div></div></main>
-<script>try{if(/"profile":\{|"life":"/.test(localStorage.getItem('almueed:learn')||''))document.querySelector('.bento .focus').outerHTML='<div class="skel sk-f b-hero"></div>'}catch(e){}if(!/^#?\/?$/.test(location.hash)){document.getElementById('app').innerHTML='<div class="app-loading" aria-busy="true" aria-label="جارٍ التحميل"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>'}</script>
-<nav class="bottomnav" aria-label="التنقل الرئيس">
-  <a href="#/" data-nav="home"><span data-icon="home"></span>الرئيسة</a>
-  <a href="#/me" data-nav="me"><span data-icon="curriculum"></span>منهجي</a>
-  <a href="#/ask" data-nav="ask" class="bn-ai"><span class="bn-orb"><svg class="mu mu-idle " viewBox="0 0 96 96" aria-hidden="true" focusable="false">
-  <path class="mu-b" d="M42 32h12c18 0 27 9 27 25s-9 25-27 25H42c-3 0-6-.2-8.500-.8L20 90l3.200-13.500C17.500 72 15 65.500 15 57c0-16 9-25 27-25z"/>
-  <rect class="mu-f" x="24" y="42" width="48" height="31" rx="15"/>
-  <g class="mu-e"><ellipse cx="38" cy="56" rx="3.6" ry="4.8"/><ellipse cx="58" cy="56" rx="3.6" ry="4.8"/><path d="M43 65q5 4 10 0" fill="none" stroke-width="2.600" stroke-linecap="round"/></g>
-  <g transform="translate(-1 5) rotate(3 48 30)"><path class="mu-c" d="M14 41C15 30 20 22 29 16 41 8 58 4 73 5c5 .4 8 3.500 8.500 8L83 35C61 26 36 28 14 41z"/><path class="mu-c2" d="M14 41C22 28 38 19 82 17.500L83 35C61 26 36 28 14 41z"/><path class="mu-l" d="M16.500 37.500C27 26 45 18.500 81.500 17.300" fill="none" stroke-width="1.800" stroke-linecap="round"/></g>
-  <g class="mu-p"><path d="M88 46L77 77" stroke-width="4.600" stroke-linecap="round"/><path class="mu-n" d="M78.800 72l-4 11.500 7.600-9.700z"/></g></svg></span>المعيد</a>
-  <a href="#/progress" data-nav="progress"><span data-icon="progress"></span>تقدمي</a>
-  <a href="#/services" data-nav="services"><span data-icon="menu"></span>الخدمات</a>
-</nav>
-
+<main id="app" tabindex="-1"><div class="zg"><section class="zhero" aria-labelledby="fT"><div class="zht"><small class="zkk">مساحتك الدراسية</small><h1 id="fT">ابدأ رحلتك الجامعية</h1><p class="zd" dir="rtl">اختر قسمك، فتظهر مقرراتك ومفرداتها الرسمية</p><div class="zha"><a class="btn" href="#/start">اختر قسمك</a><a class="zgh" href="#/life">لست طالبًا</a></div></div><picture><source media="(max-width:860px)" srcset="assets/art/m_hello.webp"><img class="a3 zhart" src="assets/art/hero.webp" width="952" height="794" alt="المعيد بسدارته أمام المئذنة الملوية" fetchpriority="high"></picture></section><div class="skel zsk2"></div></div></main>
+<script>try{if(/"profile":\{|"life":"/.test(localStorage.getItem('almueed:learn')||''))document.querySelector('.zg').innerHTML='<div class="skel zsk1"></div><div class="skel zsk2"></div>'}catch(e){}if(!/^#?\/?$/.test(location.hash)){document.getElementById('app').innerHTML='<div class="app-loading" aria-busy="true" aria-label="جارٍ التحميل"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>'}</script>
 <footer class="footer">
   <div>«المعيد» — منصة الطالب الجامعي، من مشاريع الأستاذ الدكتور عماد محمد فرحان.</div>
   <div class="footer-links"><a href="#/about">عن المنصة</a> <a href="#/privacy">الخصوصية وشروط الاستخدام</a> <button type="button" class="calmbtn" id="calmBtn" aria-pressed="false">إيقاف الحركة الزخرفية</button></div>
 </footer>
+</div></div>
+<nav class="bottomnav" aria-label="التنقل الرئيس">
+  <a href="#/" data-nav="home"><span data-icon="home"></span>الرئيسة</a>
+  <a href="#/me" data-nav="me"><span data-icon="curriculum"></span>منهجي</a>
+  <a href="#/ask" data-nav="ask" class="bn-ai" aria-label="اسأل المعيد"><span class="bn-orb"><img class="a3" src="assets/art/m_hello.webp" width="74" height="96" alt="" decoding="async" fetchpriority="low"></span><i>المعيد</i></a>
+  <a href="#/progress" data-nav="progress"><span data-icon="progress"></span>تقدمي</a>
+  <a href="#/services" data-nav="services"><span data-icon="menu"></span>الخدمات</a>
+</nav>
 
-<script src="assets/js/config.js?v=1798377097"></script>
-<script type="module" src="assets/js/app.js?v=1798377097"></script>
+<script src="assets/js/config.js?v=1798384514"></script>
+<script type="module" src="assets/js/app.js?v=1798384514"></script>
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
 </body>
 </html>

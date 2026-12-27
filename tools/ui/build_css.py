@@ -7,7 +7,7 @@
 import re, glob, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
-ORDER = ['fonts', 'style', 'design', 'v3', 'v4']
+ORDER = ['fonts', 'style', 'design', 'v3', 'v4', 'v5']
 js = '\n'.join(Path(f).read_text(encoding='utf8') for f in glob.glob(str(R/'assets/js/**/*.js'), recursive=True))
 js += (R/'tools/ui/shell.html').read_text(encoding='utf8')
 used = set(re.findall(r'[A-Za-z_][\w-]*', js))

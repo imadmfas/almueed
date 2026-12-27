@@ -37,7 +37,7 @@ async function daily() {
 
 async function hub() {
   const S = X.St(), C = await CAT(), mine = await myIds(); const miss = Object.keys(S.miss || {}).length; const log = (S.examLog || []).slice(-6).reverse(); const tot = C.courses.reduce((n, c) => n + c.n, 0);
-  const T = (h, i, t, d, c = '') => `<a class="card xt ${c}" href="${h}"><span class="x-ic">${X.icon(i)}</span><h3>${t}</h3><p>${d}</p></a>`;
+  const T = (h, i, t, d, c = '') => `<a class="card xt ${c}" href="${h}"><span class="x-ic">${X.art(X.iconArt(i))}</span><h3>${t}</h3><p>${d}</p></a>`;
   X.view(`${X.pagenav('', '')}<header class="pg"><h1>مركز الاختبارات</h1><p>${tot.toLocaleString('en')} سؤال في ${C.courses.length} مقررًا، ومسائل عددية تتجدد أرقامها.</p></header>
   <div class="grid xgrid">${T('#/exams/daily', 'spark', 'تحدي اليوم', S.daily?.d === today() ? `أنجزته: ${S.daily.r} من 3` : 'ثلاثة أسئلة، أقل من دقيقتين', 'x-hot')}
   ${T(`#/exams/setup${mine.length ? `?c=${mine[0]}` : ''}`, 'exam', 'امتحان محاكٍ', 'بتوقيت، ولا تظهر الإجابة حتى التسليم')}

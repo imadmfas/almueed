@@ -26,9 +26,11 @@
 
 ## الواجهة الثالثة (24 كانون الأول 2026)
 
-- **الواجهة الرابعة (27 كانون الأول 2026) تحل محل قواعد المظهر السابقة.** الأنماط في `assets/css/src/` بالترتيب: fonts ثم style ثم design ثم v3 ثم v4، والتعديل الجديد في `v4.css`. يجمعها `python3 tools/ui/build_css.py` في `assets/css/app.css` ويحذف غير المستعمل؛ لا يُعدَّل `app.css` يدويًّا، و`tools/check.py` يرفضه إذا تقادم.
+- **الواجهة الخامسة (27 كانون الأول 2026) تحل محل قواعد المظهر السابقة.** الأنماط في `assets/css/src/` بالترتيب: fonts ثم style ثم design ثم v3 ثم v4 ثم v5، والتعديل الجديد في `v5.css` وأصنافه تبدأ بالحرف z. يجمعها `python3 tools/ui/build_css.py` في `assets/css/app.css` ويحذف غير المستعمل؛ لا يُعدَّل `app.css` يدويًّا، و`tools/check.py` يرفضه إذا تقادم. الصنف المركَّب وقت التشغيل يُكتب بصيغة `اسم-${…}` حتى لا يحذفه الجامع.
+- **المجسمات** في `assets/art/` (وصغيرتها في `s/`) مبنية بـ Blender: `python3 tools/art3d/build.py <مجلد> 520 80 [أسماء]` ثم `python3 tools/art3d/pack.py <مجلد>`، وهو يكتب أبعادها في `brand.js`. المجلد يجب أن يضم كل الصور قبل pack. تحتاج حزمة bpy وخطوط Alexandria وAmiri بصيغة ttf في `/tmp` (`la.ttf` و`ar.ttf` و`am.ttf`).
 - `index.html` يُولَّد من `tools/ui/shell.html` بالأمر `node tools/ui/build_shell.mjs`، ويأخذ رقم الإصدار من `app.js`. الترتيب عند كل تعديل: `sed` على `tools/ui/shell.html assets/js/app.js assets/js/icons.js assets/js/visual.js`، ثم build_css، ثم build_shell. اختلاف الإصدار بين `index.html` و`app.js` يحمّل الوحدات مرتين.
-- `assets/js/brand.js`: شخصية المعيد (`mueed`)، ومئذنة التقدم (`malwiya`)، وأغلفة الكتب (`coverNo`)، والمستوى المحسوب من نقاط الخبرة (`level`). ألوان المجموعات: الدراسة نيلي، والاختبار ذهبي، والبحث والتجربة فيروزي، والدليل بنفسجي. الأرقام غربية في كل الواجهة.
+- `assets/js/brand.js`: المجسمات (`art` و`iconArt` و`nameArt`)، والشخصية (`mueed`)، وأغلفة المقررات (`cover`)، والمخططات (`ring` و`area` و`dots` و`heat` و`stars` و`medal`)، وبطاقة الرئيسة (`hero`). رؤوس الصفحات تُركَّب آليًّا في `head5` من `app.js` بحسب المسار. الأرقام غربية في كل الواجهة.
+- لا تُعرض ساعات دراسة لأنها لا تُسجَّل؛ المخططات من تواريخ إنجاز المفردات (`topics[].done`). الطالب الذي لا نشاط له لا تظهر له مؤشرات.
 - الحركة transform وopacity وحدهما، وتتوقف مع «تقليل الحركة» في الجهاز ومع خيار الإعدادات.
 - وحدات تُحمَّل عند الحاجة من `app.js` بالدالة `mod()` وتأخذ سياقها من `CTX`: `lab.js` و`book.js` و`exams.js` و`map.js` و`national.js`.
 - مختبر الإنبيق: التجارب في `assets/js/lab.js`، وفهرسها وربطها بالمحاضرات («مقرر:رقم المحاضرة») في `data/labs.json`. المجهر الثلاثي الأبعاد نسخة من مستودع imadlab في `assets/lab3d/`.

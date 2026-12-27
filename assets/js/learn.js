@@ -137,7 +137,7 @@ function courseProgress(c) {
   const ts = topicsOf(c); const done = ts.filter(w => S.topics[w.id]?.done).length;
   return { done, total: ts.length, pct: ts.length ? Math.round(done * 100 / ts.length) : 0 };
 }
-const ring = (pct, size = 54) => `<span class="ring" style="--p:${pct};width:${size}px;height:${size}px"><b>${pct}٪</b></span>`;
+const ring = (pct, size = 54) => X.ring(pct, size);
 const bar = pct => `<div class="pbar"><span style="width:${pct}%"></span></div>`;
 const labelOfficial = `<span class="src official">رسمي — من وثيقة الجامعة</span>`;
 const labelGen = `<span class="src gen">شرح تعليمي من إعداد المعيد — غير رسمي</span>`;
@@ -263,7 +263,7 @@ export async function dashboardView() {
     <div class="dh-t"><p class="meta">منهجي</p><h1>${esc(p.department)}</h1>
     <p>${esc(p.university)}، ${esc(p.college)}<br>${stageLabel(p.stage)}، ${p.period === '*' ? 'كل فصول المرحلة' : periodLabel(p.period, p.system)}${p.year ? `<br><small>منهج <bdi class="ltr">${esc(p.year)}</bdi>${p.system ? `، ${SYS[p.system] || esc(p.system)}` : ''}</small>` : ''}</p>
     <div class="dh-a"><a class="btn ghost small" href="#/start?reset=1">غيّر القسم أو المرحلة</a></div></div>
-    <div class="f-art">${X.malwiya(gt ? gp : null)}${gt ? `<b>${gp}٪</b>` : ''}</div>
+    <div class="f-art">${X.art('courses', '', { lazy: false })}${gt ? X.ring(gp, 72, 8) : ''}</div>
     <div class="dash-stats"><div><b>${nf(lv.n)}</b><small>المستوى</small></div><div><b>${nf(S.xp)}</b><small>نقطة خبرة</small></div><div><b>${nf(stk)}</b><small>أيام متتالية</small></div><div><b>${nf(S.ach.length)}</b><small>من ${ACH.length} إنجازات</small></div></div>
   </section>
   <nav class="hscroll" aria-label="روابط منهجي"><a href="#/plan">${X.icon('organizer')}منظِّمي</a><a href="#/progress">${X.icon('progress')}تقدمي</a>${S.life === 'final' ? `<a href="#/project">${X.icon('research')}بحث التخرج</a>` : ''}<a href="#/life">${X.icon('life')}مرحلتي</a>${cs.some(c => c.lessons) && 'serviceWorker' in navigator ? `<button type="button" id="offl">${X.icon('library')}احفظ الشروح للعمل دون اتصال</button>` : ''}</nav>`;
@@ -303,7 +303,7 @@ export async function dashboardView() {
       <div class="panel"><h3>واجبات ومهام</h3>${tk.length ? `<ul class="mini">${tk.map(t => `<li><b>${esc(t.t)}</b><small>${t.due ? (t.due < today() ? 'متأخرة · ' : '') + esc(t.due) : 'دون موعد'}${t.c ? ' · ' + esc(t.c) : ''}</small></li>`).join('')}</ul>` : '<p class="meta">لا مهام قائمة. <a href="#/plan">أضف مهمة</a>.</p>'}</div></div>`; })()}
   </section>
   <section class="section"><div class="section-head"><h2>مقرراتي</h2><span class="meta">${cs.length} مقررات رسمية، ${lessonsN} منها مشروح</span></div>
-  <div class="grid cgrid">${cs.map(c => { const g = courseProgress(c); return `<a class="card ccard" href="#/my/c/${p.prog}/${c.oid}">${ring(g.pct, 58)}<div><h3>${esc(c.name)}</h3><p class="meta">${c.nameEn ? `<bdi class="ltr">${esc(c.nameEn)}</bdi><br>` : ''}${g.done} من ${g.total} مفردة${c.lessons ? '' : ' <span class="pill muted">مفردات بلا شرح</span>'}</p></div></a>`; }).join('')}</div></section>
+  <div class="zcar all">${cs.map(c => crs(c, p.prog)).join('')}</div></section>
 
   <div class="dash-grid">
   <section class="panel"><h2 class="hic" data-hicon="paths">خطتي لهذا الأسبوع</h2>
@@ -375,9 +375,9 @@ export async function courseEnv(pid, oid, tab = 'topics') {
   const byWeek = new Map(); c.weeks.forEach(w => { const k = w.w || '—'; if (!byWeek.has(k)) byWeek.set(k, []); byWeek.get(k).push(w); });
   const tabs = [['topics', 'المفردات والتعلم'], ['info', 'عن المقرر'], ['terms', 'مصطلحات المقرر'], ...(c.lessons ? [['exam', 'امتحان تجريبي']] : []), ['forum', 'اسأل عن المقرر']];
   X.view(`${X.pagenav('#/me', 'منهجي')}
-  <section class="course-head">${ring(g.pct, 72)}<div><p class="meta">${esc(P.university)} · ${esc(P.department)} · ${stageLabel(c.stage)} · ${periodLabel(c.semester, c.system)}</p>
+  <section class="course-head">${ring(g.pct, 72)}<div class="ch-x"><p class="meta">${esc(P.university)} · ${esc(P.department)} · ${stageLabel(c.stage)} · ${periodLabel(c.semester, c.system)}</p>
   <h1>${esc(c.name)}</h1>${c.nameEn ? `<p class="meta"><bdi class="ltr">${esc(c.nameEn)}</bdi>${c.code ? ` · <bdi class="ltr">${esc(c.code)}</bdi>` : ''}</p>` : ''}
-  <p>${g.done} من ${g.total} مفردة · ${c.lessons ? 'له شرح من إعداد المعيد' : c.noex ? 'مفردات رسمية فقط، ولا يقدّم المعيد شرحًا لهذا المقرر' : 'مفردات رسمية فقط، والشرح لم يُكتب بعد'}</p><div class="dlbar" id="cdl"></div></div></section>
+  <p>${g.done} من ${g.total} مفردة · ${c.lessons ? 'له شرح من إعداد المعيد' : c.noex ? 'مفردات رسمية فقط، ولا يقدّم المعيد شرحًا لهذا المقرر' : 'مفردات رسمية فقط، والشرح لم يُكتب بعد'}</p><div class="dlbar" id="cdl"></div></div>${X.art(covOf(c), '', { lazy: false })}</section>
   <div class="tabs">${tabs.map(([k, l]) => `<button class="${k === tab ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div><div id="cb"></div>`, 'me', c.name);
   const body = document.getElementById('cb');
   X.bindDownload(document.getElementById('cdl'), { build: () => X.courseHtml(P, c), name: `${c.name} - ${P.department}`, offline: () => [`data/syllabi/${P.id}.json`, ...(c.lessons || []).map(l => `data/courses/${l.id}.json`), 'data/glossary.json'] });
@@ -639,12 +639,12 @@ export async function progressView() {
   const avg = attempted ? Math.round(all.filter(t => t.att).reduce((n, t) => n + t.best, 0) / attempted) : null;
   const days = new Set(all.flatMap(t => [t.seen, t.done].filter(Boolean)));
   X.view(`${X.pagenav('#/me', 'منهجي')}<h1>تقدمي</h1>
-  <section class="lvl"><div class="lv-n"><small>المستوى</small><b>${nf(X.level(S.xp).n)}</b></div><div class="lv-b"><p>الخبرة: <b>${nf(S.xp)}</b></p><div class="cbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${X.level(S.xp).pct}" aria-label="التقدم إلى المستوى التالي"><u style="width:${X.level(S.xp).pct}%"></u></div><small>بقي ${nf(X.level(S.xp).need - X.level(S.xp).have)} نقطة إلى المستوى ${nf(X.level(S.xp).n + 1)}</small></div></section>
-  <div class="stats4"><div class="n3"><b>${nf(done)}</b><small>مفردة مدروسة</small></div><div class="n4"><b>${nf(mastered)}</b><small>مفردة متقنة</small></div><div class="n1"><b>${nf(S.streak.n)}</b><small>أيام متتالية</small></div><div class="n2"><b>${nf(days.size)}</b><small>يوم تعلّم</small></div></div>
+  <section class="lvl">${X.art('gem')}<div class="lv-n"><small>المستوى</small><b>${nf(X.level(S.xp).n)}</b></div><div class="lv-b"><p>الخبرة: <b>${nf(S.xp)}</b></p><div class="cbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${X.level(S.xp).pct}" aria-label="التقدم إلى المستوى التالي"><u style="width:${X.level(S.xp).pct}%"></u></div><small>بقي ${nf(X.level(S.xp).need - X.level(S.xp).have)} نقطة إلى المستوى ${nf(X.level(S.xp).n + 1)}</small></div></section>
+  ${done ? `<div class="ztwo"><section class="zcd zact"><div class="zch"><h2>نشاطك في أسبوعين</h2><small>المفردات المنجزة يوميًّا</small></div>${X.area([...Array(14)].map((_, i) => perDay()(13 - i)))}</section><section class="zcd"><div class="zch"><h2>أيام التعلم</h2><small>آخر 12 أسبوعًا</small></div>${X.heat(perDay())}<p class="zmt">اللون الأغمق يعني مفردات أكثر في اليوم.</p></section></div>` : ''}<div class="stats4"><div class="n3"><b>${nf(done)}</b><small>مفردة مدروسة</small></div><div class="n4"><b>${nf(mastered)}</b><small>مفردة متقنة</small></div><div class="n1"><b>${nf(S.streak.n)}</b><small>أيام متتالية</small></div><div class="n2"><b>${nf(days.size)}</b><small>يوم تعلّم</small></div></div>
   <div class="row-links"><a class="btn small" href="#/review">مراجعة أخطائي (${nf(Object.keys(S.miss || {}).length)})</a><a class="btn ghost small" href="#/exams">اختبر نفسك</a></div>
   ${avg != null ? `<p class="meta">متوسط أفضل نتائجك في ${attempted} مفردة مختبرة: ${avg}٪. هذه المؤشرات تقيس ما أنجزته في المعيد فقط.</p>` : ''}
   ${p && cs.length ? `<section class="section"><h2 class="hic" data-hicon="curriculum">مقرراتي</h2>${cs.map(c => { const g = courseProgress(c); const ms = topicsOf(c).filter(w => (S.topics[w.id]?.best || 0) >= 80).length; return `<a class="prow" href="#/my/c/${p.prog}/${c.oid}"><span>${esc(c.name)}</span>${bar(g.pct)}<small>${g.done}/${g.total} مدروسة · ${ms} متقنة</small></a>`; }).join('')}</section>` : ''}
-  <section class="section"><div class="section-head"><h2>إنجازاتي</h2><span class="meta">${nf(S.ach.length)} من ${nf(ACH.length)}</span></div><div class="achs">${ACH.map(([id, n, d]) => { const g = S.ach.includes(id); return `<div class="ach ${g ? 'got' : ''}"><span class="ach-m">${X.icon(g ? 'achievements' : 'shield')}</span><b>${n}</b><small>${d}</small>${g ? '' : '<em>لم يتحقق بعد</em>'}</div>`; }).join('')}</div></section>
+  <section class="section"><div class="section-head"><h2>إنجازاتي</h2><span class="meta">${nf(S.ach.length)} من ${nf(ACH.length)}</span></div><div class="achs">${ACH.map(([id, n, d]) => { const g = S.ach.includes(id); return `<div class="ach ${g ? 'got' : ''}">${X.medal(g)}<b>${n}</b><small>${d}</small>${g ? '' : '<em>لم يتحقق بعد</em>'}</div>`; }).join('')}</div></section>
   <p class="meta">${forumReady ? 'تقدمك محفوظ في هذا المتصفح، ويُزامَن مع حسابك إذا سجلت الدخول من المنتدى فتجده على أي جهاز.' : 'تقدمك محفوظ في هذا المتصفح.'}</p>
   <section class="panel"><h2 class="hic" data-hicon="profile">بياناتي</h2><p class="meta">سجل تعلمك ملكك: صدّره ملفًّا، أو استورده على جهاز آخر، أو امسحه.</p>
   <div class="row-links"><button class="btn ghost small" id="exp">تصدير سجلي (JSON)</button><label class="btn ghost small">استيراد سجل<input type="file" id="imp" accept="application/json" hidden></label>
@@ -746,102 +746,104 @@ export async function reviewView() {
 }
 
 /* ---------------- الخدمات المساندة ---------------- */
-export function servicesView() {
-  // الخدمات الرئيسة تأخذ بطاقات أكبر، والأدلة والأدوات بطاقات مدمجة تحتها
-  const major = [['#/common', 'library', 'الكتب التفاعلية', 'شروح المقررات بأسئلة وملاحظات وعلامات'], ['#/exams', 'exam', 'مركز الاختبارات', 'امتحانات بتوقيت ومسائل وتحديات'], ['#/lab', 'flask', 'مختبر الإنبيق', 'تجارب تفاعلية تستنتج فيها قيمة مجهولة'], ['#/project', 'research', 'مساحة البحث', 'بحث التخرج والرسالة والمصادر وتوثيقها'], ['#/national', 'national', 'الامتحان الوطني للكفاءة', 'الحاسوب والعربية والإنكليزية'], ['#/plan', 'organizer', 'منظِّمي الأكاديمي', 'جدول المحاضرات والواجبات والأهداف']];
-  const minor = [['#/glossary', 'translator', 'الترجمان', 'المصطلحات ونطقها ومعانيها'], ['#/postgrad', 'postgrad', 'الدراسات العليا', 'خطة الاستعداد والتعليمات'], ['#/career', 'career', 'المسار المهني', 'الملف والسيرة والمقابلة'], ['#/universities', 'directory', 'دليل الجامعات', 'الجامعات والكليات والأقسام'], ['#/map', 'network', 'خريطة المعرفة', 'المؤسسات وتغطية مناهجها'], ['#/specialties', 'specialties', 'التخصصات', 'وأماكن تدريسها'], ['#/guides', 'guides', 'التعليمات الجامعية', 'المعدل والغياب والدور الثاني'], ['#/tools', 'calculator', 'الحاسبات', 'المعدل الموزون ونسبة الغياب'], ['#/forum', 'community', 'المنتدى', 'اسأل الزملاء والأساتذة'], ['#/review', 'revision', 'مراجعة أخطائي', 'الأسئلة التي أخطأت فيها'], ['#/progress', 'progress', 'تقدمي', 'النقاط والإنجازات وبياناتي'], ['#/explore', 'explore', 'استكشف اهتماماتك', 'للمقبلين على الجامعة'], ['#/learn-paths', 'paths', 'التعلم المستمر', 'مسارات من مقررات المعيد'], ['#/upload', 'upload', 'أرسل وثيقة', 'مفردات قسمك أو ملزمة'], ['#/life', 'life', 'مرحلتي', 'غيّر مرحلتك الأكاديمية أو المهنية'], ['#/quality', 'quality', 'الجودة والمزامنة', 'التغطية الحقيقية وسجل المزامنة'], ['#/settings', 'theme', 'الإعدادات', 'المظهر والحركة والملف الدراسي'], ['#/about', 'shield', 'عن المنصة', 'والخصوصية وشروط الاستخدام']];
-  const by = Object.fromEntries([...major, ...minor].map(x => [x[0], x])); const G = [['الدراسة', 'study', ['#/common', '#/glossary', '#/learn-paths', '#/progress', '#/plan']], ['الاختبار', 'test', ['#/exams', '#/national', '#/review', '#/tools']], ['البحث والتجربة', 'lab', ['#/lab', '#/project', '#/postgrad', '#/career']], ['الدليل والتواصل', 'guide', ['#/universities', '#/specialties', '#/map', '#/guides', '#/forum', '#/explore', '#/upload']]];
-  const lead = ([h, i, t, d]) => `<a class="tile lead" href="${h}"><span class="t-ic">${X.icon(i)}</span><b>${t}</b><small>${d}</small></a>`, row = ([h, i, t, d]) => `<a class="srow" href="${h}">${X.icon(i)}<span><b>${t}</b><small>${d}</small></span></a>`;
-  X.view(`${X.pagenav('', '')}<header class="pg"><h1>الخدمات</h1></header>
-  <a class="tile ask" href="#/ask">${X.mueed('happy')}<span class="w-t"><b>اسأل المعيد</b><small>يبحث في الشروح ويذكر لك المصدر</small></span></a>
-  <div class="svcs">${G.map(([t, k, hs]) => `<section class="svcg k-${k}"><h2>${t}</h2>${lead(by[hs[0]])}<div class="srows">${hs.slice(1).map(h => row(by[h])).join('')}</div></section>`).join('')}</div>
-  <nav class="hscroll" aria-label="المنصة">${['#/life', '#/settings', '#/quality', '#/about'].map(h => `<a href="${h}">${X.icon(by[h][1])}${by[h][2]}</a>`).join('')}</nav>`, 'services', 'الخدمات');
+// كل خدمات المنصة: [الرابط، المجسم، اللون، الاسم، الوصف]
+const SV = {
+  cur: ['#/me', 'courses', 'v', 'منهجي', 'المفردات الرسمية لقسمك'], book: ['#/common', 'ebook', 'v', 'الكتب التفاعلية', 'شرح وأسئلة وملاحظات'], plan: ['#/plan', 'planner', 'p', 'منظِّمي', 'الجدول والواجبات والأهداف'], prog: ['#/progress', 'trophy', 'g', 'تقدمي', 'النقاط والإنجازات وبياناتي'], glo: ['#/glossary', 'translator', 's', 'الترجمان', 'المصطلح ونطقه ومعناه'], pth: ['#/learn-paths', 'gem', 'v', 'التعلم المستمر', 'مسارات من الشروح'],
+  exam: ['#/exams', 'exam', 'p', 'مركز الاختبارات', 'امتحانات بتوقيت، ومسائل عددية، وتحدٍّ مع زميل'], nat: ['#/national', 'national', 'o', 'الكفاءة الوطنية', 'الحاسوب واللغتان'], rev: ['#/review', 'review', 'p', 'مراجعة أخطائي', 'الأسئلة التي أخطأت فيها'], tool: ['#/tools', 'calc', 's', 'الحاسبات', 'المعدل الموزون ونسبة الغياب'],
+  lab: ['#/lab', 'lab', 't', 'مختبر الإنبيق', 'تجارب بقيم مجهولة تستنتجها'], res: ['#/project', 'research', 't', 'مساحة البحث', 'الخطة والمصادر والمواعيد'], pg: ['#/postgrad', 'cap', 'v', 'الدراسات العليا', 'خطة الاستعداد والتعليمات'], cv: ['#/career', 'career', 'o', 'السيرة الأكاديمية', 'ملف قابل للتصدير'], intv: ['#/career/interview', 'mic', 's', 'المقابلة', 'أسئلة بمؤقت'],
+  uni: ['#/universities', 'university', 'g', 'الجامعات', 'الكليات والأقسام ومناهجها'], spc: ['#/specialties', 'compass', 's', 'التخصصات', 'وأماكن تدريسها'], map: ['#/map', 'globe', 's', 'خريطة المعرفة', 'المؤسسات وتغطية مناهجها'], gui: ['#/guides', 'guides', 'g', 'التعليمات الجامعية', 'المعدل والغياب والدور الثاني'], frm: ['#/forum', 'forum', 'v', 'المنتدى', 'اسأل الزملاء والأساتذة'], exp: ['#/explore', 'compass', 't', 'اكتشف ميولك', 'والتخصصات القريبة منها'], up: ['#/upload', 'upload', 'o', 'أرسل مفردات', 'ملفات قسمك أو ملزمة مجانية'],
+};
+const sc = (k, slot = '', d) => { const [h, a, c, t, dd] = SV[k]; return `<a class="zsc to-${c} ${slot}" href="${h}"><span class="zst"><b>${t}</b><small>${esc(d ?? dd)}</small></span>${X.art(a)}</a>`; };
+export async function servicesView() {
+  const ST = await X.load('data/syllabi/stats.json').catch(() => null);
+  const G = [['الدراسة', ['book', 'cur', 'plan', 'prog', 'glo', 'pth']], ['الاختبار', ['exam', 'nat', 'rev', 'tool']], ['البحث والتجربة', ['lab', 'res', 'pg', 'cv', 'intv']], ['الدليل والتواصل', ['uni', 'map', 'spc', 'gui', 'frm', 'exp', 'up']]];
+  const D = { uni: ST && `${ST.institutions} مؤسسة لها منهج موثق`, book: ST && `${nf(ST.explanation_files)} كتابًا و${nf(ST.questions)} سؤالًا` };
+  X.view(`${X.pagenav('', '')}<h1 class="zh1">الخدمات</h1>
+  <a class="zaskb" href="#/ask">${X.mueed('think')}<span><b>اسأل المعيد</b><small>اكتب سؤالك، فيعرض لك الفقرة ومصدرها من الشروح</small></span>${X.icon('back')}</a>
+  ${G.map(([t, ks]) => `<section class="zsg"><h2>${t}</h2><div class="zsl n${ks.length}">${ks.map((k, i) => sc(k, i ? '' : 'zlead', D[k] || undefined)).join('')}</div></section>`).join('')}
+  <nav class="hscroll" aria-label="المنصة">${[['#/life', 'profile', 'مرحلتي'], ['#/settings', 'profile', 'الإعدادات'], ['#/quality', 'quality', 'الجودة والمزامنة'], ['#/about', 'guides', 'عن المعيد']].map(([h, i, t]) => `<a href="${h}">${X.icon(i)}${t}</a>`).join('')}</nav>`, 'services', 'الخدمات');
 }
 
 /* ---------------- الرئيسة ---------------- */
-// بطاقة التركيز: خطوة واحدة واضحة بحسب حالة الطالب، والملوية ترتفع بقدر نسبة إنجازه الفعلية
-function focusCard({ k, t, d, h, b, h2, b2, pct, note }) {
-  return `<section class="focus b-hero" aria-labelledby="fT"><div class="f-x"><p class="f-k">${esc(k)}</p><h2 id="fT" dir="auto">${esc(t)}</h2><p class="f-d">${esc(d)}</p>${note ? `<p class="f-n">${esc(note)}</p>` : ''}
-    <div class="f-cta"><a class="btn" href="${h}">${esc(b)}</a>${h2 ? `<a class="btn ghost" href="${h2}">${esc(b2)}</a>` : ''}</div></div>
-    <div class="f-art"${pct != null ? ` role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="نسبة إنجازك"` : ' aria-hidden="true"'}>${X.malwiya(pct)}${pct != null ? `<b>${pct}٪</b>` : ''}</div></section>`;
-}
-// خدمات الرئيسة: بطاقة طويلة للأهم، وعريضة للكتب بأغلفة حقيقية، وست بطاقات قصيرة. الترتيب بحسب مرحلة المستخدم.
-function homeTiles(life, p, cs, C) {
-  const w = S.work || {}; const lab = Object.keys(S.labs || {}).length; const bk = Object.values(S.book || {}).filter(b => b.p > 1).length;
-  const tk = (X.pendingTasks ? X.pendingTasks() : []).length; const ms = w.project?.ms || []; const sc = (S.examLog || []).slice(-1)[0];
-  const T = {
-    cur: ['#/me', 'curriculum', 'study', 'منهجي', cs.length ? `${nf(cs.length)} مقررات في فصلك` : 'المفردات الرسمية لقسمك'], uni: ['#/universities', 'directory', 'guide', 'الجامعات', 'الكليات والأقسام'],
-    nat: ['#/national', 'national', 'test', 'الكفاءة الوطنية', 'الحاسوب واللغتان'], res: ['#/project', 'research', 'lab', 'مساحة البحث', ms.length ? `${nf(ms.filter(m => m.done).length)} من ${nf(ms.length)} مراحل` : 'الخطة والمصادر'],
-    plan: ['#/plan', 'organizer', 'guide', 'منظِّمي', tk ? `${nf(tk)} مهام قائمة` : 'الجدول والواجبات'], book: ['#/common', 'library', 'study', 'الكتب التفاعلية', bk ? `تقرأ ${nf(bk)} منها` : 'شرح وأسئلة وملاحظات'],
-    exam: ['#/exams', 'exam', 'test', 'الاختبارات', sc ? `آخر نتيجة ${nf(sc.pct)}٪` : 'امتحانات ومسائل'], lab: ['#/lab', 'flask', 'lab', 'المختبر', lab ? `أنجزت ${nf(lab)} تجارب` : 'تجارب بقيم مجهولة'],
-    glo: ['#/glossary', 'translator', 'guide', 'الترجمان', 'المصطلح ونطقه ومعناه'], pg: ['#/postgrad', 'postgrad', 'guide', 'الدراسات العليا', 'الخطة والتعليمات'], cv: ['#/career', 'cv', 'guide', 'السيرة الأكاديمية', 'ملف قابل للتصدير'],
-    car: ['#/career', 'career', 'guide', 'المسار المهني', 'ملفك وأهدافك'], intv: ['#/career/interview', 'interview', 'test', 'المقابلة', 'أسئلة بمؤقت'], pth: ['#/learn-paths', 'paths', 'lab', 'التعلم المستمر', 'مسارات من الشروح'],
-    exp: ['#/explore', 'explore', 'guide', 'اكتشف ميولك', 'والتخصصات القريبة منها'], spc: ['#/specialties', 'specialties', 'guide', 'التخصصات', 'وأماكن تدريسها'], gui: ['#/guides', 'guides', 'test', 'التعليمات', 'المعدل والغياب'], frm: ['#/forum', 'community', 'lab', 'المنتدى', 'اسأل الزملاء والأساتذة'] };
-  // الأول هو البطاقة الطويلة
-  const set = !life || ['undergrad', 'final'].includes(life) ? ['cur', 'exam', 'lab', 'plan', 'nat', 'glo', 'res'] : ['graduate', 'professional'].includes(life) ? ['car', 'intv', 'pth', 'plan', 'pg', 'nat', 'glo'] : life === 'prospective' ? ['exp', 'uni', 'spc', 'gui', 'lab', 'glo', 'frm'] : ['res', 'pg', 'nat', 'plan', 'cv', 'glo', 'exam'];
-  const s = k => { const [h, i, c, t, d] = T[k]; return `<a class="tile k-${c}" href="${h}"><span class="t-ic">${X.icon(i)}</span><b>${t}</b><small>${esc(d)}</small></a>`; };
-  const tall = (() => { const k = set[0], [h, i, c, t, d] = T[k];
-    const rows = k === 'cur' && cs.length ? cs.slice(0, 3).map(x => { const g = courseProgress(x); return `<li><i style="--p:${g.pct}"></i>${esc(x.name)}</li>`; }) : k === 'res' && ms.length ? ms.slice(0, 3).map(m => `<li class="${m.done ? 'ok' : ''}"><i style="--p:${m.done ? 100 : 0}"></i>${esc(m.t)}</li>`)
-      : { cur: ['اختر جامعتك وقسمك', 'تظهر مفردات كل أسبوع', 'ولكل مفردة شرحها إن وُجد'], res: ['عنوان ومراحل ومواعيد', 'مصادر بتوثيقها', 'لقاءات المشرف'], exp: ['أسئلة قصيرة عن ميولك', 'تخصصات قريبة منها', 'الجامعات التي تدرّسها'], car: ['ملفك وسيرتك', 'أهدافك ومواعيدها', 'التدرب على المقابلة'] }[k].map(x => `<li><i></i>${x}</li>`);
-    return `<a class="tile tall k-${c}" href="${h}"><span class="t-ic">${X.icon(i)}</span><b>${t}</b><small>${esc(d)}</small><ul>${rows.join('')}</ul></a>`; })();
-  // أغلفة حقيقية: كتب مقررات الطالب، وإلا كتب من المواد المشتركة والهندسة
-  const ids = [...new Set(cs.flatMap(c => (c.lessons || []).map(l => l.id)))]; const bs = (ids.length ? ids : ['python-programming', 'arabic', 'elec-fund-dc', 'human-rights']).map(i => C?.courses.find(c => c.id === i)).filter(Boolean).slice(0, 4);
-  const wide = `<a class="tile wide k-study" href="#/common"><span class="covers" aria-hidden="true">${bs.map(c => `<i class="cv cv${X.coverNo(c.id)} g-${c.g}">${X.icon(X.iconName(c.i))}</i>`).join('')}</span><span class="w-t"><b>الكتب التفاعلية</b><small>${bk ? `تقرأ ${nf(bk)} منها` : C ? `${nf(C.courses.length)} كتابًا بالشرح والأسئلة` : 'شرح وأسئلة وملاحظات'}</small></span></a>`;
-  const ask = `<a class="tile ask" href="#/ask">${X.mueed('happy')}<span class="w-t"><b>اسأل المعيد</b><small>يبحث في الشروح ويذكر لك المصدر</small></span></a>`;
-  return `${ask}${tall}${set.slice(1, 3).map(s).join('')}${wide}${set.slice(3).map(s).join('')}`;
+const localDay = n => { const d = new Date(Date.now() - n * 864e5); return d.toISOString().slice(0, 10); };
+// نشاط الطالب من سجله: عدد المفردات التي أنجزها في كل يوم. لا تُسجَّل ساعات، فلا تُعرض
+const perDay = () => { const m = {}; Object.values(S.topics).forEach(t => { if (t.done) m[t.done] = (m[t.done] || 0) + 1; }); return n => m[localDay(n)] || 0; };
+const streakNow = () => (S.streak?.d === today() || S.streak?.d === localDay(1)) ? S.streak.n : 0;
+const onStreak = () => { const n = streakNow(), off = S.streak?.d === today() ? 0 : 1; return k => k >= off && k < n + off; };
+const covOf = c => { const a = X.nameArt(c.name); return a !== 'courses' || !c.lessons ? a : X.nameArt(c.lessons[0].title); };
+const crs = (c, pid) => { const g = courseProgress(c); return `<a class="zcrs" href="#/my/c/${pid}/${c.oid}">${X.cover(covOf(c), c.oid)}<span class="zcb"><b>${esc(c.name)}</b><small>${g.done ? `${g.done} من ${g.total} مفردة` : `${g.total} مفردة`}${c.lessons ? '' : '، بلا شرح بعد'}</small></span>${X.ring(g.pct, 50, 5)}</a>`; };
+const dayTxt = n => n < 0 ? 'متأخرة' : n === 0 ? 'اليوم' : n === 1 ? 'غدًا' : n === 2 ? 'بعد يومين' : n <= 10 ? `بعد ${n} أيام` : `بعد ${n} يومًا`;
+// التقويم: أسبوع حقيقي، ومحاضرات أقرب يوم من جدول الطالب، ومهامه وامتحاناته ومراجعاته المستحقة
+function calCard(dueN) {
+  const now = new Date(), w = now.getDay(), at = i => { const d = new Date(+now + (i - w) * 864e5); return d; }, key = d => d.toISOString().slice(0, 10);
+  const tk = (X.pendingTasks ? X.pendingTasks() : []).slice(0, 3), ex = (S.exams || []).filter(e => daysAgo(e.date) <= 0).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 2), tt = S.org?.tt || [];
+  let k = 0; while (k < 7 && !tt.some(x => +x.d === (w + k) % 7)) k++; const lec = k < 7 ? tt.filter(x => +x.d === (w + k) % 7).sort((a, b) => a.h.localeCompare(b.h)) : []; const DN = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+  const item = (h, t, s2, d, c) => `<a class="ztk c-${c}" href="${h}"><i></i><span><b>${esc(t)}</b>${s2 ? `<small>${esc(s2)}</small>` : ''}</span>${d ? `<em>${d}</em>` : ''}</a>`;
+  const L = [...(dueN ? [item('#/me', `${nf(dueN)} ${dueN === 1 ? 'مفردة مستحقة' : 'مفردات مستحقة'} للمراجعة`, 'المراجعة الذكية', 'اليوم', 'v')] : []), ...ex.map(e => item('#/me', `امتحان ${e.course}`, '', dayTxt(-daysAgo(e.date)), 'o')), ...tk.map((t, i) => item('#/plan', t.t, t.c, t.due ? dayTxt(-daysAgo(t.due)) : '', i % 2 ? 't' : 'p'))];
+  return `<section class="zcd zcal"><div class="zch"><h2>${now.toLocaleDateString('ar-IQ-u-nu-latn', { month: 'long', year: 'numeric' })}</h2><a href="#/plan">منظِّمي</a></div>
+  <div class="zwk">${[0, 1, 2, 3, 4, 5, 6].map(i => { const d = at(i), q = key(d); return `<div class="${i === w ? 'td' : ''}"><small>${X.D1[i]}</small><b>${d.getDate()}</b><i class="${tk.some(t => t.due === q) || ex.some(e => e.date === q) ? 'mk' : ''}"></i></div>`; }).join('')}</div>
+  ${lec.length ? `<h3>محاضرات ${k === 0 ? 'اليوم' : k === 1 ? 'غد' : DN[(w + k) % 7]}</h3><div class="ztl">${lec.slice(0, 4).map((x, i) => `<div><time>${esc(x.h)}</time><span class="tl${i % 2}"><b>${esc(x.c)}</b><small>${esc(x.r || '')}</small></span></div>`).join('')}</div>` : ''}
+  ${L.length ? `<h3>ما ينتظرك</h3>${L.join('')}` : ''}${!lec.length || !L.length ? `<p class="zmt">${!lec.length && !L.length ? 'أضف جدول محاضراتك وواجباتك، فتظهر هنا كل يوم.' : !lec.length ? 'لم تضف جدول محاضراتك بعد.' : 'لا مهام ولا امتحانات قائمة.'} <a href="#/plan">افتح منظِّمي</a></p>` : ''}</section>`;
 }
 export async function homeView() {
   const p = S.profile; const life = S.life || (p ? 'undergrad' : ''); const acad = !life || ['undergrad', 'final'].includes(life);
   const cs = p ? await myCourses() : []; const [ST, C] = await Promise.all([X.load('data/syllabi/stats.json').catch(() => null), X.catalog().catch(() => null)]);
-  const parts = p && acad ? returningHtml(p, cs) : PG_LIFE.includes(life) ? pgHtml(life) : focusCard(
+  const parts = p && acad ? returningHtml(p, cs) : PG_LIFE.includes(life) ? pgHtml(life) : X.hero(
     ['graduate', 'professional'].includes(life) ? { k: 'مسارك المهني', t: 'ملفك وسيرتك وأهدافك', d: 'والتعلم المستمر من شروح المعيد', h: '#/hub', b: 'ادخل إلى لوحتي', h2: '#/life', b2: 'غيّر مرحلتي' }
-    : life === 'prospective' ? { k: 'قبل الجامعة', t: 'اعرف التخصص الذي يشبهك', d: 'ثم انظر أين يُدرَّس', h: '#/explore', b: 'اكتشف ميولك', h2: '#/life', b2: 'غيّر مرحلتي' }
-    : { k: 'مساحتك الدراسية', t: 'ابدأ رحلتك الجامعية', d: 'اختر قسمك، فتظهر مقرراتك ومفرداتها الرسمية', h: '#/start', b: 'اختر قسمك', h2: '#/life', b2: 'لست طالبًا' }) + '<!--BENTO-->';
+    : life === 'prospective' ? { k: 'قبل الجامعة', t: 'اعرف التخصص الذي يشبهك', d: 'ثم انظر أين يُدرَّس', h: '#/explore', b: 'اكتشف ميولك', h2: '#/life', b2: 'غيّر مرحلتي' } : X.HELLO) + '<!--BENTO-->';
   const [focus, more = ''] = parts.split('<!--BENTO-->');
+  const all = Object.values(S.topics), dn = all.filter(t => t.done).length, mast = all.filter(t => (t.best || 0) >= 80).length, f = perDay(), act = dn > 0 || S.xp > 0, lv = X.level(S.xp || 0), stk = streakNow();
+  const G = cs.map(courseProgress), tot = G.reduce((n, g) => n + g.total, 0), gd = G.reduce((n, g) => n + g.done, 0), pct = tot ? Math.round(gd * 100 / tot) : 0;
+  let dueN = 0; cs.forEach(c => topicsOf(c).forEach(w => { const t = S.topics[w.id]; if (t && isDue(t)) dueN++; }));
+  const wk = all.filter(t => t.done && daysAgo(t.done) < 7).length, seen = all.filter(t => t.last && daysAgo(t.last) < 7).length;
+  // المقررات: الأقرب إلى آخر نشاط أولًا، ثم ما له شرح
+  const order = cs.map((c, i) => ({ c, i, l: topicsOf(c).reduce((m, w) => (S.topics[w.id]?.last || S.topics[w.id]?.done || '') > m ? S.topics[w.id].last || S.topics[w.id].done : m, '') })).sort((a, b) => b.l.localeCompare(a.l) || !!b.c.lessons - !!a.c.lessons || a.i - b.i).map(x => x.c);
+  const bk = ['python-programming', 'arabic', 'elec-fund-dc', 'human-rights', 'english', 'computer'].map(i => C?.courses.find(c => c.id === i)).filter(Boolean);
+  const shelf = cs.length ? `<section class="zshelf"><div class="zch"><h2>مقررات فصلك</h2><a href="#/me">كل المقررات ${cs.length}</a></div><div class="zcar">${order.slice(0, 6).map(c => crs(c, p.prog)).join('')}</div></section>`
+    : bk.length ? `<section class="zshelf"><div class="zch"><h2>كتب تبدأ بها</h2><a href="#/common">كل الكتب ${nf(C.courses.length)}</a></div><div class="zcar">${bk.map(c => `<a class="zcrs" href="#/book/${c.id}">${X.cover(X.artOf(c), c.id)}<span class="zcb wide"><b>${esc(c.t)}</b><small>${nf(c.L.length)} فصول، ${nf(c.n)} سؤالًا</small></span></a>`).join('')}</div></section>` : '';
+  const lab = Object.keys(S.labs || {}).length, rd = Object.values(S.book || {}).filter(b => b.p > 1).length, sx = (S.examLog || []).slice(-1)[0], ms = S.work?.project?.ms || [], ntk = (X.pendingTasks ? X.pendingTasks() : []).length;
+  const D = { exam: sx && `آخر نتيجة ${nf(sx.pct)}٪`, lab: lab ? `أنجزت ${nf(lab)} تجارب` : undefined, book: rd ? `تقرأ ${nf(rd)} منها` : ST && `${nf(ST.explanation_files)} كتابًا و${nf(ST.questions)} سؤالًا`, res: ms.length ? `${nf(ms.filter(m => m.done).length)} من ${nf(ms.length)} مراحل` : undefined, plan: ntk ? `${nf(ntk)} مهام قائمة` : undefined, uni: ST && `${ST.institutions} مؤسسة لها منهج موثق` };
+  const set = acad ? ['exam', 'lab', 'glo', 'nat', 'book', 'res', 'uni', 'cv'] : ['graduate', 'professional'].includes(life) ? ['cv', 'intv', 'glo', 'nat', 'pth', 'pg', 'book', 'plan'] : life === 'prospective' ? ['exp', 'lab', 'spc', 'gui', 'book', 'glo', 'uni', 'frm'] : ['res', 'pg', 'cv', 'nat', 'book', 'plan', 'uni', 'exam'];
   const missN = Object.keys(S.miss || {}).length;
-  const chips = [['#/review', 'revision', missN ? `مراجعة أخطائي (${nf(missN)})` : 'مراجعة أخطائي'], ...(life === 'prospective' ? [] : [['#/universities', 'directory', 'الجامعات']]), ...(life === 'prospective' ? [] : [['#/forum', 'community', 'المنتدى']]), ['#/tools', 'calculator', 'الحاسبات'], ...(life === 'prospective' ? [] : [['#/guides', 'guides', 'التعليمات']]), ...(acad ? [['#/postgrad', 'postgrad', 'الدراسات العليا'], ['#/career', 'career', 'المسار المهني']] : []), ['#/services', 'list', 'كل الخدمات']];
+  const chips = [['#/review', 'revision', missN ? `مراجعة أخطائي (${nf(missN)})` : 'مراجعة أخطائي'], ...(acad ? [['#/plan', 'organizer', 'منظِّمي']] : []), ['#/forum', 'community', 'المنتدى'], ['#/tools', 'calculator', 'الحاسبات'], ['#/guides', 'guides', 'التعليمات'], ...(acad ? [['#/postgrad', 'postgrad', 'الدراسات العليا']] : []), ['#/services', 'list', 'كل الخدمات']];
+  const recent = cs.flatMap(c => topicsOf(c).filter(w => S.topics[w.id]?.last || S.topics[w.id]?.done).map(w => ({ c, w, t: S.topics[w.id] }))).sort((a, b) => String(b.t.last || b.t.done).localeCompare(String(a.t.last || a.t.done)) || (b.w.id === S.last?.k) - (a.w.id === S.last?.k)).slice(0, 3);
   const cov = ST?.teaching_rows ? Math.round(ST.rows_with_explanations * 100 / ST.teaching_rows) : null;
-  const map = ST ? `<a class="mapc" href="#/map"><div class="mc-h"><h2>خريطة المعرفة الوطنية</h2><span class="mc-d">آخر تحديث ${fdate(ST.collector_generated_at)}</span></div>
-    <div class="mc-n"><div class="n1"><b data-count="${ST.course_identities}">${nf(ST.course_identities)}</b><small>مقررًا دراسيًّا موثقًا</small></div><div class="n2"><b data-count="${ST.institutions}">${nf(ST.institutions)}</b><small>مؤسسة لها منهج موثق</small></div><div class="n3"><b data-count="${ST.explanation_files}">${nf(ST.explanation_files)}</b><small>كتاب شرح</small></div><div class="n4"><b data-count="${ST.questions}">${nf(ST.questions)}</b><small>سؤالًا معللًا</small></div></div>
-    ${cov != null ? `<div class="mc-c"><span>المفردات التي لها شرح</span><i><u style="width:${cov}%"></u></i><b>${cov}٪</b></div>` : ''}<p>التغطية جزئية، وتتسع كلما وُثّق منهج جديد.</p></a>`
-    : `<section class="mapc"><h2>خريطة المعرفة الوطنية</h2><p>تعذّر تحميل أرقام قاعدة المناهج الآن.</p><button type="button" class="btn small ghost" data-retry>أعد المحاولة</button></section>`;
-  const rest = `<div class="homew"><div class="bento">${focus}<section class="dayq b-day" id="dayq" aria-label="تحدي اليوم"><div class="dq-sk"><i></i><i></i><i></i></div></section>${homeTiles(life, p, cs, C)}</div>
-  <nav class="hscroll" aria-label="خدمات أخرى">${chips.map(([h, i, t]) => `<a href="${h}">${X.icon(i)}${t}</a>`).join('')}</nav>
-  ${more.trim() ? `<div class="home-more">${more}</div>` : ''}${map}</div>`;
-  if (!X.viewHome(rest)) return;
+  const map = ST ? `<a class="zcd zkm" href="#/map"><div class="zch"><h2>خريطة المعرفة الوطنية</h2></div><div class="zkr">${X.ring(cov, 118, 13, 'var(--t)')}<ul><li><b data-count="${ST.course_identities}">${nf(ST.course_identities)}</b> مقررًا موثقًا</li><li><b data-count="${ST.institutions}">${nf(ST.institutions)}</b> مؤسسة لها منهج</li><li><b data-count="${ST.rows_with_explanations}">${nf(ST.rows_with_explanations)}</b> مفردة مشروحة</li></ul></div><small>النسبة: ما له شرح من المفردات الموثقة. آخر تحديث ${fdate(ST.collector_generated_at)}.</small></a>`
+    : `<section class="zcd zkm"><h2>خريطة المعرفة الوطنية</h2><p>تعذّر تحميل أرقام قاعدة المناهج الآن.</p><button type="button" class="btn small ghost" data-retry>أعد المحاولة</button></section>`;
+  const askc = `<a class="zask5${act ? '' : ' wide'}" href="#/ask">${X.mueed('think', 'zat')}<span><b>اسأل المعيد</b><small>اكتب سؤالك، فيعرض لك الفقرة ومصدرها.</small></span></a>`;
+  const v14 = [...Array(14)].map((_, i) => f(13 - i)), wkTxt = `<p class="zwt">هذا الأسبوع: فتحت ${nf(seen)} مفردة، وأنجزت ${nf(wk)} من هدفك ${nf(S.goal || 5)}.</p>`;
+  const html = `<div class="zg${act ? '' : ' fresh'}">${focus}
+  <section class="dayq zcd zday" id="dayq" aria-label="تحدي اليوم"><div class="dq-sk"><i></i><i></i><i></i></div></section>
+  <div class="zmain">
+    ${act ? `<div class="zkp"><div class="zk k1">${X.art('flame')}<span><b data-count="${stk}">${nf(stk)}</b><small>أيام متتالية</small></span></div><div class="zk k2">${X.art('gem')}<span><b data-count="${S.xp}">${nf(S.xp)}</b><small>نقطة خبرة</small></span></div>${tot ? `<div class="zk k3">${X.ring(pct, 74, 8, 'var(--t)')}<span><b data-count="${gd}">${nf(gd)}</b><small>مفردة من ${nf(tot)}</small></span></div>` : ''}<div class="zk k4">${X.art('trophy')}<span><b data-count="${mast}">${nf(mast)}</b><small>مفردة متقنة</small></span></div></div>
+    <section class="zcd zms"><div class="zch"><h2>${X.art('flame', '', { small: true })}${stk ? streakTxt(stk) : 'ابدأ سلسلة اليوم'}</h2><small>المستوى ${nf(lv.n)}</small></div>${X.stars(onStreak())}<div class="zxp"><i style="--p:${lv.pct}%"></i></div><small class="zxl">${nf(lv.need - lv.have)} نقطة إلى المستوى ${nf(lv.n + 1)}</small></section>` : ''}
+    ${shelf}
+    ${act ? `<div class="ztwo"><section class="zcd zact"><div class="zch"><h2>نشاطك في أسبوعين</h2><small>المفردات المنجزة يوميًّا</small></div>${X.area(v14)}${wkTxt}</section>${askc}</div>` : askc}
+    <section class="zsvs"><div class="zch"><h2>خدماتك</h2><a href="#/services">كل الخدمات</a></div><div class="zsv">${set.map((k, i) => sc(k, `zv-${'abcdefgh'[i]}`, D[k])).join('')}</div><nav class="hscroll" aria-label="خدمات أخرى">${chips.map(([h, i, t]) => `<a href="${h}">${X.icon(i)}${t}</a>`).join('')}</nav></section>
+    ${more.trim() ? `<div class="home-more">${more}</div>` : ''}
+  </div>
+  <aside class="zaux" aria-label="تقويمك وتقدمك">
+    ${act ? `<section class="zcd zmp"><div class="zch"><h2>نشاط الأسبوع</h2><small>المفردات المنجزة</small></div><div class="zmg">${X.dots(v14.slice(7))}${tot ? `<div>${X.ring(pct, 88, 9, 'var(--t)')}<small>${nf(gd)} من ${nf(tot)}</small></div>` : ''}</div>${wkTxt}</section>` : ''}
+    ${calCard(dueN)}
+    ${act ? `<section class="zcd zsk"><div class="zch"><h2>سلسلتك</h2><small>${stk ? streakTxt(stk) : 'لم تبدأ اليوم'}</small></div>${X.stars(onStreak())}</section>
+    <section class="zcd"><div class="zch"><h2>إنجازاتك</h2><a href="#/progress">${nf(S.ach.length)} من ${nf(ACH.length)}</a></div><div class="zmds">${[...ACH].sort((a, b) => S.ach.includes(b[0]) - S.ach.includes(a[0])).slice(0, 5).map(([id, n]) => `<div>${X.medal(S.ach.includes(id))}<small>${n}</small></div>`).join('')}</div></section>` : ''}
+    ${recent.length ? `<section class="zcd"><div class="zch"><h2>آخر ما فتحته</h2></div>${recent.map(({ c, w, t }) => `<a class="zrc" href="#/my/t/${p.prog}/${c.oid}/${w.id}">${X.cover(covOf(c), c.oid, 'mcv', { small: true })}<span><b dir="auto">${esc(w.t.slice(0, 80))}</b><small>${esc(c.name)}</small></span>${t.best != null ? X.ring(t.best, 42, 4, t.best >= 80 ? 'var(--t)' : 'var(--o)') : ''}</a>`).join('')}</section>` : ''}
+    ${map}
+  </aside></div>`;
+  if (!X.viewHome(html)) return;
   X.counters(app);
   app.querySelector('[data-retry]')?.addEventListener('click', () => location.reload());
   app.querySelectorAll('[data-unbm]').forEach(b => b.onclick = () => { S.bm = (S.bm || []).filter(x => x.k !== b.dataset.unbm); save(); homeView(); });
   X.dayQ(document.getElementById('dayq'));
 }
 function returningHtml(p, cs) {
-  const prog = cs.map(courseProgress); const done = prog.reduce((a, g) => a + g.done, 0), total = prog.reduce((a, g) => a + g.total, 0);
-  const pct = total ? Math.round(done * 100 / total) : 0;
   const lastC = S.last && S.last.pid === p.prog && cs.find(c => c.oid === S.last.oid);
   const lastW = lastC && lastC.weeks.find(w => w.id === S.last.k);
-  const cont = lastW ? `#/my/t/${p.prog}/${lastC.oid}/${lastW.id}` : '#/me';
-  const recent = cs.flatMap(c => topicsOf(c).filter(w => S.topics[w.id]?.last).map(w => ({ c, w, t: S.topics[w.id] })))
-    .sort((a, b) => String(b.t.last).localeCompare(String(a.t.last)) || (b.w.id === S.last?.k) - (a.w.id === S.last?.k)).slice(0, 3);
-  let dueN = 0; cs.forEach(c => topicsOf(c).forEach(w => { const t = S.topics[w.id]; if (t && isDue(t)) dueN++; }));
-  const exams = (S.exams || []).filter(e => daysAgo(e.date) <= 0).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 2);
-  const tasks = (X.pendingTasks ? X.pendingTasks() : []).slice(0, 3);
-  const weekDone = Object.values(S.topics).filter(t => t.done && daysAgo(t.done) < 7).length;
-  const weekSeen = Object.values(S.topics).filter(t => t.last && daysAgo(t.last) < 7).length;
-  const todayDone = Object.values(S.topics).filter(t => t.done === today()).length;
-  const streak = S.streak?.n || 0;
-  const inDays = d => { const n = -daysAgo(d); return n === 0 ? 'اليوم' : n === 1 ? 'غدًا' : `بعد ${nf(n)} أيام`; };
-  const up = [
-    ...(dueN ? [`<li><a href="#/me">${X.icon('revision')}<span>${nf(dueN)} مفردة مستحقة للمراجعة الذكية اليوم</span></a></li>`] : []),
-    ...exams.map(e => `<li><a href="#/me">${X.icon('exam')}<span>امتحان ${esc(e.course)} · ${inDays(e.date)}</span></a></li>`),
-    ...tasks.map(t => `<li><a href="#/plan">${X.icon('organizer')}<span>${esc(t.t)}${t.due ? ` · ${inDays(t.due)}` : ''}</span></a></li>`)];
+  const g = lastC ? courseProgress(lastC) : null, total = cs.reduce((n, c) => n + topicsOf(c).length, 0);
   const bm = (S.bm || []).filter(b => b.pid === p.prog).slice(0, 4);
-  const goal = S.goal || 5;
-  return `${focusCard({ k: 'مساحتك الدراسية', t: lastW ? lastW.t.slice(0, 84) : p.department, d: lastW ? `${lastC.name}${lastW.w ? ` · ${wkL(lastW.w)}` : ''}` : `${p.university} · ${stageLabel(p.stage)}`, h: cont, b: lastW ? 'واصل من حيث توقفت' : 'انتقل إلى منهجي', h2: lastW ? '#/me' : '#/start?reset=1', b2: lastW ? 'منهجي' : 'غيّر القسم', pct: total ? pct : null, note: total ? `${done ? `أنجزت ${nf(done)} من ${nf(total)} مفردة` : `أمامك ${nf(total)} مفردة في فصلك`} · ${weekDone ? `هذا الأسبوع ${nf(weekDone)} من هدفك ${nf(goal)}` : `هدف الأسبوع ${nf(goal)} مفردات`}${streak ? ` · ${streakTxt(streak)}` : ''}` : 'لم يُوثَّق منهج قسمك بعد، ويمكنك طلبه من صفحة منهجي.' })}
-  <!--BENTO-->
-  ${up.length ? `<section class="panel upnext"><h2 class="hic" data-hicon="organizer">ما ينتظرك</h2><ul class="uplist">${up.join('')}</ul></section>` : ''}
-  ${recent.length ? `<section class="panel"><h2 class="hic" data-hicon="curriculum">آخر ما فتحته</h2><ul class="uplist">${recent.map(({ c, w }) => `<li><a href="#/my/t/${p.prog}/${c.oid}/${w.id}">${X.icon('curriculum')}<span><b dir="auto">${esc(w.t.slice(0, 80))}</b><small>${esc(c.name)}</small></span></a></li>`).join('')}</ul></section>` : ''}
-  ${bm.length ? `<section class="panel"><h2 class="hic" data-hicon="library">محفوظاتي</h2><ul class="uplist">${bm.map(b => `<li class="bmrow"><a href="#/my/t/${b.pid}/${b.oid}/${b.k}">${X.icon('library')}<span><b dir="auto">${esc(b.t)}</b><small>${esc(b.c)}</small></span></a><button type="button" class="btn ghost small" data-unbm="${esc(b.k)}" aria-label="إزالة من المحفوظات">إزالة</button></li>`).join('')}</ul></section>` : ''}
-  <section class="weekly" aria-label="خلاصة أسبوعك"><b>هذا الأسبوع</b>${weekSeen || weekDone ? `<span>فتحت ${nf(weekSeen)} مفردة</span><span>أنجزت ${nf(weekDone)}</span><span>${nf(S.xp)} نقطة إجمالًا</span>` : '<span>ابدأ أول مفردة من منهجك، فتظهر خلاصة أسبوعك هنا.</span>'}</section>`;
+  return `${X.hero(lastW ? { k: lastC.name, t: 'أكمل رحلتك من حيث توقفت', d: lastW.t.slice(0, 90), h: `#/my/t/${p.prog}/${lastC.oid}/${lastW.id}`, b: 'تابع المفردة', h2: '#/me', b2: 'منهجي', pct: g.pct, note: `${nf(g.done)} من ${nf(g.total)} مفردة` }
+    : { k: stageLabel(p.stage), t: 'فصلك جاهز، ابدأ أول مفردة', d: `${p.department}، ${p.university}`, h: '#/me', b: 'انتقل إلى منهجي', h2: '#/start?reset=1', b2: 'غيّر القسم', note: total ? `أمامك ${nf(total)} مفردة في ${nf(cs.length)} مقررات` : 'لم يُوثَّق منهج قسمك بعد، ويمكنك طلبه من صفحة منهجي.' })}<!--BENTO-->
+  ${bm.length ? `<section class="panel"><h2 class="hic" data-hicon="library">محفوظاتي</h2><ul class="uplist">${bm.map(b => `<li class="bmrow"><a href="#/my/t/${b.pid}/${b.oid}/${b.k}">${X.icon('library')}<span><b dir="auto">${esc(b.t)}</b><small>${esc(b.c)}</small></span></a><button type="button" class="btn ghost small" data-unbm="${esc(b.k)}" aria-label="إزالة من المحفوظات">إزالة</button></li>`).join('')}</ul></section>` : ''}`;
 }
 const streakTxt = n => n === 1 ? 'بدأت سلسلتك اليوم' : n === 2 ? 'يومان متتاليان' : n <= 10 ? `${nf(n)} أيام متتالية` : `${nf(n)} يومًا متتاليًا`;
 const nf = n => Number(n || 0).toLocaleString('en');
@@ -917,7 +919,7 @@ function pgHtml(life) {
     ...(days != null && days >= 0 ? [`<li><a href="#/postgrad">${X.icon('postgrad')}<span><b>${esc(pg.goal ? `امتحان ${pg.goal}` : 'موعد التقديم أو الامتحان')}</b><small>${days === 0 ? 'اليوم' : `بقي ${nf(days)} يومًا`}</small></span></a></li>`] : []),
     ...tasks.map(t => `<li><a href="#/plan">${X.icon('organizer')}<span><b>${esc(t.t)}</b><small>${t.due ? inDays(t.due) : 'دون موعد'}</small></span></a></li>`)];
   const src = (w.sources || []).length, meet = (w.meetings || []).length;
-  return `${focusCard({ k: `مساحتك البحثية · ${LBL[life]}`, t: P?.title ? P.title : app ? 'طريقك إلى الدراسات العليا' : 'خطة بحثك ومصادرك ولقاءاتك', d: P ? `${KIND[P.k] || 'مشروع بحثي'}${src ? ` · ${nf(src)} مصدرًا` : ''}${meet ? ` · ${nf(meet)} لقاءً مع المشرف` : ''}` : app ? (pg.goal || days != null ? [pg.goal ? `هدفك: ${pg.goal}` : '', days != null && days >= 0 ? (days ? `بقي ${nf(days)} يومًا على موعدك` : 'موعدك اليوم') : ''].filter(Boolean).join(' · ') : 'حدّد هدفك وموعدك لتظهر لك خطة أسبوعية') : 'العنوان والمراحل والمصادر في مكان واحد', h: cta[0], b: cta[1], h2: app ? '#/national' : '#/plan', b2: app ? 'تدرّب على الكفاءة' : 'منظِّمي', pct: ms.length ? pct : null, note: ms.length ? (mDone ? `أنجزت ${nf(mDone)} من ${nf(ms.length)} مراحل` : `المرحلة الأولى: ${ms[0].t}`) : '' })}
+  return `${X.hero({ k: `مساحتك البحثية · ${LBL[life]}`, t: P?.title ? P.title : app ? 'طريقك إلى الدراسات العليا' : 'خطة بحثك ومصادرك ولقاءاتك', d: P ? `${KIND[P.k] || 'مشروع بحثي'}${src ? ` · ${nf(src)} مصدرًا` : ''}${meet ? ` · ${nf(meet)} لقاءً مع المشرف` : ''}` : app ? (pg.goal || days != null ? [pg.goal ? `هدفك: ${pg.goal}` : '', days != null && days >= 0 ? (days ? `بقي ${nf(days)} يومًا على موعدك` : 'موعدك اليوم') : ''].filter(Boolean).join(' · ') : 'حدّد هدفك وموعدك لتظهر لك خطة أسبوعية') : 'العنوان والمراحل والمصادر في مكان واحد', h: cta[0], b: cta[1], h2: app ? '#/national' : '#/plan', b2: app ? 'تدرّب على الكفاءة' : 'منظِّمي', pct: ms.length ? pct : null, note: ms.length ? (mDone ? `أنجزت ${nf(mDone)} من ${nf(ms.length)} مراحل` : `المرحلة الأولى: ${ms[0].t}`) : '' })}
   <!--BENTO-->
   ${up.length ? `<section class="panel upnext"><h2 class="hic" data-hicon="organizer">ما ينتظرك</h2><ul class="uplist">${up.join('')}</ul></section>` : ''}
   <section class="weekly" aria-label="خلاصتك"><b>خلاصتك</b>${src || meet ? `${src ? `<span>${nf(src)} مصدرًا موثقًا</span>` : ''}${meet ? `<span>${nf(meet)} لقاءً مع المشرف</span>` : ''}<span>${nf(S.xp)} نقطة</span>` : '<span>أضف أول مصدر أو لقاء مع المشرف في مساحة البحث، فتظهر خلاصتك هنا.</span>'}</section>`;

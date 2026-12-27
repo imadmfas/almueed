@@ -1,4 +1,5 @@
 // «المعيد» — منظومة الأيقونات: رسم أصلي على شبكة 24×24، خط 1.75، زوايا مدوّرة، وطبقة ثنائية اللون.
+import { art, iconArt } from './brand.js?v=1798384514';
 // كل أيقونة: طبقة تعبئة شفافة (.d) + خطوط (.s). اللون من متغير --ic في الحاوية.
 const P = {
   back: '<path class="s" d="M9.500 5.500L16 12l-6.500 6.500"/>',
@@ -66,7 +67,7 @@ const EMO = {
   '⚡': 'circuit', '🔋': 'circuit', '🔊': 'circuit', '📡': 'circuit', '📶': 'circuit', '💻': 'code', '🖥': 'code', '📲': 'code', '🐍': 'code', '🔣': 'code', '🗂': 'code', '🕸': 'code',
   '📐': 'engineering', '📏': 'engineering', '🏗': 'engineering', '🏭': 'engineering', '🪨': 'engineering',
   '🌾': 'earth', '🌿': 'earth', '🍃': 'earth', '🌊': 'earth', '🌫': 'earth', '🛰': 'earth', '🗺': 'earth', '⚖': 'scale', '🕊': 'scale',
-  '💹': 'ledger', '✒': 'pen', '🖼': 'pen', '🔁': 'revision', '🔀': 'revision', '⏸': 'revision', 'abc': 'translator',
+  '💹': 'ledger', '✒': 'pen', '🖼': 'pen', '🔁': 'revision', '🔀': 'explore', '⏸': 'organizer', 'abc': 'translator',
 };
 let sprite = false;
 function ensureSprite() {
@@ -95,6 +96,6 @@ export function upgradeIcons(root = document) {
   root.querySelectorAll('.tile-icon:not([data-ic]), .li-ic:not([data-ic])').forEach(el => {
     const raw = el.textContent.trim().replace(/️/g, '');
     const name = el.dataset.icon || EMO[raw] || EMO[[...raw][0]] || 'curriculum';
-    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); el.innerHTML = icon(name); el.closest('.card')?.classList.add(`tc-${tone(name)}`);
+    el.dataset.ic = name; el.classList.add('itile', `t-${tone(name)}`); el.innerHTML = art(iconArt(name)); el.closest('.card')?.classList.add(`tc-${tone(name)}`);
   });
 }

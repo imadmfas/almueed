@@ -3,10 +3,15 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const cfg = window.ALMUEED_CONFIG || {};
 export const forumReady = !!(cfg.supabaseUrl && cfg.supabaseAnonKey);
 
+// غلاف واحد: إن تعذر الاتصال ظهرت رسالة وزر إعادة، فلا تبقى الصفحة على «جارٍ التحميل»
+const guard = f => async function run(el, ...a) {
+  try { return await f(el, ...a); } catch (e) { console.warn('forum', e); if (!el?.isConnected) return; el.innerHTML = '<div class="empty" role="alert"><p>تعذّر الاتصال بخدمة الحسابات والمنتدى. تحقق من الإنترنت ثم أعد المحاولة.</p><button type="button" class="btn small">أعد المحاولة</button></div>'; el.querySelector('button').onclick = () => run(el, ...a); }
+};
+export const renderForum = guard((...a) => renderForum0(...a)), renderUpload = guard((...a) => renderUpload0(...a)), renderQuestion = guard((...a) => renderQuestion0(...a));
 let sbPromise = null;
 function sb() {
   if (!sbPromise) sbPromise = import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm')
-    .then(m => m.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth: { flowType: 'pkce', detectSessionInUrl: true, persistSession: true } }));
+    .then(m => m.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth: { flowType: 'pkce', detectSessionInUrl: true, persistSession: true } })).catch(e => { sbPromise = null; throw e; });
   return sbPromise;
 }
 async function currentUser() {
@@ -73,7 +78,7 @@ export async function finishLogin() {
   return true;
 }
 
-export async function renderForum(el, { course = '', courseTitle = '', embedded = false } = {}) {
+async function renderForum0(el, { course = '', courseTitle = '', embedded = false } = {}) {
   if (!forumReady) return notReady(el);
   el.innerHTML = '<p class="meta">جارٍ التحميل…</p>';
   const c = await sb();
@@ -113,7 +118,7 @@ export async function renderForum(el, { course = '', courseTitle = '', embedded 
   }
 }
 
-export async function renderQuestion(el, id) {
+async function renderQuestion0(el, id) {
   if (!forumReady) return notReady(el);
   const c = await sb();
   const user = await currentUser();
@@ -251,7 +256,7 @@ const KINDS = { syllabus: 'مفردات المادة', lecture: 'ملزمة أو
 const STATUS = { pending: 'قيد المراجعة', approved: 'معتمد', rejected: 'مرفوض' };
 const sizeTxt = b => b > 1048576 ? (b / 1048576).toFixed(1) + ' م.ب' : Math.ceil(b / 1024) + ' ك.ب';
 
-export async function renderUpload(el, dept = '', structure = null) {
+async function renderUpload0(el, dept = '', structure = null) {
   if (!forumReady) return notReady(el);
   const user = await currentUser();
   el.innerHTML = `<p>ارفع الملفات المجانية لمواد قسمك: المفردات الرسمية، والملازم، وأسئلة السنوات السابقة، وإعلانات الامتحان التنافسي. يراجع المشرف كل ملف قبل أن يدخل المنصة.</p><div id="auth"></div><div id="upForm"></div><div id="mine"></div>`;
