@@ -1,12 +1,12 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798368712';
-import { initShell, settingsView } from './shell.js?v=1798368712';
-import { upgradeIcons, icon, iconName } from './icons.js?v=1798368712';
-import { counters, enter } from './visual.js?v=1798368712';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798368712';
-import * as ret from './retrieval.js?v=1798368712';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798368712';
-import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798368712';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798369964';
+import { initShell, settingsView } from './shell.js?v=1798369964';
+import { upgradeIcons, icon, iconName } from './icons.js?v=1798369964';
+import { counters, enter } from './visual.js?v=1798369964';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798369964';
+import * as ret from './retrieval.js?v=1798369964';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798369964';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798369964';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -202,6 +202,8 @@ async function lessonExtras(el, cid, li) {
   el.innerHTML = `<section class="panel"><h2>تدرّب بيدك</h2><div class="end-a"><a class="act" href="#/book/${cid}?l=${li}">${icon('library')}<span><b>افتحه كتابًا</b><small>تمييز وملاحظات وأسئلة بين الصفحات</small></span></a>${labs.map(l => `<a class="act" href="#/lab/${l.id}">${icon('flask')}<span><b>${esc(l.t)}</b><small>مختبر الإنبيق</small></span></a>`).join('')}${pr.length ? `<a class="act" href="#/exams/problems?c=${cid}&l=${li}">${icon('calculator')}<span><b>مسائل عددية</b><small>${pr.map(x => esc(x.t)).slice(0, 3).join('، ')}</small></span></a>` : ''}<a class="act" href="#/exams/setup?c=${cid}">${icon('exam')}<span><b>امتحان المقرر</b><small>بتوقيت</small></span></a></div></section>`;
 }
 
+const UNREV = `<p class="unrev" role="note"><b>لم يراجعه مختص بعد.</b> كتبه المعيد وفُحص آليًّا، والمرجع أستاذ المقرر وكتابه.</p>`;
+const errBtn = (cid, li) => `<p class="errline"><button type="button" class="btn ghost small" data-err="${cid}:${li}">بلّغ عن خطأ في هذه المحاضرة</button></p>`;
 const labsOf = async cid => (await load('data/labs.json')).labs.filter(l => l.c.some(k => k.split(':')[0] === cid));
 async function courseView(id, tab = 'lectures', openL = 0) {
   let c;
@@ -218,7 +220,7 @@ async function courseView(id, tab = 'lectures', openL = 0) {
   ${c.meta ? `<p class="meta">${esc(c.meta)}</p>` : ''}
   <h1>${esc(c.title)}</h1><p>${esc(c.summary)}</p>
   <div class="row-links"><a class="btn" href="#/book/${id}">افتح الكتاب التفاعلي</a><a class="btn ghost" href="#/exams/setup?c=${id}">امتحان بتوقيت</a><a class="btn ghost" href="#/exams/duel?c=${id}">تحدَّ زميلًا</a></div><div id="cx"></div>
-  ${await (async () => { const Q = await load('data/quality.json').catch(() => null); const qc = Q?.courses?.[id]; return qc?.sensitive && qc.status !== 'reviewed' ? sensWarn(qc.field) : ''; })()}
+  ${await (async () => { const Q = await load('data/quality.json').catch(() => null); const qc = Q?.courses?.[id]; return !qc || qc.status === 'reviewed' ? '' : qc.sensitive ? sensWarn(qc.field) : UNREV; })()}
   <div class="tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" class="${k === tab ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div>
   <div id="tabBody"></div>`, home ? 'colleges' : 'common', c.title);
 
@@ -229,7 +231,7 @@ async function courseView(id, tab = 'lectures', openL = 0) {
     history.replaceState(null, '', `#/course/${id}/${k}`);
     if (k === 'syllabus') body.innerHTML = `<div class="card"><ol>${c.syllabus.map(x => `<li>${esc(x)}</li>`).join('')}</ol>${c.syllabusSource ? `<p class="meta">المصدر: ${esc(c.syllabusSource)}</p>` : ''}</div>`;
     if (k === 'lectures') {
-      body.innerHTML = c.lectures.map((l, i) => `<details class="lecture" id="lec${i}" ${i === openL ? 'open' : ''}><summary><span class="num">${i + 1}</span>${esc(l.title)}</summary><div class="body">${l.html}${l.questions ? `<h4>أسئلة المحاضرة</h4><div data-lq="${i}"></div>` : ''}</div></details>`).join('');
+      body.innerHTML = c.lectures.map((l, i) => `<details class="lecture" id="lec${i}" ${i === openL ? 'open' : ''}><summary><span class="num">${i + 1}</span>${esc(l.title)}</summary><div class="body">${l.html}${l.questions ? `<h4>أسئلة المحاضرة</h4><div data-lq="${i}"></div>` : ''}${errBtn(id, i)}</div></details>`).join('');
       body.querySelectorAll('[data-lq]').forEach(d => quiz(d, { id: `${c.id}-l${d.dataset.lq}`, quiz: c.lectures[+d.dataset.lq].questions }));
       if (openL) setTimeout(() => document.getElementById('lec' + openL)?.scrollIntoView({ block: 'start' }), 50);
     }
@@ -584,7 +586,10 @@ function about() {
   view(`${pagenav('', '')}<h1>عن «المعيد»</h1><div class="card">
   <p>في الجامعات العربية يرافق المعيدُ الطالبَ في القاعات والمختبرات، فيعيد شرح المحاضرة ويجيب عن أسئلته. وعلى هذا المعنى بُنيت المنصة: رفيق للطالب الجامعي العراقي في كل الاختصاصات العلمية والإنسانية.</p>
   <p>تبدأ المنصة بالمواد المشتركة وترجمان المصطلحات والتعليمات الجامعية والمنتدى، ثم تتسع إلى مواد كل قسم بالتعاون مع الأساتذة.</p>
-  <p>فكرة المنصة وإدارتها: الأستاذ الدكتور عماد محمد فرحان.</p></div>`, '', 'عن المنصة');
+  <p>المنصة مجانية، ومستقلة عن وزارة التعليم العالي والجامعات. المفردات الأسبوعية منقولة من وثائق نشرتها الجامعات، ومع كل وثيقة رابطها.</p>
+  <p>الشروح والأسئلة من إعداد المعيد بمساعدة أدوات الذكاء الاصطناعي، وفُحصت آليًّا. ومراجعة الأساتذة المختصين تجري تباعًا، ويحمل كل شرح لم يُراجع تنبيهًا بذلك.</p>
+  <p>فكرة المنصة وإدارتها: الأستاذ الدكتور عماد محمد فرحان.</p>
+  <p><button type="button" class="btn ghost small" data-err="site">راسل الإدارة</button> <a class="btn ghost small" href="#/quality">الجودة وحالة المراجعة</a></p></div>`, '', 'عن المنصة');
 }
 function privacyView() {
   view(`${pagenav('#/about', 'عن المنصة')}<h1>الخصوصية وشروط الاستخدام</h1>
@@ -596,7 +601,8 @@ function privacyView() {
   <section class="card section"><h2 style="margin-top:0">حقوقك</h2><ul>
     <li>تصدير سجلك ملفًّا، ومسحه من الجهاز، وحذف نسختك المحفوظة في الحساب، من صفحة <a href="#/progress">تقدمي</a>.</li>
     <li>للإبلاغ عن مشاركة مسيئة أو خاطئة في المنتدى اضغط «إبلاغ» تحتها، فيصل البلاغ إلى المشرف وحده ولا يظهر اسمك لصاحب المشاركة.</li>
-    <li>طلب حذف حسابك أو ما نشرته في المنتدى بمراسلة إدارة المنصة عبر <a href="#/forum">المنتدى</a>.</li></ul></section>
+    <li>للإبلاغ عن خطأ علمي اضغط «بلّغ عن خطأ» في آخر المحاضرة. لا يلزمك حساب، ويصل البلاغ إلى المشرف وحده.</li>
+    <li>لطلب حذف حسابك أو ما نشرته: <button type="button" class="btn ghost small" data-err="site">راسل الإدارة</button></li></ul></section>
   <section class="card section"><h2 style="margin-top:0">طبيعة المحتوى</h2><ul>
     <li>المفردات الأسبوعية منقولة بنصها من وثائق الجامعات المنشورة، مع رابط كل وثيقة، والمرجع النهائي هو الجامعة وأستاذ المقرر.</li>
     <li>الشروح والأسئلة من إعداد المعيد للتعلم والتدريب، وتظهر عليها حالة مراجعتها. والشروح الطبية والقانونية والشرعية غير المراجعة يُنبَّه عليها صراحة، ولا تُعتمد في تشخيص أو علاج أو فتوى أو رأي قانوني.</li>
@@ -607,6 +613,7 @@ function privacyView() {
     <li>الوثائق المرفوعة تُراجع قبل نشرها، ولا يُنشر منها إلا ما ثبت أنه رسمي ومسموح بنشره.</li></ul></section>`, '', 'الخصوصية وشروط الاستخدام');
 }
 function notFound() {
+  if (!navigator.onLine) return view(`${pagenav('', '')}<div class="empty"><h2>هذه الصفحة تحتاج اتصالًا</h2><p>أنت غير متصل بالإنترنت، وهذه الصفحة لم تُحفظ على جهازك من قبل. الصفحات التي فتحتها سابقًا تعمل دون اتصال.</p><p><button class="btn" onclick="location.reload()">أعد المحاولة</button></p></div>`, '', 'دون اتصال');
   view(`${pagenav('', '')}<div class="empty"><h2>الصفحة غير موجودة</h2><p>ربما تغير الرابط. ارجع إلى <a href="#/">الرئيسة</a>.</p></div>`, '', 'غير موجودة');
 }
 
@@ -614,7 +621,8 @@ function notFound() {
 // الوحدات الكبيرة تُحمَّل عند أول زيارة لها فقط
 const mods = {};
 const mod = (f, init) => mods[f] ||= import(`./${f}.js?v=${VER}`).then(m => { m[init](CTX); return m; }).catch(e => { delete mods[f]; throw e; });
-const labM = () => mod('lab', 'initLab'), bookM = () => mod('book', 'initBook'), examM = () => mod('exams', 'initExams'), mapM = () => mod('map', 'initMap');
+const labM = () => mod('lab', 'initLab'), bookM = () => mod('book', 'initBook'), examM = () => mod('exams', 'initExams'), mapM = () => mod('map', 'initMap'), repM = () => mod('reports', 'initReports');
+document.addEventListener('click', e => { const b = e.target.closest('[data-err]'); if (b) repM().then(m => m.openReport(b.dataset.err)).catch(() => toast('تعذر فتح النموذج. تحقق من الاتصال.')); });
 let busyN = 0;
 async function route() {
   const me = ++busyN; const t = setTimeout(() => { if (me === busyN) document.documentElement.classList.add('busy'); }, 140);
@@ -670,7 +678,7 @@ async function route0() {
       case 'about': return about();
       case 'privacy': return privacyView();
       case 'settings': return settingsView();
-      case 'admin': view(`${pagenav('#/forum', 'المنتدى')}<h1>لوحة المشرف</h1><div id="adm"></div><div id="reqadm" class="section"></div>`, 'forum', 'لوحة المشرف'); renderRequestsAdmin(document.getElementById('reqadm')); return renderAdmin(document.getElementById('adm'));
+      case 'admin': view(`${pagenav('#/forum', 'المنتدى')}<h1>لوحة المشرف</h1><div id="desk"></div><div id="adm"></div><div id="reqadm" class="section"></div>`, 'forum', 'لوحة المشرف'); repM().then(async m => { const a = document.getElementById('adm'), d = document.getElementById('desk'); const u = await currentUser().catch(() => null); if (u && d && a) m.reviewDesk(d); }); renderRequestsAdmin(document.getElementById('reqadm')); return renderAdmin(document.getElementById('adm'));
       case 'forum':
         if (p[1] === 'q') { view(`${pagenav('#/forum', 'المنتدى')}<div id="fq"></div>`, 'forum', 'سؤال'); return renderQuestion(document.getElementById('fq'), +p[2]); }
         view(`${pagenav('', '')}<h1>المنتدى</h1><div id="fb"></div>`, 'forum', 'المنتدى');
@@ -701,8 +709,8 @@ document.getElementById('themeBtn').onclick = () => { const t = document.documen
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', e => { if (store.get('theme', null) == null) applyTheme(e.matches ? 'dark' : 'light'); });
 syncThemeBtn();
 initShell({ icon, store, applyTheme, view, pagenav });
-const CTX = { VER, load, view, pagenav, notFound, icon, iconFor: r => icon(iconName(r)), St, persist, giveXP, toast, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm, sensWarn, store, termCard, mixQ, dirIdx, norm, counters };
-initLearn({ ret, bindDownload, courseHtml, view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, pendingTasks, upgrade: upgradeIcons, counters, viewHome, lessonExtras, dayQ: async el => { try { await (await examM()).dailyCard(el); } catch { el?.remove(); } } });
+const CTX = { sb, currentUser, forumReady, errBtn, UNREV, VER, load, view, pagenav, notFound, icon, iconFor: r => icon(iconName(r)), St, persist, giveXP, toast, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm, sensWarn, store, termCard, mixQ, dirIdx, norm, counters };
+initLearn({ ret, bindDownload, courseHtml, view, load, pagenav, notFound, termCard, renderForum, sb, currentUser, forumReady, icon, pendingTasks, upgrade: upgradeIcons, counters, viewHome, lessonExtras, errBtn, dayQ: async el => { try { await (await examM()).dailyCard(el); } catch { el?.remove(); } } });
 initLife({ view, load, pagenav, notFound, dirIdx, St, persist, giveXP, toast, myCourseNames });
 initExport({ load });
 // نرسم الصفحة فورًا، ثم نزامن الحساب في الخلفية ونعيد الرسم إن وصل سجل أحدث

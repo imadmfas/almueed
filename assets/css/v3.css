@@ -228,3 +228,11 @@ body{overflow-x:clip}
 .hadith{font-weight:600;border-inline-start:3px solid var(--gold);padding-inline-start:12px}
 .bayt{display:flex;flex-wrap:wrap;gap:0 28px;justify-content:center;font-weight:600;line-height:2;margin:10px 0}
 .m{display:inline-block;max-width:100%}
+
+/* بلاغ الخطأ وتنبيه عدم المراجعة */
+.unrev{border-inline-start:3px solid var(--c-warn);background:color-mix(in srgb,var(--c-warn) 7%,var(--bg-elev));border-radius:var(--radius-s);padding:8px 12px;margin:10px 0;font-size:var(--fs-label);line-height:1.7}
+.refs a{color:color-mix(in srgb,var(--link,#17876a) 85%,var(--ink))}
+.errline{margin:14px 0 4px}
+.errdlg{border:1px solid var(--line);border-radius:18px;background:var(--bg-elev);color:inherit;width:min(520px,calc(100vw - 24px));max-height:90dvh;overflow:auto;padding:18px}
+.errdlg::backdrop{background:rgba(8,12,22,.55)}
+.errdlg h2{margin:0 0 4px}.errdlg label{display:grid;gap:6px;margin:12px 0}.errdlg select,.errdlg textarea{width:100%;font:inherit}

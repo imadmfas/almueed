@@ -528,6 +528,7 @@ export async function topicView(pid, oid, k) {
   if (!lec) return;
   const tb = document.getElementById('tb');
   X.lessonExtras(document.getElementById('tx'), w.L[0], w.L[1]);
+  document.getElementById('tx')?.insertAdjacentHTML('afterend', X.errBtn(w.L[0], w.L[1]));
   // حفظ المفردة للعودة إليها من الرئيسة
   const bmB = document.getElementById('bmBtn');
   if (bmB) bmB.onclick = () => { S.bm = S.bm || []; const on = S.bm.some(b => b.k === w.id);
@@ -684,6 +685,8 @@ function bindAsk(root, { only = null, hint = '', links = null } = {}) {
   if (hint) f.q.value = '';
   f.onsubmit = async e => {
     e.preventDefault(); const q = f.q.value.trim(); if (!q) return;
+    // مقرر جرائم نظام البعث لا يُشرح ولا يُربط بأي شرح
+    if (/(نظام|حزب|جرائم)\s*(ال)?بعث|\bba'?a?th\b/i.test(q)) { out.innerHTML = '<p>لا يقدّم المعيد شرحًا لهذا المقرر. ارجع إلى كتاب المقرر وأستاذه.</p>'; return; }
     out.innerHTML = '<p class="meta">جارٍ البحث في الشروح…</p>';
     const sv = root.querySelector('#askScope')?.value;
     const scope = only || (sv === 'all' ? null : sv?.startsWith('c:') ? sv.slice(2).split(',').filter(Boolean) : root.querySelector('#askScope')?.dataset.mine?.split(',').filter(Boolean)) || null;
@@ -734,8 +737,8 @@ export async function reviewView() {
   <div id="rv" class="panel"></div>`, 'progress', 'مراجعة أخطائي');
   const el = document.getElementById('rv');
   if (!qs.length) { el.innerHTML = '<p>لا أخطاء مسجلة الآن. حين تخطئ في اختبار أو امتحان تجريبي يظهر السؤال هنا لتعود إليه.</p><a class="btn small" href="#/me">عودة إلى منهجي</a>'; return; }
-  quizBox(el, qs, pct => { award(Math.round(pct / 10)); save(); el.insertAdjacentHTML('beforeend', '<button class="btn small" id="rvAgain">جولة أخرى</button>'); document.getElementById('rvAgain').onclick = reviewView; }, { title: `${qs.length} سؤالًا للمراجعة` });
-  el.querySelectorAll('.q').forEach((b, i) => b.querySelector('b').insertAdjacentHTML('afterend', `<small class="meta"> — ${esc(qs[i].__src)} · أخطأت فيه ${S.miss[qKey(qs[i])]?.n || 1} مرة</small>`));
+  quizBox(el, qs, pct => { award(Math.round(pct / 10)); save(); el.insertAdjacentHTML('beforeend', '<button class="btn small" id="rvAgain">جولة أخرى</button>'); document.getElementById('rvAgain').onclick = reviewView; }, { title: `${qs.length === 1 ? 'سؤال واحد' : qs.length === 2 ? 'سؤالان' : qs.length <= 10 ? `${qs.length} أسئلة` : `${qs.length} سؤالًا`} للمراجعة` });
+  el.querySelectorAll('.q').forEach((b, i) => b.querySelector('b').insertAdjacentHTML('afterend', `<small class="meta"> — ${esc(qs[i].__src)} · عدد مرات الخطأ: ${S.miss[qKey(qs[i])]?.n || 1}</small>`));
   el.insertAdjacentHTML('afterbegin', labelGen);
 }
 
@@ -866,8 +869,8 @@ export async function qualityView() {
 
 /* ---------------- طلبات المناهج (للمشرف) ---------------- */
 export async function renderRequestsAdmin(el) {
-  const { data, error } = await (await sb()).from('curriculum_requests').select('*').order('created_at', { ascending: false }).limit(500);
-  if (error) { el.innerHTML = `<p class="meta">تعذر تحميل طلبات المناهج.</p>`; return; }
+  const { data, error } = await (await sb()).from('curriculum_requests').select('*').or('period.is.null,period.neq.content-report').order('created_at', { ascending: false }).limit(500);
+  if (error || !data) { el.innerHTML = `<p class="meta">تعذر تحميل طلبات المناهج.</p>`; return; }
   const cols = ['id', 'created_at', 'university', 'college', 'department', 'stage', 'period', 'course', 'note', 'notify', 'status'];
   el.innerHTML = `<h2>طلبات المناهج (${data.length})</h2><p class="meta">صدّرها لنظام جمع المناهج الوطني بصيغة CSV.</p>
     <button class="btn small" id="csv">تصدير CSV</button>
