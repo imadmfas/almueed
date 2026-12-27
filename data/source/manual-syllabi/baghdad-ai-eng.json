@@ -1,0 +1,1263 @@
+{
+ "university": "جامعة بغداد",
+ "college": "كلية الذكاء الاصطناعي",
+ "department": "التطبيقات الهندسية",
+ "year": "2025-2026",
+ "courses": [
+  {
+   "name": "التفاضل والتكامل",
+   "nameEn": "Calculus",
+   "code": "AIC1102",
+   "ects": "6",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 2,
+   "weeks": [
+    [
+     "1",
+     "Fundamental Number Theory and Inequalities Overview of the properties of real numbers and principles of inequalities.",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Intervals and Absolute Values Study of interval notation and absolute values, as well as strategies for solving inequality problems.",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Coordinate Geometry and Inclination Application of the Cartesian coordinate system and concepts of angle inclination in geometry.",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Functions Definition, classification, and operations involving functions, including their domain and range.",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Properties of Limits Examination of limits, basic limit laws, and their applications.",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Continuity Analysis of function continuity and criteria for assessing it.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Trigonometric Functions Overview of trigonometric functions, their identities, and applications.",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Derivative Rules Review differentiation rules for polynomials, exponential, and logarithmic functions.",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Trigonometric Derivatives Exploration of differentiation rules for trigonometric functions and their inverses.",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Applications of Derivatives Introduction to L'Hôpital's Rule, understanding increasing and decreasing functions, and concavity.",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Extreme Value and Mean Value Theorems Discussion of essential calculus theorems related to real-world optimization.",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Integration Overview of fundamental principles and techniques of integration.",
+     "theoretical"
+    ],
+    [
+     "14",
+     "The First Fundamental Theorem of Calculus An explanation of the relationship between integrals and derivatives is illustrated with examples.",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Review Comprehensive review of all topics in preparation for the end-of-term assessment.",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "اللغة الإنكليزية 1",
+   "nameEn": "English 1",
+   "code": "UOB102",
+   "ects": "2",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 8,
+   "weeks": [
+    [
+     "1",
+     "Introduction to verb to Be, Possessive, making plural nouns",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Present simple, Adverbs of frequency, adjectives, Question words,",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Pronouns, this/that, there, indefinite & definite articles, Expression of quantity",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Was/ were, Past simple, irregular verbs, Prepositions",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Present continuous, Present simple and Present continuous, Future plans.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Future, adverbs.",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Time clauses, Conditionals, Participles",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Present perfect continuous, verb Patterns, infinitives.",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Past perfect, Noun phrases, Reflexive pronouns",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Reported Speech, Relative clauses",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "التفكير النقدي",
+   "nameEn": "Critical Thinking",
+   "code": "AIC1103",
+   "ects": "4",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 14,
+   "weeks": [
+    [
+     "1",
+     "Introduction to Critical Thinking  Introduction and motivation  Definitions and origins  Mental and behavioral traits  Common cognitive biases  Reading, argument, and evidence  Real-world analysis Reading: - Critical Thinking Skills: Effective Analysis, Argument and Reflection , by: Stella Cottrell - @ 2024 , 4th ed..",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Rules for Constructing Logical Arguments  General Rules for Good Arguments  Examples and Statistics  Arguing by Analogy  From Short Argument to Full Essay Reading: - Weston, A Rulebook for Arguments, Chapters 1–3.",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Logic and Fundamentals of Reasoning  Reasoning  Inference  Comparison of Reasoning and Inference  Types of Inference  Deductive and Inductive Logic  Structure of Logical Arguments  Common Logical Fallacies Reading: - Critical Thinking in the Age of Artificial Intelligence, Chapter 1&2",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Analyzing and Evaluating Arguments  Argument Analysis  Evaluation Criteria  Evaluating Information Sources  Applications in AI  Advanced Skills and Practical Tips  Real-World Case Studies Reading: - Critical Thinking: Tools for Taking Charge of Your Professional and Personal Life",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Cognitive and Data Biases  Cognitive biases: confirmation bias, anchoring.  Data and algorithmic biases.",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Creative Thinking and Problem Solving  Accuracy vs. Precision/Recall.  Overfitting and Underfitting. Reading: Absolute Essentials of Creative Thinking and Problem Solving\" Tony Proctor",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Statistical Thinking and Decision-Making  Statistical thinking Principles  Probability and Uncertainty Reading: Critical Thinking and Creative Analogies in Statistics, Science, and Technology Essential Skills for the AI Era",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Statistical Thinking and Decision-Making  Correlation and Casual  Data – Driven Decision Reading: Critical Thinking and Creative Analogies in Statistics, Science, and Technology Essential Skills for the AI Era",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Effective Communication  The Logical Structure of Communication",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Effective Communication  Psychological Barriers to Effective Communication Reading: Paul, R & ,.Elder, L. (2006 .)Critical Thinking: Tools for Taking Charge of Your Learning and Your Life(",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Decisions Under Uncertainty  Expected Utility.  Value of Information. Reading: Decision Making Under Uncertainty: Theory and Application",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Model Interpretation (Explainable AI)  Basic principles of model interpretation.  Limits of interpretation. Reading: Interpretable Machine Learning** ـل Christoph Molnar",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Ethics and Responsibility in AI  Issues of privacy, transparency, and fairness.  Principles of AI ethics. Reading: The Ethics of Artificial Intelligence",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Introduction to Critical Thinking - Practical Application - Cognitive Bias Identification Exercise: Students analyze real-world examples (news articles, advertisements) to identify cognitive biases such as confirmation bias, anchoring bias, and availability heuristic - Argument vs. Non-Argument Classification: Interactive exercises where students distinguish between arguments and mere assertions - Group Discussion: Analyzing case studies demonstrating the importance of critical thinking in everyday decision-making - Self-Assessment Tool: Students complete a critical thinking skills inventory to identify their baseline strengths and areas for development",
+     "practical"
+    ],
+    [
+     "2",
+     "Constructing and Analyzing Arguments - Argument Mapping Workshop: Students practice creating visual argument maps (premise-conclusion diagrams) for complex arguments from various sources - Examples and Statistics Analysis: Evaluating the strength and relevance of examples",
+     "practical"
+    ],
+    [
+     "3",
+     "Logic Fundamentals - Hands-on Practice - Deductive Reasoning Exercises: Solving syllogisms and identifying valid/invalid argument forms (Modus Ponens, Modus Tollens, etc.) - Inductive Reasoning Practice: Analyzing patterns and making probabilistic inferences from data sets - Logical Fallacy Hunt: Students examine opinion pieces, political speeches, or social media posts to identify and categorize common logical fallacies (ad hominem, straw man, false dilemma, slippery slope, etc.) - Truth Tables Construction: Practicing formal logic through truth table exercises for basic logical operators - Case Study Analysis: Evaluating the logical structure of arguments in AI-related ethical debates",
+     "practical"
+    ],
+    [
+     "4",
+     "Evaluating Arguments and Sources - Source Credibility Assessment: Students evaluate multiple online sources on the same topic using CRAAP test (Currency, Relevance, Authority, Accuracy, Purpose) - Fact-Checking Exercise: Using fact-checking tools and techniques to verify claims from news articles and social media - AI-Generated Content Analysis: Identifying potential biases, inaccuracies, or limitations in AI-generated text - Comparative Analysis: Students compare treatment of the same topic across different media outlets to identify bias and perspective - Group Presentation Preparation: Begin working on critical analysis projects",
+     "practical"
+    ],
+    [
+     "5",
+     "Cognitive and Data Biases Workshop - Cognitive Bias Simulation Games: Interactive activities demonstrating confirmation bias, anchoring effect, and availability heuristic - Dataset Bias Detection: Students analyze real datasets to identify sampling bias, selection bias, and measurement bias - Algorithmic Bias Case Studies: Examining documented cases of algorithmic bias (facial recognition, hiring algorithms, credit scoring) - Debiasing Strategies Practice: Applying techniques to minimize cognitive biases in decision-making",
+     "practical"
+    ],
+    [
+     "6",
+     "Creative Problem-Solving Workshop - Brainstorming Session: Using structured techniques (mind mapping, SCAMPER, six thinking hats) to generate creative solutions - Lateral Thinking Puzzles: Solving non-traditional problems requiring creative approaches - Overfitting/Underfitting Exercise: Analyzing machine learning model performance scenarios and determining appropriate model complexity - Precision vs. Recall Trade-offs: Practical exercises on balancing different performance metrics in AI systems - Innovation Challenge: Students apply creative thinking to propose solutions for real- world problems - Quiz 1 Review and Discussion",
+     "practical"
+    ],
+    [
+     "8",
+     "Statistical Thinking - Principles and Probability - Descriptive Statistics Exercise: Students analyze real datasets, calculating and interpreting measures of central tendency and variability - Probability Scenarios: Solving real-world probability problems (medical testing, risk assessment) - Bayesian Reasoning Practice: Applying Bayes' theorem to update beliefs based on new evidence - Uncertainty Quantification: Exercises on expressing and communicating uncertainty appropriately - Data Visualization Critique: Evaluating the effectiveness and potential misleading aspects of various data visualizations",
+     "practical"
+    ],
+    [
+     "9",
+     "Correlation, Causation, and Data-Driven Decisions - Correlation Analysis: Using real datasets to calculate and interpret correlation coefficients - Causation vs. Correlation Exercises: Analyzing scenarios to distinguish between",
+     "practical"
+    ],
+    [
+     "10",
+     "Effective Communication - Logical Structure - Argument Structuring Workshop: Students practice organizing complex ideas into clear, logical presentations - Thesis Statement Development: Crafting strong, defensible thesis statements for argumentative essays - Counterargument Integration: Exercises on acknowledging and refuting opposing viewpoints effectively - Logical Flow Analysis: Students evaluate and improve the coherence and logical progression of sample texts - Presentation Skills Practice: Short individual presentations on course-related topics with peer feedback on logical structure",
+     "practical"
+    ],
+    [
+     "11",
+     "Overcoming Communication Barriers - Active Listening Exercise: Paired activities focusing on understanding before responding - Assumption Identification: Students analyze their own and others' unstated assumptions in arguments - Emotional Reasoning Recognition: Identifying when emotions override logic in decision-making and communication - Framing Effects Demonstration: Interactive exercises showing how message framing influences interpretation - Difficult Conversations Role-Play: Practicing critical thinking in emotionally charged discussions - Reflective Writing: Students analyze a personal communication challenge through a critical thinking lens",
+     "practical"
+    ],
+    [
+     "12",
+     "Decision-Making Under Uncertainty - Expected Utility Calculations: Students solve decision problems using expected value and expected utility - Decision Trees Construction: Creating and analyzing decision trees for multi-stage decisions under uncertainty - Value of Information Analysis: Calculating how much it's worth to obtain additional",
+     "practical"
+    ],
+    [
+     "13",
+     "Explainable AI and Model Interpretation - Black Box Model Exploration: Students interact with pre-trained machine learning models to understand their limitations in interpretability - Feature Importance Analysis: Using tools to identify which features most influence model predictions - LIME/SHAP Demonstrations: Hands-on practice with local interpretability methods - Ethical Implications Discussion: Case studies on consequences of using non- interpretable AI in high-stakes domains (healthcare, criminal justice) - Model Interpretation Presentation: Students present interpretations of a simple AI model's behavior - Project Report Guidelines and Workshop",
+     "practical"
+    ],
+    [
+     "14",
+     "AI Ethics - Privacy, Transparency, and Fairness - Ethical Dilemma Analysis: Students analyze real-world AI ethics case studies (facial recognition, autonomous vehicles, algorithmic hiring) - Privacy Impact Assessment: Evaluating privacy implications of AI systems and data collection practices - Fairness Metrics Workshop: Understanding and calculating different definitions of algorithmic fairness - Transparency Audit: Students assess the transparency and explainability of AI systems in real applications - Ethical Framework Application: Applying different ethical frameworks (consequentialism, deontology, virtue ethics) to AI scenarios - Debate Session: Structured debate on controversial AI ethics topics",
+     "practical"
+    ],
+    [
+     "15",
+     " Present final projects + critical discussion.  Final assessment: Written report + presentation",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الديمقراطية وحقوق الإنسان",
+   "nameEn": "Democracy and Human Rights",
+   "code": "UOB104",
+   "ects": "2",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 25,
+   "weeks": [
+    [
+     "1",
+     "معنى الحق لغة واصطلاحًا، معنى الحق في القانون والمواثيق الدولية، حقوق الإنسان والمواطنة",
+     "theoretical"
+    ],
+    [
+     "2",
+     "أنواع الحقوق: الحقوق المدنية، الحقوق السياسية، الحقوق الاقتصادية والاجتماعية والثقافية",
+     "theoretical"
+    ],
+    [
+     "3",
+     "خصائص حقوق الإنسان، تطور حقوق الإنسان عبر المراحل التاريخية، حقوق الإنسان في مرحلة العصور القديمة",
+     "theoretical"
+    ],
+    [
+     "4",
+     "حقوق الإنسان في العصور الوسطى، حقوق الإنسان في العصر الحديث",
+     "theoretical"
+    ],
+    [
+     "6",
+     "الآليات الوطنية والإجرائية لحقوق الإنسان",
+     "theoretical"
+    ],
+    [
+     "8",
+     "مفهوم الشرعة الدولية لحقوق الإنسان، الإعلان العالمي لحقوق الإنسان والقيمة القانونية له، العهد الدولي للحقوق المدنية والسياسية 1966 والعهد الدولي الخاص بالحقوق الاقتصادية والاجتماعية والثقافية 1966",
+     "theoretical"
+    ],
+    [
+     "10",
+     "الحقوق الفئوية والخاصة، التمييز الإيجابي لصالح الفئات المستضعفة، حقوق المرأة والطفل في المواثيق الدولية",
+     "theoretical"
+    ],
+    [
+     "11",
+     "الحقوق الفئوية والخاصة، حقوق ذوي الإعاقة والأقليات والاتفاقية الدولية للقضاء على جميع أشكال التمييز العنصري",
+     "theoretical"
+    ],
+    [
+     "12",
+     "الديمقراطية: المفاهيم التاريخية لنشأة الديمقراطية، أسس الديمقراطية، الجذور التاريخية للديمقراطية",
+     "theoretical"
+    ],
+    [
+     "13",
+     "تطور الديمقراطية في العصر الحديث",
+     "theoretical"
+    ],
+    [
+     "14",
+     "المتلازمات المؤسسية للديمقراطية: الدستور المكتوب، الانتخابات الدورية، التداول السلمي للسلطة، الفصل بين السلطات، المتلازمات المجتمعية والسياسية للديمقراطية",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "مقدمة في الذكاء الاصطناعي",
+   "nameEn": "Introduction to Artificial Intelligence",
+   "code": "AIC1104",
+   "ects": "5",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 31,
+   "weeks": [
+    [
+     "1",
+     "The Concept of Artificial Intelligence",
+     "theoretical"
+    ],
+    [
+     "2",
+     "The Technologies of AI",
+     "theoretical"
+    ],
+    [
+     "3",
+     "The Applications of AI",
+     "theoretical"
+    ],
+    [
+     "4",
+     "The Controversy of AI",
+     "theoretical"
+    ],
+    [
+     "5",
+     "The Development Trends for AI",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Introduction to Machine Learning",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Types of Machine Learning",
+     "theoretical"
+    ],
+    [
+     "9",
+     "The Overall Process of Machine Learning: Data Collection and Cleaning",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Data Conversion and Feature Selection",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Model Evaluation",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Common Algorithms of Machine Learning: Linear Regression and Logistic Regression",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Decision Tree and Support Vector Machine",
+     "theoretical"
+    ],
+    [
+     "14",
+     "k-Nearest Neighbors Algorithm",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Naive Bayes and Clustering Algorithm",
+     "theoretical"
+    ],
+    [
+     "16",
+     "Case Study",
+     "theoretical"
+    ],
+    [
+     "1",
+     "AI simulator Netlogo",
+     "practical"
+    ],
+    [
+     "2",
+     "AI simulator Netlogo",
+     "practical"
+    ],
+    [
+     "3",
+     "Introduction to Agent-Based Modeling (ABM) using NetLogo",
+     "practical"
+    ],
+    [
+     "4",
+     "computer modeling and how you can use it.",
+     "practical"
+    ],
+    [
+     "5",
+     "Wolf Sheep Predation, a predator-prey population model",
+     "practical"
+    ],
+    [
+     "6",
+     "Traffic Basic",
+     "practical"
+    ],
+    [
+     "7",
+     "Agents and Procedures",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "تنظيم الحاسوب ومعماريته",
+   "nameEn": "Computer Organization & Architecture",
+   "code": "AIEA1101",
+   "ects": "4",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 38,
+   "weeks": [
+    [
+     "1",
+     "General Introduction & Review",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Data Representation",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Combinational and sequential circuit",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Main Memory Organization",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Hierarchical memory organization",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Memory expansions and Instruction formats",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Central Processing Organization",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Execute Of Complete Instruction",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Performance of Computer",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Pipelining processing",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Direct Memory Access",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Input-Output Organization",
+     "theoretical"
+    ],
+    [
+     "14",
+     "RISC and CISC pipeline, SISD, MIMD, SIMD, SPMD, and Vector",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Huffman code instruction",
+     "theoretical"
+    ],
+    [
+     "1",
+     "General Introduction of Emulator 8086",
+     "practical"
+    ],
+    [
+     "2",
+     "Numbering System",
+     "practical"
+    ],
+    [
+     "3",
+     "assembly language (part1)",
+     "practical"
+    ],
+    [
+     "4",
+     "assembly language (part2)",
+     "practical"
+    ],
+    [
+     "5",
+     "assembly language (part3)",
+     "practical"
+    ],
+    [
+     "6",
+     "8086 interaction set1",
+     "practical"
+    ],
+    [
+     "7",
+     "8086 interaction set2",
+     "practical"
+    ],
+    [
+     "10",
+     "Variables",
+     "practical"
+    ],
+    [
+     "11",
+     "Inside the CPU",
+     "practical"
+    ],
+    [
+     "12",
+     "Memory Access",
+     "practical"
+    ],
+    [
+     "13",
+     "XCHG Instruction",
+     "practical"
+    ],
+    [
+     "14",
+     "Arithmetic Instruction",
+     "practical"
+    ],
+    [
+     "15",
+     "Register Flag",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "البرمجة الكيانية",
+   "nameEn": "Object Oriented Programming",
+   "code": "AICI201",
+   "ects": "8",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 46,
+   "weeks": [
+    [
+     "1",
+     "Introduction to OOP Paradigm vs. Object-Oriented Programming, Classes, Objects, Attributes, and Methods",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Encapsulation: Access Modifiers (private, protected, public), Constructors and Destructors",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Encapsulation (cont’d) Getters/Setters, Data Validation within Classes",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Abstraction: Abstract Classes vs. Concrete Classes, Interfaces and Contracts",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Inheritance: Single and Multi-level Inheritance",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Inheritance (cont’d) Method Overriding, Super/Base Class Mechanisms",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Polymorphism (cont’d) Runtime Polymorphism (Overriding), Dynamic Method Dispatch",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Class Relationships & UML: Association, Aggregation, Composition",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Class Relationships & UML (cont’d) Class/Object Diagrams, Translating Problem Statements into Designs",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Exception Handling in OOP Context: Custom Exception Classes, Try/Catch/Finally",
+     "theoretical"
+    ],
+    [
+     "12",
+     "File/Data Persistence with Objects: Object Serialization/Deserialization, Basic File I/O",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Design Principles & Best Practices: SOLID Principles (Intro), Design Patterns (Singleton, Factory, Observer)",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Testing & Debugging OOP Code: Unit Testing Basics, Debugging Object Interactions",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Case Studies & Applied Mini-Projects: Real-World Modeling, Integrative Capstone-Style Project",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Introduction to the Programming Environment and IDE Setup",
+     "practical"
+    ],
+    [
+     "2",
+     "Defining Classes and Objects with Attributes and Methods",
+     "practical"
+    ],
+    [
+     "3",
+     "Encapsulation (Access Modifiers, Getters/Setters, Constructors)",
+     "practical"
+    ],
+    [
+     "4",
+     "Abstraction (Abstract Classes and Interfaces)",
+     "practical"
+    ],
+    [
+     "5",
+     "Inheritance (Building Class Hierarchies)",
+     "practical"
+    ],
+    [
+     "6",
+     "Polymorphism (Method Overloading and Overriding)",
+     "practical"
+    ],
+    [
+     "7",
+     "UML Class Diagrams and Class Relationships",
+     "practical"
+    ],
+    [
+     "8",
+     "Exception Handling (Custom Exceptions and Try/Catch)",
+     "practical"
+    ],
+    [
+     "9",
+     "File Handling and Object Serialization",
+     "practical"
+    ],
+    [
+     "10",
+     "Integrative Mini-Project (Applying All Four OOP Pillars) Part 1",
+     "practical"
+    ],
+    [
+     "11",
+     "Integrative Mini-Project (Applying All Four OOP Pillars) Part 2",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الاحتمالات والإحصاء",
+   "nameEn": "Probability and Statistics",
+   "code": "AIC1203",
+   "ects": "2",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 53,
+   "weeks": [
+    [
+     "1",
+     "Introduction and basic concepts of statistics and definitions. Types of data sets, types of sampling and collecting data.",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Construction of frequency distributions (grouped data and ungrouped data ) Relative frequency distributions and cumulative frequency distributions (less than & more than)",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Frequency Distribution Charts : Histogram, Polygon, curve and Pie charts.",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Measures of Central Tendency , Measures of Variation",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Introduction to probability and counting rules",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Combinations and Permutation",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Probability of discrete random variable",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Probability of continuous discrete random",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Moments computing of density and mas function",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Discrete probability distribution: (Uniform -Binomial)",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Continuous probability distribution(Uniform , Normal)",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Simulation experiments and data generation",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "مبادئ الدوائر الكهربائية",
+   "nameEn": "Principles of Electrical Circuits",
+   "code": "AIEA1202",
+   "ects": "4",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 58,
+   "weeks": [
+    [
+     "1",
+     "Introduction - Difference between Circuit Theory and Field Theory",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Units and Notations & Resistance, Ohm’s Law",
+     "theoretical"
+    ],
+    [
+     "3",
+     "D.C. Series Circuits, D.C. Parallel Circuits",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Kirchhoff’s Voltage Law, voltage divider rule, Kirchhoff’s Current Law, current divider rule",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Current Sources, Sources Conversion",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Mesh and Nodal Analysis",
+     "theoretical"
+    ],
+    [
+     "7",
+     "∆-Y and Y-∆ conversions",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Superposition Theorem",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Thevenin’s Theorem , Norton’s Theorem , Maximum Power Transfer Theorem",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Sinusoidal and Alternating Waves",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Response of basic resistor,inductor and capacitor elements to sin voltage",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Complex Numbers",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Series and Parallel A.C. Circuits",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Phase Drawing",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Introduction to LAB Instruments & tools",
+     "practical"
+    ],
+    [
+     "2",
+     "ohm’s law",
+     "practical"
+    ],
+    [
+     "3",
+     "Kirchhoff's Laws",
+     "practical"
+    ],
+    [
+     "4",
+     "delta -star conversion",
+     "practical"
+    ],
+    [
+     "5",
+     "superposition theory",
+     "practical"
+    ],
+    [
+     "6",
+     "Norton theory",
+     "practical"
+    ],
+    [
+     "7",
+     "Thevenin’s theory",
+     "practical"
+    ],
+    [
+     "9",
+     "ac signals oscilloscope",
+     "practical"
+    ],
+    [
+     "10",
+     "passive element connection (series and parallel)",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الميكانيك الهندسي (السكون)",
+   "nameEn": "Engineering Mechanics / Statics",
+   "code": "AIEA1201",
+   "ects": "4",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 63,
+   "weeks": [
+    [
+     "1",
+     "Introduction to Engineering Mechanics, fundamental concepts, units, vectors and scalars, Newton's laws, and free-body diagrams.",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Force vectors, vector operations, Cartesian vectors, and applications.",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Equilibrium of a particle in two and three dimensions.",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Force system resultants, moment of a force, couple moments, and equivalent force systems.",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Structural analysis: Trusses, method of joints, and method of sections.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Frames and machines, analysis of internal and external forces.",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Centroids and centers of gravity of lines, areas, and composite bodies.",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Area moments of inertia and the parallel-axis theorem.",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Virtual work and potential energy methods for equilibrium.",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Distributed loads, internal force analysis, and an introduction to shear force and bending moment diagrams.",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "التفاضل والتكامل 2",
+   "nameEn": "Calculus II",
+   "code": "CAI1202",
+   "ects": "6",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 69,
+   "weeks": [
+    [
+     "1",
+     "Approximating Areas, Sigma Notation, Riemann Sums",
+     "theoretical"
+    ],
+    [
+     "2",
+     "The Definite Integral",
+     "theoretical"
+    ],
+    [
+     "3",
+     "The Fundamental Theorem of Calculus, Indefinite Integrals, Substitution Method",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Definite Integral Substitution, Area Between Curves",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Volumes Using Cross-Sections, Volumes Using Cylindrical Shells",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Arc Length, Areas of Surfaces of Revolution",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Work and Fluid Forces, Moments, Centers of Mass",
+     "theoretical"
+    ],
+    [
+     "9",
+     "The Logarithm Defined as an Integral",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Hyperbolic Functions",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Basic Integration Formulas, Integrating by Parts",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Trigonometric Substitutions, Integration by Partial Fractions",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Improper Integrals",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Parameterization of Plane Curves, Calculus with Parametric Curves",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Polar Coordinates, Graphing Polar Coordinate Equations, Areas and Lengths",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "الرسم الهندسي",
+   "nameEn": "Engineering Drawing",
+   "code": "AIC1204",
+   "ects": "4",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+   "page": 74,
+   "weeks": [
+    [
+     "1",
+     "Introduction to Engineering Drawing, drawing standards (ISO), drawing instruments, sheet layout, line types, and lettering",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Scales, geometric constructions, and dimensioning principles",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Orthographic projection: Principles, projection of points and lines",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Projection of planes and true shapes",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Projection of solids (prisms, pyramids, cylinders, cones)",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Advanced projection of solids in different positions",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Sectional views: Full, half, offset, and broken sections",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Auxiliary views and visualization techniques",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Isometric projection: Principles and methods",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Isometric drawing from orthographic views",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Orthographic drawing from isometric views",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Development of surfaces of common solids",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Working drawings, dimensioning, and engineering symbols",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Assembly and detail drawings of simple mechanical components",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Introduction to SolidWorks: User interface, file management, templates, units, and navigation",
+     "practical"
+    ],
+    [
+     "2",
+     "Basic 2D sketching: Lines, circles, arcs, rectangles, polygons, trim, offset, and sketch constraints",
+     "practical"
+    ],
+    [
+     "3",
+     "Advanced sketching: Smart dimensions, geometric relations, sketch editing, and fully defined sketches",
+     "practical"
+    ],
+    [
+     "4",
+     "Basic 3D modeling: Extruded Boss/Base, Extruded Cut, Revolved Boss/Base, and Revolved Cut",
+     "practical"
+    ],
+    [
+     "5",
+     "Feature-based modeling: Fillet, Chamfer, Hole Wizard, Shell, Draft, and Rib features",
+     "practical"
+    ],
+    [
+     "6",
+     "Pattern and Mirror features: Linear, Circular, Sketch-driven Patterns, and Mirror",
+     "practical"
+    ],
+    [
+     "7",
+     "Advanced modeling: Sweep, Loft, Reference Geometry (Planes, Axes), and Helix/Spiral",
+     "practical"
+    ],
+    [
+     "9",
+     "Assembly modeling: Inserting components, standard mates, and assembly constraints",
+     "practical"
+    ],
+    [
+     "10",
+     "Advanced assemblies: Exploded views, interference detection, and assembly management",
+     "practical"
+    ],
+    [
+     "11",
+     "Engineering drawings: Standard views, projected views, dimensions, annotations, and centerlines",
+     "practical"
+    ],
+    [
+     "12",
+     "Advanced drawings: Section views, detail views, auxiliary views, broken views, and Bill of Materials (BOM)",
+     "practical"
+    ],
+    [
+     "13",
+     "Sheet metal and weldment basics (or practical part modeling exercises, depending on program requirements)",
+     "practical"
+    ],
+    [
+     "14",
+     "Integrated CAD project: Part modeling, assembly creation, and production drawing preparation",
+     "practical"
+    ]
+   ]
+  }
+ ],
+ "retrieved": "2026-12-27"
+}

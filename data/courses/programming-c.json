@@ -1,0 +1,600 @@
+{
+ "id": "programming-c",
+ "title": "الحاسوب والبرمجة بلغة C",
+ "icon": "⌨️",
+ "summary": "المرحلة الأولى في هندسة الذكاء الاصطناعي والإنسان الآلي: الحاسوب والخوارزميات والمخططات، والمتغيرات والإدخال والقرار والتكرار والمصفوفات والدوال، وكل برنامج مجرَّب بناتجه.",
+ "kind": "syllabus",
+ "lectures": [
+  {
+   "title": "الحاسوب والبرنامج: من العتاد إلى لغة C",
+   "html": "<p><b>مدخل:</b> الروبوت الذي يتبع خطًّا على الأرض لا يفهم العربية ولا الإنكليزية. يفهم أصفارًا وآحادًا. لغة ⁦C⁩ جسر قصير بين تفكيرك وتلك الأرقام.</p><h4>العتاد والبرمجيات</h4><ul><li><b>المعالج:</b> يجلب التعليمة ويفك ترميزها وينفذها.</li><li><b>الذاكرة الرئيسة:</b> تحفظ البرنامج وبياناته أثناء التشغيل، وتُمسح عند انقطاع التيار.</li><li><b>التخزين:</b> يحفظ الملفات بعد الإطفاء.</li><li><b>الإدخال والإخراج:</b> لوحة مفاتيح وشاشة، وفي الروبوت مستشعرات ومحركات.</li></ul> <h4>من النص إلى التنفيذ</h4><ol><li><b>التحرير:</b> كتابة ملف <span class='m'>hello.c</span>.</li><li><b>المعالجة الأولية:</b> تنفيذ أسطر مثل <span class='m'>#include</span>.</li><li><b>الترجمة:</b> تحويل الشيفرة إلى ملف كائني.</li><li><b>الربط:</b> ضم المكتبات وإنتاج ملف تنفيذي.</li><li><b>التشغيل.</b></li></ol><p>⁦C⁩ لغة <b>مترجمة</b>: يُحوَّل البرنامج كله قبل التشغيل، فيعمل بسرعة وبذاكرة قليلة. ولهذا تنتشر في الأنظمة المضمنة وبرمجة المتحكمات.</p> <h4>أول برنامج</h4><pre class='code'>#include &lt;stdio.h&gt;\n\nint main(void) {\n    printf(&quot;Hello, robot!\\n&quot;);\n    return 0;\n}</pre><p>الناتج:</p><pre class='code'>Hello, robot!</pre><p><span class='m'>main</span> نقطة البداية، و<span class='m'>stdio.h</span> تعرّف <span class='m'>printf</span>، و<span class='m'>\\n</span> سطر جديد، و<span class='m'>return 0</span> تبلغ النظام بانتهاء سليم. وكل عبارة تنتهي بفاصلة منقوطة.</p><div class='ex'><b>تطبيق:</b> على لينكس أو ويندوز بمترجم ⁦GCC⁩: <span class='m'>gcc hello.c -o hello -Wall</span> ثم <span class='m'>./hello</span>. الخيار <span class='m'>-Wall</span> يظهر التحذيرات، فاجعله عادة من اليوم الأول.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Hardware⁩</bdi>: العتاد، <bdi class='ltr'>⁦Compiler⁩</bdi>: المترجم، <bdi class='ltr'>⁦Preprocessor⁩</bdi>: المعالج الأولي، <bdi class='ltr'>⁦Linker⁩</bdi>: الرابط، <bdi class='ltr'>⁦Source Code⁩</bdi>: الشيفرة المصدرية، <bdi class='ltr'>⁦Executable⁩</bdi>: الملف التنفيذي، <bdi class='ltr'>⁦Header File⁩</bdi>: الملف الرأسي.</p><h4>أخطاء شائعة</h4><ul><li>نسيان الفاصلة المنقوطة، ويظهر الخطأ غالبًا في السطر التالي.</li><li>كتابة <span class='m'>Main</span> بحرف كبير؛ ⁦C⁩ تميز حالة الأحرف.</li><li>تعديل الشيفرة وتشغيل الملف القديم دون إعادة الترجمة.</li></ul><h4>الخلاصة</h4><p>اكتب، ترجم، اربط، شغّل. واقرأ أول رسالة خطأ قبل غيرها.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "المرحلة التي تنفذ ⁦#include⁩:",
+     "options": [
+      "الربط",
+      "المعالجة الأولية",
+      "التشغيل",
+      "التحرير"
+     ],
+     "answer": 1,
+     "why": "تسبق الترجمة وتدرج محتوى الملف الرأسي."
+    },
+    {
+     "q": "ما يُفقد محتواه عند انقطاع التيار:",
+     "options": [
+      "القرص",
+      "الذاكرة الرئيسة ⁦RAM⁩",
+      "ذاكرة الفلاش",
+      "القرص الضوئي"
+     ],
+     "answer": 1,
+     "why": "ذاكرة متطايرة."
+    },
+    {
+     "q": "يبدأ تنفيذ برنامج ⁦C⁩ من:",
+     "options": [
+      "أول سطر في الملف",
+      "الدالة ⁦main⁩",
+      "أول ⁦printf⁩",
+      "آخر دالة"
+     ],
+     "answer": 1,
+     "why": "نقطة الدخول المعيارية."
+    },
+    {
+     "q": "لماذا تناسب ⁦C⁩ المتحكمات الصغيرة؟",
+     "options": [
+      "لأنها تفسَّر سطرًا سطرًا",
+      "لأنها تترجم إلى تعليمات الآلة بذاكرة قليلة",
+      "لأنها بلا أخطاء",
+      "لأنها رسومية"
+     ],
+     "answer": 1,
+     "why": "لا تحتاج مفسرًا يعمل معها."
+    }
+   ]
+  },
+  {
+   "title": "حل المشكلات: الخوارزمية والمخطط الانسيابي",
+   "html": "<p><b>مدخل:</b> وصفة الكليجة خوارزمية: مكونات، وخطوات مرتبة، ونهاية. ومن يبدأ بالفرن قبل العجين يعرف قيمة الترتيب.</p><h4>شروط الخوارزمية</h4><ul><li>مدخلات ومخرجات محددة.</li><li>خطوات واضحة لا لبس فيها.</li><li>تنتهي بعد عدد محدود من الخطوات.</li><li>كل خطوة قابلة للتنفيذ.</li></ul> <h4>خطوات الحل</h4><ol><li>افهم المطلوب وأعد كتابته بكلماتك.</li><li>حدد المدخلات والمخرجات.</li><li>حل مثالًا صغيرًا بيدك.</li><li>اكتب الخطوات بلغة قريبة من البرمجة.</li><li>ارسم المخطط.</li><li>ترجمه إلى شيفرة واختبره بحالات عادية وحدّية.</li></ol> <h4>رموز المخطط الانسيابي</h4><ul><li>البيضوي: بداية أو نهاية.</li><li>متوازي الأضلاع: إدخال أو إخراج.</li><li>المستطيل: عملية.</li><li>المعين: قرار له مخرجان، نعم ولا.</li><li>الأسهم: اتجاه التنفيذ.</li></ul> <h4>البنى الثلاث</h4><p>كل برنامج يُبنى من <b>التتابع</b> و<b>الاختيار</b> و<b>التكرار</b>.</p><div class='ex'><b>مثال محلول: أكبر ثلاثة أعداد.</b><br>1. اقرأ ⁦a⁩ و⁦b⁩ و⁦c⁩.<br>2. اجعل ⁦max = a⁩.<br>3. إن كان ⁦b &gt; max⁩ فاجعل ⁦max = b⁩.<br>4. إن كان ⁦c &gt; max⁩ فاجعل ⁦max = c⁩.<br>5. اطبع ⁦max⁩.<br>تتبع لـ 7 و12 و⁦9: max = 7⁩، ثم 12، ثم تبقى 12. وجرّب المتساوية 5 و5 و5، والسالبة −3 و−8 و−1 فالجواب −1.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Algorithm⁩</bdi>: الخوارزمية، <bdi class='ltr'>⁦Flowchart⁩</bdi>: المخطط الانسيابي، <bdi class='ltr'>⁦Pseudocode⁩</bdi>: الشيفرة الوصفية، <bdi class='ltr'>⁦Sequence⁩</bdi>: التتابع، <bdi class='ltr'>⁦Selection⁩</bdi>: الاختيار، <bdi class='ltr'>⁦Iteration⁩</bdi>: التكرار، <bdi class='ltr'>⁦Dry Run⁩</bdi>: التتبع اليدوي.</p><h4>أخطاء شائعة</h4><ul><li>البدء بالكتابة قبل حل مثال باليد.</li><li>جعل ⁦max = 0⁩ في البداية، فيفشل البرنامج مع الأعداد السالبة.</li><li>معين بمخرج واحد في المخطط.</li></ul><h4>الخلاصة</h4><p>الحل على الورق أولًا. والتتبع اليدوي أرخص اختبار.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "رمز القرار في المخطط الانسيابي:",
+     "options": [
+      "المستطيل",
+      "المعين",
+      "البيضوي",
+      "متوازي الأضلاع"
+     ],
+     "answer": 1,
+     "why": "له مخرجان."
+    },
+    {
+     "q": "خوارزمية لا تتوقف أبدًا:",
+     "options": [
+      "صحيحة وبطيئة",
+      "تخالف شرط المحدودية",
+      "تحتاج ذاكرة أكبر",
+      "مثلى"
+     ],
+     "answer": 1,
+     "why": "من شروط الخوارزمية أن تنتهي."
+    },
+    {
+     "q": "بدأنا ⁦max = 0⁩ والأعداد −4 و−2 و−9. الناتج الخاطئ:",
+     "options": [
+      "−2",
+      "0",
+      "−9",
+      "−4"
+     ],
+     "answer": 1,
+     "why": "لا عدد منها أكبر من الصفر."
+    },
+    {
+     "q": "حساب معدل خمس درجات بقراءة كل درجة يحتاج أساسًا إلى:",
+     "options": [
+      "الاختيار",
+      "التكرار",
+      "معين واحد",
+      "ملف"
+     ],
+     "answer": 1,
+     "why": "الخطوة نفسها تتكرر خمس مرات."
+    }
+   ]
+  },
+  {
+   "title": "المتغيرات وأنواع البيانات والثوابت",
+   "html": "<p><b>مدخل:</b> المتغير صندوق عليه اسم، وله حجم محدد. ضع عددًا أكبر من الصندوق فيفيض، وقد فاض مرة في صاروخ فضائي.</p><h4>الأنواع الأساسية</h4><ul><li><span class='m'>int</span>: عدد صحيح، 4 بايتات في أكثر الحواسيب، ومداه حينئذ من −2147483648 إلى 2147483647.</li><li><span class='m'>float</span>: عدد حقيقي بدقة نحو 6 أرقام.</li><li><span class='m'>double</span>: عدد حقيقي بدقة نحو 15 رقمًا، وهو المفضل.</li><li><span class='m'>char</span>: محرف واحد في بايت واحد.</li></ul><p>المعيار يضمن حدًّا أدنى للأحجام، والحجم الفعلي نعرفه بـ <span class='m'>sizeof</span>. وعلى المتحكمات الصغيرة قد يكون <span class='m'>int</span> بايتين.</p> <h4>قواعد التسمية</h4><p>أحرف إنكليزية وأرقام وشرطة سفلية، ولا يبدأ الاسم برقم، ولا يكون كلمة محجوزة. واختر اسمًا يشرح: <span class='m'>motor_speed</span> أفضل من <span class='m'>x</span>.</p> <h4>التحويل والقسمة</h4><pre class='code'>#include &lt;stdio.h&gt;\n#define WHEELS 4\n\nint main(void) {\n    int total = 7, n = 2;\n    const double PI = 3.14159;\n    printf(&quot;%d\\n&quot;, total / n);\n    printf(&quot;%.2f\\n&quot;, (double) total / n);\n    printf(&quot;%d\\n&quot;, total % n);\n    printf(&quot;%.3f\\n&quot;, PI * 2 * 2);\n    printf(&quot;%d\\n&quot;, WHEELS);\n    return 0;\n}</pre><p>الناتج:</p><pre class='code'>3\n3.50\n1\n12.566\n4</pre><p>قسمة صحيح على صحيح تحذف الكسر. والتحويل الصريح <span class='m'>(double)</span> يسبق القسمة فيحفظه. و<span class='m'>%</span> باقي القسمة، وتعمل مع الصحيحة فقط.</p><div class='ex'><b>مثال محلول:</b> تحويل 75 درجة فهرنهايت: <span class='m'>5 / 9 * (f − 32)</span> يعطي صفرًا لأن 5/9 قسمة صحيحة. الصواب <span class='m'>5.0 / 9 * (f − 32)</span> = 23.89 تقريبًا.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Variable⁩</bdi>: المتغير، <bdi class='ltr'>⁦Data Type⁩</bdi>: نوع البيانات، <bdi class='ltr'>⁦Constant⁩</bdi>: الثابت، <bdi class='ltr'>⁦Type Casting⁩</bdi>: تحويل النوع، <bdi class='ltr'>⁦Overflow⁩</bdi>: الفيض، <bdi class='ltr'>⁦Initialization⁩</bdi>: إعطاء القيمة الابتدائية، <bdi class='ltr'>⁦Remainder⁩</bdi>: باقي القسمة.</p><h4>أخطاء شائعة</h4><ul><li>استعمال متغير محلي قبل إعطائه قيمة؛ محتواه غير معروف.</li><li>توقع 3.5 من 7/2.</li><li>مقارنة عددين حقيقيين بالمساواة: 0.1 + 0.2 لا يساوي 0.3 تمامًا في التمثيل الثنائي.</li></ul><h4>الخلاصة</h4><p>اختر النوع المناسب، وأعطِ القيمة عند التعريف، وانتبه إلى القسمة الصحيحة.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "ناتج 17 / 5 في ⁦C⁩ حين يكون العددان من النوع ⁦int⁩:",
+     "options": [
+      "3.4",
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": 1,
+     "why": "يُحذف الكسر."
+    },
+    {
+     "q": "ناتج 17 % 5:",
+     "options": [
+      "3",
+      "2",
+      "0.4",
+      "5"
+     ],
+     "answer": 1,
+     "why": "17 = 3 × 5 + 2."
+    },
+    {
+     "q": "اسم متغير غير مقبول:",
+     "options": [
+      "speed2",
+      "_count",
+      "2speed",
+      "motorSpeed"
+     ],
+     "answer": 2,
+     "why": "لا يبدأ الاسم برقم."
+    },
+    {
+     "q": "5 / 9 * 18 بأعداد صحيحة تساوي:",
+     "options": [
+      "10",
+      "0",
+      "9",
+      "10.0"
+     ],
+     "answer": 1,
+     "why": "5/9 = 0 ثم 0 × 18 = 0."
+    }
+   ]
+  },
+  {
+   "title": "الإدخال والإخراج: printf وscanf",
+   "html": "<p><b>مدخل:</b> برنامج لا يسأل ولا يجيب صندوق مغلق. دالتان تكفيان للبداية، ولكل منهما فخ مشهور.</p><h4>رموز التنسيق</h4><ul><li><span class='m'>%d</span> عدد صحيح.</li><li><span class='m'>%f</span> عدد حقيقي في الطباعة. وفي القراءة: <span class='m'>%f</span> لـ ⁦float⁩ و<span class='m'>%lf</span> لـ ⁦double⁩.</li><li><span class='m'>%c</span> محرف، و<span class='m'>%s</span> سلسلة.</li><li><span class='m'>%5d</span> عرض خمس خانات، و<span class='m'>%.2f</span> منزلتان بعد الفاصلة.</li></ul> <h4>⁦scanf⁩ تحتاج العنوان</h4><p>تكتب ⁦scanf⁩ في المتغير، فنعطيها عنوانه بالعلامة <span class='m'>&amp;</span>. وتعيد عدد القيم التي نجحت في قراءتها، ففحص القيمة المعادة يحمي من إدخال خاطئ.</p><pre class='code'>#include &lt;stdio.h&gt;\n\nint main(void) {\n    double v, r;\n    printf(&quot;V R: &quot;);\n    if (scanf(&quot;%lf %lf&quot;, &amp;v, &amp;r) != 2 || r == 0) {\n        printf(&quot;bad input\\n&quot;);\n        return 1;\n    }\n    printf(&quot;I = %.3f A\\n&quot;, v / r);\n    return 0;\n}</pre><p>الإدخال:</p><pre class='code'>12 240</pre><p>الناتج:</p><pre class='code'>V R: I = 0.050 A</pre><div class='ex'><b>قراءة محلولة:</b> الإدخال 12 و240 يعطي 12 ÷ 240 = 0.05 أمبير. ولو كتب المستخدم ⁦abc⁩ لأعادت ⁦scanf⁩ القيمة 0 فظهرت ⁦bad input⁩. ولو كانت المقاومة 0 لمنع الشرط القسمة على الصفر.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Format Specifier⁩</bdi>: رمز التنسيق، <bdi class='ltr'>⁦Address-of Operator⁩</bdi>: عامل العنوان، <bdi class='ltr'>⁦Escape Sequence⁩</bdi>: محرف الهروب، <bdi class='ltr'>⁦Input Validation⁩</bdi>: التحقق من الإدخال، <bdi class='ltr'>⁦Return Value⁩</bdi>: القيمة المعادة.</p><h4>أخطاء شائعة</h4><ul><li>نسيان <span class='m'>&amp;</span> في ⁦scanf⁩، وقد ينهار البرنامج.</li><li>قراءة ⁦double⁩ برمز <span class='m'>%f</span>.</li><li>قراءة محرف بعد عدد فيُلتقط سطر جديد متبقٍّ؛ ضع مسافة قبل الرمز: <span class='m'>\" %c\"</span>.</li><li>نسيان <span class='m'>\\n</span> فتلتصق الأسطر.</li></ul><h4>الخلاصة</h4><p>طابق الرمز مع النوع، وأعطِ العنوان، وافحص ما أعادته ⁦scanf⁩.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "لقراءة متغير ⁦double⁩ اسمه ⁦x⁩:",
+     "options": [
+      "scanf(\"%f\", &x)",
+      "scanf(\"%lf\", &x)",
+      "scanf(\"%lf\", x)",
+      "scanf(\"%d\", &x)"
+     ],
+     "answer": 1,
+     "why": "الرمز ⁦%lf⁩ مع العنوان."
+    },
+    {
+     "q": "ناتج ⁦printf(\"%.1f\", 2.36)⁩:",
+     "options": [
+      "2.3",
+      "2.4",
+      "2.36",
+      "2"
+     ],
+     "answer": 1,
+     "why": "تقريب إلى منزلة واحدة."
+    },
+    {
+     "q": "القيمة التي تعيدها ⁦scanf(\"%d %d\", &a, &b)⁩ عند نجاح كامل:",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "مجموع العددين"
+     ],
+     "answer": 2,
+     "why": "عدد القيم المقروءة."
+    },
+    {
+     "q": "فائدة فحص ⁦r == 0⁩ في المثال:",
+     "options": [
+      "تسريع البرنامج",
+      "منع القسمة على الصفر",
+      "توفير الذاكرة",
+      "تحسين الطباعة"
+     ],
+     "answer": 1,
+     "why": "التحقق قبل الحساب."
+    }
+   ]
+  },
+  {
+   "title": "العوامل والتعبيرات وأولويتها",
+   "html": "<p><b>مدخل:</b> هل 2 + 3 * 4 تساوي 20 أم 14؟ الحاسوب لا يخمن. يتبع جدول أولويات ثابتًا.</p><h4>المجموعات</h4><ul><li>حسابية: <span class='m'>+ - * / %</span>.</li><li>مقارنة: <span class='m'>== != &lt; &gt; &lt;= &gt;=</span>، وناتجها 1 أو 0.</li><li>منطقية: <span class='m'>&amp;&amp;</span> (و)، و<span class='m'>||</span> (أو)، و<span class='m'>!</span> (نفي).</li><li>إسناد مركب: <span class='m'>x += 3</span> تعني <span class='m'>x = x + 3</span>.</li><li>زيادة ونقصان: <span class='m'>i++</span> و<span class='m'>++i</span>.</li></ul> <h4>الأولوية من الأعلى</h4><p>الأقواس، ثم النفي والزيادة، ثم الضرب والقسمة والباقي، ثم الجمع والطرح، ثم المقارنة، ثم المساواة، ثم «و»، ثم «أو»، ثم الإسناد.</p> <h4>السابقة واللاحقة والاختصار</h4><pre class='code'>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a = 5, b;\n    b = a++;\n    printf(&quot;%d %d\\n&quot;, a, b);\n    b = ++a;\n    printf(&quot;%d %d\\n&quot;, a, b);\n    printf(&quot;%d\\n&quot;, 2 + 3 * 4);\n    printf(&quot;%d\\n&quot;, (3 &gt; 2) &amp;&amp; (2 &gt; 5));\n    int d = 0;\n    printf(&quot;%d\\n&quot;, d != 0 &amp;&amp; 10 / d &gt; 1);\n    return 0;\n}</pre><p>الناتج:</p><pre class='code'>6 5\n7 7\n14\n0\n0</pre><p>في السطر الأخير لم تُحسب القسمة على الصفر، لأن «و» تتوقف عند أول طرف كاذب. يسمى ذلك التقييم المختصر.</p><div class='ex'><b>مثال محلول:</b> ⁦a = 4⁩ و⁦b = 7⁩: قيمة <span class='m'>a + b % 3 * 2 &gt;= 6 || !a</span>. الباقي 7 % 3 = 1، ثم 1 × 2 = 2، ثم 4 + 2 = 6، ثم ⁦6 &gt;= 6⁩ صادقة، فالناتج 1 دون النظر إلى الطرف الثاني.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Operator⁩</bdi>: العامل، <bdi class='ltr'>⁦Operand⁩</bdi>: المعامل، <bdi class='ltr'>⁦Precedence⁩</bdi>: الأولوية، <bdi class='ltr'>⁦Increment⁩</bdi>: الزيادة، <bdi class='ltr'>⁦Short-Circuit Evaluation⁩</bdi>: التقييم المختصر، <bdi class='ltr'>⁦Boolean Expression⁩</bdi>: التعبير المنطقي.</p><h4>أخطاء شائعة</h4><ul><li>كتابة <span class='m'>if (x = 5)</span> بدل <span class='m'>x == 5</span>؛ الأولى إسناد وصادقة دائمًا هنا.</li><li>كتابة <span class='m'>0 &lt; x &lt; 10</span>؛ الصحيح <span class='m'>x &gt; 0 &amp;&amp; x &lt; 10</span>.</li><li>استعمال <span class='m'>i++</span> مرتين في تعبير واحد؛ سلوكه غير معرّف.</li></ul><h4>الخلاصة</h4><p>ضع أقواسًا عند الشك، وافصل بين الإسناد والمساواة.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "⁦int a = 3; int b = a++;⁩ قيمتا ⁦a⁩ و⁦b⁩:",
+     "options": [
+      "3 و3",
+      "4 و3",
+      "4 و4",
+      "3 و4"
+     ],
+     "answer": 1,
+     "why": "تأخذ ⁦b⁩ القديمة ثم تزيد ⁦a⁩."
+    },
+    {
+     "q": "قيمة 10 - 4 / 2:",
+     "options": [
+      "3",
+      "8",
+      "6",
+      "5"
+     ],
+     "answer": 1,
+     "why": "القسمة أولًا."
+    },
+    {
+     "q": "التعبير الصحيح لفحص أن ⁦x⁩ بين 1 و100:",
+     "options": [
+      "1 <= x <= 100",
+      "x >= 1 && x <= 100",
+      "x >= 1 || x <= 100",
+      "x = 1..100"
+     ],
+     "answer": 1,
+     "why": "شرطان يجمعهما «و»."
+    },
+    {
+     "q": "⁦if (x = 0)⁩ يكون جسمها:",
+     "options": [
+      "ينفذ دائمًا",
+      "لا ينفذ أبدًا",
+      "ينفذ إن كانت ⁦x⁩ سالبة",
+      "خطأ ترجمة"
+     ],
+     "answer": 1,
+     "why": "الإسناد قيمته 0 وهي كاذبة."
+    }
+   ]
+  },
+  {
+   "title": "اتخاذ القرار: if وelse وswitch",
+   "html": "<p><b>مدخل:</b> الروبوت أمامه عائق على بعد 15 سنتيمترًا. يقف أم يخفف أم يكمل؟ هذا قرار، وعبارته ⁦if⁩.</p><h4>⁦if … else if … else⁩</h4><p>تُفحص الشروط بالترتيب، ويُنفذ أول فرع صادق وحده.</p><pre class='code'>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int cm;\n    scanf(&quot;%d&quot;, &amp;cm);\n    if (cm &lt; 10)\n        printf(&quot;STOP\\n&quot;);\n    else if (cm &lt; 30)\n        printf(&quot;SLOW\\n&quot;);\n    else\n        printf(&quot;GO\\n&quot;);\n    return 0;\n}</pre><p>الإدخال:</p><pre class='code'>15</pre><p>الناتج:</p><pre class='code'>SLOW</pre><h4>التداخل</h4><p>يمكن وضع ⁦if⁩ داخل ⁦if⁩. و<span class='m'>else</span> تتبع أقرب ⁦if⁩ سابقة لها بلا ⁦else⁩، فاستعمل الأقواس المعقوفة دائمًا لتجنب اللبس.</p> <h4>⁦switch⁩</h4><p>تناسب المقارنة بقيم صحيحة أو محارف محددة. وتلزم <span class='m'>break</span> بعد كل حالة، وإلا استمر التنفيذ إلى التالية.</p><pre class='code'>#include &lt;stdio.h&gt;\n\nint main(void) {\n    char cmd = &#x27;L&#x27;;\n    switch (cmd) {\n        case &#x27;F&#x27;: printf(&quot;forward\\n&quot;); break;\n        case &#x27;L&#x27;: printf(&quot;left\\n&quot;);    break;\n        case &#x27;R&#x27;: printf(&quot;right\\n&quot;);   break;\n        default:  printf(&quot;stop\\n&quot;);\n    }\n    return 0;\n}</pre><p>الناتج:</p><pre class='code'>left</pre><div class='ex'><b>تتبع محلول:</b> ⁦cm = 10⁩: الشرط الأول ⁦10 &lt; 10⁩ كاذب، والثاني ⁦10 &lt; 30⁩ صادق، فالناتج ⁦SLOW⁩. اختبر دائمًا القيم الحدية: 9 و10 و29 و30. ولو حذفنا ⁦break⁩ من حالة ⁦L⁩ لطُبعت ⁦left⁩ ثم ⁦right⁩.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Conditional Statement⁩</bdi>: العبارة الشرطية، <bdi class='ltr'>⁦Nested If⁩</bdi>: الشرط المتداخل، <bdi class='ltr'>⁦Switch⁩</bdi>: عبارة الاختيار، <bdi class='ltr'>⁦Case⁩</bdi>: الحالة، <bdi class='ltr'>⁦Default⁩</bdi>: الحالة الافتراضية، <bdi class='ltr'>⁦Fall-through⁩</bdi>: السقوط إلى الحالة التالية، <bdi class='ltr'>⁦Boundary Value⁩</bdi>: القيمة الحدية.</p><h4>أخطاء شائعة</h4><ul><li>فاصلة منقوطة بعد الشرط: <span class='m'>if (x &gt; 0);</span> تجعل الجسم فارغًا.</li><li>ترتيب الشروط من الأوسع إلى الأضيق، فلا يصل التنفيذ إلى الأضيق.</li><li>نسيان ⁦break⁩.</li><li>استعمال ⁦switch⁩ مع أعداد حقيقية، وهذا غير مسموح.</li></ul><h4>الخلاصة</h4><p>رتب الشروط من الأضيق إلى الأوسع، واستعمل الأقواس، واختبر الحدود.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "في برنامج المسافة، الإدخال 30 يطبع:",
+     "options": [
+      "STOP",
+      "SLOW",
+      "GO",
+      "لا شيء"
+     ],
+     "answer": 2,
+     "why": "30 < 30 كاذبة."
+    },
+    {
+     "q": "⁦switch⁩ لا تقبل تعبيرًا من النوع:",
+     "options": [
+      "int",
+      "char",
+      "double",
+      "enum"
+     ],
+     "answer": 2,
+     "why": "تحتاج قيمة صحيحة."
+    },
+    {
+     "q": "⁦if (m >= 50) pass; else if (m >= 90) excellent;⁩ ما الخلل؟",
+     "options": [
+      "لا خلل",
+      "لا يصل التنفيذ إلى ⁦excellent⁩ أبدًا",
+      "خطأ ترجمة",
+      "تنفيذ الفرعين معًا"
+     ],
+     "answer": 1,
+     "why": "كل درجة من 90 فأكثر يلتقطها الشرط الأول."
+    },
+    {
+     "q": "حذف ⁦break⁩ من حالة في ⁦switch⁩ يسبب:",
+     "options": [
+      "خطأ ترجمة",
+      "الاستمرار إلى الحالة التالية",
+      "الخروج من البرنامج",
+      "تكرار الحالة نفسها"
+     ],
+     "answer": 1,
+     "why": "سقوط إلى ما بعدها."
+    }
+   ]
+  },
+  {
+   "title": "التكرار بـ while وdo-while",
+   "html": "<p><b>مدخل:</b> تقرأ الحساس، ثم تقرؤه، ثم تقرؤه، حتى يظهر الجدار. كم مرة؟ لا تعرف مسبقًا، وهنا موضع ⁦while⁩.</p><h4>⁦while⁩</h4><p>تفحص الشرط <b>قبل</b> الجسم، فقد لا يُنفذ أبدًا. ولكل حلقة ثلاثة أركان: قيمة ابتدائية، وشرط، وتحديث.</p><pre class='code'>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int n = 1234, sum = 0;\n    while (n &gt; 0) {\n        sum += n % 10;\n        n /= 10;\n    }\n    printf(&quot;%d\\n&quot;, sum);\n    return 0;\n}</pre><p>الناتج:</p><pre class='code'>10</pre><h4>⁦do-while⁩</h4><p>تفحص الشرط <b>بعد</b> الجسم، فينفذ مرة واحدة على الأقل. تناسب القوائم وإعادة طلب الإدخال.</p><pre class='code'>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int g;\n    do {\n        scanf(&quot;%d&quot;, &amp;g);\n    } while (g &lt; 0 || g &gt; 100);\n    printf(&quot;grade %d\\n&quot;, g);\n    return 0;\n}</pre><p>الإدخال:</p><pre class='code'>120 -5 88</pre><p>الناتج:</p><pre class='code'>grade 88</pre><div class='ex'><b>تتبع محلول لمجموع الأرقام:</b> ⁦n = 1234: sum = 4⁩ و⁦n = 123⁩، ثم ⁦sum = 7⁩ و⁦n = 12⁩، ثم ⁦sum = 9⁩ و⁦n = 1⁩، ثم ⁦sum = 10⁩ و⁦n = 0⁩، فتتوقف الحلقة. أربع دورات بعدد الأرقام.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Loop⁩</bdi>: الحلقة، <bdi class='ltr'>⁦Condition⁩</bdi>: الشرط، <bdi class='ltr'>⁦Counter⁩</bdi>: العدّاد، <bdi class='ltr'>⁦Accumulator⁩</bdi>: المجمِّع، <bdi class='ltr'>⁦Infinite Loop⁩</bdi>: الحلقة اللانهائية، <bdi class='ltr'>⁦Sentinel⁩</bdi>: القيمة الحارسة، <bdi class='ltr'>⁦Iteration⁩</bdi>: الدورة.</p><h4>أخطاء شائعة</h4><ul><li>نسيان تحديث المتغير فتدور الحلقة بلا نهاية.</li><li>فاصلة منقوطة بعد <span class='m'>while (…)</span> فيصير الجسم فارغًا.</li><li>نسيان الفاصلة المنقوطة في آخر ⁦do-while⁩.</li><li>عدم تصفير المجمِّع قبل البداية.</li></ul><h4>الخلاصة</h4><p>⁦while⁩ حين يُجهل العدد، و⁦do-while⁩ حين يلزم تنفيذ واحد على الأقل.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "⁦int i = 5; while (i < 5) i++;⁩ عدد الدورات:",
+     "options": [
+      "0",
+      "1",
+      "5",
+      "لا نهائي"
+     ],
+     "answer": 0,
+     "why": "الشرط كاذب من البداية."
+    },
+    {
+     "q": "⁦int i = 5; do { i++; } while (i < 5);⁩ قيمة ⁦i⁩ بعدها:",
+     "options": [
+      "5",
+      "6",
+      "10",
+      "لا نهائي"
+     ],
+     "answer": 1,
+     "why": "نُفذ الجسم مرة ثم كذب الشرط."
+    },
+    {
+     "q": "⁦n = 508⁩ في برنامج مجموع الأرقام. الناتج:",
+     "options": [
+      "13",
+      "58",
+      "3",
+      "508"
+     ],
+     "answer": 0,
+     "why": "8 + 0 + 5."
+    },
+    {
+     "q": "سبب الحلقة اللانهائية الأكثر شيوعًا:",
+     "options": [
+      "كثرة المتغيرات",
+      "عدم تحديث متغير الشرط",
+      "استعمال ⁦printf⁩",
+      "كبر الملف"
+     ],
+     "answer": 1,
+     "why": "يبقى الشرط صادقًا."
+    }
+   ]
+  },
+  {
+   "title": "حلقة for والحلقات المتداخلة وbreak وcontinue",
+   "html": "<p><b>مدخل:</b> شاشة الروبوت شبكة من 3 صفوف و4 أعمدة. للمرور على كل خلية نحتاج حلقة داخل حلقة.</p><h4>⁦for⁩</h4><p>تجمع الأركان الثلاثة في سطر واحد: <span class='m'>for (بداية; شرط; تحديث)</span>. تناسب العدد المعلوم من الدورات.</p><pre class='code'>#include &lt;stdio.h&gt;\n\nint main(void) {\n    for (int r = 1; r &lt;= 3; r++) {\n        for (int c = 1; c &lt;= r; c++)\n            printf(&quot;*&quot;);\n        printf(&quot;\\n&quot;);\n    }\n    return 0;\n}</pre><p>الناتج:</p><pre class='code'>*\n**\n***</pre><p>الحلقة الداخلية تكتمل في كل دورة من الخارجية. وعدد التنفيذات في حلقتين مستقلتين حاصل ضرب العددين.</p> <h4>⁦break⁩ و⁦continue⁩</h4><p><span class='m'>break</span> تخرج من أقرب حلقة، و<span class='m'>continue</span> تتخطى بقية الدورة إلى التحديث.</p><pre class='code'>#include &lt;stdio.h&gt;\n\nint main(void) {\n    for (int i = 1; i &lt;= 10; i++) {\n        if (i % 2 == 0) continue;\n        if (i &gt; 7) break;\n        printf(&quot;%d &quot;, i);\n    }\n    printf(&quot;\\n&quot;);\n    return 0;\n}</pre><p>الناتج:</p><pre class='code'>1 3 5 7</pre><div class='ex'><b>مثال محلول: المضروب.</b> <span class='m'>long f = 1; for (int i = 2; i &lt;= 5; i++) f *= i;</span> القيم المتتابعة: 2 ثم 6 ثم 24 ثم 120. وانتبه: 13! = 6227020800 يتجاوز ⁦int⁩ ذا البايتات الأربعة.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦For Loop⁩</bdi>: حلقة العدّ، <bdi class='ltr'>⁦Nested Loop⁩</bdi>: الحلقة المتداخلة، <bdi class='ltr'>⁦Break⁩</bdi>: الخروج، <bdi class='ltr'>⁦Continue⁩</bdi>: التخطي، <bdi class='ltr'>⁦Off-by-One Error⁩</bdi>: خطأ الواحد، <bdi class='ltr'>⁦Factorial⁩</bdi>: المضروب.</p><h4>أخطاء شائعة</h4><ul><li>استعمال <span class='m'>&lt;=</span> موضع <span class='m'>&lt;</span> فتزيد دورة واحدة.</li><li>استعمال العدّاد نفسه في الحلقتين المتداخلتين.</li><li>توقع أن ⁦break⁩ تخرج من كل الحلقات؛ تخرج من الأقرب فقط.</li><li>تغيير عدّاد ⁦for⁩ داخل الجسم.</li></ul><h4>الخلاصة</h4><p>⁦for⁩ للعدد المعلوم. والمتداخلة ضرب. و⁦break⁩ تغادر، و⁦continue⁩ تتخطى.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "⁦for (int i = 0; i < 5; i++)⁩ عدد الدورات:",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "0"
+     ],
+     "answer": 1,
+     "why": "القيم من 0 إلى 4."
+    },
+    {
+     "q": "حلقة خارجية 6 دورات وداخلية 4 دورات. تنفيذات الجسم الداخلي:",
+     "options": [
+      "10",
+      "24",
+      "6",
+      "4"
+     ],
+     "answer": 1,
+     "why": "6 × 4."
+    },
+    {
+     "q": "⁦continue⁩ داخل ⁦for⁩ تنقل التنفيذ إلى:",
+     "options": [
+      "خارج الحلقة",
+      "عبارة التحديث ثم الشرط",
+      "أول البرنامج",
+      "نهاية ⁦main⁩"
+     ],
+     "answer": 1,
+     "why": "تتخطى بقية الجسم فقط."
+    },
+    {
+     "q": "برنامج النجوم مع ⁦r <= 5⁩: عدد النجوم الكلي:",
+     "options": [
+      "10",
+      "15",
+      "20",
+      "25"
+     ],
+     "answer": 1,
+     "why": "1 + 2 + 3 + 4 + 5."
+    }
+   ]
+  },
+  {
+   "title": "المصفوفات والدوال: تقسيم البرنامج",
+   "html": "<p><b>مدخل:</b> قراءات عشرة مستشعرات في عشرة متغيرات منفصلة فوضى. والبرنامج المكتوب كله في ⁦main⁩ كتاب بلا فصول.</p><h4>المصفوفة</h4><p>عناصر من نوع واحد متجاورة في الذاكرة، يبدأ ترقيمها من <b>الصفر</b>. فالمصفوفة <span class='m'>int a[5]</span> عناصرها من <span class='m'>a[0]</span> إلى <span class='m'>a[4]</span>. ولا تفحص ⁦C⁩ الحدود، فالكتابة خارجها خطأ خطير قد لا يظهر فورًا.</p> <h4>الدالة</h4><p>نوع معاد، واسم، ومعاملات، وجسم. تُمرَّر القيم البسيطة <b>بالقيمة</b>، أي تعمل الدالة على نسخة. أما المصفوفة فيصل عنوان أولها، فيظهر التعديل في الأصل.</p><pre class='code'>#include &lt;stdio.h&gt;\n\ndouble average(const int a[], int n) {\n    int s = 0;\n    for (int i = 0; i &lt; n; i++) s += a[i];\n    return n &gt; 0 ? (double) s / n : 0;\n}\n\nvoid change(int x) { x = 99; }\n\nint main(void) {\n    int d[4] = {20, 25, 22, 30}, k = 1;\n    printf(&quot;%.2f\\n&quot;, average(d, 4));\n    change(k);\n    printf(&quot;%d\\n&quot;, k);\n    return 0;\n}</pre><p>الناتج:</p><pre class='code'>24.25\n1</pre><h4>لماذا نقسم؟</h4><p>لنعيد الاستعمال، ونختبر كل جزء وحده، ونقرأ ⁦main⁩ كأنها فهرس.</p><div class='ex'><b>مثال محلول:</b> متوسط 20 و25 و22 و30: المجموع 97، و97 ÷ 4 = 24.25. ولو كتبنا <span class='m'>s / n</span> دون تحويل لصار الناتج 24.00. والدالة ⁦change⁩ لم تغير ⁦k⁩ لأنها عدلت نسخة.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Array⁩</bdi>: المصفوفة، <bdi class='ltr'>⁦Index⁩</bdi>: الدليل، <bdi class='ltr'>⁦Function⁩</bdi>: الدالة، <bdi class='ltr'>⁦Parameter⁩</bdi>: المعامل، <bdi class='ltr'>⁦Return Type⁩</bdi>: النوع المعاد، <bdi class='ltr'>⁦Pass by Value⁩</bdi>: التمرير بالقيمة، <bdi class='ltr'>⁦Out of Bounds⁩</bdi>: خارج الحدود.</p><h4>أخطاء شائعة</h4><ul><li>الوصول إلى <span class='m'>a[n]</span> في مصفوفة حجمها ⁦n⁩.</li><li>توقع أن تغير الدالة متغيرًا مرر بالقيمة.</li><li>استدعاء دالة قبل تعريفها أو التصريح بنموذجها.</li><li>دالة طويلة تؤدي أعمالًا كثيرة.</li></ul><h4>الخلاصة</h4><p>ابدأ العد من الصفر، ومرر الحجم مع المصفوفة، واجعل لكل دالة عملًا واحدًا.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "آخر عنصر في ⁦int a[10]⁩:",
+     "options": [
+      "a[10]",
+      "a[9]",
+      "a[1]",
+      "a[0]"
+     ],
+     "answer": 1,
+     "why": "الترقيم من صفر."
+    },
+    {
+     "q": "في برنامج المثال، بقيت ⁦k = 1⁩ لأن:",
+     "options": [
+      "الدالة لم تُستدعَ",
+      "التمرير كان بالقيمة",
+      "⁦k⁩ ثابت",
+      "99 قيمة غير صالحة"
+     ],
+     "answer": 1,
+     "why": "عُدلت نسخة."
+    },
+    {
+     "q": "فائدة ⁦const⁩ في ⁦average⁩:",
+     "options": [
+      "تسريع الجمع",
+      "منع الدالة من تعديل المصفوفة",
+      "تكبير المصفوفة",
+      "طباعة العناصر"
+     ],
+     "answer": 1,
+     "why": "يعلن المترجم خطأ عند محاولة التعديل."
+    },
+    {
+     "q": "⁦int m[3][4]⁩ تحوي من العناصر:",
+     "options": [
+      "7",
+      "12",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "why": "3 × 4."
+    }
+   ]
+  },
+  {
+   "title": "البرمجة المهيكلة والتصحيح، وC في الروبوتات",
+   "html": "<p><b>مدخل:</b> يقضي المبرمج في التصحيح وقتًا أطول مما يقضيه في الكتابة. من يتعلم التصحيح مبكرًا يربح نصف وقته.</p><h4>أنواع الأخطاء</h4><ul><li><b>نحوي:</b> يرفضه المترجم، كفاصلة منقوطة ناقصة.</li><li><b>وقت التشغيل:</b> كالقسمة على صفر أو تجاوز الحدود.</li><li><b>منطقي:</b> يعمل البرنامج ويعطي جوابًا خاطئًا، وهو الأصعب.</li></ul> <h4>خطوات التصحيح</h4><ol><li>أعد إنتاج الخطأ بأصغر إدخال.</li><li>اقرأ أول رسالة خطأ، وشغّل <span class='m'>-Wall -Wextra</span>.</li><li>خمّن موضعًا، ثم اختبر التخمين بطباعة القيم أو بمصحح مثل ⁦gdb⁩.</li><li>غيّر شيئًا واحدًا في كل مرة.</li><li>أضف الحالة إلى اختباراتك.</li></ol> <h4>البرمجة المهيكلة</h4><p>تتابع واختيار وتكرار، ودوال قصيرة، وأسماء واضحة، ومسافات بادئة، وثوابت مسماة بدل الأرقام المتناثرة.</p> <h4>⁦C⁩ في الروبوتات</h4><p>برنامج المتحكم دورة لا تنتهي: اقرأ المستشعر، قرر، حرك.</p><pre class='code'>#include &lt;stdio.h&gt;\n#define SAFE_CM 20\n\nint speed_for(int cm) {\n    if (cm &lt;= SAFE_CM) return 0;\n    int s = (cm - SAFE_CM) * 2;\n    return s &gt; 100 ? 100 : s;\n}\n\nint main(void) {\n    int test[] = {10, 20, 45, 200};\n    for (int i = 0; i &lt; 4; i++)\n        printf(&quot;%d -&gt; %d\\n&quot;, test[i], speed_for(test[i]));\n    return 0;\n}</pre><p>الناتج:</p><pre class='code'>10 -&gt; 0\n20 -&gt; 0\n45 -&gt; 50\n200 -&gt; 100</pre><div class='ex'><b>تصحيح محلول:</b> برنامج يحسب معدل ثلاث درجات بـ <span class='m'>a + b + c / 3</span>. للدرجات 60 و70 و80 يعطي 60 + 70 + 26 = 156. الإدخال الصغير كشف أن القسمة أصابت الأخيرة وحدها. الصواب <span class='m'>(a + b + c) / 3.0</span> = 70.</div><h4>المصطلحات</h4><p><bdi class='ltr'>⁦Debugging⁩</bdi>: التصحيح، <bdi class='ltr'>⁦Syntax Error⁩</bdi>: الخطأ النحوي، <bdi class='ltr'>⁦Runtime Error⁩</bdi>: خطأ التشغيل، <bdi class='ltr'>⁦Logic Error⁩</bdi>: الخطأ المنطقي، <bdi class='ltr'>⁦Test Case⁩</bdi>: حالة الاختبار، <bdi class='ltr'>⁦Breakpoint⁩</bdi>: نقطة التوقف، <bdi class='ltr'>⁦Embedded System⁩</bdi>: النظام المضمن.</p><h4>أخطاء شائعة</h4><ul><li>تجاهل التحذيرات لأن البرنامج ترجم.</li><li>تغيير عدة أمور معًا فلا يُعرف ما أصلح الخطأ.</li><li>اختبار الحالة السهلة وحدها.</li></ul><h4>الخلاصة</h4><p>أصغر إدخال يكشف الخطأ، وتغيير واحد في كل مرة، ودالة قصيرة يسهل اختبارها.</p><p class='refs'><b>المصادر:</b> <bdi class='ltr'>⁦Kernighan & Ritchie, The C Programming Language, 2nd ed., Prentice Hall, 1988⁩</bdi>.</p>",
+   "questions": [
+    {
+     "q": "برنامج يعمل ويطبع معدلًا خاطئًا. نوع الخطأ:",
+     "options": [
+      "نحوي",
+      "منطقي",
+      "ربط",
+      "عتاد"
+     ],
+     "answer": 1,
+     "why": "لا رسالة خطأ، والناتج غير صحيح."
+    },
+    {
+     "q": "⁦speed_for(50)⁩ في البرنامج أعلاه:",
+     "options": [
+      "30",
+      "60",
+      "100",
+      "50"
+     ],
+     "answer": 1,
+     "why": "(50 − 20) × 2."
+    },
+    {
+     "q": "فائدة الثابت ⁦SAFE_CM⁩ بدل الرقم 20 في كل موضع:",
+     "options": [
+      "سرعة التنفيذ",
+      "التعديل في موضع واحد وفهم المعنى",
+      "تصغير الشاشة",
+      "منع كل الأخطاء"
+     ],
+     "answer": 1,
+     "why": "الرقم المسمى يشرح نفسه."
+    },
+    {
+     "q": "أول خطوة في تصحيح خطأ:",
+     "options": [
+      "إعادة كتابة البرنامج",
+      "إعادة إنتاجه بأصغر إدخال",
+      "حذف التعليقات",
+      "تغيير المترجم"
+     ],
+     "answer": 1,
+     "why": "ما لا يُعاد إنتاجه يصعب إصلاحه."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "ناتج ⁦printf(\"%d\", 9 / 2 * 2)⁩:",
+   "options": [
+    "9",
+    "8",
+    "4",
+    "9.0"
+   ],
+   "answer": 1,
+   "why": "9/2 = 4 ثم 4 × 2."
+  },
+  {
+   "q": "حلقة تنفذ جسمها مرة واحدة على الأقل:",
+   "options": [
+    "while",
+    "for",
+    "do-while",
+    "if"
+   ],
+   "answer": 2,
+   "why": "الشرط بعد الجسم."
+  },
+  {
+   "q": "⁦int a[3] = {5, 8};⁩ قيمة ⁦a[2]⁩:",
+   "options": [
+    "غير معروفة",
+    "0",
+    "8",
+    "خطأ ترجمة"
+   ],
+   "answer": 1,
+   "why": "البقية تصفَّر عند إعطاء قيم جزئية."
+  },
+  {
+   "q": "⁦for (int i = 10; i > 0; i -= 3)⁩ عدد الدورات:",
+   "options": [
+    "3",
+    "4",
+    "10",
+    "لا نهائي"
+   ],
+   "answer": 1,
+   "why": "10 و7 و4 و1."
+  },
+  {
+   "q": "التعبير !(3 > 2 || 5 < 1):",
+   "options": [
+    "1",
+    "0",
+    "خطأ",
+    "3"
+   ],
+   "answer": 1,
+   "why": "ما داخل القوس صادق، ونفيه كاذب."
+  },
+  {
+   "q": "⁦scanf(\"%d\", x)⁩ حيث ⁦x⁩ متغير ⁦int⁩:",
+   "options": [
+    "صحيح",
+    "خطأ لأن العنوان مطلوب",
+    "يقرأ عددًا حقيقيًّا",
+    "يطبع ⁦x⁩"
+   ],
+   "answer": 1,
+   "why": "الصحيح ⁦&x⁩."
+  },
+  {
+   "q": "الملف الذي ينتجه الرابط:",
+   "options": [
+    "المصدري",
+    "التنفيذي",
+    "الرأسي",
+    "النصي"
+   ],
+   "answer": 1,
+   "why": "بعد ضم المكتبات."
+  },
+  {
+   "q": "مجموع الأعداد الزوجية من 1 إلى 10 بحلقة:",
+   "options": [
+    "25",
+    "30",
+    "55",
+    "20"
+   ],
+   "answer": 1,
+   "why": "2 + 4 + 6 + 8 + 10."
+  }
+ ],
+ "terms": []
+}

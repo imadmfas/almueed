@@ -1,0 +1,1402 @@
+{
+ "university": "الجامعة العراقية",
+ "college": "كلية الهندسة",
+ "department": "هندسة الذكاء الاصطناعي والإنسان الآلي",
+ "year": "2025-2026",
+ "courses": [
+  {
+   "name": "الحاسوب والبرمجة",
+   "nameEn": "Computer and Programming",
+   "code": "COPR108",
+   "ects": "7",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 3,
+   "weeks": [
+    [
+     "1",
+     "Course orientation and overview; Introduction to computers and programming concepts",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Basic Computer Organization; Components of hardware and software interaction",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Introduction to Algorithms & Problem Solving; Algorithmic logic and computational thinking",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Algorithms & Flowcharts; Visual representation of problem solutions",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Introduction to Programming in C: Syntax, Structure, and Tools",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Variables, Constants, and Data Types; Input/Output in C",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Introduction to Decision Making: Sequential, Conditional, Iteration",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Control Flow I: Conditional Statements (if, if–else); Decision logic examples",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Control Flow II: Nested if & Switch Statements; branching logic",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Iteration I: While & Do-While Loops",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Iteration II: For Loops & Nested Loops",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Iteration II: For Loops & Nested Loops",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Structured Programming Techniques; Debugging and Testing",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Overview of AI and Robotics, and C Programming",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Lab Orientation and Introduction to C Environment & Computer Hardware",
+     "practical"
+    ],
+    [
+     "2",
+     "Variable declaration & input/output",
+     "practical"
+    ],
+    [
+     "3",
+     "Writing the first C program and Debugging",
+     "practical"
+    ],
+    [
+     "4",
+     "Translating flowcharts into a program",
+     "practical"
+    ],
+    [
+     "5",
+     "Conditional statements practice (if, if-else.end…)",
+     "practical"
+    ],
+    [
+     "6",
+     "Switch-case practice",
+     "practical"
+    ],
+    [
+     "7",
+     "Loop Control Structures (For, while.end)",
+     "practical"
+    ],
+    [
+     "8",
+     "Nested Loops",
+     "practical"
+    ],
+    [
+     "9",
+     "Loop control statements (Break & Continue)",
+     "practical"
+    ],
+    [
+     "10",
+     "Apply previously learned concepts (variables, loops, conditionals, operators, input/output) to a comprehensive mini-project and practice debugging techniques.",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الورش الهندسية",
+   "nameEn": "Workshop",
+   "code": "WORS109",
+   "ects": "2",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 11,
+   "weeks": [
+    [
+     "1",
+     "Introduction to the basics occupational Safety and importance and understanding the rules of Electrical Safety Principles.",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Understanding the principles of resistors and ohms law and design circuits.",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Understanding the principles of capacitors and the methods of test.",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Design and supplying charging and dis-charging circuits with required data.",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Understanding and learning all about AVO meter and how it’s used.",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Understanding the principles of transformer and the methods of test.",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Design and supplying the rectification circuits.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Introduction to; Semiconductors, diode, power diode, zener diode, LED diode; learning about every means",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Testing all diode types and designing circuits",
+     "theoretical"
+    ],
+    [
+     "10",
+     "practical work",
+     "theoretical"
+    ],
+    [
+     "11",
+     "practical work",
+     "theoretical"
+    ],
+    [
+     "12",
+     "practical work",
+     "theoretical"
+    ],
+    [
+     "13",
+     "practical work of welding process",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Work on small mini projects such as design a mini power supply",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Preparing a report about all subjects including a practical work",
+     "theoretical"
+    ],
+    [
+     "1",
+     "occupational Safety in workshop",
+     "practical"
+    ],
+    [
+     "2",
+     "how to use tools and devices",
+     "practical"
+    ],
+    [
+     "3",
+     "how to use AVO meter",
+     "practical"
+    ],
+    [
+     "4",
+     "checking the resistors and coding",
+     "practical"
+    ],
+    [
+     "5",
+     "design a parallel and series circuit",
+     "practical"
+    ],
+    [
+     "6",
+     "checking the transformers",
+     "practical"
+    ],
+    [
+     "7",
+     "designing the rectification circuits part 1",
+     "practical"
+    ],
+    [
+     "8",
+     "designing the rectification circuits part 2",
+     "practical"
+    ],
+    [
+     "9",
+     "welding processes: practical exercises",
+     "practical"
+    ],
+    [
+     "10",
+     "soldering processes: practical exercises",
+     "practical"
+    ],
+    [
+     "11",
+     "testing diode and zener diode",
+     "practical"
+    ],
+    [
+     "12",
+     "testing LED diode",
+     "practical"
+    ],
+    [
+     "13",
+     "supplying the mini power supply made by students as a small project",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الفيزياء",
+   "nameEn": "Physics",
+   "code": "PHYS104",
+   "ects": "6",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 19,
+   "weeks": [
+    [
+     "1",
+     "Introduction to Physics, Units, and Measurements",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Vectors and Scalars: Components, Addition, and Dot Product",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Forces and Equilibrium: Newton’s Laws and Free Body Diagrams",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Moments, Couples, and Center of Gravity",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Friction and Applications in Static Systems",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Work, Energy, and Power in Mechanical Systems",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Introduction to Thermodynamics and Systems",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Zeroth Law and Temperature Measurement",
+     "theoretical"
+    ],
+    [
+     "10",
+     "First Law of Thermodynamics and Energy Transfer",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Work and Heat in Closed Systems",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Second Law of Thermodynamics and Heat Engines",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Entropy and Reversible/Irreversible Processes",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "الرسم الهندسي",
+   "nameEn": "Engineering Drawing",
+   "code": "ENGI105",
+   "ects": "2",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 28,
+   "weeks": [
+    [
+     "1",
+     "Principle of engineering drawing",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Sketching techniques and line types & Scaling, dimensioning, and labeling",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Principles of orthographic projection",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Multiview drawings in orthographic projection",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Sectional views and conventions",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Introduction to isometric projections",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Isometric drawing techniques and isometric scales",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Isometric views of objects and assemblies Extracting 2D Drawings form Isometric drawing",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Auxiliary Views",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Advanced Sections & Developments",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Assembly Drawings & Fasteners",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Intro to GD&T",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Schematics",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Introduction - Theory lectures on history of AutoCAD program",
+     "practical"
+    ],
+    [
+     "11",
+     "draw orders (line and construction line with types of lines (hidden and center lines)",
+     "practical"
+    ],
+    [
+     "12",
+     "Layer order (how to change color, name, type and thickness of line by layer)",
+     "practical"
+    ],
+    [
+     "13",
+     "Explanation of construction and architectural plans and types of lines",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الرياضيات 1",
+   "nameEn": "Mathematics I",
+   "code": "MATH106",
+   "ects": "6",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 35,
+   "weeks": [
+    [
+     "1",
+     "Matrices: introduction, operation",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Matrix determination and Matrix inverse",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Systems of linear equations.",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Eigenvalues and eigenvectors.",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Functions of multiple variables: trigonometric, exponential, logarithmic.",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Limits and continuity.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Differentiation: introduction and basic rules.",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Chain rule, implicit Differentiation",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Differentiation of trigonometric functions and Differentiation of logarithmic, exponential, and power functions.",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Application of derivatives: maxima, minima, optimization.",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Rules of integration, Definite and indefinite integrals",
+     "theoretical"
+    ],
+    [
+     "13",
+     "trigonometric logarithmic, exponential, and power functions.",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Applications of integration – area between curves and volume of revolution.",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Vectors and scalars: addition, subtraction, scalar multiplication.",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "الكيمياء",
+   "nameEn": "Chemistry",
+   "code": "CHIM107",
+   "ects": "5",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 41,
+   "weeks": [
+    [
+     "1",
+     "Introduction to Engineering Chemistry • Course overview and objectives • Basic concepts of chemistry • Importance of chemistry for engineering applications ( Relevance of chemistry in AI hardware and robotics).",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Periodic table of elements. • Periodic Table Groups Classification/Elements physical and chemical properties • Chemical bonding, molecular structure",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Chemical Reactions and Reaction Stoichiometry • Types of Chemical Reactions • Reaction Stoichiometry; Limiting Reagents, Theoretical, Actual and Percent Yields",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Materials Chemistry • Classification of materials • Metals, Ceramics",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Materials Chemistry • Polymers • Composites",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Smart materials Application of smart materials.",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Smart materials Application of smart materials.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Equilibrium and Le Chatelier’s Principle",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Electrochemistry Electrochemical Cells",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Electrochemistry • Battery",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Corrosion and its Prevention • Introduction to corrosion Classification of Corrosion",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Corrosion and its Prevention • Types of Corrosion Damage Corrosion elimination and Control",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Green Chemistry • Introduction to Green Chemistry Tools and metrics of green chemistry",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Green Chemistry Applications of Green Chemistry in Industry",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "اللغة العربية 1",
+   "nameEn": "Arabic Language I",
+   "code": "ARLA101",
+   "ects": "2",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 48,
+   "weeks": [
+    [
+     "1",
+     "الميزان الصرفي والمعلقات",
+     "theoretical"
+    ],
+    [
+     "2",
+     "الجموع العربية",
+     "theoretical"
+    ],
+    [
+     "3",
+     "إسناد الفعل للضمائر وسورة البقرة من الآية (260-263)",
+     "theoretical"
+    ],
+    [
+     "4",
+     "تصريف الأفعال من حيث: الصحة والاعتلال والتجرد والزيادة",
+     "theoretical"
+    ],
+    [
+     "5",
+     "المشتقات وحديث إتمام مكارم الأخلاق",
+     "theoretical"
+    ],
+    [
+     "6",
+     "الحروف الهجائية (الشمسية والقمرية) وعلامات الترقيم",
+     "theoretical"
+    ],
+    [
+     "7",
+     "أحكام كتابة الهمزة (همزة الوصل وهمزة القطع، والهمزة المتوسطة، والهمزة المتطرفة)",
+     "theoretical"
+    ],
+    [
+     "8",
+     "المدارس المعجمية ومعاني الألفاظ الغريبة في القرآن الكريم كلفظة تفهم وفرشا ونقيرا",
+     "theoretical"
+    ],
+    [
+     "10",
+     "منهج مدرستي العين والأساس والتمرين على استخراج الألفاظ وكذلك موضوع الأخطاء اللغوية الشائعة",
+     "theoretical"
+    ],
+    [
+     "11",
+     "أقسام الكلام وعلامة إعرابها",
+     "theoretical"
+    ],
+    [
+     "12",
+     "المعرب والمبني والمعرفة والنكرة",
+     "theoretical"
+    ],
+    [
+     "13",
+     "المبتدأ والخبر والنواسخ",
+     "theoretical"
+    ],
+    [
+     "14",
+     "مقدمة عامة في البلاغة العربية",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "حقوق الإنسان والديمقراطية",
+   "nameEn": "Human Rights and Democracy",
+   "code": "HARD103",
+   "ects": "2",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 54,
+   "weeks": [
+    [
+     "1",
+     "Meaning of right in the Arabic language and The concept of human rights",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Definition of human rights and the Universal Declaration of Human Rights",
+     "theoretical"
+    ],
+    [
+     "3",
+     "The wisdom of God Almighty granting human rights and the French Declaration of Human and Citizen Rights",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Human rights in the Mesopotamian civilization",
+     "theoretical"
+    ],
+    [
+     "5",
+     "The Social System in Mesopotamia Civilization",
+     "theoretical"
+    ],
+    [
+     "6",
+     "the Universal Declaration of Human Rights",
+     "theoretical"
+    ],
+    [
+     "7",
+     "The phenomenon of administrative corruption and its repercussions and successful solutions to combat administrative corruption and protect society from it",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Fundamental rights and freedoms: the right to life and the right to dignity, liberty and personal safety",
+     "theoretical"
+    ],
+    [
+     "10",
+     "The right to privacy, freedom of residence and movement, and the right to nationality",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Intellectual rights and freedoms: freedom of belief and religion, freedom of opinion and expression, the right to assembly and assembly, and the right not to assemble",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Freedom of the press, freedom of radio, television, cinema and theatre, freedom of education and the right to form associations and political parties",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Political rights: the right to equality and election",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Democracy concept and definition",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Types of democracy",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "الرياضيات 2",
+   "nameEn": "Mathematics II",
+   "code": "MATH122",
+   "ects": "5",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 60,
+   "weeks": [
+    [
+     "1",
+     "Fundamental Concepts of complex numbers.",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Complex numbers properties- power and roots",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Introduction to Inverse Trigonometric function and their differentiation",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Inverse Trigonometric function Integration",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Methods of integration – Integration by Part and integration",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Methods of integration – Integration using Partial fraction method",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Methods of integration – Integration by substitution,",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Methods of integration –Powers of sine and cosine.",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Integration applications – Area under curve and Area between two curves",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Integration applications – Area between two curves",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Integration applications – Volume of solid using Disk and Washer methods",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Introduction to polar coordinates and its properties",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Integral applications using polar coordinates – Area and length of curve",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "تصميم الأنظمة الرقمية",
+   "nameEn": "Digital System Design",
+   "code": "DISD124",
+   "ects": "5",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 65,
+   "weeks": [
+    [
+     "1",
+     "Introduction to Digital Systems and Number Systems overview of digital systems, binary representation, number-base conversions, octal and hexadecimal numbers.",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Complements and Signed Numbers 1’s and 2’s complements, signed binary arithmetic, binary codes (BCD, Gray).",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Logic Gates and Binary Logic basic logic operations, truth tables, AND/OR/NOT/NAND/NOR/XOR/XNOR gates, circuit implementation.",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Boolean Algebra and Simplification basic laws and theorems, DeMorgan’s laws, canonical forms, Boolean simplification.",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Karnaugh Map Minimization K-map simplification (2, 3, 4 variables), SOP/POS expressions, don’t-care conditions, NAND/NOR implementation.",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Combinational Logic Design I design and analysis of adders, subtractors, decoders, and encoders.",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Combinational Logic Design II multiplexers, demultiplexers, magnitude comparators, and design practice.",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Introduction to Sequential Logic difference between combinational and sequential circuits, concept of memory, clock signals, timing diagrams.",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Latches SR latch, D latch, gated latch, timing characteristics, and circuit implementation.",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Flip-Flops D, JK, T, and SR flip-flops; edge-triggered operation; truth tables; timing and setup/hold analysis.",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Design and Analysis of Sequential Circuits state diagrams, state tables, Mealy and Moore models.",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Sequential Circuit Example Designs simple sequential system examples.",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Practical Integration and Troubleshooting experimental verification, board testing, identifying logic errors, improving design performance.",
+     "theoretical"
+    ],
+    [
+     "1",
+     "logic gates",
+     "practical"
+    ],
+    [
+     "2",
+     "logic gates",
+     "practical"
+    ],
+    [
+     "3",
+     "Basic Combinational Logic Circuits",
+     "practical"
+    ],
+    [
+     "4",
+     "Implementing Combinational Logic.",
+     "practical"
+    ],
+    [
+     "5",
+     "Combinational Logic NOR Gates",
+     "practical"
+    ],
+    [
+     "6",
+     "Combinational Logic Using NAND gates",
+     "practical"
+    ],
+    [
+     "8",
+     "adders",
+     "practical"
+    ],
+    [
+     "9",
+     "Comparator",
+     "practical"
+    ],
+    [
+     "10",
+     "Decoders",
+     "practical"
+    ],
+    [
+     "11",
+     "Encoders",
+     "practical"
+    ],
+    [
+     "12",
+     "Multiplexers",
+     "practical"
+    ],
+    [
+     "13",
+     "Demultiplexers",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الميكانيك الهندسي",
+   "nameEn": "Engineering Mechanics",
+   "code": "MEEN125",
+   "ects": "5",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 71,
+   "weeks": [
+    [
+     "1",
+     "Introduction to Dynamics – Concepts, motion types, coordinate systems",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Kinematics of Particles – Rectilinear & curvilinear motion",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Kinetics of Particles (Newton’s Laws) – F = ma applications",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Work–Energy Principle – Kinetic & potential energy, power",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Impulse–Momentum Principle – Linear momentum, collisions",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Systems of Particles – Mass center, linear & angular momentum",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Rigid Body Kinematics – Rotation about axes, plane motion",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Rigid Body Kinetics – Moments of inertia, equations of motion",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Vibration Fundamentals – Simple harmonic motion (SHM)",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Introduction to Fluids – Fluid properties, pressure, density",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Fluid Statics – Pascal’s law, buoyancy, manometry",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Fluid Dynamics – Continuity & Bernoulli equations",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Internal Flow & Losses – Reynolds number, laminar vs turbulent flow",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Applications in Robotics – Hydraulic & pneumatic actuation, cooling",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "البرمجة بلغة بايثون",
+   "nameEn": "Python Programming",
+   "code": "PYPR126",
+   "ects": "5",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 79,
+   "weeks": [
+    [
+     "1",
+     "Course orientation and overview; Introduction to Python",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Basic Python Concepts: Variables, data types.",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Functions in Python: What is a Function Benefits, Defining, types, and how Functions work",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Python for Mathematics Applications (Basic Math Functions)",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Comparative Programming Python and C: Conditional Statements (if)",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Comparative Programming Python and C: Loop Statements",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Working with Python Libraries: Introduction to libraries, installing and importing library packages, and built-in functions.",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Introduction to Basic Data Handling with NumPy and Pandas",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Visualizing Data with Matplotlib Creating simple charts and graphs to understand data.",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Creating Classes in Python",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Modular Programming in Python: how to organize code into modules",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Error and Exception Handling in Python: Syntax Errors, Try and Except",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Introduction to TensorFlow and Keras libraries",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Overview on AI Model Concepts (Data Splitting & Performance Metrics)",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Exploring Python Environment and Editors",
+     "practical"
+    ],
+    [
+     "2",
+     "Working with Variables, Data Types, and Math Application Practice",
+     "practical"
+    ],
+    [
+     "3",
+     "Conditional Statements and a Review of the Comparison Between C and Python",
+     "practical"
+    ],
+    [
+     "4",
+     "Loops and a Review of the Comparison Between C and Python",
+     "practical"
+    ],
+    [
+     "5",
+     "Exploring Python Standard Libraries(NumPy and Pandas) and Packages",
+     "practical"
+    ],
+    [
+     "6",
+     "Visualizing Data with Matplotlib: Creating Simple Charts",
+     "practical"
+    ],
+    [
+     "7",
+     "Defining and Using Functions in Python",
+     "practical"
+    ],
+    [
+     "8",
+     "Exception Handling and Programming",
+     "practical"
+    ],
+    [
+     "9",
+     "Using TensorFlow and Keras libraries; Overview on using libraries with AI Model",
+     "practical"
+    ],
+    [
+     "10",
+     "Building a Simple AI Model using TensorFlow & Keras",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الدوائر الكهربائية",
+   "nameEn": "Electrical Circuits",
+   "code": "ELCI127",
+   "ects": "6",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 87,
+   "weeks": [
+    [
+     "1",
+     "Basic concepts, systems of units, Electric charge, current, voltage, power and Ohm's law",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Kirchhoff's Laws, Kirchhoff’s Voltage Law, Kirchhoff’s Current Law (Series dc Circuits and Parallel dc Circuits)",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Conversion of delta - connected resistance into an equivalent Wye connection & Vic versa",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Nodal Analysis and Mesh Analysis Superposition theorem and its application.",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Thevenin's and Norton's theorems and maximum power transfer theorem",
+     "theoretical"
+    ],
+    [
+     "6",
+     "1. Definition and characteristics of alternating current. 2. Generation and waveform representation of AC. 3. Relationships and definitions of RMS value, average value, and their significance.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Analyses of Alternating Current Circuits",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Phasor Relationships for AC Circuit Elements, voltage and current relations in pure resistive inductive and capacitive circuits.",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Series and Parallel Configuration in AC Circuit",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Network Theorems in AC circuits, Superposition, Thevenin’s Theorem, Norton’s Theorem.",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Power in AC circuits, Average power and power factor, Power Factor.",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Apparent power, Reactive Power",
+     "theoretical"
+    ],
+    [
+     "14",
+     "complex power and power triangle:",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Basic information and ohm’s law",
+     "practical"
+    ],
+    [
+     "2",
+     "Series and parallel circuits",
+     "practical"
+    ],
+    [
+     "3",
+     "Voltage and Current divider",
+     "practical"
+    ],
+    [
+     "4",
+     "Delta-Star connection",
+     "practical"
+    ],
+    [
+     "5",
+     "Mesh and Nodal",
+     "practical"
+    ],
+    [
+     "6",
+     "Superposition, Thevinen, and Norton theorems",
+     "practical"
+    ],
+    [
+     "7",
+     "Maximum Power Transfer",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "اللغة الإنكليزية 1",
+   "nameEn": "English Language I",
+   "code": "ENLA102",
+   "ects": "2",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://eng.aliraqia.edu.iq/wp-content/uploads/2026/06/وصف-المواد-الدراسية-لقسم-هندسة-الذكاء-الاصطناعي-والانسان-الالي.pdf",
+   "page": 93,
+   "weeks": [
+    [
+     "1",
+     "Grammer (1) (tenses: present, past, future), question, questions word, Everyday English (social expression)",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Grammer (2): Present tenses (present simpl, present continuous (have and have got) Everyday English (Making conversation)",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Grammer (3) Past tenses (past simple, past continuous) Vocabulary (Regular and Irregular verbs), Adverbs Everyday English (Saying when)",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Grammer (4): Quantity, articles Everyday English (Can you came for dinner, Requests",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Grammer (5) : Verbs patterns, future forms Vocabulary: Phrasal verb (literal, Idiomatic) Everyday English (Expressing doubt and certainty)",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Grammer (6): what like, Comparative and superlative adjective Everyday English: What's on",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Grammer (7): Present perfect, Indefinite past, ever and never Everyday English: Agree with me, word with two meaning, go together, prepositions.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Vocabulary (right word, wrong word, verbs with similar meaning, adjective and noun that go together, Synonyms, Antonyms",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Writing practice: narrative or descriptive essays",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Week 11 Speaking: speaking a technical report, a seminar, Team works activities (discussion and conversation) Seminar skills Speaking: speaking a technical report, a seminar,",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Grammar review: passive voice and relative clauses.",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Error analysis and correction exercises",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Translation: a technical report from English to Arabic and from Arabic to English Computer engineering terms.",
+     "theoretical"
+    ]
+   ]
+  }
+ ],
+ "retrieved": "2026-12-27"
+}

@@ -1,0 +1,4331 @@
+{
+"id": "26c1c63db9",
+"alias": [
+"141eb437a8"
+],
+"university": "جامعة ديالى",
+"college": "كلية هندسة تكنولوجيا الذكاء الاصطناعي",
+"department": "هندسة الأمن السيبراني",
+"year": "2025-2026",
+"courses": [
+{
+"name": "أخلاقيات الأمن السيبراني وقانونه وسياساته",
+"nameEn": "Cybersecurity Ethics, Law and Policy",
+"code": "CSE 105",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "557e5562-25f2-5afb-84c5-e22e634a6e33",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/10/CSE-105-Cybersecurity-Ethics-Law-and-Policy.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Cybersecurity What cybersecurity means, why it is important, and examples of cyber threats in daily life.",
+"k": "theoretical",
+"id": "a8d0a5c386a1",
+"x": "255a34fbd8cc"
+},
+{
+"w": "2",
+"t": "Basic Cyber Ethics Simple explanation of right and wrong behavior online, respecting others, and safe digital practices.",
+"k": "theoretical",
+"id": "3d6268af78ea",
+"x": "4c69ad2de32e"
+},
+{
+"w": "3",
+"t": "Professional Behavior What it means to be responsible when using computers, honesty, and avoiding harmful actions online.",
+"k": "theoretical",
+"id": "efd589614ba5",
+"x": "936b23acf44c"
+},
+{
+"w": "4",
+"t": "Cybercrime Basics Simple types of cybercrime (hacking, stealing accounts, scams) and how they affect people.",
+"k": "theoretical",
+"id": "a1f4d9c8a430",
+"x": "e5d220af90b4"
+},
+{
+"w": "5",
+"t": "Privacy and Personal Data What personal data is, why privacy matters, and how websites/apps collect information.",
+"k": "theoretical",
+"id": "56796116dd56",
+"x": "de8a9dd73692"
+},
+{
+"w": "6",
+"t": "Intellectual Property Understanding digital ownership — music, videos, software — and why piracy is wrong.",
+"k": "theoretical",
+"id": "23dff7e9ae08",
+"x": "7389869d9366"
+},
+{
+"w": "8",
+"t": "National Cybersecurity Concepts Basic idea of how countries protect their networks and why cybersecurity is a national issue.",
+"k": "theoretical",
+"id": "b13ce2d22aac",
+"x": "44c4d0b94245"
+},
+{
+"w": "9",
+"t": "International Cyber Rules Simple introduction to how countries cooperate against global cybercrime.",
+"k": "theoretical",
+"id": "087e49d1b173",
+"x": "407ce396087b"
+},
+{
+"w": "10",
+"t": "Cybersecurity Policies Why companies and governments create rules to protect systems and data.",
+"k": "theoretical",
+"id": "0b623fd9b276",
+"x": "f600eb3f1530"
+},
+{
+"w": "11",
+"t": "Ethical Hacking Basics Difference between ethical hackers and malicious hackers; simple examples of responsible disclosure.",
+"k": "theoretical",
+"id": "dcb193038770",
+"x": "15aa2707c3c6"
+},
+{
+"w": "12",
+"t": "New Technologies & Risks Easy intro to risks in AI, IoT devices, social media, and modern apps.",
+"k": "theoretical",
+"id": "e5eb81c6c00f",
+"x": "50dd9cd7e9fb"
+},
+{
+"w": "13",
+"t": "Cyber Conflicts Simple explanation of cyber warfare, national security, and digital attacks between countries.",
+"k": "theoretical",
+"id": "14d3d467898b",
+"x": "3973bed38b41"
+}
+]
+},
+{
+"name": "أساسيات البرمجة",
+"nameEn": "Fundamentals of Programming",
+"code": "CSE 101",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "25b461e8-0fc7-532a-91ab-108cdd56589e",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/CSE-101-Fundamentals-of-Programming.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to computer system",
+"k": "theoretical",
+"id": "6089d916afe9",
+"x": "13e0c64cabc4"
+},
+{
+"w": "1",
+"t": "Computer Assembly and parts Characteristics DOS commands",
+"k": "practical",
+"id": "4031a77a6bb8",
+"x": "008a974b9e05"
+},
+{
+"w": "2",
+"t": "Classification of programming languages",
+"k": "theoretical",
+"id": "016e03459821",
+"x": "15495fcde1bb"
+},
+{
+"w": "2",
+"t": "Computer formatting and OS installation Handling operating system(windows)",
+"k": "practical",
+"id": "ef8fe46e72b5",
+"x": "4fcd4a89e1b6"
+},
+{
+"w": "3",
+"t": "Introduction to problem solving",
+"k": "theoretical",
+"id": "ab9e4c55d5bc",
+"x": "deee5ead1212"
+},
+{
+"w": "3",
+"t": "Software installation Handling MS word",
+"k": "practical",
+"id": "b0fa90703771",
+"x": "02bfc69d75c9"
+},
+{
+"w": "4",
+"t": "Computers and Programming Languages",
+"k": "theoretical",
+"id": "a53d31548b9f",
+"x": "11564cc6cf98"
+},
+{
+"w": "4",
+"t": "Handling MS Excel Handling MS power point",
+"k": "practical",
+"id": "a8bb8621770c",
+"x": "b66f6a06634b"
+},
+{
+"w": "5",
+"t": "Processing a C++ Program",
+"k": "theoretical",
+"id": "c55166cc1ed1",
+"x": "deb3ac166b9c"
+},
+{
+"w": "5",
+"t": "Computer maintenance and troubleshooting BIOS Setting",
+"k": "practical",
+"id": "c8ed12adc8c1",
+"x": "a1000824ab58"
+},
+{
+"w": "6",
+"t": "Basics of a C++ Program , Data Types ,Variables, Arithmetic Operators",
+"k": "theoretical",
+"id": "09677a1cddb9",
+"x": "95b08fa1d471"
+},
+{
+"w": "6",
+"t": "Introduction to C++ computer program? Editing, compiling and executing a simple program Overview of program structure and syntax",
+"k": "practical",
+"id": "a3179151b987",
+"x": "a6f069d73b7c"
+},
+{
+"w": "7",
+"t": "Assignment and Input Statements",
+"k": "theoretical",
+"id": "23e895f3aa1a",
+"x": "959290c6b186"
+},
+{
+"w": "7",
+"t": "Variables and constants Variable types, Declaration of a variable Storage of variables in computer memory, Assignment of variables",
+"k": "practical",
+"id": "70c3fdf3297a",
+"x": "cf52062893f1"
+},
+{
+"w": "8",
+"t": "Input / Output , I/O Streams",
+"k": "theoretical",
+"id": "418657006208",
+"x": "60faba473aaf"
+},
+{
+"w": "8",
+"t": "Assignment of variables Assignment statements ,Arithmetic expressions ,Initialization of variables Declaration and initialization of symbolic constants",
+"k": "practical",
+"id": "76d08f8a6111",
+"x": "5a810488960c"
+},
+{
+"w": "9",
+"t": "Predefined Functions , Output Formatting",
+"k": "theoretical",
+"id": "ed5171814d40",
+"x": "6ef242884583"
+},
+{
+"w": "9",
+"t": "Simple input and output Printing to the screen using output stream, Input of data from the keyboard using input stream",
+"k": "practical",
+"id": "dd43f7a2b07e",
+"x": "13b1f251893e"
+},
+{
+"w": "10",
+"t": "Control Structures I (Selection) Relational Operators ,Logical Expressions",
+"k": "theoretical",
+"id": "c574596791c3",
+"x": "42049e7233af"
+},
+{
+"w": "10",
+"t": "Control Statements Boolean expressions and relational operators. Compound Boolean expressions using logical operators",
+"k": "practical",
+"id": "b66d38ad8632",
+"x": "e284d2a7fae6"
+},
+{
+"w": "11",
+"t": "If/If…else ,Block Statements",
+"k": "theoretical",
+"id": "425a2bea12ab",
+"x": "9e013eac9370"
+},
+{
+"w": "11",
+"t": "The IF selection control statement The IF/ELSE selection control statement ELSE IF multiple selection statement",
+"k": "practical",
+"id": "b992820d9f8f",
+"x": "2eb05508a3f1"
+},
+{
+"w": "12",
+"t": "Switch Structures",
+"k": "theoretical",
+"id": "9e3b66cc7104",
+"x": "6f45635f9c25"
+},
+{
+"w": "12",
+"t": "SWITCH multiple selection statement",
+"k": "practical",
+"id": "8c7f7331d1aa",
+"x": "cad95b4b8196"
+},
+{
+"w": "13",
+"t": "Control Structures I (Repetition) While Looping, Do…while Looping",
+"k": "theoretical",
+"id": "e5c22cc212ba",
+"x": "85f033160dc6"
+},
+{
+"w": "13",
+"t": "Control Statements The WHILE repetition control statement Increment and decrement operators",
+"k": "practical",
+"id": "2d51f4646669",
+"x": "58a3f873f601"
+},
+{
+"w": "14",
+"t": "For Looping",
+"k": "theoretical",
+"id": "51ffa3636dec",
+"x": "7bd25ef8ce3d"
+},
+{
+"w": "14",
+"t": "The DO. . .WHILE repetition control statement Break and continue Statements",
+"k": "practical",
+"id": "3a6945580d59",
+"x": "00e3ce92f9ef"
+},
+{
+"w": "15",
+"t": "Break and continue Statements",
+"k": "theoretical",
+"id": "0caa611a9811",
+"x": "5cebef3e3aba"
+},
+{
+"w": "15",
+"t": "The FOR-repetition control statement",
+"k": "practical",
+"id": "3b95dfe1a400",
+"x": "836154c5b011"
+}
+]
+},
+{
+"name": "الدوائر الكهربائية",
+"nameEn": "Electrical Circuits",
+"code": "CSE 103",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "1c1a256a-dc99-5bdf-9d65-575cc53fbc5e",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/CSE-103-Electrical-Circuits.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Temperature effect of the resistance",
+"k": "theoretical",
+"id": "d7a23311c06e",
+"x": "35008570230a"
+},
+{
+"w": "1",
+"t": "DC Voltage & current Measurement",
+"k": "practical",
+"id": "9de7b6997d73",
+"x": "c8413be2be6e"
+},
+{
+"w": "2",
+"t": "Ohm's law",
+"k": "theoretical",
+"id": "9aaa3841c7d9",
+"x": "3ebcaf169cab"
+},
+{
+"w": "2",
+"t": "Using an Ohmmeter & Resistor Characteristics",
+"k": "practical",
+"id": "89a753b4f4a9",
+"x": "32ec3b0f1c4a"
+},
+{
+"w": "3",
+"t": "Resistor in series",
+"k": "theoretical",
+"id": "852804c9fcef",
+"x": "6990518dfc62"
+},
+{
+"w": "3",
+"t": "Ohm’s Law",
+"k": "practical",
+"id": "70f613e7eba9",
+"x": "06b35acb5ad0"
+},
+{
+"w": "4",
+"t": "Resistor in parallel",
+"k": "theoretical",
+"id": "45ee962b602f",
+"x": "e573c340ee63"
+},
+{
+"w": "4",
+"t": "Power in DC Circuit",
+"k": "practical",
+"id": "8b1baf27c30f",
+"x": "4b9a9614d5cc"
+},
+{
+"w": "5",
+"t": "Kirchhoff 's voltage law",
+"k": "theoretical",
+"id": "cdffa4bc010a",
+"x": "b4b495c188ea"
+},
+{
+"w": "5",
+"t": "Series Circuits",
+"k": "practical",
+"id": "f9d76e38edf3",
+"x": "e2caec68d4df"
+},
+{
+"w": "6",
+"t": "Kirchhoff 's current law",
+"k": "theoretical",
+"id": "5b4ac27bf30b",
+"x": "8b877a96fbdd"
+},
+{
+"w": "6",
+"t": "Parallel Circuits",
+"k": "practical",
+"id": "4ebba217fb4f",
+"x": "a9748c83bfa2"
+},
+{
+"w": "7",
+"t": "Delta and Star connection",
+"k": "theoretical",
+"id": "16f0fa95ab07",
+"x": "b58150398141"
+},
+{
+"w": "7",
+"t": "Combined Series-Parallel Circuits",
+"k": "practical",
+"id": "996e2f8e029f",
+"x": "725e0468f866"
+},
+{
+"w": "8",
+"t": "(Delta to Star) and (Star to Delta) Transformation",
+"k": "theoretical",
+"id": "b8b510036f71",
+"x": "d2690c3ab340"
+},
+{
+"w": "8",
+"t": "Kirchhoff’s voltage Law",
+"k": "practical",
+"id": "5253687d9b0e",
+"x": "79e945c20b69"
+},
+{
+"w": "9",
+"t": "Current and Voltage Sources",
+"k": "theoretical",
+"id": "948ce1a7d7b2",
+"x": "d1e978244a60"
+},
+{
+"w": "9",
+"t": "Kirchoff’s current Law",
+"k": "practical",
+"id": "a965be8b9a1c",
+"x": "8db85bd9742e"
+},
+{
+"w": "10",
+"t": "The principle of Superposition",
+"k": "theoretical",
+"id": "474364227b1a",
+"x": "7ddef21f3d12"
+},
+{
+"w": "10",
+"t": "Superposition Theorem",
+"k": "practical",
+"id": "f10df6c7c6a4",
+"x": "44dda89c50ba"
+},
+{
+"w": "11",
+"t": "The Thevenin equivalent circuit",
+"k": "theoretical",
+"id": "2f88df99bcb5",
+"x": "399db892ddaf"
+},
+{
+"w": "11",
+"t": "Thevenin’s Theorems",
+"k": "practical",
+"id": "309d56ceb91d",
+"x": "825d7f76111f"
+},
+{
+"w": "12",
+"t": "The Norton equivalent circuit",
+"k": "theoretical",
+"id": "3e11e9ad3c04",
+"x": "c3a1d0ebb1c5"
+},
+{
+"w": "12",
+"t": "Norton’s Theorems",
+"k": "practical",
+"id": "90976c0d71de",
+"x": "d8e84f5be9d2"
+},
+{
+"w": "13",
+"t": "Maximum power transfer",
+"k": "theoretical",
+"id": "ddf914627717",
+"x": "30d70eccfe78"
+},
+{
+"w": "13",
+"t": "Maximum Power Transfer Theorem",
+"k": "practical",
+"id": "46775059bb2c",
+"x": "3ef417d8a59d"
+},
+{
+"w": "14",
+"t": "The Node Voltage Method",
+"k": "theoretical",
+"id": "4966a03035ec",
+"x": "0ec5574da8d6"
+},
+{
+"w": "14",
+"t": "The Node Voltage Method",
+"k": "practical",
+"id": "017aedca47b0",
+"x": "9e64d2986b3e"
+},
+{
+"w": "15",
+"t": "The Mesh Current Method",
+"k": "theoretical",
+"id": "ee76768c4820",
+"x": "50c1f24fc60a"
+},
+{
+"w": "15",
+"t": "The Mesh Current Method",
+"k": "practical",
+"id": "b2e99cf2f531",
+"x": "a99c05cdb613"
+}
+]
+},
+{
+"name": "الرسم الهندسي",
+"nameEn": "Engineering Drawing",
+"code": "CSE 107",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "30dbf05d-ecbb-52ed-b1b8-9808d0afa1ac",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/CSE-107-Engineering-Drawing.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "The use of CAD in engineering drawing",
+"k": "theoretical",
+"id": "fe46396f2a2a",
+"x": "f115fc50eb6f"
+},
+{
+"w": "2",
+"t": "description of menu Bar and toolbars",
+"k": "theoretical",
+"id": "66f1831e3fcc",
+"x": "cd1691395d0d"
+},
+{
+"w": "3",
+"t": "Line, point",
+"k": "theoretical",
+"id": "f819325fc796",
+"x": "8837a128588a"
+},
+{
+"w": "4",
+"t": "Rectangle",
+"k": "theoretical",
+"id": "272ba5717bc5",
+"x": "12157ef61840"
+},
+{
+"w": "5",
+"t": "Circle",
+"k": "theoretical",
+"id": "f77eca6bbaa9",
+"x": "cd3bd02a7227"
+},
+{
+"w": "6",
+"t": "drawing Ellipse",
+"k": "theoretical",
+"id": "b1a3a021cf36",
+"x": "3979be42e84d"
+},
+{
+"w": "7",
+"t": "Arc, ---------- etc.",
+"k": "theoretical",
+"id": "b836837793ad",
+"x": "d81d1655db58"
+},
+{
+"w": "8",
+"t": "editing commands",
+"k": "theoretical",
+"id": "879fbcc568aa",
+"x": "b2b920bde97a"
+},
+{
+"w": "9",
+"t": "copy, cut",
+"k": "theoretical",
+"id": "6fb883d50c65",
+"x": "d63d19830d7c"
+},
+{
+"w": "10",
+"t": "paste, erase",
+"k": "theoretical",
+"id": "35371d83e442",
+"x": "bdbd0c0c182f"
+},
+{
+"w": "11",
+"t": "move",
+"k": "theoretical",
+"id": "2a892a8c757b",
+"x": "58fd48c06070"
+},
+{
+"w": "12",
+"t": "selecting objects",
+"k": "theoretical",
+"id": "3abfa4dccc3b",
+"x": "0951cf035243"
+},
+{
+"w": "13",
+"t": "selecting objects",
+"k": "theoretical",
+"id": "7c2b029fc3be",
+"x": "384cf892dcb9"
+},
+{
+"w": "14",
+"t": "CAD Electrical selecting objects",
+"k": "theoretical",
+"id": "747e0c109d43",
+"x": "d9993261959c"
+},
+{
+"w": "15",
+"t": "Mechanical/ Special features The use of various layers selecting objects",
+"k": "theoretical",
+"id": "30233b0cef7b",
+"x": "6aa7d1ba55d4"
+}
+]
+},
+{
+"name": "الرياضيات 1",
+"nameEn": "Mathematics I",
+"code": "E 101",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "654b9b0b-f656-5f5e-bff7-cb809cd0064a",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/E-101-Mathematics-I.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Cartesian coordinates, slope of lines, angle of inclination, functions, types of functions, graph of the functions, domain and range ,identifying functions, Circles and parabolas",
+"k": "theoretical",
+"id": "55ecbcba22af",
+"x": "e939da7b4d5d"
+},
+{
+"w": "2",
+"t": "Introduction to vectors",
+"k": "theoretical",
+"id": "325bd423e1de",
+"x": "16f8a4093c83"
+},
+{
+"w": "3",
+"t": "•Preliminaries Sum, differences, products and quotients of Composite functions, shifting a graph of a function, scaling and reflecting a graph of a function, Absolute value",
+"k": "theoretical",
+"id": "0f43216ae5b5",
+"x": "fb1f8e12d465"
+},
+{
+"w": "4",
+"t": "•Review of trigonometric function graph of trigonometric function, range and domain, identities",
+"k": "theoretical",
+"id": "b6cda1a6b7f7",
+"x": "5836c1635859"
+},
+{
+"w": "5",
+"t": "•Limits and Continuity Properties, limits involving infinity, continuity",
+"k": "theoretical",
+"id": "db49e0be4b65",
+"x": "d33952de1fef"
+},
+{
+"w": "6",
+"t": "•Transcendental functions Inverse function, graph of inverse function, Logarithmic and exponential functions, trigonometric functions , inverse trigonometric functions, hyperbolic functions, inverse hyperbolic functions",
+"k": "theoretical",
+"id": "c4bfaeb6c3ab",
+"x": "49e4e8324c90"
+},
+{
+"w": "7",
+"t": "•Derivatives Definition, rules of derivative, slopes , tangent lines, chain rule, derivative of trigonometric functions, Implicit differentiation, L hospital’s rule",
+"k": "theoretical",
+"id": "2c40d48b7f79",
+"x": "13aab11d40ca"
+},
+{
+"w": "8",
+"t": "derivative of inverse trigonometric functions, derivative of exponential and logarithmic functions",
+"k": "theoretical",
+"id": "e554921c534e",
+"x": "ece4fed46763"
+},
+{
+"w": "9",
+"t": "•Applications of derivatives Speed and acceleration, Relative maximum and relative minimum",
+"k": "theoretical",
+"id": "48cd4abccfe6",
+"x": "f25aafed1f77"
+},
+{
+"w": "10",
+"t": "Curve sketching with 1st and 2nd derivative",
+"k": "theoretical",
+"id": "919c7a8f41c3",
+"x": "c4e48e75b4a3"
+},
+{
+"w": "11",
+"t": "Linearization",
+"k": "theoretical",
+"id": "62e90c2dce4a",
+"x": "1668eb07decc"
+},
+{
+"w": "12",
+"t": "rate of change problems",
+"k": "theoretical",
+"id": "f6c697236173",
+"x": "77efd0f26ccb"
+},
+{
+"w": "13",
+"t": "Mean value theorem -Initial value problem",
+"k": "theoretical",
+"id": "c132c4e1a01b",
+"x": "de173e4061d4"
+},
+{
+"w": "14",
+"t": "Complex numbers: Basic definitions. The geometric representations of the complex numbers, argand diagram",
+"k": "theoretical",
+"id": "bf3288d13507",
+"x": "e3f58c548d4a"
+},
+{
+"w": "15",
+"t": "Basic operations with complex numbers, Euler's Formula",
+"k": "theoretical",
+"id": "d2851f7b2009",
+"x": "27fb59327201"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English Language I",
+"code": "UD11",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "9e72b939-f9d4-5b99-beea-45e8a6247f89",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/UD11-English-Language-I.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "GRAMMAR, READING , MAIN COURSE SPEAKING, LISTENING ,VOCABULARY am/is/are my/your This is… Introduction dialogues, Everyday English dialogues Introductions, Good morning! Practicing introduction dialogues. People meet each other and introduce someone else. How are you? What’s this in English? Numbers 1-10 and plurals.",
+"k": "theoretical",
+"id": "3cc3f513030f",
+"x": "bbc3879b18a2"
+},
+{
+"w": "2",
+"t": "He/she/they His/her. Questions Where are they from?, Two people are on holiday in New York. Students ask and answer questions about where people are from. Countries, Numbers 10-20 A set of cities and countries: Brazil, Spain… Adjectives: awful, really good, fantastic, beautiful Nouns: centre, hospital, building, park",
+"k": "theoretical",
+"id": "e9bec1e805d8",
+"x": "9e4f0352f232"
+},
+{
+"w": "3",
+"t": "Verb to be is recycled and extended to include negative and question forms. We’re in Las Vegas! Roleplay: in a band. An interview with the band Metro 5. Jobs: a nurse, a doctor.. Personal information: surname, first name, address, married … Social expressions: I’m sorry, thanks, please…",
+"k": "theoretical",
+"id": "11b812b99ca2",
+"x": "d459b0e8b328"
+},
+{
+"w": "4",
+"t": "Possessive adjectives. Possessive ‘s. Has/ have Adjective + noun Irregular Plurals Paddy McNab and his family, My best friend. The alphabet, On the phone, Saying email addresses. Who are they? Listen and identify the people. The family: mother, son.. Describing a friend: very beautiful, really funny…",
+"k": "theoretical",
+"id": "29404cad6f6b",
+"x": "646974599d55"
+},
+{
+"w": "5",
+"t": "Present Simple: I/you/we/they a/an Adjective + noun Colin Brodie from Dundee. Role play: At a party. Where is Colin? Who is he with? At a party: Flavia and Terry are at a party in London. The lexical set of sports/food/drinks. Languages and nationalities.",
+"k": "theoretical",
+"id": "1b3bbcce8c57",
+"x": "f61c92855bc3"
+},
+{
+"w": "6",
+"t": "Present Simple: He/she Question and negatives Adverbs of frequency Prepositions of time Lois Maddox Talking about daily routines, Asking and answering questions about daily routines, Lifestyle questionnaire Listening a phone conversation between Lois and Elliot. Days of the week. The time. Words that go together: watch TV, get up early…",
+"k": "theoretical",
+"id": "0a0bf62c5e50",
+"x": "ce84e20fed94"
+},
+{
+"w": "7",
+"t": "Question words Subject pronouns Object pronouns Possessive pronouns This and that A postcard from San Francisco, A holiday postcard. Describing lifestyles, preferences and places, Roleplay: conversations in town. Listening the requests with Can I……..? Adjectives: lovely, terrible, comfortable, friendly… Opposite adjectives: new/old, big/small Places: chemist, post office",
+"k": "theoretical",
+"id": "35f238d30eb9",
+"x": "cb0f2b452982"
+},
+{
+"w": "8",
+"t": "There is /are Prepositions: in, on, under, next to Vancouver-the best city in the world, What to do and where to go. Talking and asking about rooms and furniture, Giving directions. My home town, Steve talks about living in Vancouver. Rooms and furniture: living room, bedroom … In and out of town: beach, mountain, sailing,…",
+"k": "theoretical",
+"id": "19c7e1123d85",
+"x": "b24e0082658a"
+},
+{
+"w": "9",
+"t": "Was/were born Past simple: irregular verbs It’s a Jackson Pollock. Telling a story from pictures, Saying the dates in English. Magalie Dromand, Magalie dromand talks about her family. Saying",
+"k": "theoretical",
+"id": "470a77d273d2",
+"x": "bd3b3cd567b0"
+},
+{
+"w": "10",
+"t": "Past simple: regular and irregular Questions Negatives Ago Dialogues with simple past. Did you have a good weekend? Asking about holidays, A questionnaire, My last holiday, Roleplay: asking and giving directions. Angie and Rick are at work, Jack and Millie’s holiday. Weekend activities: go to the cinema, have a meal… Time expressions: on Monday, last night… Sports and leisure: tennis, skiing, windsurfing… Play or go: play tennis, go skiing… Seasons: winter, summer…",
+"k": "theoretical",
+"id": "a600b0bbbcaa",
+"x": "760bab6d5036"
+},
+{
+"w": "11",
+"t": "Can / can’t, Adverbs, Adjective + noun Requests and offers The Internet, What can you do on the internet? Talking about what you can do, Talking about everyday problems, Five people talk about what they do on the internet. Verbs: draw, run, drive… Verb+noun: Listen to the radio, chat to friends Adjective+noun: fast car, busy city, dangerous sport Opposite adjectives: dangerous/ safe, old/modern, old/young.",
+"k": "theoretical",
+"id": "b9e9d806188f",
+"x": "b85de03ca5a8"
+},
+{
+"w": "12",
+"t": "I’d like, You are what you eat, Discussion-what is a good diet? Conversation with Adam, Shopping: bread, milk, fruit, Please and thank you Some /any, Like and would like People from different parts of the world describe what they eat. Roleplay: Ordering a meal. Birthday wishes, What people want on their birthday. stamps, cheese, ham… Food: cereal, salad, pasta, fish… In a restaurant: menu, starter, desert, soup, salmon",
+"k": "theoretical",
+"id": "49f02b36581b",
+"x": "56fd301b763e"
+},
+{
+"w": "13",
+"t": "Present continuous, Present simple and present continuous. This week is different, Colin, a millionaire, gives money to homeless teenagers What’s the matter? Why don’t you ….? What is Nigel wearing? Nigel is on holiday, What’s the matter. Colours: blue, red, green… Clothes: jacket, trousers, shoes and socks… Opposite verbs: buy/sell, love/hate, open/close…",
+"k": "theoretical",
+"id": "76ee6de4097d",
+"x": "39476ebb63fb"
+},
+{
+"w": "14",
+"t": "Future plans, Revision: question words, tenses. Seven countries in seven days, Life’s big events: three people talk about their family, education, work and ambitions. A mini autobiography. Eddie is talking to a friend about his holiday plans, social expressions Transport: travel by bus, coach, motorbike, plane… Revision",
+"k": "theoretical",
+"id": "388f9d691cbf",
+"x": "a1fd48951ef7"
+},
+{
+"w": "15",
+"t": "Irregular verbs, phonetic symbols, consonants and vowels.",
+"k": "theoretical",
+"id": "e671f5aaad2c",
+"x": "4f4260447478"
+}
+]
+},
+{
+"name": "حقوق الإنسان والديمقراطية",
+"nameEn": "Human Rights and Democracy",
+"code": "UD14",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "ec4a0b25-fbb4-5a32-a0d2-2dfb2dc8e268",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/UD14-Human_Rights_and_Democracy.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "محاضرة تعريفية عن المادة وأهميتها",
+"k": "theoretical",
+"id": "c1fe1f825f72",
+"x": "256bedf11e70"
+},
+{
+"w": "2",
+"t": "تعريف الحق والإنسان وحقوق الإنسان وأهمية حقوق الإنسان، حقوق الإنسان في الدين الإسلامي والحضارات القديمة",
+"k": "theoretical",
+"id": "547b56fbbed5",
+"x": "dcbe54afcfb3"
+},
+{
+"w": "3",
+"t": "مصادر حقوق الإنسان الدولية والإقليمية والمحلية",
+"k": "theoretical",
+"id": "b1ba47832b1d",
+"x": "3f661b202d31"
+},
+{
+"w": "4",
+"t": "ضمانات حقوق الإنسان الدستورية والقانونية وضمانات حقوق الإنسان على الصعيد الدولي",
+"k": "theoretical",
+"id": "8b1759154fe2",
+"x": "3f29591b09d5"
+},
+{
+"w": "5",
+"t": "ضمانات حقوق الإنسان في الإسلام",
+"k": "theoretical",
+"id": "c643e55f4a88",
+"x": "ca408fdf9eb6"
+},
+{
+"w": "6",
+"t": "دور المنظمات الإقليمية في حماية حقوق الإنسان",
+"k": "theoretical",
+"id": "1047982536ca",
+"x": "4c20e9d2ba0e"
+},
+{
+"w": "7",
+"t": "خصائص حقوق الإنسان وتعريف الحريات العامة وأنواعها والمقارنة بينها وبين الحقوق، القانون الدولي لحقوق الإنسان والقانون الدولي الإنساني ومنظمة الصليب الأحمر",
+"k": "theoretical",
+"id": "add9b4333373",
+"x": "d58768aa7a98"
+},
+{
+"w": "8",
+"t": "مستقبل حقوق الإنسان وسبل تطويرها",
+"k": "theoretical",
+"id": "7b77e47bbe40",
+"x": "4bba54aa6fd3"
+},
+{
+"w": "9",
+"t": "العولمة وحقوق الإنسان",
+"k": "theoretical",
+"id": "e7345dc5720b",
+"x": "641b936e6bfc"
+},
+{
+"w": "10",
+"t": "تعريف الديمقراطية وتطورها التاريخي ومبادئها، الديمقراطية بين العالمية والخصوصية، أشكال الديمقراطية: الديمقراطية المباشرة",
+"k": "theoretical",
+"id": "191210ede849",
+"x": "8223006e5287"
+},
+{
+"w": "11",
+"t": "الديمقراطية شبه المباشرة والديمقراطية التمثيلية، أركان النظام التمثيلي، أشكال النظام التمثيلي",
+"k": "theoretical",
+"id": "f542d701ac75",
+"x": "4c4e01111b39"
+},
+{
+"w": "12",
+"t": "المجلس النيابي وأنواعه، الانتخاب وشروطه، هيئة الناخبين",
+"k": "theoretical",
+"id": "930460cec511",
+"x": "705c93194d49"
+},
+{
+"w": "13",
+"t": "تنظيم عملية الانتخاب، تحديد الدوائر الانتخابية، القوائم الانتخابية، المرشحون، الحملة الانتخابية، التصويت",
+"k": "theoretical",
+"id": "dbc6cbf078ab",
+"x": "2fbed865626c"
+},
+{
+"w": "14",
+"t": "نظم الانتخابات",
+"k": "theoretical",
+"id": "2a3781b928db",
+"x": "c5e19d88cffd"
+},
+{
+"w": "15",
+"t": "علاقة الديمقراطية بحقوق الإنسان وكيفية التأثير والتأثر فيما بينها",
+"k": "theoretical",
+"id": "6bef44e47ca5",
+"x": "c2848b9ce72c"
+}
+]
+},
+{
+"name": "أساسيات الأمن السيبراني",
+"nameEn": "Fundamentals of Cybersecurity",
+"code": "CSE 106",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "76df7f1d-232c-5359-9612-5e40388e03de",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/CSE-106-Fundamentals-of-Cybersecurity.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "What is Cybersecurity? Basic concepts, CIA Triad, Basic terminology",
+"k": "theoretical",
+"id": "965faa6f5461",
+"x": "575cea552466"
+},
+{
+"w": "2",
+"t": "Cyber Threats & Vulnerabilities Types of attacks, Threat actors, Exploits vs vulnerabilities.",
+"k": "theoretical",
+"id": "988ac6bc39d8",
+"x": "daafaedf6419"
+},
+{
+"w": "3",
+"t": "Basic Threats & Attacks Viruses, worms, Trojans, Simple real-life examples.",
+"k": "theoretical",
+"id": "179286799d4a",
+"x": "49ee2a814771"
+},
+{
+"w": "4",
+"t": "Types of hackers Black hat, White hat, Gray hat, Blue hat & Red hat hackers",
+"k": "theoretical",
+"id": "eb191205845d",
+"x": "40a5dafa91b3"
+},
+{
+"w": "5",
+"t": "Phishing & Social Engineering Online scams, How attackers trick users.",
+"k": "theoretical",
+"id": "a29d2576ebdf",
+"x": "4600b248b7da"
+},
+{
+"w": "6",
+"t": "Password Security Strong passwords, Two-Factor Authentication.",
+"k": "theoretical",
+"id": "1794eec9abc6",
+"x": "480bc5db5638"
+},
+{
+"w": "7",
+"t": "Device Security Antivirus, Importance of software updates.",
+"k": "theoretical",
+"id": "5023400a91b8",
+"x": "d80015e8f050"
+},
+{
+"w": "9",
+"t": "Wi-Fi & Network Security Router basics, WPA2/WPA3, Risks of open networks.",
+"k": "theoretical",
+"id": "3e4fd72498f6",
+"x": "e902da7d9806"
+},
+{
+"w": "10",
+"t": "Firewall Basics What a firewall does, Windows Firewall simple demo, packet filtering, proxy, and hardware",
+"k": "theoretical",
+"id": "ba2a256c2c59",
+"x": "4c848b53d54e"
+},
+{
+"w": "11",
+"t": "Introduction to Cryptography What encryption means, Why we use it, Simple explanation of Symmetric/asymmetric encryption.",
+"k": "theoretical",
+"id": "2286466793d6",
+"x": "261a13c7b1a6"
+},
+{
+"w": "12",
+"t": "Safe Internet Practices Safe browsing, Downloading files, Recognizing suspicious links.",
+"k": "theoretical",
+"id": "a4ad79853f9d",
+"x": "30b83af1cd5f"
+},
+{
+"w": "13",
+"t": "Introduction to Cybersecurity Tools Nmap (concept only), Wireshark (interface overview), Antivirus scanning basics",
+"k": "theoretical",
+"id": "db615da62e6c",
+"x": "b4f7c2ad4106"
+},
+{
+"w": "14",
+"t": "Case Studies (Simple) Hacked account scenario, Virus infection scenario, How to respond",
+"k": "theoretical",
+"id": "7ba719ab672c",
+"x": "aa04e6434738"
+}
+]
+},
+{
+"name": "الأنظمة المنطقية",
+"nameEn": "Logic Systems",
+"code": "CSE 104",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "7f5389e5-dc84-5598-a785-6e956cd8a81c",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/10/CSE-104-Logic-Systems.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Digital Techniques and logic gates, General number formula: Binary, octal, decimal, hexadecimal numbers",
+"k": "theoretical",
+"id": "6d599ec75a2a",
+"x": "06f6e7b4f51a"
+},
+{
+"w": "1",
+"t": "Introduction to logic gates",
+"k": "practical",
+"id": "d45e1eb87150",
+"x": "688551d2c4bd"
+},
+{
+"w": "2",
+"t": "Conversions of System Numbers",
+"k": "theoretical",
+"id": "142e8180bd86",
+"x": "f998108b8bd5"
+},
+{
+"w": "2",
+"t": "Logic Gates (NOT, AND, NAND)",
+"k": "practical",
+"id": "04674e368563",
+"x": "d99d20f71cdd"
+},
+{
+"w": "3",
+"t": "Arithmetic operations with different number systems, complements of number systems, binary codes, BCD codes, Ex-3 code, and Gray code.",
+"k": "theoretical",
+"id": "12f31673c1e7",
+"x": "e6ee804181df"
+},
+{
+"w": "3",
+"t": "Logic Gates (OR, NOR)",
+"k": "practical",
+"id": "11fb843d9af7",
+"x": "4cc91e19d9dd"
+},
+{
+"w": "4",
+"t": "Logic Gates, Boolean algebra, De’Morgan theorems, Simplification Using Boolean Algebra",
+"k": "theoretical",
+"id": "bc905260b7e6",
+"x": "256fd0ba59c8"
+},
+{
+"w": "4",
+"t": "Logic Gates (XOR, XNOR)",
+"k": "practical",
+"id": "d3c48333b9af",
+"x": "d25e901e7a5b"
+},
+{
+"w": "5",
+"t": "Standard Forms of Boolean Expressions ( SOP and POS form)",
+"k": "theoretical",
+"id": "b65dad30bb07",
+"x": "9919fc5ca910"
+},
+{
+"w": "5",
+"t": "Exercises",
+"k": "practical",
+"id": "afa3d77095b1",
+"x": "c3e4066ef09b"
+},
+{
+"w": "6",
+"t": "The Karnaugh Map (two, three, four, and five-variable Karnaugh Maps)",
+"k": "theoretical",
+"id": "b431cd911a72",
+"x": "93f8a5af224c"
+},
+{
+"w": "6",
+"t": "Universal Gates (NAND, NOR)",
+"k": "practical",
+"id": "7164aae13d17",
+"x": "aa4d109136ef"
+},
+{
+"w": "7",
+"t": "Combinational Logic circuit and circuit analysis",
+"k": "theoretical",
+"id": "a7ee9b838371",
+"x": "9b003f81188f"
+},
+{
+"w": "7",
+"t": "Combinational Logic circuit",
+"k": "practical",
+"id": "cc14e8ba3ce0",
+"x": "8d9613aa4041"
+},
+{
+"w": "8",
+"t": "Half Adder & Full Adder",
+"k": "practical",
+"id": "1646b38854e9",
+"x": "1aa11ff5b8af"
+},
+{
+"w": "9",
+"t": "Adders, Subtractors, Parallel Binary Adders",
+"k": "theoretical",
+"id": "aebe168bc48d",
+"x": "6efdfb9d89a5"
+},
+{
+"w": "9",
+"t": "Half Subtractor & Full Subtractor",
+"k": "practical",
+"id": "48b28fe1fde4",
+"x": "de81713686a8"
+},
+{
+"w": "10",
+"t": "Binary multiplier circuits and Magnitude comparators circuit",
+"k": "theoretical",
+"id": "706755f81c98",
+"x": "65347aa428c6"
+},
+{
+"w": "10",
+"t": "Even and odd Parity Generator and Checker Circuit",
+"k": "practical",
+"id": "5dea249626b5",
+"x": "a8bac51df640"
+},
+{
+"w": "11",
+"t": "Flip-Flops:(Latches, Edge-Triggered Flip-Flops) and it's applications",
+"k": "theoretical",
+"id": "5c044fd5469c",
+"x": "f952f628b696"
+},
+{
+"w": "11",
+"t": "Code converter Circuits",
+"k": "practical",
+"id": "813e2a8f70fd",
+"x": "bd791a593935"
+},
+{
+"w": "12",
+"t": "Counter and Shift register",
+"k": "theoretical",
+"id": "d68fa4716a03",
+"x": "d47e19e8fb9a"
+},
+{
+"w": "12",
+"t": "Flip-Flop",
+"k": "practical",
+"id": "9e25ee7b3712",
+"x": "1c42b6dff2ae"
+},
+{
+"w": "13",
+"t": "Encoders and Decoders circuits",
+"k": "theoretical",
+"id": "2c7e1cd7beb9",
+"x": "74eb5b2eb6dd"
+},
+{
+"w": "13",
+"t": "Encoder Circuit",
+"k": "practical",
+"id": "0d91d30e02a5",
+"x": "3773504e262f"
+},
+{
+"w": "14",
+"t": "Multiplexers and Demultiplexers circuit",
+"k": "theoretical",
+"id": "7a073be0e8b4",
+"x": "c9ceca90263e"
+},
+{
+"w": "14",
+"t": "Decoder Circuit",
+"k": "practical",
+"id": "b2a807af05ec",
+"x": "0b452757799f"
+},
+{
+"w": "15",
+"t": "Multiplexer Circuit",
+"k": "practical",
+"id": "09de965893db",
+"x": "0c90e945f9e2"
+}
+]
+},
+{
+"name": "الرياضيات 2",
+"nameEn": "Mathematics II",
+"code": "E 102",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "986b5c27-ab07-587e-a3f3-9ad75d3d21fb",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/03/E-102-Mathematics-II.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Integration: Definition, antiderivative, definite and indefinite integral",
+"k": "theoretical",
+"id": "2227ea66fd98",
+"x": "1097e9e3ee9f"
+},
+{
+"w": "2",
+"t": "Integration and transcendental functions: (trigonometric and inverse trigonometric functions, exponential and logarithmic functions)",
+"k": "theoretical",
+"id": "2872d1e3c96c",
+"x": "b47d66c53b36"
+},
+{
+"w": "3",
+"t": "Integration and transcendental functions: Integration and transcendental functions (hyperbolic and inverse hyperbolic functions)",
+"k": "theoretical",
+"id": "e503cd33bc1f",
+"x": "da4e6bbebd8e"
+},
+{
+"w": "4",
+"t": "Numerical integration Introduction, trapezoidal rule and Simpson’s rule",
+"k": "theoretical",
+"id": "1081daab84c4",
+"x": "4a8bcde73a2b"
+},
+{
+"w": "5",
+"t": "Methods of integration Substitution method, integration by parts",
+"k": "theoretical",
+"id": "210c1bba4dce",
+"x": "dff9a0764902"
+},
+{
+"w": "6",
+"t": "Methods of integration Trigonometric substitution method",
+"k": "theoretical",
+"id": "2a0e4662a62e",
+"x": "0cc2720a2c4d"
+},
+{
+"w": "7",
+"t": "Methods of integration Integration by partial fraction method.",
+"k": "theoretical",
+"id": "e3998eb45476",
+"x": "9f219b4a2e0c"
+},
+{
+"w": "8",
+"t": "Application of definite integrals Areas under the curve, area between curves,",
+"k": "theoretical",
+"id": "09f714fdbd8f",
+"x": "4c58bcc379e4"
+},
+{
+"w": "9",
+"t": "Application of definite integrals Volume by revolution",
+"k": "theoretical",
+"id": "dffaacd81d3e",
+"x": "dc201d1bf3ee"
+},
+{
+"w": "10",
+"t": "Application of definite integrals Length of curve in the plane, Area of surface of revolution",
+"k": "theoretical",
+"id": "d88c7a68de5c",
+"x": "1b89a37344aa"
+},
+{
+"w": "11",
+"t": "Application of definite integrals Center of mass, moment of inertia",
+"k": "theoretical",
+"id": "b0b4fecdd135",
+"x": "034ebcf66b34"
+},
+{
+"w": "12",
+"t": "Application of definite integrals Area by polar coordinates",
+"k": "theoretical",
+"id": "cc7ac7a3321b",
+"x": "02a750d26210"
+},
+{
+"w": "13",
+"t": "Matrix Definition, matrix algebra",
+"k": "theoretical",
+"id": "59c62b44e519",
+"x": "e1892ea82e98"
+},
+{
+"w": "14",
+"t": "Matrix Determinant of matrix, Grammar’s rule",
+"k": "theoretical",
+"id": "2abc45fc690b",
+"x": "f5bc2ffc7831"
+},
+{
+"w": "15",
+"t": "Matrix Inverse of matrix, Gauss Elimination Method",
+"k": "theoretical",
+"id": "ff66375ef38f",
+"x": "d0ad57e4a2a9"
+}
+]
+},
+{
+"name": "الفيزياء",
+"nameEn": "Physics",
+"code": "CSE 108",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "2dd95a87-4ea4-5fbc-a5ee-aab63911b15e",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/CSE-108-Physics.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Overview about Insulators, Conductors, Semiconductors",
+"k": "theoretical",
+"id": "737be3550893",
+"x": "5fcf383fa876"
+},
+{
+"w": "2",
+"t": "Intrinsic and Extrinsic Semiconductors.",
+"k": "theoretical",
+"id": "7e3ab302d6d7",
+"x": "e77a2d4d15e8"
+},
+{
+"w": "3",
+"t": "PN Junction; Forward and Reverse Biasing",
+"k": "theoretical",
+"id": "52c135018a15",
+"x": "3234a0edbd24"
+},
+{
+"w": "4",
+"t": "Physical Operation of Diodes (Diode Characteristics)",
+"k": "theoretical",
+"id": "485b0605da80",
+"x": "af6425e4a487"
+},
+{
+"w": "5",
+"t": "The DC Analysis of the Diode",
+"k": "theoretical",
+"id": "4689278c35e2",
+"x": "174bc1c34b7c"
+},
+{
+"w": "6",
+"t": "The Small Signal Diode Model",
+"k": "theoretical",
+"id": "e52d97154616",
+"x": "9f46b8e0bf56"
+},
+{
+"w": "7",
+"t": "Other Diode types",
+"k": "theoretical",
+"id": "7c090c268190",
+"x": "7b3f43bbcf4b"
+},
+{
+"w": "8",
+"t": "Half Wave Rectifiers",
+"k": "theoretical",
+"id": "8d7030ef33c1",
+"x": "284afadf1c9c"
+},
+{
+"w": "9",
+"t": "Full Wave Rectifiers",
+"k": "theoretical",
+"id": "19306df2756e",
+"x": "31c3bacfd0cb"
+},
+{
+"w": "10",
+"t": "Clipping Circuits",
+"k": "theoretical",
+"id": "aa5a181ebec9",
+"x": "58dbdc892570"
+},
+{
+"w": "11",
+"t": "Clamping Circuits",
+"k": "theoretical",
+"id": "0141ee00462b",
+"x": "4d053dbf5fd8"
+},
+{
+"w": "12",
+"t": "Operation and analysis of the AND & OR Logic Gates using Diodes",
+"k": "theoretical",
+"id": "8da7080730d5",
+"x": "af586997dc67"
+},
+{
+"w": "13",
+"t": "Power Supply Construction",
+"k": "theoretical",
+"id": "68dccaf955ed",
+"x": "6aafa525fb4e"
+},
+{
+"w": "14",
+"t": "Zener Diode Construction and Operation",
+"k": "theoretical",
+"id": "52a41eb2cd38",
+"x": "cc31576e72a7"
+},
+{
+"w": "15",
+"t": "Zener Diodes Applications and Circuits",
+"k": "theoretical",
+"id": "928e6e998427",
+"x": "84962b0b7b73"
+}
+]
+},
+{
+"name": "اللغة العربية 1",
+"nameEn": "Arabic Language I",
+"code": "UD12",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "b943356f-497d-5e3e-9546-d0c43244a680",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/UD12-Arabic-Language-I.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "توضيح أهمية اللغة العربية وفوائدها بالنسبة للطالب الجامعي، تفسير وتحليل أول عشر آيات من سورة الكهف مع بيان فضل السورة وسبب تسميتها وأهم الأوجه البلاغية والنحوية",
+"k": "theoretical",
+"id": "a21e25b17dfe",
+"x": "30e6c1656e1d"
+},
+{
+"w": "2",
+"t": "تفسير وتحليل ثلاث آيات من سورة الحجرات مع بيان فضل السورة وسبب تسميتها وأهم الأوجه البلاغية والنحوية",
+"k": "theoretical",
+"id": "e159cc95036e",
+"x": "658af4e75248"
+},
+{
+"w": "3",
+"t": "الأدب، تحليل ثلاثة عشر سطرًا من قصيدة سفر أيوب في الشعر الحر للشاعر العراقي بدر شاكر السياب مع حياة الشاعر وأهم الأوجه البلاغية والنحوية في القصيدة",
+"k": "theoretical",
+"id": "d43f38fbb40c",
+"x": "4dc00cb21743"
+},
+{
+"w": "4",
+"t": "الأدب، تحليل ثمانية أبيات في الحماس للشاعر أبي الطيب المتنبي مع حياة الشاعر وأهم الأوجه البلاغية والنحوية في القصيدة",
+"k": "theoretical",
+"id": "b505d14e8cad",
+"x": "b6052552d0d2"
+},
+{
+"w": "5",
+"t": "قواعد اللغة العربية وأهميتها، معرفة أقسام الكلام (الاسم والفعل والحرف) وأهم علاماتها",
+"k": "theoretical",
+"id": "57f693d09743",
+"x": "b3f923e89d35"
+},
+{
+"w": "6",
+"t": "قواعد اللغة العربية: النكرة والمعرفة، أنواع المعارف (العلم)، اسم العلم والاسم المركب مع الأمثلة",
+"k": "theoretical",
+"id": "dcd244ef4d10",
+"x": "ecaf294c1cde"
+},
+{
+"w": "7",
+"t": "قواعد اللغة العربية: الضمائر (ضمائر الرفع والنصب والجر) مع الأمثلة",
+"k": "theoretical",
+"id": "9165f3dbf954",
+"x": "24496ce15638"
+},
+{
+"w": "8",
+"t": "تفسير وتحليل سورة الأعلى مع بيان فضل السورة وسبب تسميتها وأهم الأوجه البلاغية والنحوية",
+"k": "theoretical",
+"id": "6b8d3729a50f",
+"x": "fb5fd3e31d79"
+},
+{
+"w": "9",
+"t": "الأدب، تحليل ثمانية أبيات من قصيدة (كن بلسمًا) للشاعر إيليا أبي ماضي مع حياة الشاعر وأهم الحالات الإعرابية والبلاغية",
+"k": "theoretical",
+"id": "f8c0e5614c86",
+"x": "40ad3a392bf9"
+},
+{
+"w": "10",
+"t": "قواعد اللغة العربية: أسماء الإشارة مع الأمثلة وحالات الإعراب، المعرف بالإضافة مع الأمثلة وحالات الإعراب",
+"k": "theoretical",
+"id": "9904a52f8790",
+"x": "bb1920659c31"
+},
+{
+"w": "11",
+"t": "قواعد اللغة العربية: الحال وصاحبها وأنواع الحال مع الأمثلة وحالات الإعراب",
+"k": "theoretical",
+"id": "7922af390b60",
+"x": "9a5c77219a21"
+},
+{
+"w": "12",
+"t": "الإملاء في اللغة العربية: علامات الترقيم وأهميتها",
+"k": "theoretical",
+"id": "eb7d07fd6655",
+"x": "e9e1522006c4"
+},
+{
+"w": "13",
+"t": "قواعد اللغة العربية: العدد وتمييزه وأقسام العدد مع الأمثلة وحالات الإعراب",
+"k": "theoretical",
+"id": "64f278d339a9",
+"x": "812c3f6fbc96"
+},
+{
+"w": "14",
+"t": "الإملاء في اللغة العربية: أحكام الهمزة (همزة الوصل، همزة القطع، كتابة الهمزة في وسط الكلمة)",
+"k": "theoretical",
+"id": "88a5ee8484e3",
+"x": "d2b080dc249c"
+},
+{
+"w": "15",
+"t": "الإملاء في اللغة العربية: أحكام كتابة التاء المربوطة والمفتوحة والألف الممدودة والمقصورة",
+"k": "theoretical",
+"id": "deac3baf90ed",
+"x": "d81c443ea1a2"
+}
+]
+},
+{
+"name": "برمجة الحاسوب",
+"nameEn": "Computer Programming",
+"code": "CSE 102",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "b46d9438-147b-56bf-8476-d9d9322c543e",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/CSE-102-Computer-Programming.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Review of programming fundamentals",
+"k": "theoretical",
+"id": "bb9edb3cb8dd",
+"x": "03e7d650c152"
+},
+{
+"w": "1",
+"t": "Review of programming fundamentals",
+"k": "practical",
+"id": "9e6baf83937d",
+"x": "ec601c4e8743"
+},
+{
+"w": "2",
+"t": "User-Defined Functions",
+"k": "theoretical",
+"id": "c8e34b2b6f99",
+"x": "ce16756d8786"
+},
+{
+"w": "3",
+"t": "Void Functions ,Parameters",
+"k": "theoretical",
+"id": "2a6aa624c19a",
+"x": "b4fefcd6b10d"
+},
+{
+"w": "3",
+"t": "Math library and system library built-in functions, Mathematical functions , How can I find out what library a function is in?",
+"k": "practical",
+"id": "2dd2739d42bb",
+"x": "3886127afc8a"
+},
+{
+"w": "4",
+"t": "Enumeration Type, Functions and Enumeration Types",
+"k": "theoretical",
+"id": "7526a2a3db62",
+"x": "94f307a61e21"
+},
+{
+"w": "4",
+"t": "Learn how to create and manipulate your own simple data type called the enumeration type",
+"k": "practical",
+"id": "527c43c94abe",
+"x": "b55438559c85"
+},
+{
+"w": "5",
+"t": "String Type, Additional string Operations",
+"k": "theoretical",
+"id": "087c54788099",
+"x": "d6d5a98c5c36"
+},
+{
+"w": "5",
+"t": "Explore the string data type and learn how to use the various string functions to manipulate strings",
+"k": "practical",
+"id": "1415adf833ac",
+"x": "5231adfc2f91"
+},
+{
+"w": "6",
+"t": "Arrays and strings One-Dimensional Array ,Indexing",
+"k": "theoretical",
+"id": "5ef224062a2e",
+"x": "3da8d9d04e7c"
+},
+{
+"w": "6",
+"t": "Arrays Declaration ,Array elements and indexing , Assigning values to array elements",
+"k": "practical",
+"id": "4e27879f1bf0",
+"x": "3bf17e1c2df7"
+},
+{
+"w": "7",
+"t": "Array Searching , c-Strings",
+"k": "theoretical",
+"id": "78fc34369f7f",
+"x": "7f4c16f80620"
+},
+{
+"w": "7",
+"t": "Passing arrays to functions , Character arrays",
+"k": "practical",
+"id": "9cb0caee6068",
+"x": "3361997b38b7"
+},
+{
+"w": "8",
+"t": "Parallel Arrays ,Multidimensional Arrays",
+"k": "theoretical",
+"id": "22b7f1c31a28",
+"x": "128236aa73d7"
+},
+{
+"w": "8",
+"t": "Multi-dimensional arrays",
+"k": "practical",
+"id": "2c3d9433708c",
+"x": "4fb295bc96e0"
+},
+{
+"w": "9",
+"t": "Records (Structs) Accessing struct Members , I/O structs",
+"k": "theoretical",
+"id": "69179ef21484",
+"x": "040a2cf24371"
+},
+{
+"w": "9",
+"t": "Learn about records (structs), Examine various operations on a struct",
+"k": "practical",
+"id": "9a0a28f907de",
+"x": "b4bc35c1b306"
+},
+{
+"w": "10",
+"t": "Arrays vs Structs",
+"k": "theoretical",
+"id": "aeb367b78cd5",
+"x": "a0575df237cd"
+},
+{
+"w": "10",
+"t": "Explore ways to manipulate data using a struct, Learn about the relationship between a struct and functions, Discover how arrays are used in a struct, Learn how to create an array of struct items",
+"k": "practical",
+"id": "db09cf60393e",
+"x": "28028d5c1982"
+},
+{
+"w": "11",
+"t": "Pointers, Classes Pointer data types , Address of Operator (&) ,Pointer Variables",
+"k": "theoretical",
+"id": "0f15bb4af6ae",
+"x": "d3bc5ce93540"
+},
+{
+"w": "11",
+"t": "Learn about the pointer data type and pointer variables , Explore how to declare and manipulate pointer variables , Learn about the address of operator and the dereferencing operator, Discover dynamic arrays,",
+"k": "practical",
+"id": "e7663a26518f",
+"x": "c17571002471"
+},
+{
+"w": "12",
+"t": "Dynamic Arrays",
+"k": "theoretical",
+"id": "beccaf7b2f4d",
+"x": "52b0d85dc1fb"
+},
+{
+"w": "12",
+"t": "Discover the peculiarities of classes with pointer member variables Examine the relationship between the address of operator and classes",
+"k": "practical",
+"id": "e25c08f2e0ca",
+"x": "1ed6da44ea68"
+},
+{
+"w": "13",
+"t": "Recursion Direct Recursion , Indirect Recursion ,Recursion vs Iteration",
+"k": "theoretical",
+"id": "b7d9c3170285",
+"x": "79e66d0a45ab"
+},
+{
+"w": "13",
+"t": "Learn about recursive definitions, Explore the base case and the general case of a recursive definition Learn about recursive functions",
+"k": "practical",
+"id": "5e8574117fa6",
+"x": "6500c2614f15"
+},
+{
+"w": "14",
+"t": "File Input",
+"k": "theoretical",
+"id": "ad7f8f67f9b0",
+"x": "9b6721cb634e"
+},
+{
+"w": "14",
+"t": "Reading files",
+"k": "practical",
+"id": "1debecf7ea13",
+"x": "0e216a1f61a7"
+},
+{
+"w": "15",
+"t": "File Output",
+"k": "theoretical",
+"id": "c133c104d68c",
+"x": "6f60c6d1c7ce"
+},
+{
+"w": "15",
+"t": "writing to files",
+"k": "practical",
+"id": "9a7ec635dc5e",
+"x": "ffb2113a10c4"
+}
+]
+},
+{
+"name": "مهارات الحاسوب",
+"nameEn": "Computer Skills",
+"code": "CSE 109",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "051e5c87-e44c-510c-aa9c-cbee321c9c94",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/CSE-109-Computer-Skills.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Overview of computers and their basic components and applications",
+"k": "theoretical",
+"id": "08ce2a7ca627",
+"x": "e03b22e00975"
+},
+{
+"w": "1",
+"t": "Introduction to the lab and get started with use of computer",
+"k": "practical",
+"id": "b0f28907b888",
+"x": "fdd7ed15aa5a"
+},
+{
+"w": "2",
+"t": "Operating computer using GUI operating systems",
+"k": "theoretical",
+"id": "41e9447b253c",
+"x": "6d5e83f3f7bb"
+},
+{
+"w": "2",
+"t": "Basic use of Windows operating system",
+"k": "practical",
+"id": "2f5b32c7bbd6",
+"x": "1b73c6f8d869"
+},
+{
+"w": "3",
+"t": "The basic use of Microsoft Windows operating system",
+"k": "theoretical",
+"id": "1641744842f9",
+"x": "807a28f57135"
+},
+{
+"w": "3",
+"t": "General view of Windows OS tools with a focus on Microsoft Office tools",
+"k": "practical",
+"id": "4d27828b99f6",
+"x": "95bee162bce3"
+},
+{
+"w": "4",
+"t": "Overview of GUI.",
+"k": "theoretical",
+"id": "fa67db0387c3",
+"x": "526c720ce730"
+},
+{
+"w": "4",
+"t": "Microsoft Office Word: Getting Started with Word",
+"k": "practical",
+"id": "c66a5ae8ae0e",
+"x": "6a46aee3aed6"
+},
+{
+"w": "5",
+"t": "Overview of Microsoft Office.",
+"k": "theoretical",
+"id": "642204ed9ce6",
+"x": "701e13480fcd"
+},
+{
+"w": "5",
+"t": "Microsoft Office Word: Editing a Document and Formatting Text and Paragraphs",
+"k": "practical",
+"id": "f375c1052554",
+"x": "56aa80ded862"
+},
+{
+"w": "6",
+"t": "Microsoft Office Word: Getting Started with Word",
+"k": "theoretical",
+"id": "1ccd6e3d3d29",
+"x": "df93929866a6"
+},
+{
+"w": "6",
+"t": "Microsoft Office Word: Adding Tables and Inserting Graphic Objects",
+"k": "practical",
+"id": "0aaf3383710c",
+"x": "8e9dbe80250c"
+},
+{
+"w": "7",
+"t": "Microsoft Office Word: Editing a Document and Formatting Text and Paragraphs",
+"k": "theoretical",
+"id": "92dd1650e252",
+"x": "3d44effa47c6"
+},
+{
+"w": "7",
+"t": "Microsoft Office Word: Controlling Page Appearance and Proofing a Document",
+"k": "practical",
+"id": "16c6ee2c104c",
+"x": "a2a3d5d4f35b"
+},
+{
+"w": "8",
+"t": "Microsoft Office Excel: Getting Started with Excel",
+"k": "theoretical",
+"id": "101c039e02d1",
+"x": "6645a5840e44"
+},
+{
+"w": "8",
+"t": "Microsoft Office Excel: Getting Started with Excel",
+"k": "practical",
+"id": "7a8ab2f9d7ce",
+"x": "9c4e1d7c10f7"
+},
+{
+"w": "9",
+"t": "Microsoft Office Excel: Sorting, Selecting and Subtotaling data",
+"k": "theoretical",
+"id": "4e5c3cb21b09",
+"x": "f4ce361182ca"
+},
+{
+"w": "9",
+"t": "Microsoft Office Excel: Sorting, Selecting and Subtotaling data",
+"k": "practical",
+"id": "372030d8fe97",
+"x": "78dd7d371c7b"
+},
+{
+"w": "10",
+"t": "Microsoft Office Excel: Formulas and Functions",
+"k": "theoretical",
+"id": "b8c174aa3659",
+"x": "1ed7490ea317"
+},
+{
+"w": "10",
+"t": "Microsoft Office Excel: Formulas and Functions",
+"k": "practical",
+"id": "06adfdfe4f6d",
+"x": "9b9e8e8d8995"
+},
+{
+"w": "11",
+"t": "Microsoft Office Excel: Worksheet Formatting and Presentation",
+"k": "theoretical",
+"id": "80c3de64ad9d",
+"x": "5d071edc4a8f"
+},
+{
+"w": "11",
+"t": "Microsoft Office Excel: Worksheet Formatting and Presentation",
+"k": "practical",
+"id": "7798b2ab35a3",
+"x": "bc70de76e0f4"
+},
+{
+"w": "12",
+"t": "Microsoft Office PowerPoint: Getting Started with PowerPoint",
+"k": "theoretical",
+"id": "b29a347e72c9",
+"x": "bb427949a811"
+},
+{
+"w": "12",
+"t": "Microsoft Office PowerPoint: Getting Started with PowerPoint",
+"k": "practical",
+"id": "a9aa13f77234",
+"x": "4775d7ea9595"
+},
+{
+"w": "13",
+"t": "Microsoft Office PowerPoint: Developing a PowerPoint Presentation, Adding Graphical Elements to Your Presentation and Modifying Objects in Your Presentation",
+"k": "theoretical",
+"id": "88e28c47bd79",
+"x": "32a7ece3085a"
+},
+{
+"w": "13",
+"t": "Microsoft Office PowerPoint: Developing a PowerPoint Presentation, Adding Graphical Elements to Your Presentation and Modifying Objects in Your Presentation",
+"k": "practical",
+"id": "c751d28388ca",
+"x": "4120138d6343"
+},
+{
+"w": "14",
+"t": "Microsoft Office PowerPoint: Adding Graphical Elements, tables and charts to Your Presentation and Modifying Objects in Your Presentation",
+"k": "theoretical",
+"id": "7b47c99f1bfe",
+"x": "ccb7ca94c268"
+},
+{
+"w": "14",
+"t": "Microsoft Office PowerPoint: Adding Graphical Elements, tables and charts to Your Presentation and Modifying Objects in Your Presentation",
+"k": "practical",
+"id": "0bb361635f5b",
+"x": "f113f05dc3d1"
+},
+{
+"w": "15",
+"t": "Microsoft Office PowerPoint: Prepare to deliver your presentation",
+"k": "theoretical",
+"id": "984732377b73",
+"x": "f8f964e2b227"
+},
+{
+"w": "15",
+"t": "Microsoft Office PowerPoint: Prepare to deliver your presentation",
+"k": "practical",
+"id": "43fb9ac4d63c",
+"x": "81dc237c7bb6"
+}
+]
+},
+{
+"name": "أنظمة التشغيل",
+"nameEn": "Operating Systems",
+"code": "CSE 206",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "ae929ff0-5ce4-5d9a-ab75-d6e836a54156",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-206-Operating-Systems.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Operating Systems and Cybersecurity Perspective",
+"k": "theoretical",
+"id": "97aacc5ef5ec",
+"x": "f7312a4c2f34"
+},
+{
+"w": "1",
+"t": "Introduction to VirtualBox and OS installation overview",
+"k": "practical",
+"id": "87374c25f375",
+"x": "0349d7a49e56"
+},
+{
+"w": "2",
+"t": "System Structure and OS Services",
+"k": "theoretical",
+"id": "94dd281f6c2d",
+"x": "cb4ed0a37e79"
+},
+{
+"w": "2",
+"t": "Installing Windows/Linux virtual machines",
+"k": "practical",
+"id": "4ab1c1837c55",
+"x": "ff9e45e6a259"
+},
+{
+"w": "3",
+"t": "Processes and Process Management",
+"k": "theoretical",
+"id": "cbfd15fed1a1",
+"x": "7ccfe3111331"
+},
+{
+"w": "3",
+"t": "Basic navigation in Windows OS",
+"k": "practical",
+"id": "0abe7556be65",
+"x": "8227b23df361"
+},
+{
+"w": "4",
+"t": "Threads and Concurrency",
+"k": "theoretical",
+"id": "4a6a33b5f425",
+"x": "43e0f0b4f332"
+},
+{
+"w": "4",
+"t": "Basic Linux shell commands",
+"k": "practical",
+"id": "96f42bc89efc",
+"x": "b283b8ffdb44"
+},
+{
+"w": "5",
+"t": "Process Synchronization",
+"k": "theoretical",
+"id": "688170380c18",
+"x": "82bc7f2d87df"
+},
+{
+"w": "5",
+"t": "Process monitoring (Task Manager / top, ps)",
+"k": "practical",
+"id": "1a8a2a1b4220",
+"x": "57729d18d1c3"
+},
+{
+"w": "6",
+"t": "CPU Scheduling Concepts",
+"k": "theoretical",
+"id": "0a954bbae1f8",
+"x": "e8515e0acc2e"
+},
+{
+"w": "6",
+"t": "User and group management basics",
+"k": "practical",
+"id": "6baa8288b0c8",
+"x": "188754e0aebe"
+},
+{
+"w": "7",
+"t": "CPU Scheduling Algorithms",
+"k": "theoretical",
+"id": "c52687aa4ce7",
+"x": "7d57d67268ec"
+},
+{
+"w": "7",
+"t": "File and directory operations (Windows & Linux)",
+"k": "practical",
+"id": "4e3e13bb87bb",
+"x": "23062551578a"
+},
+{
+"w": "8",
+"t": "Deadlock Concepts and Handling",
+"k": "theoretical",
+"id": "d41b0689550b",
+"x": "b470283ad45b"
+},
+{
+"w": "8",
+"t": "Process control and scheduling observation",
+"k": "practical",
+"id": "9ad20aeb3687",
+"x": "27c5bcf3f9c8"
+},
+{
+"w": "9",
+"t": "Windows Operating System Architecture",
+"k": "theoretical",
+"id": "4071329ad200",
+"x": "f2eef5d6bb88"
+},
+{
+"w": "9",
+"t": "System services and startup management",
+"k": "practical",
+"id": "0e1f02d00514",
+"x": "f753d692ea07"
+},
+{
+"w": "11",
+"t": "Linux Operating System Architecture",
+"k": "theoretical",
+"id": "9124c15dd254",
+"x": "11a1878a7282"
+},
+{
+"w": "11",
+"t": "Memory and performance monitoring tools",
+"k": "practical",
+"id": "3a72adcd0e14",
+"x": "8f7778c403ee"
+},
+{
+"w": "12",
+"t": "Memory Management Concepts",
+"k": "theoretical",
+"id": "03e9994287ea",
+"x": "5a9c2ac213b0"
+},
+{
+"w": "12",
+"t": "File permissions and access control",
+"k": "practical",
+"id": "7d8fc4e221a4",
+"x": "6c27f1214dc4"
+},
+{
+"w": "13",
+"t": "Virtual Memory Management",
+"k": "theoretical",
+"id": "375fd0b29746",
+"x": "052e595b5c5b"
+},
+{
+"w": "13",
+"t": "Log files and system monitoring",
+"k": "practical",
+"id": "069d2c4539e0",
+"x": "e384e74b84cf"
+},
+{
+"w": "14",
+"t": "File Systems and Permissions",
+"k": "theoretical",
+"id": "da8583c9489f",
+"x": "00ecdde3952a"
+},
+{
+"w": "14",
+"t": "Basic system hardening concepts",
+"k": "practical",
+"id": "3abb9b60b8f7",
+"x": "72a6d723fa87"
+},
+{
+"w": "15",
+"t": "Operating System Security and System Monitoring",
+"k": "theoretical",
+"id": "d12a5906968f",
+"x": "6b5133c206df"
+}
+]
+},
+{
+"name": "الإلكترونيات الرقمية",
+"nameEn": "Digital Electronics",
+"code": "CSE 203",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "a7554327-60bf-593e-9fdb-8d164e8184e6",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-203-Digital-Electronics.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Overview about introduction to the types of synchronous counters.",
+"k": "theoretical",
+"id": "ab1f19fc9e48",
+"x": "ab694d9ed612"
+},
+{
+"w": "1",
+"t": "Introduction to using the software.",
+"k": "practical",
+"id": "a634007f1937",
+"x": "76f5a0bde20a"
+},
+{
+"w": "2",
+"t": "Overview about introduction to the types of asynchronous counters.",
+"k": "theoretical",
+"id": "60a33208eef2",
+"x": "44960c2f03df"
+},
+{
+"w": "2",
+"t": "Synchronous counters.",
+"k": "practical",
+"id": "716870c9ba4d",
+"x": "0affea326a8e"
+},
+{
+"w": "3",
+"t": "The cascade counter.",
+"k": "theoretical",
+"id": "40c059b419a5",
+"x": "f1df24575723"
+},
+{
+"w": "3",
+"t": "Synchronous counters.",
+"k": "practical",
+"id": "782d8002d81c",
+"x": "0a29ffa5c2dd"
+},
+{
+"w": "4",
+"t": "Counter applications.",
+"k": "theoretical",
+"id": "307111c75e17",
+"x": "241ae49508eb"
+},
+{
+"w": "4",
+"t": "Asynchronous counters.",
+"k": "practical",
+"id": "6cc8920b07b9",
+"x": "44c4743b441b"
+},
+{
+"w": "5",
+"t": "Conversion register, its types and applications(Kinds of Shift register).",
+"k": "theoretical",
+"id": "cd71207e196b",
+"x": "ba5b2dc272b6"
+},
+{
+"w": "5",
+"t": "Asynchronous counters.",
+"k": "practical",
+"id": "02cca2e49d19",
+"x": "b0c331a8eee5"
+},
+{
+"w": "6",
+"t": "Shift register Applications.",
+"k": "theoretical",
+"id": "133359728ed9",
+"x": "775631376b5c"
+},
+{
+"w": "6",
+"t": "Kinds of Shift register",
+"k": "practical",
+"id": "913c01f73024",
+"x": "45fba1e56115"
+},
+{
+"w": "7",
+"t": "Data Conversion circuits: Analog to Digital Conversion (ADC) ,ADC methods.",
+"k": "theoretical",
+"id": "e9553fe19b5a",
+"x": "aff4af362a6b"
+},
+{
+"w": "7",
+"t": "ADC methods.",
+"k": "practical",
+"id": "8eecc0240dbc",
+"x": "c845fa8d9668"
+},
+{
+"w": "8",
+"t": "ADC methods.",
+"k": "theoretical",
+"id": "dfa678c4eeaa",
+"x": "6755911707b5"
+},
+{
+"w": "8",
+"t": "ADC methods.",
+"k": "practical",
+"id": "df7147bf05f2",
+"x": "69694416d6ee"
+},
+{
+"w": "9",
+"t": "Digital to Analog Conversion (DAC), DAC methods.",
+"k": "theoretical",
+"id": "3844470b2a97",
+"x": "90daf321baf7"
+},
+{
+"w": "9",
+"t": "DAC methods.",
+"k": "practical",
+"id": "7f632822972f",
+"x": "e8eb459390a1"
+},
+{
+"w": "10",
+"t": "DAC methods.",
+"k": "theoretical",
+"id": "9e3721d0fe84",
+"x": "7d85fea5a65f"
+},
+{
+"w": "10",
+"t": "DAC methods.",
+"k": "practical",
+"id": "8ebb9f67a31b",
+"x": "a9a5153b77f9"
+},
+{
+"w": "11",
+"t": "Diode–Transistor–Logic.",
+"k": "theoretical",
+"id": "e63ae440bd7e",
+"x": "b85f1b040d03"
+},
+{
+"w": "11",
+"t": "Diode–Transistor–Logic.",
+"k": "practical",
+"id": "9bff6104ed96",
+"x": "ffb85729eec0"
+},
+{
+"w": "12",
+"t": "Programmable Logic Devices.",
+"k": "theoretical",
+"id": "83e66de84b32",
+"x": "b709932ab3f6"
+},
+{
+"w": "12",
+"t": "Programmable Logic Devices.",
+"k": "practical",
+"id": "b14c21370c2e",
+"x": "c34fe7b8be4f"
+},
+{
+"w": "13",
+"t": "Programmable Logic Array (PLA).",
+"k": "theoretical",
+"id": "10e70434cf29",
+"x": "409bbef5c840"
+},
+{
+"w": "13",
+"t": "Programmable Logic Array (PLA).",
+"k": "practical",
+"id": "c2816e296e86",
+"x": "ae00f38f8173"
+},
+{
+"w": "14",
+"t": "Programmable Array Logic.",
+"k": "theoretical",
+"id": "b015801dbe58",
+"x": "f86d9216ffcc"
+},
+{
+"w": "14",
+"t": "Programmable Array Logic.",
+"k": "practical",
+"id": "aaf193467963",
+"x": "6ec42495b93d"
+},
+{
+"w": "15",
+"t": "Introduction Sequential Logic Circuit.",
+"k": "theoretical",
+"id": "6fff631c8471",
+"x": "fbdea46a8b03"
+}
+]
+},
+{
+"name": "الاحتمالات والإحصاء",
+"nameEn": "Probability & Statistics",
+"code": "CSE 205",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "16a53858-22b8-5d59-ad96-53b7fc124eb0",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-205-Probability-Statistics.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Overview of statistics and Probability",
+"k": "theoretical",
+"id": "63049e0eca28",
+"x": "6108e26cab57"
+},
+{
+"w": "2",
+"t": "Randomness, finite probability space, probability measure",
+"k": "theoretical",
+"id": "609365f17010",
+"x": "6e70d2a1ba8a"
+},
+{
+"w": "3",
+"t": "Events; conditional probability, independence, Bayes’ theorem",
+"k": "theoretical",
+"id": "a8306d551f40",
+"x": "26018e6be02d"
+},
+{
+"w": "4",
+"t": "Discrete random variables; binomial and Poisson distributions; concepts of mean and variance",
+"k": "theoretical",
+"id": "f175d46e4319",
+"x": "f144f77c1ed1"
+},
+{
+"w": "5",
+"t": "Continuous random variables; exponential and normal distribution",
+"k": "theoretical",
+"id": "838b913355cd",
+"x": "214f61e6dfc7"
+},
+{
+"w": "6",
+"t": "Probability density functions, calculation of mean and variance",
+"k": "theoretical",
+"id": "3b05ab0bb8e6",
+"x": "71abd7d508c6"
+},
+{
+"w": "7",
+"t": "Central limit theorem and the implications for the normal distribution",
+"k": "theoretical",
+"id": "a90e6d327066",
+"x": "0ea0d4c3de0f"
+},
+{
+"w": "8",
+"t": "Confidence intervals and hypothesis testing",
+"k": "theoretical",
+"id": "0e54cc911b1e",
+"x": "0cb008cd86cf"
+},
+{
+"w": "9",
+"t": "Statistical Modeling, prediction and Regression",
+"k": "theoretical",
+"id": "464e847b099e",
+"x": "90601348030d"
+},
+{
+"w": "10",
+"t": "Inferential Statistics",
+"k": "theoretical",
+"id": "3cf837b0b122",
+"x": "c8105b0df72d"
+},
+{
+"w": "11",
+"t": "Maximum likelihood estimation (MLE) and maximum a priori estimation (MAP) to machine learning problems",
+"k": "theoretical",
+"id": "94a3842b7d2a",
+"x": "19c671ec6521"
+},
+{
+"w": "12",
+"t": "Statistical learning",
+"k": "theoretical",
+"id": "355604a9f536",
+"x": "43642cb5c13e"
+},
+{
+"w": "13",
+"t": "Linear model selection and regularization",
+"k": "theoretical",
+"id": "8e1efd66ab2c",
+"x": "56034b58c9ab"
+},
+{
+"w": "14",
+"t": "Multiple testing",
+"k": "theoretical",
+"id": "55d9215e7d39",
+"x": "5fac6ccd2fd2"
+},
+{
+"w": "15",
+"t": "Survival analysis",
+"k": "theoretical",
+"id": "c62600212977",
+"x": "76fb31d05690"
+}
+]
+},
+{
+"name": "البرمجة الكيانية",
+"nameEn": "Object Oriented Programming",
+"code": "CSE 202",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "76c1cf15-c8cc-54d1-9324-8a8a976fc300",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-202-Object-Oriented-Programming.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Programming and Python Fundamentals",
+"k": "theoretical",
+"id": "71f806f71fd2",
+"x": "c424b5c6b0e3"
+},
+{
+"w": "1",
+"t": "Python Environment Setup and Basic Programming",
+"k": "practical",
+"id": "2bba80633047",
+"x": "0c0d83d0854e"
+},
+{
+"w": "2",
+"t": "Python Syntax, Variables, Data Types, and Operators",
+"k": "theoretical",
+"id": "30536c2bf38b",
+"x": "f97a5868b234"
+},
+{
+"w": "2",
+"t": "Variables, Operators, and Data Type Exercises",
+"k": "practical",
+"id": "47242fb3c003",
+"x": "2dac1f054762"
+},
+{
+"w": "3",
+"t": "Control Statements and Functions",
+"k": "theoretical",
+"id": "12491b6e5e39",
+"x": "58f0a12b0d12"
+},
+{
+"w": "3",
+"t": "Control Statements and Function Implementation",
+"k": "practical",
+"id": "d0957b3c0b24",
+"x": "9b14ee7fcd19"
+},
+{
+"w": "4",
+"t": "Introduction to Object-Oriented Programming Concepts",
+"k": "theoretical",
+"id": "386d22e8c0b6",
+"x": "1911320727b4"
+},
+{
+"w": "4",
+"t": "Simple OOP Exercises using Classes and Objects",
+"k": "practical",
+"id": "a5a09782a481",
+"x": "947cdbb692d3"
+},
+{
+"w": "5",
+"t": "Classes, Objects, Constructors, and Methods",
+"k": "theoretical",
+"id": "984e5c2bc061",
+"x": "f737cc52cbe3"
+},
+{
+"w": "5",
+"t": "Constructors, Methods, and Object Interaction",
+"k": "practical",
+"id": "7feaa22ef7fb",
+"x": "2fdb7b8548f0"
+},
+{
+"w": "6",
+"t": "Encapsulation, Abstraction, and Access Control",
+"k": "theoretical",
+"id": "262578fe84ad",
+"x": "fee77583b9fd"
+},
+{
+"w": "6",
+"t": "Encapsulation and Abstraction Exercises",
+"k": "practical",
+"id": "e342254b3056",
+"x": "eb711aadc34c"
+},
+{
+"w": "7",
+"t": "Inheritance and Class Relationships",
+"k": "theoretical",
+"id": "7e5a2a989f6c",
+"x": "9b813e653861"
+},
+{
+"w": "7",
+"t": "Inheritance and Class Hierarchies",
+"k": "practical",
+"id": "e08f786d4cd1",
+"x": "187d2b0ae548"
+},
+{
+"w": "9",
+"t": "Polymorphism and Method Overriding",
+"k": "theoretical",
+"id": "dc3c7371012b",
+"x": "a5567d86537d"
+},
+{
+"w": "9",
+"t": "Polymorphism and Method Overriding Applications",
+"k": "practical",
+"id": "737aed713417",
+"x": "f072bf37c028"
+},
+{
+"w": "10",
+"t": "Exception Handling and Debugging Techniques",
+"k": "theoretical",
+"id": "da132d3ca48f",
+"x": "604f02761876"
+},
+{
+"w": "10",
+"t": "Exception Handling and Debugging Practice",
+"k": "practical",
+"id": "ee00acdf7cfb",
+"x": "37d54c464493"
+},
+{
+"w": "11",
+"t": "File Handling and Data Processing",
+"k": "theoretical",
+"id": "e15bcd1a821a",
+"x": "40ee07de4494"
+},
+{
+"w": "11",
+"t": "File Handling and Data Processing Applications",
+"k": "practical",
+"id": "069b7ace13d9",
+"x": "efd2bb3856db"
+},
+{
+"w": "12",
+"t": "Python Modules, Packages, and Libraries",
+"k": "theoretical",
+"id": "69a09320e28b",
+"x": "17dd2bdd0a36"
+},
+{
+"w": "12",
+"t": "Working with Python Modules and Packages",
+"k": "practical",
+"id": "7c5734ed6c9e",
+"x": "2bb73a670edb"
+},
+{
+"w": "13",
+"t": "Advanced OOP Concepts and Introduction to Multithreading",
+"k": "theoretical",
+"id": "9be5acf980d7",
+"x": "913c9eed818b"
+},
+{
+"w": "13",
+"t": "Introduction to Multithreading Applications",
+"k": "practical",
+"id": "c7b8f0fb3968",
+"x": "8dd43f92df60"
+},
+{
+"w": "14",
+"t": "GUI Programming and Event Handling",
+"k": "theoretical",
+"id": "b0db082150f5",
+"x": "1ff4094dd092"
+},
+{
+"w": "14",
+"t": "GUI Development using Tkinter and Event Handling",
+"k": "practical",
+"id": "33d732cee768",
+"x": "47d73fdd3daf"
+},
+{
+"w": "15",
+"t": "Mini Project Presentation and Revision",
+"k": "theoretical",
+"id": "4367b970ba68",
+"x": "7ef217e9c9be"
+}
+]
+},
+{
+"name": "الرياضيات المتقطعة",
+"nameEn": "Discrete Mathematics",
+"code": "CSE 201",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "b0d2dcca-e8af-5204-831e-a209a3911e67",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-201-Discrete-Mathematics.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Discrete Mathematics and Set Theory",
+"k": "theoretical",
+"id": "421689e8cfaf",
+"x": "cd18ef03a939"
+},
+{
+"w": "2",
+"t": "Mathematical Logic and Logical Equivalences",
+"k": "theoretical",
+"id": "01c5a459b00e",
+"x": "7eab5b06b6f7"
+},
+{
+"w": "3",
+"t": "Predicates and Quantifiers",
+"k": "theoretical",
+"id": "b8fa4bb228b8",
+"x": "f0c40132534b"
+},
+{
+"w": "4",
+"t": "Rules of Inference and Proof Techniques",
+"k": "theoretical",
+"id": "544a66957e78",
+"x": "5791e2bd4c3f"
+},
+{
+"w": "5",
+"t": "Relations and Their Properties",
+"k": "theoretical",
+"id": "b92f9ed16e60",
+"x": "302069492673"
+},
+{
+"w": "6",
+"t": "Functions and Types of Functions",
+"k": "theoretical",
+"id": "378bfd56a774",
+"x": "87cb0bd25d9e"
+},
+{
+"w": "7",
+"t": "Algebraic Structures and Boolean Algebra",
+"k": "theoretical",
+"id": "78698341ecde",
+"x": "8b6dcc40e129"
+},
+{
+"w": "8",
+"t": "Elementary Combinatory and Counting Principles",
+"k": "theoretical",
+"id": "0a5d81a30bdf",
+"x": "07b1bf0fb377"
+},
+{
+"w": "9",
+"t": "Binomial Coefficients and Pigeonhole Principle",
+"k": "theoretical",
+"id": "8aa51e39fc42",
+"x": "c0085d5c6413"
+},
+{
+"w": "10",
+"t": "Recurrence Relations",
+"k": "theoretical",
+"id": "2fc8ada5901b",
+"x": "e1c0fac6ca34"
+},
+{
+"w": "11",
+"t": "Solving Recurrence Relations",
+"k": "theoretical",
+"id": "28f0a6f3558e",
+"x": "ecd8e668be14"
+},
+{
+"w": "12",
+"t": "Graph Theory and Graph Representations",
+"k": "theoretical",
+"id": "9c0efeae260c",
+"x": "49bfae7b4734"
+},
+{
+"w": "13",
+"t": "Trees, Multigraphs, and Euler Circuits",
+"k": "theoretical",
+"id": "5ab51d84fd8a",
+"x": "27ae3dab399f"
+},
+{
+"w": "14",
+"t": "Chromatic Numbers and Graph Coloring",
+"k": "theoretical",
+"id": "1184de0bb1ab",
+"x": "1b310c1146f3"
+},
+{
+"w": "15",
+"t": "Finite State Machines, Finite Automata, and Applications in Computing and Cybersecurity",
+"k": "theoretical",
+"id": "e9914f94b478",
+"x": "67052e3a37e8"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 2",
+"nameEn": "English Language 2",
+"code": "UD21",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "1cd0c88b-f046-5df5-925e-86b0812bc71d",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/UD21-English-Language-2.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Course Introduction (Course material and objectives, learning outcomes, lessons and assessment discussed with the learners).",
+"k": "theoretical",
+"id": "f206a80f7c54",
+"x": "494a14a85c4f"
+},
+{
+"w": "2",
+"t": "Unit 1. Getting to know you Reading: People, the great communicators' - the many ways we communicate Listening: Neighbours - Steve and Mrs Snell talk about each other as neighbours Speaking: Information gap - Joy Darling Writing: Informal letters - A letter to a pen friend Grammar: Tenses: present, past and future",
+"k": "theoretical",
+"id": "981e1c700abf",
+"x": "1b3114d46baf"
+},
+{
+"w": "3",
+"t": "Unit 2. The way we live Reading: 'Living in the USA' - three people talk about their experiences Listening: You drive me mad (but I love you)!' - what annoys you about the people in your life? Speaking: Information gap - people's Lifestyles. Exchanging information about immigrants to the USA Writing: Linking words, but, however. Describing a person Grammar: Present tense , present continuous",
+"k": "theoretical",
+"id": "ceaadc8cad24",
+"x": "4c021660d7de"
+},
+{
+"w": "4",
+"t": "Unit 3. It all went wrong Reading: 'The burglars' friend'. Newspaper stories. A short story - 'The perfect crime Listening: A radio drama - 'The perfect crime Speaking: Information gap - Zoe's party. Telling stories Writing: Linking words: while, during, and for. Writing a story Grammar: Past tenses: Past Simple and past continuous",
+"k": "theoretical",
+"id": "2c190f51e0d7",
+"x": "0c490c1c2513"
+},
+{
+"w": "5",
+"t": "Unit 4. Let's go shopping! Reading: 'The best shopping street in the world’ Listening: 'My uncle's a shopkeeper' , Buying things Speaking: Town survey - the good things and bad things about living in your town, Discussion - attitudes to shopping p Writing: Filling in forms Grammar: Quantity , Articles",
+"k": "theoretical",
+"id": "b0c82ff5b579",
+"x": "0af7132c35b3"
+},
+{
+"w": "6",
+"t": "Assessment Test 1. Feedback and Remedial Work",
+"k": "theoretical",
+"id": "83d8b1c4e8b2",
+"x": "edfe6151a0fe"
+},
+{
+"w": "7",
+"t": "Unit 5. What do you want to do? Reading: 'Hollywood kids - growing up in Los Angeles ain't easy Listening: A song - You've got a friend Speaking: What are your plans and ambitions? Being a teenager Writing: Writing a postcard Grammar: Verb patterns 1, future intentions",
+"k": "theoretical",
+"id": "d515d05d35d9",
+"x": "33fc92055183"
+},
+{
+"w": "8",
+"t": "Unit 6. Tell me! What's it like? Reading: A tale of two millionaires' - one was mean and one was generous Listening: Living in another country — an interview with a girl who went to live in Sweden Speaking: Information gap – comparing cities Writing: Relative clauses 1 who/that/which/where. Describing a place Grammar: Comparative and superlative adjectives big, bigger, biggest, good, better, best",
+"k": "theoretical",
+"id": "e1db2f23a9e5",
+"x": "dd6da0268418"
+},
+{
+"w": "9",
+"t": "Unit 7. Famous couples Reading: Celebrity interview from Hi! Magazine with the pop star and the footballer who are in love Listening: An interview with the band Style Speaking: Mingle - Find someone who ... Role play - interviewing a band Writing: Relative clauses 2 who/ which/ that as the object. Writing a biography Grammar: Present Perfect and Past Simple",
+"k": "theoretical",
+"id": "64a043e8b9b3",
+"x": "f732294b583f"
+},
+{
+"w": "10",
+"t": "Unit 8. Do's and don'ts Reading: Problems and suggestions Listening: Holidays in January - three people's advice on what to do in their country in January Speaking: Jobs - a game. Discussion - house rules, Asking questions about place Writing: Writing letters- Formal letters Grammar: have (got) to, should, must",
+"k": "theoretical",
+"id": "ffda31ad13dc",
+"x": "fdec9e2e1144"
+},
+{
+"w": "11",
+"t": "Assessment Test 2. Feedback and Remedial Work",
+"k": "theoretical",
+"id": "e21a64e35941",
+"x": "18c6d4c1283e"
+},
+{
+"w": "12",
+"t": "Unit 9. Going places Reading: The world's first megalopolis - a city of 40 million people Listening: Life in 2050 - an interview with Michio Kaku, Professor of Theoretical Physics Speaking: What will you do? Discussion - what will life be like in the 21st century? Writing: Linking words 2, Advantages and disadvantages Grammar: Time and conditional clauses",
+"k": "theoretical",
+"id": "8e5d400d8e22",
+"x": "26c6fb1d661b"
+},
+{
+"w": "13",
+"t": "Unit 10. Scared to death Reading: 'Don't look down' - walking on a dangerous footpath, 'Into the wild' Listening: When I was young p80 It was just a joke - a boy called Jamie kidnapped his friend Speaking: 'When I was young' - talking about your childhood Writing: Writing letters Formal and informal letters 1 Grammar: Verb patterns 2 manage to do, used to do, go walking, Infinitives, Purpose",
+"k": "theoretical",
+"id": "25dcae7f0248",
+"x": "975cd0adaf38"
+},
+{
+"w": "14",
+"t": "Unit 11. Things that changed the world Reading: Three plants that changed the world - tobacco, sugar and cotton Listening: The world's most common habit: chewing gum Speaking: Exchanging information about three plants Writing: Writing a review of a book or film Grammar: Passive",
+"k": "theoretical",
+"id": "dec457702d36",
+"x": "883024621620"
+},
+{
+"w": "15",
+"t": "Unit 12. Dreams and reality Reading: The vicar who's a ghostbuster Listening: An interview with a woman who heard voices Speaking: Giving advice - If I were you, I'd….. Writing: Writing letters Expressions in different kinds of letters Grammar: Second conditional",
+"k": "theoretical",
+"id": "53afa2666271",
+"x": "386272bb84f2"
+}
+]
+},
+{
+"name": "المعالجات الدقيقة",
+"nameEn": "Microprocessor",
+"code": "CSE 204",
+"stage": "2",
+"semester": "3",
+"system": "bologna",
+"oid": "e6c6dc51-1959-5253-8db0-015024d9d51d",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-204-Microprocessor.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Internal Architecture and Features of 8086 Microprocessor",
+"k": "theoretical",
+"id": "629566d17abf",
+"x": "dca501967bdb"
+},
+{
+"w": "1",
+"t": "Computer Assembly and Parts Characteristics",
+"k": "practical",
+"id": "cd79be8c451a",
+"x": "5dae44d95576"
+},
+{
+"w": "2",
+"t": "Addressing Modes of 8086",
+"k": "theoretical",
+"id": "d2926cbf236f",
+"x": "da65d7356a13"
+},
+{
+"w": "2",
+"t": "Introduction to 8086 kit and software simulation",
+"k": "practical",
+"id": "0e82bba44f0a",
+"x": "658c9050a240"
+},
+{
+"w": "3",
+"t": "Intel 8086 Instruction Set: Data Movement Instructions, Logical and Arithmetic Instructions, Rotate and Shift Instructions",
+"k": "theoretical",
+"id": "62b732079b37",
+"x": "a5cb29da1495"
+},
+{
+"w": "3",
+"t": "Programs involving data transfer instructions",
+"k": "practical",
+"id": "5e77157d8536",
+"x": "4fcf22f2efbe"
+},
+{
+"w": "4",
+"t": "Conditions and Loops, Array and Table Processing, String Instructions",
+"k": "theoretical",
+"id": "4ddf429ee7f1",
+"x": "c3209060525c"
+},
+{
+"w": "4",
+"t": "Programs involving arithmetic operation instructions like Addition and subtraction of numbers",
+"k": "practical",
+"id": "4d4a6cf46054",
+"x": "8a465ce3e58b"
+},
+{
+"w": "5",
+"t": "Interrupt instructions, Procedures",
+"k": "theoretical",
+"id": "52954941bcfc",
+"x": "4b0f74dbd6f9"
+},
+{
+"w": "5",
+"t": "Programs involving the logic operation",
+"k": "practical",
+"id": "b77e1fbccc6d",
+"x": "ea8e9341938a"
+},
+{
+"w": "6",
+"t": "Pin Configuration of 8086 Microprocessors, Minimum and Maximum modes of 8086, Clock Generator (8284A), Bus Buffering and Latching, Bus Timing",
+"k": "theoretical",
+"id": "11ff6aafb12e",
+"x": "ce625b683f4b"
+},
+{
+"w": "6",
+"t": "Code conversion",
+"k": "practical",
+"id": "ffcb467fda4f",
+"x": "feee890b0acf"
+},
+{
+"w": "7",
+"t": "Memory Interfacing: Memory Devices , Memory Address Decoding Using NAND and Decoder",
+"k": "theoretical",
+"id": "b5b03eef29eb",
+"x": "3051600d8adf"
+},
+{
+"w": "7",
+"t": "Programs involving multiplication and division",
+"k": "practical",
+"id": "8982f1f9096b",
+"x": "924768fd7891"
+},
+{
+"w": "8",
+"t": "I/O Interfacing : Memory Mapped, I/O Mapped, Address Decoding using NAND and Decoder",
+"k": "theoretical",
+"id": "199a222acc66",
+"x": "d9cfa1a9561b"
+},
+{
+"w": "8",
+"t": "Programs involving bit manipulation instruction",
+"k": "practical",
+"id": "0431ef18c00b",
+"x": "57f7aabecaf9"
+},
+{
+"w": "9",
+"t": "I/O Interfacing: I/O instructions and Data Transfer",
+"k": "theoretical",
+"id": "dfe60d30dbca",
+"x": "9c62e476dbb7"
+},
+{
+"w": "9",
+"t": "Programs involving shift and rotate instructions",
+"k": "practical",
+"id": "cd39a40066d5",
+"x": "45310c1dc579"
+},
+{
+"w": "10",
+"t": "Intel 8086 Interfacing with 8255 PPI: Introduction to PPI, PPI Structure",
+"k": "theoretical",
+"id": "2adab38dbd01",
+"x": "d88048482236"
+},
+{
+"w": "10",
+"t": "Programs involving branch \\loop operation instructions",
+"k": "practical",
+"id": "ad85a1843db4",
+"x": "9af3a30388dc"
+},
+{
+"w": "11",
+"t": "Intel 8086 Interfacing with 8255 PPI: Operation, and Programming of 8255 PPI",
+"k": "theoretical",
+"id": "13def184b6bc",
+"x": "aeae1b5b5972"
+},
+{
+"w": "11",
+"t": "Programs involving string instructions",
+"k": "practical",
+"id": "62de9c4552a5",
+"x": "b0293b40caa6"
+},
+{
+"w": "12",
+"t": "Interrupt Processing in 8086: Interrupt Pin, Interrupt Vector Table and It's Organization",
+"k": "theoretical",
+"id": "c60fcc0cfedb",
+"x": "949c31ad033e"
+},
+{
+"w": "12",
+"t": "Arithmetic programs to find square, cube, LCM, GCD and factorial",
+"k": "practical",
+"id": "2ab0abfb2872",
+"x": "418f5a1aae26"
+},
+{
+"w": "13",
+"t": "Interrupt Processing in 8086: Software and hardware Interrupt, Interrupt Priorities",
+"k": "theoretical",
+"id": "998a8687b5a2",
+"x": "7110fcb703d0"
+},
+{
+"w": "13",
+"t": "Program involving I/O ports",
+"k": "practical",
+"id": "fae0410a7937",
+"x": "0525d60d896e"
+},
+{
+"w": "14",
+"t": "A/D and D/A interface, Keyboard and Display Interface",
+"k": "theoretical",
+"id": "c9b40a72364d",
+"x": "c5e73c268e57"
+},
+{
+"w": "14",
+"t": "Procedures",
+"k": "practical",
+"id": "f0a61947d6d2",
+"x": "39248a410d08"
+},
+{
+"w": "15",
+"t": "DMA",
+"k": "theoretical",
+"id": "ef190cb1d9d4",
+"x": "fae30a522b2a"
+},
+{
+"w": "15",
+"t": "Practical Examples",
+"k": "practical",
+"id": "a6142066dd01",
+"x": "1c28908b47a1"
+}
+]
+},
+{
+"name": "البرمجة الآمنة",
+"nameEn": "Secure Programming",
+"code": "CSE 211",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "3d678119-1e56-536b-912c-1cf3723be45a",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-211-Secure-Programming.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Secure Programming & Secure Design Principles Importance of secure coding Overview of threats and attacks",
+"k": "theoretical",
+"id": "09330073f6e6",
+"x": "e657bcd043f8"
+},
+{
+"w": "1",
+"t": "Laboratory environment may utilize Linux-based systems and cross-platform development tools for secure programming exercises. Lab setup (Linux / tools installation) Introduction to secure coding environment",
+"k": "practical",
+"id": "76fdf25793ed",
+"x": "d394c4c365be"
+},
+{
+"w": "2",
+"t": "Software Vulnerabilities Types of vulnerabilities OWASP Top 10 overview",
+"k": "theoretical",
+"id": "9be4997c5012",
+"x": "a0cc65bba986"
+},
+{
+"w": "2",
+"t": "Identifying vulnerabilities in simple code Basic OWASP examples",
+"k": "practical",
+"id": "cf3826f06a9b",
+"x": "a1fe560d4da1"
+},
+{
+"w": "3",
+"t": "Injection Attacks SQL Injection Command Injection Prevention techniques",
+"k": "theoretical",
+"id": "9835e8e7ff1b",
+"x": "f34da81f3547"
+},
+{
+"w": "3",
+"t": "SQL Injection demo and prevention Secure database queries",
+"k": "practical",
+"id": "002c8382642c",
+"x": "5ae860a5df30"
+},
+{
+"w": "4",
+"t": "Cross-Site Scripting (XSS) Types of XSS Input/output handling",
+"k": "theoretical",
+"id": "c659daf961c1",
+"x": "408dfe8e404b"
+},
+{
+"w": "4",
+"t": "XSS attack simulation Input/output sanitization",
+"k": "practical",
+"id": "d1b0973705aa",
+"x": "f3b1a2fa58fa"
+},
+{
+"w": "5",
+"t": "CSRF & Session Attacks CSRF attacks Session hijacking basics",
+"k": "theoretical",
+"id": "21666a1e6073",
+"x": "a8a3e418e3e8"
+},
+{
+"w": "5",
+"t": "CSRF demonstration Session management basics",
+"k": "practical",
+"id": "f594b040450b",
+"x": "f6143d8d8e03"
+},
+{
+"w": "6",
+"t": "Input Validation & Data Sanitization Validation techniques Encoding and sanitization",
+"k": "theoretical",
+"id": "03e479c43b6c",
+"x": "b222dd74d9e3"
+},
+{
+"w": "6",
+"t": "Implement input validation functions Data sanitization practice",
+"k": "practical",
+"id": "ed36a9573274",
+"x": "277898ab40a5"
+},
+{
+"w": "7",
+"t": "Authentication & Authorization Access control models Secure login systems",
+"k": "theoretical",
+"id": "27b9f9fc5861",
+"x": "60e987b51ec5"
+},
+{
+"w": "7",
+"t": "Build a simple login system with access control",
+"k": "practical",
+"id": "147df21da402",
+"x": "c53fd166c11c"
+},
+{
+"w": "8",
+"t": "Password Security Hashing & Salting Password policies",
+"k": "theoretical",
+"id": "7ca86b267bd4",
+"x": "4eb674e13a4b"
+},
+{
+"w": "8",
+"t": "Password hashing using secure algorithms",
+"k": "practical",
+"id": "10a600c0f88b",
+"x": "19c9bc8a7a44"
+},
+{
+"w": "9",
+"t": "Basic cryptography implementation (encryption & hashing)",
+"k": "practical",
+"id": "ca2a1cda65dd",
+"x": "7b43996ecc24"
+},
+{
+"w": "10",
+"t": "Basics of Cryptography Symmetric vs Asymmetric encryption Hash functions",
+"k": "theoretical",
+"id": "0b296a287ab1",
+"x": "9a52d30fbe2d"
+},
+{
+"w": "10",
+"t": "Secure file upload implementation Prevent path traversal",
+"k": "practical",
+"id": "7412770a2f04",
+"x": "bd1fff153871"
+},
+{
+"w": "11",
+"t": "Secure File Handling File upload vulnerabilities Path traversal",
+"k": "theoretical",
+"id": "b268aa4be58e",
+"x": "bc9a7847670b"
+},
+{
+"w": "11",
+"t": "Simple buffer overflow demonstration (controlled environment)",
+"k": "practical",
+"id": "4a87d5a48a91",
+"x": "1b6a22631c2a"
+},
+{
+"w": "12",
+"t": "Introduction to Memory Security Buffer overflow concept Stack basics (simplified)",
+"k": "theoretical",
+"id": "a17fec1c35fe",
+"x": "eaad12f59d73"
+},
+{
+"w": "12",
+"t": "Secure API requests (tokens, headers)",
+"k": "practical",
+"id": "3c4e8fcfb06d",
+"x": "555f5bbf8e62"
+},
+{
+"w": "13",
+"t": "Secure APIs & Web Security API security basics HTTPS & secure communication",
+"k": "theoretical",
+"id": "6e8f95a7c26d",
+"x": "8723c5cb4acf"
+},
+{
+"w": "13",
+"t": "Threat modeling exercise (mini case study)",
+"k": "practical",
+"id": "781599c7d67d",
+"x": "5ca1b57f9204"
+},
+{
+"w": "14",
+"t": "Secure SDLC Secure design principles Threat modeling basics",
+"k": "theoretical",
+"id": "13ec46ce6a25",
+"x": "1a6f64307ed1"
+},
+{
+"w": "14",
+"t": "Code review session using tools Vulnerability scanning",
+"k": "practical",
+"id": "fcc5e484ec0e",
+"x": "2ded109ef964"
+},
+{
+"w": "15",
+"t": "Code Review & Security Testing Static and dynamic analysis Tools overview",
+"k": "theoretical",
+"id": "109f1c2c9abb",
+"x": "9bb0011e48b1"
+}
+]
+},
+{
+"name": "الجبر الخطي",
+"nameEn": "Linear Algebra",
+"code": "CSE 207",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "c8426420-9113-5305-a6c7-edc05cfad1b9",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-207-Linear-Algebra.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Linear Algebra and Its Applications",
+"k": "theoretical",
+"id": "32b89f10b13f",
+"x": "e050cdf6fec8"
+},
+{
+"w": "2",
+"t": "Vectors and Vector Operations",
+"k": "theoretical",
+"id": "667a36597753",
+"x": "0ef416e575ed"
+},
+{
+"w": "3",
+"t": "Review of Matrices and Matrix Operations",
+"k": "theoretical",
+"id": "e62a497361f4",
+"x": "017c4444fb54"
+},
+{
+"w": "4",
+"t": "Systems of Linear Equations",
+"k": "theoretical",
+"id": "5c1fcdcefeb2",
+"x": "920d950d87c5"
+},
+{
+"w": "5",
+"t": "Vector Spaces and Subspaces",
+"k": "theoretical",
+"id": "4987dd3edbe9",
+"x": "99d104890433"
+},
+{
+"w": "6",
+"t": "Linear Independence and Basis",
+"k": "theoretical",
+"id": "1233d931488b",
+"x": "3eb1aec2d069"
+},
+{
+"w": "7",
+"t": "Dimension and Rank",
+"k": "theoretical",
+"id": "d0edb23ec8d2",
+"x": "34059a53bd00"
+},
+{
+"w": "9",
+"t": "Linear Transformations",
+"k": "theoretical",
+"id": "ef6f6a5aaafc",
+"x": "2ee880ccbbd3"
+},
+{
+"w": "10",
+"t": "Kernel and Range of Transformations",
+"k": "theoretical",
+"id": "c3e4ab079c1f",
+"x": "50102e6c8824"
+},
+{
+"w": "11",
+"t": "Eigenvalues and Eigenvectors",
+"k": "theoretical",
+"id": "13d41cb31d95",
+"x": "0acad368ea1f"
+},
+{
+"w": "12",
+"t": "Diagonalization of Matrices",
+"k": "theoretical",
+"id": "3343760e99d7",
+"x": "5892033f76b1"
+},
+{
+"w": "13",
+"t": "Orthogonality and Orthogonal Projections",
+"k": "theoretical",
+"id": "6015ed6b51eb",
+"x": "362556cfc0d4"
+},
+{
+"w": "14",
+"t": "Inner Product Spaces and Applications",
+"k": "theoretical",
+"id": "8ef36d604d0c",
+"x": "d87612fa2d6f"
+},
+{
+"w": "15",
+"t": "Applications in Computing and Data Analysis / Revision",
+"k": "theoretical",
+"id": "99e594c5ef03",
+"x": "028f8dcd60d4"
+}
+]
+},
+{
+"name": "اللغة العربية 2",
+"nameEn": "Arabic Language 2",
+"code": "UD22",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "ab018f09-a321-5717-bd59-d4fe1d843370",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/UD22-Arabic-Language-2.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "مهارات التعبير وفن الإنشاء ومهارات التعبير: كتابة الإنشاء",
+"k": "theoretical",
+"id": "7e8a70aaf164",
+"x": "cf92d5127d5b"
+},
+{
+"w": "2",
+"t": "كتابة الخاطرة والمقالة",
+"k": "theoretical",
+"id": "9d8db4b39b5f",
+"x": "e40f00a3c529"
+},
+{
+"w": "3",
+"t": "من القواعد الصرفية: الأفعال الثلاثية والرباعية والخماسية والسداسية",
+"k": "theoretical",
+"id": "00944751549b",
+"x": "dc8963542f02"
+},
+{
+"w": "4",
+"t": "من مصادر الأفعال",
+"k": "theoretical",
+"id": "c240b0186656",
+"x": "8f5f98ae0f73"
+},
+{
+"w": "5",
+"t": "القواعد النحوية: الفاعل، ونائب الفاعل",
+"k": "theoretical",
+"id": "0d8c81c6f7e2",
+"x": "a7945a27f1d9"
+},
+{
+"w": "6",
+"t": "الأفعال الناقصة (كان وأخواتها)",
+"k": "theoretical",
+"id": "9d8c377fe332",
+"x": "ca6db0cd3a31"
+},
+{
+"w": "7",
+"t": "الأحرف المشبهة بالفعل (إنّ وأخواتها)",
+"k": "theoretical",
+"id": "86685e84d8eb",
+"x": "23cb5792b4d1"
+},
+{
+"w": "8",
+"t": "من أنواع المفاعيل (المفعول به، المفعول المطلق، ظرفا الزمان والمكان)",
+"k": "theoretical",
+"id": "4ccd938ee0ea",
+"x": "b38ca9c66903"
+},
+{
+"w": "9",
+"t": "الحال، والتمييز، والاستثناء",
+"k": "theoretical",
+"id": "822659d9135c",
+"x": "e50ad04f92eb"
+},
+{
+"w": "10",
+"t": "من أنواع التوابع: (النعت والتوكيد)",
+"k": "theoretical",
+"id": "5a2255ad1475",
+"x": "949ef01f26b4"
+},
+{
+"w": "11",
+"t": "قواعد كتابة العدد",
+"k": "theoretical",
+"id": "136dfee6fc5f",
+"x": "a9f4741d61c7"
+},
+{
+"w": "12",
+"t": "الأدب العربي: نصوص من الشعر الحديث (محمد مهدي الجواهري)",
+"k": "theoretical",
+"id": "07ca45bfd5b8",
+"x": "5e491e6be63f"
+},
+{
+"w": "13",
+"t": "نصوص من الشعر الحر (بدر شاكر السياب)",
+"k": "theoretical",
+"id": "850a7244f94f",
+"x": "41f557a5386e"
+},
+{
+"w": "14",
+"t": "نصوص من الشعر الحر (نازك الملائكة)",
+"k": "theoretical",
+"id": "713de5e52c5a",
+"x": "d42be2fc557c"
+},
+{
+"w": "15",
+"t": "من فنون النثر الحديث (الرواية والمسرحية)",
+"k": "theoretical",
+"id": "907c8ce35b39",
+"x": "12e1cadad840"
+}
+]
+},
+{
+"name": "قواعد البيانات",
+"nameEn": "Database",
+"code": "CSE 209",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "c5c1c734-1a9b-574c-a84d-854ce8e9e7f0",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-209-Database.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Databases and DBMS: DBMS concepts, history, and architecture Discussion on DBMS applications",
+"k": "theoretical",
+"id": "51047dbd4fda",
+"x": "893a5a91711d"
+},
+{
+"w": "1",
+"t": "Introduction to DBMS Environment and Database Tools",
+"k": "practical",
+"id": "4e539d6eb853",
+"x": "a08a624cba01"
+},
+{
+"w": "2",
+"t": "Database Architecture & Data Models: 3-schema architecture and data models Compare relational vs. non-relational",
+"k": "theoretical",
+"id": "519c3656a28e",
+"x": "d9f1ac807d6c"
+},
+{
+"w": "2",
+"t": "Creating Databases and Tables using SQL",
+"k": "practical",
+"id": "e9d64c3eec78",
+"x": "fb08106bee9e"
+},
+{
+"w": "3",
+"t": "Entity-Relationship (ER) Modeling: Create ER diagrams for sample systems Group modeling exercise, ER-Diagram, and Unified Modeling Language.",
+"k": "theoretical",
+"id": "e43ed4873d71",
+"x": "5353c1b9605d"
+},
+{
+"w": "3",
+"t": "Designing ER Diagrams for Sample Systems",
+"k": "practical",
+"id": "8bc0f3d4c7c6",
+"x": "78b5629466c8"
+},
+{
+"w": "4",
+"t": "Relational Model & Schema Design: Mapping ER to relational schemas, Discussion of keys and constraints, features of good relational database design, atomic domain, and Normalization (1NF, 2NF, 3NF).",
+"k": "theoretical",
+"id": "3f66450d689f",
+"x": "95a7c3ce634e"
+},
+{
+"w": "4",
+"t": "Mapping ER Models to Relational Schemas",
+"k": "practical",
+"id": "2ee3bd99661f",
+"x": "f6cafddabe61"
+},
+{
+"w": "5",
+"t": "Relational Algebra & Query: introduction, Selection, projection, set operations, renaming, Joins, Division, syntax, semantics, Operators, grouping and ungrouping, relational comparison.",
+"k": "theoretical",
+"id": "a3e8cfb08d51",
+"x": "d23e21cae853"
+},
+{
+"w": "5",
+"t": "Applying Normalization Techniques (1NF–3NF)",
+"k": "practical",
+"id": "b0ee3241361b",
+"x": "3ca7dbf2445c"
+},
+{
+"w": "6",
+"t": "Structured Query Language (SQL): Basics DDL & DML operations in SQL, Write simple queries in DBMS",
+"k": "theoretical",
+"id": "7377b3c91b94",
+"x": "c60b7b4c3fef"
+},
+{
+"w": "6",
+"t": "Relational Algebra Exercises and Query Design",
+"k": "practical",
+"id": "984bb499f175",
+"x": "4825f584d459"
+},
+{
+"w": "7",
+"t": "SQL Queries using SELECT, INSERT, UPDATE, DELETE",
+"k": "practical",
+"id": "e5ff5758cd26",
+"x": "b52c31f85b95"
+},
+{
+"w": "8",
+"t": "SQL Joins, Subqueries, Views, and Indexing: Join operations and subqueries Index usage",
+"k": "theoretical",
+"id": "73a482e9adf2",
+"x": "c697a27bb632"
+},
+{
+"w": "9",
+"t": "Database Design: The Systems Development Life Cycle, The Database Life Cycle, Conceptual Design",
+"k": "theoretical",
+"id": "38036e131e0e",
+"x": "a3dec82c656e"
+},
+{
+"w": "9",
+"t": "SQL Joins and Subqueries Implementation",
+"k": "practical",
+"id": "eee35af9aad8",
+"x": "b82fce095b22"
+},
+{
+"w": "10",
+"t": "Logical Design and Physical Design: Determine Performance Measures, Database Design Strategies, Centralized Versus Decentralized Design",
+"k": "theoretical",
+"id": "cfc39753f5d2",
+"x": "b9c4de30af5c"
+},
+{
+"w": "10",
+"t": "Creating Views and Using Indexes",
+"k": "practical",
+"id": "341ae5aabed1",
+"x": "62b2dce57828"
+},
+{
+"w": "11",
+"t": "Database Security and Authorization: User roles, access control, backups",
+"k": "theoretical",
+"id": "253591bcaa70",
+"x": "dff2c33a130a"
+},
+{
+"w": "11",
+"t": "Database Design Case Study",
+"k": "practical",
+"id": "392faf68bef9",
+"x": "4948bed14d43"
+},
+{
+"w": "12",
+"t": "Distributed Database Management Systems: DDBMS Advantages and Disadvantages, DDBMS Components, Levels of Data and Process Distribution",
+"k": "theoretical",
+"id": "67db9bd02fb1",
+"x": "cf892351f599"
+},
+{
+"w": "12",
+"t": "User Roles, Access Control, and Backup Operations",
+"k": "practical",
+"id": "eea829c67094",
+"x": "44d5998f9df4"
+},
+{
+"w": "13",
+"t": "Database Connectivity: Native SQL Connectivity , ODBC, DAO, and RDO , ADO.NET, Java Database Connectivity",
+"k": "theoretical",
+"id": "61e2950683f1",
+"x": "ec21049b317a"
+},
+{
+"w": "13",
+"t": "Introduction to Distributed Database Concepts",
+"k": "practical",
+"id": "6b3504240903",
+"x": "82ec39e3075b"
+},
+{
+"w": "14",
+"t": "NoSQL & Emerging Database Technologies: Types of NoSQL (key-value, document, graph) Use-case comparison",
+"k": "theoretical",
+"id": "cd0402700f23",
+"x": "9031787cba6c"
+},
+{
+"w": "14",
+"t": "Database Connectivity using JDBC/ODBC",
+"k": "practical",
+"id": "c9ff3b827488",
+"x": "a2476357ebd4"
+},
+{
+"w": "15",
+"t": "Normalization and Functional Dependencies: Demonstrate normalization up to 3NF, Design schema improvement",
+"k": "theoretical",
+"id": "594c6cca7fa1",
+"x": "2d5555e15bc1"
+},
+{
+"w": "15",
+"t": "Introduction to NoSQL Databases and Simple Applications",
+"k": "practical",
+"id": "0015b0fabf70",
+"x": "cfe0b0cae181"
+}
+]
+},
+{
+"name": "معمارية الحاسوب",
+"nameEn": "Computer Architecture",
+"code": "CSE 210",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "7fa1dfea-97b4-59d7-ae31-dce3a04e2d17",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-210-Computer-Architecture.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Overview about digital computer system architecture.",
+"k": "theoretical",
+"id": "24f86b23fae8",
+"x": "8212e15778f8"
+},
+{
+"w": "2",
+"t": "Register transfer language; Bus and memory transfers.",
+"k": "theoretical",
+"id": "b4c91087581b",
+"x": "0ca55a826f6f"
+},
+{
+"w": "3",
+"t": "Arithmetic micro-operations and Logic micro-operations.",
+"k": "theoretical",
+"id": "100605d7a32f",
+"x": "d1401afb023f"
+},
+{
+"w": "4",
+"t": "Basic computer organization and design.",
+"k": "theoretical",
+"id": "426ca7ad5786",
+"x": "8c17056c736b"
+},
+{
+"w": "5",
+"t": "Micro-programmed control memory; Control memory.",
+"k": "theoretical",
+"id": "8e9a29c79a1c",
+"x": "5ffab311e85e"
+},
+{
+"w": "6",
+"t": "Central processing unit. General register organization.",
+"k": "theoretical",
+"id": "7306e31ec658",
+"x": "42310d3a0290"
+},
+{
+"w": "7",
+"t": "Fundamentals of parallel processing",
+"k": "theoretical",
+"id": "4e9beb9b2faa",
+"x": "10ff1f0d7f11"
+},
+{
+"w": "8",
+"t": "Pipelining: Basic and Intermediate Concepts",
+"k": "theoretical",
+"id": "7d3fbac27cf4",
+"x": "6b2ec903db5b"
+},
+{
+"w": "9",
+"t": "Instruction pipeline. RISC Pipeline",
+"k": "theoretical",
+"id": "f18c6f48290d",
+"x": "d86431bd5cce"
+},
+{
+"w": "10",
+"t": "Memory Hierarchy Design",
+"k": "theoretical",
+"id": "b34665d72448",
+"x": "b31e4c196381"
+},
+{
+"w": "11",
+"t": "Cache performance optimization",
+"k": "theoretical",
+"id": "679a38ba45af",
+"x": "f7f2198ce441"
+},
+{
+"w": "12",
+"t": "Virtual memory",
+"k": "theoretical",
+"id": "7315dbc3db0f",
+"x": "278f77f4707e"
+},
+{
+"w": "13",
+"t": "Multiprocessors and Thread-Level Parallelism",
+"k": "theoretical",
+"id": "3f3e9f70b0a2",
+"x": "91f812532979"
+},
+{
+"w": "14",
+"t": "Cache Coherence in Multiprocessor systems",
+"k": "theoretical",
+"id": "98a99fc7e5a3",
+"x": "04f1d21467e2"
+},
+{
+"w": "15",
+"t": "Basic of SIMD Processors and GPUs",
+"k": "theoretical",
+"id": "706ff5ab4fc6",
+"x": "236b91e0b9a9"
+}
+]
+},
+{
+"name": "هياكل البيانات والخوارزميات",
+"nameEn": "Data Structures and Algorithms",
+"code": "CSE 208",
+"stage": "2",
+"semester": "4",
+"system": "bologna",
+"oid": "0e67cd6a-379f-5f9c-8e4b-47f5fd16161d",
+"period": "",
+"source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/08/CSE-208-Data-Structures-and-Algorithms.pdf",
+"page": "",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Data Structures & Algorithms",
+"k": "theoretical",
+"id": "66cad32e6914",
+"x": "d97ea8f2e140"
+},
+{
+"w": "1",
+"t": "Introduction to Data Structures & Algorithms: Introduction to the Python programming environment, basic data structures, algorithm representation, simple problem-solving exercises, and writing basic Python programs.",
+"k": "practical",
+"id": "c3c9254f94cd",
+"x": "48995bfdbee7"
+},
+{
+"w": "2",
+"t": "Arrays (1D & 2D in Python)",
+"k": "theoretical",
+"id": "ebe544132a3f",
+"x": "b61bccb3d71d"
+},
+{
+"w": "2",
+"t": "Arrays (1D & 2D in Python): Creating and initializing one-dimensional and two-dimensional arrays, accessing and modifying elements, traversing arrays, and performing basic array operations using Python.",
+"k": "practical",
+"id": "532018850a9d",
+"x": "767b9d1c7609"
+},
+{
+"w": "3",
+"t": "Stack",
+"k": "theoretical",
+"id": "3473147b1d2e",
+"x": "2603a8c6c69e"
+},
+{
+"w": "3",
+"t": "Stack: Introduction to stack data structure, implementing a basic stack using Python lists, applying the LIFO principle, and performing simple stack-based programming exercises.",
+"k": "practical",
+"id": "1128beb55006",
+"x": "2d125cc688b3"
+},
+{
+"w": "4",
+"t": "Stack Operations",
+"k": "theoretical",
+"id": "82194a801ec1",
+"x": "08181eebc974"
+},
+{
+"w": "4",
+"t": "Stack Operations: Implementing Push, Pop, Peek, IsEmpty, and Size operations, handling empty- stack conditions, and testing stack operations using Python programs.",
+"k": "practical",
+"id": "197a8398249d",
+"x": "f41697bd3bde"
+},
+{
+"w": "5",
+"t": "Stack Implementation",
+"k": "theoretical",
+"id": "550ce034e4d5",
+"x": "e7459ae2a009"
+},
+{
+"w": "5",
+"t": "Stack Implementation: Developing a complete stack implementation in Python, testing stack functionality, handling overflow and underflow conditions, and solving practical problems using stacks.",
+"k": "practical",
+"id": "2fef4a6a959e",
+"x": "a941b55d7066"
+},
+{
+"w": "6",
+"t": "Queue",
+"k": "theoretical",
+"id": "f8e97b010292",
+"x": "68177560b564"
+},
+{
+"w": "6",
+"t": "Queue: Introduction to queue data structure, implementing a basic queue using Python lists, applying the FIFO principle, and performing basic queue operations.",
+"k": "practical",
+"id": "c8d4c7a245c9",
+"x": "3bcfccb1ab0f"
+},
+{
+"w": "7",
+"t": "Queue Operations & Implementation",
+"k": "theoretical",
+"id": "f78f6b426cef",
+"x": "b1f484496921"
+},
+{
+"w": "7",
+"t": "Queue Operations & Implementation: Implementing Enqueue, Dequeue, Front, Rear, IsEmpty, and Size operations, testing queue functionality, and developing practical queue-based applications in Python.",
+"k": "practical",
+"id": "a17d1555e1e6",
+"x": "c0e540b55e5b"
+},
+{
+"w": "9",
+"t": "Linked List",
+"k": "theoretical",
+"id": "d830992da939",
+"x": "8be46be80a2f"
+},
+{
+"w": "9",
+"t": "Linked List: Creating nodes, establishing links between nodes, constructing a singly linked list, traversing the list, and displaying linked-list elements using Python.",
+"k": "practical",
+"id": "cf27d63acc8c",
+"x": "0b067b0b72f8"
+},
+{
+"w": "10",
+"t": "Linked List Implementation",
+"k": "theoretical",
+"id": "79edf886bc00",
+"x": "3511cecce310"
+},
+{
+"w": "10",
+"t": "Linked List Implementation: Implementing insertion, deletion, searching, and traversal operations in a singly linked list using Python.",
+"k": "practical",
+"id": "50fddd3facba",
+"x": "30560feaca37"
+},
+{
+"w": "11",
+"t": "Binary Tree Representation",
+"k": "theoretical",
+"id": "95af59b94176",
+"x": "836eb494bb56"
+},
+{
+"w": "11",
+"t": "Binary Tree Representation: Creating binary tree nodes, representing binary trees in Python, establishing parent-child relationships, and performing basic tree traversal exercises.",
+"k": "practical",
+"id": "f40d49e38df8",
+"x": "b0826694247b"
+},
+{
+"w": "12",
+"t": "Binary Search Tree Implementation",
+"k": "theoretical",
+"id": "14d67fe03790",
+"x": "bab3fe29577a"
+},
+{
+"w": "12",
+"t": "Binary Search Tree Implementation: Implementing a Binary Search Tree in Python, performing insertion and search operations, and applying tree traversal techniques.",
+"k": "practical",
+"id": "f76f6abc4bf3",
+"x": "a1ea7d0bf889"
+},
+{
+"w": "13",
+"t": "Graph Representation",
+"k": "theoretical",
+"id": "3b292a43cda2",
+"x": "5384a31dbbe0"
+},
+{
+"w": "13",
+"t": "Graph Representation: Creating graphs using adjacency matrices and adjacency lists, adding vertices and edges, and implementing basic graph representation techniques using Python.",
+"k": "practical",
+"id": "b919f0039fcf",
+"x": "64a07cac938d"
+},
+{
+"w": "14",
+"t": "Bubble Sort",
+"k": "theoretical",
+"id": "df81a33a88e6",
+"x": "2f2ed46078a8"
+},
+{
+"w": "14",
+"t": "Bubble Sort: Implementing Bubble Sort in Python, performing sorting operations, testing the algorithm with different datasets, and analyzing its basic performance.",
+"k": "practical",
+"id": "e861b01f2f77",
+"x": "54785766cfbd"
+},
+{
+"w": "15",
+"t": "Merge Sort",
+"k": "theoretical",
+"id": "78e8deb76520",
+"x": "e5fb7ae46584"
+},
+{
+"w": "15",
+"t": "Merge Sort: Implementing Merge Sort using the divide-and-conquer approach, performing splitting and merging operations, testing the algorithm, and comparing its performance with Bubble Sort.",
+"k": "practical",
+"id": "272d733b1f7d",
+"x": "94901ea9fe04"
+}
+]
+}
+]
+}

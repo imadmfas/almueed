@@ -1,16 +1,16 @@
 {
- "last_sync": "2026-12-27T09:59:15+00:00",
+ "last_sync": "2026-12-27T10:14:53+00:00",
  "snapshot_id": "20261224T142653-2a2f9ae8",
  "collector_generated_at": "2026-12-24T14:26:53.819222+00:00",
  "institutions": 33,
- "colleges": 47,
- "departments": 66,
- "programmes": 71,
- "programme_years": 71,
- "course_identities": 1219,
- "offerings": 1266,
- "teaching_rows": 25678,
- "teaching_weeks": 18503,
+ "colleges": 49,
+ "departments": 70,
+ "programmes": 75,
+ "programme_years": 75,
+ "course_identities": 1285,
+ "offerings": 1332,
+ "teaching_rows": 26957,
+ "teaching_weeks": 19436,
  "years": {
   "2023-2024": {
    "offerings": 37,
@@ -21,8 +21,8 @@
    "rows": 1643
   },
   "2025-2026": {
-   "offerings": 307,
-   "rows": 4917
+   "offerings": 373,
+   "rows": 6196
   },
   "2026-2027": {
    "offerings": 821,
@@ -42,5 +42,5 @@
   "fully_verified_curricula": 0,
   "partially_verified_curricula": 692
  },
- "coverage_note": "تغطية جزئية: الأرقام تشمل الصفوف المعتمدة لدى المجمِّع الوطني فقط، ولا تعني اكتمال مناهج البرامج."
+ "coverage_note": "تغطية جزئية: الأرقام تشمل المفردات المأخوذة من وثائق رسمية منشورة وحدها، ولا تعني اكتمال مناهج البرامج."
 }

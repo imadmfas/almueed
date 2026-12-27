@@ -14,6 +14,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from course_names_ar import ar_name
 from text_fix import fix as fix_text
 from excluded import excluded
+from manual_rows import manual_rows
 
 # مطابقة أسماء INCR غير العربية أو المختلفة بأسماء دليل القبول المركزي
 MAP = {
@@ -68,6 +69,7 @@ else:
     _it = _wb.worksheets[0].iter_rows(values_only=True); _h = next(_it)
     ROWS = [dict(zip(_h, r)) for r in _it]
 H = {k: 1 for r in ROWS[:1] for k in r}
+ROWS = ROWS + manual_rows()   # وثائق رسمية جُمعت خارج المجمِّع
 g = lambda r, k: r.get(k)
 clean = lambda s: " ".join(str(s).split()) if s not in (None, "") else ""
 # اسم المقرر: التعريب أولًا، ثم إصلاح ما أفسده استخراج PDF (الاسم ليس معرّفًا؛ المعرّف oid)
@@ -90,11 +92,11 @@ for r in ROWS:
     oid = g(r, "offering_id")
     c = p["courses"].setdefault(oid, {
         "name": course_name(clean(g(r, "course_name_ar")) or clean(g(r, "course_name_en"))),
-        "nameEn": "" if clean(g(r, "course_name_ar")) else clean(g(r, "course_name_en")),
+        "nameEn": "" if clean(g(r, "course_name_ar")) and not r.get("manual") else clean(g(r, "course_name_en")),
         "code": clean(g(r, "course_code")), "stage": clean(g(r, "academic_stage")), "semester": clean(g(r, "semester")),
         "system": clean(g(r, "academic_system")), "oid": str(oid), "period": clean(g(r, "period_label")) if "period_label" in H else "", "source": clean(g(r, "source_url")), "page": clean(g(r, "source_page")),
         "weeks": []})
-    topic = fix_text(clean(g(r, "topic_normalized")) or clean(g(r, "topic_raw")))
+    topic = clean(g(r, "topic_raw")) if r.get("manual") else fix_text(clean(g(r, "topic_normalized")) or clean(g(r, "topic_raw")))
     if not topic:
         continue
     wk, we = clean(g(r, "week_number")), clean(g(r, "week_end"))

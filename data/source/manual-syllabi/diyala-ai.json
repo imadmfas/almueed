@@ -1,0 +1,1410 @@
+{
+ "university": "جامعة ديالى",
+ "college": "كلية هندسة تكنولوجيا الذكاء الاصطناعي",
+ "department": "هندسة الذكاء الاصطناعي",
+ "year": "2025-2026",
+ "courses": [
+  {
+   "name": "أساسيات البرمجة",
+   "nameEn": "Fundamentals of Programming",
+   "code": "AIE 101",
+   "ects": "6",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/AIE-101-Fundamentals-of-Programming.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "Introduction to computer system",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Classification of programming languages",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Introduction to problem solving",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Computers and Programming Languages",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Processing a C++ Program",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Basics of a C++ Program , Data Types ,Variables, Arithmetic Operators",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Assignment and Input Statements",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Input / Output , I/O Streams",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Predefined Functions , Output Formatting",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Control Structures I (Selection) Relational Operators ,Logical Expressions",
+     "theoretical"
+    ],
+    [
+     "11",
+     "If/If…else ,Block Statements",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Switch Structures",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Control Structures I (Repetition) While Looping, Do…while Looping",
+     "theoretical"
+    ],
+    [
+     "14",
+     "For Looping",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Break and continue Statements",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Computer Assembly and parts Characteristics DOS commands",
+     "practical"
+    ],
+    [
+     "2",
+     "Computer formatting and OS installation Handling operating system(windows)",
+     "practical"
+    ],
+    [
+     "3",
+     "Software installation Handling MS word",
+     "practical"
+    ],
+    [
+     "4",
+     "Handling MS Excel Handling MS power point",
+     "practical"
+    ],
+    [
+     "5",
+     "Computer maintenance and troubleshooting BIOS Setting",
+     "practical"
+    ],
+    [
+     "6",
+     "Introduction to C++ computer program? Editing, compiling and executing a simple program Overview of program structure and syntax",
+     "practical"
+    ],
+    [
+     "7",
+     "Variables and constants Variable types, Declaration of a variable Storage of variables in computer memory, Assignment of variables",
+     "practical"
+    ],
+    [
+     "8",
+     "Assignment of variables Assignment statements ,Arithmetic expressions ,Initialization of variables Declaration and initialization of symbolic constants",
+     "practical"
+    ],
+    [
+     "9",
+     "Simple input and output Printing to the screen using output stream, Input of data from the keyboard using input stream",
+     "practical"
+    ],
+    [
+     "10",
+     "Control Statements Boolean expressions and relational operators. Compound Boolean expressions using logical operators",
+     "practical"
+    ],
+    [
+     "11",
+     "The IF selection control statement The IF/ELSE selection control statement ELSE IF multiple selection statement",
+     "practical"
+    ],
+    [
+     "12",
+     "SWITCH multiple selection statement",
+     "practical"
+    ],
+    [
+     "13",
+     "Control Statements The WHILE repetition control statement Increment and decrement operators",
+     "practical"
+    ],
+    [
+     "14",
+     "The DO. . .WHILE repetition control statement Break and continue Statements",
+     "practical"
+    ],
+    [
+     "15",
+     "The FOR-repetition control statement",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الدوائر الكهربائية",
+   "nameEn": "Electrical Circuits",
+   "code": "AIE 103",
+   "ects": "6",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/AIE-103-Electrical-Circuits.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "Temperature effect of the resistance",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Ohm's law",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Resistor in series",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Resistor in parallel",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Kirchhoff 's voltage law",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Kirchhoff 's current law",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Delta and Star connection",
+     "theoretical"
+    ],
+    [
+     "8",
+     "(Delta to Star) and (Star to Delta) Transformation",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Current and Voltage Sources",
+     "theoretical"
+    ],
+    [
+     "10",
+     "The principle of Superposition",
+     "theoretical"
+    ],
+    [
+     "11",
+     "The Thevenin equivalent circuit",
+     "theoretical"
+    ],
+    [
+     "12",
+     "The Norton equivalent circuit",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Maximum power transfer",
+     "theoretical"
+    ],
+    [
+     "14",
+     "The Node Voltage Method",
+     "theoretical"
+    ],
+    [
+     "15",
+     "The Mesh Current Method",
+     "theoretical"
+    ],
+    [
+     "1",
+     "DC Voltage & current Measurement",
+     "practical"
+    ],
+    [
+     "2",
+     "Using an Ohmmeter & Resistor Characteristics",
+     "practical"
+    ],
+    [
+     "3",
+     "Ohm’s Law",
+     "practical"
+    ],
+    [
+     "4",
+     "Power in DC Circuit",
+     "practical"
+    ],
+    [
+     "5",
+     "Series Circuits",
+     "practical"
+    ],
+    [
+     "6",
+     "Parallel Circuits",
+     "practical"
+    ],
+    [
+     "7",
+     "Combined Series-Parallel Circuits",
+     "practical"
+    ],
+    [
+     "8",
+     "Kirchhoff’s voltage Law",
+     "practical"
+    ],
+    [
+     "9",
+     "Kirchoff’s current Law",
+     "practical"
+    ],
+    [
+     "10",
+     "Superposition Theorem",
+     "practical"
+    ],
+    [
+     "11",
+     "Thevenin’s Theorems",
+     "practical"
+    ],
+    [
+     "12",
+     "Norton’s Theorems",
+     "practical"
+    ],
+    [
+     "13",
+     "Maximum Power Transfer Theorem",
+     "practical"
+    ],
+    [
+     "14",
+     "The Node Voltage Method",
+     "practical"
+    ],
+    [
+     "15",
+     "The Mesh Current Method",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "مبادئ الأنظمة المنطقية",
+   "nameEn": "Principles of Logic Systems",
+   "code": "AIE 105",
+   "ects": "6",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/03/AIE-105-Principles-of-Logic-Systems.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "Introduction to digital quantities and numbering systems",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Binary and decimal numbers",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Octal and hexadecimal numbers",
+     "theoretical"
+    ],
+    [
+     "4-5",
+     "Conversions between Numbering Systems",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Arithmetic operations with different number systems, complements of number systems",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Binary codes, BCD codes, Ex-3 code, and gray code.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Logic Gates and its applications",
+     "theoretical"
+    ],
+    [
+     "9-10",
+     "Boolean Algebra and Logic Simplification",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Simplification with karnaugh Map",
+     "theoretical"
+    ],
+    [
+     "12-13",
+     "The karnaugh Map (two, Three, Four and Five- Variable Kamaugh Maps)",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Introduction to Combinational Logic circuit and circuit analysis",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Functions of Combinational Logic",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "أساسيات خوارزميات الذكاء الاصطناعي",
+   "nameEn": "Fundamentals of AI Algorithms",
+   "code": "AIE 106",
+   "ects": "6",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/03/AIE-106-Fundamentals-of-AI-Algorithms.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "Introduction to Artificial Intelligence, foundations of AI, the historical evolution of AI, and AI classification",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Intelligent Agents; types of agents, intelligent agents, and agent environment",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Problem-solving using search algorithms",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Problem-solving using Uninformed (Blind) search including; Breadth-first Search and Depth-first Search",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Problem-solving using Uninformed (Blind) search including; Depth-limited Search",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Problem-solving using Informed search (Heuristic search) using; Best first search, A* search, and Greedy search",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Problem-solving using Informed search (Heuristic search) using; Graph Search",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Machine Learning: Supervised machine learning including; Decision tree and KNN",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Unsupervised machine learning, including; K-means clustering",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Classification clustering",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Regression and decomposition",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Advanced AI; Fuzzy systems, Natural language processing, Artificial vision, and Robotics",
+     "theoretical"
+    ],
+    [
+     "16",
+     "AI and Societal/ethical concerns",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "الرسم الهندسي",
+   "nameEn": "Engineering Drawing",
+   "code": "AIE 107",
+   "ects": "4",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/AIE-107-Engineering-Drawing.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "The use of CAD in engineering drawing",
+     "theoretical"
+    ],
+    [
+     "2",
+     "description of menu Bar and toolbars",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Line, point",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Rectangle",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Circle",
+     "theoretical"
+    ],
+    [
+     "6",
+     "drawing Ellipse",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Arc, ---------- etc.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "editing commands",
+     "theoretical"
+    ],
+    [
+     "9",
+     "copy, cut",
+     "theoretical"
+    ],
+    [
+     "10",
+     "paste, erase",
+     "theoretical"
+    ],
+    [
+     "11",
+     "move",
+     "theoretical"
+    ],
+    [
+     "12",
+     "selecting objects",
+     "theoretical"
+    ],
+    [
+     "13",
+     "selecting objects",
+     "theoretical"
+    ],
+    [
+     "14",
+     "CAD Electrical selecting objects",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Mechanical/ Special features The use of various layers selecting objects",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "برمجة الحاسوب",
+   "nameEn": "Computer Programming",
+   "code": "AIE 102",
+   "ects": "6",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/03/AIE-102-Computer-Programming.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "Review of programming fundamentals",
+     "theoretical"
+    ],
+    [
+     "2",
+     "User-Defined Functions",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Void Functions ,Parameters",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Enumeration Type, Functions and Enumeration Types",
+     "theoretical"
+    ],
+    [
+     "5",
+     "String Type, Additional string Operations",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Arrays and strings One-Dimensional Array ,Indexing",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Array Searching , c-Strings",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Parallel Arrays ,Multidimensional Arrays",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Records (Structs) Accessing struct Members , I/O structs",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Arrays vs Structs",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Pointers, Classes Pointer data types , Address of Operator (&) ,Pointer Variables",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Dynamic Arrays",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Recursion Direct Recursion , Indirect Recursion ,Recursion vs Iteration",
+     "theoretical"
+    ],
+    [
+     "14",
+     "File Input",
+     "theoretical"
+    ],
+    [
+     "15",
+     "File Output",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Review of programming fundamentals",
+     "practical"
+    ],
+    [
+     "3",
+     "Math library and system library built-in functions, Mathematical functions , How can I find out what library a function is in?",
+     "practical"
+    ],
+    [
+     "4",
+     "Learn how to create and manipulate your own simple data type called the enumeration type",
+     "practical"
+    ],
+    [
+     "5",
+     "Explore the string data type and learn how to use the various string functions to manipulate strings",
+     "practical"
+    ],
+    [
+     "6",
+     "Arrays Declaration ,Array elements and indexing , Assigning values to array elements",
+     "practical"
+    ],
+    [
+     "7",
+     "Passing arrays to functions , Character arrays",
+     "practical"
+    ],
+    [
+     "8",
+     "Multi-dimensional arrays",
+     "practical"
+    ],
+    [
+     "9",
+     "Learn about records (structs), Examine various operations on a struct",
+     "practical"
+    ],
+    [
+     "10",
+     "Explore ways to manipulate data using a struct, Learn about the relationship between a struct and functions, Discover how arrays are used in a struct, Learn how to create an array of struct items",
+     "practical"
+    ],
+    [
+     "11",
+     "Learn about the pointer data type and pointer variables , Explore how to declare and manipulate pointer variables , Learn about the address of operator and the dereferencing operator, Discover dynamic arrays,",
+     "practical"
+    ],
+    [
+     "12",
+     "Discover the peculiarities of classes with pointer member variables Examine the relationship between the address of operator and classes",
+     "practical"
+    ],
+    [
+     "13",
+     "Learn about recursive definitions, Explore the base case and the general case of a recursive definition Learn about recursive functions",
+     "practical"
+    ],
+    [
+     "14",
+     "Reading files",
+     "practical"
+    ],
+    [
+     "15",
+     "writing to files",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الفيزياء الإلكترونية",
+   "nameEn": "Electronic Physics",
+   "code": "AIE 108",
+   "ects": "4",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/03/AIE-108-Electronic-Physics.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "Overview about Insulators, Conductors, Semiconductors",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Intrinsic and Extrinsic Semiconductors.",
+     "theoretical"
+    ],
+    [
+     "3",
+     "PN Junction; Forward and Reverse Biasing",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Physical Operation of Diodes (Diode Characteristics)",
+     "theoretical"
+    ],
+    [
+     "5",
+     "The DC Analysis of the Diode",
+     "theoretical"
+    ],
+    [
+     "6",
+     "The Small Signal Diode Model",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Other Diode types",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Half Wave Rectifiers",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Full Wave Rectifiers",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Clipping Circuits",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Clamping Circuits",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Operation and analysis of the AND & OR Logic Gates using Diodes",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Power Supply Construction",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Zener Diode Construction and Operation",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Zener Diodes Applications and Circuits",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "مهارات الحاسوب",
+   "nameEn": "Computer Skills",
+   "code": "AIE 109",
+   "ects": "4",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/03/AIE109-Computer-Skills.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "Overview of computers and their basic components and applications",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Introduction to windows operations system",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Operation System properties, Difference between OS,program ,software , application",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Network and internet (setting ,www, Email, search Engine)",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Microsoft Office Word: Editing a Document and Formatting Text and Paragraphs",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Microsoft Office Word: Adding Tables and Inserting Graphic Objects",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Microsoft Office Word: Controlling Page Appearance and Proofing a Document",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Microsoft Office Excel: Getting Started with Excel",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Microsoft Office Excel: Sorting, Selecting and Sub totaling data",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Microsoft Office Excel: Formulas and Functions",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Microsoft Office Excel: Worksheet Formatting and Presentation",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Microsoft Office Power Point: Getting Started with Power Point",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Microsoft Office Power Point: Developing a PowerPoint Presentation, Adding Graphical Elements to Your Presentation and Modifying Objects in Your Presentation",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Microsoft Office Power Point: Adding Graphical Elements, tables and charts to Your Presentation and Modifying Objects in Your Presentation",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Microsoft Office Power Point: Prepare to deliver your presentation",
+     "theoretical"
+    ],
+    [
+     "1",
+     "Overview of computers and their basic components and applications",
+     "practical"
+    ],
+    [
+     "2",
+     "Introduction to windows operations system",
+     "practical"
+    ],
+    [
+     "3",
+     "Operation System properties, Difference between OS,program ,software , application",
+     "practical"
+    ],
+    [
+     "4",
+     "Network and internet (setting ,www, Email, search Engine)",
+     "practical"
+    ],
+    [
+     "5",
+     "Microsoft Office Word: Editing a Document and Formatting Text and Paragraphs",
+     "practical"
+    ],
+    [
+     "6",
+     "Microsoft Office Word: Adding Tables and Inserting Graphic Objects",
+     "practical"
+    ],
+    [
+     "7",
+     "Microsoft Office Word: Controlling Page Appearance and Proofing a Document",
+     "practical"
+    ],
+    [
+     "8",
+     "Microsoft Office Excel: Getting Started with Excel",
+     "practical"
+    ],
+    [
+     "9",
+     "Microsoft Office Excel: Sorting, Selecting and Sub totaling data",
+     "practical"
+    ],
+    [
+     "10",
+     "Microsoft Office Excel: Formulas and Functions",
+     "practical"
+    ],
+    [
+     "11",
+     "Microsoft Office Excel: Worksheet Formatting and Presentation",
+     "practical"
+    ],
+    [
+     "12",
+     "Microsoft Office Power Point: Getting Started with Power Point",
+     "practical"
+    ],
+    [
+     "13",
+     "Microsoft Office Power Point: Developing a PowerPoint Presentation, Adding Graphical Elements to Your Presentation and Modifying Objects in Your Presentation",
+     "practical"
+    ],
+    [
+     "14",
+     "Microsoft Office Power Point: Adding Graphical Elements, tables and charts to Your Presentation and Modifying Objects in Your Presentation",
+     "practical"
+    ],
+    [
+     "15",
+     "Microsoft Office Power Point: Prepare to deliver your presentation",
+     "practical"
+    ]
+   ]
+  },
+  {
+   "name": "الرياضيات 1",
+   "nameEn": "Mathematics I",
+   "code": "E 101",
+   "ects": "6",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/E-101-Mathematics-I-1.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "Cartesian coordinates, slope of lines, angle of inclination, functions, types of functions, graph of the functions, domain and range ,identifying functions, Circles and parabolas",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Introduction to vectors",
+     "theoretical"
+    ],
+    [
+     "3",
+     "•Preliminaries Sum, differences, products and quotients of Composite functions, shifting a graph of a function, scaling and reflecting a graph of a function, Absolute value",
+     "theoretical"
+    ],
+    [
+     "4",
+     "•Review of trigonometric function graph of trigonometric function, range and domain, identities",
+     "theoretical"
+    ],
+    [
+     "5",
+     "•Limits and Continuity Properties, limits involving infinity, continuity",
+     "theoretical"
+    ],
+    [
+     "6",
+     "•Transcendental functions Inverse function, graph of inverse function, Logarithmic and exponential functions, trigonometric functions , inverse trigonometric functions, hyperbolic functions, inverse hyperbolic functions",
+     "theoretical"
+    ],
+    [
+     "7",
+     "•Derivatives Definition, rules of derivative, slopes , tangent lines, chain rule, derivative of trigonometric functions, Implicit differentiation, L hospital’s rule",
+     "theoretical"
+    ],
+    [
+     "8",
+     "derivative of inverse trigonometric functions, derivative of exponential and logarithmic functions",
+     "theoretical"
+    ],
+    [
+     "9",
+     "•Applications of derivatives Speed and acceleration, Relative maximum and relative minimum",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Curve sketching with 1st and 2nd derivative",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Linearization",
+     "theoretical"
+    ],
+    [
+     "12",
+     "rate of change problems",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Mean value theorem -Initial value problem",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Complex numbers: Basic definitions. The geometric representations of the complex numbers, argand diagram",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Basic operations with complex numbers, Euler's Formula",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "الرياضيات 2",
+   "nameEn": "Mathematics II",
+   "code": "E 102",
+   "ects": "5",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2026/03/E-102-Mathematics-II.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "Integration: Definition, antiderivative, definite and indefinite integral",
+     "theoretical"
+    ],
+    [
+     "2",
+     "Integration and transcendental functions: (trigonometric and inverse trigonometric functions, exponential and logarithmic functions)",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Integration and transcendental functions: Integration and transcendental functions (hyperbolic and inverse hyperbolic functions)",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Numerical integration Introduction, trapezoidal rule and Simpson’s rule",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Methods of integration Substitution method, integration by parts",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Methods of integration Trigonometric substitution method",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Methods of integration Integration by partial fraction method.",
+     "theoretical"
+    ],
+    [
+     "8",
+     "Application of definite integrals Areas under the curve, area between curves,",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Application of definite integrals Volume by revolution",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Application of definite integrals Length of curve in the plane, Area of surface of revolution",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Application of definite integrals Center of mass, moment of inertia",
+     "theoretical"
+    ],
+    [
+     "12",
+     "Application of definite integrals Area by polar coordinates",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Matrix Definition, matrix algebra",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Matrix Determinant of matrix, Grammar’s rule",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Matrix Inverse of matrix, Gauss Elimination Method",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "اللغة الإنكليزية 1",
+   "nameEn": "English Language I",
+   "code": "UD11",
+   "ects": "2",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/UD11-English-Language-I.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "GRAMMAR, READING , MAIN COURSE SPEAKING, LISTENING ,VOCABULARY am/is/are my/your This is… Introduction dialogues, Everyday English dialogues Introductions, Good morning! Practicing introduction dialogues. People meet each other and introduce someone else. How are you? What’s this in English? Numbers 1-10 and plurals.",
+     "theoretical"
+    ],
+    [
+     "2",
+     "He/she/they His/her. Questions Where are they from?, Two people are on holiday in New York. Students ask and answer questions about where people are from. Countries, Numbers 10-20 A set of cities and countries: Brazil, Spain… Adjectives: awful, really good, fantastic, beautiful Nouns: centre, hospital, building, park",
+     "theoretical"
+    ],
+    [
+     "3",
+     "Verb to be is recycled and extended to include negative and question forms. We’re in Las Vegas! Roleplay: in a band. An interview with the band Metro 5. Jobs: a nurse, a doctor.. Personal information: surname, first name, address, married … Social expressions: I’m sorry, thanks, please…",
+     "theoretical"
+    ],
+    [
+     "4",
+     "Possessive adjectives. Possessive ‘s. Has/ have Adjective + noun Irregular Plurals Paddy McNab and his family, My best friend. The alphabet, On the phone, Saying email addresses. Who are they? Listen and identify the people. The family: mother, son.. Describing a friend: very beautiful, really funny…",
+     "theoretical"
+    ],
+    [
+     "5",
+     "Present Simple: I/you/we/they a/an Adjective + noun Colin Brodie from Dundee. Role play: At a party. Where is Colin? Who is he with? At a party: Flavia and Terry are at a party in London. The lexical set of sports/food/drinks. Languages and nationalities.",
+     "theoretical"
+    ],
+    [
+     "6",
+     "Present Simple: He/she Question and negatives Adverbs of frequency Prepositions of time Lois Maddox Talking about daily routines, Asking and answering questions about daily routines, Lifestyle questionnaire Listening a phone conversation between Lois and Elliot. Days of the week. The time. Words that go together: watch TV, get up early…",
+     "theoretical"
+    ],
+    [
+     "7",
+     "Question words Subject pronouns Object pronouns Possessive pronouns This and that A postcard from San Francisco, A holiday postcard. Describing lifestyles, preferences and places, Roleplay: conversations in town. Listening the requests with Can I……..? Adjectives: lovely, terrible, comfortable, friendly… Opposite adjectives: new/old, big/small Places: chemist, post office",
+     "theoretical"
+    ],
+    [
+     "8",
+     "There is /are Prepositions: in, on, under, next to Vancouver-the best city in the world, What to do and where to go. Talking and asking about rooms and furniture, Giving directions. My home town, Steve talks about living in Vancouver. Rooms and furniture: living room, bedroom … In and out of town: beach, mountain, sailing,…",
+     "theoretical"
+    ],
+    [
+     "9",
+     "Was/were born Past simple: irregular verbs It’s a Jackson Pollock. Telling a story from pictures, Saying the dates in English. Magalie Dromand, Magalie dromand talks about her family. Saying",
+     "theoretical"
+    ],
+    [
+     "10",
+     "Past simple: regular and irregular Questions Negatives Ago Dialogues with simple past. Did you have a good weekend? Asking about holidays, A questionnaire, My last holiday, Roleplay: asking and giving directions. Angie and Rick are at work, Jack and Millie’s holiday. Weekend activities: go to the cinema, have a meal… Time expressions: on Monday, last night… Sports and leisure: tennis, skiing, windsurfing… Play or go: play tennis, go skiing… Seasons: winter, summer…",
+     "theoretical"
+    ],
+    [
+     "11",
+     "Can / can’t, Adverbs, Adjective + noun Requests and offers The Internet, What can you do on the internet? Talking about what you can do, Talking about everyday problems, Five people talk about what they do on the internet. Verbs: draw, run, drive… Verb+noun: Listen to the radio, chat to friends Adjective+noun: fast car, busy city, dangerous sport Opposite adjectives: dangerous/ safe, old/modern, old/young.",
+     "theoretical"
+    ],
+    [
+     "12",
+     "I’d like, You are what you eat, Discussion-what is a good diet? Conversation with Adam, Shopping: bread, milk, fruit, Please and thank you Some /any, Like and would like People from different parts of the world describe what they eat. Roleplay: Ordering a meal. Birthday wishes, What people want on their birthday. stamps, cheese, ham… Food: cereal, salad, pasta, fish… In a restaurant: menu, starter, desert, soup, salmon",
+     "theoretical"
+    ],
+    [
+     "13",
+     "Present continuous, Present simple and present continuous. This week is different, Colin, a millionaire, gives money to homeless teenagers What’s the matter? Why don’t you ….? What is Nigel wearing? Nigel is on holiday, What’s the matter. Colours: blue, red, green… Clothes: jacket, trousers, shoes and socks… Opposite verbs: buy/sell, love/hate, open/close…",
+     "theoretical"
+    ],
+    [
+     "14",
+     "Future plans, Revision: question words, tenses. Seven countries in seven days, Life’s big events: three people talk about their family, education, work and ambitions. A mini autobiography. Eddie is talking to a friend about his holiday plans, social expressions Transport: travel by bus, coach, motorbike, plane… Revision",
+     "theoretical"
+    ],
+    [
+     "15",
+     "Irregular verbs, phonetic symbols, consonants and vowels.",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "اللغة العربية 1",
+   "nameEn": "Arabic Language I",
+   "code": "UD12",
+   "ects": "2",
+   "stage": "1",
+   "semester": "2",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/UD12-Arabic-Language-I.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "توضيح أهمية اللغة العربية وفوائدها بالنسبة للطالب الجامعي، تفسير وتحليل أول عشر آيات من سورة الكهف مع بيان فضل السورة وسبب تسميتها وأهم الأوجه البلاغية والنحوية",
+     "theoretical"
+    ],
+    [
+     "2",
+     "تفسير وتحليل ثلاث آيات من سورة الحجرات مع بيان فضل السورة وسبب تسميتها وأهم الأوجه البلاغية والنحوية",
+     "theoretical"
+    ],
+    [
+     "3",
+     "الأدب، تحليل ثلاثة عشر سطرًا من قصيدة سفر أيوب في الشعر الحر للشاعر العراقي بدر شاكر السياب مع حياة الشاعر وأهم الأوجه البلاغية والنحوية في القصيدة",
+     "theoretical"
+    ],
+    [
+     "4",
+     "الأدب، تحليل ثمانية أبيات في الحماس للشاعر أبي الطيب المتنبي مع حياة الشاعر وأهم الأوجه البلاغية والنحوية في القصيدة",
+     "theoretical"
+    ],
+    [
+     "5",
+     "قواعد اللغة العربية وأهميتها، معرفة أقسام الكلام (الاسم والفعل والحرف) وأهم علاماتها",
+     "theoretical"
+    ],
+    [
+     "6",
+     "قواعد اللغة العربية: النكرة والمعرفة، أنواع المعارف (العلم)، اسم العلم والاسم المركب مع الأمثلة",
+     "theoretical"
+    ],
+    [
+     "7",
+     "قواعد اللغة العربية: الضمائر (ضمائر الرفع والنصب والجر) مع الأمثلة",
+     "theoretical"
+    ],
+    [
+     "8",
+     "تفسير وتحليل سورة الأعلى مع بيان فضل السورة وسبب تسميتها وأهم الأوجه البلاغية والنحوية",
+     "theoretical"
+    ],
+    [
+     "9",
+     "الأدب، تحليل ثمانية أبيات من قصيدة (كن بلسمًا) للشاعر إيليا أبي ماضي مع حياة الشاعر وأهم الحالات الإعرابية والبلاغية",
+     "theoretical"
+    ],
+    [
+     "10",
+     "قواعد اللغة العربية: أسماء الإشارة مع الأمثلة وحالات الإعراب، المعرف بالإضافة مع الأمثلة وحالات الإعراب",
+     "theoretical"
+    ],
+    [
+     "11",
+     "قواعد اللغة العربية: الحال وصاحبها وأنواع الحال مع الأمثلة وحالات الإعراب",
+     "theoretical"
+    ],
+    [
+     "12",
+     "الإملاء في اللغة العربية: علامات الترقيم وأهميتها",
+     "theoretical"
+    ],
+    [
+     "13",
+     "قواعد اللغة العربية: العدد وتمييزه وأقسام العدد مع الأمثلة وحالات الإعراب",
+     "theoretical"
+    ],
+    [
+     "14",
+     "الإملاء في اللغة العربية: أحكام الهمزة (همزة الوصل، همزة القطع، كتابة الهمزة في وسط الكلمة)",
+     "theoretical"
+    ],
+    [
+     "15",
+     "الإملاء في اللغة العربية: أحكام كتابة التاء المربوطة والمفتوحة والألف الممدودة والمقصورة",
+     "theoretical"
+    ]
+   ]
+  },
+  {
+   "name": "حقوق الإنسان والديمقراطية",
+   "nameEn": "Human Rights and Democracy",
+   "code": "UD14",
+   "ects": "2",
+   "stage": "1",
+   "semester": "1",
+   "source": "https://ceait.uodiyala.edu.iq/wp-content/uploads/2025/12/UD14-Human_Rights_and_Democracy.pdf",
+   "page": "",
+   "weeks": [
+    [
+     "1",
+     "محاضرة تعريفية عن المادة وأهميتها",
+     "theoretical"
+    ],
+    [
+     "2",
+     "تعريف الحق والإنسان وحقوق الإنسان وأهمية حقوق الإنسان، حقوق الإنسان في الدين الإسلامي والحضارات القديمة",
+     "theoretical"
+    ],
+    [
+     "3",
+     "مصادر حقوق الإنسان الدولية والإقليمية والمحلية",
+     "theoretical"
+    ],
+    [
+     "4",
+     "ضمانات حقوق الإنسان الدستورية والقانونية وضمانات حقوق الإنسان على الصعيد الدولي",
+     "theoretical"
+    ],
+    [
+     "5",
+     "ضمانات حقوق الإنسان في الإسلام",
+     "theoretical"
+    ],
+    [
+     "6",
+     "دور المنظمات الإقليمية في حماية حقوق الإنسان",
+     "theoretical"
+    ],
+    [
+     "7",
+     "خصائص حقوق الإنسان وتعريف الحريات العامة وأنواعها والمقارنة بينها وبين الحقوق، القانون الدولي لحقوق الإنسان والقانون الدولي الإنساني ومنظمة الصليب الأحمر",
+     "theoretical"
+    ],
+    [
+     "8",
+     "مستقبل حقوق الإنسان وسبل تطويرها",
+     "theoretical"
+    ],
+    [
+     "9",
+     "العولمة وحقوق الإنسان",
+     "theoretical"
+    ],
+    [
+     "10",
+     "تعريف الديمقراطية وتطورها التاريخي ومبادئها، الديمقراطية بين العالمية والخصوصية، أشكال الديمقراطية: الديمقراطية المباشرة",
+     "theoretical"
+    ],
+    [
+     "11",
+     "الديمقراطية شبه المباشرة والديمقراطية التمثيلية، أركان النظام التمثيلي، أشكال النظام التمثيلي",
+     "theoretical"
+    ],
+    [
+     "12",
+     "المجلس النيابي وأنواعه، الانتخاب وشروطه، هيئة الناخبين",
+     "theoretical"
+    ],
+    [
+     "13",
+     "تنظيم عملية الانتخاب، تحديد الدوائر الانتخابية، القوائم الانتخابية، المرشحون، الحملة الانتخابية، التصويت",
+     "theoretical"
+    ],
+    [
+     "14",
+     "نظم الانتخابات",
+     "theoretical"
+    ],
+    [
+     "15",
+     "علاقة الديمقراطية بحقوق الإنسان وكيفية التأثير والتأثر فيما بينها",
+     "theoretical"
+    ]
+   ]
+  }
+ ],
+ "retrieved": "2026-12-27"
+}

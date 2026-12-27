@@ -222,6 +222,36 @@
    ]
   },
   {
+   "id": "c07c9765c7",
+   "alias": [
+    "bf7dd0ce56"
+   ],
+   "university": "جامعة بغداد",
+   "college": "كلية الذكاء الاصطناعي",
+   "department": "التطبيقات الهندسية",
+   "year": "2025-2026",
+   "courses": 12,
+   "weeks": 222,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 157,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 6
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 6
+    }
+   ]
+  },
+  {
    "id": "f19e3fdcca",
    "alias": [
     "d32e3d06d4"
@@ -2183,6 +2213,46 @@
    ]
   },
   {
+   "id": "26c1c63db9",
+   "alias": [
+    "141eb437a8"
+   ],
+   "university": "جامعة ديالى",
+   "college": "كلية هندسة تكنولوجيا الذكاء الاصطناعي",
+   "department": "هندسة الأمن السيبراني",
+   "year": "2025-2026",
+   "courses": 27,
+   "weeks": 563,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 396,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 7
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 7
+    },
+    {
+     "stage": "2",
+     "semester": "3",
+     "courses": 7
+    },
+    {
+     "stage": "2",
+     "semester": "4",
+     "courses": 6
+    }
+   ]
+  },
+  {
    "id": "87a8e68259",
    "alias": [
     "afa25741be"
@@ -2239,6 +2309,66 @@
      "stage": "4",
      "semester": "8",
      "courses": 3
+    }
+   ]
+  },
+  {
+   "id": "27d483dc19",
+   "alias": [
+    "2fa64093e2"
+   ],
+   "university": "جامعة ديالى",
+   "college": "كلية هندسة تكنولوجيا الذكاء الاصطناعي",
+   "department": "هندسة الذكاء الاصطناعي",
+   "year": "2025-2026",
+   "courses": 13,
+   "weeks": 249,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 190,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 8
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 5
+    }
+   ]
+  },
+  {
+   "id": "2a8ab41ae4",
+   "alias": [
+    "f63f465f41"
+   ],
+   "university": "الجامعة العراقية",
+   "college": "كلية الهندسة",
+   "department": "هندسة الذكاء الاصطناعي والإنسان الآلي",
+   "year": "2025-2026",
+   "courses": 14,
+   "weeks": 245,
+   "lessons": 0,
+   "explained": 0,
+   "slots": 193,
+   "systems": [
+    "bologna"
+   ],
+   "periods": [
+    {
+     "stage": "1",
+     "semester": "1",
+     "courses": 7
+    },
+    {
+     "stage": "1",
+     "semester": "2",
+     "courses": 7
     }
    ]
   },

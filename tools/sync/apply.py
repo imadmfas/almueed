@@ -142,7 +142,7 @@ def build_stats(syl, meta, rows):
         "missing": {"institutions_without_curriculum_evidence": prog.get("institutions_without_curriculum_evidence"),
                     "known_programmes_without_complete_curriculum": prog.get("known_programmes_without_complete_curriculum"),
                     "fully_verified_curricula": prog.get("fully_verified_curricula"), "partially_verified_curricula": prog.get("partially_verified_curricula")},
-        "coverage_note": "تغطية جزئية: الأرقام تشمل الصفوف المعتمدة لدى المجمِّع الوطني فقط، ولا تعني اكتمال مناهج البرامج.",
+        "coverage_note": "تغطية جزئية: الأرقام تشمل المفردات المأخوذة من وثائق رسمية منشورة وحدها، ولا تعني اكتمال مناهج البرامج.",
     }
 
 
@@ -234,7 +234,8 @@ def apply(src_dir, kind="import", preview=False):
     subprocess.run([sys.executable, "tools/build_passages.py"], cwd=ROOT, check=True, capture_output=True)
     subprocess.run([sys.executable, "tools/audit_content.py"], cwd=ROOT, check=True, capture_output=True)
     subprocess.run([sys.executable, "tools/build_catalog.py"], cwd=ROOT, check=True, capture_output=True)
-    stats = build_stats(SYL, meta, rows)
+    from manual_rows import manual_rows
+    stats = build_stats(SYL, meta, rows + manual_rows(rows))
     (SYL / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf8")
     H["imports"].append(report)
     keep = sorted(SNAPS.iterdir(), key=lambda p: p.name)

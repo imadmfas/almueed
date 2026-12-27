@@ -1,0 +1,1734 @@
+{
+"id": "c07c9765c7",
+"alias": [
+"bf7dd0ce56"
+],
+"university": "جامعة بغداد",
+"college": "كلية الذكاء الاصطناعي",
+"department": "التطبيقات الهندسية",
+"year": "2025-2026",
+"courses": [
+{
+"name": "التفاضل والتكامل",
+"nameEn": "Calculus",
+"code": "AIC1102",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "662a585d-d3cb-5203-8159-2859dc269a0b",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "2",
+"weeks": [
+{
+"w": "1",
+"t": "Fundamental Number Theory and Inequalities Overview of the properties of real numbers and principles of inequalities.",
+"k": "theoretical",
+"id": "6e91e77174f8",
+"x": "38052e419793"
+},
+{
+"w": "2",
+"t": "Intervals and Absolute Values Study of interval notation and absolute values, as well as strategies for solving inequality problems.",
+"k": "theoretical",
+"id": "62e0eb7bb1e6",
+"x": "901895f101c5"
+},
+{
+"w": "3",
+"t": "Coordinate Geometry and Inclination Application of the Cartesian coordinate system and concepts of angle inclination in geometry.",
+"k": "theoretical",
+"id": "4552ea2b64ff",
+"x": "a85eb4ba016d"
+},
+{
+"w": "4",
+"t": "Functions Definition, classification, and operations involving functions, including their domain and range.",
+"k": "theoretical",
+"id": "fdc0e38c74c6",
+"x": "0d371c512ac1"
+},
+{
+"w": "5",
+"t": "Properties of Limits Examination of limits, basic limit laws, and their applications.",
+"k": "theoretical",
+"id": "5000fdd04653",
+"x": "7f1442d9983e"
+},
+{
+"w": "6",
+"t": "Continuity Analysis of function continuity and criteria for assessing it.",
+"k": "theoretical",
+"id": "f4ca28e7d729",
+"x": "ab99dda3717b"
+},
+{
+"w": "8",
+"t": "Trigonometric Functions Overview of trigonometric functions, their identities, and applications.",
+"k": "theoretical",
+"id": "386b3a9536dc",
+"x": "57d67d075d60"
+},
+{
+"w": "9",
+"t": "Derivative Rules Review differentiation rules for polynomials, exponential, and logarithmic functions.",
+"k": "theoretical",
+"id": "bc376b129e0a",
+"x": "dedd106f11d3"
+},
+{
+"w": "10",
+"t": "Trigonometric Derivatives Exploration of differentiation rules for trigonometric functions and their inverses.",
+"k": "theoretical",
+"id": "94471c016bd5",
+"x": "b79f71c77213"
+},
+{
+"w": "11",
+"t": "Applications of Derivatives Introduction to L'Hôpital's Rule, understanding increasing and decreasing functions, and concavity.",
+"k": "theoretical",
+"id": "efb71ec50e58",
+"x": "de07c844c526"
+},
+{
+"w": "12",
+"t": "Extreme Value and Mean Value Theorems Discussion of essential calculus theorems related to real-world optimization.",
+"k": "theoretical",
+"id": "f0f7c100998f",
+"x": "929ad527bb44"
+},
+{
+"w": "13",
+"t": "Integration Overview of fundamental principles and techniques of integration.",
+"k": "theoretical",
+"id": "e0b2b88ea216",
+"x": "ee5265e11bdc"
+},
+{
+"w": "14",
+"t": "The First Fundamental Theorem of Calculus An explanation of the relationship between integrals and derivatives is illustrated with examples.",
+"k": "theoretical",
+"id": "df3b3b41037d",
+"x": "644adebe9b04"
+},
+{
+"w": "15",
+"t": "Review Comprehensive review of all topics in preparation for the end-of-term assessment.",
+"k": "theoretical",
+"id": "a3ef0583de0d",
+"x": "c727a84ef006"
+}
+]
+},
+{
+"name": "التفكير النقدي",
+"nameEn": "Critical Thinking",
+"code": "AIC1103",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "c634c2fe-2c7b-5068-a9b7-f28060241860",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "14",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Critical Thinking Introduction and motivation Definitions and origins Mental and behavioral traits Common cognitive biases Reading, argument, and evidence Real-world analysis Reading: - Critical Thinking Skills: Effective Analysis, Argument and Reflection , by: Stella Cottrell - @ 2024 , 4th ed..",
+"k": "theoretical",
+"id": "0303eff038c4",
+"x": "e69897ef8b36"
+},
+{
+"w": "1",
+"t": "Introduction to Critical Thinking - Practical Application - Cognitive Bias Identification Exercise: Students analyze real-world examples (news articles, advertisements) to identify cognitive biases such as confirmation bias, anchoring bias, and availability heuristic - Argument vs. Non-Argument Classification: Interactive exercises where students distinguish between arguments and mere assertions - Group Discussion: Analyzing case studies demonstrating the importance of critical thinking in everyday decision-making - Self-Assessment Tool: Students complete a critical thinking skills inventory to identify their baseline strengths and areas for development",
+"k": "practical",
+"id": "81b8cc561b9f",
+"x": "2900a9d7fa2b"
+},
+{
+"w": "2",
+"t": "Rules for Constructing Logical Arguments General Rules for Good Arguments Examples and Statistics Arguing by Analogy From Short Argument to Full Essay Reading: - Weston, A Rulebook for Arguments, Chapters 1–3.",
+"k": "theoretical",
+"id": "633ef24e192a",
+"x": "59359bf9d96d"
+},
+{
+"w": "2",
+"t": "Constructing and Analyzing Arguments - Argument Mapping Workshop: Students practice creating visual argument maps (premise-conclusion diagrams) for complex arguments from various sources - Examples and Statistics Analysis: Evaluating the strength and relevance of examples",
+"k": "practical",
+"id": "81f0a983eb17",
+"x": "34541546b180"
+},
+{
+"w": "3",
+"t": "Logic and Fundamentals of Reasoning Reasoning Inference Comparison of Reasoning and Inference Types of Inference Deductive and Inductive Logic Structure of Logical Arguments Common Logical Fallacies Reading: - Critical Thinking in the Age of Artificial Intelligence, Chapter 1&2",
+"k": "theoretical",
+"id": "bfff5963d053",
+"x": "9ecefd7c36ad"
+},
+{
+"w": "3",
+"t": "Logic Fundamentals - Hands-on Practice - Deductive Reasoning Exercises: Solving syllogisms and identifying valid/invalid argument forms (Modus Ponens, Modus Tollens, etc.) - Inductive Reasoning Practice: Analyzing patterns and making probabilistic inferences from data sets - Logical Fallacy Hunt: Students examine opinion pieces, political speeches, or social media posts to identify and categorize common logical fallacies (ad hominem, straw man, false dilemma, slippery slope, etc.) - Truth Tables Construction: Practicing formal logic through truth table exercises for basic logical operators - Case Study Analysis: Evaluating the logical structure of arguments in AI-related ethical debates",
+"k": "practical",
+"id": "062640d540e1",
+"x": "433493f1d1cf"
+},
+{
+"w": "4",
+"t": "Analyzing and Evaluating Arguments Argument Analysis Evaluation Criteria Evaluating Information Sources Applications in AI Advanced Skills and Practical Tips Real-World Case Studies Reading: - Critical Thinking: Tools for Taking Charge of Your Professional and Personal Life",
+"k": "theoretical",
+"id": "b343891f494c",
+"x": "49dc6c10c16a"
+},
+{
+"w": "4",
+"t": "Evaluating Arguments and Sources - Source Credibility Assessment: Students evaluate multiple online sources on the same topic using CRAAP test (Currency, Relevance, Authority, Accuracy, Purpose) - Fact-Checking Exercise: Using fact-checking tools and techniques to verify claims from news articles and social media - AI-Generated Content Analysis: Identifying potential biases, inaccuracies, or limitations in AI-generated text - Comparative Analysis: Students compare treatment of the same topic across different media outlets to identify bias and perspective - Group Presentation Preparation: Begin working on critical analysis projects",
+"k": "practical",
+"id": "d930c5d6c958",
+"x": "6333033377db"
+},
+{
+"w": "5",
+"t": "Cognitive and Data Biases Cognitive biases: confirmation bias, anchoring. Data and algorithmic biases.",
+"k": "theoretical",
+"id": "a9626c18a0a3",
+"x": "fba0c1d5b286"
+},
+{
+"w": "5",
+"t": "Cognitive and Data Biases Workshop - Cognitive Bias Simulation Games: Interactive activities demonstrating confirmation bias, anchoring effect, and availability heuristic - Dataset Bias Detection: Students analyze real datasets to identify sampling bias, selection bias, and measurement bias - Algorithmic Bias Case Studies: Examining documented cases of algorithmic bias (facial recognition, hiring algorithms, credit scoring) - Debiasing Strategies Practice: Applying techniques to minimize cognitive biases in decision-making",
+"k": "practical",
+"id": "37eb4bd636d9",
+"x": "3a7b86fe6e12"
+},
+{
+"w": "6",
+"t": "Creative Thinking and Problem Solving Accuracy vs. Precision/Recall. Overfitting and Underfitting. Reading: Absolute Essentials of Creative Thinking and Problem Solving\" Tony Proctor",
+"k": "theoretical",
+"id": "1465c72daed5",
+"x": "5e5bb911330e"
+},
+{
+"w": "6",
+"t": "Creative Problem-Solving Workshop - Brainstorming Session: Using structured techniques (mind mapping, SCAMPER, six thinking hats) to generate creative solutions - Lateral Thinking Puzzles: Solving non-traditional problems requiring creative approaches - Overfitting/Underfitting Exercise: Analyzing machine learning model performance scenarios and determining appropriate model complexity - Precision vs. Recall Trade-offs: Practical exercises on balancing different performance metrics in AI systems - Innovation Challenge: Students apply creative thinking to propose solutions for real- world problems - Quiz 1 Review and Discussion",
+"k": "practical",
+"id": "1bec916a6a15",
+"x": "100b92dc3fe3"
+},
+{
+"w": "8",
+"t": "Statistical Thinking and Decision-Making Statistical thinking Principles Probability and Uncertainty Reading: Critical Thinking and Creative Analogies in Statistics, Science, and Technology Essential Skills for the AI Era",
+"k": "theoretical",
+"id": "d1bf62dc822e",
+"x": "53667e61a4c1"
+},
+{
+"w": "8",
+"t": "Statistical Thinking - Principles and Probability - Descriptive Statistics Exercise: Students analyze real datasets, calculating and interpreting measures of central tendency and variability - Probability Scenarios: Solving real-world probability problems (medical testing, risk assessment) - Bayesian Reasoning Practice: Applying Bayes' theorem to update beliefs based on new evidence - Uncertainty Quantification: Exercises on expressing and communicating uncertainty appropriately - Data Visualization Critique: Evaluating the effectiveness and potential misleading aspects of various data visualizations",
+"k": "practical",
+"id": "d19a22ec9312",
+"x": "78b7777cee58"
+},
+{
+"w": "9",
+"t": "Statistical Thinking and Decision-Making Correlation and Casual Data – Driven Decision Reading: Critical Thinking and Creative Analogies in Statistics, Science, and Technology Essential Skills for the AI Era",
+"k": "theoretical",
+"id": "114a4c049d0a",
+"x": "c9cd03ed176e"
+},
+{
+"w": "9",
+"t": "Correlation, Causation, and Data-Driven Decisions - Correlation Analysis: Using real datasets to calculate and interpret correlation coefficients - Causation vs. Correlation Exercises: Analyzing scenarios to distinguish between",
+"k": "practical",
+"id": "86791667a9d9",
+"x": "1b326bf280a0"
+},
+{
+"w": "10",
+"t": "Effective Communication The Logical Structure of Communication",
+"k": "theoretical",
+"id": "af54468cb1f1",
+"x": "15d322da1eea"
+},
+{
+"w": "10",
+"t": "Effective Communication - Logical Structure - Argument Structuring Workshop: Students practice organizing complex ideas into clear, logical presentations - Thesis Statement Development: Crafting strong, defensible thesis statements for argumentative essays - Counterargument Integration: Exercises on acknowledging and refuting opposing viewpoints effectively - Logical Flow Analysis: Students evaluate and improve the coherence and logical progression of sample texts - Presentation Skills Practice: Short individual presentations on course-related topics with peer feedback on logical structure",
+"k": "practical",
+"id": "d1846e974dbf",
+"x": "fcd7dab1757e"
+},
+{
+"w": "11",
+"t": "Effective Communication Psychological Barriers to Effective Communication Reading: Paul, R & ,.Elder, L. (2006 .)Critical Thinking: Tools for Taking Charge of Your Learning and Your Life(",
+"k": "theoretical",
+"id": "6474f361e6a2",
+"x": "e47f6094098e"
+},
+{
+"w": "11",
+"t": "Overcoming Communication Barriers - Active Listening Exercise: Paired activities focusing on understanding before responding - Assumption Identification: Students analyze their own and others' unstated assumptions in arguments - Emotional Reasoning Recognition: Identifying when emotions override logic in decision-making and communication - Framing Effects Demonstration: Interactive exercises showing how message framing influences interpretation - Difficult Conversations Role-Play: Practicing critical thinking in emotionally charged discussions - Reflective Writing: Students analyze a personal communication challenge through a critical thinking lens",
+"k": "practical",
+"id": "fbcf78662e8d",
+"x": "b88a0b8a2a82"
+},
+{
+"w": "12",
+"t": "Decisions Under Uncertainty Expected Utility. Value of Information. Reading: Decision Making Under Uncertainty: Theory and Application",
+"k": "theoretical",
+"id": "8e668df3a8da",
+"x": "248be85af045"
+},
+{
+"w": "12",
+"t": "Decision-Making Under Uncertainty - Expected Utility Calculations: Students solve decision problems using expected value and expected utility - Decision Trees Construction: Creating and analyzing decision trees for multi-stage decisions under uncertainty - Value of Information Analysis: Calculating how much it's worth to obtain additional",
+"k": "practical",
+"id": "6173348a4dc8",
+"x": "b16297050e0f"
+},
+{
+"w": "13",
+"t": "Model Interpretation (Explainable AI) Basic principles of model interpretation. Limits of interpretation. Reading: Interpretable Machine Learning** ـل Christoph Molnar",
+"k": "theoretical",
+"id": "996ec93f6a1b",
+"x": "9d8f98b0de57"
+},
+{
+"w": "13",
+"t": "Explainable AI and Model Interpretation - Black Box Model Exploration: Students interact with pre-trained machine learning models to understand their limitations in interpretability - Feature Importance Analysis: Using tools to identify which features most influence model predictions - LIME/SHAP Demonstrations: Hands-on practice with local interpretability methods - Ethical Implications Discussion: Case studies on consequences of using non- interpretable AI in high-stakes domains (healthcare, criminal justice) - Model Interpretation Presentation: Students present interpretations of a simple AI model's behavior - Project Report Guidelines and Workshop",
+"k": "practical",
+"id": "1f4a53235c93",
+"x": "3548b4047006"
+},
+{
+"w": "14",
+"t": "Ethics and Responsibility in AI Issues of privacy, transparency, and fairness. Principles of AI ethics. Reading: The Ethics of Artificial Intelligence",
+"k": "theoretical",
+"id": "9d8c1f392c7e",
+"x": "3c4ef7596cc3"
+},
+{
+"w": "14",
+"t": "AI Ethics - Privacy, Transparency, and Fairness - Ethical Dilemma Analysis: Students analyze real-world AI ethics case studies (facial recognition, autonomous vehicles, algorithmic hiring) - Privacy Impact Assessment: Evaluating privacy implications of AI systems and data collection practices - Fairness Metrics Workshop: Understanding and calculating different definitions of algorithmic fairness - Transparency Audit: Students assess the transparency and explainability of AI systems in real applications - Ethical Framework Application: Applying different ethical frameworks (consequentialism, deontology, virtue ethics) to AI scenarios - Debate Session: Structured debate on controversial AI ethics topics",
+"k": "practical",
+"id": "6883e5525750",
+"x": "3c4cda9dfa3e"
+},
+{
+"w": "15",
+"t": "Present final projects + critical discussion. Final assessment: Written report + presentation",
+"k": "practical",
+"id": "8e38e043e6a6",
+"x": "a2c7ab2f900c"
+}
+]
+},
+{
+"name": "الديمقراطية وحقوق الإنسان",
+"nameEn": "Democracy and Human Rights",
+"code": "UOB104",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "abb26b76-09b0-55b8-95e4-876457a56c4e",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "25",
+"weeks": [
+{
+"w": "1",
+"t": "معنى الحق لغة واصطلاحًا، معنى الحق في القانون والمواثيق الدولية، حقوق الإنسان والمواطنة",
+"k": "theoretical",
+"id": "5d3688864871",
+"x": "fb02809b4f8f"
+},
+{
+"w": "2",
+"t": "أنواع الحقوق: الحقوق المدنية، الحقوق السياسية، الحقوق الاقتصادية والاجتماعية والثقافية",
+"k": "theoretical",
+"id": "475453402353",
+"x": "104dcd9d9ed0"
+},
+{
+"w": "3",
+"t": "خصائص حقوق الإنسان، تطور حقوق الإنسان عبر المراحل التاريخية، حقوق الإنسان في مرحلة العصور القديمة",
+"k": "theoretical",
+"id": "d512cb932c84",
+"x": "2098245829c2"
+},
+{
+"w": "4",
+"t": "حقوق الإنسان في العصور الوسطى، حقوق الإنسان في العصر الحديث",
+"k": "theoretical",
+"id": "d5cfc07d0c33",
+"x": "f2daaaa67951"
+},
+{
+"w": "6",
+"t": "الآليات الوطنية والإجرائية لحقوق الإنسان",
+"k": "theoretical",
+"id": "6a9ccc6d1c1f",
+"x": "b599cf4d1b6a"
+},
+{
+"w": "8",
+"t": "مفهوم الشرعة الدولية لحقوق الإنسان، الإعلان العالمي لحقوق الإنسان والقيمة القانونية له، العهد الدولي للحقوق المدنية والسياسية 1966 والعهد الدولي الخاص بالحقوق الاقتصادية والاجتماعية والثقافية 1966",
+"k": "theoretical",
+"id": "47884ec9c0ec",
+"x": "e04e240d9e59"
+},
+{
+"w": "10",
+"t": "الحقوق الفئوية والخاصة، التمييز الإيجابي لصالح الفئات المستضعفة، حقوق المرأة والطفل في المواثيق الدولية",
+"k": "theoretical",
+"id": "cf211192eaf4",
+"x": "791a18e739a1"
+},
+{
+"w": "11",
+"t": "الحقوق الفئوية والخاصة، حقوق ذوي الإعاقة والأقليات والاتفاقية الدولية للقضاء على جميع أشكال التمييز العنصري",
+"k": "theoretical",
+"id": "1145ee82f042",
+"x": "12a8caa7e1e1"
+},
+{
+"w": "12",
+"t": "الديمقراطية: المفاهيم التاريخية لنشأة الديمقراطية، أسس الديمقراطية، الجذور التاريخية للديمقراطية",
+"k": "theoretical",
+"id": "447fcc749598",
+"x": "11ed1336ca8e"
+},
+{
+"w": "13",
+"t": "تطور الديمقراطية في العصر الحديث",
+"k": "theoretical",
+"id": "ad351dfc9ec7",
+"x": "aa4a6c2b4f7a"
+},
+{
+"w": "14",
+"t": "المتلازمات المؤسسية للديمقراطية: الدستور المكتوب، الانتخابات الدورية، التداول السلمي للسلطة، الفصل بين السلطات، المتلازمات المجتمعية والسياسية للديمقراطية",
+"k": "theoretical",
+"id": "a93c8d46ec3b",
+"x": "0bc23eb7cfbc"
+}
+]
+},
+{
+"name": "اللغة الإنكليزية 1",
+"nameEn": "English 1",
+"code": "UOB102",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "20572be6-dfbb-55e3-8604-3feaaa7140f1",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "8",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to verb to Be, Possessive, making plural nouns",
+"k": "theoretical",
+"id": "583e39ec9e5a",
+"x": "380ca2d886de"
+},
+{
+"w": "2",
+"t": "Present simple, Adverbs of frequency, adjectives, Question words,",
+"k": "theoretical",
+"id": "b1fad818287c",
+"x": "17d07f1f95c8"
+},
+{
+"w": "3",
+"t": "Pronouns, this/that, there, indefinite & definite articles, Expression of quantity",
+"k": "theoretical",
+"id": "083539f4706e",
+"x": "24bb38e77907"
+},
+{
+"w": "4",
+"t": "Was/ were, Past simple, irregular verbs, Prepositions",
+"k": "theoretical",
+"id": "48cf004fca88",
+"x": "1dbf3730eab2"
+},
+{
+"w": "6",
+"t": "Present continuous, Present simple and Present continuous, Future plans.",
+"k": "theoretical",
+"id": "8cd9b7ead6b2",
+"x": "f1a9b85502a5"
+},
+{
+"w": "8",
+"t": "Future, adverbs.",
+"k": "theoretical",
+"id": "c9b6266ac28d",
+"x": "d7dbaa0aa29c"
+},
+{
+"w": "10",
+"t": "Time clauses, Conditionals, Participles",
+"k": "theoretical",
+"id": "07497607bb9f",
+"x": "5641fd76e631"
+},
+{
+"w": "11",
+"t": "Present perfect continuous, verb Patterns, infinitives.",
+"k": "theoretical",
+"id": "059f7d0db634",
+"x": "b064d7829d94"
+},
+{
+"w": "12",
+"t": "Past perfect, Noun phrases, Reflexive pronouns",
+"k": "theoretical",
+"id": "10ffd1297806",
+"x": "6202877be2b6"
+},
+{
+"w": "13",
+"t": "Reported Speech, Relative clauses",
+"k": "theoretical",
+"id": "65c8b01dfc1e",
+"x": "31b241d4c741"
+}
+]
+},
+{
+"name": "تنظيم الحاسوب ومعماريته",
+"nameEn": "Computer Organization & Architecture",
+"code": "AIEA1101",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "ac0f9610-3f20-52da-a46a-3c7c2aefb2d8",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "38",
+"weeks": [
+{
+"w": "1",
+"t": "General Introduction & Review",
+"k": "theoretical",
+"id": "31264a1a006d",
+"x": "65ac5341267d"
+},
+{
+"w": "1",
+"t": "General Introduction of Emulator 8086",
+"k": "practical",
+"id": "844f074cc95d",
+"x": "1fccbe6c1a50"
+},
+{
+"w": "2",
+"t": "Data Representation",
+"k": "theoretical",
+"id": "875a048e0297",
+"x": "99c7b6568183"
+},
+{
+"w": "2",
+"t": "Numbering System",
+"k": "practical",
+"id": "5bf67cbfbb8c",
+"x": "07cbe6f3de37"
+},
+{
+"w": "3",
+"t": "Combinational and sequential circuit",
+"k": "theoretical",
+"id": "1d8fe095868e",
+"x": "032bedefeac8"
+},
+{
+"w": "3",
+"t": "assembly language (part1)",
+"k": "practical",
+"id": "d4aa6d5cec6c",
+"x": "2e524cd822ee"
+},
+{
+"w": "4",
+"t": "Main Memory Organization",
+"k": "theoretical",
+"id": "39ecf1c2466c",
+"x": "99e7b7d8160f"
+},
+{
+"w": "4",
+"t": "assembly language (part2)",
+"k": "practical",
+"id": "850732f6360e",
+"x": "6be8c7d27ee6"
+},
+{
+"w": "5",
+"t": "Hierarchical memory organization",
+"k": "theoretical",
+"id": "2e56f17687d6",
+"x": "e2d0dec7022a"
+},
+{
+"w": "5",
+"t": "assembly language (part3)",
+"k": "practical",
+"id": "f70cc094c725",
+"x": "6beac50d35ce"
+},
+{
+"w": "6",
+"t": "Memory expansions and Instruction formats",
+"k": "theoretical",
+"id": "a63effbc2da4",
+"x": "03ca56db581e"
+},
+{
+"w": "6",
+"t": "8086 interaction set1",
+"k": "practical",
+"id": "2bdfaeea6d93",
+"x": "cc1bf9a5b194"
+},
+{
+"w": "7",
+"t": "Central Processing Organization",
+"k": "theoretical",
+"id": "c97a98388ce4",
+"x": "03a7a9caf534"
+},
+{
+"w": "7",
+"t": "8086 interaction set2",
+"k": "practical",
+"id": "0ea784ec74e8",
+"x": "f9ed029d796a"
+},
+{
+"w": "9",
+"t": "Execute Of Complete Instruction",
+"k": "theoretical",
+"id": "af441f858422",
+"x": "cbdd0a162910"
+},
+{
+"w": "10",
+"t": "Performance of Computer",
+"k": "theoretical",
+"id": "54ab526556f5",
+"x": "af318ea23f8f"
+},
+{
+"w": "10",
+"t": "Variables",
+"k": "practical",
+"id": "452c23088258",
+"x": "750ad7c0e7c8"
+},
+{
+"w": "11",
+"t": "Pipelining processing",
+"k": "theoretical",
+"id": "52295abb96df",
+"x": "111e1a251cb3"
+},
+{
+"w": "11",
+"t": "Inside the CPU",
+"k": "practical",
+"id": "d6f08c898769",
+"x": "b898474f332d"
+},
+{
+"w": "12",
+"t": "Direct Memory Access",
+"k": "theoretical",
+"id": "c78a92ab3050",
+"x": "ff748df4d4b9"
+},
+{
+"w": "12",
+"t": "Memory Access",
+"k": "practical",
+"id": "5629c8639988",
+"x": "01ae00aeb540"
+},
+{
+"w": "13",
+"t": "Input-Output Organization",
+"k": "theoretical",
+"id": "eb76f39f8d4c",
+"x": "918ccb6516ac"
+},
+{
+"w": "13",
+"t": "XCHG Instruction",
+"k": "practical",
+"id": "c2e542ad7e0a",
+"x": "e30951cee67d"
+},
+{
+"w": "14",
+"t": "RISC and CISC pipeline, SISD, MIMD, SIMD, SPMD, and Vector",
+"k": "theoretical",
+"id": "8f0e83d55c72",
+"x": "e0d583339185"
+},
+{
+"w": "14",
+"t": "Arithmetic Instruction",
+"k": "practical",
+"id": "5ce2f80feccc",
+"x": "fd157c2aee3e"
+},
+{
+"w": "15",
+"t": "Huffman code instruction",
+"k": "theoretical",
+"id": "a5abdb10e7b0",
+"x": "8e70e67d74c5"
+},
+{
+"w": "15",
+"t": "Register Flag",
+"k": "practical",
+"id": "03cd209148af",
+"x": "609950a64cad"
+}
+]
+},
+{
+"name": "مقدمة في الذكاء الاصطناعي",
+"nameEn": "Introduction to Artificial Intelligence",
+"code": "AIC1104",
+"stage": "1",
+"semester": "1",
+"system": "bologna",
+"oid": "4b949e7f-8ac9-5483-8ca1-0d6070d91fc8",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "31",
+"weeks": [
+{
+"w": "1",
+"t": "The Concept of Artificial Intelligence",
+"k": "theoretical",
+"id": "49b65244d32c",
+"x": "9ca1610e8382"
+},
+{
+"w": "1",
+"t": "AI simulator Netlogo",
+"k": "practical",
+"id": "c29740a28b0c",
+"x": "569f6c6e81c7"
+},
+{
+"w": "2",
+"t": "The Technologies of AI",
+"k": "theoretical",
+"id": "626706ab4760",
+"x": "713c4f0c8c31"
+},
+{
+"w": "2",
+"t": "AI simulator Netlogo",
+"k": "practical",
+"id": "4164ff34df97",
+"x": "e0b28981a475"
+},
+{
+"w": "3",
+"t": "The Applications of AI",
+"k": "theoretical",
+"id": "8d23503de9d6",
+"x": "cb7266f2a4d8"
+},
+{
+"w": "3",
+"t": "Introduction to Agent-Based Modeling (ABM) using NetLogo",
+"k": "practical",
+"id": "326c73b708e3",
+"x": "26fec1a1eb49"
+},
+{
+"w": "4",
+"t": "The Controversy of AI",
+"k": "theoretical",
+"id": "d9f0d66908bd",
+"x": "0bf82ba55929"
+},
+{
+"w": "4",
+"t": "computer modeling and how you can use it.",
+"k": "practical",
+"id": "8f9282c89233",
+"x": "ac9f18c1f851"
+},
+{
+"w": "5",
+"t": "The Development Trends for AI",
+"k": "theoretical",
+"id": "4b620fa40997",
+"x": "03da4ce1b035"
+},
+{
+"w": "5",
+"t": "Wolf Sheep Predation, a predator-prey population model",
+"k": "practical",
+"id": "03dfb66504a1",
+"x": "826e8c9c723a"
+},
+{
+"w": "6",
+"t": "Introduction to Machine Learning",
+"k": "theoretical",
+"id": "1d044d1e4fb5",
+"x": "f33f625de084"
+},
+{
+"w": "6",
+"t": "Traffic Basic",
+"k": "practical",
+"id": "56e91dd635c7",
+"x": "e1aac6a4ceb5"
+},
+{
+"w": "7",
+"t": "Types of Machine Learning",
+"k": "theoretical",
+"id": "3371c5e33ebb",
+"x": "51a954176ce9"
+},
+{
+"w": "7",
+"t": "Agents and Procedures",
+"k": "practical",
+"id": "9481d8008950",
+"x": "eee73e7bc275"
+},
+{
+"w": "9",
+"t": "The Overall Process of Machine Learning: Data Collection and Cleaning",
+"k": "theoretical",
+"id": "6fdeca00ebb8",
+"x": "030c3064c5fc"
+},
+{
+"w": "10",
+"t": "Data Conversion and Feature Selection",
+"k": "theoretical",
+"id": "54f812b2bc2e",
+"x": "5481244507df"
+},
+{
+"w": "11",
+"t": "Model Evaluation",
+"k": "theoretical",
+"id": "62aa9af54ad0",
+"x": "ac61b0d55fcc"
+},
+{
+"w": "12",
+"t": "Common Algorithms of Machine Learning: Linear Regression and Logistic Regression",
+"k": "theoretical",
+"id": "b9691324afa2",
+"x": "f8d870372253"
+},
+{
+"w": "13",
+"t": "Decision Tree and Support Vector Machine",
+"k": "theoretical",
+"id": "b2b15b49a7d7",
+"x": "55376c18d535"
+},
+{
+"w": "14",
+"t": "k-Nearest Neighbors Algorithm",
+"k": "theoretical",
+"id": "b62b781a5d1a",
+"x": "969aff114279"
+},
+{
+"w": "15",
+"t": "Naive Bayes and Clustering Algorithm",
+"k": "theoretical",
+"id": "686bd584f6db",
+"x": "fe874e7717bc"
+},
+{
+"w": "16",
+"t": "Case Study",
+"k": "theoretical",
+"id": "51a254f383c3",
+"x": "394eba0b03bc"
+}
+]
+},
+{
+"name": "الاحتمالات والإحصاء",
+"nameEn": "Probability and Statistics",
+"code": "AIC1203",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "dd225b77-1357-5864-8751-8cbe98573a55",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "53",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction and basic concepts of statistics and definitions. Types of data sets, types of sampling and collecting data.",
+"k": "theoretical",
+"id": "d7796aef64cf",
+"x": "1f170144555f"
+},
+{
+"w": "2",
+"t": "Construction of frequency distributions (grouped data and ungrouped data ) Relative frequency distributions and cumulative frequency distributions (less than & more than)",
+"k": "theoretical",
+"id": "db7d69c16b1f",
+"x": "ac73326f0ff0"
+},
+{
+"w": "3",
+"t": "Frequency Distribution Charts : Histogram, Polygon, curve and Pie charts.",
+"k": "theoretical",
+"id": "69259d2fba0b",
+"x": "271659d86088"
+},
+{
+"w": "4",
+"t": "Measures of Central Tendency , Measures of Variation",
+"k": "theoretical",
+"id": "4aab4c55f1b3",
+"x": "7283d254a41d"
+},
+{
+"w": "5",
+"t": "Introduction to probability and counting rules",
+"k": "theoretical",
+"id": "3fa7ccf209bd",
+"x": "69503cdf651c"
+},
+{
+"w": "6",
+"t": "Combinations and Permutation",
+"k": "theoretical",
+"id": "bc822269926b",
+"x": "591ef60659bc"
+},
+{
+"w": "8",
+"t": "Probability of discrete random variable",
+"k": "theoretical",
+"id": "6fc9a84ec58b",
+"x": "cc1f8489919a"
+},
+{
+"w": "9",
+"t": "Probability of continuous discrete random",
+"k": "theoretical",
+"id": "b6e3d8077181",
+"x": "6e3e3b12f001"
+},
+{
+"w": "10",
+"t": "Moments computing of density and mas function",
+"k": "theoretical",
+"id": "897088094c60",
+"x": "527ac6419b8c"
+},
+{
+"w": "11",
+"t": "Discrete probability distribution: (Uniform -Binomial)",
+"k": "theoretical",
+"id": "8aa901d8d23d",
+"x": "5cfadbfa5007"
+},
+{
+"w": "12",
+"t": "Continuous probability distribution(Uniform , Normal)",
+"k": "theoretical",
+"id": "cfb54a0a815f",
+"x": "673b8ca75cd2"
+},
+{
+"w": "13",
+"t": "Simulation experiments and data generation",
+"k": "theoretical",
+"id": "55fe221baa41",
+"x": "19739db89811"
+}
+]
+},
+{
+"name": "البرمجة الكيانية",
+"nameEn": "Object Oriented Programming",
+"code": "AICI201",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "50fc3412-6c91-51fd-bfac-563c309fc739",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "46",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to OOP Paradigm vs. Object-Oriented Programming, Classes, Objects, Attributes, and Methods",
+"k": "theoretical",
+"id": "3eb16ef98155",
+"x": "183483669764"
+},
+{
+"w": "1",
+"t": "Introduction to the Programming Environment and IDE Setup",
+"k": "practical",
+"id": "ad7d0c335eff",
+"x": "f4b5e96936f0"
+},
+{
+"w": "2",
+"t": "Encapsulation: Access Modifiers (private, protected, public), Constructors and Destructors",
+"k": "theoretical",
+"id": "0d0978119fac",
+"x": "1ccca72e598a"
+},
+{
+"w": "2",
+"t": "Defining Classes and Objects with Attributes and Methods",
+"k": "practical",
+"id": "9fd2404e401a",
+"x": "b5c0520e438a"
+},
+{
+"w": "3",
+"t": "Encapsulation (cont’d) Getters/Setters, Data Validation within Classes",
+"k": "theoretical",
+"id": "0642fc1ce50c",
+"x": "90d34b6f8e8b"
+},
+{
+"w": "3",
+"t": "Encapsulation (Access Modifiers, Getters/Setters, Constructors)",
+"k": "practical",
+"id": "b65987f03651",
+"x": "a00ba0eb4ba5"
+},
+{
+"w": "4",
+"t": "Abstraction: Abstract Classes vs. Concrete Classes, Interfaces and Contracts",
+"k": "theoretical",
+"id": "9c8074d84e2e",
+"x": "9cb9fed20d65"
+},
+{
+"w": "4",
+"t": "Abstraction (Abstract Classes and Interfaces)",
+"k": "practical",
+"id": "6c9e59dbb581",
+"x": "ceacbd9802b9"
+},
+{
+"w": "5",
+"t": "Inheritance: Single and Multi-level Inheritance",
+"k": "theoretical",
+"id": "859e9f048b85",
+"x": "88540303285d"
+},
+{
+"w": "5",
+"t": "Inheritance (Building Class Hierarchies)",
+"k": "practical",
+"id": "b265d8a23062",
+"x": "d2ace911797a"
+},
+{
+"w": "6",
+"t": "Inheritance (cont’d) Method Overriding, Super/Base Class Mechanisms",
+"k": "theoretical",
+"id": "4c1136bc00f9",
+"x": "1d991acc8fa4"
+},
+{
+"w": "6",
+"t": "Polymorphism (Method Overloading and Overriding)",
+"k": "practical",
+"id": "f52242f313a1",
+"x": "2e3c9652543b"
+},
+{
+"w": "7",
+"t": "UML Class Diagrams and Class Relationships",
+"k": "practical",
+"id": "3aeaceeb6a86",
+"x": "4aa8f09888f8"
+},
+{
+"w": "8",
+"t": "Polymorphism (cont’d) Runtime Polymorphism (Overriding), Dynamic Method Dispatch",
+"k": "theoretical",
+"id": "ff8982fc1876",
+"x": "150d72475dc2"
+},
+{
+"w": "8",
+"t": "Exception Handling (Custom Exceptions and Try/Catch)",
+"k": "practical",
+"id": "d35b2dd6530b",
+"x": "d37135969fa5"
+},
+{
+"w": "9",
+"t": "Class Relationships & UML: Association, Aggregation, Composition",
+"k": "theoretical",
+"id": "9d002da53cc6",
+"x": "c7a60f38773b"
+},
+{
+"w": "9",
+"t": "File Handling and Object Serialization",
+"k": "practical",
+"id": "7efe58cdb1f9",
+"x": "f7535737b345"
+},
+{
+"w": "10",
+"t": "Class Relationships & UML (cont’d) Class/Object Diagrams, Translating Problem Statements into Designs",
+"k": "theoretical",
+"id": "4c09919fca88",
+"x": "e37b83fa223c"
+},
+{
+"w": "10",
+"t": "Integrative Mini-Project (Applying All Four OOP Pillars) Part 1",
+"k": "practical",
+"id": "6a69e92a92d7",
+"x": "fee4ca559046"
+},
+{
+"w": "11",
+"t": "Exception Handling in OOP Context: Custom Exception Classes, Try/Catch/Finally",
+"k": "theoretical",
+"id": "70fc135e83f1",
+"x": "2cd79dd29420"
+},
+{
+"w": "11",
+"t": "Integrative Mini-Project (Applying All Four OOP Pillars) Part 2",
+"k": "practical",
+"id": "1d337c77aeab",
+"x": "f875c5ebfa1c"
+},
+{
+"w": "12",
+"t": "File/Data Persistence with Objects: Object Serialization/Deserialization, Basic File I/O",
+"k": "theoretical",
+"id": "caed6c2e3744",
+"x": "f0d25a056443"
+},
+{
+"w": "13",
+"t": "Design Principles & Best Practices: SOLID Principles (Intro), Design Patterns (Singleton, Factory, Observer)",
+"k": "theoretical",
+"id": "1b4233882454",
+"x": "b09bb9143923"
+},
+{
+"w": "14",
+"t": "Testing & Debugging OOP Code: Unit Testing Basics, Debugging Object Interactions",
+"k": "theoretical",
+"id": "652703846b82",
+"x": "b40ef5e7fd70"
+},
+{
+"w": "15",
+"t": "Case Studies & Applied Mini-Projects: Real-World Modeling, Integrative Capstone-Style Project",
+"k": "theoretical",
+"id": "de1a3e780d89",
+"x": "9ab6c9b46aa9"
+}
+]
+},
+{
+"name": "التفاضل والتكامل 2",
+"nameEn": "Calculus II",
+"code": "CAI1202",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "90bde340-3644-5488-a87a-47f95bc7466e",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "69",
+"weeks": [
+{
+"w": "1",
+"t": "Approximating Areas, Sigma Notation, Riemann Sums",
+"k": "theoretical",
+"id": "5f43cf1a1fed",
+"x": "d722862a8d3a"
+},
+{
+"w": "2",
+"t": "The Definite Integral",
+"k": "theoretical",
+"id": "2f5dde010eab",
+"x": "c8765b8debc8"
+},
+{
+"w": "3",
+"t": "The Fundamental Theorem of Calculus, Indefinite Integrals, Substitution Method",
+"k": "theoretical",
+"id": "fb88374f06f7",
+"x": "fcd86bdf3405"
+},
+{
+"w": "4",
+"t": "Definite Integral Substitution, Area Between Curves",
+"k": "theoretical",
+"id": "96d93abe3ff0",
+"x": "896a913ff488"
+},
+{
+"w": "5",
+"t": "Volumes Using Cross-Sections, Volumes Using Cylindrical Shells",
+"k": "theoretical",
+"id": "91053e64b14b",
+"x": "c382b086e9f1"
+},
+{
+"w": "6",
+"t": "Arc Length, Areas of Surfaces of Revolution",
+"k": "theoretical",
+"id": "3d63dd509252",
+"x": "9889d4cda544"
+},
+{
+"w": "7",
+"t": "Work and Fluid Forces, Moments, Centers of Mass",
+"k": "theoretical",
+"id": "a26ce329e34e",
+"x": "e0fea3da1e24"
+},
+{
+"w": "9",
+"t": "The Logarithm Defined as an Integral",
+"k": "theoretical",
+"id": "119cefceab37",
+"x": "1248bd48c2a7"
+},
+{
+"w": "10",
+"t": "Hyperbolic Functions",
+"k": "theoretical",
+"id": "31dea02f4933",
+"x": "7e2aa3fea1f0"
+},
+{
+"w": "11",
+"t": "Basic Integration Formulas, Integrating by Parts",
+"k": "theoretical",
+"id": "5993bfee45c1",
+"x": "6d5e70c57a58"
+},
+{
+"w": "12",
+"t": "Trigonometric Substitutions, Integration by Partial Fractions",
+"k": "theoretical",
+"id": "474175f732db",
+"x": "d691d2a73963"
+},
+{
+"w": "13",
+"t": "Improper Integrals",
+"k": "theoretical",
+"id": "f6894ddf3d2c",
+"x": "44bb1edf46e8"
+},
+{
+"w": "14",
+"t": "Parameterization of Plane Curves, Calculus with Parametric Curves",
+"k": "theoretical",
+"id": "3a3f6a48ef88",
+"x": "0e608ab2a3d6"
+},
+{
+"w": "15",
+"t": "Polar Coordinates, Graphing Polar Coordinate Equations, Areas and Lengths",
+"k": "theoretical",
+"id": "b269a225638d",
+"x": "5878c483f5f4"
+}
+]
+},
+{
+"name": "الرسم الهندسي",
+"nameEn": "Engineering Drawing",
+"code": "AIC1204",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "f7f454c9-44fd-5e4b-abc1-9aef7eef645b",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "74",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Engineering Drawing, drawing standards (ISO), drawing instruments, sheet layout, line types, and lettering",
+"k": "theoretical",
+"id": "85c4cbe2e327",
+"x": "6782e5a8c057"
+},
+{
+"w": "1",
+"t": "Introduction to SolidWorks: User interface, file management, templates, units, and navigation",
+"k": "practical",
+"id": "4d7be9d8dc34",
+"x": "c1e0b27c412c"
+},
+{
+"w": "2",
+"t": "Scales, geometric constructions, and dimensioning principles",
+"k": "theoretical",
+"id": "95d8e926acce",
+"x": "7e9e1be11810"
+},
+{
+"w": "2",
+"t": "Basic 2D sketching: Lines, circles, arcs, rectangles, polygons, trim, offset, and sketch constraints",
+"k": "practical",
+"id": "b0c4d1edc5e4",
+"x": "916293aeafe8"
+},
+{
+"w": "3",
+"t": "Orthographic projection: Principles, projection of points and lines",
+"k": "theoretical",
+"id": "baec3ffd1be9",
+"x": "8b7a9cdaa106"
+},
+{
+"w": "3",
+"t": "Advanced sketching: Smart dimensions, geometric relations, sketch editing, and fully defined sketches",
+"k": "practical",
+"id": "ae0093e98356",
+"x": "da90ad11c95b"
+},
+{
+"w": "4",
+"t": "Projection of planes and true shapes",
+"k": "theoretical",
+"id": "ed1b251dae0a",
+"x": "9b14f01515ad"
+},
+{
+"w": "4",
+"t": "Basic 3D modeling: Extruded Boss/Base, Extruded Cut, Revolved Boss/Base, and Revolved Cut",
+"k": "practical",
+"id": "4d74a40e9f6c",
+"x": "7291dbc171bc"
+},
+{
+"w": "5",
+"t": "Projection of solids (prisms, pyramids, cylinders, cones)",
+"k": "theoretical",
+"id": "c019c758d6dd",
+"x": "d64d2daecd38"
+},
+{
+"w": "5",
+"t": "Feature-based modeling: Fillet, Chamfer, Hole Wizard, Shell, Draft, and Rib features",
+"k": "practical",
+"id": "19ee60b23961",
+"x": "b6a8c85180df"
+},
+{
+"w": "6",
+"t": "Advanced projection of solids in different positions",
+"k": "theoretical",
+"id": "49fb67f83c06",
+"x": "082f97294c8d"
+},
+{
+"w": "6",
+"t": "Pattern and Mirror features: Linear, Circular, Sketch-driven Patterns, and Mirror",
+"k": "practical",
+"id": "9dd92789e5da",
+"x": "65a8a451c14e"
+},
+{
+"w": "7",
+"t": "Sectional views: Full, half, offset, and broken sections",
+"k": "theoretical",
+"id": "7c83c40159fb",
+"x": "fd9d30e4b88b"
+},
+{
+"w": "7",
+"t": "Advanced modeling: Sweep, Loft, Reference Geometry (Planes, Axes), and Helix/Spiral",
+"k": "practical",
+"id": "433913644a90",
+"x": "edcf98f9b778"
+},
+{
+"w": "8",
+"t": "Auxiliary views and visualization techniques",
+"k": "theoretical",
+"id": "e70e0712df78",
+"x": "d4371778773f"
+},
+{
+"w": "9",
+"t": "Isometric projection: Principles and methods",
+"k": "theoretical",
+"id": "af96293dde36",
+"x": "e9d5264016d3"
+},
+{
+"w": "9",
+"t": "Assembly modeling: Inserting components, standard mates, and assembly constraints",
+"k": "practical",
+"id": "98e5d0d0619e",
+"x": "7a2bbfb50b64"
+},
+{
+"w": "10",
+"t": "Isometric drawing from orthographic views",
+"k": "theoretical",
+"id": "5b678a9e9e42",
+"x": "346762ae2a31"
+},
+{
+"w": "10",
+"t": "Advanced assemblies: Exploded views, interference detection, and assembly management",
+"k": "practical",
+"id": "fd9968bd24ed",
+"x": "5bcac5ea51ff"
+},
+{
+"w": "11",
+"t": "Orthographic drawing from isometric views",
+"k": "theoretical",
+"id": "411106dc884a",
+"x": "689b4771750e"
+},
+{
+"w": "11",
+"t": "Engineering drawings: Standard views, projected views, dimensions, annotations, and centerlines",
+"k": "practical",
+"id": "dbd36a304e2a",
+"x": "b8e4dc7a444f"
+},
+{
+"w": "12",
+"t": "Development of surfaces of common solids",
+"k": "theoretical",
+"id": "9d16059e4ec3",
+"x": "6ab5b63984ab"
+},
+{
+"w": "12",
+"t": "Advanced drawings: Section views, detail views, auxiliary views, broken views, and Bill of Materials (BOM)",
+"k": "practical",
+"id": "831bf85b9eb3",
+"x": "d430f177874d"
+},
+{
+"w": "13",
+"t": "Working drawings, dimensioning, and engineering symbols",
+"k": "theoretical",
+"id": "46fba0c77d8b",
+"x": "206ec83becff"
+},
+{
+"w": "13",
+"t": "Sheet metal and weldment basics (or practical part modeling exercises, depending on program requirements)",
+"k": "practical",
+"id": "9a51d4215592",
+"x": "783097265ff8"
+},
+{
+"w": "14",
+"t": "Assembly and detail drawings of simple mechanical components",
+"k": "theoretical",
+"id": "cc343c120e87",
+"x": "93468307aed9"
+},
+{
+"w": "14",
+"t": "Integrated CAD project: Part modeling, assembly creation, and production drawing preparation",
+"k": "practical",
+"id": "19d805d380cc",
+"x": "277d11da82ba"
+}
+]
+},
+{
+"name": "الميكانيك الهندسي (السكون)",
+"nameEn": "Engineering Mechanics / Statics",
+"code": "AIEA1201",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "f4460242-f04d-559c-977d-f04c6922e70c",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "63",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction to Engineering Mechanics, fundamental concepts, units, vectors and scalars, Newton's laws, and free-body diagrams.",
+"k": "theoretical",
+"id": "6fac0608e15e",
+"x": "960090b4a4a2"
+},
+{
+"w": "2",
+"t": "Force vectors, vector operations, Cartesian vectors, and applications.",
+"k": "theoretical",
+"id": "0e8f95abba55",
+"x": "0921df4aae7d"
+},
+{
+"w": "3",
+"t": "Equilibrium of a particle in two and three dimensions.",
+"k": "theoretical",
+"id": "d834307bae53",
+"x": "a635389b50b5"
+},
+{
+"w": "4",
+"t": "Force system resultants, moment of a force, couple moments, and equivalent force systems.",
+"k": "theoretical",
+"id": "e5718b4d89fd",
+"x": "66932bd763ba"
+},
+{
+"w": "6",
+"t": "Structural analysis: Trusses, method of joints, and method of sections.",
+"k": "theoretical",
+"id": "c3c3a216a69e",
+"x": "3b496f3de11d"
+},
+{
+"w": "8",
+"t": "Frames and machines, analysis of internal and external forces.",
+"k": "theoretical",
+"id": "f997c330832c",
+"x": "030ff21adcd1"
+},
+{
+"w": "10",
+"t": "Centroids and centers of gravity of lines, areas, and composite bodies.",
+"k": "theoretical",
+"id": "21e97e80461d",
+"x": "c884e3b93a60"
+},
+{
+"w": "11",
+"t": "Area moments of inertia and the parallel-axis theorem.",
+"k": "theoretical",
+"id": "d2f082ec7c47",
+"x": "27e4a5c79c2d"
+},
+{
+"w": "12",
+"t": "Virtual work and potential energy methods for equilibrium.",
+"k": "theoretical",
+"id": "09cc427dcba3",
+"x": "c20bf969b09e"
+},
+{
+"w": "13",
+"t": "Distributed loads, internal force analysis, and an introduction to shear force and bending moment diagrams.",
+"k": "theoretical",
+"id": "80973d4f1d7f",
+"x": "653546f8b619"
+}
+]
+},
+{
+"name": "مبادئ الدوائر الكهربائية",
+"nameEn": "Principles of Electrical Circuits",
+"code": "AIEA1202",
+"stage": "1",
+"semester": "2",
+"system": "bologna",
+"oid": "a8c1351d-0b9c-5005-bfd9-f9d1e6f0da66",
+"period": "",
+"source": "https://coai.uobaghdad.edu.iq/wp-content/uploads/sites/137/2026/07/AIAE_Module_Description_UG1_2025-2026-2.pdf",
+"page": "58",
+"weeks": [
+{
+"w": "1",
+"t": "Introduction - Difference between Circuit Theory and Field Theory",
+"k": "theoretical",
+"id": "e5de22a772da",
+"x": "b00db0db45be"
+},
+{
+"w": "1",
+"t": "Introduction to LAB Instruments & tools",
+"k": "practical",
+"id": "1fb5cd8e0fe6",
+"x": "f7cf4acf97c5"
+},
+{
+"w": "2",
+"t": "Units and Notations & Resistance, Ohm’s Law",
+"k": "theoretical",
+"id": "d74277f9e881",
+"x": "09c84f93e8e0"
+},
+{
+"w": "2",
+"t": "ohm’s law",
+"k": "practical",
+"id": "c034b8ce129f",
+"x": "601f1059a10a"
+},
+{
+"w": "3",
+"t": "D.C. Series Circuits, D.C. Parallel Circuits",
+"k": "theoretical",
+"id": "c8eb78b6e262",
+"x": "cc36d1601f81"
+},
+{
+"w": "3",
+"t": "Kirchhoff's Laws",
+"k": "practical",
+"id": "a86efc5cd2e1",
+"x": "8cb2f3bad5f8"
+},
+{
+"w": "4",
+"t": "Kirchhoff’s Voltage Law, voltage divider rule, Kirchhoff’s Current Law, current divider rule",
+"k": "theoretical",
+"id": "7a4252e9af91",
+"x": "1e40569029c3"
+},
+{
+"w": "4",
+"t": "delta -star conversion",
+"k": "practical",
+"id": "58cdac77a5e5",
+"x": "3de31cfb5f9f"
+},
+{
+"w": "5",
+"t": "Current Sources, Sources Conversion",
+"k": "theoretical",
+"id": "d766b1b53a43",
+"x": "a77676c3b647"
+},
+{
+"w": "5",
+"t": "superposition theory",
+"k": "practical",
+"id": "24b922f4d9ea",
+"x": "708bcd752b41"
+},
+{
+"w": "6",
+"t": "Mesh and Nodal Analysis",
+"k": "theoretical",
+"id": "216c40659614",
+"x": "3ecc46b29b2b"
+},
+{
+"w": "6",
+"t": "Norton theory",
+"k": "practical",
+"id": "14fbda17c633",
+"x": "38f0c9eb9af0"
+},
+{
+"w": "7",
+"t": "∆-Y and Y-∆ conversions",
+"k": "theoretical",
+"id": "d3a87b0a3cb1",
+"x": "58a7a4f8bfd3"
+},
+{
+"w": "7",
+"t": "Thevenin’s theory",
+"k": "practical",
+"id": "93c821d598c9",
+"x": "10957a6d05c3"
+},
+{
+"w": "9",
+"t": "Superposition Theorem",
+"k": "theoretical",
+"id": "ec12e8cbea36",
+"x": "f8315e894808"
+},
+{
+"w": "9",
+"t": "ac signals oscilloscope",
+"k": "practical",
+"id": "b805e4206492",
+"x": "706a60735352"
+},
+{
+"w": "10",
+"t": "Thevenin’s Theorem , Norton’s Theorem , Maximum Power Transfer Theorem",
+"k": "theoretical",
+"id": "7626225ddc5a",
+"x": "bb5177aa5013"
+},
+{
+"w": "10",
+"t": "passive element connection (series and parallel)",
+"k": "practical",
+"id": "0d577c01bd7c",
+"x": "20fddc8669e2"
+},
+{
+"w": "11",
+"t": "Sinusoidal and Alternating Waves",
+"k": "theoretical",
+"id": "057ffe3406bd",
+"x": "85c5525ffdba"
+},
+{
+"w": "12",
+"t": "Response of basic resistor,inductor and capacitor elements to sin voltage",
+"k": "theoretical",
+"id": "fc06e4f1af19",
+"x": "f0821d7b6b2e"
+},
+{
+"w": "13",
+"t": "Complex Numbers",
+"k": "theoretical",
+"id": "49af03f64015",
+"x": "a1ab380e9b3b"
+},
+{
+"w": "14",
+"t": "Series and Parallel A.C. Circuits",
+"k": "theoretical",
+"id": "879a1914ffe4",
+"x": "89fb6581e2e2"
+},
+{
+"w": "15",
+"t": "Phase Drawing",
+"k": "theoretical",
+"id": "43bd07c5862b",
+"x": "a146bcb1bca4"
+}
+]
+}
+]
+}
