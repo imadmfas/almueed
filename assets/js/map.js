@@ -14,7 +14,7 @@ export async function mapView(params) {
   <div class="mapx"><div class="mstage"><svg id="ms" role="group" aria-label="خريطة تفاعلية للمؤسسات؛ القائمة المجاورة تعرض المعلومات نفسها"></svg><div class="mzoom"><button id="zi" aria-label="تكبير">+</button><button id="zo" aria-label="تصغير">−</button><button id="zr" aria-label="عرض الخريطة كاملة">${X.icon('network')}</button></div>
     <div class="mleg"><span><i class="l1"></i>لها منهج موثق</span><span><i class="l2"></i>مدرجة فقط</span><span><i class="l3"></i>برنامج، يغمق كلما زاد المشروح</span></div><div class="mdet" id="md" role="status" aria-live="polite" hidden></div></div>
   <aside class="mlist"><input type="search" id="mq" placeholder="ابحث عن مؤسسة أو قسم…" aria-label="ابحث في الخريطة"><div class="segbar" id="mk"><button data-k="doc">موثقة <b>${doc.length}</b></button><button data-k="only">مدرجة فقط <b>${only.length}</b></button></div><div id="ml"></div></aside></div></div>
-  <p class="meta">آخر تحديث للمناهج ${new Date(ST.last_sync).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' })}. <a href="#/quality">الجودة وسجل المزامنة</a></p>`, 'universities', 'خريطة المعرفة');
+  <p class="meta">آخر تحديث للمناهج ${new Date(ST.collector_generated_at).toLocaleDateString('ar-IQ', { year: 'numeric', month: 'long', day: 'numeric' })}. <a href="#/quality">الجودة وسجل المزامنة</a></p>`, 'universities', 'خريطة المعرفة');
   X.counters(document.getElementById('app'));
   const $ = i => document.getElementById(i), svg = $('ms');
   // توزيع الدوائر حلزونيًّا مع منع التلامس: الموثقة في الوسط بحسب حجم منهجها، والمدرجة فقط حولها

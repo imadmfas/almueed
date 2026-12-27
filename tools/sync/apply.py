@@ -154,6 +154,8 @@ DISC = [("طب|صيدل|تمريض|مختبر|صحي|أسنان|بصري|حيا�
 def build_queue(syl):
     """طابور إعداد المحتوى: كل مفردة رسمية بلا شرح، مع التخصص والمرحلة واللغة."""
     import re
+    sys.path.insert(0, str(ROOT / "tools"))
+    from excluded import excluded
     q = []
     for f in syl.glob("*.json"):
         if f.name in ("index.json", "stats.json", "queue.json"):
@@ -161,6 +163,8 @@ def build_queue(syl):
         P = json.loads(f.read_text(encoding="utf8"))
         d = next((v for k, v in DISC if re.search(k, P["department"] + " " + P["college"])), "other")
         for c in P["courses"]:
+            if excluded(c["name"]):
+                continue
             todo = [w for w in c["weeks"] if not w.get("L")]
             if not todo:
                 continue
@@ -169,7 +173,7 @@ def build_queue(syl):
                       "stage": c["stage"], "discipline": d, "lang": "ar" if ar * 2 >= len(todo) else "en", "topics": len(todo), "has_explanation": bool(c.get("lessons")),
                       "sensitive": d in ("medical", "law", "islamic"), "status": "queued"})
     q.sort(key=lambda x: (-x["topics"], x["university"]))
-    return {"generated": now(), "rule": "لا يُنشر شرح طبي أو قانوني أو ديني أو رياضي أو تقني قبل الفحص الآلي، والمواد الحساسة لا تُنشر قبل المراجعة الأكاديمية.", "items": q,
+    return {"generated": now(), "rule": "لا يُنشر شرح قبل الفحص الآلي. وتُنشر المواد الطبية والقانونية والدينية بتنبيه مشدد بأن مختصًّا لم يراجعها، ويبقى التنبيه حتى تُسجَّل مراجعة فعلية.", "items": q,
             "totals": {"courses": len(q), "topics": sum(x["topics"] for x in q), "sensitive_courses": sum(1 for x in q if x["sensitive"])}}
 
 
@@ -229,6 +233,7 @@ def apply(src_dir, kind="import", preview=False):
             shutil.copy2(pathlib.Path(src_dir) / f, CURRENT / f)
     subprocess.run([sys.executable, "tools/build_passages.py"], cwd=ROOT, check=True, capture_output=True)
     subprocess.run([sys.executable, "tools/audit_content.py"], cwd=ROOT, check=True, capture_output=True)
+    subprocess.run([sys.executable, "tools/build_catalog.py"], cwd=ROOT, check=True, capture_output=True)
     stats = build_stats(SYL, meta, rows)
     (SYL / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf8")
     H["imports"].append(report)

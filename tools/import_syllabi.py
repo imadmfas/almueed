@@ -13,6 +13,7 @@ import openpyxl
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from course_names_ar import ar_name
 from text_fix import fix as fix_text
+from excluded import excluded
 
 # مطابقة أسماء INCR غير العربية أو المختلفة بأسماء دليل القبول المركزي
 MAP = {
@@ -190,6 +191,8 @@ for p in progs.values():
             if w["id"] != legacy: w["x"] = legacy
             # تنظيف عرض فقط (بعد حساب المعرّف القديم): رموز الاستعمال الخاص التي يخلّفها استخراج PDF
             w["t"] = " ".join(re.sub("[\ue000-\uf8ff]", " ", w["t"]).split())
+        if excluded(c["name"]):   # قرار صاحب المشروع: لا شرح ولا ربط
+            c["noex"] = 1; courses.append(c); continue
         tl = TOPIC.get((p["university"], p["department"], NK(c["name"])))
         lk = list(dict.fromkeys(v.split(":")[0] for v in tl.values())) if tl else LINKS.get((p["university"], p["department"], NK(c["name"])))
         if lk:

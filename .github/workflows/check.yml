@@ -1,0 +1,19 @@
+# فحوص التناسق مع كل دفع أو طلب دمج: الأعداد المشتقة، وسلامة الأسئلة، والصياغة، وصحة الشيفرة.
+name: check
+on:
+  push:
+    branches-ignore: [curriculum-sync]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 tools/check.py
+      - run: python3 tools/lint_ar.py .
+      - run: for f in assets/js/*.js; do node --check "$f" || exit 1; done

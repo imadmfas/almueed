@@ -375,7 +375,7 @@ export async function courseEnv(pid, oid, tab = 'topics') {
   X.view(`${X.pagenav('#/me', 'منهجي')}
   <section class="course-head">${ring(g.pct, 72)}<div><p class="meta">${esc(P.university)} · ${esc(P.department)} · ${stageLabel(c.stage)} · ${periodLabel(c.semester, c.system)}</p>
   <h1>${esc(c.name)}</h1>${c.nameEn ? `<p class="meta"><bdi class="ltr">${esc(c.nameEn)}</bdi>${c.code ? ` · <bdi class="ltr">${esc(c.code)}</bdi>` : ''}</p>` : ''}
-  <p>${g.done} من ${g.total} مفردة · ${c.lessons ? 'له شرح من إعداد المعيد' : 'مفردات رسمية فقط، والشرح لم يُكتب بعد'}</p><div class="dlbar" id="cdl"></div></div></section>
+  <p>${g.done} من ${g.total} مفردة · ${c.lessons ? 'له شرح من إعداد المعيد' : c.noex ? 'مفردات رسمية فقط، ولا يقدّم المعيد شرحًا لهذا المقرر' : 'مفردات رسمية فقط، والشرح لم يُكتب بعد'}</p><div class="dlbar" id="cdl"></div></div></section>
   <div class="tabs">${tabs.map(([k, l]) => `<button class="${k === tab ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div><div id="cb"></div>`, 'me', c.name);
   const body = document.getElementById('cb');
   X.bindDownload(document.getElementById('cdl'), { build: () => X.courseHtml(P, c), name: `${c.name} - ${P.department}`, offline: () => [`data/syllabi/${P.id}.json`, ...(c.lessons || []).map(l => `data/courses/${l.id}.json`), 'data/glossary.json'] });
@@ -388,7 +388,7 @@ export async function courseEnv(pid, oid, tab = 'topics') {
         return isExam(w) ? `<div class="tp exam"><span class="dot"></span><span>${esc(w.t)}</span></div>`
           : `<a class="tp ${st}" href="#/my/t/${pid}/${oid}/${w.id}"><span class="dot"></span><span dir="auto">${esc(w.t)}</span>${TRACK[w.k] ? `<em>${TRACK[w.k]}</em>` : ''}${w.L ? `<i class="hasx" role="img" aria-label="له شرح" title="له شرح">${X.icon('curriculum', 'ic')}</i>` : ''}</a>`;
       }).join('')}</div></div>`).join('')}</div>
-      ${!c.lessons ? `<section class="panel gap"><h3>اطلب شرح هذا المقرر</h3>${requestForm(S.profile, c.name)}</section>` : ''}`;
+      ${!c.lessons && !c.noex ? `<section class="panel gap"><h3>اطلب شرح هذا المقرر</h3>${requestForm(S.profile, c.name)}</section>` : ''}`;
       bindRequest();
     }
     if (k === 'info') body.innerHTML = `<div class="panel">${labelOfficial}<ul class="facts">
@@ -516,10 +516,10 @@ export async function topicView(pid, oid, k) {
       <button data-m="listen">استمع</button><button data-m="cards">بطاقات</button><button data-m="terms">المصطلحات</button><button data-m="quiz">اختبرني</button><button data-m="harder">تمرين أصعب</button><button data-m="examprep">جهزني للامتحان</button>
       <button data-m="ask">اسأل عن المفردة</button><button data-m="ai" class="ai">اشرح بالعراقي / حاورني</button></div>
     <section class="panel"><div id="tb"></div></section><div id="tx"></div>`
-    : `<section class="panel gap"><h2>الشرح</h2><p>لم يُكتب بعد شرح لهذه المفردة في المعيد${c.lessons ? '، مع أن للمقرر شرحًا لمفردات أخرى' : ''}. المفردة أعلاه نص رسمي من الوثيقة، ولم نربطها بشرح لا يطابقها.</p>
+    : `<section class="panel gap"><h2>الشرح</h2><p>${c.noex ? 'لا يقدّم المعيد شرحًا لهذا المقرر. المفردة أعلاه نص رسمي من الوثيقة، فارجع إلى كتاب المقرر وأستاذه.' : `لم يُكتب بعد شرح لهذه المفردة في المعيد${c.lessons ? '، مع أن للمقرر شرحًا لمفردات أخرى' : ''}. المفردة أعلاه نص رسمي من الوثيقة، ولم نربطها بشرح لا يطابقها.`}</p>
       ${terms.length ? `<h3>مصطلحات واردة في المفردة</h3><div class="grid">${terms.map(X.termCard).join('')}</div>` : ''}
       <button class="btn small" id="markSeen">${t.done ? 'درستها ✓' : 'سجّلها مفردة مدروسة'}</button>
-      <h3>اطلب شرحها</h3>${requestForm(S.profile, `${c.name} — ${w.t.slice(0, 120)}`)}</section>`}
+      ${c.noex ? '' : `<h3>اطلب شرحها</h3>${requestForm(S.profile, `${c.name} — ${w.t.slice(0, 120)}`)}`}</section>`}
   <nav class="tnav">${prev ? `<a class="btn ghost small" href="#/my/t/${pid}/${oid}/${prev.id}">→ المفردة السابقة</a>` : '<span></span>'}${next ? `<a class="btn small" href="#/my/t/${pid}/${oid}/${next.id}">المفردة التالية ←</a>` : `<a class="btn small" href="#/my/c/${pid}/${oid}">عودة إلى المقرر</a>`}</nav>`, 'me', w.t.slice(0, 40));
 
   bindRequest(); bindSay();
@@ -783,7 +783,7 @@ export async function homeView() {
   const [focus, more = ''] = parts.split('<!--BENTO-->');
   const missN = Object.keys(S.miss || {}).length;
   const chips = [['#/progress', 'progress', `تقدمي · ${nf(S.xp)} نقطة`], ['#/review', 'revision', missN ? `أخطائي · ${nf(missN)}` : 'مراجعة أخطائي'], ['#/universities', 'directory', 'الجامعات'], ['#/forum', 'community', 'المنتدى'], ['#/tools', 'calculator', 'الحاسبات'], ['#/guides', 'guides', 'التعليمات'], ['#/career', 'career', 'المسار المهني'], ['#/postgrad', 'postgrad', 'الدراسات العليا'], ['#/services', 'menu', 'كل الخدمات']];
-  const map = ST ? `<a class="mapc" href="#/map"><div class="mc-h"><h2>خريطة المعرفة الوطنية</h2>${X.icon('network')}</div><div class="mc-n"><div class="gold"><b data-count="${ST.course_identities}">${nf(ST.course_identities)}</b><small>مقررًا دراسيًّا موثقًا</small></div><div class="green"><b data-count="${ST.questions}">${nf(ST.questions)}</b><small>سؤالًا تفاعليًّا</small></div><div><b data-count="${ST.institutions}">${nf(ST.institutions)}</b><small>مؤسسة لها منهج موثق</small></div><div><b data-count="${ST.explanation_files}">${nf(ST.explanation_files)}</b><small>كتاب شرح</small></div></div><p>تغطية جزئية · آخر تحديث ${fdate(ST.last_sync)}</p></a>`
+  const map = ST ? `<a class="mapc" href="#/map"><div class="mc-h"><h2>خريطة المعرفة الوطنية</h2>${X.icon('network')}</div><div class="mc-n"><div class="gold"><b data-count="${ST.course_identities}">${nf(ST.course_identities)}</b><small>مقررًا دراسيًّا موثقًا</small></div><div class="green"><b data-count="${ST.questions}">${nf(ST.questions)}</b><small>سؤالًا تفاعليًّا</small></div><div><b data-count="${ST.institutions}">${nf(ST.institutions)}</b><small>مؤسسة لها منهج موثق</small></div><div><b data-count="${ST.explanation_files}">${nf(ST.explanation_files)}</b><small>كتاب شرح</small></div></div><p>تغطية جزئية · آخر تحديث ${fdate(ST.collector_generated_at)}</p></a>`
     : `<section class="mapc"><h2>خريطة المعرفة الوطنية</h2><p>تعذّر تحميل أرقام قاعدة المناهج الآن.</p><button type="button" class="btn small ghost" data-retry>أعد المحاولة</button></section>`;
   const rest = `<div class="homew"><div class="home-top">${focus}<section class="dayq" id="dayq" aria-label="تحدي اليوم"><div class="dq-sk"><i></i><i></i><i></i></div></section></div>
   <section class="sec"><h2>خدماتك الجامعية</h2>${homeTiles(life, p, cs)}<nav class="hscroll" aria-label="خدمات أخرى">${chips.map(([h, i, t]) => `<a href="${h}">${X.icon(i)}${t}</a>`).join('')}</nav></section>
@@ -830,7 +830,7 @@ function coverageHtml(ST, I) {
   if (!ST) return '';
   const pct = ST.teaching_rows ? Math.round(ST.rows_with_explanations * 100 / ST.teaching_rows) : 0;
   return `<section class="panel coverage"><h2>قاعدة المناهج الوطنية</h2>
-  <p class="meta">آخر مزامنة ناجحة مع المجمِّع الوطني: ${fdate(ST.last_sync)} · بيانات المجمِّع بتاريخ ${fdate(ST.collector_generated_at)}</p>
+  <p class="meta">آخر تحديث لبيانات المناهج: ${fdate(ST.collector_generated_at)}. توقف الجمع الآلي بعد هذا التاريخ، وتُضاف المناهج الجديدة يدويًّا</p>
   <div class="covgrid">
     <div><h3>المناهج الرسمية المتاحة</h3><ul class="mini">
       <li><b>${nf(ST.institutions)} مؤسسة</b><small>${nf(ST.colleges)} كلية · ${nf(ST.departments)} قسمًا · ${nf(ST.programmes)} برنامجًا وعامًا دراسيًّا</small></li>
@@ -851,14 +851,14 @@ export async function qualityView() {
   const byD = {}; (QU?.items || []).forEach(x => { const d = byD[x.discipline] ||= { c: 0, t: 0 }; d.c++; d.t += x.topics; });
   const qt = Q?.totals || {};
   X.view(`${X.pagenav('#/services', 'الخدمات')}<h1>مركز الجودة والمزامنة</h1>
-  <p class="meta">كل رقم هنا محسوب من الملفات التي يقرؤها الموقع فعلًا، ويُعاد حسابه مع كل مزامنة.</p>
+  <p class="meta">كل رقم هنا محسوب من الملفات التي يقرؤها الموقع فعلًا، ويُعاد حسابه مع كل تحديث.</p>
   ${ST ? coverageHtml(ST) : '<p>لم تُجرَ مزامنة بعد.</p>'}
   <section class="panel"><h2>سجل المزامنة</h2>${H?.imports?.length ? `<ol class="mini">${H.imports.slice().reverse().slice(0, 15).map(i => `<li><b>${{ rollback: 'تراجع إلى', rebuild: 'إعادة بناء' }[i.kind] || 'استيراد'} ${esc(i.snapshot_id)}</b><small>${fdate(i.at)} · ${nf(i.rows)} صفًّا · جديد ${nf(i.rows_added)} · معدَّل ${nf(i.rows_changed)} · مسحوب ${nf(i.rows_withdrawn)} · روابط الشروح ${nf(i.links_after)}</small></li>`).join('')}</ol>` : '<p class="meta">لا سجل بعد.</p>'}</section>
   <section class="panel"><h2>جودة الشروح</h2><ul class="mini">
     <li><b>${nf(qt.courses)} ملف شرح، ${nf(qt.lectures)} محاضرة، ${nf(qt.questions)} سؤالًا</b><small>مفاتيح الإجابات كلها صالحة الترقيم</small></li>
     <li><b>${nf(qt.brief_lectures)} محاضرة موجزة (أقل من 120 كلمة)</b><small>و${nf(qt.detailed_lectures)} مفصلة (300 كلمة فأكثر)</small></li>
     <li><b>الحالة</b><small>${Object.entries(Q?.status || {}).map(([k, v]) => `${{ auto: 'فُحص آليًّا', reviewed: 'راجعه مختص', withdrawn: 'مسحوب لخلل' }[k] || k}: ${nf(v)}`).join(' · ')}</small></li></ul></section>
-  <section class="panel"><h2>طابور إعداد المحتوى</h2><p>${nf(QU?.totals?.topics)} مفردة رسمية في ${nf(QU?.totals?.courses)} مقررًا تنتظر شرحًا، منها ${nf(QU?.totals?.sensitive_courses)} مقررًا في مجالات تحتاج مراجعة أكاديمية قبل النشر (الطب والقانون والعلوم الإسلامية).</p>
+  <section class="panel"><h2>طابور إعداد المحتوى</h2><p>${nf(QU?.totals?.topics)} مفردة رسمية في ${nf(QU?.totals?.courses)} مقررًا تنتظر شرحًا، منها ${nf(QU?.totals?.sensitive_courses)} مقررًا في الطب والقانون والعلوم الإسلامية، ويظهر على شروحها تنبيه مشدد حتى يراجعها مختص.</p>
     <ul class="mini">${Object.entries(byD).sort((a, b) => b[1].t - a[1].t).map(([d, v]) => `<li><b>${DN[d] || d}</b><small>${nf(v.c)} مقررًا · ${nf(v.t)} مفردة</small></li>`).join('')}</ul>
     <p class="meta">${esc(QU?.rule || '')}</p>
     <details><summary>أكبر 20 مقررًا في الطابور</summary><ol class="mini">${(QU?.items || []).slice(0, 20).map(x => `<li><a href="#/my/c/${x.prog}/${x.oid}">${esc(x.course)}</a><small>${esc(x.university)} · ${esc(x.department)} · ${esc(x.year)} · ${nf(x.topics)} مفردة · ${x.lang === 'ar' ? 'عربي' : 'إنكليزي'}</small></li>`).join('')}</ol></details></section>`, 'services', 'الجودة والمزامنة');

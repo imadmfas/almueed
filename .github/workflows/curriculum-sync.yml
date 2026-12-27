@@ -1,10 +1,7 @@
-# مزامنة المناهج: حاسوب المجمِّع يدفع لقطة مُتحقَّقًا منها إلى فرع curriculum-sync،
-# وهذا المسار يتحقق منها ثانية ويطبقها تزايديًّا على main ويعيد حساب الإحصاءات. لا يحتاج أي وكيل برمجي.
+# مزامنة المناهج: تشغيل يدوي فقط منذ 27 كانون الأول 2026، بعد إيقاف المجمِّع على حاسوب صاحب المشروع.
+# للتشغيل: Actions ← curriculum-sync ← Run workflow. يأخذ اللقطة الموجودة في فرع curriculum-sync ويتحقق منها ويطبقها على main.
 name: curriculum-sync
 on:
-  push:
-    branches: [curriculum-sync]
-    paths: ["sync/incoming/**"]
   workflow_dispatch:
     inputs:
       rollback:
@@ -50,6 +47,7 @@ jobs:
         working-directory: site
         run: |
           python3 tools/lint_ar.py .
+          python3 tools/check.py
           for f in assets/js/*.js; do node --check "$f"; done
           python3 -c "import json;[json.load(open(p)) for p in ['data/syllabi/index.json','data/syllabi/stats.json','sync/history.json']]"
       - name: النشر على main
