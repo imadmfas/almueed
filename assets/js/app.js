@@ -1,14 +1,14 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798449568';
-import { initShell, settingsView } from './shell.js?v=1798449568';
-import { upgradeIcons, icon, iconName } from './icons.js?v=1798449568';
-import * as B from './brand.js?v=1798449568';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798450995';
+import { initShell, settingsView } from './shell.js?v=1798450995';
+import { upgradeIcons, icon, iconName } from './icons.js?v=1798450995';
+import * as B from './brand.js?v=1798450995';
 const { mueed, art, iconArt, nameArt, cover, level } = B;
-import { counters, enter } from './visual.js?v=1798449568';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798449568';
-import * as ret from './retrieval.js?v=1798449568';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798449568';
-import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798449568';
+import { counters, enter } from './visual.js?v=1798450995';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798450995';
+import * as ret from './retrieval.js?v=1798450995';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798450995';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798450995';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';

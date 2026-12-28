@@ -57,14 +57,41 @@ async function authBox(el, user) {
     return;
   }
   el.innerHTML = `<form class="form" id="loginForm"><b>سجّل الدخول لتسأل وتجيب وتصوّت</b>
-    <input type="email" name="email" required placeholder="بريدك الإلكتروني" class="ltr">
-    <button class="btn">أرسل رابط الدخول</button><div class="meta" id="loginMsg"></div></form>`;
-  el.querySelector('#loginForm').onsubmit = async e => {
-    e.preventDefault();
-    const msg = el.querySelector('#loginMsg');
-    const { error } = await (await sb()).auth.signInWithOtp({ email: e.target.email.value.trim(), options: { emailRedirectTo: location.origin + location.pathname + '?after=' + encodeURIComponent(location.hash || '#/forum') } });
-    msg.textContent = error ? 'تعذّر الإرسال: ' + error.message : 'أُرسل رابط الدخول إلى بريدك، افتحه من هذا الجهاز.';
+    <input type="email" name="email" required autocomplete="email" placeholder="بريدك الإلكتروني" aria-label="بريدك الإلكتروني" class="ltr">
+    <button class="btn">أرسل رمز الدخول</button><div class="meta" id="loginMsg" role="status"></div></form>
+    <form class="form" id="codeForm" hidden><b>اكتب الرمز الذي وصل إلى بريدك</b>
+    <input type="text" name="code" required inputmode="numeric" autocomplete="one-time-code" maxlength="14" placeholder="رمز الدخول" aria-label="رمز الدخول" class="ltr">
+    <button class="btn">دخول</button><div class="meta" id="codeMsg" role="status"></div>
+    <button type="button" class="btn ghost small" id="codeBack">غيّر البريد أو أعد الإرسال</button></form>`;
+  const lf = el.querySelector('#loginForm'), cf = el.querySelector('#codeForm'), msg = el.querySelector('#loginMsg'), cmsg = el.querySelector('#codeMsg');
+  let mail = '';
+  // يمنع الضغط المتكرر، ويحوّل انقطاع الاتصال إلى رسالة مفهومة
+  const busy = async (form, out, job) => {
+    const b = form.querySelector('button.btn'); if (b.disabled) return; b.disabled = true;
+    try { await job(); } catch (e) { console.warn('login', e); out.textContent = 'تعذّر الاتصال. تحقق من الإنترنت ثم أعد المحاولة.'; } finally { b.disabled = false; }
   };
+  lf.onsubmit = e => {
+    e.preventDefault(); msg.textContent = 'جارٍ الإرسال…';
+    busy(lf, msg, async () => {
+      mail = lf.email.value.trim();
+      const { error } = await (await sb()).auth.signInWithOtp({ email: mail, options: { emailRedirectTo: location.origin + location.pathname + '?after=' + encodeURIComponent(location.hash || '#/forum') } });
+      if (error) { msg.textContent = error.status === 429 ? 'أُرسل طلب قبل قليل. انتظر دقيقة ثم أعد المحاولة.' : 'تعذّر الإرسال. تأكد من كتابة البريد ثم أعد المحاولة.'; return; }
+      msg.textContent = ''; lf.hidden = true; cf.hidden = false; cf.code.value = '';
+      cmsg.textContent = `أُرسل الرمز إلى ${mail}. إذا لم تجده فابحث في البريد المزعج.`; cf.code.focus();
+    });
+  };
+  cf.onsubmit = e => {
+    e.preventDefault();
+    const token = cf.code.value.replace(/[٠-٩]/g, d => d.charCodeAt(0) - 0x660).replace(/[۰-۹]/g, d => d.charCodeAt(0) - 0x6F0).replace(/\D/g, '');
+    if (token.length < 6) { cmsg.textContent = 'الرمز غير مكتمل.'; return; }
+    cmsg.textContent = 'جارٍ التحقق…';
+    busy(cf, cmsg, async () => {
+      const { error } = await (await sb()).auth.verifyOtp({ email: mail, token, type: 'email' });
+      if (error) { cmsg.textContent = error.status === 429 ? 'محاولات كثيرة. انتظر قليلًا ثم أعد المحاولة.' : 'الرمز غير صحيح أو انتهت مدته. راجعه، أو اطلب رمزًا جديدًا.'; return; }
+      location.reload();
+    });
+  };
+  el.querySelector('#codeBack').onclick = () => { cf.hidden = true; lf.hidden = false; lf.email.focus(); };
 }
 
 // إكمال الدخول بعد فتح رابط البريد (?code=...)
