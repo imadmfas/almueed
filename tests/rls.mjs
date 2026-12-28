@@ -1,4 +1,4 @@
-// اختبار صلاحيات قاعدة البيانات محليًّا (لا يتصل بالقاعدة الحية): node tests/rls.mjs [--proposed]
+// اختبار صلاحيات قاعدة البيانات محليًّا (لا يتصل بالقاعدة الحية): node tests/rls.mjs [--before]
 // يحتاج: npm i @electric-sql/pglite  (في مجلد خارج المستودع، ثم PGLITE=<مسار الحزمة>)
 import fs from 'node:fs';
 const { PGlite } = await import(process.env.PGLITE || '@electric-sql/pglite');
@@ -13,7 +13,7 @@ create table storage.objects(id bigint generated always as identity,bucket_id te
 create function storage.foldername(n text) returns text[] language sql immutable as $$ select string_to_array(n,'/') $$;
 grant usage on schema auth,storage to anon,authenticated; grant insert,select,delete on storage.objects to authenticated;`);
 await db.exec(sql('supabase/schema.sql')); await db.exec(sql('supabase/migrations/20261218_forum_reports.sql'));
-const prop = process.argv.includes('--proposed'); if (prop) await db.exec(sql('supabase/proposed/20261227_launch_hardening.sql'));
+const prop = !process.argv.includes('--before'); if (prop) await db.exec(sql('supabase/migrations/20261228_launch_hardening.sql'));
 const A = '00000000-0000-4000-8000-00000000000a', B = '00000000-0000-4000-8000-00000000000b', M = '00000000-0000-4000-8000-00000000000c';
 await db.exec(`insert into auth.users values('${A}','a@x'),('${B}','b@x'),('${M}','m@x'); update profiles set role='admin' where id='${M}'`);
 let bad = 0;
@@ -64,4 +64,4 @@ await T('يعكس صوته على مشاركة غيره', B, `insert into votes(
 await T('لا يغير تاريخ مشاركته', A, `update questions set created_at='2000-01-01' where id=1`, deny);
 await T('يعدل نص مشاركته', A, `update questions set body='a new body text' where id=1 returning id`, yes);
 await T('المشرف يحذف مشاركة', M, `delete from questions where id=1 returning id`, yes);
-console.log(bad ? `${bad} إخفاق` : 'كل الاختبارات ناجحة', prop ? '(بعد المقترح)' : '(القواعد الحالية)');
+console.log(bad ? `${bad} إخفاق` : 'كل الاختبارات ناجحة', prop ? '(القواعد الحالية)' : '(قبل تعديل 28 كانون الأول)');
