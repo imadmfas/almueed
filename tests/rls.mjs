@@ -57,6 +57,10 @@ await T('المشرف يقرأ الطلبات', M, `select * from curriculum_req
 await T('يحذف سجل تعلمه', A, `delete from learning_state where user_id='${A}' returning user_id`, yes);
 await T('هوية المصوتين مخفية عن الزائر', null, `select user_id from votes`, none);
 await T('لا يصوت لنفسه', A, `insert into votes(target_type,target_id,value) values('q',1,1)`, deny);
+await T('سؤال ثانٍ من الطالب الآخر', B, `insert into questions(course,title,body) values('x','b second title','b second body text') returning id`, yes);
+await T('لا ينقل صوته إلى مشاركته', B, `update votes set target_id=(select id from questions where title='b second title') where user_id='${B}' and target_id=1`, deny);
+await T('لا ينقل صوته إلى حساب غيره', B, `update votes set user_id='${A}' where user_id='${B}'`, deny);
+await T('يعكس صوته على مشاركة غيره', B, `insert into votes(user_id,target_type,target_id,value) values('${B}','q',1,-1) on conflict (user_id,target_type,target_id) do update set user_id=excluded.user_id,target_type=excluded.target_type,target_id=excluded.target_id,value=excluded.value returning value`, yes);
 await T('لا يغير تاريخ مشاركته', A, `update questions set created_at='2000-01-01' where id=1`, deny);
 await T('يعدل نص مشاركته', A, `update questions set body='a new body text' where id=1 returning id`, yes);
 await T('المشرف يحذف مشاركة', M, `delete from questions where id=1 returning id`, yes);

@@ -27,6 +27,12 @@ create policy "votes insert" on public.votes for insert to authenticated with ch
   user_id = (select auth.uid())
   and not exists (select 1 from public.questions q where target_type = 'q' and q.id = target_id and q.author = (select auth.uid()))
   and not exists (select 1 from public.answers a where target_type = 'a' and a.id = target_id and a.author = (select auth.uid())));
+-- والتعديل يخضع للشرط نفسه، فلا يُنقل صوت قائم إلى مشاركة صاحبه.
+drop policy if exists "votes own update" on public.votes;
+create policy "votes own update" on public.votes for update to authenticated using (user_id = (select auth.uid())) with check (
+  user_id = (select auth.uid())
+  and not exists (select 1 from public.questions q where target_type = 'q' and q.id = target_id and q.author = (select auth.uid()))
+  and not exists (select 1 from public.answers a where target_type = 'a' and a.id = target_id and a.author = (select auth.uid())));
 
 -- 4) تعديل المشاركة يقتصر على نصها، فلا يتغير تاريخها ولا مقررها ولا صاحبها.
 revoke update on public.questions, public.answers from authenticated;

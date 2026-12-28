@@ -1,14 +1,14 @@
 // «المعيد» — الواجهة الرئيسة: موجّه الصفحات والعروض
-import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798384514';
-import { initShell, settingsView } from './shell.js?v=1798384514';
-import { upgradeIcons, icon, iconName } from './icons.js?v=1798384514';
-import * as B from './brand.js?v=1798384514';
+import { renderForum, renderQuestion, finishLogin, renderAdmin, renderUpload, sb, currentUser, forumReady } from './forum.js?v=1798449568';
+import { initShell, settingsView } from './shell.js?v=1798449568';
+import { upgradeIcons, icon, iconName } from './icons.js?v=1798449568';
+import * as B from './brand.js?v=1798449568';
 const { mueed, art, iconArt, nameArt, cover, level } = B;
-import { counters, enter } from './visual.js?v=1798384514';
-import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798384514';
-import * as ret from './retrieval.js?v=1798384514';
-import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798384514';
-import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798384514';
+import { counters, enter } from './visual.js?v=1798449568';
+import { initLife, lifeView, hubView, planView, projectView, careerView, postgradView, exploreView, pathsView, pendingTasks } from './life.js?v=1798449568';
+import * as ret from './retrieval.js?v=1798449568';
+import { initExport, bindDownload, courseHtml, programmeHtml } from './export.js?v=1798449568';
+import { sensWarn, initLearn, onboardView, dashboardView, courseEnv, topicView, progressView, askView, reviewView, qualityView, servicesView, homeView, renderRequestsAdmin, pullRemote, St, persist, giveXP, toast, myCourseNames, quizBox, tagQs, lessonQs, noteAnswer, myCourses, shuffle, anorm } from './learn.js?v=1798449568';
 
 const app = document.getElementById('app');
 const VER = new URL(import.meta.url).searchParams.get('v') || '';
@@ -631,7 +631,7 @@ function about() {
   <p>في الجامعات العربية يرافق المعيدُ الطالبَ في القاعات والمختبرات، فيعيد شرح المحاضرة ويجيب عن أسئلته. وعلى هذا المعنى بُنيت المنصة: رفيق للطالب الجامعي العراقي في كل الاختصاصات العلمية والإنسانية.</p>
   <p>تبدأ المنصة بالمواد المشتركة وترجمان المصطلحات والتعليمات الجامعية والمنتدى، ثم تتسع إلى مواد كل قسم بالتعاون مع الأساتذة.</p>
   <p>المنصة مجانية، ومستقلة عن وزارة التعليم العالي والجامعات. المفردات الأسبوعية منقولة من وثائق نشرتها الجامعات، ومع كل وثيقة رابطها.</p>
-  <p>الشروح والأسئلة من إعداد المعيد بمساعدة أدوات الذكاء الاصطناعي، وفُحصت آليًّا. ومراجعة الأساتذة المختصين تجري تباعًا، ويحمل كل شرح لم يُراجع تنبيهًا بذلك.</p>
+  <p>الشروح والأسئلة من إعداد المعيد بمساعدة أدوات الذكاء الاصطناعي، وفُحصت آليًّا. ولم تبدأ مراجعة الأساتذة المختصين بعد، ويحمل كل شرح لم يُراجع تنبيهًا بذلك.</p>
   <p>فكرة المنصة وإدارتها: الأستاذ الدكتور عماد محمد فرحان.</p>
   <p><button type="button" class="btn ghost small" data-err="site">راسل الإدارة</button> <a class="btn ghost small" href="#/quality">الجودة وحالة المراجعة</a></p></div>`, '', 'عن المنصة');
 }
